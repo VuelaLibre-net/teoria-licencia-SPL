@@ -35,6 +35,8 @@ formulas and table labels.
 * **cap04, vertical profile of cloud families** — new English PNG figure with the three WMO étages in middle latitudes (surface–2, 2–7 and 5–13 km with 5–7 km overlap), nimbostratus in the middle étage and a separate vertical-development column (Cu, Cb); `.corregir` class and *(FIX: …)* note removed (issue #75).
 * **cap09, wake turbulence** — replaced with the original NASA photograph (L90-5919, Wallops Island, 1990) with photo credit in the caption; `.corregir` class and *(FIX: …)* note removed (issue #75).
 * **cap06, cold front, warm front and occluded front** — new English PNG figures matching the Spanish diagrams: cold wedge behind the cold front with post-frontal thermals; cold air ahead under the cloud sequence on the warm front with the embedded-Cb note and comma thousands; cold occlusion with lifted warm air, nimbostratus and altostratus in the middle étage and purple occluded-front symbol; `.corregir` classes and *(FIX: …)* notes removed (issue #75).
+* **cap09, thunderstorm life cycle** — new English PNG figure (adaptation of NOAA JetStream public-domain illustrations with feet/kilometre height scales, 0 °C isotherm, three stages and source credit in the caption); `.corregir` class and *(FIX: …)* note removed (issue #75).
+* **cap10, low-level SIGWX chart (SWL)** — replaced the previous recreation with an official real AEMET SWL chart (surface to FL150, valid 12 UTC on 11 December 2026, `QGQE70LEMM`), reproducing it under AEMET's printed reuse notice with credit in the caption; `.corregir` class, *(FIX: …)* note and the `figura-corregir.lua` filter in `_quarto.yml` removed now that no flagged figures remain (issue #75).
 
 ### Added
 

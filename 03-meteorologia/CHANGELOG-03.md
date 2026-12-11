@@ -163,6 +163,11 @@ rompe la compilación.
   ocluido (oclusión fría) el aire cálido queda elevado, el nimboestrato y el altoestrato van en el
   piso medio, el símbolo morado alterna triángulos y semicírculos hacia el avance y desaparecen los
   semicírculos rojos y la cabecera espuria. Hallazgos TEC-16, TEC-19 y TEC-30; issue #75.
+* **cap10, mapa SIGWX de niveles bajos (SWL)** — sustituida la recreación anterior por un mapa SWL
+  real oficial de AEMET (de la superficie a FL150, válido para las 12 UTC del 11 de diciembre de
+  2026, `QGQE70LEMM`), cuya nota al pie autoriza su uso y reproducción citando a AEMET; sin la
+  marca ni la nota del pie. Con esta entrega se retira el filtro `figura-corregir.lua` de
+  `_quarto.yml` al no quedar ninguna figura marcada en el libro 03. Hallazgo TEC-05; issue #75.
 
 ### Añadido
 

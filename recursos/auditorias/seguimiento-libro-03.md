@@ -197,13 +197,13 @@ clase y la nota, y se anota aquí.
 | --- | --- | --- | --- | --- |
 | cap03 | `03-cap03-base-cumulos-dalr-nca` | TEC-01 | fase 2 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
 | cap06 | `03-cap06-frente-frio-estructura` | TEC-04 | fase 2 | 24 nov 2026 (ES, ChatGPT) y 11 dic 2026 (EN, Libertinus Sans), issue #75 |
-| cap10 | `03-cap10-sigwx` | TEC-05 | fase 2 | |
+| cap10 | `03-cap10-sigwx` | TEC-05 | fase 2 | 11 dic 2026, issue #75 (mapa SWL real de AEMET `QGQE70LEMM`, 11-12-2026, con cita `© AEMET`; ES y EN) |
 | cap01 | `03-cap01-atmosfera-isa` | TEC-06 | fase 3 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
 | cap02 | `03-cap02-gradiente-isobaras` | PED-01 | fase 3 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
 | cap04 | `03-cap04-familias-nubes-perfil` | TEC-16 | fase 3 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
 | cap06 | `03-cap06-frente-ocluido` | TEC-16, TEC-30 | fase 3 | 11 dic 2026, issue #75 (generada + símbolo morado corregido; ES y EN) |
 | cap06 | `03-cap06-frente-calido-nubes` | TEC-19 | fase 3 | 11 dic 2026, issue #75 (generada; ES y EN) |
-| cap09 | `03-cap09-ciclo-tormenta` | COH-04 | fase 3 | 24 nov 2026, issue #75 (NOAA JetStream, adaptada); inglés pendiente |
+| cap09 | `03-cap09-ciclo-tormenta` | COH-04 | fase 3 | 24 nov 2026 (ES) y 11 dic 2026 (EN), issue #75 (NOAA JetStream, adaptada) |
 | cap09 | `03-cap09-estela-turbulenta` | COH-05 | fase 3 | 11 dic 2026, issue #75 (NASA L90-5919; ES y EN) |
 | cap03 | `03-cap03-modelo-burbuja` | PED-07 | fase 5 | 11 dic 2026, issue #75 (editada; ES y EN) |
 | cap03 | `03-cap03-modelo-columna` | PED-07 | fase 5 | 11 dic 2026, issue #75 (editada; ES y EN) |
@@ -247,7 +247,7 @@ Las otras figuras del libro no tienen ficha todavía. No se crean aquí porque n
 | Tope de 5.000 m de BR en el Anexo 3 o la OMM-306 | meteorólogo aeronáutico | COH-03 | |
 | Masa ártica y engelamiento severo | meteorólogo | TEC-31 | |
 | Redacción correcta del CCL | meteorólogo | TEC-37 | |
-| Símbolo rojo del mapa SWL | meteorólogo de AEMET | TEC-05 | |
+| Símbolo rojo del mapa SWL | meteorólogo de AEMET | TEC-05 | Superado: sustituida la recreación por el mapa SWL real de AEMET (`QGQE70LEMM`, 11-12-2026) |
 | Föhn mayor que el del mecanismo descrito; microclima del Tiétar | meteorólogo | TEC-07 | |
 | Salida de una lluvia engelante en planeador. El cap05 dice «sal hacia donde no llueve; descender puede no sacarte de la capa bajo cero», y el post-it y la tarjeta Anki `lluvia-engelante` dicen «generalmente cambiando de altitud»: ¿se unifica y con qué redacción? | FI(S) | TEC-03 | |
 | Margen con lluvia, separación de un Cb, 500 km, 300 ft a sotavento, bases y térmicas postfrontales | FI(S) | PED-02 | |
@@ -256,4 +256,4 @@ Las otras figuras del libro no tienen ficha todavía. No se crean aquí porque n
 | Restitución, térmicas bajo Föhn, burbuja y columna por la hora, aterrizaje antes de las 16:00, zonas de onda del cap08, térmica del centro del valle | FI(S) de montaña | informe, «Pendiente de verificar» | |
 | Lluvia y capa límite; hielo y bataneo | FI(S) o aerodinamicista | TEC-29, TEC-41 | |
 | Procedencia de la figura de la estela | Ramón | COH-05 | No se sabe; sustituir por la NASA L90-5919 (22-11-2026) |
-| Procedencia de la figura SIGWX: ¿mapa real de AEMET o recreación? Si es real, ¿hay permiso? | Ramón | TEC-05 | Mapa real de AEMET con permiso documentado (11-12-2026); pendiente de obtener permiso y respuesta sobre el símbolo rojo |
+| Procedencia de la figura SIGWX: ¿mapa real de AEMET o recreación? Si es real, ¿hay permiso? | Ramón | TEC-05 | Mapa SWL real de AEMET (`QGQE70LEMM`, 11-12-2026); la propia carta autoriza al pie su uso y reproducción citando a AEMET como autora (11-12-2026) |

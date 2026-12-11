@@ -748,6 +748,126 @@ def familias_nubes_perfil():
 
 
 # --------------------------------------------------------------------------
+# cap10 — Mapa SIGWX de niveles bajos (SWL) de AEMET con guía de lectura
+# --------------------------------------------------------------------------
+def sigwx_anotado():
+    """Mapa SWL oficial de AEMET íntegro con marcas A–F y clave de lectura debajo.
+
+    Fuente:
+      * AEMET, SIGWX 150/SFC LEVA (QGQE70LEMM), válido 12 UTC 11-12-2026
+        (`03-meteorologia/prompts/aemet-swl-2026-12-11-12utc.png`).
+        Nota impresa al pie: «© AEMET. Autorizado el uso de la información y
+        su reproducción citando a AEMET como autora de la misma».
+      * AIP España, GEN 3.5 §3.6.2 (especificación de los mapas SWL).
+
+    La carta oficial no se recorta ni se altera: se coloca íntegra a ancho de
+    caja y se superponen únicamente seis distintivos discretos (A–F) en espacios
+    libres junto a cada elemento, con su clave en dos columnas debajo.
+    """
+    from PIL import Image
+
+    ruta_orig = RAIZ / "03-meteorologia" / "prompts" / "aemet-swl-2026-12-11-12utc.png"
+    carta = np.asarray(Image.open(ruta_orig).convert("RGB"))
+    h_px, w_px = carta.shape[:2]
+
+    # Coordenadas del lienzo: ancho = 10,0; la carta ocupa exactamente la parte superior
+    # manteniendo su relación de aspecto nativa (1024 x 724 -> 10,0 x 7,0703).
+    # La clave va en una sola columna debajo, dentro de [0 .. 10,0], para que la carta
+    # ocupe el 100 % del ancho de caja (16 cm) y el texto mantenga ≥ 9 pt.
+    ancho_u = 10.0
+    alto_carta = ancho_u * (h_px / w_px)
+    y_carta_inf = 4.65
+    y_carta_sup = y_carta_inf + alto_carta
+
+    fig, ax = lienzo(y_carta_sup / ancho_u)
+    ax.set_xlim(0.0, ancho_u)
+    ax.set_ylim(0.0, y_carta_sup)
+
+    # Insertar la carta oficial íntegra sin interpolar ni alterar símbolos.
+    ax.imshow(
+        carta,
+        extent=(0.0, ancho_u, y_carta_inf, y_carta_sup),
+        interpolation="nearest",
+        zorder=1,
+    )
+
+    # Conversor de coordenadas de píxel de la carta (0..1024, 0..724 desde arriba)
+    # a coordenadas del lienzo.
+    def px(x_img, y_img):
+        return (x_img / w_px) * ancho_u, y_carta_sup - (y_img / h_px) * alto_carta
+
+    # Seis marcas A–F (letras para no confundir con las zonas 1–4 de AEMET),
+    # colocadas en huecos blancos junto a cada elemento sin tapar ningún símbolo.
+    marcas = [
+        ("A", 764,  92),   # Cabecera SIGWX 150/SFC y validez 12 UTC
+        ("B", 464, 152),   # Festón azul + BKN/OVC ST SC CU 030-080 / 005-040
+        ("C", 328, 232),   # LCA V1 V5 = / ≡ y FZFG
+        ("D", 548, 540),   # Isoterma 0°: 100 (zona despejada en el SE)
+        ("E", 308, 184),   # Montañas oscurecidas (^^ azul en la Cantábrica)
+        ("F", 955, 272),   # Panel COMENTARIOS (turbulencia, onda, viento 35 kt)
+    ]
+
+    for letra, xi, yi in marcas:
+        ux, uy = px(xi, yi)
+        # Halo blanco + disco rojo #CC0000 con letra blanca en negrita (legible en gris).
+        ax.plot(ux, uy, "o", ms=11.0, mfc=FONDO, mec=FONDO, zorder=4)
+        ax.plot(ux, uy, "o", ms=9.2, mfc=RESISTENCIA, mec=ESTRUCTURA, mew=0.8, zorder=5)
+        ax.text(ux, uy - 0.012, letra, fontsize=MENOR - 1.0, fontweight="bold",
+                color=FONDO, ha="center", va="center", zorder=6)
+
+    # Separador discreto bajo la carta y clave en una sola columna (Libertinus Sans 9 pt).
+    ax.plot([0.05, ancho_u - 0.05], [y_carta_inf - 0.08, y_carta_inf - 0.08],
+            color=REJILLA, lw=1.0, zorder=2)
+
+    entradas = [
+        ("A",
+         t("Carta de niveles bajos (SWL), superficie (SFC) a FL150:",
+           "Low-level chart (SWL), surface (SFC) to FL150:"),
+         t("frentes e isocero válidos a la hora HH; nubosidad y fenómenos de HH−3 a HH+3.",
+           "fronts and 0 °C valid at HH; clouds and weather phenomena from HH−3 to HH+3.")),
+        ("B",
+         t("Festón azul — zona de nubosidad (no es un frente):",
+           "Blue scalloped line — cloud area (not a front):"),
+         t("cima/base en hectopiés AMSL (030 = 3.000 ft, 080 = 8.000 ft); OVC = 8 octas.",
+           "top/base in hundreds of ft AMSL (030 = 3,000 ft, 080 = 8,000 ft); OVC = 8 oktas.")),
+        ("C",
+         t("Visibilidad reducida y niebla (LCA = local; 09/12 = horas UTC):",
+           "Reduced visibility and fog (LCA = local; 09/12 = UTC window):"),
+         t("V1 < 1.000 m; V5 = 1.000–5.000 m; «=» bruma, «≡» niebla y FZFG niebla engelante.",
+           "V1 < 1,000 m; V5 = 1,000–5,000 m; “=” mist, “≡” fog and FZFG freezing fog.")),
+        ("D",
+         t("Isoterma de 0 °C (en centenas de pies AMSL):",
+           "0 °C isotherm (in hundreds of feet AMSL):"),
+         t("0°: 100 equivale a 10.000 ft (referencia clave para el riesgo de engelamiento).",
+           "0°: 100 means 10,000 ft (key reference for assessing icing risk).")),
+        ("E",
+         t("Montañas oscurecidas (doble pico azul «^^»):",
+           "Mountains obscured (blue double peak “^^”):"),
+         t("cumbres ocultas por nubes bajas o niebla (MON = en zonas de montaña).",
+           "summits hidden by low cloud or fog (MON = over mountains).")),
+        ("F",
+         t("Zonas naranjas 1–4 y panel COMENTARIOS:",
+           "Orange zones 1–4 and COMENTARIOS panel:"),
+         t("turbulencia MOD/SEV (capa en hectopiés), onda de montaña (óvalo) y viento > 30 kt (35).",
+           "MOD/SEV turbulence (layer in hundreds of ft), mountain wave (oval) and wind > 30 kt (35).")),
+    ]
+
+    ys_filas = [4.22, 3.44, 2.66, 1.88, 1.10, 0.32]
+    col_x = 0.24
+    for y_fila, (letra, titulo, detalle) in zip(ys_filas, entradas):
+        ax.plot(col_x, y_fila, "o", ms=9.2, mfc=RESISTENCIA, mec=ESTRUCTURA,
+                mew=0.8, zorder=5)
+        ax.text(col_x, y_fila - 0.012, letra, fontsize=MENOR - 1.0,
+                fontweight="bold", color=FONDO, ha="center", va="center", zorder=6)
+        ax.text(col_x + 0.28, y_fila + 0.14, titulo, fontsize=MENOR,
+                fontweight="bold", color=ESTRUCTURA, ha="left", va="center", zorder=5)
+        ax.text(col_x + 0.28, y_fila - 0.16, detalle, fontsize=MENOR,
+                color=TEXTO, ha="left", va="center", zorder=5)
+
+    return guardar(fig, destino("03-cap10-sigwx.png"))
+
+
+# --------------------------------------------------------------------------
 # Punto de entrada CLI
 # --------------------------------------------------------------------------
 FIGURAS = {
@@ -755,6 +875,7 @@ FIGURAS = {
     "gradiente-isobaras": gradiente_isobaras,
     "base-cumulos": base_cumulos_dalr_nca,
     "familias-nubes": familias_nubes_perfil,
+    "sigwx": sigwx_anotado,
 }
 
 

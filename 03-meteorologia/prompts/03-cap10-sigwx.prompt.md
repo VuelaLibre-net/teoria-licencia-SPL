@@ -1,17 +1,17 @@
 ---
 schema: 1
 figura: 03-cap10-sigwx.png
-tipo: diagrama-conceptual
+tipo: carta-documento
 estado: borrador
-fecha: ""
+fecha: "2026-12-11"
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: "matplotlib (tools/figuras/03_meteorologia.py) sobre carta oficial de AEMET"
+  version: "3.6.3"
 fuentes:
+  - referencia: "AEMET, mapa oficial de tiempo significativo de niveles bajos SIGWX 150/SFC LEVA (QGQE70LEMM), válido para las 12 UTC del 11 de diciembre de 2026 (03-meteorologia/prompts/aemet-swl-2026-12-11-12utc.png)"
+    licencia: "© AEMET. Autorizado el uso de la información y su reproducción citando a AEMET como autora de la misma (nota impresa al pie de la propia carta)"
   - referencia: "AIP España, GEN 3.5 §3.6.2, «Mapas de tiempo significativo de niveles bajos (SWL)», AMDT 10/26 (recursos/fuentes/aip/aip-espana-GEN_3_5_es.pdf)"
     licencia: "texto normativo"
-  - referencia: "OACI, Anexo 3, apéndice 1 (simbología de las cartas de tiempo significativo)"
-    licencia: "© OACI; se citan los símbolos, no se reproduce"
 restricciones:
   - recreación sin logotipos de AEMET ni del Gobierno de España
   - alturas en centenas de pies; de la superficie a FL150
@@ -21,14 +21,18 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: "tools/figuras/03_meteorologia.py"
 ---
 
 # 03-cap10-sigwx
 
 **Qué enseña.** Cómo se lee un mapa de tiempo significativo de niveles bajos (SWL) de AEMET. Texto en `cap10-informacion-meteorologica.qmd`, «Mapas de tiempo significativo (SIGWX)».
 
-**Estado.** Marcada `.corregir` desde el 22 de noviembre de 2026 (TEC-05, hallazgo alto), con la nota del pie en las dos ediciones. Al sustituirla se quitan la clase y la nota en `03-meteorologia/` y en `en/03-meteorology/`, y se anota en `recursos/auditorias/seguimiento-libro-03.md`.
+**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75) por un mapa real de tiempo significativo de niveles bajos (SWL) de AEMET (`QGQE70LEMM`, válido para las 12 UTC del 11-12-2026); se quitan la clase `.corregir`, la nota del pie y el filtro `figura-corregir.lua` de `_quarto.yml` en ambas ediciones, al no quedar ninguna figura marcada en el libro 03. Estuvo marcada desde el 22 de noviembre de 2026 (TEC-05, hallazgo alto). Sigue en `borrador`: falta la revisión técnica humana final.
+
+## Procedencia
+
+Carta oficial real de AEMET (`SIGWX 150/SFC LEVA`, código `QGQE70LEMM`, válida para las 12 UTC del 11 de diciembre de 2026), aportada por Ramón el 11-12-2026 y archivada íntegra junto a esta ficha en `03-meteorologia/prompts/aemet-swl-2026-12-11-12utc.png`. Al pie de la propia carta consta la autorización expresa: *«© AEMET. Autorizado el uso de la información y su reproducción citando a AEMET como autora de la misma»*. `tools/figuras/03_meteorologia.py` (`sigwx`) compone la carta oficial sin recortes ni alteraciones —conservando su leyenda oficial y el aviso de autoría— y añade seis distintivos discretos (`A`–`F`, en letras para no confundir con las zonas `1`–`4` de AEMET) sobre huecos libres junto a cada elemento, con una clave de lectura debajo en Libertinus Sans (en español para `03-meteorologia/` y en inglés para `en/03-meteorology/`, 330 ppp, ancho fijo 15 cm, `width="100%"`, PNG sRGB sin EXIF) y cita expresa `(Fuente: © AEMET)` / `(Source: © AEMET)` en el pie. Al tratarse de la carta oficial real anotada, quedan resueltos de raíz todos los errores de la recreación anterior.
 
 ## Qué falla en la figura actual
 
