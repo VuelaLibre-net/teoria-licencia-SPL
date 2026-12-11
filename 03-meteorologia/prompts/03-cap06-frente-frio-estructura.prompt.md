@@ -3,9 +3,9 @@ schema: 1
 figura: 03-cap06-frente-frio-estructura.png
 tipo: diagrama-conceptual
 estado: borrador
-fecha: ""
+fecha: "2026-11-24"
 herramienta:
-  nombre: ""
+  nombre: "ChatGPT (chatgpt.com)"
   version: ""
 fuentes:
   - referencia: "FAA, Aviation Weather, AC 00-6B, 2016 (recursos/fuentes/faa/faa-ac-00-6b-aviation-weather-2016.pdf), §10.2"
@@ -27,9 +27,13 @@ master_editable: ""
 
 **Qué enseña.** La estructura vertical del frente frío y por qué tras su paso hay térmicas. Texto en `cap06-masas-de-aire-y-frentes.qmd`, «Frentes fríos e inestabilidad».
 
-**Estado.** Marcada `.corregir` desde el 22 de noviembre de 2026 (TEC-04, hallazgo alto), con la nota del pie en las dos ediciones. Al sustituirla se quitan la clase y la nota en `03-meteorologia/` y en `en/03-meteorology/`, y se anota en `recursos/auditorias/seguimiento-libro-03.md`.
+**Estado.** Sustituida en la edición española el 24 de noviembre de 2026 (issue #75) por una versión generada con ChatGPT; se quitan la clase `.corregir` y la nota del pie. Estuvo marcada desde el 22 de noviembre de 2026 (TEC-04, hallazgo alto). La edición inglesa sigue marcada hasta tener la misma figura con los rótulos de «Edición inglesa». Sigue en `borrador`: falta la revisión técnica de la figura nueva.
 
-## Qué falla en la figura actual
+## Procedencia
+
+Generada con ChatGPT (chatgpt.com) con el prompt de esta ficha y aceptada el 24-11-2026 (1.774×887 px). Cumple las restricciones: la cuña fría queda detrás del frente, los triángulos apuntan al aire cálido, hay cúmulos y térmicas en la zona postfrontal, y el viento es del S-SW delante y del W-NW detrás. La figura anterior no tenía la procedencia documentada.
+
+## Qué fallaba en la figura anterior
 
 * La masa de aire frío está a la derecha del frente, bajo la masa cálida: en el lado prefrontal. La zona postfrontal queda sin aire frío.
 * Los triángulos azules apuntan hacia la zona postfrontal, no hacia el aire cálido al que avanza el frente.

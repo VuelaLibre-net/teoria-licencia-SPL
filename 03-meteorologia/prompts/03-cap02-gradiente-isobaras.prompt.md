@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 03-cap02-gradiente-isobaras.jpg
+figura: 03-cap02-gradiente-isobaras.png
 tipo: diagrama-conceptual
 estado: borrador
-fecha: ""
+fecha: "2026-12-11"
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: "matplotlib (tools/figuras/03_meteorologia.py)"
+  version: "3.6.3"
 fuentes:
   - referencia: "FAA, Aviation Weather, AC 00-6B, 2016 (recursos/fuentes/faa/faa-ac-00-6b-aviation-weather-2016.pdf), §7.4-7.5"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -17,14 +17,18 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: "tools/figuras/03_meteorologia.py"
 ---
 
 # 03-cap02-gradiente-isobaras
 
 **Qué enseña.** La fuerza del gradiente de presión: isobaras juntas, viento fuerte; isobaras separadas, viento flojo. Texto en `cap02-viento.qmd`, «El motor del viento: la fuerza de gradiente» y «El efecto de la fricción en superficie».
 
-**Estado.** Marcada `.corregir` desde el 22 de noviembre de 2026 (PED-01), con la nota del pie en las dos ediciones. Al sustituirla se quitan la clase y la nota en `03-meteorologia/` y en `en/03-meteorology/`, y se anota en `recursos/auditorias/seguimiento-libro-03.md`.
+**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75) por la versión generada por código en `tools/figuras/03_meteorologia.py` (pasa de `.jpg` a `.png`, con `width="100%"`); se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (PED-01). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
+
+## Procedencia
+
+Dibujada por código con `tools/figuras/03_meteorologia.py` (`gradiente-isobaras`) y `tools/figuras/estilo.py` (Libertinus Sans, 330 ppp, ancho fijo 15 cm). Campo barométrico analítico suave sin costas (hemisferio norte), con isobaras monótonas cada 4 hPa de 1024 a 1000 hPa, flechas navy discontinuas perpendiculares para la fuerza del gradiente de presión y flechas azules huecas desviadas ~25° hacia la baja para el viento en superficie (más largas donde las isobaras están juntas). Sin desviaciones respecto al encargo.
 
 ## Qué falla en la figura actual
 

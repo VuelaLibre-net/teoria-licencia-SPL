@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 03-cap01-atmosfera-isa.jpg
+figura: 03-cap01-atmosfera-isa.png
 tipo: grafico-cuantitativo
 estado: borrador
-fecha: ""
+fecha: "2026-12-11"
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: "matplotlib (tools/figuras/03_meteorologia.py)"
+  version: "3.6.3"
 fuentes:
   - referencia: "FAA, Aviation Weather, AC 00-6B, 2016 (recursos/fuentes/faa/faa-ac-00-6b-aviation-weather-2016.pdf), tabla 1-2"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -17,14 +17,18 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: "tools/figuras/03_meteorologia.py"
 ---
 
 # 03-cap01-atmosfera-isa
 
 **Qué enseña.** El perfil de temperatura de la atmósfera estándar ISA hasta la tropopausa. Texto en `cap01-la-atmosfera.qmd`, «La atmósfera estándar internacional (ISA)» y «Composición y capas de la atmósfera».
 
-**Estado.** Marcada `.corregir` desde el 22 de noviembre de 2026 (TEC-06), con la nota del pie en las dos ediciones. Al sustituirla se quitan la clase y la nota en `03-meteorologia/` y en `en/03-meteorology/`, y se anota en `recursos/auditorias/seguimiento-libro-03.md`.
+**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75) por la versión generada por código en `tools/figuras/03_meteorologia.py` (pasa de `.jpg` a `.png`, con `width="100%"`); se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (TEC-06). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
+
+## Procedencia
+
+Dibujada por código con `tools/figuras/03_meteorologia.py` (`atmosfera-isa`) y `tools/figuras/estilo.py` (Libertinus Sans, 330 ppp, ancho fijo 15 cm). Parte de (15 °C, 0 m) hasta (−56,5 °C, 11.000 m) a −6,5 °C/1.000 m y continúa vertical hasta 20.000 m, con eje vertical «Altitud (m)» / «Altitude (m)». Sin desviaciones respecto al encargo.
 
 ## Qué falla en la figura actual
 

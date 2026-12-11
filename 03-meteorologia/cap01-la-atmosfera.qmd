@@ -17,7 +17,7 @@ A nivel del mar (MSL), la atmósfera ISA establece las siguientes condiciones de
 
 El modelo ISA asume 0 % de humedad, lo que en la práctica significa que tampoco define un **punto de rocío** (**dew point**). En la realidad, el punto de rocío es la temperatura a la que hay que enfriar una masa de aire para que el vapor de agua que contiene comience a condensarse. Cuando la temperatura del aire y el punto de rocío se aproximan o igualan, la humedad relativa alcanza el 100 % y el aire se satura: se forman nubes o niebla. Para el piloto de planeador, la diferencia entre temperatura y punto de rocío es el dato clave para estimar la base de los cúmulos y la probabilidad de niebla matinal (ver Capítulo 3: Termodinámica).
 
-![Temperaturas de la atmósfera estándar ISA. *(CORREGIR: el perfil debe partir de 15 °C a nivel del mar y llegar a −56,5 °C a 11.000 m, con 6,5 °C/km; ahora corta el eje hacia 6 °C y la tropopausa queda hacia −58 °C. El eje es altitud, no altura.)*](imagenes/03-cap01-atmosfera-isa.jpg){#fig-03-cap01-atmosfera-isa .corregir}
+![Temperaturas de la atmósfera estándar ISA.](imagenes/03-cap01-atmosfera-isa.png){#fig-03-cap01-atmosfera-isa width="100%"}
 
 ## Composición y capas de la atmósfera
 

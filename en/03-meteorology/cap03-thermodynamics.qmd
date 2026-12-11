@@ -42,7 +42,7 @@ To apply the formula, follow these steps before every flight:
 
 *Example: T = 26 °C, T~dew~ = 16 °C → (26 − 16) × 400 = **4,000 ft** cloud base.* (see @fig-03-cap03-base-cumulos-dalr-nca)
 
-![Working out the cumulus base graphically: DALR, dew point and Lifted Condensation Level (LCL). *(FIX: the curves do not match the box: with T = 26 °C and dew point 16 °C, the bubble must reach 14 °C at 4,000 ft and stay warmer than the environment; the saturated segment runs at about 1.5 °C/1,000 ft, the dew point falls 0.5 °C/1,000 ft, and the axis is height above the aerodrome.)*](imagenes/03-cap03-base-cumulos-dalr-nca.jpg){#fig-03-cap03-base-cumulos-dalr-nca .corregir}
+![Working out the cumulus base graphically: DALR, dew point and Lifted Condensation Level (LCL).](imagenes/03-cap03-base-cumulos-dalr-nca.png){#fig-03-cap03-base-cumulos-dalr-nca width="100%"}
 
 ## Temperature inversions: the invisible lid
 
@@ -70,11 +70,11 @@ Meteorologists use two models to describe how that vertical flow is organised:
 
 * **Bubble model**: heat builds up over the source until the bubble breaks away, as if you were pulling a balloon free. The climb is intermittent: the central core rises faster than the edges, where the air sinks. The glider must find the core and stay in it to get the best climb (@fig-03-cap03-modelo-burbuja).
 
-![The bubble, or vortex ring, model of a thermal. *(FIX: remove the labels “Ascensor” and “Inversión térmica (nivel de convergencia)”, which are not in the Glider Flying Handbook original.)*](imagenes/03-cap03-modelo-burbuja.jpg){#fig-03-cap03-modelo-burbuja .corregir}
+![The bubble, or vortex ring, model of a thermal.](imagenes/03-cap03-modelo-burbuja.jpg){#fig-03-cap03-modelo-burbuja}
 
 * **Column / plume model**: over strong, persistent sources (a quarry, a large town, a slope that has faced the sun all morning), the convective flow is continuous, like smoke from a chimney. The climb is steadier and more predictable, ideal for cross-country flying (@fig-03-cap03-modelo-columna).
 
-![The column, or plume, model of a thermal. *(FIX: remove the curve, the dotted line and the dashed line, which the text does not explain and are not in the Glider Flying Handbook original.)*](imagenes/03-cap03-modelo-columna.jpg){#fig-03-cap03-modelo-columna .corregir}
+![The column, or plume, model of a thermal.](imagenes/03-cap03-modelo-columna.jpg){#fig-03-cap03-modelo-columna}
 
 On real days both structures exist side by side. Early morning tends to produce isolated bubbles; as the heating builds, long-lasting columns may appear. Recognising which one dominates on the day improves your thermal centring and cuts the time lost outside the climb (@fig-03-cap03-ciclo-vida-termica).
 

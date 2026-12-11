@@ -37,7 +37,7 @@ Para aplicar la fórmula, sigue estos pasos antes de cada vuelo:
 
 *Ejemplo: T = 26 °C, T~rocío~ = 16 °C → (26 − 16) × 400 = **4.000 ft** de base.* (véase @fig-03-cap03-base-cumulos-dalr-nca)
 
-![Cálculo gráfico de la base de los cúmulos: gradiente DALR, punto de rocío y Nivel de Condensación por Ascenso (NCA). *(CORREGIR: las curvas no cuadran con el recuadro: con T = 26 °C y punto de rocío 16 °C, la burbuja debe llegar a 14 °C a 4.000 ft y seguir más caliente que el ambiente; el tramo saturado va a unos 1,5 °C/1.000 ft, el punto de rocío baja 0,5 °C/1.000 ft, y el eje es altura sobre el aeródromo.)*](imagenes/03-cap03-base-cumulos-dalr-nca.jpg){#fig-03-cap03-base-cumulos-dalr-nca .corregir}
+![Cálculo gráfico de la base de los cúmulos: gradiente DALR, punto de rocío y Nivel de Condensación por Ascenso (NCA).](imagenes/03-cap03-base-cumulos-dalr-nca.png){#fig-03-cap03-base-cumulos-dalr-nca width="100%"}
 
 ## Inversiones térmicas: la tapadera invisible
 
@@ -65,11 +65,11 @@ Los meteorólogos distinguen dos modelos conceptuales de cómo se organiza inter
 
 * **Modelo burbuja** (**bubble model**): El calor se acumula sobre la fuente hasta que la burbuja se desprende, como si tirases de un globo. El ascenso es intermitente: el núcleo central sube más rápido que los bordes, que presentan subsidencia. El planeador debe buscar y mantenerse en el núcleo para aprovechar el ascenso máximo (@fig-03-cap03-modelo-burbuja).
 
-![El modelo de burbuja o anillo de vórtice de una térmica. *(CORREGIR: sobran los rótulos «Ascensor» e «Inversión térmica (nivel de convergencia)», que no están en el original del Glider Flying Handbook.)*](imagenes/03-cap03-modelo-burbuja.jpg){#fig-03-cap03-modelo-burbuja .corregir}
+![El modelo de burbuja o anillo de vórtice de una térmica.](imagenes/03-cap03-modelo-burbuja.jpg){#fig-03-cap03-modelo-burbuja}
 
 * **Modelo columna o pluma** (**column/plume model**): En fuentes intensas y persistentes (una cantera, un pueblo grande, una ladera orientada al sol toda la mañana), el flujo convectivo es continuo, como el humo de una chimenea. El ascenso es más regular y predecible, ideal para el vuelo de distancia (@fig-03-cap03-modelo-columna).
 
-![El modelo de columna o pluma de una térmica. *(CORREGIR: sobran la curva, la línea con punto y la raya discontinua que no explica el texto ni están en el original del Glider Flying Handbook.)*](imagenes/03-cap03-modelo-columna.jpg){#fig-03-cap03-modelo-columna .corregir}
+![El modelo de columna o pluma de una térmica.](imagenes/03-cap03-modelo-columna.jpg){#fig-03-cap03-modelo-columna}
 
 En los días reales coexisten ambas estructuras. Las primeras horas de la mañana tienden a producir burbujas aisladas; a medida que el calentamiento se consolida, pueden aparecer columnas duraderas. Reconocer cuál predomina ese día mejora el centrado de térmicas y reduce el tiempo perdido fuera de círculo (@fig-03-cap03-ciclo-vida-termica).
 

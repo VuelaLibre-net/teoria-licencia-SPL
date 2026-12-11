@@ -195,18 +195,18 @@ clase y la nota, y se anota aquí.
 
 | Capítulo | Figura | Hallazgo | Marcada en | Sustituida en |
 | --- | --- | --- | --- | --- |
-| cap03 | `03-cap03-base-cumulos-dalr-nca` | TEC-01 | fase 2 | |
-| cap06 | `03-cap06-frente-frio-estructura` | TEC-04 | fase 2 | |
+| cap03 | `03-cap03-base-cumulos-dalr-nca` | TEC-01 | fase 2 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
+| cap06 | `03-cap06-frente-frio-estructura` | TEC-04 | fase 2 | 24 nov 2026, issue #75 (ChatGPT); inglés pendiente |
 | cap10 | `03-cap10-sigwx` | TEC-05 | fase 2 | |
-| cap01 | `03-cap01-atmosfera-isa` | TEC-06 | fase 3 | |
-| cap02 | `03-cap02-gradiente-isobaras` | PED-01 | fase 3 | |
-| cap04 | `03-cap04-familias-nubes-perfil` | TEC-16 | fase 3 | |
+| cap01 | `03-cap01-atmosfera-isa` | TEC-06 | fase 3 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
+| cap02 | `03-cap02-gradiente-isobaras` | PED-01 | fase 3 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
+| cap04 | `03-cap04-familias-nubes-perfil` | TEC-16 | fase 3 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
 | cap06 | `03-cap06-frente-ocluido` | TEC-16, TEC-30 | fase 3 | |
 | cap06 | `03-cap06-frente-calido-nubes` | TEC-19 | fase 3 | |
-| cap09 | `03-cap09-ciclo-tormenta` | COH-04 | fase 3 | |
-| cap09 | `03-cap09-estela-turbulenta` | COH-05 | fase 3 | |
-| cap03 | `03-cap03-modelo-burbuja` | PED-07 | fase 5 | |
-| cap03 | `03-cap03-modelo-columna` | PED-07 | fase 5 | |
+| cap09 | `03-cap09-ciclo-tormenta` | COH-04 | fase 3 | 24 nov 2026, issue #75 (NOAA JetStream, adaptada); inglés pendiente |
+| cap09 | `03-cap09-estela-turbulenta` | COH-05 | fase 3 | 11 dic 2026, issue #75 (NASA L90-5919; ES y EN) |
+| cap03 | `03-cap03-modelo-burbuja` | PED-07 | fase 5 | 11 dic 2026, issue #75 (editada; ES y EN) |
+| cap03 | `03-cap03-modelo-columna` | PED-07 | fase 5 | 11 dic 2026, issue #75 (editada; ES y EN) |
 
 ## Fichas de las figuras
 
@@ -256,4 +256,4 @@ Las otras figuras del libro no tienen ficha todavía. No se crean aquí porque n
 | Restitución, térmicas bajo Föhn, burbuja y columna por la hora, aterrizaje antes de las 16:00, zonas de onda del cap08, térmica del centro del valle | FI(S) de montaña | informe, «Pendiente de verificar» | |
 | Lluvia y capa límite; hielo y bataneo | FI(S) o aerodinamicista | TEC-29, TEC-41 | |
 | Procedencia de la figura de la estela | Ramón | COH-05 | No se sabe; sustituir por la NASA L90-5919 (22-11-2026) |
-| Procedencia de la figura SIGWX: ¿mapa real de AEMET o recreación? Si es real, ¿hay permiso? | Ramón | TEC-05 | |
+| Procedencia de la figura SIGWX: ¿mapa real de AEMET o recreación? Si es real, ¿hay permiso? | Ramón | TEC-05 | Mapa real de AEMET con permiso documentado (11-12-2026); pendiente de obtener permiso y respuesta sobre el símbolo rojo |

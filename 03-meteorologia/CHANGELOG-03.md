@@ -129,6 +129,34 @@ rompe la compilación.
 * **Glosario, varias entradas** — la onda de montaña es *mountain wave* (*wave soaring* es la
   técnica); el hielo puede reducir o anular el bataneo; las nubes de rotor son fractocúmulos; y el
   LCL tiene un solo nombre. Hallazgos TEC-40, TEC-41, COH-10 y PED-10 de la auditoría del libro 03.
+* **cap06, estructura del frente frío** — figura nueva, sin la marca ni la nota del pie: la cuña de
+  aire frío va detrás del frente y levanta el cálido, los triángulos apuntan al aire cálido, y en la
+  zona postfrontal hay cúmulos y térmicas sobre un suelo más cálido que el aire. El viento es del
+  S-SW delante y del W-NW detrás. Hallazgo TEC-04 de la auditoría del libro 03; issue #75.
+* **cap09, ciclo de vida de la tormenta** — figura nueva, sin la marca ni la nota del pie: tres
+  fases, no cuatro, y en la de cúmulo sólo hay ascendencias, sin precipitación en el suelo. Es una
+  adaptación de las ilustraciones de NOAA JetStream, en dominio público, con escala de alturas en
+  pies y kilómetros, la isoterma de 0 °C y el crédito en el pie. Hallazgo COH-04 de la auditoría
+  del libro 03; issue #75.
+* **cap01, perfil de temperatura ISA** — figura nueva en PNG dibujada desde los datos exactos del
+  modelo (15 °C a 0 m, −6,5 °C/km hasta −56,5 °C a 11.000 m, vertical hasta 20.000 m y eje
+  «Altitud»), sin la marca ni la nota del pie. Hallazgo TEC-06; issue #75.
+* **cap02, fuerza del gradiente de presión e isobaras** — figura nueva en PNG con isobaras
+  monótonas cada 4 hPa (1000–1024), flechas de gradiente perpendiculares y viento en superficie
+  casi paralelo a las isobaras (cruzándolas hacia la baja), sin la marca ni la nota del pie.
+  Hallazgo PED-01; issue #75.
+* **cap03, cálculo gráfico de la base de los cúmulos y modelos de térmica** — figura nueva en PNG
+  de la base de los cúmulos (T = 26 °C, punto de rocío 16 °C, cruce a 14 °C en 4.000 ft, SALR
+  −1,5 °C/1.000 ft, ambiente más frío y eje de altura sobre el aeródromo); modelos de burbuja y
+  columna limpiados de los rótulos y trazos ajenos al original del *Glider Flying Handbook*. Sin la
+  marca ni la nota del pie. Hallazgos TEC-01 y PED-07; issue #75.
+* **cap04, perfil vertical de las familias de nubes** — figura nueva en PNG con los tres pisos de
+  la OMM en latitudes medias (0–2, 2–7 y 5–13 km con solape 5–7 km), nimboestrato en el piso medio
+  y columna aparte de desarrollo vertical (Cu y Cb), sin la marca ni la nota del pie. Hallazgo
+  TEC-16; issue #75.
+* **cap09, turbulencia de estela** — sustituida por la fotografía original de la NASA (L90-5919,
+  Wallops Island, 1990) con su crédito en el pie, sin la marca ni la nota del pie. Hallazgo
+  COH-05; issue #75.
 
 ### Añadido
 

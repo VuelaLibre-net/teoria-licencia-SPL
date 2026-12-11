@@ -3,13 +3,13 @@ schema: 1
 figura: 03-cap09-estela-turbulenta.jpg
 tipo: fotografia
 estado: borrador
-fecha: ""
+fecha: "2026-12-11"
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: "Descarga original NASA NIX + recorte de faja de catálogo con Pillow"
+  version: "10.2.0"
 fuentes:
-  - referencia: "NASA, «Wake Vortex Study at Wallops Island», L90-5919, 1990 (DVIDS: https://www.dvidshub.net/image/691683/wake-vortex-study-wallops-island)"
-    licencia: "NASA: en general sin copyright en EE. UU.; comprobar en la ficha de la imagen y citar el crédito"
+  - referencia: "NASA Langley Research Center (NASA-LaRC), «Wake Vortex Study at Wallops Island», L90-5919 / EL-1996-00130, 1990 (Internet Archive NASA Image eXchange: https://archive.org/details/NIX-EL-1996-00130)"
+    licencia: "dominio público (obra del Gobierno federal de EE. UU., PD-USGov-NASA)"
 restricciones:
   - la foto original de la NASA, sin retoques
   - crédito en el pie
@@ -24,7 +24,11 @@ master_editable: ""
 
 **Qué enseña.** Que la punta del ala deja un vórtice que gira y desciende: la turbulencia de estela. Texto en `cap09-peligros-para-el-vuelo.qmd`, «Turbulencias de estela y orográficas».
 
-**Estado.** Marcada `.corregir` desde el 22 de noviembre de 2026 (COH-05), con la nota del pie en las dos ediciones. Al sustituirla se quitan la clase y la nota en `03-meteorologia/` y en `en/03-meteorology/`, y se anota en `recursos/auditorias/seguimiento-libro-03.md`.
+**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75) por la fotografía original de la NASA (L90-5919 / EL-1996-00130); se quitan la clase `.corregir` y la nota del pie, y se añade el crédito en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (COH-05). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
+
+## Procedencia
+
+Descargada el 11-12-2026 desde el archivo oficial NASA Image eXchange en Internet Archive (`https://archive.org/download/NIX-EL-1996-00130/EL-1996-00130.jpg`, identificador NASA `L90-5919` / `EL-1996-00130`, dominio público). Se recorta únicamente la banda blanca inferior de catálogo de 86 px que llevaba texto en inglés y el logotipo de la NASA, conservando íntegra la fotografía original (1.536×1.249 px, JPEG sRGB sin EXIF) para ambas ediciones. Crédito incluido en ambos pies.
 
 ## Qué falla en la figura actual
 

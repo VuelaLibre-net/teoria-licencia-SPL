@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 03-cap03-base-cumulos-dalr-nca.jpg
+figura: 03-cap03-base-cumulos-dalr-nca.png
 tipo: grafico-cuantitativo
 estado: borrador
-fecha: ""
+fecha: "2026-12-11"
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: "matplotlib (tools/figuras/03_meteorologia.py)"
+  version: "3.6.3"
 fuentes:
   - referencia: "FAA, Aviation Weather, AC 00-6B, 2016 (recursos/fuentes/faa/faa-ac-00-6b-aviation-weather-2016.pdf), §11.2-11.3"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -18,14 +18,18 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: "tools/figuras/03_meteorologia.py"
 ---
 
 # 03-cap03-base-cumulos-dalr-nca
 
 **Qué enseña.** Cómo se calcula la base de los cúmulos con el DALR y el punto de rocío, y por qué sale la regla (T − T~rocío~) × 400. Texto en `cap03-termodinamica.qmd`, «Gradientes adiabáticos y la base de las nubes».
 
-**Estado.** Marcada `.corregir` desde el 22 de noviembre de 2026 (TEC-01, hallazgo alto), con la nota del pie en las dos ediciones. Al sustituirla se quitan la clase y la nota en `03-meteorologia/` y en `en/03-meteorology/`, y se anota en `recursos/auditorias/seguimiento-libro-03.md`.
+**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75) por la versión generada por código en `tools/figuras/03_meteorologia.py` (pasa de `.jpg` a `.png`, con `width="100%"`); se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (TEC-01, hallazgo alto). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
+
+## Procedencia
+
+Dibujada por código con `tools/figuras/03_meteorologia.py` (`base-cumulos`) y `tools/figuras/estilo.py` (Libertinus Sans, 330 ppp, ancho fijo 15 cm). Curvas exactas: burbuja seca DALR de (26 °C, 0 ft) a (14 °C, 4.000 ft), tramo saturado SALR a (9,5 °C, 7.000 ft), punto de rocío de (16 °C, 0 ft) a (14 °C, 4.000 ft) y curva de ambiente más fría (24 → 10 → 2 °C). Se añade la cota «14 °C» en el cruce NCA para facilitar la lectura. Sin desviaciones respecto al encargo.
 
 ## Qué falla en la figura actual
 

@@ -22,7 +22,7 @@ At mean sea level (MSL), ISA sets the following reference conditions (@fig-03-ca
 
 Because the ISA model assumes 0 % humidity, it does not define a **dew point** either. In the real atmosphere, the dew point is the temperature to which a mass of air must be cooled for the water vapour it contains to start condensing. When the air temperature drops close to the dew point, or reaches it, the relative humidity hits 100 % and the air is saturated: cloud or fog forms. For a glider pilot, the gap between temperature and dew point is the figure that tells you the likely cumulus base and the chance of morning fog (see Chapter 3: Thermodynamics).
 
-![Temperatures in the ISA standard atmosphere. *(FIX: the profile must start at 15 °C at sea level and reach −56.5 °C at 11,000 m, at 6.5 °C/km; it now crosses the axis near 6 °C and the tropopause sits near −58 °C. The axis is altitude, not height.)*](imagenes/03-cap01-atmosfera-isa.jpg){#fig-03-cap01-atmosfera-isa .corregir}
+![Temperatures in the ISA standard atmosphere.](imagenes/03-cap01-atmosfera-isa.png){#fig-03-cap01-atmosfera-isa width="100%"}
 
 ## Composition and layers of the atmosphere
 

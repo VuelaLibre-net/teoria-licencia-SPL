@@ -3,11 +3,13 @@ schema: 1
 figura: 03-cap09-ciclo-tormenta.png
 tipo: diagrama-conceptual
 estado: borrador
-fecha: ""
+fecha: "2026-11-23"
 herramienta:
-  nombre: ""
+  nombre: "Pillow (Python): borrado de rótulos y rotulado"
   version: ""
 fuentes:
+  - referencia: "NOAA / National Weather Service, JetStream, «Life Cycle of a Thunderstorm» (https://www.noaa.gov/jetstream/thunderstorms/life-cycle-of-thunderstorm): toweringcu.png, mature.png y dissipate.png"
+    licencia: "dominio público (obra del Gobierno de EE. UU.)"
   - referencia: "FAA, Aviation Weather, AC 00-6B, 2016 (recursos/fuentes/faa/faa-ac-00-6b-aviation-weather-2016.pdf), §19.3"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
 restricciones:
@@ -24,16 +26,20 @@ master_editable: ""
 
 **Qué enseña.** Las tres fases de la vida de una célula de tormenta. Texto en `cap09-peligros-para-el-vuelo.qmd`, «El ciclo de vida de la célula tormentosa».
 
-**Estado.** Marcada `.corregir` desde el 22 de noviembre de 2026 (COH-04), con la nota del pie en las dos ediciones. Al sustituirla se quitan la clase y la nota en `03-meteorologia/` y en `en/03-meteorology/`, y se anota en `recursos/auditorias/seguimiento-libro-03.md`.
+**Estado.** Sustituida en la edición española el 24 de noviembre de 2026 (issue #75) por una adaptación de las ilustraciones de NOAA JetStream; se quitan la clase `.corregir` y la nota del pie, y el pie lleva el crédito «(Fuente: NOAA JetStream, adaptada)». Estuvo marcada desde el 22 de noviembre de 2026 (COH-04). La edición inglesa sigue marcada hasta tener la misma figura con los rótulos de «Edición inglesa». Sigue en `borrador`: falta la revisión técnica de la figura nueva.
 
-## Qué falla en la figura actual
+## Procedencia
+
+No sale del prompt de abajo, sino de las tres viñetas de la página «Life Cycle of a Thunderstorm» de NOAA JetStream (425×550 px cada una), obra del Gobierno de EE. UU. en dominio público. Se borran sus rótulos ingleses (pies, kilómetros y temperaturas) y se prolongan las líneas de altura; se montan en fila y se rotulan con Libertinus Sans: escala en ft a la izquierda y en km a la derecha, la isoterma de 0 °C, las tres fases con las etiquetas de esta ficha, la flecha de tiempo y la leyenda. Las flechas rojas y azules, la isoterma y el frente de racha son los del original. Mide 1.591 px y va a `width="100%"` (253 ppp a 16 cm). El script y las viñetas originales están fuera del repositorio, en la mesa de revisión de figuras del libro 03 (`adaptaciones/ciclo.py`), que también genera la versión inglesa.
+
+## Qué fallaba en la figura anterior
 
 * Rotula cuatro fases («cúmulo», «desarrollo», «madurez», «disipación») frente a las tres del texto y del pie.
 * En la «fase de desarrollo» dibuja una corriente descendente hasta el suelo con «posibles precipitaciones moderadas»: en esa fase todavía no hay precipitación en el suelo.
 
 ## Cómo rehacerla
 
-Con un generador; la escala de tiempo de la figura actual (unos 30 minutos) es correcta y se conserva.
+Con un generador; la escala de tiempo de la figura anterior (unos 30 minutos) es correcta y se conserva. Al final no hizo falta: la figura aceptada es la adaptación de NOAA JetStream descrita en «Procedencia», con las etiquetas de este prompt.
 
 ## Prompt
 

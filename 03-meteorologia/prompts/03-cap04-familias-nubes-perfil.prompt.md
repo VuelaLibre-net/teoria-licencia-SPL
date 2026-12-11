@@ -3,10 +3,10 @@ schema: 1
 figura: 03-cap04-familias-nubes-perfil.png
 tipo: diagrama-conceptual
 estado: borrador
-fecha: ""
+fecha: "2026-12-11"
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: "matplotlib (tools/figuras/03_meteorologia.py)"
+  version: "3.6.3"
 fuentes:
   - referencia: "OMM, Atlas Internacional de Nubes (OMM-N.º 407), edición en línea de 2017, §2.2.1.2 y tabla 6 (recursos/fuentes/otras/omm-atlas-nubes-useful-concepts-2026-11-21.html)"
     licencia: "© OMM; se citan datos, no se reproduce la figura"
@@ -19,14 +19,18 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: "tools/figuras/03_meteorologia.py"
 ---
 
 # 03-cap04-familias-nubes-perfil
 
 **Qué enseña.** Los diez géneros de nubes repartidos por pisos. Texto y tabla en `cap04-nubes-y-niebla.qmd`, «Interpretación de la nubosidad».
 
-**Estado.** Marcada `.corregir` desde el 22 de noviembre de 2026 (TEC-16), con la nota del pie en las dos ediciones. Al sustituirla se quitan la clase y la nota en `03-meteorologia/` y en `en/03-meteorology/`, y se anota en `recursos/auditorias/seguimiento-libro-03.md`.
+**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75) por la versión generada por código en `tools/figuras/03_meteorologia.py` (con `width="100%"`, bajando además su peso de 2,39 MB a ~206 KB); se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (TEC-16). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
+
+## Procedencia
+
+Dibujada por código con `tools/figuras/03_meteorologia.py` (`familias-nubes`) y `tools/figuras/estilo.py` (Libertinus Sans, 330 ppp, ancho fijo 15 cm). Eje vertical «Altura (km)» / «Height (km)» de 0 a 13 km con los tres pisos OMM en latitudes medias (bajo 0–2 km, medio 2–7 km, alto 5–13 km, solape 5–7 km sombreado), nimboestratos rotulado en el piso medio con base baja y lluvia, y columna aparte de desarrollo vertical (Cu con base a 1 km y Cb con base a 1 km y yunque hacia 12 km). Sin desviaciones respecto al encargo.
 
 ## Qué falla en la figura actual
 

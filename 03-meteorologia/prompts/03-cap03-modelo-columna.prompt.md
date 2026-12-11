@@ -3,10 +3,10 @@ schema: 1
 figura: 03-cap03-modelo-columna.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: ""
+fecha: "2026-12-11"
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: "Pillow (Python): borrado de trazos sobrantes"
+  version: "10.2.0"
 fuentes:
   - referencia: "FAA, Glider Flying Handbook, FAA-H-8083-13B, 2024, cap. 9, fig. 9-7"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -23,7 +23,11 @@ master_editable: ""
 
 **Qué enseña.** El modelo de columna (pluma) de la térmica. Texto en `cap03-termodinamica.qmd`, «Convección: el transporte vertical de calor».
 
-**Estado.** Marcada `.corregir` desde el 22 de noviembre de 2026 (PED-07, hallazgo bajo), con la nota del pie en las dos ediciones. Al sustituirla se quitan la clase y la nota en `03-meteorologia/` y en `en/03-meteorology/`, y se anota en `recursos/auditorias/seguimiento-libro-03.md`.
+**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75) mediante edición directa de la figura existente con Pillow; se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (PED-07, hallazgo bajo). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
+
+## Procedencia
+
+Edición directa sobre la figura anterior (adaptación de FAA, *Glider Flying Handbook*, FAA-H-8083-13B, 2024, fig. 9-7, dominio público): se eliminan la curva azul oscura, la línea vertical con punto negro y la raya discontinua horizontal ajenas al original, conservando la columna térmica y las flechas. Al no llevar texto, la misma imagen (JPEG sRGB sin EXIF) sirve para las dos ediciones. Sin desviaciones respecto al encargo.
 
 ## Qué falla en la figura actual
 
