@@ -16,8 +16,15 @@ rompe la compilación.
 
 ## [En curso]
 
+**Qué releer:** cap10, figura «Manga de viento.»: nueva ilustración elegida por Ramón;
+se mantienen las velocidades aproximadas y la advertencia de que no son una norma.
+
 ### Cambiado
 
+* **cap10, manga de viento** — se sustituye la versión dibujada por código por la
+  imagen proporcionada por Ramón, con cinco mangas progresivamente extendidas,
+  dirección del viento y conversiones a km/h y m/s. Se conserva el pie y el
+  identificador de figura. Issue #77.
 * **Reconocimientos (preliminares)** — se explica qué significa la marca ✓: quien la lleva ha
   revisado el libro con criterio de instructor, lo que no certifica cada afirmación técnica ni
   normativa. La frase de los autores de los manuales clásicos se separa de la lista de revisores.
