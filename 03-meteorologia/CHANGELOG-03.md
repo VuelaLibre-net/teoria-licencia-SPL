@@ -157,6 +157,12 @@ rompe la compilación.
 * **cap09, turbulencia de estela** — sustituida por la fotografía original de la NASA (L90-5919,
   Wallops Island, 1990) con su crédito en el pie, sin la marca ni la nota del pie. Hallazgo
   COH-05; issue #75.
+* **cap06, frente cálido y frente ocluido** — figuras nuevas sin la marca ni la nota del pie: en el
+  frente cálido el aire frío queda delante bajo toda la nubosidad, se matiza la estabilidad con
+  posibles Cb embebidos, se corrigen «nieblas frontales» y los miles van con punto; en el frente
+  ocluido (oclusión fría) el aire cálido queda elevado, el nimboestrato y el altoestrato van en el
+  piso medio, el símbolo morado alterna triángulos y semicírculos hacia el avance y desaparecen los
+  semicírculos rojos y la cabecera espuria. Hallazgos TEC-16, TEC-19 y TEC-30; issue #75.
 
 ### Añadido
 

@@ -27,11 +27,11 @@ master_editable: ""
 
 **Qué enseña.** La estructura vertical del frente frío y por qué tras su paso hay térmicas. Texto en `cap06-masas-de-aire-y-frentes.qmd`, «Frentes fríos e inestabilidad».
 
-**Estado.** Sustituida en la edición española el 24 de noviembre de 2026 (issue #75) por una versión generada con ChatGPT; se quitan la clase `.corregir` y la nota del pie. Estuvo marcada desde el 22 de noviembre de 2026 (TEC-04, hallazgo alto). La edición inglesa sigue marcada hasta tener la misma figura con los rótulos de «Edición inglesa». Sigue en `borrador`: falta la revisión técnica de la figura nueva.
+**Estado.** Sustituida en la edición española el 24 de noviembre de 2026 (issue #75) por una versión generada con ChatGPT, y en la edición inglesa el 11 de diciembre de 2026 rotulando en Libertinus Sans directamente sobre la versión española aceptada; se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (TEC-04, hallazgo alto). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
 
 ## Procedencia
 
-Generada con ChatGPT (chatgpt.com) con el prompt de esta ficha y aceptada el 24-11-2026 (1.774×887 px). Cumple las restricciones: la cuña fría queda detrás del frente, los triángulos apuntan al aire cálido, hay cúmulos y térmicas en la zona postfrontal, y el viento es del S-SW delante y del W-NW detrás. La figura anterior no tenía la procedencia documentada.
+Generada con ChatGPT (chatgpt.com) con el prompt de esta ficha y aceptada el 24-11-2026 (1.774×887 px). Cumple las restricciones: la cuña fría queda detrás del frente, los triángulos apuntan al aire cálido, hay cúmulos y térmicas en la zona postfrontal, y el viento es del S-SW delante y del W-NW detrás. La edición inglesa (11-12-2026) conserva exactamente el dibujo español y sustituye únicamente los rótulos por la lista de «Edición inglesa» en Libertinus Sans mediante Pillow (10.2.0). La figura anterior no tenía la procedencia documentada.
 
 ## Qué fallaba en la figura anterior
 

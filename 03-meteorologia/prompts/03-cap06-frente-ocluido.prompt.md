@@ -3,10 +3,10 @@ schema: 1
 figura: 03-cap06-frente-ocluido.png
 tipo: diagrama-conceptual
 estado: borrador
-fecha: ""
+fecha: "2026-12-11"
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: "Generador de imágenes (Nano Banana) + Pillow (símbolo morado, rotulado EN y PNG sRGB)"
+  version: "Pillow 10.2.0"
 fuentes:
   - referencia: "FAA, Pilot's Handbook of Aeronautical Knowledge, FAA-H-8083-25C, cap. 12"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -27,7 +27,11 @@ master_editable: ""
 
 **Qué enseña.** La estructura vertical de un frente ocluido (oclusión fría). Texto en `cap06-masas-de-aire-y-frentes.qmd`, «La oclusión y el frente estacionario».
 
-**Estado.** Marcada `.corregir` desde el 22 de noviembre de 2026 (TEC-16 y TEC-30), con la nota del pie en las dos ediciones. Al sustituirla se quitan la clase y la nota en `03-meteorologia/` y en `en/03-meteorology/`, y se anota en `recursos/auditorias/seguimiento-libro-03.md`.
+**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75); se quitan la clase `.corregir` y la nota del pie en las dos ediciones (se conserva el identificador publicado `#fig-03-cap06-tipos-frentes`). Estuvo marcada desde el 22 de noviembre de 2026 (TEC-16 y TEC-30). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
+
+## Procedencia
+
+Generada en español (1.344×756 px, PNG sRGB de 8 bits) siguiendo el estilo plano de `03-cap06-frente-frio-estructura.png` y todas las restricciones de esta ficha: oclusión fría con aire muy frío a la izquierda metiéndose bajo el aire fresco de la derecha, aire cálido completamente separado del suelo, nimboestratos en el piso medio con lluvia continua, altoestratos en el medio y cirroestratos en el alto, sin semicírculos rojos ni cabeceras ajenas. Sobre la imagen generada se corrigieron con Pillow los dos semicírculos morados del símbolo frontal para que apunten a la derecha junto con los triángulos (patrón alterno coherente con los otros dos frentes). La versión inglesa conserva exactamente la geometría española y sustituye los rótulos por la lista de «Edición inglesa» en Libertinus Sans mediante Pillow. Sin desviaciones respecto al encargo.
 
 ## Qué falla en la figura actual
 

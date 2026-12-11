@@ -34,6 +34,7 @@ formulas and table labels.
 * **cap03, cumulus base and thermal models** — new English PNG cumulus-base graph (T = 26 °C, dew point 16 °C, LCL at 14 °C and 4,000 ft, SALR −1.5 °C/1,000 ft, colder environment, height above aerodrome axis); bubble and column thermal figures cleaned of extraneous labels and lines and relabelled in English; `.corregir` class and *(FIX: …)* notes removed (issue #75).
 * **cap04, vertical profile of cloud families** — new English PNG figure with the three WMO étages in middle latitudes (surface–2, 2–7 and 5–13 km with 5–7 km overlap), nimbostratus in the middle étage and a separate vertical-development column (Cu, Cb); `.corregir` class and *(FIX: …)* note removed (issue #75).
 * **cap09, wake turbulence** — replaced with the original NASA photograph (L90-5919, Wallops Island, 1990) with photo credit in the caption; `.corregir` class and *(FIX: …)* note removed (issue #75).
+* **cap06, cold front, warm front and occluded front** — new English PNG figures matching the Spanish diagrams: cold wedge behind the cold front with post-frontal thermals; cold air ahead under the cloud sequence on the warm front with the embedded-Cb note and comma thousands; cold occlusion with lifted warm air, nimbostratus and altostratus in the middle étage and purple occluded-front symbol; `.corregir` classes and *(FIX: …)* notes removed (issue #75).
 
 ### Added
 

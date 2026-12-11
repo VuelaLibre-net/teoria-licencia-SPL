@@ -196,13 +196,13 @@ clase y la nota, y se anota aquí.
 | Capítulo | Figura | Hallazgo | Marcada en | Sustituida en |
 | --- | --- | --- | --- | --- |
 | cap03 | `03-cap03-base-cumulos-dalr-nca` | TEC-01 | fase 2 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
-| cap06 | `03-cap06-frente-frio-estructura` | TEC-04 | fase 2 | 24 nov 2026, issue #75 (ChatGPT); inglés pendiente |
+| cap06 | `03-cap06-frente-frio-estructura` | TEC-04 | fase 2 | 24 nov 2026 (ES, ChatGPT) y 11 dic 2026 (EN, Libertinus Sans), issue #75 |
 | cap10 | `03-cap10-sigwx` | TEC-05 | fase 2 | |
 | cap01 | `03-cap01-atmosfera-isa` | TEC-06 | fase 3 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
 | cap02 | `03-cap02-gradiente-isobaras` | PED-01 | fase 3 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
 | cap04 | `03-cap04-familias-nubes-perfil` | TEC-16 | fase 3 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
-| cap06 | `03-cap06-frente-ocluido` | TEC-16, TEC-30 | fase 3 | |
-| cap06 | `03-cap06-frente-calido-nubes` | TEC-19 | fase 3 | |
+| cap06 | `03-cap06-frente-ocluido` | TEC-16, TEC-30 | fase 3 | 11 dic 2026, issue #75 (generada + símbolo morado corregido; ES y EN) |
+| cap06 | `03-cap06-frente-calido-nubes` | TEC-19 | fase 3 | 11 dic 2026, issue #75 (generada; ES y EN) |
 | cap09 | `03-cap09-ciclo-tormenta` | COH-04 | fase 3 | 24 nov 2026, issue #75 (NOAA JetStream, adaptada); inglés pendiente |
 | cap09 | `03-cap09-estela-turbulenta` | COH-05 | fase 3 | 11 dic 2026, issue #75 (NASA L90-5919; ES y EN) |
 | cap03 | `03-cap03-modelo-burbuja` | PED-07 | fase 5 | 11 dic 2026, issue #75 (editada; ES y EN) |
