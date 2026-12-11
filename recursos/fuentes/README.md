@@ -9,6 +9,7 @@ misma versión que se leyó, aunque el documento cambie después.
 | Libro 01 | `recursos/auditorias/informe-auditoria-libro-01-derecho-aereo-2026-10-01.md` | 1 de octubre de 2026 |
 | Libro 02 | `recursos/auditorias/informe-auditoria-libro-02-factores-humanos-2026-10-01.md` | 1 de octubre de 2026 |
 | Libro 03 | `recursos/auditorias/informe-auditoria-libro-03-meteorologia-2026-11-21.md` | 21 de noviembre de 2026 |
+| Libro 04 | Auditoría del libro 04 (*Comunicaciones*, 2026-12-11) | 11 de diciembre de 2026 |
 
 La columna «Auditoría» de cada tabla dice qué informe usó cada documento.
 
@@ -25,14 +26,14 @@ consolidación, que no es la fecha de descarga.
 
 | Fichero | Norma | Consolidación | Apartados usados | Auditoría |
 | --- | --- | --- | --- | --- |
-| `reg-923-2012-sera-consol-2025-05-01.pdf` | Reglamento de Ejecución (UE) 923/2012, SERA | 01-05-2025 | 01: 2010, 3201, 3210, 3225, 4020, 5001, 5005, 6001, 6005, 7001, 8015, 10001, 11015; apéndices 1, 3 y 4. 02: 2020, 3210. 03: 5001 | 01, 02, 03 |
+| `reg-923-2012-sera-consol-2025-05-01.pdf` | Reglamento de Ejecución (UE) 923/2012, SERA | 01-05-2025 | 01: 2010, 3201, 3210, 3225, 4020, 5001, 5005, 6001, 6005, 7001, 8015, 10001, 11015; apéndices 1, 3 y 4. 02: 2020, 3210. 03: 5001. 04: 3210, 4001, 6005, 8015 e), 9001-9005, 11015, 12005, 13001-13005, 14001-14095; apéndice 1 §3.1; tablas S11-1/2/3 | 01, 02, 03, 04 |
 | `reg-2017-373-ats-ais-met-consol-2026-02-22.pdf` | Reglamento de Ejecución (UE) 2017/373 | 22-02-2026 | art. 2; anexo I def. 37; ATS.TR.400/405; AIS.OR.315/505; parte MET (CAVOK) | 01 |
-| `reg-2017-373-ats-ais-met-consol-2026-10-04.pdf` | Reglamento de Ejecución (UE) 2017/373 | 04-10-2026 | art. 2 def. 26 y 37; anexo V (Part-MET): MET.OR.200, 250, 255; MET.TR.200 d) y f), 205, 210, 215, 220; apéndices 1 y 5 | 03 |
+| `reg-2017-373-ats-ais-met-consol-2026-10-04.pdf` | Reglamento de Ejecución (UE) 2017/373 | 04-10-2026 | 03: art. 2 def. 26 y 37; anexo V (Part-MET): MET.OR.200, 250, 255; MET.TR.200 d) y f), 205, 210, 215, 220; apéndices 1 y 5. 04: ATS.OR.455 (30 días), ATS.TR.305, MET.TR.205 (CAVOK y viento), def. ATIS/VOLMET | 03, 04 |
 | `reg-1178-2011-aircrew-part-med-consol-2026-04-30.pdf` (y `.xhtml`) | Reglamento (UE) 1178/2011, Parte MED | 30-04-2026 | 01: MED.A.020, 030, 045. 02: MED.A.020, 030; MED.B.055, 075, 095 | 01, 02 |
 | `reg-1321-2014-aeronavegabilidad-part-ml-consol-2026-08-07.pdf` | Reglamento (UE) 1321/2014, Parte ML | 07-08-2026 | ML.A.403, 803, 901, 902 | 01 |
 | `reg-748-2012-part-21-consol-2026-08-07.pdf` | Reglamento (UE) 748/2012, Parte 21 | 07-08-2026 | 21.A.181, 21.A.801; formulario EASA 25 | 01 |
 | `reg-2018-1139-basico-easa-consol-2026-08-02.pdf` | Reglamento (UE) 2018/1139 | 02-08-2026 | art. 76 | 01 |
-| `reg-2018-1976-part-sao-sfcl-consol-2021-11-15.pdf` | Reglamento de Ejecución (UE) 2018/1976 (Part-SAO, Part-SFCL) | 15-11-2021 | 01: SAO.GEN.150/155, SFCL.045/115/150/155/160. 02: SAO.GEN.130, SAO.OP.150, SAO.IDE.115 | 01, 02 |
+| `reg-2018-1976-part-sao-sfcl-consol-2021-11-15.pdf` | Reglamento de Ejecución (UE) 2018/1976 (Part-SAO, Part-SFCL) | 15-11-2021 | 01: SAO.GEN.150/155, SFCL.045/115/150/155/160. 02: SAO.GEN.130, SAO.OP.150, SAO.IDE.115. 04: SAO.GEN.155 a) 5) (señales de interceptación) y comprobación de ausencia de AIREP | 01, 02, 04 |
 | `reg-996-2010-investigacion-accidentes-consol-2024-05-19.pdf` | Reglamento (UE) 996/2010 | 19-05-2024 | arts. 2, 9, 13 | 01 |
 | `reg-376-2014-notificacion-sucesos-consol-2018-09-11.pdf` (y `.xhtml`) | Reglamento (UE) 376/2014 | 11-09-2018 | 01: arts. 2, 4, 16. 02: art. 2.12 (cultura justa) | 01, 02 |
 | `reg-2015-1018-lista-sucesos-consol-2026-08-17.pdf` | Reglamento de Ejecución (UE) 2015/1018 | 17-08-2026 | anexo V, sección 2 (planeadores) | 01 |
@@ -40,6 +41,9 @@ consolidación, que no es la fecha de descarga.
 | `reg-2015-1998-security-medidas-consol-2026-10-01.pdf` (y `.xhtml`) | Reglamento de Ejecución (UE) 2015/1998 | 01-10-2026 | vigencia | 01 |
 | `reg-785-2004-seguros-consol-2020-07-30.pdf` | Reglamento (CE) 785/2004 | 30-07-2020 | art. 2 | 01 |
 | `reg-2150-2005-uso-flexible-espacio-aereo.pdf` | Reglamento (CE) 2150/2005 (FUA) | texto original (sin consolidar) | arts. 1, 4-6 | 01 |
+| `reg-2023-1770-equipos-espacio-aereo-833khz.pdf` | Reglamento de Ejecución (UE) 2023/1770 (equipos de aeronaves en el Cielo Único Europeo, 8,33 kHz; deroga el 1079/2012) | texto original DOUE L 228 de 15-09-2023 (descarga BOE/DOUE) | art. derogatorio del 1079/2012; anexo I, título 2 (`AUR.COM.3001`, `3005`, banda `117,975–137 MHz`) | 04 |
+| `reg-2023-1771-proveedores-ats-833khz.pdf` | Reglamento de Ejecución (UE) 2023/1771 (modifica 2017/373; exenciones 8,33 kHz y aeronaves de Estado) | texto original DOUE L 228 de 15-09-2023 (descarga BOE/DOUE) | mantenimiento de exenciones notificadas del art. 14.2 del 1079/2012 | 04 |
+| `reg-1079-2012-espaciado-833khz-DEROGADO-consol-2023-10-05.pdf` | Reglamento de Ejecución (UE) n.º 1079/2012 (derogado por el 2023/1770 el 05-10-2023) | 05-10-2023 (Cellar) | constatación de derogación; arts. 4.5, 5.4, 6.10, 14.2 | 04 |
 
 Cellar no ofrece PDF para tres consolidaciones: las de 1178/2011, 376/2014 y 2015/1998. De ellas se
 guarda el XHTML original y un PDF impreso desde ese XHTML con Chrome. El PDF es sólo para leer con
@@ -54,8 +58,9 @@ consulta SPARQL del 1 de octubre de 2026 no dio consolidaciones posteriores a la
 
 | Fichero | Documento | Edición | Apartados usados | Auditoría |
 | --- | --- | --- | --- | --- |
-| `easa-easy-access-rules-sailplanes-2022-11.pdf` | Easy Access Rules for Sailplanes | revisión de septiembre de 2020; PDF del 02-11-2022 (incluye 2018/1976 mod. 2020/358 y las ED Decisions 2019/001/R y 2020/004/R) | 01: AMC1 SFCL.130 (syllabus); SAO y SFCL con sus AMC y GM. 02: AMC1 SFCL.130 y 135; SAO.GEN.130 f) y SAO.GEN.135 b) con su AMC1 y GM1; SAO.OP.150 y AMC1; SAO.IDE.115; CS 22.1441/1449. 03: AMC1 SFCL.130 y 135; SAO.GEN.130; SAO.OP.120 y 135 | 01, 02, 03 |
-| `easa-easy-access-rules-sera-2025-08.pdf` | Easy Access Rules for Standardised European Rules of the Air (SERA) | agosto de 2025 | 01: AMC1 y GM1 SERA.5005(f). 02: SERA.2020, SERA.3210. 03: SERA.2010 b), SERA.5001 | 01, 02, 03 |
+| `easa-easy-access-rules-sailplanes-2022-11.pdf` | Easy Access Rules for Sailplanes | revisión de septiembre de 2020; PDF del 02-11-2022 (incluye 2018/1976 mod. 2020/358 y las ED Decisions 2019/001/R y 2020/004/R) | 01: AMC1 SFCL.130 (syllabus); SAO y SFCL con sus AMC y GM. 02: AMC1 SFCL.130 y 135; SAO.GEN.130 f) y SAO.GEN.135 b) con su AMC1 y GM1; SAO.OP.150 y AMC1; SAO.IDE.115; CS 22.1441/1449. 03: AMC1 SFCL.130 y 135; SAO.GEN.130; SAO.OP.120 y 135. 04: AMC1 SFCL.130 (4.1–4.7) y AMC1 SFCL.135 (10 preguntas, 20 min) | 01, 02, 03, 04 |
+| `easa-easy-access-rules-sera-2025-08.pdf` | Easy Access Rules for Standardised European Rules of the Air (SERA) | agosto de 2025 | 01: AMC1 y GM1 SERA.5005(f). 02: SERA.2020, SERA.3210. 03: SERA.2010 b), SERA.5001. 04: GM1 SERA.14035(a)(6), GM1-GM8 SERA.14045, AMC1/GM1-GM2 SERA.14050, GM1-GM2 SERA.14083 | 01, 02, 03, 04 |
+| `easa-cs-etso-amdt18-2025.pdf` | CS-ETSO, Amendment 18 (anexo de la ED Decision 2025/017/R) | 08-09-2025 | Subpart B, `ETSO-2C169b` (pp. 100–104; banda `117.975–137.000 MHz`, 25 y 8,33 kHz) | 04 |
 | `easa-amc-gm-part-med-issue2-2019.pdf` | AMC & GM to Part-MED, Issue 2 (ED Decision 2019/002/R) | 28-01-2019 | GM1 MED.A.020; AMC14 MED.B.095 | 02 |
 | `easa-amc-gm-part-med-issue2-amdt1-2025.pdf` | AMC & GM to Part-MED, Issue 2, Amendment 1 (anexo III de la ED Decision 2025/002/R) | 05-02-2025 | comprobación de que no modifica los apartados anteriores (sólo toca MED.B.010, 015, 055 y 070) | 02 |
 | `easa-annual-safety-review-2019.pdf` | Annual Safety Review 2019 | 2019 | cap. 5 (planeadores), figs. 65 y 67 | 02 |
@@ -65,7 +70,8 @@ Fuentes:
 - <https://www.easa.europa.eu/en/downloads/94424/en> (el mismo PDF que <https://www.easa.europa.eu/sites/default/files/dfu/Sailplane%20Rule%20Book.pdf>);
 - <https://www.easa.europa.eu/en/downloads/68174/en>;
 - <https://www.easa.europa.eu/en/downloads/70485/en> y <https://www.easa.europa.eu/en/downloads/141596/en>;
-- <https://www.easa.europa.eu/sites/default/files/dfu/Annual%20Safety%20Review%202019.pdf> y <https://www.easa.europa.eu/sites/default/files/dfu/annual_safety_review_2025.pdf>.
+- <https://www.easa.europa.eu/sites/default/files/dfu/Annual%20Safety%20Review%202019.pdf> y <https://www.easa.europa.eu/sites/default/files/dfu/annual_safety_review_2025.pdf>;
+- <https://www.easa.europa.eu/en/downloads/142453/en> (CS-ETSO Amendment 18).
 
 Las Easy Access Rules son una compilación, no una publicación oficial. La parte que reproduce el
 reglamento es vinculante; los AMC y GM no lo son. La Amendment 1 de los AMC y GM de Part-MED sólo
@@ -80,7 +86,7 @@ derogación.
 
 | Fichero | Norma | Identificador BOE | Apartados usados | Auditoría |
 | --- | --- | --- | --- | --- |
-| `rd-1180-2018-reglamento-del-aire.pdf` | Real Decreto 1180/2018 | BOE-A-2018-15406 | 01: arts. 6, 30, 33; anexo I; disposición derogatoria. 02: búsqueda de «alcohol». 03: art. 30 | 01, 02, 03 |
+| `rd-1180-2018-reglamento-del-aire.pdf` | Real Decreto 1180/2018 | BOE-A-2018-15406 | 01: arts. 6, 30, 33; anexo I; disposición derogatoria. 02: búsqueda de «alcohol». 03: art. 30. 04: fraseología 8,33 kHz (`AFIRMA`), `7600` | 01, 02, 03, 04 |
 | `rd-552-2014-reglamento-del-aire-DEROGADO.pdf` | Real Decreto 552/2014 (derogado por el RD 1180/2018) | BOE-A-2014-6856 | art. 15 | 01 |
 | `ley-21-2003-seguridad-aerea.pdf` | Ley 21/2003, de Seguridad Aérea | BOE-A-2003-13616 | 01: arts. 3, 4 bis, 33-36, 44, 48, 50, 55, 56, 58. 02: arts. 25.2 d), 34 | 01, 02 |
 | `ley-2-2024-autoridad-investigacion-accidentes.pdf` | Ley 2/2024 (Autoridad de investigación de accidentes) | BOE-A-2024-15937 | disposición adicional primera; arts. 9, 21 | 01 |
@@ -94,6 +100,8 @@ derogación.
 | `rd-184-2008-estatuto-aesa.pdf` | Real Decreto 184/2008 (Estatuto de AESA) | BOE-A-2008-2595 | arts. 8-9 | 01 |
 | `rd-253-2024-estructura-ministerio-transportes.pdf` | Real Decreto 253/2024 (estructura del Ministerio) | BOE-A-2024-4865 | art. 8 (DGAC) | 01 |
 | `rd-1088-2020-notificacion-sucesos.pdf` | Real Decreto 1088/2020 (notificación de sucesos) | BOE-A-2020-15874 | arts. 1-3 | 01 |
+| `lo-10-1995-codigo-penal.pdf` | Ley Orgánica 10/1995, del Código Penal | BOE-A-1995-25444 | art. 561 (simulación de peligro / falsa alarma con movilización de salvamento) | 04 |
+| `aesa-guia-fraseologia-a-asa-fras-01.pdf` | AESA, *Guía de Buenas Prácticas en Fraseología y Comunicaciones* (`A-ASA-FRAS-01`, agosto 2019; <https://www.seguridadaerea.gob.es/sites/default/files/guia_bp_fraseologia_y_comunicaciones.pdf>) | A-ASA-FRAS-01 (no vinculante) | disciplina de radio y fraseología española (`AFIRMA`) | 04 |
 
 ## `oaci/`: OACI
 
@@ -102,11 +110,14 @@ derogación.
 | `oaci-doc-7300-9-convenio-chicago.pdf` | Doc 7300/9, Convenio sobre Aviación Civil Internacional (en inglés) | 9.ª edición, 2006 | 01 |
 | `oaci-doc-8984-medicina-aeronautica-3ed-2012.pdf` | Doc 8984, *Manual of Civil Aviation Medicine* (en inglés) | 3.ª edición, 2012 | 02 |
 | `oaci-doc-9683-factores-humanos-1ed-1998.pdf` | Doc 9683-AN/950, *Human Factors Training Manual* (en inglés) | 1.ª edición, 1998 | 02 |
+| `oaci-anexo-10-vol2-7ed-2016.pdf` | Anexo 10, Volumen II, *Communication Procedures including those with PANS status* (en inglés; incluye Enmienda 91) | 7.ª edición, julio de 2016 | 04 |
+| `oaci-doc-9432-radiotelefonia-3ed-2006.pdf` | Doc 9432-AN/925, *Manual of Radiotelephony* (en inglés; copia alternativa de edición anterior) | 3.ª edición, 2006 | 04 |
 
 Fuentes:
 - <https://www.icao.int/sites/default/files/publications/DocSeries/7300_cons.pdf>;
 - <https://www.icao.int/sites/default/files/publications/DocSeries/8984_cons_en.pdf>;
-- el Doc 9683, de la copia que publica la Oficina Federal de Aviación Civil suiza: <https://www.bazl.admin.ch/dam/de/sd-web/OT9uxJkwN3-x/icao_doc_9683_human_factors_training_manual.pdf>.
+- el Doc 9683 y el Anexo 10 Vol. II, de las copias publicadas por la Oficina Federal de Aviación Civil suiza (BAZL/FOCA): <https://www.bazl.admin.ch/dam/de/sd-web/OT9uxJkwN3-x/icao_doc_9683_human_factors_training_manual.pdf> y <https://www.bazl.admin.ch/dam/en/sd-web/S16bWUG7eTRQ/icao_annex_10_aeronauticaltelecommunicationsvolumeii-communicati.pdf>;
+- el Doc 9432 (3.ª ed., 2006), de copia de consulta pública alternativa: <https://aviation-is.better-than.tv/doc9432%20-%203%20ed.%202006.pdf> (la 4.ª edición vigente es de pago en la tienda de OACI).
 
 Los Doc 8984 y 9683 son manuales de orientación: no son vinculantes.
 
@@ -182,11 +193,12 @@ Fuentes:
 
 ## `aip/`: AIP España (ENAIRE)
 
-Información aeronáutica **dinámica**: cambia con cada enmienda AIRAC. Estas copias muestran lo que
+Información aeronáutica **dinámica**: cambia con cada enmienda AIRAC. Las copias iniciales muestran lo que
 decía el AIP el 1 de octubre de 2026 (AMDT 411/26, AIRAC 09/26 en vigor desde ese día), y no deben
 usarse como fuente vigente sin volver a descargarlas. Algunas secciones sólo pudieron descargarse en
-su versión inglesa (`_en`). Todas se usaron en la auditoría del libro 01, salvo GEN 3.5, descargada el
-21 de noviembre de 2026 (AIRAC AMDT 10/26, en vigor desde el 29-10-2026) para la del libro 03.
+su versión inglesa (`_en`, varias bilingües ES/EN). `GEN 3.5` se descargó el 21 de noviembre de 2026
+(AIRAC AMDT 10/26, WEF 29-10-2026) para el libro 03; `GEN 2.1`, `GEN 3.4`, `ENR 1.8`, `ENR 1.10` y
+`AD 2-LESA VAC 1` se descargaron el 11 de diciembre de 2026 para la auditoría del libro 04.
 
 | Fichero | Sección | Usada en |
 | --- | --- | --- |
@@ -201,7 +213,12 @@ su versión inglesa (`_en`). Todas se usaron en la auditoría del libro 01, salv
 | `aip-espana-ENR_2_1_en.pdf` | ENR 2.1, FIR, CTA y TMA | cap07, cap11 |
 | `aip-espana-ENR_5_1_en.pdf` | ENR 5.1, zonas prohibidas, restringidas y peligrosas | cap07 |
 | `aip-espana-AD_2_LEZG_es.pdf` | AD 2-LEZG, aeródromo de Zaragoza | cap09 (ejemplo de NOTAM) |
-| `aip-espana-GEN_3_5_es.pdf` | GEN 3.5, servicios meteorológicos (AMDT 10/26) | libro 03: cap10 (SPECI, TAF, GAMET, AIRMET, SWL) y rastreo del 04/cap04 (VOLMET, SIGMET) |
+| `aip-espana-GEN_3_5_es.pdf` | GEN 3.5, servicios meteorológicos (AMDT 10/26) | libro 03: cap10 (SPECI, TAF, GAMET, AIRMET, SWL) y libro 04: cap04 (VOLMET, SIGMET) |
+| `aip-espana-GEN_2_1_es.pdf` | GEN 2.1, sistema de medidas, marcas de aeronave y días festivos (AMDT 413/26, WEF 26-11-2026) | libro 04: cap02, cap04 (viento magnético en despegue/aterrizaje, geográfico en el resto; altitudes en metros y pies) |
+| `aip-espana-GEN_3_4_es.pdf` | GEN 3.4, servicio de comunicaciones y navegación (AMDT 03/26, WEF 16-04-2026) | libro 04: cap04 (idioma inglés de ATIS/VOLMET), cap07 (comprobación de que no contiene tabla de frecuencias de vuelo a vela) |
+| `aip-espana-ENR_1_8_en.pdf` | ENR 1.8, procedimientos suplementarios regionales (bilingüe ES/EN, AIRAC AMDT 05/24, WEF 13-06-2024) | libro 04: cap07 (derogación 1079/2012 por 2023/1770, expiración exención VFR el 01-01-2023 y exención 25 kHz hasta 31-12-2028 en las tres sub-bandas nacionales A/G y A/A) |
+| `aip-espana-ENR_1_10_es.pdf` | ENR 1.10, planificación de vuelos (AIRAC AMDT 11/26, WEF 26-11-2026) | libro 04: cap02 (plazos FPL 60 min y AFIL 10 min) |
+| `aip-espana-AD_2_LESA_VAC_1_en.pdf` | AD 2-LESA VAC 1, carta de aproximación visual de Salamanca/Matacán (bilingüe ES/EN, descarga 11-12-2026) | libro 04: cap02 (contraste real frente a la carta VAC generada por IA `04-cap02-puntos-notificacion.jpg`) |
 
 ## Qué no está aquí
 
