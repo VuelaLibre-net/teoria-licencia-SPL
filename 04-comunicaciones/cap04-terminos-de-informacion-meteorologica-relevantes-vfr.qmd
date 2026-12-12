@@ -56,7 +56,7 @@ Cuando calculas el planeo final o la componente cruzada, necesitas saber en qué
 * **Viento radiado (Torre / ATIS):** La dirección del viento en las operaciones de aproximación y despegue va referida al **Norte Magnético** («Viento 240 grados, 15 nudos»). Tiene sentido: tanto la brújula de cabina como la numeración de las pistas usan la declinación magnética, así que puedes comparar directamente la orientación de la pista con el viento sin hacer correcciones.
 * **Viento escrito (mapas meteorológicos / METAR en texto / VOLMET):** Si consultas el viento en una web de meteo, en un mapa de vientos en altura (GRIB) o en un METAR/TAF en formato texto —incluyendo el que difunde el VOLMET—, la dirección viene referida al **Norte Geográfico (verdadero)**. El VOLMET retransmite los METAR, así que su viento también es **verdadero**, distinto del viento operativo que te da la Torre.
 
-![Diferencia entre viento magnético (radio) y geográfico (mapas)](imagenes/04-cap04-viento-mag-geo.jpg){#fig-04-cap04-viento-magnetico-geografico}
+![Diferencia entre viento magnético (radio) y geográfico (mapas)](imagenes/04-cap04-viento-mag-geo.png){#fig-04-cap04-viento-magnetico-geografico width="100%"}
 
 ### SIGMET y AIRMET
 

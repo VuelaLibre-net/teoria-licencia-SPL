@@ -921,7 +921,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Volumen de espacio aéreo reservado temporalmente para una actividad determinada, cuyo tránsito por otras aeronaves puede autorizarse conforme a las condiciones aplicables.
 
 **Transmisión a ciegas (blind transmission)**
-: Procedimiento para cuando sospechas que tu receptor ha fallado pero el emisor sigue funcionando. Transmites regularmente posición e intenciones en la frecuencia correcta, precediendo cada mensaje con «Transmitiendo a ciegas debido a fallo del receptor», aunque no llegue ninguna respuesta.
+: Procedimiento para cuando sospechas que tu receptor ha fallado pero el emisor sigue funcionando (`SERA.14085(b)`). Transmites regularmente posición e intenciones en la frecuencia correcta precediendo cada mensaje con «Transmitiendo a ciegas debido a fallo del receptor», repitiendo cada mensaje completo dos veces e indicando la hora prevista de la siguiente transmisión, aunque no llegue ninguna respuesta.
 
 **Transpondedor (transponder, XPDR)**
 : Equipo de a bordo que responde automáticamente a las interrogaciones del radar secundario (SSR) emitiendo un código **squawk** y, según el modo, la altitud barométrica o datos extendidos de identificación. Opera en la banda UHF (1.030/1.090 MHz), independientemente de la radio de voz. Imprescindible para ser visible por el TCAS de otros tráficos.
@@ -990,7 +990,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Reglas aplicables a vuelos realizados con referencias visuales y dentro de los mínimos meteorológicos y operativos correspondientes; la separación proporcionada por ATC depende de la clase de espacio aéreo y de los tráficos implicados.
 
 **VHF (Muy Alta Frecuencia / Very High Frequency)**
-: Banda de radiofrecuencia entre 30 MHz y 300 MHz. Las comunicaciones aeronáuticas civiles de voz van en la sub-banda de 118,000 a 136,975 MHz con modulación de amplitud (AM). Las ondas VHF viajan en línea recta (**line of sight**), por lo que el alcance crece con la altitud. Espaciado de canales en Europa: 8,33 kHz desde el Reglamento (UE) n.º 1079/2012.
+: Banda de radiofrecuencia entre 30 MHz y 300 MHz. Las comunicaciones aeronáuticas civiles de voz van en la sub-banda de 118,000 a 136,975 MHz con modulación de amplitud (AM). Las ondas VHF viajan en línea recta (**line of sight**), por lo que el alcance crece con la altitud. Espaciado de canales en Europa: 8,33 kHz (Reglamento de Ejecución (UE) 2023/1770, que sustituyó al Reglamento (UE) n.º 1079/2012).
 
 **Viento en cola (Tramo de viento en cola / Downwind)**
 : Tramo del circuito de tráfico aéreo paralelo a la pista activa realizado en sentido contrario a la dirección de aterrizaje, donde se ejecutan las comprobaciones previas al aterrizaje (lista FUSTALL).

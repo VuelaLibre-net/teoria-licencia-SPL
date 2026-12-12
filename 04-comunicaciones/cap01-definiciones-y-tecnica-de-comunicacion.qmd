@@ -8,7 +8,7 @@
 
 La radio es el canal principal entre tú y los servicios de tránsito aéreo. Todo lo que ocurre en el espacio aéreo controlado pasa por ahí, en tiempo real. La regulación no es cosa de cada país: el **Anexo 10 al Convenio sobre Aviación Civil Internacional** de la OACI (*International Civil Aviation Organization*) fija los estándares técnicos y procedimentales que todos los Estados miembro aplican.
 
-Las comunicaciones de voz van en la banda de VHF (*Very High Frequency*), entre **118 MHz y 136,975 MHz**, con modulación de amplitud (AM). Las ondas VHF no doblan el horizonte: su alcance depende de la línea de visión (*line of sight*), así que cuanto más alto vueles, más lejos llegas. En zonas montañosas o a baja altura puede que necesites un **relay**, otra estación que retransmita tu mensaje. El espaciado de canales en Europa es **8,33 kHz** (la parte técnica y la normativa están en el capítulo 9).
+Las comunicaciones de voz van en la banda de VHF (*Very High Frequency*), entre **118 MHz y 136,975 MHz**, con modulación de amplitud (AM). Las ondas VHF no doblan el horizonte: su alcance depende de la línea de visión (*line of sight*), así que cuanto más alto vueles, más lejos llegas. En zonas montañosas o a baja altura puede que necesites un **relay**, otra estación que retransmita tu mensaje. El espaciado de canales en Europa es **8,33 kHz** (la parte técnica y la normativa están en el capítulo 7).
 
 En el vocabulario OACI, la estación en tierra es la **estación aeronáutica** (**aeronautical station**), identificada por el sufijo «Radio» en las llamadas. Tú, desde el planeador, operas como **estación de aeronave** (**aircraft station**).
 
@@ -64,31 +64,36 @@ Un número mal entendido en la radio puede ser un QNH erróneo, una frecuencia e
 
 ### Transmisión de números
 
-Los números van **dígito a dígito**, sin agrupar:
+Por norma general (`SERA.14035(a)(1)`), todos los números se transmiten **dígito a dígito**, sin agrupar:
 
-* «34»  «*tres cuatro*» (nunca «treinta y cuatro»)
-* «2576»  «*dos cinco siete seis*»
+* «34» → «*tres cuatro*» (nunca «treinta y cuatro»)
+* «2576» → «*dos cinco siete seis*»
 
-La excepción: centenas y miles exactos se dicen como unidades:
+Esta regla **no admite excepciones** en los números de **distintivo de llamada, rumbo, dirección y velocidad del viento, y pista**: un rumbo `200°` o un viento de `200°` es siempre «*dos cero cero*», nunca «*doscientos*». Tampoco admite excepciones en el reglaje de altímetro (salvo `1.000 hPa`, que se dice «*mil*»), ni en niveles de vuelo (salvo centenas redondas: `FL 100` → «*nivel de vuelo cien*»), ni en códigos de transpondedor (salvo millares redondos: `7000` → «*siete mil*»).
 
-* «200»  «*doscientos*»
-* «2000»  «*dos mil*»
-* «2600»  «*dos mil seiscientos*»
-* «25000»  «*dos cinco mil*»
+En las demás magnitudes —**altitudes, alturas de nubes, visibilidad y alcance visual en pista (RVR)** (`SERA.14035(a)(2)`)—, las centenas y los millares redondos sí se dicen como unidades:
+
+* «200» → «*doscientos*»
+* «2000» → «*dos mil*»
+* «2600» → «*dos mil seiscientos*»
+* «25000» → «*dos cinco mil*»
 
 ### Transmisión de horas
 
 En aviación la hora es siempre **UTC** (*Coordinated Universal Time*), también llamada Zulú. Si no hay riesgo de confusión, basta transmitir los minutos. Si puede haber ambigüedad, usas los cuatro dígitos:
 
-* 09:20  «*dos cero*» o «*cero nueve dos cero*» si puede confundirse
-* 17:55  «*cinco cinco*» o «*uno siete cinco cinco*»
+* 09:20 → «*dos cero*» o «*cero nueve dos cero*» si puede confundirse
+* 17:55 → «*cinco cinco*» o «*uno siete cinco cinco*»
 
-### Transmisión de frecuencias
+### Transmisión de canales y frecuencias VHF
 
-Dígito a dígito, con la palabra **«coma»** para el decimal:
+Según **`SERA.14035(a)(6)`**, para identificar un canal de voz VHF se pronuncian los **seis dígitos** del designador con la palabra **«coma»** para el decimal, **salvo cuando tanto el 5.º como el 6.º dígito son cero**, en cuyo caso se transmiten **únicamente los cuatro primeros dígitos**:
 
-* 123.500  «*uno dos tres coma cinco cero cero*»
-* 124.400  «*uno dos cuatro coma cuatro cero cero*»
+* 123,500 → «*uno dos tres coma cinco*» (4 dígitos: 5.º y 6.º son cero)
+* 124,400 → «*uno dos cuatro coma cuatro*» (4 dígitos: 5.º y 6.º son cero)
+* 123,375 → «*uno dos tres coma tres siete cinco*» (6 dígitos: canal de 25 kHz acabado en `.x75`)
+* 118,005 → «*uno uno ocho coma cero cero cinco*» (6 dígitos: canal de 8,33 kHz)
+* 118,050 → «*uno uno ocho coma cero cinco cero*» (6 dígitos: el 5.º dígito no es cero)
 
 ::: {.callout-tip title="Regla de oro"}
 Antes de abandonar una frecuencia, colaciona siempre el nuevo valor completo. Así ambas partes confirman que el piloto ha comprendido el canal correcto antes de cambiar de dial.
@@ -151,10 +156,10 @@ Añade siempre tu indicativo al final de cada colación. Así el controlador con
 ::: {.postit}
 **Resumen del capítulo: definiciones y técnica**
 
-* **Introducción**: Las comunicaciones aeronáuticas de voz se realizan en VHF (118–136,975 MHz), reguladas por el Anexo 10 de la OACI. El espaciado de canales en Europa es de 8,33 kHz (Reglamento UE 1079/2012). La estación en tierra es la «estación aeronáutica»; el piloto opera desde la «estación de aeronave».
+* **Introducción**: Las comunicaciones aeronáuticas de voz se realizan en VHF (118–136,975 MHz), reguladas por el Anexo 10 de la OACI. El espaciado de canales en Europa es de 8,33 kHz (Reglamento de Ejecución (UE) 2023/1770). La estación en tierra es la «estación aeronáutica»; el piloto opera desde la «estación de aeronave».
 * **La colación (readback)**: Repetir textualmente las instrucciones del ATC es obligatorio para: autorizaciones, rumbos/altitudes, pista en uso, QNH, cambios de frecuencia, transferencias ATC y código de transpondedor cuando sea asignado.
 * **Fraseología estándar**: La radio no admite lenguaje coloquial. Términos clave: **Afirma**, **Negativo**, **Wilco**, **Solicito**, **Recibido**. «Recibido» nunca sustituye a una colación obligatoria, y «Afirmativo» se evita siempre.
 * **Disciplina de radio**: Piensa → Escucha → Pulsa y cuenta uno → Habla. Menos de 100 palabras por minuto, mensaje preparado antes de pulsar el PTT.
-* **Transmisión de números, horas y frecuencias**: Números dígito a dígito («*tres cuatro*», nunca «treinta y cuatro»); centenas y miles exactos como unidades («*dos mil seiscientos*»). Horas en UTC, normalmente solo los minutos. Frecuencias con «coma»: «*uno dos cuatro coma cuatro cero*». Colaciona siempre el nuevo canal antes de cambiar.
+* **Transmisión de números, horas y canales VHF**: Distintivo de llamada, rumbo, viento y pista van **siempre dígito a dígito** (`SERA.14035(a)(1)`); altitudes, techos y visibilidad admiten centenas y millares redondos («*dos mil seiscientos*»). Horas en UTC, normalmente solo los minutos. Canales VHF con «coma»: **4 dígitos** si el 5.º y 6.º son cero (`124,400` → «*uno dos cuatro coma cuatro*») y **6 dígitos** en el resto (`123,375`, `118,005`, `118,050`, `SERA.14035(a)(6)`). Colaciona siempre el nuevo canal antes de cambiar.
 * **Identificación**: La matrícula es el nombre de la aeronave. Primer contacto: matrícula completa en fonético. Matrícula abreviada: solo cuando la torre la use primero.
 :::

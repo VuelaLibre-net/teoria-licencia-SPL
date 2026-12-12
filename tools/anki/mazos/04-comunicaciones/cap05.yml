@@ -20,12 +20,15 @@ tarjetas:
     tipo: basica
     anverso: Procedimiento en vuelo tras confirmar el fallo de radio.
     reverso: |
-      **Mantén VMC y aterriza preferentemente en un aeródromo no controlado.**
+      **Antes de declarar fallo**, intenta contacto en el canal previo, en otro
+      canal de ruta o con otras dependencias/aeronaves por todos los medios
+      disponibles (`SERA.14083`).
 
-      Si has de ir a uno controlado: sobrevuela la torre por zona no operativa,
-      haz balanceos de alas, colócate paralelo a la pista por delante de la
-      torre y observa las señales luminosas. **Notifica por teléfono al tomar
-      tierra.**
+      Ya en NORDO: **mantén VMC y aterriza preferentemente en un aeródromo no
+      controlado.** Si has de ir a uno controlado: sobrevuela la torre por zona
+      no operativa, haz balanceos de alas, colócate paralelo a la pista por
+      delante de la torre y observa las señales luminosas. **Notifica por
+      teléfono al tomar tierra.**
     etiquetas: [Seguridad]
 
   - id: senales-de-luces-en-vuelo
@@ -34,7 +37,9 @@ tarjetas:
       Señales luminosas **en vuelo** (SERA): verde fija = {{c1::autorizado a
       aterrizar}}; roja fija = {{c2::ceda el paso}}; destellos rojos =
       {{c3::aeródromo peligroso}}; destellos verdes = {{c4::regrese para
-      aterrizar}}; destellos blancos = {{c5::aterrice en este aeródromo}}.
+      aterrizar (permiso de aterrizaje diferido)}}; destellos blancos =
+      {{c5::aterrice en este aeródromo y diríjase a la plataforma (permiso
+      diferido)}}.
 
   - id: senales-de-luces-en-tierra
     tipo: basica
@@ -49,9 +54,11 @@ tarjetas:
     tipo: basica
     anverso: ¿Cómo se acusa recibo de una señal luminosa de la torre?
     reverso: |
-      **De día**: guiñadas con el timón o balanceos de alas bien visibles.
-      **De noche**: encendiendo y apagando las luces de aterrizaje o navegación.
-      **En tierra**: moviendo alerones o timón de dirección.
+      **En vuelo de día**: alabeando —**excepto en los tramos base y final de la
+      aproximación**— (`SERA Apéndice 1, §3.1.2`).
+      **En vuelo de noche**: emitiendo **dos destellos** con los faros de
+      aterrizaje o encendiendo y apagando **dos veces** las luces de navegación.
+      **En tierra de día**: moviendo alerones o timón de dirección.
     etiquetas: [Regla de oro]
 
   - id: transmision-a-ciegas
@@ -59,9 +66,11 @@ tarjetas:
     anverso: Si sólo falla el **receptor**, ¿qué se hace?
     reverso: |
       **Transmitir posición e intenciones en la frecuencia correcta, precedidas
-      de «Transmitiendo a ciegas debido a fallo del receptor».**
+      de «Transmitiendo a ciegas debido a fallo del receptor», repetir cada
+      mensaje completo dos veces e indicar siempre la hora prevista de la
+      siguiente transmisión** (`SERA.14085(b)`).
 
-      Se repite en cada cambio de tramo.
+      Se repite además en cada cambio de tramo.
 
 
 # ==========================================================================

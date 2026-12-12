@@ -35,7 +35,7 @@ Tres cosas que no puedes olvidar:
 Un error fatal es iniciar un viraje (por ejemplo, de tramo base a final) confiando únicamente en que "nadie ha cantado posición por la radio". Asegúrate siempre visualmente de que la pista y la aproximación final están libres de tráfico antes de virar.
 :::
 
-![Escucha activa de la frecuencia antes de la llegada: A lo largo del tiempo ha ido escuchando los eventos 1, 2, 3, etc.](imagenes/04-cap02-frecuencia-correcta.jpg){#fig-04-cap02-escucha-previa}
+![Escucha activa de la frecuencia antes de la llegada: A lo largo del tiempo ha ido escuchando los eventos 1, 2, 3, etc. *(CORREGIR: rehacer con frecuencia de campo no controlado a 3 decimales —123.500 o 123.400—, circuito a izquierdas coherente con pista 27, remolque alineado y matrículas válidas EC-…)*](imagenes/04-cap02-frecuencia-correcta.jpg){#fig-04-cap02-escucha-previa .corregir}
 
 ### La frecuencia correcta y el momento adecuado
 
@@ -157,7 +157,7 @@ Si surge la necesidad imprevista de entrar en espacio controlado sin plan de vue
 Los plazos exactos de presentación del plan de vuelo están especificados en el **AIP-España ENR 1.10** y pueden variar según el tipo de operación y la dependencia ATC. Consúltalo antes de cada vuelo que implique espacio controlado; el incumplimiento puede resultar en la denegación de la autorización.
 :::
 
-![Puntos de notificación visual (VFR) en un CTR](imagenes/04-cap02-puntos-notificacion.jpg){#fig-04-cap02-puntos-notificacion}
+![Puntos de notificación visual (VFR) en un CTR. *(CORREGIR: sustituir la carta VAC generada por IA —FL500, rumbos imposibles y topónimos corruptos— por un recorte oficial anotado de AD 2-LESA VAC 1 de ENAIRE o un esquema vectorial limpio.)*](imagenes/04-cap02-puntos-notificacion.jpg){#fig-04-cap02-puntos-notificacion .corregir}
 
 ### Puntos de notificación visual
 
@@ -252,7 +252,7 @@ Cuando necesites cambiar de frecuencia, hay dos casos (@fig-04-cap02-cambio-frec
 
 ### El transpondedor en ruta: código *squawk*
 
-Si tu planeador tiene **transpondedor**, emite un código de cuatro dígitos (*squawk*) que el ATC usa para identificarte en pantalla. En VFR, el código por defecto es **7000**, salvo que el ATC te asigne uno distinto. Los códigos de emergencia los encontrarás en el capítulo 9.
+Si tu planeador tiene **transpondedor**, emite un código de cuatro dígitos (*squawk*) que el ATC usa para identificarte en pantalla. En VFR, el código por defecto es **7000**, salvo que el ATC te asigne uno distinto. Los códigos de emergencia los encontrarás en el capítulo 7.
 
 ::: {.callout-important title="Normativa"}
 Los códigos 7600 (fallo de radio) y 7700 (emergencia) activan alertas inmediatas en todos los centros de control. Selecciónelos únicamente ante la situación real que corresponda y extreme la precaución al cambiar de código para no activarlos accidentalmente.
@@ -296,5 +296,5 @@ Las RMZ están reguladas por el Reglamento SERA y permiten al Estado miembro est
 
 * **Servicio de Información de Vuelo (FIS)**: Es un servicio de asesoramiento, no de control. Te informan sobre tráficos y meteorología (si tienen carga de trabajo), pero la separación sigue siendo tu responsabilidad. "Para información, contacto con Madrid Información…​".
 * **Cambio de Frecuencia**: Nunca te "esfumes" de una frecuencia controlada o de información. Solicita el cambio o avisa de que abandonas la frecuencia. "Madrid, EC-DPE para pasar a frecuencia de club 123.500".
-* **Transpondedor en ruta**: Si dispones de transpondedor, código VFR por defecto: **7000**. Emergencias: **7700** (emergencia activa — **Mayday**) y **7600** (fallo de radio — ver cap. 7). Solo usar ante la emergencia real.
+* **Transpondedor en ruta**: Si dispones de transpondedor, código VFR por defecto: **7000**. Emergencias: **7700** (emergencia activa — **Mayday**) y **7600** (fallo de radio — ver cap. 5). Solo usar ante la emergencia real.
 :::

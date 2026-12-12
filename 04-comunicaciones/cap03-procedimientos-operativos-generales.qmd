@@ -16,11 +16,11 @@ La llamada inicial va siempre en este orden:
 *Ejemplo de primera llamada en aeródromo controlado:*
 *— «Sabadell Torre, Delta Kilo India Alfa Victor, en punto de espera pista uno dos, listo para salida.»*
 
-El controlador responde. A partir del segundo intercambio puedes abreviar el indicativo a las tres últimas letras, pero solo si la dependencia lo ha iniciado primero.
+El controlador responde. A partir del segundo intercambio puedes abreviar el indicativo al **primer carácter de la matrícula seguido de al menos las dos últimas letras** (`SERA.14050(b)(1)`), igual que viste en el capítulo 1, pero solo si la dependencia lo ha iniciado primero.
 
-Al **colacionar** una instrucción, el indicativo va al final:
+Al **colacionar** una instrucción, el indicativo va al final (sin repetir el viento):
 
-*— «Autorizado despegar pista uno dos, viento cero nueve cero grados seis nudos, Alfa Victor.»*
+*— «Autorizado a despegar pista uno dos, Delta Alfa Victor.»*
 
 En **autoinformación** (aeródromo no controlado), sin interlocutor designado, el indicativo va al principio:
 
@@ -150,7 +150,7 @@ Las radios VHF aeronáuticas van de **118 MHz a 136,975 MHz** con modulación de
 
 ### Obligatoriedad del espaciado 8,33 kHz
 
-Los detalles técnicos y la normativa sobre el espaciado de canales VHF se desarrollan en el capítulo 9. Como regla práctica para la operación: compruebe que su equipo es **8,33 kHz compliant** antes de volar — una radio de 25 kHz no puede sintonizar la mayoría de frecuencias modernas del ATC europeo. En la práctica, ese requisito se reconoce por el marcado **ETSO-C169a**, el estándar técnico europeo que certifica una radio VHF para el espaciado de 8,33 kHz.
+Los detalles técnicos y la normativa sobre el espaciado de canales VHF se desarrollan en el capítulo 7. Como regla práctica para la operación: comprueba que tu equipo es **8,33 kHz compliant** antes de volar — una radio de 25 kHz no puede sintonizar la mayoría de frecuencias modernas del ATC europeo. En la práctica, ese requisito se reconoce por el marcado **ETSO-2C169a** (o su revisión vigente **ETSO-2C169b**), el estándar técnico europeo de EASA que certifica una radio VHF para el espaciado de 8,33 kHz.
 
 ::: {.postit}
 **Resumen del capítulo: procedimientos operativos generales**
@@ -162,5 +162,5 @@ Los detalles técnicos y la normativa sobre el espaciado de canales VHF se desar
 * **Micrófono bloqueado**: Comprueba que la luz TX se apaga al soltar el PTT. Un PTT atascado anula la frecuencia para todos los usuarios.
 * **Prioridad de mensajes**: SOCORRO (Mayday) tiene prioridad absoluta e impone silencio total; URGENCIA (Pan Pan) pide prioridad sin exigir ese silencio. Ante un Mayday ajeno, calla salvo que puedas asistir o retransmitir.
 * **Técnica de micrófono**: Micrófono cerca de los labios pero sin tocarlos. Volumen normal y constante. Gritar satura la señal y reduce la inteligibilidad.
-* **Equipos de radio**: Panel (6–10 W, antena exterior) o portátil (1–5 W, respaldo). Obligatorio espaciado 8,33 kHz (Reglamento UE 1079/2012); el marcado **ETSO-C169a** certifica que la radio cumple esa canalización.
+* **Equipos de radio**: Panel (6–10 W, antena exterior) o portátil (1–5 W, respaldo). Obligatorio espaciado 8,33 kHz (Reglamento de Ejecución (UE) 2023/1770); el marcado **ETSO-2C169a** (o la revisión vigente **ETSO-2C169b**) certifica que la radio cumple esa canalización.
 :::

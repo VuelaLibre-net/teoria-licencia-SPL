@@ -18,6 +18,39 @@ rompe la compilación.
 
 ### Corregido
 
+* **cap01, cap03, cap07, Glosario y mazos Anki (`NOR-01`)** — se sustituye el derogado Reglamento
+  (UE) n.º 1079/2012 por el vigente Reglamento de Ejecución (UE) 2023/1770 (`AUR.COM.3001`–`3005`),
+  se precisa que la exención VFR española expiró el 1 de enero de 2023 (`AIP España ENR 1.8-1`), y
+  se corrige el estándar europeo de radios 8,33 kHz de `ETSO-C169a` a **`ETSO-2C169a`** (o su
+  revisión vigente **`ETSO-2C169b`**).
+* **cap01 y mazo Anki (`NOR-02`)** — se explicitan las magnitudes que se transmiten siempre dígito
+  a dígito (`SERA.14035(a)(1)`: distintivo de llamada, rumbo, viento y pista) frente a las que
+  admiten centenas y millares redondos (`SERA.14035(a)(2)`), y se corrige la transmisión de canales
+  VHF a la regla de 4 dígitos si el 5.º y el 6.º son cero y 6 dígitos en el resto
+  (`SERA.14035(a)(6)`).
+* **cap03 (`NOR-03`)** — se corrige la regla de abreviación de indicativos al primer carácter de la
+  matrícula seguido de al menos las dos últimas letras (`SERA.14050(b)(1)`) y se corrige el ejemplo
+  de colación (`Delta Alfa Victor`, sin colacionar el viento).
+* **cap05 y mazo Anki (`NOR-04`)** — se corrige el acuse de recibo de señales luminosas en vuelo
+  conforme a `SERA Apéndice 1, §3.1.2`: alabeo diurno **excepto en tramos base y final**, dos
+  destellos nocturnos, y movimiento de alerones o timón de dirección sólo en tierra.
+* **cap05, Glosario y mazo Anki (`NOR-05`)** — se incorporan los intentos previos de contacto por
+  todos los medios disponibles (`SERA.14083(a)`), la nota de autorización diferida en destellos
+  verdes y blancos (`SERA Apéndice 1, Tabla AP 1-1`) y la obligación de indicar la hora prevista de
+  la siguiente transmisión en transmisión a ciegas (`SERA.14085(b)(2)`).
+* **cap07 y mazo Anki (`NOR-06`)** — se precisan las zonas obligatorias de transpondedor en España
+  (`AIP España ENR 1.6`, carta `ENR 6.11`), la obligación general de llevarlo encendido si está
+  instalado y operativo (`SERA.13001(a)`) y la exención por suministro eléctrico limitado fuera de
+  zonas obligatorias (`SERA.13001(c)`).
+* **cap01, cap02 y cap03 (`COH-01`)** — se corrigen cuatro remisiones internas rotas tras la
+  renumeración a siete capítulos (`capítulo 9` → `capítulo 7` y `ver cap. 7` → `ver cap. 5`).
+* **cap04, figura de viento magnético y geográfico (`TEC-02`)** — se sustituye la figura generada
+  por IA (`04-cap04-viento-mag-geo.jpg`) por un diagrama programático en
+  `tools/figuras/04_comunicaciones.py` (`04-cap04-viento-mag-geo.png`) con rosa exacta cada 10°,
+  vector de viento entrante y arco de declinación acotado en el Norte.
+* **cap02 y cap07, figuras graves (`TEC-01`, `TEC-03`, `TEC-04`)** — se activa el filtro
+  `figura-corregir.lua` en `_quarto.yml` y se marcan con `.corregir` las tres figuras manuales
+  prioritarias mientras se rehacen.
 * **cap04, VOLMET, y su glosario y tarjeta Anki** — decía que difunde «METAR, TAF y SIGMET».
   El VOLMET español difunde el informe MET, el QNH y la tendencia (AIP España GEN 3.5, §7); en
   otros países puede incluir también TAF y SIGMET. Encontrado en la auditoría del libro 03.

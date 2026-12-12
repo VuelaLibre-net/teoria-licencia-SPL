@@ -75,11 +75,16 @@ tarjetas:
 
   - id: tmz-transpondedor
     tipo: basica
-    anverso: ¿Dónde es obligatorio el transpondedor?
+    anverso: ¿Dónde es obligatorio el transpondedor, y qué exige SERA si lo llevas instalado?
     reverso: |
-      **En las TMZ (SERA.6005 b), descritas en AIP-España ENR 2.1 y carta ENR 6)
-      y donde lo exijan la clase de espacio aéreo o el AIP (ENR 1.6)**: clases A
-      y C, y D generalmente.
+      **Obligatorio llevarlo y operarlo** en las **TMZ** (`SERA.6005(b)`, carta
+      **`ENR 6.11`**) y en las áreas de **`AIP España ENR 1.6`**: **FL145+** en
+      FIR/UIR Madrid, Barcelona y Canarias, y TMAs de Madrid, Zaragoza, Sevilla,
+      Barcelona, Palma, Valencia y Canarias.
+
+      Si está instalado y operativo, es **obligatorio llevarlo encendido en todo
+      momento** (`SERA.13001(a)`), salvo la **exención por suministro eléctrico
+      limitado** fuera de zonas obligatorias (`SERA.13001(c)`).
     etiquetas: [Normativa]
 
   - id: apuntar-frecuencias-fis

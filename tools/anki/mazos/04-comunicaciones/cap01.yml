@@ -13,8 +13,8 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué banda usa la voz aeronáutica y con qué espaciado de canal en Europa?
     reverso: |
-      **VHF, 118-136,975 MHz, con espaciado de 8,33 kHz** (Reglamento UE
-      1079/2012).
+      **VHF, 118-136,975 MHz, con espaciado de 8,33 kHz** (Reglamento de
+      Ejecución (UE) 2023/1770).
 
       La norma internacional de referencia es el **Anexo 10 de la OACI**
       (volumen II).
@@ -78,14 +78,22 @@ tarjetas:
     tipo: basica
     anverso: ¿Cómo se transmiten los **números** por radio?
     reverso: |
-      **Dígito a dígito** («tres cuatro», nunca «treinta y cuatro»), salvo
-      centenas y miles exactos, que van como unidades («dos mil seiscientos»).
+      **Dígito a dígito** («tres cuatro», nunca «treinta y cuatro»).
+
+      **Siempre dígito a dígito** (`SERA.14035(a)(1)`): distintivo de llamada,
+      rumbo, viento y pista («dos cero cero», nunca «doscientos»). Centenas y
+      miles redondos se dicen como unidades en altitudes, alturas de nubes,
+      visibilidad y RVR («dos mil seiscientos»), y también en `1.000 hPa`,
+      niveles de vuelo en centenas (`FL 100`) y transpondedor en millares
+      (`7000`).
 
   - id: transmision-de-frecuencias
     tipo: basica
-    anverso: ¿Cómo se dicen las **frecuencias**, y qué se hace antes de cambiar?
+    anverso: ¿Cómo se dicen los **canales VHF**, y qué se hace antes de cambiar?
     reverso: |
-      **Con «coma»: «uno dos cuatro coma cuatro cero».**
+      **Con «coma» (`SERA.14035(a)(6)`):** **4 dígitos** si el 5.º y el 6.º son
+      cero (`124,400` → «uno dos cuatro coma cuatro») y **6 dígitos** en el
+      resto (`123,375`, `118,005`, `118,050`).
 
       Y **colaciona siempre el nuevo canal completo** antes de abandonar la
       frecuencia.
