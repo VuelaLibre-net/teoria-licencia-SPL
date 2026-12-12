@@ -1,11 +1,11 @@
 ---
 schema: 1
-figura: 04-cap02-puntos-notificacion.jpg
-tipo: diagrama-tecnico
-estado: marcado-corregir
+figura: 04-cap02-puntos-notificacion.png
+tipo: carta-oficial
+estado: revision-tecnica
 fecha: "2026-12-12"
 herramienta:
-  nombre: "ENAIRE AIP VAC oficial anotada o ilustración vectorial"
+  nombre: "pdftoppm + Pillow sobre PDF oficial ENAIRE"
   version: ""
 fuentes:
   - referencia: "ENAIRE, AIP España AD 2-LESA VAC 1 (recursos/fuentes/aip/aip-espana-AD_2_LESA_VAC_1_en.pdf)"
@@ -21,7 +21,7 @@ master_editable: ""
 
 **Qué enseña.** Localización de puntos de notificación visual VFR (N, S, E, W) y pasillos de entrada/salida en un CTR (`cap02-comunicaciones-vfr.qmd`).
 
-**Estado.** Marcada con `.corregir` en ES y EN (fase 2, #83 / #90). Pendiente de sustituir por recorte oficial anotado de `AD 2-LESA VAC 1` (con cita AIRAC y aviso no apta para navegación) o esquema vectorial limpio.
+**Estado.** Sustituida en ES y EN por recorte directo en PNG de la carta oficial `AD 2-LESA VAC 1.1` (ENAIRE, WEF 04-SEP-25, AIRAC AMDT 08/25), con círculos rojos (`#CC0000`) sobre los cinco puntos de notificación visual (`N`, `N-1`, `S`, `E`, `E-1`), sin pasar por IA. Pendiente de visto bueno visual final.
 
 ## Qué falla en la figura original
 

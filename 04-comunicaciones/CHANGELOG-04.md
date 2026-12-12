@@ -86,12 +86,27 @@ rompe la compilación.
 * **cap04, validez del SIGMET** — las 6 horas no son para «zonas oceánicas», sino para cenizas
   volcánicas y ciclones tropicales (Reglamento de Ejecución (UE) 2017/373, MET.OR.250). Encontrado
   en la auditoría del libro 03.
+* **cap02, figura de puntos de notificación visual (`TEC-01`)** — se sustituye
+  `04-cap02-puntos-notificacion.jpg` por un recorte oficial anotado en PNG de la carta
+  *AIP España AD 2-LESA VAC 1.1* (`ENAIRE, WEF 04-SEP-25, AIRAC AMDT 08/25`, solo uso didáctico) con
+  los cinco puntos de notificación visual resaltados (`N`, `N-1`, `S`, `E`, `E-1`), retirando la
+  marca `.corregir` en español e inglés.
+* **cap02 y cap04** — se corrige la remisión residual de códigos de emergencia en `cap02`
+  (`capítulo 7` → `capítulos 5 y 6`) y la glosa de `FEW` en la lectura rápida del ATIS de `cap04`
+  («nubes dispersas» → «pocas nubes», coherente con la tabla de octas).
 * **Glosario, TAF** — en España sólo se emiten TAF de 24 y 30 horas, renovados cada 6 horas (AIP
   España GEN 3.5). La entrada es común con el libro 03. Hallazgo TEC-34 de la auditoría del libro
   03.
 
 ### Cambiado
 
+* **cap01–cap07 y Anki (`cap01.yml`, `cap02.yml`)** — se trasladan a notas al pie homogéneas los
+  artículos, apartados, reglamentos y referencias del AIP en los siete capítulos (sin duplicarlos en
+  ejercicios ni en el resumen `.postit`), se desdensifican los bloques normativos más largos
+  (excepciones de transmisión de números en `cap01`, plan de vuelo en `cap02`, exención de 8,33 kHz
+  y obligatoriedad del transpondedor en `cap07`) y se unifican la cursiva en extranjerismos y las
+  mayúsculas españolas, sin alterar obligaciones, cifras ni excepciones. En Anki, ajustes menores en
+  `matricula-abreviada` («dependencia») y `no-esfumarse-de-una-frecuencia` (`123,500`).
 * **Reconocimientos (preliminares)** — se explica qué significa la marca ✓: quien la lleva ha
   revisado el libro con criterio de instructor, lo que no certifica cada afirmación técnica ni
   normativa. La frase de los autores de los manuales clásicos se separa de la lista de revisores.
@@ -102,6 +117,15 @@ rompe la compilación.
 * **Bibliografía, anexos de la OACI** — el Anexo 3 (servicio meteorológico para la navegación
   aérea) pasa a la lista de los más relevantes para el piloto de planeador. Común a los nueve
   libros. Hallazgo PED-12 de la auditoría del libro 03.
+
+### Maqueta y producción
+
+* **Bloque `.postit` (PDF)** — `_extensions/orange-book-es/postit.lua` envuelve el título y los
+  subtítulos en negrita del `.postit` con `block(sticky: true)` para evitar títulos viudos al final
+  de página (común a los nueve libros).
+* **cap02, cap03, cap04 y cap06** — corregida la sangría de la lista numerada de lanzamiento con
+  torno en `cap02` y separados en párrafos los diálogos y ejemplos de radio para evitar que se
+  fundan en un solo bloque en el PDF.
 
 ## [1.0-rc.18] — 21 de noviembre de 2026
 
