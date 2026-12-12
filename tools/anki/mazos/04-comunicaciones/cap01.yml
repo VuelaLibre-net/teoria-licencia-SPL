@@ -13,8 +13,9 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué banda usa la voz aeronáutica y con qué espaciado de canal en Europa?
     reverso: |
-      **VHF, 118-136,975 MHz, con espaciado de 8,33 kHz** (Reglamento de
-      Ejecución (UE) 2023/1770).
+      **VHF, 117,975–137 MHz** (canales de voz de `118,000` a `136,975 MHz` en
+      25 kHz y hasta el canal `136,990` en 8,33 kHz), **con espaciado de
+      8,33 kHz** (Reglamento de Ejecución (UE) 2023/1770).
 
       La norma internacional de referencia es el **Anexo 10 de la OACI**
       (volumen II).
@@ -31,8 +32,10 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué es obligatorio **colacionar**?
     reverso: |
-      Autorizaciones, rumbos y altitudes, pista en uso, **QNH**, cambios de
-      frecuencia, transferencias ATC y el código de transpondedor asignado.
+      Autorizaciones de ruta y de pista (incluido espera a distancia y
+      retroceso), rumbos, velocidades y altitudes/FL, pista en uso, **QNH y
+      niveles de transición**, cambios de frecuencia, transferencias ATC y
+      código de transpondedor asignado (`SERA.8015(e)`).
 
   - id: recibido-no-sustituye-colacion
     tipo: basica
@@ -58,10 +61,11 @@ tarjetas:
 
   - id: conservacion-de-grabaciones
     tipo: basica
-    anverso: ¿Cuánto se conservan las comunicaciones grabadas?
+    anverso: ¿Cuánto se conservan las comunicaciones grabadas y qué norma lo exige?
     reverso: |
-      **Un mínimo de 30 días**, e indefinidamente si son relevantes para una
-      investigación o reclamación.
+      **Un mínimo de 30 días**, y más tiempo si son relevantes para una
+      investigación o reclamación (**Reglamento de Ejecución (UE) 2017/373,
+      `ATS.OR.455`**).
     etiquetas: [Normativa]
 
   - id: disciplina-de-radio

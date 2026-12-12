@@ -4,17 +4,25 @@
 
 ## Alcance visual: la línea recta de las ondas VHF
 
-Las comunicaciones aeronáuticas de voz se transmiten en la banda de **Muy Alta Frecuencia (VHF)** (*Very High Frequency*), entre los 118.000 MHz y los 136.975 MHz, con modulación de amplitud (AM).
+Las comunicaciones aeronáuticas de voz se transmiten en la banda de **Muy Alta Frecuencia (VHF)** (*Very High Frequency*), entre **117,975 MHz y 137,000 MHz** (canales de voz de `118,000` a `136,975 MHz` en 25 kHz y hasta el canal `136,990` en 8,33 kHz), con modulación de amplitud (AM).
 
 Las ondas VHF **se propagan en línea recta**, exactamente como un haz de luz. A esto se le llama propagación por línea de mira (**Line of Sight**). La consecuencia es inmediata: si algo sólido se interpone entre tu antena y la del receptor, la comunicación se corta. Sin más.
 
 Las ondas de baja frecuencia rebotan en la ionosfera y pueden rodear el horizonte. Las VHF no. No atraviesan la tierra ni se doblan sobre ella. Una montaña, un edificio o la propia curvatura terrestre las paran en seco.
 
-Por eso **la altitud es tu mejor aliada para el alcance de la radio**. Cuanto más alto vueles, más lejos «verá» tu antena por encima de la curvatura terrestre y de los obstáculos. Hay una fórmula para estimarlo sobre terreno llano:
+Por eso **la altitud es tu mejor aliada para el alcance de la radio**. Cuanto más alto vueles, más lejos «verá» tu antena por encima de la curvatura terrestre y de los obstáculos. Sobre terreno llano, el alcance teórico hacia una estación al nivel del suelo se estima con:
 
-`Alcance Máximo [NM] = 1.23 × √H [pies]`
+$$d\,[\text{NM}] = 1{,}23\sqrt{H\,[\text{pies}]}$$
 
-*Ejemplo práctico: a 10.000 pies de altura, la raíz cuadrada es 100. Multiplicado por 1,23, el alcance teórico hacia una estación en el suelo es de unas 123 millas náuticas, unos 228 km.*
+*Ejemplo práctico: a 10.000 pies de altura, la raíz cuadrada es 100. Multiplicado por 1,23, el alcance teórico hacia una estación en el suelo es de unas 123 millas náuticas (unos 228 km).*
+
+Cuando **ambas estaciones están elevadas** —por ejemplo, dos planeadores en vuelo o un planeador comunicándose con un repetidor FIS situado en una cumbre—, los dos horizontes radioeléctricos se suman:
+
+$$d\,[\text{NM}] = 1{,}23\left(\sqrt{H_1} + \sqrt{H_2}\right)$$
+
+con $H_1$ y $H_2$ expresados en **pies**. *Ejemplo aire-aire: dos planeadores volando a 4.900 pies ($\sqrt{4.900} = 70$) y a 6.400 pies ($\sqrt{6.400} = 80$) alcanzan teóricamente $1{,}23 \times (70 + 80) \approx 185\text{ NM}$ (~342 km) sin obstáculos entre ambos.*
+
+En la práctica, el alcance útil depende también de la instalación y de la atmósfera: los fuselajes de **fibra de carbono** atenúan notablemente las ondas VHF si la antena va montada en su interior (por eso suele instalarse en la deriva de fibra de vidrio o en exterior); y de forma ocasional, inversiones térmicas marcadas pueden producir **propagación anómala** (*ducting*), haciendo llegar transmisiones lejanas por encima del horizonte normal.
 
 ## La separación de canales a 8,33 kHz
 
@@ -25,7 +33,7 @@ La solución fue reducir el espaciado de cada canal de 25 kHz a **8,33 kHz**. Co
 La transición europea se impuso originalmente con el Reglamento (UE) n.º 1079/2012, derogado el 5 de octubre de 2023 y sustituido por el **Reglamento de Ejecución (UE) 2023/1770** (Anexo I, `AUR.COM.3001`–`3005`). En España, la resolución de exención general para vuelos VFR expiró el **1 de enero de 2023** (`AIP España ENR 1.8-1`): desde entonces los vuelos VFR deben ir equipados con radios compatibles con **8,33 kHz** (*8,33 compliant*), igual que los IFR venían cumpliendo antes.
 
 ::: {.callout-important title="Normativa: RADIOS 8,33 kHz"}
-Si tu velero lleva una radio antigua de 25 kHz —la que solo marca diales acabados en .000, .025, .050 o .075—, la regla general en Europa (`Reglamento de Ejecución (UE) 2023/1770`, `AUR.COM.3001`–`3005`) es que ya no basta: para operar con las dependencias modernas del ATC necesitas un equipo capaz de sintonizar el espaciado de 8,33 kHz. Hay una excepción: el AIP-España (ENR 1.8) mantiene, comunicadas a la Comisión (Reglamentos de Ejecución (UE) 2023/1770 y 2023/1771), unas **sub-bandas nacionales en 25 kHz para comunicaciones aire-aire y aire-tierra hasta el 31-12-2028** —precisamente las de vuelo a vela que aparecen en la tabla de este capítulo (122,600; 123,375; 123,400; 123,450; 123,500)—. Así que como afirmación legal la frase exige el matiz de la exención; como recomendación práctica, equipa 8,33 sin dudarlo: sin él no te comunicarás con la mayoría de las dependencias del ATC.
+Si tu velero lleva una radio antigua de 25 kHz —la que solo marca diales acabados en .000, .025, .050 o .075—, la regla general en Europa (`Reglamento de Ejecución (UE) 2023/1770`, `AUR.COM.3001`–`3005`) es que ya no basta: para operar con las dependencias modernas del ATC necesitas un equipo capaz de sintonizar el espaciado de 8,33 kHz. Hay una excepción: el **AIP España (`ENR 1.8-2`)** mantiene, comunicadas a la Comisión (Reglamentos de Ejecución (UE) 2023/1770 y 2023/1771), unas **sub-bandas nacionales en 25 kHz para comunicaciones aire-aire y aire-tierra hasta el 31-12-2028** (`122,000–123,050`, `123,150–123,675` y `129,700–130,875 MHz`), **a excepción de aquellas frecuencias utilizadas en los aeródromos y helipuertos de uso público listados en `AD 1.3-1` de la AIP**. Así que como afirmación legal la frase exige el matiz de la exención; como recomendación práctica, equipa 8,33 sin dudarlo: sin él no te comunicarás con la mayoría de las dependencias del ATC.
 :::
 
 ## El *squelch*: la puerta del ruido
@@ -60,17 +68,17 @@ En alta montaña, anticipa esto con dos medidas:
 
 Saberte de memoria las frecuencias más habituales te permite sintonizarlas sin consultar la carta y reaccionar rápido ante cualquier cambio o emergencia.
 
-| Frecuencia (MHz) | Uso | Ámbito |
+| Frecuencia (MHz) | Uso habitual | Ámbito y advertencia |
 | --- | --- | --- |
 | **121,500** | Emergencia aeronáutica internacional | Internacional. Escuchada las 24 h por vuelos de línea en altitud de crucero, instalaciones militares de defensa aérea y centros de control de área. |
-| **122,600** | Vuelo a vela (frecuencia principal) | España. Coordinación entre planeadores en área de vuelo libre y notificación entre pilotos. |
-| **123,375** | Vuelo a vela (alternativa) | Frecuencia alternativa de coordinación entre planeadores cuando 122,600 está saturada. |
-| **123,400** | Vuelo a vela (alternativa) | Segunda frecuencia alternativa de coordinación para planeadores. |
-| **123,450** | Frecuencia de «charla» (**air-to-air**) | Comentarios de vuelo y coordinación informal entre pilotos. No debe usarse para gestiones con ATC ni FIS. |
-| **123,500** | Aeródromo no controlado genérico | Autoinformación en aeródromos sin torre o con AFIS donde no hay frecuencia específica publicada. |
+| **122,600** | Vuelo a vela (uso habitual en España) | Sub-banda nacional (`ENR 1.8-2`). Asignada localmente a campos concretos (p. ej. Ocaña); comprueba siempre la Guía VFR antes de usarla en ruta. |
+| **123,375** | Vuelo a vela (uso habitual) | Sub-banda nacional (`ENR 1.8-2`). Puede estar asignada a aeródromos locales (p. ej. Lillo); verifica en Guía VFR / VAC. |
+| **123,400** | Vuelo a vela (uso habitual) | Sub-banda nacional (`ENR 1.8-2`). Asignada localmente a campos de vuelo a vela (p. ej. Fuentemilanos); respeta el tráfico local. |
+| **123,450** | Aire-aire en áreas remotas/oceánicas | Oficialmente frecuencia aire-aire en áreas oceánicas y remotas (en `AIP ENR 1.8-4`, contingencia NAT RVSM). En aviación deportiva se emplea de forma informal, pero **no** debe saturarse sobre zonas con tráfico local ni usarse con ATC/FIS. |
+| **123,500** | Aeródromo no controlado genérico | Autoinformación en numerosos aeródromos no controlados o restringidos donde figura asignada en la Guía VFR / VAC. |
 : Frecuencias VHF de referencia para el piloto de planeador
 
-Las frecuencias de **FIS regionales** de España (Madrid, Barcelona, Sevilla, Palma de Mallorca, Gran Canaria) varían por sector y altitud. Se publican en el AIP España (GEN 3.3) y en las cartas de navegación OACI 1:500.000. Cada aeródromo con torre o AFIS tiene su propia frecuencia, publicada en la carta VAC del aeródromo. La propia tabla de arriba procede del AIP-España (GEN 3.4 y ENR 1.8).
+Las frecuencias de **FIS regionales** de España (Madrid, Barcelona, Sevilla, Palma de Mallorca, Gran Canaria) varían por sector y altitud. Se publican en el AIP España (`GEN 3.3`) y en las cartas de navegación OACI 1:500.000. Cada aeródromo con torre, AFIS o frecuencia propia publica su canal en la **Guía VFR** o carta **VAC** correspondiente. Salvo `121,500 MHz`, las frecuencias de la tabla superior pertenecen a las sub-bandas nacionales recogidas en `AIP España ENR 1.8-2`, pero muchas están asignadas localmente a aeródromos concretos: consulta siempre la Guía VFR antes de transmitir.
 
 ::: {.callout-note title="Airmanship"}
 Con el espaciado de 8,33 kHz, las cartas y las radios muestran **canales**, no frecuencias exactas: verás diales acabados en .005, .010, .015… y a veces un sufijo «C». No es un error de sintonía; es la nomenclatura del canal, que no coincide con la frecuencia real. Sintoniza el canal tal como figura en la carta.
@@ -95,10 +103,10 @@ Llevarlo y operarlo es **obligatorio** en los espacios designados por la autorid
 ::: {.postit}
 **Resumen del capítulo: principios de propagación VHF**
 
-* **Alcance Visual**: Las ondas VHF viajan en línea recta. Si hay una montaña entre la antena y tú, no te oirán. La altura es tu aliada: a mayor altitud, mayor alcance (1.23 × √H).
-* **Separación 8.33 kHz**: El espacio aéreo está saturado. Para meter más canales, se redujo el ancho de banda. Asegúrate de que tu radio es "8.33 compliant" o no podrás sintonizar muchas frecuencias modernas.
-* **Squelch**: Es la "puerta de ruido". Ajústalo justo hasta que desaparezca el ruido de fondo ("siseo"). Si lo cierras demasiado, bloquearás señales débiles pero importantes.
+* **Alcance Visual**: Las ondas VHF viajan en línea recta. Si hay una montaña entre la antena y tú, no te oirán. La altura es tu aliada: `d [NM] = 1,23 × √H [pies]` (estación en tierra) y `d [NM] = 1,23 × (√H₁ + √H₂)` para dos estaciones elevadas (con H₁ y H₂ en pies). Los fuselajes de fibra de carbono atenúan las antenas interiores.
+* **Separación 8,33 kHz**: Banda VHF `117,975–137 MHz` (canales hasta `136,990` en 8,33 kHz, `Reg. (UE) 2023/1770`). Asegúrate de que tu radio es «8,33 compliant» (exención nacional en 25 kHz hasta `31-12-2028` en `AIP ENR 1.8-2`, excepto aeródromos de uso público `AD 1.3-1`).
+* **Squelch**: Es la «puerta de ruido». Ajústalo justo hasta que desaparezca el ruido de fondo («siseo»). Si lo cierras demasiado, bloquearás señales débiles pero importantes.
 * **Bloqueo**: En valles profundos, puedes perder contacto con la red de repetidores. Ten previsto un plan de comunicaciones (o un relé con otro avión) si vuelas bajo en montaña.
-* **Frecuencias clave**: 121,500 MHz (emergencia internacional, escucha permanente). 122,600 / 123,375 / 123,400 MHz (vuelo a vela). 123,450 MHz (charla entre pilotos). 123,500 MHz (aeródromo no controlado genérico). FIS regionales: consultar AIP España GEN 3.3.
+* **Frecuencias clave**: `121,500 MHz` (emergencia internacional, escucha permanente). `122,600 / 123,375 / 123,400 / 123,500 MHz` (sub-bandas nacionales `ENR 1.8-2`; muchas asignadas localmente a aeródromos — consultar Guía VFR/VAC). `123,450 MHz` (oficialmente aire-aire en áreas oceánicas/remotas; no saturar en zonas locales). FIS regionales: consultar `AIP España GEN 3.3`.
 * **Transpondedor (XPDR)**: Responde automáticamente al radar secundario (SSR). Códigos: **7000** (VFR estándar), **7600** (fallo de radio — NORDO), **7700** (emergencia activa). Obligatorio en **TMZ** (`SERA.6005(b)`, carta **`ENR 6.11`**) y en las zonas de **`AIP España ENR 1.6`** (**FL145+** en FIR/UIR Madrid, Barcelona y Canarias, y TMAs de Madrid, Zaragoza, Sevilla, Barcelona, Palma, Valencia y Canarias). Si está instalado y operativo, es obligatorio llevarlo encendido en todo momento (**`SERA.13001(a)`**), salvo la exención por suministro eléctrico limitado fuera de zonas obligatorias (**`SERA.13001(c)`**). Botón **IDENT**: solo cuando lo pida el ATC.
 :::

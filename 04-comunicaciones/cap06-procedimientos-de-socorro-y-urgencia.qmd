@@ -34,22 +34,32 @@ El PAN PAN te da prioridad en las comunicaciones. No exige silencio total al res
 
 ## Estructura del mensaje de emergencia
 
-Con el corazón acelerado y las manos ocupadas, puede costar estructurar un mensaje. Pero los servicios de control y salvamento (SAR) necesitan información concreta para localizarte y ayudarte. Esta es la secuencia (@fig-04-cap06-llamada-emergencia):
+Con el corazón acelerado y las manos ocupadas, puede costar estructurar un mensaje. Pero los servicios de control y salvamento (SAR) necesitan información concreta para localizarte y ayudarte. Esta es la secuencia oficial preferente de **`SERA.14095(b)(1)(ii)`** y **`(c)(1)(ii)`** (@fig-04-cap06-llamada-emergencia):
 
-1. **A QUIÉN:** Nombre de la dependencia ATS.
-2. **QUIÉN:** Tipo de aeronave e indicativo completo.
-3. **DÓNDE:** Posición actual, altitud o nivel de vuelo, y rumbo.
-4. **QUÉ PASA:** Naturaleza de la emergencia.
-5. **QUÉ SOLICITA:** Intenciones del piloto y tipo de ayuda requerida.
-6. **PERSONAS:** Personas a bordo (vital para los servicios de rescate).
+1. **A QUIÉN:** Nombre de la dependencia ATS llamada (si el tiempo y las circunstancias lo permiten).
+2. **QUIÉN:** Identificación y tipo de aeronave.
+3. **QUÉ PASA:** Naturaleza del peligro o de la condición de urgencia.
+4. **INTENCIONES:** Intención de la persona al mando (qué vas a hacer y qué asistencia necesitas).
+5. **DÓNDE:** Posición actual, nivel o altitud (en pies o FL ante ATC/FIS) y rumbo.
+6. **PERSONAS Y OTROS DATOS:** Personas a bordo (**POB**) y cualquier otra información útil para el rescate.
 
 *Ejemplo de mensaje de socorro (MAYDAY):*
-*«Mayday, Mayday, Mayday. Madrid Información. Velero ASK-21, EC-EPE. A 5 millas al este de Fuentemilanos, 2.800 metros. Impacto con ave y rotura masiva del timón de profundidad. El piloto y el pasajero van a saltar en paracaídas. 2 personas a bordo.»*
+*«Mayday, Mayday, Mayday. Madrid Información. Velero ASK-21, EC-DPE. Impacto con ave y rotura del timón de profundidad. El piloto y el pasajero vamos a saltar en paracaídas. A 5 millas al este de Fuentemilanos, 9.000 pies QNH, rumbo oeste. Dos personas a bordo.»*
 
 *Ejemplo de mensaje de urgencia (PAN PAN):*
-*«Pan Pan, Pan Pan, Pan Pan. Madrid Información. Velero ASK-21, EC-EPE. Sobre el embalse de Pinilla, 2.200 metros QNH 1018. Pérdida de altura progresiva sin térmica disponible. Planificando aterrizaje fuera de aeródromo en 10 minutos. 2 personas a bordo. Solicito información de campos en el área.»*
+*«Pan Pan, Pan Pan, Pan Pan. Madrid Información. Velero ASK-21, EC-DPE. Pérdida de altura progresiva sin térmica disponible. Planificando aterrizaje fuera de aeródromo en 10 minutos, solicito información de campos en el área. Sobre el embalse de Pinilla, 7.200 pies QNH 1018, rumbo sur. Dos personas a bordo.»*
 
-![Estructura de la llamada de emergencia](imagenes/04-cap06-estructura-emergencia.jpg){#fig-04-cap06-llamada-emergencia}
+![Estructura de la llamada de emergencia. *(CORREGIR: alinear los bloques al orden oficial `SERA.14095(b)(1)(ii)` —estación, identificación, naturaleza, intenciones, posición/nivel/rumbo y personas a bordo—, retirar `e.g.` y «Llamativo» → Indicativo, y limpiar las flechas.)*](imagenes/04-cap06-estructura-emergencia.jpg){#fig-04-cap06-llamada-emergencia .corregir}
+
+### Cancelación de emergencia y fin del silencio de radio (`SERA.14095(b)(5)`)
+
+Si la situación de peligro o urgencia desaparece —por ejemplo, recuperas altura suficiente y aseguras la llegada a un aeródromo— debes **cancelar** tu declaración en la misma frecuencia (`SERA.14095(b)(5)(i)`): transmites una llamada informando de que la condición ha cesado y de tus nuevas intenciones (*«Madrid Información, Eco Charlie Delta Papa Eco, cancelo Pan Pan, térmica asegurada, prosigo hacia Fuentemilanos»*).
+
+En el caso de un **MAYDAY**, el silencio de radio impuesto en la frecuencia **sólo lo levanta la dependencia ATS que controla el tránsito de socorro** (`SERA.14095(b)(5)(iii)`), mediante la frase obligatoria:
+
+*«**TRÁNSITO DE SOCORRO TERMINADO**»* (*«**DISTRESS TRAFFIC ENDED**»*).
+
+Hasta escuchar esa frase, el resto de estaciones mantiene el silencio en la frecuencia.
 
 ## La frecuencia adecuada
 
@@ -69,25 +79,22 @@ Un planeador rara vez provoca una interceptación (**interception**), pero algun
 
 ### Las señales del interceptor
 
-El interceptor se comunica contigo con maniobras, no con palabras. Las tres series que debes reconocer, conforme a la tabla S11-1 de SERA:
+El interceptor se comunica contigo con maniobras, no con palabras. Las tres series que debes reconocer, conforme a la tabla S11-1 de SERA (la serie 1 se ilustra en @fig-04-cap06-interceptacion-serie1):
 
 1. Alabea y enciende y apaga las luces de navegación a intervalos irregulares, desde una posición ligeramente por encima, por delante y normalmente a tu izquierda. Después, vira lentamente en horizontal hacia el rumbo deseado.
 
-«Ha sido interceptado. Sígame.»
-
-Alabea, enciende y apaga las luces de navegación si dispones de ellas, y síguele.
+   * **Significado:** «Ha sido interceptado. Sígame.»
+   * **Tu respuesta:** Alabea, enciende y apaga las luces de navegación si dispones de ellas, y síguele.
 
 2. Se aleja bruscamente de ti con un viraje ascendente de 90° o más, sin cruzar tu línea de vuelo.
 
-«Prosiga.»
-
-Alabea: «Comprendido, lo cumpliré».
+   * **Significado:** «Prosiga.»
+   * **Tu respuesta:** Alabea («Comprendido, lo cumpliré»).
 
 3. Despliega el tren de aterrizaje, lleva los faros de aterrizaje encendidos de forma continua y sobrevuela la pista en servicio.
 
-«Aterrice en este aeródromo.»
-
-Despliega el tren (si es replegable), sigue al interceptor y, tras sobrevolar la pista, aterriza si es seguro.
+   * **Significado:** «Aterrice en este aeródromo.»
+   * **Tu respuesta:** Despliega el tren (si es replegable), sigue al interceptor y, tras sobrevolar la pista, aterriza si es seguro.
 
 Si el interceptor es mucho más rápido que tú —lo será siempre—, la norma ya lo prevé: hará circuitos de hipódromo a tu alrededor y alabeará cada vez que te adelante. No lo interpretes como una señal nueva; sigue siendo la serie 1.
 
@@ -99,7 +106,7 @@ Si te interceptan, aplica de inmediato los cuatro pasos de SERA.11015:
 
 1. **Sigue las instrucciones visuales** del interceptor, interpretándolas y respondiendo según las tablas de señales.
 2. **Notifica**, si es posible, a la dependencia de servicios de tránsito aéreo con la que estés en contacto.
-3. **Intenta la radio**: llamada general en **121,500 MHz**, indicando tu identidad y la índole del vuelo (por ejemplo: *«Aeronave interceptada, velero EC-EPE, vuelo VFR de Fuentemilanos a Santo Tomé, escucho»*).
+3. **Intenta la radio**: llamada general en **121,500 MHz**, indicando tu identidad y la índole del vuelo (por ejemplo: *«Aeronave interceptada, velero EC-DPE, vuelo VFR de Fuentemilanos a Santo Tomé, escucho»*).
 4. **Selecciona 7700 en modo A** en el transpondedor, salvo que el ATS te instruya otra cosa.
 
 ::: {.callout-important title="Normativa"}
@@ -118,12 +125,30 @@ También el interceptado tiene señales propias (tabla S11-2 de SERA): encender 
 Un velero sin luces de navegación tiene pocas opciones de señalización: tu respuesta visible es el **alabeo amplio y claro**. Compensa el resto con la radio (121,500 MHz) y el transpondedor (7700). Y recuerda que la mejor interceptación es la que no ocurre: comprueba los NOTAM y el estado de las zonas P y R antes de cada vuelo de travesía.
 :::
 
+### Ejercicios de socorro y urgencia
+
+::: {.ejercicio}
+**Ejercicio 1 — Redacción de una llamada de urgencia (`SERA.14095`).**
+
+Vuelas en el biplaza `EC-DPE` en contacto con Madrid Información. Tu pasajero sufre un mareo intenso que te obliga a regresar cuanto antes a Fuentemilanos; estás a 12 millas al norte de Segovia, a 6.000 pies QNH, rumbo `180°`. ¿En qué frecuencia llamas, qué señal usas y cuál es el mensaje completo en el orden de `SERA.14095(c)(1)(ii)`?
+
+**Solución.** Permaneces en la frecuencia de Madrid Información (no cambies a `121,500` estando en contacto) y declaras **PAN PAN** (urgencia, sin peligro inminente): *«Pan Pan, Pan Pan, Pan Pan. Madrid Información, velero EC-DPE. Indisposición médica del pasajero. Regreso directo a Fuentemilanos, solicito prioridad y tráfico en ruta. A 12 millas al norte de Segovia, 6.000 pies QNH, rumbo uno ocho cero. Dos personas a bordo.»*
+:::
+
+::: {.ejercicio}
+**Ejercicio 2 — Cancelación y fin del silencio de radio (`SERA.14095(b)(5)`).**
+
+Escuchas un `MAYDAY` en tu frecuencia y el controlador impone silencio con *«CESE DE TRANSMITIR — MAYDAY»*. Diez minutos después la aeronave en peligro aterriza a salvo y lo notifica. ¿Puedes reanudar ya tus llamadas normales?
+
+**Solución.** **No**, hasta que la dependencia ATS que controla el tránsito de socorro levante expresamente el silencio de radio con la frase reglamentaria **«TRÁNSITO DE SOCORRO TERMINADO»** (*«DISTRESS TRAFFIC ENDED»*).
+:::
+
 ::: {.postit}
 **Resumen del capítulo: procedimientos de socorro y urgencia**
 
-* **MAYDAY (x3)**: Exclusivo para situaciones de peligro **GRAVE E INMINENTE** con riesgo vital (fuego, colisión, fallo estructural). Otorga prioridad absoluta e impone silencio total de radio al resto de tráficos.
-* **PAN PAN (x3)**: Situación de **URGENCIA**. Requiere asistencia prioritaria (enfermo a bordo, desorientación, avería no crítica) pero no existe riesgo inmediato de accidente. Pide prioridad, no silencio total.
-* **Estructura del mensaje**: A QUIÉN (Estación) + QUIÉN (Indicativo) + DÓNDE (Posición) + QUÉ PASA (Problema) + QUÉ SOLICITA (Intenciones y asistencia).
-* **Frecuencia recomendada**: La mejor frecuencia es aquella donde el vuelo ya está establecido en contacto. Si falla o no hay respuesta, pasar a la frecuencia internacional de emergencia 121.500 MHz.
+* **MAYDAY (×3)**: Peligro **grave y/o inminente** con necesidad de ayuda inmediata (`SERA.14095(a)(1)(i)`: fuego, colisión, fallo estructural, incapacitación). Otorga prioridad absoluta e impone silencio total de radio al resto de tráficos hasta que el ATS emita **«TRÁNSITO DE SOCORRO TERMINADO»** (*DISTRESS TRAFFIC ENDED*).
+* **PAN PAN (×3)**: Situación de **urgencia**. Requiere asistencia prioritaria (enfermo a bordo, desorientación, avería no crítica) pero no existe peligro grave e inminente. Pide prioridad, no silencio total. Si la situación cesa, cancélalo en la misma frecuencia (`SERA.14095(b)(5)`).
+* **Estructura del mensaje (`SERA.14095`)**: A QUIÉN (Estación) + QUIÉN (Identificación) + QUÉ PASA (Naturaleza) + INTENCIONES (Piloto y asistencia) + DÓNDE (Posición, nivel/altitud y rumbo) + **PERSONAS A BORDO (POB)** y otros datos útiles.
+* **Frecuencia recomendada**: La mejor frecuencia es aquella donde el vuelo ya está establecido en contacto. Si falla o no hay respuesta, pasar a la frecuencia internacional de emergencia 121,500 MHz.
 * **Interceptación (SERA.11015)**: interceptor alabeando por delante y a tu izquierda = «Sígame» (responde alabeando y siguiéndole); viraje ascendente brusco de 90° o más = «Prosiga»; tren desplegado y faros encendidos sobre la pista = «Aterrice en este aeródromo». Procedimiento: seguir las instrucciones visuales + notificar al ATS + llamada en 121,500 MHz + squawk 7700. **Las instrucciones del interceptor prevalecen sobre cualquier otra fuente, incluido el ATC**, mientras se solicita aclaración. A bordo debe llevarse copia de las señales (SAO.GEN.155).
 :::

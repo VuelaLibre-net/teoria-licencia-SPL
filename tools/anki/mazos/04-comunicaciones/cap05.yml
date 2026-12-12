@@ -39,16 +39,19 @@ tarjetas:
       {{c3::aeródromo peligroso}}; destellos verdes = {{c4::regrese para
       aterrizar (permiso de aterrizaje diferido)}}; destellos blancos =
       {{c5::aterrice en este aeródromo y diríjase a la plataforma (permiso
-      diferido)}}.
+      diferido)}}; pirotécnica roja = {{c6::no aterrice por el momento}}.
 
   - id: senales-de-luces-en-tierra
     tipo: basica
-    anverso: En **tierra**, ¿qué significan verde fija y destellos verdes?
+    anverso: En **tierra**, ¿qué significan las señales luminosas de la torre (SERA)?
     reverso: |
-      **Verde fija: autorizado para despegar. Destellos verdes: autorizado para
-      rodar.**
+      * **Verde fija:** autorizado para despegar.
+      * **Roja fija:** alto.
+      * **Destellos verdes:** autorizado para rodar.
+      * **Destellos rojos:** apártese del área de aterrizaje en uso.
+      * **Destellos blancos:** regrese al punto de partida en el aeródromo.
 
-      Ojo: no significan lo mismo que en vuelo.
+      Ojo: tienen significados distintos a las señales en vuelo.
 
   - id: acusar-recibo-de-senal-luminosa
     tipo: basica

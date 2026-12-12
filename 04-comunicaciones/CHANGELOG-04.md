@@ -51,6 +51,30 @@ rompe la compilación.
 * **cap02 y cap07, figuras graves (`TEC-01`, `TEC-03`, `TEC-04`)** — se activa el filtro
   `figura-corregir.lua` en `_quarto.yml` y se marcan con `.corregir` las tres figuras manuales
   prioritarias mientras se rehacen.
+* **cap01, cap03, cap07, Glosario y Anki (`NOR-07`)** — se actualiza la banda VHF aeronáutica a
+  `117,975–137,000 MHz` (canales hasta `136,975 MHz` en 25 kHz y hasta `136,990` en 8,33 kHz).
+* **cap01, Glosario y Anki (`NOR-08`, `NOR-09`)** — se atribuye la colación a `SERA.8015(e)`
+  (añadiendo autorizaciones de ruta, espera a distancia y niveles de transición), las grabaciones de
+  30 días al Reg. (UE) 2017/373 (`ATS.OR.455`) y el AIREP exclusivamente a `SERA.12005`; se precisa
+  el sufijo «Radio» frente a dependencias ATS (`cap01`) y «zona de control (CTR)» (`cap02`).
+* **cap02, cap07 y Anki (`NOR-10`)** — se incorporan al cuerpo de `cap02` los plazos FPL (60 min) y
+  AFIL (10 min, `SERA.4001(d)(4)` / `AIP ENR 1.10`); en `cap07` se añade la exclusión de aeródromos
+  de uso público (`AD 1.3-1`) en la exención de 25 kHz, se retira la atribución falsa a `GEN 3.4` y
+  se aclara el ámbito local de las frecuencias y el uso oficial de `123,450 MHz`.
+* **cap03, cap06 y Anki (`NOR-11`)** — se corrige el literal de silencio radio a `CESE DE
+  TRANSMITIR — MAYDAY`, se alinea la estructura de llamada de emergencia al orden preferente de
+  `SERA.14095(b)(1)(ii)` recuperando «personas a bordo» en resumen y Anki, se ajusta la definición
+  de MAYDAY y se incorpora la cancelación de emergencia y `TRÁNSITO DE SOCORRO TERMINADO`
+  (`DISTRESS TRAFFIC ENDED`).
+* **cap01–cap07 y Anki (`PED-01`, `PED-02`, `PED-03`, `SYL-01`, `COH-02`, `COH-03`, `TEC-05`)** — se
+  añaden 8 ejercicios prácticos (`cap01`, `cap03`, `cap05`, `cap06`), recuadro de convivencia
+  metros/pies unificando a pies las llamadas ATC/FIS, fraseología ampliada (`SERA.14045`/`14075`),
+  ejemplos de ATIS (en inglés según `AIP GEN 3.4`) y AIREP especial, vocabulario de nubes/techo,
+  fórmula VHF de dos estaciones elevadas $1{,}23(\sqrt{H_1}+\sqrt{H_2})$ y nota sobre fibra de
+  carbono; se alinean post-it y Anki (unidades `[NM]`/`[pies]`, CAVOK completo, señales luminosas
+  completas, `November`, `EC-DPE`, torno y `SERA.3210(c)(2)(iv)`), se unifica el tuteo, se citan
+  `@fig-04-cap06-interceptacion-serie1` y `@tbl-tabla-alfabeto-fonetico`, se sangra la lista de
+  interceptación y se marcan con `.corregir` las seis figuras de `TEC-05`.
 * **cap04, VOLMET, y su glosario y tarjeta Anki** — decía que difunde «METAR, TAF y SIGMET».
   El VOLMET español difunde el informe MET, el QNH y la tendencia (AIP España GEN 3.5, §7); en
   otros países puede incluir también TAF y SIGMET. Encontrado en la auditoría del libro 03.

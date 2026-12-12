@@ -64,15 +64,33 @@ A veces el fallo es solo del receptor: tu voz sale al exterior con normalidad, p
 
 La idea es simple: sigues transmitiendo posición e intenciones en la frecuencia correcta, pero cada mensaje va precedido de un aviso:
 
-*«Transmitiendo a ciegas debido a fallo del receptor. Transmitiendo a ciegas. Torre de San Javier, planeador EC-EPE, a 5 millas del punto Sierra a 2.000 pies, intención entrar en zona y proceder a inicial de pista 23 para toma completa. Próxima transmisión prevista a las uno dos cuatro cinco.»*
+*«Transmitiendo a ciegas debido a fallo del receptor. Transmitiendo a ciegas. Torre de San Javier, planeador EC-DPE, a 5 millas del punto Sierra a 2.000 pies, intención entrar en zona y proceder a inicial de pista 23 para toma completa. Próxima transmisión prevista a las uno dos cuatro cinco.»*
 
 Conforme a **`SERA.14085(b)`**, transmite cada mensaje completo **dos veces**, informa de tus **intenciones** y comunica siempre la **hora prevista de tu siguiente transmisión**. Sin acuse de recibo, la repetición es tu única garantía de que llegue entero. Repite además el aviso en cada cambio de tramo del circuito o al iniciar el descenso en final: el controlador puede estar recibiéndote perfectamente en tierra y coordinando el tráfico a partir de lo que narras, aunque tú no puedas confirmarlo.
+
+### Ejercicios ante fallo de comunicaciones
+
+::: {.ejercicio}
+**Ejercicio 1 — Señales luminosas y acuse de recibo (`SERA Apéndice 1`).**
+
+Te quedas NORDO cerca de un aeródromo controlado sin alternativa cercana. Tras seleccionar `7600`, la Torre te emite una **serie de destellos verdes** en vuelo y, minutos después, cuando ya estás virando a final, ves una **luz verde fija**. ¿Qué significa cada señal y cómo acusas recibo de la segunda?
+
+**Solución.** La serie de destellos verdes significa «Regrese para aterrizar» (pero **todavía no** autoriza el aterrizaje: el permiso queda diferido). La luz verde fija sí te autoriza a aterrizar. Como ya estás en el tramo final, **no alabeas** para acusar recibo: `SERA Apéndice 1, §3.1.2` excluye expresamente el alabeo en los tramos base y final de la aproximación por seguridad.
+:::
+
+::: {.ejercicio}
+**Ejercicio 2 — Transmisión a ciegas (`SERA.14085(b)`).**
+
+Sospechas que solo ha fallado el receptor de tu radio mientras vuelas el planeador `EC-DPE` a las 14:10 UTC, a 4 millas al sur de un campo controlado a 2.500 pies QNH, con intención de incorporarte al circuito de pista 27 y emitir de nuevo a las 14:15 UTC. Redacta la transmisión a ciegas.
+
+**Solución.** *«Transmitiendo a ciegas debido a fallo del receptor. Transmitiendo a ciegas. [Dependencia], planeador Eco Charlie Delta Papa Eco, a 4 millas al sur, 2.500 pies QNH, intención entrar en circuito pista 27 para toma completa. Próxima transmisión prevista a las uno cuatro uno cinco.»* El mensaje completo se repite **dos veces** y se actualiza en cada cambio de tramo.
+:::
 
 ::: {.postit}
 **Resumen del capítulo: fallo de comunicaciones**
 
-* **Código 7600**: Al confirmar el fallo de radio, seleccione 7600 en el transpondedor. La aeronave aparecerá destacada en la pantalla del radar secundario (SSR) como situación NORDO.
+* **Código 7600**: Al confirmar el fallo de radio, selecciona 7600 en el transpondedor. La aeronave aparecerá destacada en la pantalla del radar secundario (SSR) como situación NORDO.
 * **Procedimiento en vuelo**: Antes de declarar fallo, intenta restablecer contacto en el canal previo, en otro canal de ruta o con otras dependencias/aeronaves por todos los medios disponibles (`SERA.14083`). Mantén VMC y aterriza preferentemente en un aeródromo no controlado. Si debes acudir a uno controlado, sobrevuela la Torre por zona no operativa, efectúa balanceos de alas y observa las señales de luces. Notifica por teléfono en cuanto tomes tierra.
-* **Señales de luces (SERA)**: *Verde fija* (vuelo) = autorizado a aterrizar. *Roja fija* (vuelo) = ceda el paso. *Destellos rojos* (vuelo) = aeródromo peligroso. *Destellos verdes* (vuelo) = regrese para aterrizar (permiso de aterrizaje diferido). *Destellos blancos* (vuelo) = aterrice en este aeródromo y diríjase a la plataforma (permiso diferido). Las señales equivalentes en tierra tienen significados distintos: *verde fija* = autorizado para despegar; *destellos verdes* = autorizado para rodar.
+* **Señales de luces (SERA)**: En **vuelo**: *verde fija* = autorizado a aterrizar; *roja fija* = ceda el paso; *destellos verdes* = regrese para aterrizar (permiso diferido); *destellos rojos* = aeródromo peligroso, no aterrice; *destellos blancos* = aterrice en este aeródromo y diríjase a la plataforma (permiso diferido); *pirotécnica roja* = no aterrice por el momento. En **tierra**: *verde fija* = autorizado para despegar; *roja fija* = alto; *destellos verdes* = autorizado para rodar; *destellos rojos* = apártese del área de aterrizaje; *destellos blancos* = regrese al punto de partida.
 * **Transmisión a ciegas**: Si solo falla el receptor, transmite posición e intenciones en la frecuencia correcta precediendo el mensaje con «Transmitiendo a ciegas debido a fallo del receptor», repítelo completo dos veces e indica siempre la **hora prevista de la siguiente transmisión** (`SERA.14085(b)`). Repítelo en cada cambio de tramo.
 :::

@@ -80,6 +80,14 @@ Si el FIS o el ATC lo requieren, añades:
 En travesías en planeador, actualiza tu posición al FIS siempre que te apartes significativamente de tu ruta prevista o cambies de sector. Un FIS informado puede coordinar con mayor rapidez una búsqueda si dejases de contactar.
 :::
 
+## Correcciones, repeticiones y terminación de comunicaciones (`SERA.14075`)
+
+En vuelo real cometerás pequeños lapsus al hablar o perderás parte de un mensaje por interferencias. `SERA.14075` fija las frases exactas para resolverlo sin rodeos:
+
+* **Corregir un error sobre la marcha (`SERA.14075(c)`):** si te equivocas mientras transmites, di **«Corrección»**, repite el último grupo o frase correcta y continúa con la versión correcta. Si conviene rehacer todo el mensaje, usa **«Corrección, repito…»**.
+* **Pedir una repetición parcial (`SERA.14075(c)`):** cuando sólo se ha perdido un tramo de un mensaje largo, no hagas repetir todo: pide **«Repita todo lo anterior a…»**, **«Repita todo lo posterior a…»** o **«Repita entre… y…»**.
+* **Terminar una comunicación (`SERA.14075(b)`):** la conversación con una dependencia ATS concluye cuando la dependencia cierra con su indicativo (o al colacionar tú la última instrucción). Para indicar que no necesitas respuesta adicional se emplea **«Terminado»** (*Out*) —nunca en combinación con «Cambio» (*Over*)—; en radiotelefonía VHF aeronáutica ordinaria suele omitirse.
+
 ## Llamadas simultáneas y espera en frecuencia
 
 Cuando dos aeronaves transmiten a la vez, las señales se superponen y lo que llega al otro lado es audio distorsionado o ininteligible. Eso es el **bloqueo mutuo**.
@@ -109,13 +117,13 @@ Las consecuencias son graves:
 
 El remedio es simple: **comprobación visual después de cada transmisión** (@fig-04-cap03-luz-tx). La mayoría de radios de panel tienen un indicador **TX** en pantalla que se ilumina mientras transmites. Comprueba siempre que **se apaga** al soltar el botón.
 
-![Comprobación del indicador de transmisión (TX)](imagenes/04-cap03-luz-tx.jpg){#fig-04-cap03-luz-tx}
+![Comprobación del indicador de transmisión (TX). *(CORREGIR: arreglar los diales corruptos del anemómetro y del altímetro, y pasar el texto de usted a tuteo.)*](imagenes/04-cap03-luz-tx.jpg){#fig-04-cap03-luz-tx .corregir}
 
 ## Jerarquía y prioridad de mensajes
 
 No todos los mensajes son iguales. La OACI establece un orden de prioridad claro para que lo más urgente siempre pase primero:
 
-1. **Mensajes de SOCORRO (MAYDAY)**: Prioridad absoluta. Indican que la aeronave o las personas a bordo están en peligro grave e inminente —fuego, rotura estructural, emergencia médica extrema— y necesitan ayuda inmediata. Si escuchas un Mayday, calla. Silencio total en esa frecuencia, salvo que la aeronave en peligro se dirija a ti o que estés en posición de retransmitir su llamada a una torre lejana. La frase para imponer el silencio es: *«Cesen transmisiones, Mayday»* (*«Stop transmitting, Mayday»*).
+1. **Mensajes de SOCORRO (MAYDAY)**: Prioridad absoluta. Indican que la aeronave o las personas a bordo están en peligro grave e inminente —fuego, rotura estructural, emergencia médica extrema— y necesitan ayuda inmediata. Si escuchas un Mayday, calla. Silencio total en esa frecuencia, salvo que la aeronave en peligro se dirija a ti o que estés en posición de retransmitir su llamada a una torre lejana. La frase reglamentaria para imponer el silencio (`SERA.14095(b)(3)(i)`) es: *«CESE DE TRANSMITIR — MAYDAY»* (*«STOP TRANSMITTING — MAYDAY»*).
 2. **Mensajes de URGENCIA (PAN PAN)**: Segunda prioridad. Hay un problema serio —motor fallando en un motovelero que aún vuela, pérdida de posición crítica, pasajero indispuesto sin riesgo vital inmediato— pero no se necesita salvamento en ese segundo exacto. Da prioridad sobre el tráfico ordinario y exige no interferir, aunque sin el silencio total que impone el Mayday.
 3. **Comunicaciones de radiogoniometría (VDF)**: Peticiones de rumbo, marcación o demora magnética (solicitudes de QDM o QDR).
 4. **Mensajes de seguridad de vuelo**: Avisos de tráfico ATC, separación e información meteorológica urgente (SIGMET/AIRMET).
@@ -123,7 +131,7 @@ No todos los mensajes son iguales. La OACI establece un orden de prioridad claro
 6. **Comunicaciones de regularidad del vuelo**: Cierre de plan de vuelo, confirmaciones de posición y coordinaciones operativas.
 
 ::: {.callout-important title="Normativa"}
-La transmisión maliciosa o falsa de señales de emergencia (Mayday / Pan Pan) no es una broma: en España, si hace movilizar a los servicios de salvamento, es un delito castigado con prisión o multa (Código Penal, art. 561), además del riesgo operacional real que genera al desviar recursos de emergencia. Utilícelas exclusivamente cuando la situación real lo requiera.
+La transmisión maliciosa o falsa de señales de emergencia (Mayday / Pan Pan) no es una broma: en España, si hace movilizar a los servicios de salvamento, es un delito castigado con prisión o multa (Código Penal, art. 561), además del riesgo operacional real que genera al desviar recursos de emergencia. Utilízalas exclusivamente cuando la situación real lo requiera.
 :::
 
 ## Técnica de micrófono
@@ -136,7 +144,7 @@ Usar bien el micrófono del casco (**headset**) o el de perilla (**boom mic**) e
 
 ## Equipos de radio
 
-Las radios VHF aeronáuticas van de **118 MHz a 136,975 MHz** con modulación de amplitud (AM). Hay dos tipos según cómo van instaladas:
+Las radios VHF aeronáuticas operan en la banda de **117,975 MHz a 137,000 MHz** (canales de voz de `118,000` a `136,975 MHz` en 25 kHz y hasta el canal `136,990` en 8,33 kHz) con modulación de amplitud (AM). Hay dos tipos según cómo van instaladas:
 
 **Radio de panel** (**panel-mounted**): fija en el tablero, conectada a la antena exterior de la aeronave. Más potencia (6–10 W típicamente), mejor alcance y controles más cómodos en vuelo. Es el estándar en planeadores biplaza y monoplazas de competición.
 
@@ -152,15 +160,34 @@ Las radios VHF aeronáuticas van de **118 MHz a 136,975 MHz** con modulación de
 
 Los detalles técnicos y la normativa sobre el espaciado de canales VHF se desarrollan en el capítulo 7. Como regla práctica para la operación: comprueba que tu equipo es **8,33 kHz compliant** antes de volar — una radio de 25 kHz no puede sintonizar la mayoría de frecuencias modernas del ATC europeo. En la práctica, ese requisito se reconoce por el marcado **ETSO-2C169a** (o su revisión vigente **ETSO-2C169b**), el estándar técnico europeo de EASA que certifica una radio VHF para el espaciado de 8,33 kHz.
 
+### Ejercicios de procedimientos operativos
+
+::: {.ejercicio}
+**Ejercicio 1 — Reporte de posición al FIS.**
+
+Vuelas el planeador `EC-DPE` en travesía hacia el norte. Acabas de pasar sobre el embalse de Linares a 6.500 pies QNH a las 13:15 UTC y estimas cruzar sobre Aranda a las 13:40 UTC. Formula tu reporte de posición a Madrid Información.
+
+**Solución.** *«Madrid Información, Eco Charlie Delta Papa Eco, sobre el embalse de Linares a uno cinco, seis mil quinientos pies QNH, estimado Aranda a cuatro cero.»* Contiene los tres elementos obligatorios (identificativo, posición, altitud con referencia) más hora UTC y siguiente punto estimado.
+:::
+
+::: {.ejercicio}
+**Ejercicio 2 — Corrección y repetición parcial (`SERA.14075(c)`).**
+
+Al colacionar un QNH dices «uno cero dos uno» cuando en realidad era `1012`, y en la siguiente transmisión del controlador un chasquido te impide oír la última parte a partir de la palabra «notifique». ¿Qué frases empleas?
+
+**Solución.** Para corregirte sobre la marcha: *«QNH uno cero dos uno, corrección, uno cero uno dos, Eco Papa Eco.»* Para pedir sólo el tramo perdido: *«Repita todo lo posterior a “notifique”, Eco Papa Eco.»*
+:::
+
 ::: {.postit}
 **Resumen del capítulo: procedimientos operativos generales**
 
-* **Esquema de llamada**: A quién → Quién soy → Dónde estoy → Qué necesito. Al colacionar, el indicativo va al final. En autoinformación, el indicativo va al principio.
+* **Esquema de llamada**: A quién → Quién soy → Dónde estoy → Qué necesito. Al colacionar, el indicativo va al final. En autoinformación, el indicativo va al principio. Abreviación: primer carácter + al menos dos últimas letras (`SERA.14050(b)(1)`), solo tras iniciarlo la dependencia.
 * **Prueba de radio (radio check)**: Realízala solo si tienes dudas sobre la integridad del equipo. Usa la escala de legibilidad del 1 (ilegible) al 5 (perfecto): «Le recibo 5».
 * **Reportes de posición**: Identificativo + posición + altitud (QNH o FL). En travesía añade hora UTC y siguiente punto estimado. Actualiza al FIS si te apartas de tu ruta.
+* **Correcciones y repeticiones (`SERA.14075`)**: «Corrección» (o «Corrección, repito…») para enmendar un error en vuelo; «Repita todo lo anterior/posterior a…» o «Repita entre… y…» para recuperar solo el fragmento perdido.
 * **Llamadas simultáneas**: Si la frecuencia está activa, espera. Tras una llamada sin respuesta, aguarda 10 segundos antes de reintentar. El ATC decide el turno cuando varias aeronaves llaman a la vez.
 * **Micrófono bloqueado**: Comprueba que la luz TX se apaga al soltar el PTT. Un PTT atascado anula la frecuencia para todos los usuarios.
-* **Prioridad de mensajes**: SOCORRO (Mayday) tiene prioridad absoluta e impone silencio total; URGENCIA (Pan Pan) pide prioridad sin exigir ese silencio. Ante un Mayday ajeno, calla salvo que puedas asistir o retransmitir.
+* **Prioridad de mensajes**: SOCORRO (Mayday) tiene prioridad absoluta e impone silencio total («CESE DE TRANSMITIR — MAYDAY»); URGENCIA (Pan Pan) pide prioridad sin exigir ese silencio. Ante un Mayday ajeno, calla salvo que puedas asistir o retransmitir.
 * **Técnica de micrófono**: Micrófono cerca de los labios pero sin tocarlos. Volumen normal y constante. Gritar satura la señal y reduce la inteligibilidad.
 * **Equipos de radio**: Panel (6–10 W, antena exterior) o portátil (1–5 W, respaldo). Obligatorio espaciado 8,33 kHz (Reglamento de Ejecución (UE) 2023/1770); el marcado **ETSO-2C169a** (o la revisión vigente **ETSO-2C169b**) certifica que la radio cumple esa canalización.
 :::
