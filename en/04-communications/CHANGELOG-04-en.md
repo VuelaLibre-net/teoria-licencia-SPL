@@ -22,7 +22,18 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 * **cap04, SIGMET** — the 6-hour validity applies to volcanic ash and tropical cyclones, not to oceanic areas (Part-MET, MET.OR.250(c)).
 * **Glossary, TAF** — 9, 24 or 30 hours; in Spain, 24 or 30, renewed every 6 hours.
 * **Bibliography** — Annex 3 joins the ICAO annexes most relevant to the glider pilot; the editions of the Glider Flying Handbook (2024), the Easy Access Rules for Sailplanes (September 2020 revision) and Reichmann's Spanish edition (Paraninfo, 1992) are given. Ported from the Spanish edition.
+* **cap02, visual reporting points figure (`TEC-01`)** — replaced `04-cap02-puntos-notificacion.jpg` with an annotated official PNG excerpt of *AIP Spain AD 2-LESA VAC 1.1* (`ENAIRE, WEF 04-SEP-25, AIRAC AMDT 08/25`, for training only) highlighting the five visual reporting points (`N`, `N-1`, `S`, `E`, `E-1`), and removed the `.corregir` marker.
+* **cap02** — fixed residual emergency-code cross-reference (`chapter 7` → `chapters 5 and 6`).
 * **Acknowledgements** — the ✓ legend now says that the review is an instructor's judgement and does not certify every technical or regulatory statement; the sentence on the classic manuals no longer runs into the list of names.
+
+### Changed
+
+* **cap01–cap07** — moved detailed regulatory citations (articles, paragraphs, regulations and AIP sections) into consistent footnotes without repeating them in exercises or chapter summaries, broke up dense legal paragraphs (number exceptions in `cap01`, flight plan rules in `cap02`, 8.33 kHz exemption and transponder rules in `cap07`), and aligned typography across all seven chapters without altering obligations, figures or exceptions.
+
+### Layout and production
+
+* **Chapter summary block (`.postit`)** — `_extensions/orange-book-es/postit.lua` wraps `.postit` titles and bold subheadings in `block(sticky: true)` to prevent widowed titles at the bottom of a page (shared across all books).
+* **cap02, cap03, cap04 and cap06** — fixed numbered list indentation for winch launch (`cap02`) and added paragraph breaks in radio dialogue examples.
 
 ## [0.8.3] — 21 November 2026
 

@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap06-procedimientos-de-socorro-y-urgencia.qmd
-origen-commit: 54b6100
+origen-commit: efe6a77
 ---
 
 # Distress and urgency procedures
@@ -11,7 +11,7 @@ origen-commit: 54b6100
 
 **MAYDAY** is the highest-priority word in aeronautical radio. It comes from the French *m'aider*, “help me”, pronounced the English way.
 
-Use it when there is **grave and imminent danger and you need immediate assistance**. The lives of the occupants or the integrity of the glider are at risk right now.
+Use it when there is **grave and imminent danger and you need immediate assistance**.^[Commission Implementing Regulation (EU) No 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.14095(a)(1)(i).] The lives of the occupants or the integrity of the glider are at risk right now.
 
 In a glider that means fire on board, severe structural failure (canopy, rudder, wing), medical incapacitation of the pilot, or a loss of height with no field available that demands action now.
 
@@ -20,7 +20,7 @@ The word is repeated **three times** so that it stands out from normal traffic a
 “Mayday, Mayday, Mayday…” (*the same in Spanish*)
 
 ::: {.callout-warning title="Safety"}
-The malicious or false transmission of a MAYDAY distress message mobilises the State's search and rescue (SAR) resources. In Spain, simulating a danger or an accident that causes the rescue services to be mobilised is a **criminal offence**, punishable by imprisonment of three months and one day to one year or by a fine (Código Penal, the Spanish Criminal Code, Article 561).
+The malicious or false transmission of a MAYDAY distress message mobilises the State's search and rescue (SAR) resources. In Spain, simulating a danger or an accident that causes the rescue services to be mobilised is a **criminal offence**, punishable by imprisonment of three months and one day to one year or by a fine.^[Código Penal (Spanish Criminal Code), Article 561.]
 :::
 
 ::: {.callout-important title="Regulation"}
@@ -39,7 +39,7 @@ PAN PAN gives you priority in communications. Unlike MAYDAY, it does not require
 
 ## The structure of the emergency message
 
-With your heart racing and your hands busy, it can be hard to structure a message. But the control and rescue (SAR) services need specific information to find you and help you. This is the preferred official sequence of **`SERA.14095(b)(1)(ii)`** and **`(c)(1)(ii)`** (@fig-04-cap06-llamada-emergencia):
+With your heart racing and your hands busy, it can be hard to structure a message. But the control and rescue (SAR) services need specific information to find you and help you. This is the preferred official sequence under SERA^[SERA.14095(b)(1)(ii) and (c)(1)(ii).] (@fig-04-cap06-llamada-emergencia):
 
 1. **WHOM:** the name of the ATS unit addressed (time and circumstances permitting).
 2. **WHO:** aircraft identification and type.
@@ -49,18 +49,20 @@ With your heart racing and your hands busy, it can be hard to structure a messag
 6. **PERSONS AND OTHER DATA:** persons on board (**POB**) and any other information useful for rescue.
 
 *Example of a distress message (MAYDAY):*
+
 “Mayday, Mayday, Mayday. Madrid Information. Glider ASK-21, EC-DPE. Bird strike and failure of the elevator. Pilot and passenger bailing out. 5 miles east of Fuentemilanos, 9,000 feet QNH, heading west. Two persons on board.” (*Mayday, Mayday, Mayday. Madrid Información. Velero ASK-21, EC-DPE. Impacto con ave y rotura del timón de profundidad. El piloto y el pasajero vamos a saltar en paracaídas. A 5 millas al este de Fuentemilanos, 9.000 pies QNH, rumbo oeste. Dos personas a bordo.*)
 
 *Example of an urgency message (PAN PAN):*
+
 “Pan Pan, Pan Pan, Pan Pan. Madrid Information. Glider ASK-21, EC-DPE. Gradual loss of height, no thermal available. Planning an outlanding in 10 minutes, request information on fields in the area. Over the Pinilla reservoir, 7,200 feet QNH 1018, heading south. Two persons on board.” (*Pan Pan, Pan Pan, Pan Pan. Madrid Información. Velero ASK-21, EC-DPE. Pérdida de altura progresiva sin térmica disponible. Planificando aterrizaje fuera de aeródromo en 10 minutos, solicito información de campos en el área. Sobre el embalse de Pinilla, 7.200 pies QNH 1018, rumbo sur. Dos personas a bordo.*)
 
 ![The structure of the emergency call. *(FIX: align blocks to `SERA.14095(b)(1)(ii)` order —station, identification, nature, intentions, position/level/heading and persons on board—, remove `e.g.` and Spanish mistranslation «Llamativo», and clean up arrows.)*](imagenes/04-cap06-estructura-emergencia.jpg){#fig-04-cap06-llamada-emergencia .corregir}
 
-### Cancelling an emergency and ending radio silence (`SERA.14095(b)(5)`)
+### Cancelling an emergency and ending radio silence
 
-If the distress or urgency condition ceases to exist —for example, you find a climb and can comfortably reach an aerodrome— you must **cancel** your call on the same frequency (`SERA.14095(b)(5)(i)`), stating that the condition has ended and giving your new intentions (“Madrid Information, Echo Charlie Delta Papa Echo, cancel Pan Pan, safe climb established, proceeding to Fuentemilanos”).
+If the distress or urgency condition ceases to exist —for example, you find a climb and can comfortably reach an aerodrome— you must **cancel** your call on the same frequency,^[SERA.14095(b)(5)(i).] stating that the condition has ended and giving your new intentions (“Madrid Information, Echo Charlie Delta Papa Echo, cancel Pan Pan, safe climb established, proceeding to Fuentemilanos”).
 
-In a **MAYDAY**, radio silence on the frequency may be lifted **only by the ATS unit controlling the distress traffic** (`SERA.14095(b)(5)(iii)`), using the mandatory phrase:
+In a **MAYDAY**, radio silence on the frequency may be lifted **only by the ATS unit controlling the distress traffic**,^[SERA.14095(b)(5)(iii).] using the mandatory phrase:
 
 **“DISTRESS TRAFFIC ENDED”** (*«TRÁNSITO DE SOCORRO TERMINADO»*).
 
@@ -80,11 +82,11 @@ That frequency is monitored continuously by airliners in the cruise, military ai
 
 ## Interception: if a fighter appears beside you
 
-A glider rarely triggers an **interception**, but it has happened: infringing an active prohibited or restricted area, crossing a CTR without a clearance or appearing as an unidentified return near a sensitive area can make air defence send a military aircraft to identify you. **Book 1 — Air Law and ATC Procedures** already warns you about that risk when it covers P and R areas; here you will learn the signals and the right response. It is not a frill of the syllabus: the rules require you to carry a copy of these signals on board (SAO.GEN.155, see **Book 6 — Operational Procedures**, chapter 1).
+A glider rarely triggers an **interception**, but it has happened: infringing an active prohibited or restricted area, crossing a CTR without a clearance or appearing as an unidentified return near a sensitive area can make air defence send a military aircraft to identify you. **Book 1 — Air Law and ATC Procedures** already warns you about that risk when it covers P and R areas; here you will learn the signals and the right response. It is not a frill of the syllabus: the rules require you to carry a copy of these signals on board.^[Commission Implementing Regulation (EU) 2018/1976 (Part-SAO), SAO.GEN.155; see Book 6 — Operational Procedures, chapter 1.]
 
 ### The interceptor's signals
 
-The interceptor communicates with you by manoeuvres, not words. The three series you must recognise, as set out in SERA Table S11-1 (Series 1 is shown in @fig-04-cap06-interceptacion-serie1):
+The interceptor communicates with you by manoeuvres, not words. The three series you must recognise under SERA^[SERA.11015, Table S11-1.] (Series 1 is shown in @fig-04-cap06-interceptacion-serie1):
 
 1. It rocks its wings and flashes its navigation lights at irregular intervals, from a position slightly above, ahead of and normally to your left. Then it makes a slow level turn onto the desired heading.
 
@@ -107,7 +109,7 @@ If the interceptor is much faster than you (and it always will be), the rules al
 
 ### What you must do
 
-If you are intercepted, apply the four steps of SERA.11015 at once:
+If you are intercepted, apply these four steps at once:^[SERA.11015.]
 
 1. **Follow the interceptor's visual instructions**, interpreting them and responding according to the signal tables.
 2. **Notify**, if possible, the air traffic services unit you are in contact with.
@@ -115,7 +117,7 @@ If you are intercepted, apply the four steps of SERA.11015 at once:
 4. **Select Mode A, code 7700** on the transponder, unless ATS instructs you otherwise.
 
 ::: {.callout-important title="Regulation"}
-SERA.11015(c): “If any instructions received by radio from any sources conflict with those given by the intercepting aircraft by visual signals, the intercepted aircraft shall request immediate clarification while continuing to comply with the visual instructions given by the intercepting aircraft.” The same rule applies if the conflict is with instructions given by radio by the interceptor (SERA.11015(d)).
+Under the European **SERA** Regulation:^[SERA.11015(c)–(d).] “If any instructions received by radio from any sources conflict with those given by the intercepting aircraft by visual signals, the intercepted aircraft shall request immediate clarification while continuing to comply with the visual instructions given by the intercepting aircraft.” The same rule applies if the conflict is with instructions given by radio by the interceptor.
 :::
 
 ::: {.callout-warning title="Safety"}
@@ -124,7 +126,9 @@ SERA.11015(c): “If any instructions received by radio from any sources conflic
 
 ### If you cannot comply
 
-The intercepted aircraft also has its own signals (SERA Table S11-2): switching **all available lights** on and off **at regular intervals** means “Cannot comply” (Series 5), and doing so **at irregular intervals** means “In distress” (Series 6). If you make radio contact but have no common language, the rules provide standard phrases (Table S11-3): the interceptor will use FOLLOW (“Follow me”), DESCEND (“Descend for landing”) or YOU LAND (“Land at this aerodrome”); you will answer WILCO (“Understood, will comply”), CAN NOT (“Unable to comply”), AM LOST (“Position unknown”) or MAYDAY.
+The intercepted aircraft also has its own signals:^[SERA.11015, Table S11-2.] switching **all available lights** on and off **at regular intervals** means “Cannot comply” (Series 5), and doing so **at irregular intervals** means “In distress” (Series 6).
+
+If you make radio contact but have no common language, the rules provide standard phrases:^[SERA.11015, Table S11-3.] the interceptor will use *FOLLOW* (“Follow me”), *DESCEND* (“Descend for landing”) or *YOU LAND* (“Land at this aerodrome”); you will answer *WILCO* (“Understood, will comply”), *CAN NOT* (“Unable to comply”), *AM LOST* (“Position unknown”) or *MAYDAY*.
 
 ::: {.callout-note title="Airmanship"}
 A glider without navigation lights has few ways of signalling: your visible response is a **wide, clear wing rock**. Make up for the rest with the radio (121.500 MHz) and the transponder (7700). And remember that the best interception is the one that never happens: check the NOTAMs and the status of P and R areas before every cross-country flight.
@@ -133,15 +137,15 @@ A glider without navigation lights has few ways of signalling: your visible resp
 ### Distress and urgency exercises
 
 ::: {.ejercicio}
-**Exercise 1 — Composing an urgency call (`SERA.14095`).**
+**Exercise 1 — Composing an urgency call.**
 
-You are flying two-seat glider `EC-DPE` in contact with Madrid Information. Your passenger feels severely unwell and you must return to Fuentemilanos at once; you are 12 miles north of Segovia, at 6,000 feet QNH, heading `180°`. Which frequency do you use, which signal do you call, and what is the full message in `SERA.14095(c)(1)(ii)` order?
+You are flying two-seat glider `EC-DPE` in contact with Madrid Information. Your passenger feels severely unwell and you must return to Fuentemilanos at once; you are 12 miles north of Segovia, at 6,000 feet QNH, heading `180°`. Which frequency do you use, which signal do you call, and what is the full message in the official order?
 
 **Solution.** Stay on Madrid Information's frequency (do not switch to `121.500` when already in contact) and declare **PAN PAN** (urgency, not imminent distress): “Pan Pan, Pan Pan, Pan Pan. Madrid Information, glider EC-DPE. Passenger medical indisposition. Returning direct to Fuentemilanos, request priority and traffic information. 12 miles north of Segovia, 6,000 feet QNH, heading one eight zero. Two persons on board.”
 :::
 
 ::: {.ejercicio}
-**Exercise 2 — Cancellation and lifting radio silence (`SERA.14095(b)(5)`).**
+**Exercise 2 — Cancellation and lifting radio silence.**
 
 You hear a `MAYDAY` on your frequency and the controller imposes silence with “STOP TRANSMITTING — MAYDAY”. Ten minutes later the aircraft in distress lands safely and reports down. May you resume routine calls now?
 
@@ -151,9 +155,9 @@ You hear a `MAYDAY` on your frequency and the controller imposes silence with �
 ::: {.postit}
 **Chapter summary: distress and urgency procedures**
 
-* **MAYDAY (×3)**: **grave and/or imminent danger** requiring immediate assistance (`SERA.14095(a)(1)(i)`: fire, collision, structural failure, incapacitation). It gives absolute priority and imposes total radio silence on other traffic until ATS transmits **“DISTRESS TRAFFIC ENDED”**.
-* **PAN PAN (×3)**: an **urgency** situation. It calls for priority assistance (someone ill on board, disorientation, a non-critical failure) without grave and imminent danger. It asks for priority, not total silence. If the condition ends, cancel it on the same frequency (`SERA.14095(b)(5)`).
-* **Message structure (`SERA.14095`)**: WHOM (station) + WHO (identification) + WHAT IS HAPPENING (nature) + INTENTIONS (pilot and assistance) + WHERE (position, level/altitude and heading) + **PERSONS ON BOARD (POB)** and other useful data.
+* **MAYDAY (×3)**: **grave and/or imminent danger** requiring immediate assistance (fire, collision, structural failure, incapacitation). It gives absolute priority and imposes total radio silence on other traffic until ATS transmits **“DISTRESS TRAFFIC ENDED”**.
+* **PAN PAN (×3)**: an **urgency** situation. It calls for priority assistance (someone ill on board, disorientation, a non-critical failure) without grave and imminent danger. It asks for priority, not total silence. If the condition ends, cancel it on the same frequency.
+* **Message structure**: WHOM (station) + WHO (identification) + WHAT IS HAPPENING (nature) + INTENTIONS (pilot and assistance) + WHERE (position, level/altitude and heading) + **PERSONS ON BOARD (POB)** and other useful data.
 * **Recommended frequency**: the best frequency is the one on which the flight is already in contact. If that fails or there is no answer, change to the international emergency frequency, 121.500 MHz.
-* **Interception (SERA.11015)**: interceptor rocking its wings ahead of you and to your left = “Follow me” (respond by rocking your wings and following it); abrupt climbing turn of 90° or more = “You may proceed”; gear down and landing lights on over the runway = “Land at this aerodrome”. Procedure: follow the visual instructions + notify ATS + call on 121.500 MHz + squawk 7700. **The interceptor's instructions take precedence over any other source, ATC included**, while you ask for clarification. A copy of the signals must be carried on board (SAO.GEN.155).
+* **Interception**: interceptor rocking its wings ahead of you and to your left = “Follow me” (respond by rocking your wings and following it); abrupt climbing turn of 90° or more = “You may proceed”; gear down and landing lights on over the runway = “Land at this aerodrome”. Procedure: follow the visual instructions + notify ATS + call on 121.500 MHz + squawk 7700. **The interceptor's instructions take precedence over any other source, ATC included**, while you ask for clarification. A copy of the signals must be carried on board.
 :::

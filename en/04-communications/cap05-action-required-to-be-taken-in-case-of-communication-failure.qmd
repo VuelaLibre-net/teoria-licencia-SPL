@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap05-acciones-ante-fallo-de-comunicaciones.qmd
-origen-commit: ad0ea7b
+origen-commit: efe6a77
 ---
 
 # Action required to be taken in case of communication failure
@@ -11,7 +11,7 @@ origen-commit: ad0ea7b
 
 Losing all radio in flight (technically, loss of two-way communication, or a **NORDO** situation, **No Radio**) is a serious problem, especially near controlled airspace. Do not panic: there is a procedure.
 
-First go over the basics: volume, **squelch**, headset connectors (**jacks**), fuses and alternative frequencies. Under **`SERA.14083(a)`**, before declaring failure attempt to re-establish contact on the previous channel, on another channel appropriate to the route, and with the ATS unit, other ATS units or other aircraft using **all available means** (including a mobile phone where there is coverage). If nothing works, go to the transponder.
+First go over the basics: volume, **squelch**, headset connectors (**jacks**), fuses and alternative frequencies. Before declaring failure, attempt to re-establish contact on the previous channel or another channel appropriate to the route, trying your ATS unit, other ATS units or other aircraft using **all available means** (including a mobile phone where there is coverage).^[Commission Implementing Regulation (EU) No 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.14083(a).] If nothing works, go to the transponder.
 
 Set **code 7600** now.
 
@@ -37,7 +37,7 @@ If you have no choice but to land at a controlled aerodrome, approach the Tower 
 Since the earliest aerodromes, control towers have had directional lamps with coloured filters (the “light gun”) for exactly this purpose: guiding aircraft with no radio (@fig-04-cap05-pistola-luces). Memorise these signals. If you ever need them, there will be no time to look them up.
 
 ::: {.callout-important title="Regulation"}
-Control Tower light signals are laid down in Commission Implementing Regulation (EU) No 923/2012, the Standardised European Rules of the Air (**SERA**). Every pilot who flies in airspace with an ATC service must know them and read them correctly (source: official SERA documentation, EASA / AESA).
+Control Tower light signals are laid down in the European **SERA** Regulation.^[SERA, Appendix 1, Table AP 1-1.] Every pilot who flies in airspace with an ATC service must know them and read them correctly.
 :::
 
 **Signals to aircraft in flight:**
@@ -49,7 +49,7 @@ Control Tower light signals are laid down in Commission Implementing Regulation 
 * ○○○ **Series of white flashes**: land at this aerodrome and proceed to apron\*.
 * [★]{.luz-roja} **Red pyrotechnic**: notwithstanding any previous instructions, do not land for the time being.
 
-\* *“Clearances to land and to taxi will be given in due course”* (SERA Appendix 1, Table AP 1-1): neither green flashes nor white flashes clear you to land yet; landing clearance is the **steady green** light.
+\* *“Clearances to land and to taxi will be given in due course”*: neither green flashes nor white flashes clear you to land yet; landing clearance is the **steady green** light.
 
 **Signals to aircraft on the ground:**
 
@@ -60,7 +60,7 @@ Control Tower light signals are laid down in Commission Implementing Regulation 
 * ○○○ **Series of white flashes**: return to starting point on the aerodrome.
 
 ::: {.callout-tip title="Golden rule"}
-When you receive a signal from the Tower in flight, acknowledge it in accordance with SERA (Appendix 1, §3.1.2): by day, **by rocking the aircraft's wings —except on the base and final legs of the approach—**; by night, **by flashing on and off twice** the aircraft's landing lights or, if not so equipped, by switching on and off **twice** its navigation lights. On the ground, by day, by moving the ailerons or rudder.
+When you receive a signal from the Tower in flight, acknowledge it in accordance with SERA:^[SERA, Appendix 1, § 3.1.2.] by day, **by rocking the aircraft's wings —except on the base and final legs of the approach—**; by night, **by flashing on and off twice** the aircraft's landing lights or, if not so equipped, by switching on and off **twice** its navigation lights. On the ground, by day, by moving the ailerons or rudder.
 :::
 
 ## Blind transmission
@@ -71,20 +71,20 @@ The idea is simple: you keep transmitting your position and intentions on the ri
 
 “Transmitting blind due to receiver failure. Transmitting blind. San Javier Tower, glider EC-DPE, 5 miles from point Sierra at 2,000 feet, intending to enter the zone and proceed to initial for runway 23 for a full-stop landing. Next transmission expected at one two four five.” (*Transmitiendo a ciegas debido a fallo del receptor. Transmitiendo a ciegas. Torre de San Javier, planeador EC-DPE, a 5 millas del punto Sierra a 2.000 pies, intención entrar en zona y proceder a inicial de pista 23 para toma completa. Próxima transmisión prevista a las uno dos cuatro cinco.*)
 
-Under **`SERA.14085(b)`**, transmit each complete message **twice**, advise your **intentions** and always give the **time of your next intended transmission**. With no acknowledgement, repetition is your only guarantee that it gets through whole. Repeat the warning at each change of circuit leg or when you start the descent on final: the controller may be receiving you perfectly on the ground and coordinating traffic from what you describe, even though you cannot confirm it.
+Transmit each complete message **twice**, advise your **intentions** and always give the **time of your next intended transmission**.^[SERA.14085(b).] With no acknowledgement, repetition is your only guarantee that it gets through whole. Repeat the warning at each change of circuit leg or when you start the descent on final: the controller may be receiving you perfectly on the ground and coordinating traffic from what you describe, even though you cannot confirm it.
 
 ### Communication failure exercises
 
 ::: {.ejercicio}
-**Exercise 1 — Light signals and acknowledgement (`SERA Appendix 1`).**
+**Exercise 1 — Light signals and acknowledgement.**
 
 You go NORDO near a controlled aerodrome with no closer alternate. After squawking `7600`, the Tower gives you a **series of green flashes** in flight and, a few minutes later as you turn onto final, a **steady green light**. What does each signal mean, and how do you acknowledge the second one?
 
-**Solution.** A series of green flashes means “Return for landing” (it does **not** yet clear you to land: clearance is given in due course). The steady green light clears you to land. Because you are already on final approach, **do not rock your wings** to acknowledge: `SERA Appendix 1, §3.1.2` expressly excludes wing rocking on the base and final legs for safety.
+**Solution.** A series of green flashes means “Return for landing” (it does **not** yet clear you to land: clearance is given in due course). The steady green light clears you to land. Because you are already on final approach, **do not rock your wings** to acknowledge: SERA expressly excludes wing rocking on the base and final legs for safety.
 :::
 
 ::: {.ejercicio}
-**Exercise 2 — Blind transmission (`SERA.14085(b)`).**
+**Exercise 2 — Blind transmission.**
 
 You suspect only your receiver has failed while flying glider `EC-DPE` at 14:10 UTC, 4 miles south of a controlled field at 2,500 feet QNH, intending to join the circuit for runway 27 and transmit again at 14:15 UTC. Compose the blind transmission.
 
@@ -95,7 +95,7 @@ You suspect only your receiver has failed while flying glider `EC-DPE` at 14:10 
 **Chapter summary: communication failure**
 
 * **Code 7600**: once the radio failure is confirmed, select 7600 on the transponder. The aircraft will stand out on the secondary surveillance radar (SSR) screen as a NORDO case.
-* **In-flight procedure**: before declaring failure, try to re-establish contact on the previous channel, another route channel or with other units/aircraft by all available means (`SERA.14083`). Stay in VMC and land preferably at an uncontrolled aerodrome. If you must go to a controlled one, fly past the Tower away from operating areas, rock your wings and watch for the light signals. Telephone as soon as you land.
+* **In-flight procedure**: before declaring failure, try to re-establish contact on the previous channel, another route channel or with other units/aircraft by all available means. Stay in VMC and land preferably at an uncontrolled aerodrome. If you must go to a controlled one, fly past the Tower away from operating areas, rock your wings and watch for the light signals. Telephone as soon as you land.
 * **Light signals (SERA)**: **in flight**: *steady green* = cleared to land; *steady red* = give way; *green flashes* = return for landing (clearance in due course); *red flashes* = aerodrome unsafe, do not land; *white flashes* = land at this aerodrome and proceed to apron (clearance in due course); *red pyrotechnic* = do not land for the time being. **On the ground**: *steady green* = cleared for take-off; *steady red* = stop; *green flashes* = cleared to taxi; *red flashes* = taxi clear of landing area; *white flashes* = return to starting point.
-* **Blind transmission**: if only the receiver has failed, transmit your position and intentions on the right frequency, starting with “Transmitting blind due to receiver failure”, repeat the full message twice and always give the **time of the next intended transmission** (`SERA.14085(b)`). Repeat it at each change of circuit leg.
+* **Blind transmission**: if only the receiver has failed, transmit your position and intentions on the right frequency, starting with “Transmitting blind due to receiver failure”, repeat the full message twice and always give the **time of the next intended transmission**. Repeat it at each change of circuit leg.
 :::

@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap07-principios-generales-de-propagacion-vhf-y-asignacion-de-frecuencias.qmd
-origen-commit: 54b6100
+origen-commit: efe6a77
 ---
 
 # General principles of VHF propagation and allocation of frequencies
@@ -9,7 +9,7 @@ origen-commit: 54b6100
 
 ## Line of sight: VHF waves travel in straight lines
 
-Aeronautical voice communications are transmitted in the **Very High Frequency (VHF)** band, between **117.975 MHz and 137.000 MHz** (voice channels from `118.000` to `136.975 MHz` with 25 kHz spacing and up to channel `136.990` with 8.33 kHz spacing), with amplitude modulation (AM).
+Aeronautical voice communications are transmitted in the **Very High Frequency (VHF)** band, between **117.975 MHz and 137.000 MHz**, with amplitude modulation (AM). Voice channels run from `118.000` to `136.975 MHz` with 25 kHz spacing and up to channel `136.990` with 8.33 kHz spacing.
 
 VHF waves **travel in straight lines**, exactly like a beam of light. This is called **line-of-sight** propagation. The consequence is immediate: if something solid gets between your antenna and the receiver's, communication is cut. Simple as that.
 
@@ -35,10 +35,12 @@ For decades, the aviation VHF spectrum was divided into channels 25 kHz apart. T
 
 The answer was to cut the spacing from 25 kHz to **8.33 kHz**, which tripled the number of channels in the same slice of the spectrum.
 
-The European transition was originally mandated by Regulation (EU) No 1079/2012, repealed on 5 October 2023 and replaced by **Commission Implementing Regulation (EU) 2023/1770** (Annex I, `AUR.COM.3001`–`3005`). In Spain, the general VFR exemption expired on **1 January 2023** (`AIP España ENR 1.8-1`): since then VFR flights must carry radios compatible with **8.33 kHz** (*8.33 compliant*), just as IFR flights did earlier.
+Current European rules require **8.33 kHz**-capable radios.^[Commission Implementing Regulation (EU) 2023/1770, Annex I, AUR.COM.3001–3005 (repealed Regulation (EU) No 1079/2012 on 5 October 2023).] In Spain, the general VFR exemption expired on **1 January 2023**:^[AIP España, ENR 1.8-1.] since then VFR flights must carry radios compatible with **8.33 kHz**, just as IFR flights did earlier.
 
-::: {.callout-important title="Regulation: 8.33 kHz RADIOS"}
-If your glider has an old 25 kHz radio (the kind that only shows dials ending in .000, .025, .050 or .075), the general rule in Europe (`Commission Implementing Regulation (EU) 2023/1770`, `AUR.COM.3001`–`3005`) is that it is no longer enough: to work with modern ATC units you need equipment capable of tuning to 8.33 kHz spacing. There is one exception worth knowing: **AIP España (`ENR 1.8-2`)** maintains, as notified to the Commission (Implementing Regulations (EU) 2023/1770 and 2023/1771), **national 25 kHz sub-bands for air-to-air and air-to-ground communications until 31 December 2028** (`122.000–123.050`, `123.150–123.675` and `129.700–130.875 MHz`), **except for frequencies used at public-use aerodromes and heliports listed in `AD 1.3-1` of the AIP**. So, legally, the general rule has that exception; in practice, fit an 8.33 radio without hesitation, because without one you will not be able to talk to most ATC units.
+::: {.callout-important title="Regulation"}
+If your glider has an old 25 kHz radio (the kind that only shows dials ending in .000, .025, .050 or .075), the general rule in Europe is that it is no longer enough: to work with modern ATC units you need equipment capable of tuning to 8.33 kHz spacing.
+
+There is one exception in Spain: **AIP España** maintains **national 25 kHz sub-bands for air-to-air and air-to-ground communications until 31 December 2028** (`122.000–123.050`, `123.150–123.675` and `129.700–130.875 MHz`), except for frequencies used at public-use aerodromes and heliports.^[AIP España, ENR 1.8-2 and AD 1.3-1; exemptions notified to the Commission under Implementing Regulations (EU) 2023/1770 and 2023/1771.] With that legal caveat noted, the practical advice is straightforward: fit an 8.33 kHz radio without hesitation, because without one you will not be able to talk to most ATC units.
 :::
 
 ## Squelch: the noise gate
@@ -76,14 +78,14 @@ If you know the most common frequencies by heart, you can tune them without look
 | Frequency (MHz) | Typical use | Scope and note |
 | --- | --- | --- |
 | **121.500** | International aeronautical emergency | International. Monitored 24 h a day by airliners at cruising altitude, military air defence installations and area control centres. |
-| **122.600** | Gliding (common in Spain) | National sub-band (`ENR 1.8-2`). Assigned locally to specific fields (e.g. Ocaña); always check the VFR Guide before using en route. |
-| **123.375** | Gliding (common) | National sub-band (`ENR 1.8-2`). May be assigned to local aerodromes (e.g. Lillo); verify in VFR Guide / VAC. |
-| **123.400** | Gliding (common) | National sub-band (`ENR 1.8-2`). Assigned locally to gliding sites (e.g. Fuentemilanos); respect local traffic. |
-| **123.450** | Air-to-air in remote/oceanic areas | Officially an air-to-air frequency for oceanic and remote areas (in `AIP ENR 1.8-4`, NAT RVSM contingency). Used informally in sport aviation, but **must not** crowd local traffic areas or be used with ATC/FIS. |
+| **122.600** | Gliding (common in Spain) | National sub-band. Assigned locally to specific fields (e.g. Ocaña); always check the VFR Guide before using en route. |
+| **123.375** | Gliding (common) | National sub-band. May be assigned to local aerodromes (e.g. Lillo); verify in VFR Guide / VAC. |
+| **123.400** | Gliding (common) | National sub-band. Assigned locally to gliding sites (e.g. Fuentemilanos); respect local traffic. |
+| **123.450** | Air-to-air in remote/oceanic areas | Officially an air-to-air frequency for oceanic and remote areas (in AIP España ENR 1.8-4, NAT RVSM contingency). Used informally in sport aviation, but **must not** crowd local traffic areas or be used with ATC/FIS. |
 | **123.500** | Generic uncontrolled aerodrome | Blind broadcasts at many uncontrolled or restricted aerodromes where assigned in the VFR Guide / VAC. |
 : Reference VHF frequencies for the glider pilot
 
-The **regional FIS** frequencies in Spain (Madrid, Barcelona, Sevilla, Palma de Mallorca, Gran Canaria) vary by sector and altitude. They are published in AIP España (`GEN 3.3`) and on the ICAO 1:500,000 aeronautical charts. Every aerodrome with a tower, AFIS or its own frequency publishes its channel in the **VFR Guide** or **VAC**. Apart from `121.500 MHz`, the frequencies in the table above fall within the national sub-bands of `AIP España ENR 1.8-2`, but many are locally assigned to specific aerodromes: always check the VFR Guide before transmitting.
+The **regional FIS** frequencies in Spain (Madrid, Barcelona, Sevilla, Palma de Mallorca, Gran Canaria) vary by sector and altitude. They are published in AIP España (GEN 3.3) and on the ICAO 1:500,000 aeronautical charts. Every aerodrome with a tower, AFIS or its own frequency publishes its channel in the **VFR Guide** or **VAC**. Apart from `121.500 MHz`, the frequencies in the table above fall within the national sub-bands of AIP España,^[AIP España, ENR 1.8-2.] but many are locally assigned to specific aerodromes: always check the VFR Guide before transmitting.
 
 ::: {.callout-note title="Airmanship"}
 With 8.33 kHz spacing, charts and radios show **channels**, not exact frequencies: you will see dials ending in .005, .010, .015… and sometimes a “C” suffix. It is not a tuning error; it is the channel name, which does not match the actual frequency. Tune the channel exactly as it appears on the chart.
@@ -97,7 +99,14 @@ Before every cross-country flight, write down the FIS frequencies for the sector
 
 The **transponder** (*XPDR*) answers ground radars automatically by transmitting a four-digit code (*squawk*), so the controller sees your aircraft identified on the screen.
 
-Carrying and operating one is **mandatory** in airspace designated by the competent authority (`AIP España ENR 1.6`, §2.1): in the Madrid, Barcelona and Canarias FIRs/UIRs at **FL145 or above**, inside the **TMAs of Madrid, Zaragoza, Sevilla, Barcelona, Palma de Mallorca, Valencia** (including delegated airspace) and **Canarias** at any level, inside **TMZs** (*Transponder Mandatory Zones*, published on chart **`ENR 6.11`**) and wherever the airspace class requires it (see the table in **Book 1 — Air Law and ATC Procedures**, chapter 7). Moreover, under **`SERA.13001(a)`**, whenever an aircraft is equipped with a serviceable SSR transponder, the pilot **must operate it at all times during flight** (in ALT mode if altitude-reporting is fitted), regardless of whether the airspace uses SSR for ATS purposes. There is a key exemption for gliding (**`SERA.13001(c)`**): **outside** airspace designated as mandatory for transponder operation, aircraft without sufficient electrical power supply are exempted from operating it at all times.
+Carrying and operating one is **mandatory** in airspace designated by the competent authority:^[AIP España, ENR 1.6, § 2.1.]
+
+* In the Madrid, Barcelona and Canarias FIRs/UIRs at **FL145 or above**.
+* Inside the **TMAs of Madrid, Zaragoza, Sevilla, Barcelona, Palma de Mallorca, Valencia** (including delegated airspace) and **Canarias**, at any level.
+* Inside **TMZs** (*Transponder Mandatory Zones*), published on **chart ENR 6.11**.^[Commission Implementing Regulation (EU) No 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.6005(b).]
+* Wherever the airspace class requires it (see the table in **Book 1 — Air Law and ATC Procedures**, chapter 7).
+
+Whenever an aircraft is equipped with a serviceable SSR transponder, the pilot **must operate it at all times during flight** (in ALT mode if altitude-reporting is fitted), regardless of whether the airspace uses SSR for ATS purposes.^[SERA.13001(a).] There is a key exemption for gliding: **outside** airspace designated as mandatory for transponder operation, aircraft without sufficient electrical power supply are exempted from operating it at all times.^[SERA.13001(c).]
 
 * **7000**: standard VFR code.
 * **7500**: unlawful interference (hijacking). Only in the face of a real threat to the aircraft. Using it triggers immediate air defence procedures.
@@ -109,9 +118,9 @@ Carrying and operating one is **mandatory** in airspace designated by the compet
 **Chapter summary: principles of VHF propagation**
 
 * **Line of sight**: VHF waves travel in straight lines. If there is a mountain between the antenna and you, you will not be heard. Height is your ally: `d [NM] = 1.23 × √H [ft]` (ground station) and `d [NM] = 1.23 × (√H₁ + √H₂)` for two elevated stations (with H₁, H₂ in feet). Carbon-fibre fuselages attenuate internal antennas.
-* **8.33 kHz spacing**: VHF band `117.975–137 MHz` (channels up to `136.990` in 8.33 kHz, `Reg. (EU) 2023/1770`). Make sure your radio is “8.33 compliant” (national 25 kHz exemption until `31-12-2028` in `AIP ENR 1.8-2`, except public-use aerodromes `AD 1.3-1`).
+* **8.33 kHz spacing**: VHF band `117.975–137 MHz` (channels up to `136.990` in 8.33 kHz). Make sure your radio is 8.33 kHz compliant (national 25 kHz exemption until 31 December 2028 in national sub-bands, except public-use aerodromes and heliports).
 * **Squelch**: the “noise gate”. Set it just to the point where the background noise (“hiss”) disappears. Set it too tight and you will block weak but important signals.
 * **Blocking**: in deep valleys you can lose contact with the repeater network. Have a communications plan (or a relay through another aircraft) ready if you fly low in the mountains.
-* **Key frequencies**: `121.500 MHz` (international emergency, permanent watch). `122.600 / 123.375 / 123.400 / 123.500 MHz` (national sub-bands `ENR 1.8-2`; many locally assigned to aerodromes — check VFR Guide/VAC). `123.450 MHz` (officially air-to-air in oceanic/remote areas; do not crowd local areas). Regional FIS: see `AIP España GEN 3.3`.
-* **Transponder (XPDR)**: answers the secondary surveillance radar (SSR) automatically. Codes: **7000** (standard VFR), **7600** (radio failure, NORDO), **7700** (active emergency). Mandatory in **TMZs** (`SERA.6005(b)`, chart **`ENR 6.11`**) and **`AIP España ENR 1.6`** areas (**FL145+** in Madrid, Barcelona and Canarias FIR/UIR, and Madrid, Zaragoza, Sevilla, Barcelona, Palma, Valencia and Canarias TMAs). If fitted and serviceable, must be operated at all times (**`SERA.13001(a)`**), subject to the electrical-supply exemption outside mandatory areas (**`SERA.13001(c)`**). **IDENT** button: only when ATC asks for it.
+* **Key frequencies**: `121.500 MHz` (international emergency, permanent watch). `122.600 / 123.375 / 123.400 / 123.500 MHz` (national sub-bands; many locally assigned to aerodromes, check VFR Guide/VAC). `123.450 MHz` (officially air-to-air in oceanic/remote areas; do not crowd local areas). Regional FIS: see AIP España GEN 3.3.
+* **Transponder (XPDR)**: answers the secondary surveillance radar (SSR) automatically. Codes: **7000** (standard VFR), **7600** (radio failure, NORDO), **7700** (active emergency). Mandatory in **TMZs** (chart **ENR 6.11**), at **FL145+** in the Madrid, Barcelona and Canarias FIR/UIR, and in the Madrid, Zaragoza, Sevilla, Barcelona, Palma, Valencia and Canarias TMAs. If fitted and serviceable, it must be operated at all times, subject to the electrical-supply exemption outside mandatory areas. **IDENT** button: only when ATC asks for it.
 :::

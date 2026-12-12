@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap04-terminos-de-informacion-meteorologica-relevantes-vfr.qmd
-origen-commit: 54b6100
+origen-commit: efe6a77
 ---
 
 # Relevant weather information terms (VFR)
@@ -17,7 +17,7 @@ It is a voice recording (usually synthetic) that plays in a continuous loop on i
 * Current **weather conditions**: wind, visibility, cloud, temperature, dew point and QNH.
 * **Operational information**: works on taxiways, wind shear warnings or bird activity.
 
-Each broadcast carries a letter of the phonetic alphabet as its **information code** (“Information Bravo” (*Información Bravo*), for example). When the conditions or the runway in use change significantly, the broadcast moves on to the next letter (“Information Charlie”, *Información Charlie*). Under **`AIP España GEN 3.4 §3.4`**, **ATIS and VOLMET broadcasts in Spain are transmitted in English**, so it pays to be familiar with their spoken structure:
+Each broadcast carries a letter of the phonetic alphabet as its **information code** (“Information Bravo” (*Información Bravo*), for example). When the conditions or the runway in use change significantly, the broadcast moves on to the next letter (“Information Charlie”, *Información Charlie*). In Spain, **ATIS and VOLMET broadcasts are transmitted in English**,^[AIP España, GEN 3.4, § 3.4.] so it pays to be familiar with their spoken structure:
 
 > “Jerez information Bravo, time one one three zero. Runway in use zero two. Wind zero four zero degrees, one zero knots. Visibility one zero kilometres. Clouds few at four thousand five hundred feet. Temperature two two, dew point one zero. QNH one zero one eight. Advise on initial contact you have information Bravo.”
 
@@ -33,7 +33,7 @@ Listen to the whole ATIS **before** calling the Tower. Then include the code in 
 
 ATIS gives you the weather at one airport. **VOLMET** (from the French **VOL MÉTéorologique**) gives you the weather for a whole region.
 
-It is another pre-recorded broadcast in a loop —in Spain, also broadcast **in English** (`AIP España GEN 3.4 §3.4`)—, but instead of one aerodrome it transmits the weather reports of **a group of airports in the same region**: in Spain, each one's METAR with its QNH and its trend (TREND); in other countries it may also include TAFs and SIGMETs.
+It is another pre-recorded broadcast in a loop —in Spain, also in English—, but instead of one aerodrome it transmits the weather reports of **a group of airports in the same region**: in Spain, each one's METAR with its QNH and its trend (TREND); in other countries it may also include TAFs and SIGMETs.
 
 On long **cross-country** flights, when the weather starts to deteriorate and you are considering an alternate tens of kilometres away, the regional VOLMET tells you exactly what that field is like without calling anyone. You make the decision on real data, and the control frequency stays free.
 
@@ -82,7 +82,7 @@ When you work out your final glide or the crosswind component, you need to know 
 
 Two kinds of weather warning that appear on VOLMET and in pre-flight briefings:
 
-* **SIGMET** (**Significant Meteorological Information**): a warning issued by meteorological watch offices for severe en-route phenomena (thunderstorms, severe icing, severe turbulence, volcanic ash). It covers large areas and is valid for up to 4 hours (6 h for volcanic ash and tropical cyclones). When one is in force, take the flight decision very seriously.
+* **SIGMET** (**Significant Meteorological Information**): a warning issued by meteorological watch offices for severe en-route phenomena (thunderstorms, severe icing, severe turbulence, volcanic ash). It covers large areas and is valid for up to 4 hours (6 h for volcanic ash and tropical cyclones).
 * **AIRMET** (**Airmen's Meteorological Information**): a less severe warning, aimed especially at low-level and general aviation. It covers moderate phenomena (moderate turbulence, moderate icing, reduced visibility) that do not reach the SIGMET threshold.
 
 You will find both on the regional VOLMET or in the pre-flight weather briefing. If an active SIGMET affects your route, assess whether conditions are flyable before you set off.
@@ -91,24 +91,25 @@ You will find both on the regional VOLMET or in the pre-flight weather briefing.
 
 The **AIREP** (**Air-Report**) is the report that you, as pilot, transmit to FIS or ATC when you meet hazardous weather en route that had not been forecast.
 
-If you run into severe turbulence, icing, a thunderstorm, hail or strong mountain waves, you make a special AIREP with your position, time and altitude (`SERA.12005` and Appendix 5), so that ATC can warn other traffic in the area:
+If you run into severe turbulence, icing, a thunderstorm, hail or strong mountain waves, you make a special AIREP with your position, time and altitude,^[Commission Implementing Regulation (EU) No 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.12005 and Appendix 5.] so that ATC can warn other traffic in the area:
 
 *Example of a special AIREP by radio:*
+
 — “Madrid Information, AIREP special, Echo Charlie Delta Papa Echo, over Somosierra at one three two zero, flight level zero nine zero, strong mountain wave with severe rotor turbulence.” (*Madrid Información, AIREP especial, Eco Charlie Delta Papa Eco, sobre Somosierra a uno tres dos cero, nivel de vuelo cero nueve cero, onda de montaña fuerte con turbulencia severa en rotor.*)
 
 ::: {.callout-important title="Regulation"}
-The SERA Regulation (`SERA.12005`) requires the pilot-in-command to report without delay any hazardous weather condition that may affect the safety of other aircraft.
+The European **SERA** Regulation requires the pilot-in-command to report without delay any hazardous weather condition that may affect the safety of other aircraft.
 :::
 
 ::: {.postit}
 **Chapter summary: weather terminology**
 
-* **ATIS**: automatic voice broadcast at airports (broadcast **in English** in Spain, `AIP GEN 3.4`). Listening to it before calling gives you the runway in use, wind, QNH and the **information code** (e.g. “Information Bravo”, *Información Bravo*). It saves the controller time and speeds up communication.
+* **ATIS**: automatic voice broadcast at airports (broadcast **in English** in Spain). Listening to it before calling gives you the runway in use, wind, QNH and the **information code** (e.g. “Information Bravo”, *Información Bravo*). It saves the controller time and speeds up communication.
 * **VOLMET**: a station that broadcasts in a loop the weather reports of several airports (in Spain, **in English**, METARs with QNH and TREND). It lets you plan your arrival or choose an alternate without crowding the control frequency.
 * **Key concepts**:
   * **CAVOK**: visibility ≥ 10 km, no cloud below **5,000 ft or the highest MSA** (whichever is greater), **no CB or TCU at any height**, and no significant weather (in radio slang, *Ceiling and Visibility OK*, which is not the official name). The best possible conditions for VFR.
   * **Clouds and ceiling**: `FEW` (1–2 oktas), `SCT` (3–4), `BKN` (5–7) and `OVC` (8); ceiling is the lowest `BKN` or `OVC` layer below 20,000 ft. Visibility in metres up to 5,000 m and in kilometres above 5 km.
   * **QNH**: the reference pressure for reading altitude above sea level. Essential for respecting the vertical limits of airspace.
   * **Wind**: the Tower and the ATIS give the wind relative to magnetic north (like the runway numbers). On charts, in METAR/TAF text and on VOLMET the wind is given relative to true (geographic) north.
-  * **AIREP**: a report the pilot must make in flight (`SERA.12005`) to tell other aircraft about severe weather phenomena that had not been forecast.
+  * **AIREP**: a report the pilot must make in flight to tell other aircraft about severe weather phenomena that had not been forecast.
 :::
