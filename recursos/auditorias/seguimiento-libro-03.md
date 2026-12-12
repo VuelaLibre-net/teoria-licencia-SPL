@@ -1,7 +1,7 @@
 # Seguimiento de la auditoría del libro 03
 
-Estado de cada hallazgo de `informe-auditoria-libro-03-meteorologia-2026-11-21.md`. El informe no se
-toca: es el registro de lo que se encontró. Aquí se anota qué se ha hecho con cada hallazgo.
+Estado de cada hallazgo de `informe-auditoria-libro-03-meteorologia-2026-12-11.md`. El informe no
+se toca: es el registro de lo que se encontró. Aquí se anota qué se ha hecho con cada hallazgo. El seguimiento de la ronda anterior (noviembre de 2026) queda archivado en `seguimiento-libro-03-2026-11-21.md`.
 
 **Estados posibles:**
 
@@ -20,240 +20,170 @@ toca: es el registro de lo que se encontró. Aquí se anota qué se ha hecho con
 | --- | --- |
 | 1 | Bloqueantes y normas derogadas. **Sin contenido:** el informe no tiene bloqueantes ni normas derogadas. |
 | 2 | Altas; marca `.corregir` en las figuras graves |
-| 3 | Medias, capítulo a capítulo, con el glosario y la bibliografía |
-| 4 | Derivados en otros libros (04, 05, 06 y 07) y texto común a los nueve |
+| 3 | Medias, capítulo a capítulo, con el glosario, los apéndices y la bibliografía |
+| 4 | Derivados en otros libros (04 y 06) y texto común a los nueve (sin cambios en texto común en esta ronda) |
 | 5 | Bajas |
 | 6 | Edición inglesa (skill `traduccion-spl`) |
-| 7 | Fichas de las figuras que hay que rehacer y preguntas a expertos |
+| 7 | Fichas de figuras en `prompts/`, banco de examen (`examenes/`) y preguntas a expertos |
 
 **Reglas de todas las fases:**
 
-- Cada cambio de contenido lleva su línea en `[En curso]` del CHANGELOG del libro, sin subir la
-  versión.
+- Cada cambio de contenido lleva su línea en `[En curso]` de `CHANGELOG-03.md` (y del libro afectado
+  en fase 4), sin subir la versión.
 - Los `id` de Anki nunca se renombran. Una tarjeta que enseña algo falso se reescribe, no se borra.
-- El banco de examen (`examenes/`, repositorio aparte) sale sólo de los post-it. Si cambia un
-  post-it, se revisan sus preguntas y se regenera con `make web-json`. Los guardianes son
-  `make check` y `make lecciones-check`.
-- Las figuras las rehace Ramón. Mientras, llevan la clase `.corregir`, la marca «EN REVISIÓN» y, al
-  final del pie, *(CORREGIR: …)* (ver `GUIA_ILUSTRACIONES.md`).
+- El banco de examen (`examenes/`, repositorio local aparte; nunca se sube a remoto) sale sólo de
+  los post-it. Si cambia un post-it, se revisan sus preguntas y se regenera el JSON web.
+- Las figuras las rehace Ramón (o se regeneran por código en `tools/figuras/`). Mientras, llevan la
+  clase `.corregir`, la marca «EN REVISIÓN» y, al final del pie, *(CORREGIR: …)* (ver
+  `GUIA_ILUSTRACIONES.md`).
 - En lo que «requiere experto» se aplica sólo la parte verificada en el informe, y el resto queda
   abajo como pregunta abierta.
-- Cada fase se verifica compilando los libros tocados, con `make anki` y con los guardianes
-  `.github/comprobar-*.py`.
+- Los preliminares comunes y la bibliografía común se editan en el libro 01 y se propagan a los
+  otros ocho libros (idénticos byte a byte, salvo `epigrafe.qmd`).
+- Cada fase se verifica compilando los libros tocados, con `make anki`, con los guardianes
+  `.github/comprobar-*.py` y regenerando el espejo indexable con `make espejo`.
 
 ## Altas
 
 | ID | Hallazgo | Fase | Estado | Commit | Nota |
 | --- | --- | --- | --- | --- | --- |
-| TEC-01 | Figura de la base de los cúmulos incoherente | 2 | figura | | fase 2: figura marcada con `.corregir` |
-| TEC-02 | CAPE «sin el riesgo de tormenta severa» | 2 | parcial | | fase 2: cap03 (Airmanship y regla de oro), cap10 (regla de oro) y Anki `cape-en-contexto-volovelista` y `dia-termonuclear`; la banda de buen día, pregunta al meteorólogo (con COH-02) |
-| TEC-03 | Lluvia engelante: hielo claro y salida | 2 | parcial | | fase 2: cap05, glosario y lección 05 (retroalimentación de la opción C); Anki y resumen ya eran correctos; redacción operativa, pregunta al FI(S); `en/`, fase 6 |
-| TEC-04 | Figura del frente frío invertida | 2 | figura | | fase 2: figura marcada con `.corregir` |
-| TEC-05 | Figura SIGWX: unidades, V5, nivel, frentes | 2 | figura | | fase 2: figura marcada con `.corregir`; el pie dice que es una recreación de un mapa SWL |
+| TEC-01 | Circulación anabática invertida en `03-cap02-ciclo-anabatico-catabatico.jpg` (`cap02`): térmica ascendente saliendo del aire frío del centro del valle | 2 | pendiente | | Marcar `.corregir`, rehacer panel superior (ascenso por laderas soleadas, subsidencia compensatoria en el centro del valle; retirar `(LIFT)`), crear ficha en `prompts/`, `en/` en fase 6 |
+| TEC-02 | Flechas físicamente rotas en `03-cap02-calles-nubes.jpg` (`cap02`): arcos con doble punta enfrentada | 2 | pendiente | | Marcar `.corregir`, regenerar (preferiblemente por código en `tools/figuras/03_meteorologia.py`) con 4 rodillos contrarrotatorios; explicar `H`, `3H` e inversión techo en `cap02:93`; ficha en `prompts/`, `en/` en fase 6 |
+| TEC-03 | Definición incompleta de CAPE y afirmación falsa «0 J/kg = estabilidad absoluta» en `cap03:148` | 2 | pendiente | | Corregir `cap03:148` (área positiva entre `LFC` y `EL`, y las 5 bandas NWS completas sin huecos) y armonizar bandas en `glosario.qmd:39`; `en/` en fase 6 |
+| COH-01 | Contradicción de seguridad en el procedimiento ante lluvia engelante (`FZRA`) y engelamiento entre cuerpo, post-it, Anki, `cap09`, glosario y Libro 06 | 2 / 4 | pendiente | | Fase 2: alinear `cap05:71`, `cap05.yml:43-44`, `cap09:49-50, 86`, `cap09.yml:41-51` y `glosario.qmd:78` con `cap05:54` (giro 180°, excepción `FZRA`); fase 4: propagar a `06-procedimientos-operativos/glosario.qmd:36` (y `06/cap06` con `COH-06`); revisar `examenes/` (lecciones 05 y 09) y `en/` en fase 6; redacción operativa final abierta a FI(S) |
+| TEC-04 | Título físicamente invertido en `cap06:23`: «Frentes cálidos y subsidencia pre-frontal» | 2 | pendiente | | Renombrar `cap06:23` a «Frentes cálidos y nubosidad estratiforme» (o «…y ascenso frontal progresivo»); comprobar y alinear `en/03-meteorology/cap06-air-masses-and-fronts.qmd` en fase 6 |
+| NOR-01 | Atribución de «habilitación de vuelo instrumental» a planeadores SPL en `cap06:49` en lugar de `SFCL.215` (vuelo entre nubes) | 2 | pendiente | | Reformular `cap06:49` y `cap06.yml:63-66` (`SERA.5005`, `SFCL.215`, `SAO.IDE.105(b)`); `en/` en fase 6; régimen práctico de `SFCL.215` en España, pregunta a FI(S) |
+| PED-01 | Cizalladura (*windshear*) y microrráfaga en final (`cap09`) sin procedimiento preventivo ni de actuación para planeador | 2 | pendiente | | Añadir recuadro *Seguridad* en `cap09:72-80` (velocidad de aproximación según AFM y Libro 06 `cap04:131`, no aproximar bajo virga/frente de racha, no ceder energía ante repunte inicial), resumir en post-it `cap09:88` y `cap09.yml:60-68`, revisar `examenes/`, `en/` en fase 6 |
+| TEC-05 | Interpretación termodinámica errónea del techo térmico respecto al LCL en el sondeo Skew-T (`cap10:130, 133`) | 2 | pendiente | | Corregir `cap10:130, 133` (capa convectiva utilizable desde el terreno hasta `mín(LCL, techo seco)`; sobre LCL rige SALR dentro de la nube; alinear con `@fig-03-cap10-indices-estabilidad`); `en/` en fase 6 |
+| PED-02 | Ausencia total de ejemplos decodificados de TAF (y de SPECI, TREND activo, SIGMET, AIRMET y GAMET) en `cap10` | 2 | pendiente | | Añadir en `cap10` ejemplo completo decodificado de TAF español de 24 h (`BECMG`/`TEMPO`/`PROB30 TEMPO`), ejemplo breve de AIRMET o GAMET español hasta `FL150` y secuencia de briefing prevuelo en 4–5 pasos; `en/` en fase 6 |
 
 ## Medias
 
 | ID | Hallazgo | Fase | Estado | Commit | Nota |
 | --- | --- | --- | --- | --- | --- |
-| TEC-06 | Figura ISA mal trazada | 3 | figura | | fase 3: figura marcada con `.corregir` |
-| SYL-01 | 3.1: estructura de la atmósfera y altitudes de presión y densidad | 3 | aplicado | | fase 3: cap01 (composición, capas, tropopausa, altitudes de presión y de densidad) y dos entradas del glosario; post-it sin cambios, sin tarjeta nueva |
-| TEC-07 | Föhn: 10–15 °C no reproducible | 3 | parcial | | fase 3: cap02, post-it, glosario, Anki y lección 02 P9; Föhn mayor por otros mecanismos y el Tiétar, pregunta al meteorólogo |
-| TEC-08 | Brisa marina sólo «suave y continua» | 3 | aplicado | | fase 3: cap02, post-it, Anki `convergencia-de-brisa`, lección 02 y examen-50 |
-| COH-01 | Figuras del GFH del cap02 mal enlazadas | 3 | aplicado | | fase 3: remisiones corregidas y apartado nuevo de calles de nubes y convergencias del relieve |
-| PED-01 | Figura de isobaras | 3 | figura | | fase 3: figura marcada con `.corregir` |
-| TEC-09 | Fórmula de la base sin paréntesis | 3 | aplicado | | fase 3: fórmula con paréntesis en notación matemática |
-| TEC-10 | «Altitud» de la base, es altura AGL | 3 | aplicado | | fase 3: cap03, glosario (Cúmulo) y Anki; la figura, con TEC-01 |
-| TEC-11 | Estabilidad absoluta y condicional | 3 | aplicado | | fase 3: cap03 y Anki `estabilidad-atmosferica` |
-| TEC-12 | Fórmulas del TT y del K perdidas | 3 | aplicado | | fase 3: fórmulas del TT y del K restituidas |
-| TEC-13 | Escala del TT atribuida a Miller | 3 | parcial | | fase 3: escala atribuida al oeste de EE. UU. y fila 52 corregida; calibración regional, pregunta al meteorólogo |
-| TEC-14 | «El K es más representativo en montaña» | 3 | parcial | | fase 3: retirada la regla llano/montaña en cap03 y Anki `tt-y-k`; pregunta al meteorólogo |
-| COH-02 | Bandas de los índices contradictorias | 3 | parcial | | fase 3: bandas dentro de los umbrales de sus tablas, tramos, día termonuclear y Anki; la banda de buen día, pregunta al meteorólogo (con TEC-02) |
-| TEC-15 | Signo del LI | 3 | aplicado | | fase 3 |
-| TEC-16 | Clasificación de nubes y piso del Ns | 3 | figura | | fase 3: tabla de tres pisos (con PED-08); figuras de familias y del frente ocluido marcadas con `.corregir` |
-| COH-03 | Neblina o bruma (BR): umbral y nombre | 3 | parcial | | fase 3: cap04, glosario (Niebla) y Anki; el tope de 5.000 m en el Anexo 3, pregunta al meteorólogo |
-| TEC-17 | Niebla de advección: estación | 3 | parcial | | fase 3: «sobre todo en verano» (IGN); validación, pregunta al meteorólogo |
-| TEC-18 | Downburst y microrráfaga | 3 | aplicado | | fase 3: cap05, cap09 y glosario (Downburst y Virga) |
-| SYL-02 | 3.5: formación y tipos de precipitación | 3 | aplicado | | fase 3: apartado nuevo en cap05; post-it sin cambios |
-| PED-02 | Cifras de seguridad sin fuente | 3 | parcial | | fase 3: cap04, cap05, cap06, cap07, cap08 y cap09 como orientación, con Anki; Cb alineado con la FAA en el post-it, lección 09 y examen-50 P32; validación, pregunta al FI(S) |
-| TEC-19 | Frente cálido «estabiliza completamente» | 3 | figura | | fase 3: cap06, post-it, Anki `frente-calido`, lección 06 y examen-50; figura marcada con `.corregir` |
-| TEC-20 | Frente estacionario | 3 | aplicado | | fase 3 |
-| TEC-21 | Pm «primavera-verano» | 3 | parcial | | fase 3: «en primavera»; validación, pregunta al meteorólogo |
-| TEC-22 | Baja Térmica «permanente» | 3 | parcial | | fase 3: cap08, post-it, Anki y lección 08; validación, pregunta al meteorólogo |
-| COH-04 | Figura del ciclo de la tormenta | 3 | figura | | fase 3: figura marcada con `.corregir` |
-| TEC-23 | Granizo bajo el yunque | 3 | aplicado | | fase 3: cap09 |
-| COH-05 | Figura de la estela atribuida a la NASA | 3 | figura | | fase 3: figura marcada con `.corregir`; el pie ya no la atribuye a la NASA; sustituir por NASA L90-5919 con su crédito |
-| TEC-24 | SPECI | 3 | aplicado | | fase 3: cap10, glosario y Anki `speci` |
-| TEC-25 | SKC | 3 | aplicado | | fase 3: cap10 y glosario (NSC) |
-| NOR-01 | AIRMET, GAMET y SWL hasta FL150 | 3 | aplicado | | fase 3: cap10, post-it, glosario (AIRMET, GAMET) y Anki `sigmet-airmet-nivel` |
-| NOR-02 | «Obligatorio» y «vinculante» | 3 | aplicado | | fase 3: cap10 y Anki `aemet-ama-fuente-oficial`; lección 10 y examen-50 (P32 y dos fundamentos más) citan SAO.OP.120(b), SAO.OP.135 y SERA.2010(b) |
-| SYL-03 | 3.10: radar, satélite y cartas | 3 | parcial | | fase 3: apartado nuevo en cap10; validación, pregunta al FI(S) |
-| TEC-26 | CAPE desde el LFC (glosario) | 3 | aplicado | | fase 3: glosario (CAPE), con las bandas de TEC-02 |
-| COH-06 | Dorsal (glosario) | 3 | aplicado | | fase 3: glosario (Dorsal) |
-| TEC-27 | Fenómenos SIGMET (glosario) | 3 | aplicado | | fase 3: glosario (SIGMET) |
-| TEC-28 | Estela: entrar alineado (glosario) | 3 / 4 | aplicado | | fase 3: glosario del 03; fase 4: el 06, idéntico |
-| COH-07 | Bibliografía sin fuentes meteorológicas | 3 | aplicado | | fase 3: bloque «Meteorología» sólo en la bibliografía del 03 |
-| PED-03 | Reconocimientos: alcance de la validación | 4 | parcial | | fase 4: leyenda de la ✓ y frase moderada en los reconocimientos de los nueve libros (`tools/actualizar-reconocimientos.py`); la nota de estado del Makefile («revisión técnica completada») queda a criterio del editor |
+| PED-03 | Pérdida del dominio de validez («en capas bajas») de la regla barométrica lineal (`1 hPa / 30 ft`) en `cap01` y Anki | 3 | pendiente | | Explicar caída no lineal en `cap01:33` y mantener «en capas bajas (hasta ~5.000–6.000 ft)» en `:36`, `:67` y `cap01.yml:20-23`, revisar `examenes/` (lección 01), `en/` |
+| SYL-01 | Lagunas en la cobertura del epígrafe 3.2 (*Viento*) en `cap02`: *veering/backing*, variación diurna, brisa terrestre y definición básica | 3 | pendiente | | Añadir en `cap02` dirección de procedencia y unidades (`kt`, `km/h`, `m/s`), *veering/backing* por fricción, variación diurna y brisa terrestre nocturna; actualizar post-it, `cap02.yml` y `en/` |
+| COH-02 | Figura del efecto Foehn desfasada tras `TEC-07` (`03-cap02-fohn-stau.jpg`) y sesgo geográfico en la Regla de oro (`cap02:70`) | 3 | pendiente | | Marcar `.corregir` y rehacer `03-cap02-fohn-stau.jpg` (`15 °C → ~22 °C`, sin «vientos catabáticos cálidos», `FÖHN` ni planeador en sotavento; ficha en `prompts/`); cambiar «al norte» por «a barlovento» en `cap02:70`; «térmicas explosivas» bajo Foehn, pregunta a FI(S)/meteorólogo; `en/` |
+| PED-04 | Saltos de secuencia pedagógica (`cap02`/`cap03`), Ley de Buys Ballot absoluta y curva «Ambiente» a 24 °C en `@fig-03-cap03-base-cumulos-dalr-nca` | 3 | pendiente | | Remisión al cap. 3 y tasas métricas en `cap02:57`; matizar «siempre» en Buys Ballot (`cap02:23`, `cap02.yml`); introducir/aclarar DALR y SALR antes de estabilidad (`cap03:15-26`) y añadir `AGL` en `:38`; aclarar en pie o ajustar origen `24 °C` en `tools/figuras/03_meteorologia.py:407-415`; `en/` |
+| COH-03 | Desalineación sistemática cuerpo ↔ post-it ↔ Anki tras los añadidos recientes y falta de etiqueta «Más allá del examen» en `cap03.yml` | 3 | pendiente | | Sincronizar post-it y nuevas tarjetas Anki (sin renombrar `id`) en `cap01` (`SYL-01`), `cap02` (calles/convergencias), `cap04` (pisos OMM, `FG/BR/HZ`, revisar «24-48h»), `cap05` (`SYL-02`), `cap06` (oclusión/estacionario/masas), `cap08` (añadir invierno y cambiar «tormentas secas de calor» por «tormentas de evolución»), `cap10` (`SYL-03`, 4.ª condición de `CAVOK` y aclarar sondeos `.mas-alla`); etiquetar 6 tarjetas en `cap03.yml`; `examenes/` y `en/` |
+| COH-04 | Cabos sueltos de sincronía entre capítulos y `glosario.qmd` (y errata gramatical «e engelamiento») | 3 | pendiente | | Sincronizar 9 puntos en `glosario.qmd` (`Cumulonimbus`, `Frente cálido`, `Granizo`, `Brisa anabática`, `LCL`/`NCA`, `Línea de convergencia`, `SALR`, `Inestabilidad condicional`, `SIGWX`: `y engelamiento`), `cap03:26, 157` y `cap03.yml:111` (solape `TT = 48`); `en/` |
+| COH-05 | Desajustes en pies, rótulos y lectura guiada de figuras (`cap04`, `cap09`, `cap10`) y rotor invisible en `cap04:65` | 3 | pendiente | | Corregir pie `cap04:12` (tres pisos de altura) y silueta `Ns` opcional; corregir `CCLS → CCSL` en `03-cap04-onda-montana.jpg`, lectura guiada y aviso de rotor invisible en aire seco (`cap04:60-65`, `cap04.yml:75`); explicar paneles A/B/C en `cap09:70`; ajustar leyendas B y C en `tools/figuras/03_meteorologia.py:831-836` y pie sin frentes en `cap10:102`; sustituir `03-cap10-indices-estabilidad.jpg` por captura nativa limpia aclarando `AMSL`; `en/` |
+| TEC-06 | Imprecisiones técnicas localizadas en el Bloque 2 (`cap05:64`, `cap06:66, 70`, `cap07:44`) | 3 | pendiente | | Retirar «capacidad de ascenso» en `cap05:64`; explicar modificación continental de bases `Pm` en `cap06:66, 70`; corregir orientación de vaguada en `cap07:44` (sobresale desde la baja hacia presiones más altas); `en/` |
+| NOR-02 | Omisión de las bandas de altitud superiores de clase G en `SERA.5001` (`cap06:49` y Anki) | 3 | pendiente | | Precisar frontera inclusiva («a 3.000 ft AMSL o por debajo…») y añadir las dos bandas superiores (5 km bajo FL100 y 8 km a/sobre FL100 con 1.500 m H / 1.000 ft V) en `cap06:49` y `cap06.yml:57-66`; `en/` |
+| TEC-07 | Imprecisiones técnicas en `cap08` y `cap09`: «Convergencia Pirenaica» como onda, vertiente de sotavento del rotor y *roll cloud* vs. *shelf cloud* | 3 | pendiente | | Separar convergencias pirenaicas de la onda en `cap08:23`; precisar lado a sotavento (vertiente N/S del Sistema Central y Pirineos) en `cap08:36`; sustituir `roll cloud` por `shelf cloud` (nube estante) en `cap09:15`; `en/` |
+| NOR-03 | Omisión de `SAO.OP.140` (escarcha y contaminantes en tierra) y precisión normativa en `cap10:143` (`SAO.OP.120 b)`, `SAO.OP.135`, `SERA.2010 b)`) | 3 | pendiente | | Añadir párrafo sobre escarcha/hielo en tierra (`SAO.OP.140`) y escarcha *cold-soaked* en cúpula en `cap09:35-54`; precisar `cap10:143` con `SAO.OP.120(b)`, `SAO.OP.135` y el ámbito exacto de `SERA.2010(b)`; `en/` |
+| TEC-08 | Regla incompleta de `PROB30`/`PROB40` en TAF (`cap10:18`: omite `TEMPO`) | 3 | pendiente | | Incluir `TEMPO` junto a `BECMG` y `FM` al llegar al 50 % de probabilidad en `cap10:18`; `en/` |
+| PED-05 | Heurísticas operativas demasiado rígidas sin dominio de validez (`cap03:173`, `cap07:25`, `cap10:64, 85`) | 3 | pendiente | | Acotar anticiclón/borrasca en `cap07:25` y `cap07.yml:47-55`; precisar «no-go para vuelo térmico o de distancia» en `cap10:64`; añadir `TAF AMD` en `cap10:85`; hora orientativa de aterrizaje en `cap03:173` y `cap03.yml:119-127`, pregunta a FI(S); `en/` |
+| MAQ-01 | Lista numerada colapsada en un párrafo corrido en el PDF compilado de `cap07:51-53` (ES y EN) | 3 | pendiente | | Insertar línea en blanco entre `L51` y `L52` en `03/cap07` y entre `L56` y `L57` en `en/03/cap07` (fase 6) |
+| TEC-09 | Fuentes obsoletas o rotas en Apéndice B y `bibliografia.qmd`: URL `404` de Wyoming, orden incoherente de AMA y circulares FAA canceladas en 2022 | 3 | pendiente | | Mover bloque oficial AMA al primer lugar y actualizar Wyoming a `https://weather.uwyo.edu/upperair/` en `apendice-fuentes-meteorologia.qmd`; citar `FAA-H-8083-28A` (2024) en `bibliografia.qmd:80-83` (anotando sustitución de `AC 00-6B` y `AC 00-24C`); `en/` |
+| COH-06 | Derivados afectados en otros libros (Libro 04 CAVOK, Libro 06 engelamiento) y localización pendiente de 11 imágenes en `en/03-meteorology/` | 3 / 4 | pendiente | | Fase 4: completar `CAVOK` en `04/cap04:86`, `04/cap04.yml:43` (`Airmen's` en `:66`) y engelamiento/FZRA en `06/cap06:99, 150`, `06/cap06.yml:81`, `06/glosario.qmd:36`; fase 6/7: planificar localización al inglés de las 11 figuras pendientes |
 
 ## Bajas
 
-| ID | Fase | Estado | Commit | Nota |
-| --- | --- | --- | --- | --- |
-| PED-04 | 5 | aplicado | | fase 5: cap01, post-it, Anki y lección 01 |
-| PED-05 | 5 | aplicado | | fase 5: post-it, Anki `dalr-y-salr`, lección 03 (P3, P4) y examen-50 |
-| PED-06 | 5 | parcial | | fase 5: viñeta nueva en el post-it del cap03; la pregunta nueva del banco queda pendiente, porque la lección 03 está en su cuota de 10 |
-| PED-07 | 5 | figura | | fase 5: figuras de la burbuja y de la columna marcadas con `.corregir` |
-| PED-08 | 3 | aplicado | | fase 3: con TEC-16 |
-| TEC-29 | 5 | parcial | | fase 5: transición de la capa límite; validación, pregunta al FI(S) o aerodinamicista |
-| TEC-30 | 5 | figura | | fase 5: causa de la desaparición de las térmicas y oclusión fría y cálida; la figura, marcada en la fase 3 |
-| TEC-31 | 5 | parcial | | fase 5: región de origen, orígenes europeos y calima; la masa ártica, pregunta al meteorólogo |
-| TEC-32 | 5 | parcial | | fase 5: origen del anticiclón invernal y «térmico»; validación, pregunta al meteorólogo |
-| COH-08 | 5 | aplicado | | fase 5: cap06, cap07 (collado, tabla) y cap08 (laderas al este, otoño) |
-| TEC-33 | 5 | aplicado | | fase 5 |
-| COH-09 | 5 | parcial | | fase 5: pies del Cb, la cizalladura, el flujo sobre crestas y los índices; «Micro ráfaga» y la falta de rótulos van dentro de las imágenes |
-| COH-10 | 5 | parcial | | fase 5: cap09 y glosario (fractocúmulos); el género, pregunta al FI(S) |
-| TEC-34 | 5 | aplicado | | fase 5: cap10, post-it, glosario (también el del 04), Anki y banco (lección 10 P2, examen-50 P50) |
-| TEC-35 | 5 | aplicado | | fase 5 |
-| TEC-36 | 5 | aplicado | | fase 5 |
-| TEC-37 | 5 | parcial | | fase 5: «base prevista, próxima al CCL»; validación, pregunta al meteorólogo |
-| PED-09 | 5 | aplicado | | fase 5 |
-| TEC-38 | 5 | parcial | | fase 5: criterio del GFH a la altura de las cimas; validación, pregunta al FI(S) de onda |
-| TEC-39 | 5 | parcial | | fase 5: AMA como fuente oficial con sus productos; Wyoming sin comprobar a mano |
-| COH-11 | 5 | experto | | sin cambios hasta la respuesta del meteorólogo |
-| PED-10 | 5 | parcial | | fase 5: siete entradas nuevas y LCL con un solo nombre; faltan hielo claro, opaco y mixto y las octas |
-| PED-11 | 4 | aplicado | | fase 4: glosarios del 03 y del 05 |
-| TEC-40 | 5 | aplicado | | fase 5 |
-| TEC-41 | 5 | parcial | | fase 5: «puede reducirlo o anularlo»; validación, pregunta al FI(S) |
-| TEC-42 | 3 | aplicado | | fase 3: con TEC-12 |
-| PED-12 | 4 | aplicado | | fase 4: Anexo 3; fase 5: ediciones del GFH, las EAR de planeadores y Reichmann en las nueve bibliografías |
-| PED-13 | 4 | aplicado | | fase 4: reconocimientos de los nueve libros |
-| PED-14 | 5 | aplicado | | fase 5 |
-| PED-15 | 5 | aplicado | | fase 5: sólo el apéndice del 03 |
-| COH-12 | 4 | aplicado | | fase 4: libro 07, cap03 |
-| PED-16 | 5 | parcial | | fase 5: erratas del texto y signo de grado en Anki; las comas inglesas y «FÖHN» están dentro de figuras |
+| ID | Hallazgo | Fase | Estado | Commit | Nota |
+| --- | --- | --- | --- | --- | --- |
+| ED-01a | Única fuga al trato de *usted* en `cap04:38` | 5 | pendiente | | Cambiar `inicie` por `inicia` en `cap04:38` |
+| ED-01b | Erratas y léxico repartidos en `cap02`, `cap05`–`cap10` y Anki | 5 | pendiente | | Corregir `anábático`, `en cuenca del Duero`, `Flojas y variables`, `preflight`, `Performance`, `ratio de planeo`, `dos rumbos`, `METARs/TAFs`, `Nimbostratos`, `anti-hielo`, `condensación convectivo`, grafías oficiales de apps, `post-frontal`/`pre-frontal` y retirar `lift` en `cap02:40` |
+| ED-01c | Tipografía de unidades y signos (`%`, `°C`, signo menos, semirrayas, millares, subíndices) | 5 | pendiente | | Homogeneizar espacios antes de `%` y `°C`, signo menos `−`, semirrayas `–`, puntos de millar, subíndices Pandoc en `glosario.qmd` y coma inglesa `3,000 ft` en `03-cap03-estabilidad.jpg` |
+| ED-01d | Comillas rectas/simples, sangrías iniciales espurias, lista asimétrica y rayas | 5 | pendiente | | Unificar a comillas angulares `«...»`, limpiar 13 párrafos con sangría inicial, homogeneizar lista `cap10:121-125` y quitar espacios interiores en rayas (`cap03:157`, `cap10:136`) |
+| ED-01e | Matices técnicos menores en `cap03`–`cap08`, `cap10` y `glosario:101` | 5 | pendiente | | Estabilidad neutra, LFC, tipos de inversión, `LI` (`cap03`); `HZ`/`DU`/`FU` y viento flojo (`cap04`); `SLD` (`cap05:46`); notación `cT/mT/cP/mP/cA` (`cap06`); «estabilidad absoluta» coloquial (`cap07:53`); Península/Baleares en Ferrel vs. Canarias en Hadley (`cap08:17`); `VVnnn`/`A2992` (`cap10:69, 72`); expansión no oficial de `GAMET` (`glosario:101`) |
+| ED-01f | Título `cap05:56`, ID de figura en `cap06:44`, siglas sin desplegar, glosario, `{#tbl-...}`, fichas `prompts/` y apéndice syllabus | 5 | pendiente | | Renombrar `cap05:56`, desplegar siglas clave en primera aparición, añadir entradas básicas al glosario (`TAS`, `QFE`, `VFR`, `IMC`, `Subsidencia`, `Restitución`, `Coriolis`, `SWL`, `Calima`), asignar `{#tbl-...}` a 6 tablas, actualizar 10 fichas de `prompts/` y pulir `apendice-syllabus:1, 13` |
 
-## Fuera de alcance: libro 04
+## Derivados en otros libros y texto común
 
-Dos errores verificados durante la auditoría, que se corrigen en la fase 4 por decisión de Ramón
-(22 de noviembre de 2026):
-
-| Ubicación | Error | Fuente | Estado | Commit |
-| --- | --- | --- | --- | --- |
-| `04-comunicaciones/cap04-…:65` | SIGMET «hasta 4 horas (6 h en zonas oceánicas)» | MET.OR.250 c); AIP GEN 3.5 §8.1: 6 h sólo para cenizas volcánicas y ciclones tropicales | aplicado | fase 4 |
-| `04-comunicaciones/cap04-…:27`, `:57`, `:84`; `04-comunicaciones/glosario.qmd:120` | VOLMET con «METAR, TAF y SIGMET» | AIP GEN 3.5 §7: «Informe MET, QNH y TREND» | aplicado | fase 4 |
+| Ubicación | Hallazgo | Asunto | Fase | Estado | Commit |
+| --- | --- | --- | --- | --- | --- |
+| `06-procedimientos-operativos/glosario.qmd:36` | `COH-01`, `COH-06` | Actualizar `Engelamiento`: anteponer giro de 180° para salir de nube y añadir la excepción de la lluvia engelante (`FZRA`) bajo inversión | 4 | pendiente | |
+| `06-procedimientos-operativos/cap06-procedimientos-operativos-especiales-y-peligros.qmd:99, 150` y `tools/anki/mazos/06-procedimientos-operativos/cap06.yml:81` | `COH-06` | Anteponer salir de la nube (giro de 180°) y advertir la excepción de `FZRA` en cuerpo, post-it y Anki | 4 | pendiente | |
+| `04-comunicaciones/cap04-terminos-de-informacion-meteorologica-relevantes-vfr.qmd:66, 86` y `tools/anki/mazos/04-comunicaciones/cap04.yml:43` | `COH-06` | Completar `CAVOK` en post-it y Anki con «sin Cb ni TCU a cualquier nivel» y corregir `Airman's` → `Airmen's` en `:66` | 4 | pendiente | |
 
 ## Banco de examen
 
-Las correcciones de `examenes/` van en su rama local `auditoria-03`, que sale de `main` (`4d4a947`)
-y no tiene remoto.
+Las correcciones de `examenes/` van en su propia rama local y **nunca se suben a remoto**. El
+informe no audita directamente `examenes/`, pero los hallazgos de las fases 2, 3 y 4 modifican
+varios post-it del libro 03 (y de los libros 04 y 06); al aplicarlos conviene revisar preguntas,
+citas y regenerar el JSON web (`make check` y `make lecciones-check`, o `node
+scripts/export_lecciones_json.js` si persiste el desfase de versión de las lecciones).
 
-| Fase | Commit en `examenes/` | Preguntas |
+| Fase | Commit en `examenes/` | Revisión prevista |
 | --- | --- | --- |
-| 2 | `96c1a4d` | lección 05: retroalimentación de la opción C de la lluvia engelante (`c05-q07`) |
-| 3 | `7f4b848` | lecciones 02, 06, 08, 09 y 10 y examen-50: citas de los post-it corregidos (Foehn, brisa, frente cálido, Baja Térmica, Cb), margen de los Cb (P32) y briefing meteorológico con SAO.OP.120(b), SAO.OP.135 y SERA.2010(b) |
-| 4 | `d112435` | libro 04: VOLMET en la lección 04 (P1 y P2) y el examen-50 |
-| 5 | `8e9e287` | lecciones 01, 03, 04 y 10 y examen-50: densidad, SALR, TAF en España (lección 10 P2 y examen-50 P50) y «algodonosos» |
-
-`make check` y `make lecciones-check` fallan desde antes de esta corrección, en todos los libros
-menos el 01, porque las lecciones anotan versiones anteriores a la v0.9.9 (las del 03, la
-1.0-rc.16). La línea de versión se actualiza al revalidar las citas contra los post-it; mientras,
-el JSON web se regenera con `node scripts/export_lecciones_json.js`.
+| 2 | | Revisar lecciones 05 y 09 y examen-50 tras alinear `FZRA` y engelamiento (`COH-01`) y añadir la actuación ante cizalladura/microrráfaga en el post-it de `cap09` (`PED-01`) |
+| 3 | | Revisar citas y preguntas afectadas por los cambios de post-it en `cap01` (`PED-03`, `COH-03`), `cap02` (`SYL-01`, `COH-03`), `cap04`, `cap05`, `cap06`, `cap08` (invierno y tormentas de evolución) y `cap10` (`CAVOK` completo y radar/satélite, `COH-03`) |
+| 4 | | Revisar preguntas afectadas por los post-it de `04/cap04:86` (`CAVOK`) y `06/cap06:150` (engelamiento/`FZRA`) (`COH-06`) |
 
 ## Edición inglesa
 
-Aplicada en la fase 6. Las fases 2 a 5 están portadas a `en/03-meteorology/`, y el `origen-commit` de cada
-fichero apunta ya a `589cf20` (`a27a4dd` en los derivados de otros libros). Con eso, cap03 y cap07 recogen
-también `457008f`, la notación de la rc.18.
+Estado: `pendiente` (fase 6, aplicando la skill `traduccion-spl` y actualizando `origen-commit` en
+cada archivo).
 
-- **Libro 03:**
-  - los diez capítulos, el glosario (nueve entradas nuevas, en orden alfabético inglés), los dos
-    apéndices, el epígrafe y la bibliografía, con su sección «Meteorology»;
-  - los mazos `tools/anki/mazos/en/03-meteorology/`, con los mismos `id`;
-  - el filtro `figura-corregir.lua` en `en/03-meteorology/_quarto.yml`, con «IN REVIEW» y
-    *(FIX: …)* en las doce figuras marcadas.
-- **Otros libros:**
-  - `en/04-communications/`: cap04, el glosario y el mazo (VOLMET, SIGMET y TAF);
-  - `en/05-principles-of-flight/`: la introducción del glosario;
-  - `en/06-operational-procedures/`: la estela del glosario;
-  - `en/07-flight-performance-planning/`: la remisión del cap03.
-- **Común a los ocho libros ingleses:**
-  - la bibliografía (Anexo 3 y ediciones);
-  - los reconocimientos (`HEADER_EN` de `tools/actualizar-reconocimientos.py`).
-- **`en/terminologia.yml`:** nueve términos nuevos como `propuesta` y tres rótulos renombrados
-  (*downburst*, LCL y *mountain wave*).
-- **Pendiente de revisión humana:**
-  - la traducción de los añadidos;
-  - las nueve propuestas de la terminología;
-  - el término *étage* para los pisos de nubes de la OMM.
-- **Figuras:** las que llevan texto en español siguen siendo las mismas en las dos ediciones. Los
-  pies ingleses citan sus rótulos en español.
+- **Capítulos y anexos de `en/03-meteorology/`:** portar los cambios de las fases 2, 3 y 5 en
+  `cap01`–`cap10` (destacando `cap02` `TEC-02`/`SYL-01`/`COH-02`/`PED-04`, `cap03` `TEC-03`/`COH-04`,
+  `cap05:76` `COH-01`, `cap06` `TEC-04`/`NOR-01`/`NOR-02`/`TEC-06`, `cap07:56-57` `MAQ-01`/`TEC-06`/
+  `PED-05`, `cap08` `COH-03`/`TEC-07`, `cap09` `COH-01`/`PED-01`/`NOR-03`/`TEC-07`, `cap10`
+  `TEC-05`/`PED-02`/`NOR-03`/`TEC-08`/`COH-03`), `glossary.qmd` (en particular `:116` `Icing`,
+  `CAPE`, `Cb` y demás entradas de `COH-04`), `appendix-soaring-weather-sources.qmd` (`TEC-09`),
+  `appendix-official-easa-syllabus-meteorology.qmd` y `bibliography.qmd` (`TEC-09`).
+- **Mazos Anki ingleses (`tools/anki/mazos/en/03-meteorology/`):** propagar las correcciones y
+  tarjetas nuevas de `cap01.yml`–`cap10.yml` (en particular `cap05` y `cap09` por `COH-01`, `cap06`
+  por `NOR-01`/`NOR-02`, y `COH-03`) conservando todos los `id`.
+- **Figuras en `en/03-meteorology/imagenes/`:** actualizar las copias inglesas de las figuras
+  rehechas o ajustadas en esta ronda (`TEC-01`, `TEC-02`, `COH-02`, `COH-05`, `PED-04`) y planificar
+  la localización al inglés de los **11 diagramas aún rotulados en español** (`brisa-marina`,
+  `calles-nubes`, `ciclo-anabatico-catabatico`, `convergencia-topografica`, `fohn-stau`,
+  `vuelo-ladera`, `ciclo-vida-termica`, `onda-montana`, `virga-microburst`, `cizalladura` e
+  `indices-estabilidad`, `COH-06`).
+- **Derivados en otros libros ingleses:** `en/04-communications/cap04-…` (y mazo inglés `CAVOK`) y
+  `en/06-operational-procedures/cap06-…`, `glossary.qmd` y mazo inglés (`COH-01`, `COH-06`).
+- **Terminología:** incorporar a `en/terminologia.yml` los términos nuevos (*veering*, *backing*,
+  *land breeze*, *shelf cloud*, *cold-soaked*, etc.) como `propuesta` para revisión humana.
 
-## Figuras marcadas para corregir
+## Figuras a corregir o revisar
 
-Cada figura con un error lleva la clase `.corregir`, la marca «EN REVISIÓN» encima y, al final del
-pie, *(CORREGIR: …)*; en inglés, «IN REVIEW» y *(FIX: …)*. Al entregar la figura nueva se quitan la
-clase y la nota, y se anota aquí.
+Cada figura con defecto grave lleva la clase `.corregir`, la marca «EN REVISIÓN» y, al final del
+pie, *(CORREGIR: …)* (ver `GUIA_ILUSTRACIONES.md`); las generadas por código se actualizan en
+`tools/figuras/03_meteorologia.py` y las nuevas fichas se crean en `03-meteorologia/prompts/` en
+fase 7.
 
-| Capítulo | Figura | Hallazgo | Marcada en | Sustituida en |
-| --- | --- | --- | --- | --- |
-| cap03 | `03-cap03-base-cumulos-dalr-nca` | TEC-01 | fase 2 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
-| cap06 | `03-cap06-frente-frio-estructura` | TEC-04 | fase 2 | 24 nov 2026 (ES, ChatGPT) y 11 dic 2026 (EN, Libertinus Sans), issue #75 |
-| cap10 | `03-cap10-sigwx` | TEC-05 | fase 2 | 11 dic 2026, issue #75 (mapa SWL real de AEMET `QGQE70LEMM`, 11-12-2026, con cita `© AEMET`; ES y EN) |
-| cap01 | `03-cap01-atmosfera-isa` | TEC-06 | fase 3 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
-| cap02 | `03-cap02-gradiente-isobaras` | PED-01 | fase 3 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
-| cap04 | `03-cap04-familias-nubes-perfil` | TEC-16 | fase 3 | 11 dic 2026, issue #75 (código, `.png`; ES y EN) |
-| cap06 | `03-cap06-frente-ocluido` | TEC-16, TEC-30 | fase 3 | 11 dic 2026, issue #75 (generada + símbolo morado corregido; ES y EN) |
-| cap06 | `03-cap06-frente-calido-nubes` | TEC-19 | fase 3 | 11 dic 2026, issue #75 (generada; ES y EN) |
-| cap09 | `03-cap09-ciclo-tormenta` | COH-04 | fase 3 | 24 nov 2026 (ES) y 11 dic 2026 (EN), issue #75 (NOAA JetStream, adaptada) |
-| cap09 | `03-cap09-estela-turbulenta` | COH-05 | fase 3 | 11 dic 2026, issue #75 (NASA L90-5919; ES y EN) |
-| cap03 | `03-cap03-modelo-burbuja` | PED-07 | fase 5 | 11 dic 2026, issue #75 (editada; ES y EN) |
-| cap03 | `03-cap03-modelo-columna` | PED-07 | fase 5 | 11 dic 2026, issue #75 (editada; ES y EN) |
+| Capítulo | Figura | Hallazgo | Acción prevista | Marcada en | Sustituida en |
+| --- | --- | --- | --- | --- | --- |
+| cap02 | `03-cap02-ciclo-anabatico-catabatico.jpg` | `TEC-01` | Rehacer (prioritaria): panel superior con térmicas ascendiendo desde laderas soleadas, subsidencia compensatoria en el centro del valle y sin `(LIFT)`; nueva ficha en `prompts/` | | |
+| cap02 | `03-cap02-calles-nubes.jpg` | `TEC-02` | Rehacer (prioritaria, preferiblemente en `tools/figuras/03_meteorologia.py`): 4 rodillos contrarrotatorios limpios (ascenso bajo cúmulos, descenso en claros); nueva ficha en `prompts/` | | |
+| cap02 | `03-cap02-fohn-stau.jpg` | `COH-02` | Rehacer (prioritaria): ejemplo `15 °C → 500 m → 2.000 m → ~22 °C`, cambiar «vientos catabáticos cálidos» por viento descendente cálido y seco (Foehn), retirar planeador de sotavento y corregir `FÖHN` / espacios `°C`; nueva ficha en `prompts/` | | |
+| cap04 | `03-cap04-onda-montana.jpg` | `COH-05` | Editar (media): corregir sigla interna `CCLS` → `CCSL` | | |
+| cap10 | `03-cap10-sigwx.png` | `COH-05` | Ajuste puntual por código (`tools/figuras/03_meteorologia.py:831-836`): precisar leyendas B (`030–080` = cimas, `005–040` = bases) y C (`V5 = 1.000 a < 5.000 m; «=» neblina`) | | |
+| cap10 | `03-cap10-indices-estabilidad.jpg` | `COH-05` | Sustituir (media): captura nativa limpia de Windy/SoarCalc/flyXC sin artefactos de reescalado IA (`5oarCalc`, `Temperatare`, `60 kη/h`) aclarando `AMSL` | | |
+| cap03 | `03-cap03-estabilidad.jpg` | `ED-01c` | Ajuste menor: corregir coma inglesa `3,000 ft` → `3.000 ft` | | |
+| cap03 | `03-cap03-base-cumulos-dalr-nca.png` | `PED-04` | Retoque opcional por código (`tools/figuras/03_meteorologia.py:407-415`): ajustar el origen en `24 °C` de la curva «Ambiente» (o aclararlo sólo en el pie) | | |
+| cap04 | `03-cap04-familias-nubes-perfil.png` | `COH-05` | Retoque opcional por código (`tools/figuras/03_meteorologia.py`): suavizar silueta de `Ns` para hacerla menos cumuliforme (el pie «cuatro familias… altitudes» se corrige en el `.qmd`) | | |
+| cap09 | `03-cap09-cizalladura.jpg` | `COH-09 (nov. 2026)` | Ajuste menor: juntar la errata «Micro ráfaga» → «Microrráfaga» en el título interno | | |
 
-## Fichas de las figuras
-
-Fase 7. Cada una de las doce figuras marcadas tiene su ficha en `03-meteorologia/prompts/`, fuera de
-`imagenes/` para que no se publique. Las fichas siguen el formato de `GUIA_ILUSTRACIONES.md`
-(`schema: 1`), están en `borrador` y dicen qué falla y cómo rehacer la figura. Las que se generan
-llevan el prompt con las etiquetas exactas en español y su versión inglesa.
-
-- **Por código:** las dos curvas, `03-cap01-atmosfera-isa` y `03-cap03-base-cumulos-dalr-nca`.
-  Sus cifras son las del texto y se dibujan con matplotlib, como las del libro 09
-  (`tools/figuras/`).
-- **Sin generador:**
-  - `03-cap09-estela-turbulenta` se sustituye por la foto NASA L90-5919, con su crédito;
-  - `03-cap10-sigwx` es un mapa SWL real de AEMET con permiso o una recreación sin logotipos. La
-    guía no pide a la IA documentos ni logotipos oficiales, y el símbolo de tormenta espera a la
-    pregunta al meteorólogo.
-- **Basta con editar la figura actual:** `03-cap03-modelo-burbuja` y `03-cap03-modelo-columna`,
-  quitando los rótulos y trazos que no están en el original del GFH.
-- **Más errores en `03-cap06-frente-calido-nubes`, vistos al preparar su ficha y fuera del informe:**
-  - el aire frío está dibujado detrás del frente, cuando va delante, bajo las nubes;
-  - el rótulo de «térmicas antes del frente» no lo respalda el texto;
-  - las «nieblas cálidas» del rótulo son, en el texto, frontales.
-
-  La ficha pide corregirlos al rehacerla.
-
-La lista de tareas para rehacerlas está en el issue #75.
-
-Las otras figuras del libro no tienen ficha todavía. No se crean aquí porque no hay que rehacerlas.
+> **Figuras sin cambios en la imagen (sólo ajuste de pie o texto en el `.qmd`):**
+> `03-cap09-flujo-crestas.jpg` (explicar los paneles A, B y C en `cap09:70`, `COH-05`),
+> `03-cap04-familias-nubes-perfil.png` (pie `cap04:12`, `COH-05`) y `03-cap10-sigwx.png` (avisar en
+> pie que la jornada del 11-12-2026 no presenta frentes, `COH-05`). Ver también en «Edición inglesa»
+> las 11 figuras de `en/03-meteorology/imagenes/` pendientes de localización (`COH-06`).
 
 ## Preguntas abiertas
 
+*(Se cierra `COH-03 (nov. 2026)` sobre el tope de 5.000 m de `BR`, confirmado en AEMET PIB-M 2022
+p. 21 y OACI Anexo 3 / OMM-306.)*
+
 | Pregunta | A quién | Hallazgo | Respuesta |
 | --- | --- | --- | --- |
-| ¿Qué combinación de CAPE, TT, K y LI es buen día de vuelo a vela en la Península sin riesgo de sobredesarrollo? | meteorólogo, FI(S) de travesía | TEC-02, COH-02 | |
-| ¿Hay calibración regional de los umbrales del TT y del K para la Península? | meteorólogo | TEC-13, TEC-14 | |
-| Estación de la niebla de advección costera; situación típica de primavera y verano; Baja Térmica; anticiclón invernal | meteorólogo de AEMET | TEC-17, TEC-21, TEC-22, TEC-32 | |
-| ¿«Pantano barométrico» es sinónimo de «collado»? | meteorólogo de AEMET | COH-11 | |
-| Tope de 5.000 m de BR en el Anexo 3 o la OMM-306 | meteorólogo aeronáutico | COH-03 | |
-| Masa ártica y engelamiento severo | meteorólogo | TEC-31 | |
-| Redacción correcta del CCL | meteorólogo | TEC-37 | |
-| Símbolo rojo del mapa SWL | meteorólogo de AEMET | TEC-05 | Superado: sustituida la recreación por el mapa SWL real de AEMET (`QGQE70LEMM`, 11-12-2026) |
-| Föhn mayor que el del mecanismo descrito; microclima del Tiétar | meteorólogo | TEC-07 | |
-| Salida de una lluvia engelante en planeador. El cap05 dice «sal hacia donde no llueve; descender puede no sacarte de la capa bajo cero», y el post-it y la tarjeta Anki `lluvia-engelante` dicen «generalmente cambiando de altitud»: ¿se unifica y con qué redacción? | FI(S) | TEC-03 | |
-| Margen con lluvia, separación de un Cb, 500 km, 300 ft a sotavento, bases y térmicas postfrontales | FI(S) | PED-02 | |
-| Regla del TT en llano y el K en montaña | FI(S), meteorólogo | TEC-14 | |
-| Criterio de viento para la onda a nivel de las cimas | FI(S) de onda | TEC-38 | |
-| Restitución, térmicas bajo Föhn, burbuja y columna por la hora, aterrizaje antes de las 16:00, zonas de onda del cap08, térmica del centro del valle | FI(S) de montaña | informe, «Pendiente de verificar» | |
-| Lluvia y capa límite; hielo y bataneo | FI(S) o aerodinamicista | TEC-29, TEC-41 | |
-| Procedencia de la figura de la estela | Ramón | COH-05 | No se sabe; sustituir por la NASA L90-5919 (22-11-2026) |
-| Procedencia de la figura SIGWX: ¿mapa real de AEMET o recreación? Si es real, ¿hay permiso? | Ramón | TEC-05 | Mapa SWL real de AEMET (`QGQE70LEMM`, 11-12-2026); la propia carta autoriza al pie su uso y reproducción citando a AEMET como autora (11-12-2026) |
+| ¿Qué combinación de CAPE, TT, K y LI es buen día de vuelo a vela en la Península sin riesgo de sobredesarrollo? | meteorólogo, FI(S) de travesía | `TEC-02, COH-02 (nov. 2026)` | |
+| ¿Hay calibración regional de los umbrales del TT y del K para la Península? | meteorólogo | `TEC-13, TEC-14 (nov. 2026)` | |
+| Estación de la niebla de advección costera; situación típica de primavera (`Pm`) y verano; Baja Térmica; anticiclón invernal | meteorólogo de AEMET | `TEC-17, TEC-21, TEC-22, TEC-32 (nov. 2026)` | |
+| ¿«Pantano barométrico» es sinónimo de «collado»? | meteorólogo de AEMET | `COH-11 (nov. 2026)` | |
+| Masa ártica y engelamiento severo | meteorólogo | `TEC-31 (nov. 2026)` | |
+| Redacción correcta del CCL | meteorólogo | `TEC-37 (nov. 2026)` | |
+| Ganancia Foehn mayor que el mecanismo adiabático descrito; origen del microclima del Tiétar | meteorólogo | `TEC-07 (nov. 2026)` | |
+| Caracterización meteorológica exacta de la convergencia atlántica del SW en Fuentemilanos (`cap02:88`) | meteorólogo (AEMET) | `informe dic. 2026` | |
+| Expectativa real de térmicas bajo un Foehn activo («térmicas explosivas» en `cap02:70`) | FI(S) de montaña / meteorólogo | `COH-02` | |
+| Redacción operativa final de la salida de una lluvia engelante (`FZRA`) en planeador (y unificación entre `cap05`, `cap09`, glosario y Anki) | FI(S) | `TEC-03 (nov. 2026)`, `COH-01` | |
+| Márgenes orientativos: 5–10 kt con lluvia (y conveniencia de indicar km/h), separación de un Cb, 500 km de borrasca, 300 ft sobre sotavento, bases y térmicas postfrontales | FI(S) | `PED-02 (nov. 2026)` | |
+| Regla del TT en llano y el K en montaña | FI(S), meteorólogo | `TEC-14 (nov. 2026)` | |
+| Criterio de viento para la onda a nivel de las cimas | FI(S) de onda | `TEC-38 (nov. 2026)` | |
+| Restitución, burbuja y columna por franja horaria, hora orientativa de aterrizaje en días de tormenta (`cap03:173`), zonas de onda del `cap08` (Pedro Bernardo y Arcones) y térmica del centro del valle | FI(S) de montaña | `nov. 2026`, `PED-05` | |
+| Régimen práctico en España de las atribuciones de vuelo entre nubes con planeadores (`SFCL.215`) | FI(S) | `NOR-01` | |
+| Transición de la capa límite y desprendimiento por lluvia; impacto del hielo sobre el bataneo previo a pérdida | FI(S) o aerodinamicista | `TEC-29, TEC-41 (nov. 2026)` | |
+| Visto bueno editorial final a las 12 fichas de `03-meteorologia/prompts/` (en `estado: borrador`) y nota de estado del Makefile («revisión técnica completada») | editor / revisión humana | `ED-01f`, `PED-03 (nov. 2026)` | |
