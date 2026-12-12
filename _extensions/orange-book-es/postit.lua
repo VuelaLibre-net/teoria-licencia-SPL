@@ -120,7 +120,21 @@ return {
     end
     local blocks = pandoc.List()
     blocks:insert(pandoc.RawBlock("typst", "#" .. funcion .. "["))
-    blocks:extend(el.content)
+    if funcion == "postit" then
+      -- Evita que el título del post-it (o un subtítulo en negrita solo en su
+      -- párrafo) quede viudo al final de una página separado de sus viñetas.
+      for _, hijo in ipairs(el.content) do
+        if hijo.t == "Para" and #hijo.content == 1 and hijo.content[1].t == "Strong" then
+          blocks:insert(pandoc.RawBlock("typst", "#block(sticky: true)["))
+          blocks:insert(hijo)
+          blocks:insert(pandoc.RawBlock("typst", "]"))
+        else
+          blocks:insert(hijo)
+        end
+      end
+    else
+      blocks:extend(el.content)
+    end
     blocks:insert(pandoc.RawBlock("typst", "]"))
     return blocks
   end,
