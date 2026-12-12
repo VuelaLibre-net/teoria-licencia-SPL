@@ -140,7 +140,7 @@ def viento_mag_geo():
                            color=ESTRUCTURA, lw=1.5, zorder=3)
     ax.add_patch(arco_ng)
     p_ang_v = centro + polar(95, r_ng)
-    ax.text(p_ang_v[0] + 0.03, p_ang_v[1], "228° V", fontsize=MENOR,
+    ax.text(p_ang_v[0] + 0.03, p_ang_v[1], t("228° V", "228° T"), fontsize=MENOR,
             fontweight="bold", color=ESTRUCTURA, ha="center", va="center",
             bbox=dict(facecolor="#FFFFFF", edgecolor="none", pad=1.2), zorder=5)
 

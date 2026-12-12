@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/apendice-codigos-q-esenciales-para-el-piloto-de-planeador.qmd
-origen-commit: 4640b79
+origen-commit: 54b6100
 ---
 
 # Essential Q Codes for Glider Pilots
@@ -25,7 +25,7 @@ They come up when you ask a ground station for directions using a direction find
 | --- | --- |
 | **QDM** | Magnetic heading to steer **towards** the transmitting station. |
 | **QDR** | Magnetic bearing **from** the station (bearing or radial). |
-| **QFU** | Magnetic direction of the runway in use. It is the runway number multiplied by ten (runway 23 → QFU 230°). It comes up in AFIS communications or at fields with a lot of background noise, where the runway number might be misheard. |
+| **QFU** | Actual magnetic direction of the runway in use in degrees (e.g. `234°`); the runway designator (`23`) is obtained by rounding to the nearest ten degrees and dividing by ten. It comes up in AFIS communications or at fields with a lot of background noise, where the runway number might be misheard. |
 : Direction-finding and runway Q codes
 
 ::: {.callout-note title="Airmanship"}

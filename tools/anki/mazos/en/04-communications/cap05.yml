@@ -18,11 +18,14 @@ tarjetas:
     tipo: basica
     anverso: The in-flight procedure once the radio failure is confirmed.
     reverso: |
-      **Stay in VMC and land preferably at an uncontrolled aerodrome.**
+      **Before declaring failure**, try to re-establish contact on the previous
+      channel, another route channel or with other units/aircraft by all
+      available means (`SERA.14083`).
 
-      If you have to go to a controlled one: fly past the tower away from the
-      operating area, rock your wings, position yourself parallel to the
-      runway in front of the tower and watch for the light signals.
+      Once NORDO: **stay in VMC and land preferably at an uncontrolled
+      aerodrome.** If you have to go to a controlled one: fly past the tower
+      away from the operating area, rock your wings, position yourself parallel
+      to the runway in front of the tower and watch for the light signals.
       **Telephone as soon as you land.**
     etiquetas: [Safety]
 
@@ -31,14 +34,20 @@ tarjetas:
     texto: |
       Light signals **in flight** (SERA): steady green = {{c1::cleared to
       land}}; steady red = {{c2::give way}}; red flashes = {{c3::aerodrome
-      unsafe, do not land}}; green flashes = {{c4::return for landing}}; white
-      flashes = {{c5::land at this aerodrome}}.
+      unsafe, do not land}}; green flashes = {{c4::return for landing
+      (clearance in due course)}}; white flashes = {{c5::land at this aerodrome
+      and proceed to apron (clearance in due course)}}; red pyrotechnic =
+      {{c6::do not land for the time being}}.
 
   - id: senales-de-luces-en-tierra
     tipo: basica
-    anverso: On the **ground**, what do steady green and green flashes mean?
+    anverso: On the **ground**, what do the tower's light signals mean (SERA)?
     reverso: |
-      **Steady green: cleared for take-off. Green flashes: cleared to taxi.**
+      * **Steady green:** cleared for take-off.
+      * **Steady red:** stop.
+      * **Green flashes:** cleared to taxi.
+      * **Red flashes:** taxi clear of landing area in use.
+      * **White flashes:** return to starting point on the aerodrome.
 
       Careful: they do not mean the same as in flight.
 
@@ -46,9 +55,11 @@ tarjetas:
     tipo: basica
     anverso: How do you acknowledge a light signal from the tower?
     reverso: |
-      **By day**: clearly visible yawing on the rudder or rocking of the wings.
-      **At night**: switching the landing or navigation lights on and off.
-      **On the ground**: moving the ailerons or the rudder.
+      **In flight by day**: rocking the wings —**except on the base and final
+      legs of the approach**— (`SERA Appendix 1, §3.1.2`).
+      **In flight by night**: flashing the landing lights **twice** or
+      switching the navigation lights on and off **twice**.
+      **On the ground by day**: moving the ailerons or rudder.
     etiquetas: [Golden rule]
 
   - id: transmision-a-ciegas
@@ -56,7 +67,8 @@ tarjetas:
     anverso: If only the **receiver** has failed, what do you do?
     reverso: |
       **Transmit your position and intentions on the right frequency,
-      preceded by *«Transmitiendo a ciegas debido a fallo del receptor»*
-      (“Transmitting blind due to receiver failure”).**
+      preceded by “Transmitting blind due to receiver failure”, repeat each
+      complete message twice and always give the time of the next intended
+      transmission** (`SERA.14085(b)`).
 
       Repeat it at each change of circuit leg.

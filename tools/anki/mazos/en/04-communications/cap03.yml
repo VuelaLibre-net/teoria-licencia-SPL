@@ -77,7 +77,7 @@ tarjetas:
     anverso: What is the difference in priority between **distress** and **urgency**?
     reverso: |
       **DISTRESS (Mayday)**: absolute priority, and it imposes **total
-      silence**.
+      silence** (official phrase: *“STOP TRANSMITTING — MAYDAY”*).
       **URGENCY (Pan Pan)**: asks for priority, without requiring silence.
 
       If you hear someone else's Mayday, keep quiet unless you can assist or
@@ -104,9 +104,10 @@ tarjetas:
     tipo: basica
     anverso: How do you know that a radio meets **8.33 kHz** channel spacing?
     reverso: |
-      **By its ETSO-C169a marking.**
+      **By its ETSO-2C169a marking** (or its current revision **ETSO-2C169b**).
 
-      *Basis: Regulation (EU) No 1079/2012, which imposes that spacing.*
+      *Basis: Commission Implementing Regulation (EU) 2023/1770
+      (`AUR.COM.3001`–`3005`), which replaced Regulation (EU) No 1079/2012.*
     etiquetas: [Regulation]
 
   - id: saludo-en-el-primer-contacto
@@ -119,3 +120,15 @@ tarjetas:
       is a person at the other end. On a busy frequency or in an emergency,
       get to the point.
     etiquetas: [Airmanship]
+
+  - id: correccion-y-repeticion-parcial
+    tipo: basica
+    anverso: What phraseology is used to **correct an error** on air or request a **partial repetition**?
+    reverso: |
+      To correct on the fly: **“Correction”** (*Corrección*, repeating the last
+      correct group) or **“Correction, I say again…”** (*Corrección, repito…*).
+
+      To ask only for the missed segment: **“Say again all before…”**,
+      **“Say again all after…”** or **“Say again between… and…”**
+      (`SERA.14075(c)`).
+    etiquetas: [Regulation]

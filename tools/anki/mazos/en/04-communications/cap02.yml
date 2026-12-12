@@ -14,8 +14,8 @@ tarjetas:
       **By blind broadcast: you are the controller.** You broadcast your
       position and intentions into the air.
 
-      *«Fuentemilanos, velero EC-BRT, viento en cola pista 34»*
-      (“Fuentemilanos, glider EC-BRT, downwind runway 34”). In a blind
+      *«Fuentemilanos, velero EC-DPE, viento en cola pista 34»*
+      (“Fuentemilanos, glider EC-DPE, downwind runway 34”). In a blind
       broadcast the callsign goes **at the beginning**.
 
   - id: afis-no-controla
@@ -68,7 +68,9 @@ tarjetas:
       {{c2::gliders}} > {{c3::airships}} > {{c4::power-driven aircraft}}.
     extra: |
       A glider has priority over every power-driven heavier-than-air aircraft
-      and **gives way to balloons**. It never justifies relaxing your lookout.
+      and **gives way to balloons**. Power-driven aircraft also give way to
+      aircraft **towing other aircraft** (`SERA.3210(c)(2)(iv)`). It never
+      justifies relaxing your lookout.
       *Basis: SERA.3210.*
 
   - id: parapentes-y-alas-delta
@@ -85,8 +87,8 @@ tarjetas:
     tipo: basica
     anverso: Radio phraseology for a **winch** launch (as said in Spain).
     reverso: |
-      *«**Listo tensando**»* (“ready, take up slack”) → *«**Remolcando**»* ×3
-      (“all out”) → *«**Cable libre**»* (“cable released”).
+      *«**Listo para tensar**»* (“ready to take up slack”) → *«**Remolcando**»*
+      ×3 (“all out”) → *«**Velero libre**»* (“glider released”).
 
       To abort: *«**Stop torno**»* ×3 (“stop winch”).
 
@@ -135,7 +137,7 @@ tarjetas:
     tipo: basica
     anverso: What are **reporting points**, and where do you look them up?
     reverso: |
-      **The visual entry and exit gates to the CTR** (Sierra, North, Echo…),
+      **The visual entry and exit gates to the CTR** (Sierra, November, Echo…),
       and they are on the **VAC**.
 
   - id: fis-no-separa

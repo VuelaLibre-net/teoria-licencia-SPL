@@ -9,12 +9,16 @@ titulo: "General principles of VHF propagation and allocation of frequencies"
 tarjetas:
   - id: propagacion-vhf
     tipo: basica
-    anverso: How do **VHF** waves travel, and what formula gives the range?
+    anverso: How do **VHF** waves travel, and what formulas give the range?
     reverso: |
       **In straight lines (line of sight).** A mountain in the way cuts you
       off.
 
-      Range ≈ **1.23 × √H**: height is your ally.
+      * Ground station: **d [NM] = 1.23 × √H [ft]**.
+      * Two elevated stations: **d [NM] = 1.23 × (√H₁ + √H₂)** (with H₁, H₂ in
+        feet).
+
+      Carbon-fibre fuselages attenuate internal antennas.
 
   - id: bloqueo-en-valles
     tipo: basica
@@ -39,11 +43,13 @@ tarjetas:
     anverso: Key gliding frequencies in Spain.
     reverso: |
       * **121.500**: international emergency, permanent watch.
-      * **122.600 / 123.375 / 123.400**: gliding.
-      * **123.450**: chat between pilots.
-      * **123.500**: generic uncontrolled aerodrome.
+      * **122.600 / 123.375 / 123.400 / 123.500**: national sub-bands
+        (`AIP ENR 1.8-2`), many locally assigned to aerodromes (check VFR
+        Guide/VAC).
+      * **123.450**: officially air-to-air in oceanic/remote areas (do not
+        crowd local areas or use with ATC/FIS).
 
-      Regional FIS frequencies are in AIP-España **GEN 3.3**.
+      Regional FIS frequencies are in AIP España **GEN 3.3**.
 
   - id: radios-de-25-khz
     tipo: basica
@@ -51,9 +57,9 @@ tarjetas:
     reverso: |
       **As a general rule no, but there is an exemption.**
 
-      The AIP-España (**ENR 1.8**) keeps national 25 kHz sub-bands for
-      air-to-air and air-to-ground use **until 31 December 2028**, precisely
-      the gliding ones (122.600, 123.375, 123.400, 123.450, 123.500). Even so,
+      AIP España (**`ENR 1.8-2`**) keeps national 25 kHz sub-bands for
+      air-to-air and air-to-ground use **until 31 December 2028**, **except**
+      at public-use aerodromes and heliports listed in **`AD 1.3-1`**. Even so,
       without 8.33 kHz you will not be able to talk to most ATC units.
     etiquetas: [Regulation]
 
@@ -74,11 +80,16 @@ tarjetas:
 
   - id: tmz-transpondedor
     tipo: basica
-    anverso: Where is a transponder mandatory?
+    anverso: Where is a transponder mandatory, and what does SERA require if one is fitted?
     reverso: |
-      **In TMZs (SERA.6005(b), described in AIP-España ENR 2.1 and chart
-      ENR 6) and wherever the airspace class or the AIP (ENR 1.6) requires
-      it**: classes A and C, and D generally.
+      **Mandatory to carry and operate** in **TMZs** (`SERA.6005(b)`, chart
+      **`ENR 6.11`**) and **`AIP España ENR 1.6`** areas: **FL145+** in Madrid,
+      Barcelona and Canarias FIR/UIR, and Madrid, Zaragoza, Sevilla, Barcelona,
+      Palma, Valencia and Canarias TMAs.
+
+      If fitted and serviceable, it **must be operated at all times**
+      (`SERA.13001(a)`), subject to the **electrical-supply exemption** outside
+      mandatory areas (`SERA.13001(c)`).
     etiquetas: [Regulation]
 
   - id: apuntar-frecuencias-fis
