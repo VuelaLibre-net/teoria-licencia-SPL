@@ -75,6 +75,11 @@ rompe la compilación.
   completas, `November`, `EC-DPE`, torno y `SERA.3210(c)(2)(iv)`), se unifica el tuteo, se citan
   `@fig-04-cap06-interceptacion-serie1` y `@tbl-tabla-alfabeto-fonetico`, se sangra la lista de
   interceptación y se marcan con `.corregir` las seis figuras de `TEC-05`.
+* **cap01–cap07 y apéndices (`ED-02`)** — grafía oficial `Echo` en tabla fonética, matiz
+  `AFIRMO`/`AFIRMA`, unificación de coma decimal y comillas latinas `«…»`, retirada de caracteres
+  invisibles `U+200B`, erratas menores (`delegues`, `aéreas`, `de Gredos`), definición exacta de
+  QFU en `apendice-codigos-q` y título + formato oficial de examen (`10 preguntas, 20 min`,
+  `AMC1 SFCL.135(b)–(c)`) en `apendice-syllabus`.
 * **cap04, VOLMET, y su glosario y tarjeta Anki** — decía que difunde «METAR, TAF y SIGMET».
   El VOLMET español difunde el informe MET, el QNH y la tendencia (AIP España GEN 3.5, §7); en
   otros países puede incluir también TAF y SIGMET. Encontrado en la auditoría del libro 03.

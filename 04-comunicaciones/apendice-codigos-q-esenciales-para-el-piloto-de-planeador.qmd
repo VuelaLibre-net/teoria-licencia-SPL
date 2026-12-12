@@ -20,7 +20,7 @@ Aparecen cuando pides orientación a una estación de tierra mediante radiogoni�
 | --- | --- |
 | **QDM** | Rumbo magnético para dirigirse **hacia** la estación transmisora. |
 | **QDR** | Rumbo magnético **desde** la estación (marcación o radial). |
-| **QFU** | Dirección magnética de la pista en uso. Es el número de pista multiplicado por diez (pista 23 → QFU 230°). Aparece en comunicaciones AFIS o en campos con mucho ruido de fondo donde el número de pista puede confundirse. |
+| **QFU** | Dirección magnética real de la pista en uso expresada en grados (p. ej. `234°`); el número de pista (`23`) es su redondeo a la decena más próxima dividido entre diez. Aparece en comunicaciones AFIS o en campos con mucho ruido de fondo donde el número de pista puede confundirse. |
 : Códigos Q de radiogoniometría y pista
 
 ::: {.callout-note title="Airmanship"}

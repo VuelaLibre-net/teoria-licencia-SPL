@@ -12,14 +12,14 @@ En vuelo a vela, eso significa: fuego a bordo, rotura estructural severa (cúpul
 
 La palabra se repite **tres veces** para que destaque sobre el tráfico normal y las interferencias:
 
-*«Mayday, Mayday, Mayday…​»*
+*«Mayday, Mayday, Mayday…»*
 
 ::: {.callout-warning title="Seguridad"}
 La transmisión maliciosa o falsa de un mensaje de socorro MAYDAY moviliza recursos de búsqueda y salvamento (SAR) estatales. En España, simular un peligro o un siniestro que haga movilizar a los servicios de salvamento es un **delito**, castigado con prisión de tres meses y un día a un año o con multa (Código Penal, art. 561).
 :::
 
 ::: {.callout-important title="Normativa"}
-La declaración de un MAYDAY impone, según la normativa internacional (OACI/EASA), un **silencio de radio absoluto** para todas las demás estaciones áreas y terrestres operando en esa frecuencia. Ningún otro tráfico debe transmitir a menos que sea para ofrecer ayuda directa a la aeronave en peligro o para retransmitir su mensaje a la Torre de Control (**Mayday relay**).
+La declaración de un MAYDAY impone, según la normativa internacional (OACI/EASA), un **silencio de radio absoluto** para todas las demás estaciones aéreas y terrestres operando en esa frecuencia. Ningún otro tráfico debe transmitir a menos que sea para ofrecer ayuda directa a la aeronave en peligro o para retransmitir su mensaje a la Torre de Control (**Mayday relay**).
 :::
 
 ## PAN PAN: situación de urgencia
@@ -63,15 +63,15 @@ Hasta escuchar esa frase, el resto de estaciones mantiene el silencio en la frec
 
 ## La frecuencia adecuada
 
-Hay una idea muy extendida que dice que en cualquier emergencia lo primero es cambiar a 121.500 MHz. Es un error.
+Hay una idea muy extendida que dice que en cualquier emergencia lo primero es cambiar a 121,500 MHz. Es un error.
 
 **La mejor frecuencia para declarar una emergencia es en la que ya estás.**
 
 Si estás hablando con «Zaragoza Torre» o escuchando «Madrid Información», emite ahí. El controlador ya te tiene en pantalla y la comunicación está establecida. Cambiar de frecuencia en medio de una emergencia añade trabajo y arriesga perder el contacto.
 
-Ahora bien, si vuelas en una zona remota sin contacto ATS y nadie responde a tu llamada local, entonces sí: cambia a **121.500 MHz**.
+Ahora bien, si vuelas en una zona remota sin contacto ATS y nadie responde a tu llamada local, entonces sí: cambia a **121,500 MHz**.
 
-Esa frecuencia la escuchan continuamente los vuelos de líneas aéreas en crucero, las estaciones militares de defensa aérea y los centros de control de área. Un MAYDAY en 121.500 MHz tiene muchas probabilidades de ser escuchado y retransmitido (**relay**) a los servicios de rescate.
+Esa frecuencia la escuchan continuamente los vuelos de líneas aéreas en crucero, las estaciones militares de defensa aérea y los centros de control de área. Un MAYDAY en 121,500 MHz tiene muchas probabilidades de ser escuchado y retransmitido (**relay**) a los servicios de rescate.
 
 ## Interceptación: si un caza aparece a tu lado
 
