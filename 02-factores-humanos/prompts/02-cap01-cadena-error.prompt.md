@@ -28,9 +28,17 @@ accidente. Texto en `cap01-factores-humanos-conceptos-basicos.qmd`, sección «P
 mitigación del error».
 
 **Estado.** Sustituida el 9 de octubre de 2026 (issue #60) por una versión generada con el encargo
-de esta ficha; en la edición española se quitan la clase `.corregir` y la nota del pie. Vuelve a
-`borrador`: falta la revisión técnica de la figura nueva y su versión inglesa, que sigue siendo la
-anterior.
+de esta ficha. La auditoría de diciembre de 2026 (COH-01) encontró un error en esa versión, y desde
+el 13 de diciembre de 2026 vuelve a llevar la clase `.corregir` y la nota *(CORREGIR: …)* en el
+pie, en las dos ediciones. La rehace Ramón con el prompt de abajo, ya corregido.
+
+## Qué falla en la figura actual (auditoría de diciembre de 2026, COH-01)
+
+* En la lista de chequeo, el renglón «Pernos de las alas asegurados» lleva una **casilla con un
+  visto verde**, que significa comprobación superada. Contradice el error activo que la figura
+  quiere enseñar («perno principal sin asegurar»): la lista detecta el fallo justo porque esa
+  comprobación **no** se supera. Debe llevar una marca de fallo: un aspa roja (#CC0000) o la
+  casilla vacía con el aviso «¡Sin asegurar!».
 
 ## Procedencia
 
@@ -53,8 +61,8 @@ Genera una ilustración didáctica para un manual teórico de piloto de planeado
 
 Tipo de figura: diagrama conceptual.
 Objetivo didáctico: que el accidente es la suma de eslabones —una condición latente, unas condiciones previas, una decisión errónea y un error activo— y que romper uno solo salva el vuelo.
-Composición: una cadena horizontal de cinco eslabones, de izquierda a derecha, cada uno con su rótulo y un ejemplo breve. Unas tenazas cortan el cuarto eslabón; tras el corte, el último eslabón («Accidente») aparece separado y atenuado. Debajo del corte, una lista de chequeo con casillas y líneas sin texto legible, salvo un único renglón marcado: «Pernos de las alas asegurados». Un recuadro final con la regla de oro.
-Etiquetas visibles exactas: «Error latente: instrucciones de montaje incompletas», «Condiciones previas: fatiga, prisa, ansiedad», «Decisión errónea: montar deprisa», «Error activo: perno principal sin asegurar», «Accidente», «La lista de chequeo lo detecta», «Vuelo rechazado». Regla de oro: «Romper un solo eslabón salva el vuelo». Título: «La cadena del error».
+Composición: una cadena horizontal de cinco eslabones, de izquierda a derecha, cada uno con su rótulo y un ejemplo breve. Unas tenazas cortan el cuarto eslabón; tras el corte, el último eslabón («Accidente») aparece separado y atenuado. Debajo del corte, una lista de chequeo con casillas y líneas sin texto legible, salvo un único renglón señalado como fallo: «Pernos de las alas asegurados», con la casilla marcada con un aspa roja #CC0000 —nunca un visto ni el color verde— y el aviso «¡Sin asegurar!» junto a ella. Un recuadro final con la regla de oro.
+Etiquetas visibles exactas: «Error latente: instrucciones de montaje incompletas», «Condiciones previas: fatiga, prisa, ansiedad», «Decisión errónea: montar deprisa», «Error activo: perno principal sin asegurar», «Accidente», «La lista de chequeo lo detecta», «¡Sin asegurar!», «Vuelo rechazado». Regla de oro: «Romper un solo eslabón salva el vuelo». Título: «La cadena del error».
 Datos técnicos verificados: no aplica.
 
 Estilo: ilustración técnica vectorial plana sobre fondo blanco puro #FFFFFF. Líneas
@@ -76,4 +84,5 @@ lean a 9 pt al imprimirse.
 
 `en/02-human-performance/imagenes/` lleva desde el 20 de octubre de 2026 la figura española con los
 textos traducidos al inglés, editada con ChatGPT a partir de ella (issue #60); la traducción sigue
-`en/terminologia.yml`. Se quita la marca *(FIX: …)* del pie inglés, si la tenía.
+`en/terminologia.yml`. Mientras tanto lleva la clase `.corregir` y *(FIX: …)* en el pie inglés; la nueva versión
+española se traduce igual, con «Not secured!» en el aviso.
