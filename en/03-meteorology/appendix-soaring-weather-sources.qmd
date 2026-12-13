@@ -1,18 +1,23 @@
 ---
 origen: 03-meteorologia/apendice-fuentes-meteorologia.qmd
-origen-commit: 589cf20
+origen-commit: 272f06b
 ---
 
 # Weather Sources for Soaring
 
 This list brings together some of the weather forecasting tools that are useful to the glider pilot. They are grouped by cost (free or paid) and by focus (specific to soaring or for general use). Features and prices may change; ask your instructor and check each site for up-to-date information.
 
+**Official source**
+
+* **AEMET — Autoservicio Meteorológico Aeronáutico (AMA)**. The official Spanish service (from the Spanish State Meteorological Agency): METAR, TAF, SIGMET, AIRMET, GAMET, low-level significant weather charts (SWL), radar and satellite. You have to register as an aviation user. It is the basis of the briefing; it has no wave-specific layers, and the tools that follow complement it.
+  [https://ama.aemet.es](https://ama.aemet.es)
+
 **Soaring-specific tools — paid**
 
 * **SkySight**. Probably the most complete tool, and the most widely used by glider pilots. It includes specific layers for wave (amplitude, wavelength, rotor position), thermals, convergence and upper winds. Subscription with a free trial.
   [https://skysight.io](https://skysight.io)
 
-* **TopMeteo**. Widely used in Europe, with good accuracy in the Alps and the Pyrenees. Soaring-oriented forecasts with European coverage.
+* **Top Meteo**. Widely used in Europe, with good accuracy in the Alps and the Pyrenees. Soaring-oriented forecasts with European coverage.
   [https://topmeteo.eu](https://topmeteo.eu)
 
 **Soaring-specific tools — free, or free versions with paid upgrades**
@@ -31,11 +36,6 @@ This list brings together some of the weather forecasting tools that are useful 
 * **EDL-Soaring**. Specialises in mountain wave, with interactive maps covering Spain and France. It offers downloadable data in mbtiles format for offline use in navigation apps (XCSoar, SeeYou, etc.).
   [https://www.edl-soaring.com/maps/](https://www.edl-soaring.com/maps/)
 
-**Official source**
-
-* **AEMET — Autoservicio Meteorológico Aeronáutico (AMA)**. The official Spanish service (from the Spanish State Meteorological Agency): METAR, TAF, SIGMET, AIRMET, GAMET, low-level significant weather charts (SWL), radar and satellite. You have to register as an aviation user. It is the basis of the briefing; it has no wave-specific layers, and the tools below complement it.
-  [https://ama.aemet.es](https://ama.aemet.es)
-
 **General weather tools — free**
 
 * **Windy**. Displays wind at several pressure levels (850, 700, 500 hPa) with the ECMWF, GFS and ICON models. It lets you check quickly whether there is a component perpendicular to the ridge and compare how far the models agree. It does not model wave specifically.
@@ -45,7 +45,7 @@ This list brings together some of the weather forecasting tools that are useful 
   [https://www.meteoblue.com](https://www.meteoblue.com)
 
 * **Soundings — University of Wyoming**. A worldwide archive of radiosonde soundings with Skew-T diagrams. The Madrid/Barajas sounding (station 08221) lets you confirm the vertical profile of wind and stability, which is key to forecasting wave in the Sistema Central.
-  [https://weather.uwyo.edu/upperair/sounding.shtml](https://weather.uwyo.edu/upperair/sounding.shtml)
+  [https://weather.uwyo.edu/upperair/](https://weather.uwyo.edu/upperair/)
 
 **What to look for in a wave forecast**
 

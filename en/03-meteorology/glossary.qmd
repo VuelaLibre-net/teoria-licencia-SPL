@@ -1,6 +1,6 @@
 ---
 origen: 03-meteorologia/glosario.qmd
-origen-commit: dcc5089
+origen-commit: 272f06b
 ---
 
 # Glossary of terms
@@ -20,7 +20,7 @@ This glossary contains the most relevant definitions and acronyms of aeronautica
 : A lens- or saucer-shaped cloud that stays stationary relative to the ground despite strong winds. Its presence shows laminar mountain-wave flow overhead. It is the visual sign that invites you to go wave flying.
 
 **Anabatic wind**
-: A rising air current that develops by day along mountain slopes when the sun warms the south-facing slopes before the valley floor. It is one of the main sources of thermals in mountainous terrain.
+: A rising air current that develops by day along mountain slopes when the sun warms the sunny slopes before the valley floor. It is one of the main sources of thermals in mountainous terrain.
 
 **Anticyclone (High, H)**
 : A high-pressure system marked by subsidence (gentle, divergent sinking of the air). As the air descends it is compressed and warms, inhibiting the growth of convective cloud. In summer it favours thermals but caps their height; in winter it can trap fog and create persistent inversions.
@@ -35,7 +35,7 @@ This glossary contains the most relevant definitions and acronyms of aeronautica
 : Vibration of the structure caused by air separating from the wing and striking the fuselage and tail as the critical angle of attack approaches. Together with the high nose and soft controls, it is the most noticeable warning of a stall. It matters in meteorology because structural ice can reduce or remove it: with a contaminated wing, the glider can stall well above its usual speed and without any warning.
 
 **CAPE (Convective Available Potential Energy)**
-: It quantifies the accumulated buoyancy of a parcel of air from the level of free convection (LFC) to the equilibrium level. It is shown as the area between the parcel curve and the environment curve on the thermodynamic sounding. Guide values: 0 J/kg (no convective energy), 1,000–2,500 J/kg (strong thermals, though it does not rule out thunderstorms), > 3,500 J/kg (severe convection likely).
+: It quantifies the accumulated buoyancy of a parcel of air from the level of free convection (LFC) to the equilibrium level. It is shown as the positive area between the parcel curve and the environment curve on the thermodynamic sounding. Guide values (NWS): 0 J/kg (no energy for deep convection, although there may be dry thermals), 1–1,000 J/kg (marginal instability), 1,000–2,500 J/kg (moderately unstable: strong thermals, though it does not rule out thunderstorms), 2,500–3,500 J/kg (very unstable: risk of overdevelopment), more than 3,500 J/kg (extremely unstable: severe convection likely).
 
 **CAVOK (Visibility, cloud and present weather better than prescribed values or conditions)**
 : Term used in weather reports that replaces certain visibility, present weather and cloud data when the established conditions are met at the same time: visibility of 10 km or more (the lowest visibility is not reported); no cloud below 5,000 ft or below the highest minimum sector altitude, whichever is greater, and no cumulonimbus or towering cumulus at any height; and no weather of significance to aviation (Commission Implementing Regulation (EU) 2017/373). The name is ICAO's; at the club you will hear the backronym *Ceiling And Visibility OK*, which is not the official name.
@@ -56,13 +56,16 @@ This glossary contains the most relevant definitions and acronyms of aeronautica
 : A state of the atmosphere that is stable for parcels of dry air but unstable for saturated parcels. If the air rises far enough to condense, the latent heat released keeps it warmer than its surroundings and the instability takes off. It is the key to cumulus overdeveloping into cumulonimbus on humid days.
 
 **Convergence line**
-: A band of airspace where two air masses of different origin meet and the air is forced to rise. It can arise where the sea breeze meets the continental air, from katabatic winds on two opposite slopes (restitution) or from differences in terrain. It gives continuous, regular lift, ideal for cross-country flying.
+: A band of airspace where two air masses of different origin meet and the air is forced to rise. It can arise where the sea breeze meets the continental air, from katabatic winds on two opposite slopes (restitution) or from differences in terrain. It gives continuous, regular lift, ideal for cross-country flying, although there may be turbulence along it and, if the convergence moves or breaks up, the thermals around it die with it.
+
+**Coriolis force**
+: An apparent force caused by the Earth's rotation that deflects moving air to the right in the northern hemisphere. It is zero at the equator and greatest at the poles. Together with the pressure gradient force, it explains why aloft the wind blows parallel to the isobars (geostrophic wind) and why at the surface, slowed by friction, it crosses them towards the low.
 
 **Cumulonimbus (Cb)**
-: A cloud of extreme vertical development that can reach the tropopause. It is the most serious weather hazard for light aviation: severe turbulence, hail, lightning, torrential rain and microbursts. The recommended safety distance is at least 10–20 NM.
+: A cloud of extreme vertical development that can reach the tropopause. It is the most serious weather hazard for light aviation: severe turbulence, hail, lightning, torrential rain and microbursts. As a guide, keep at least 20 NM from a severe Cb.
 
 **Cumulus (Cu)**
-: A convective cloud of vertical development with a flat base and well-defined outlines. Its presence indicates instability and active thermals. The cumulus base marks the lifted condensation level (LCL) and its height above the aerodrome can be worked out with the formula (T − Td) × 400 = height in feet.
+: A convective cloud of vertical development with a flat base and well-defined outlines. Its presence indicates instability and active thermals. The cumulus base marks the lifted condensation level (LCL) and its height above the aerodrome can be worked out with the formula (T − T~dew~) × 400 = height in feet.
 
 **Cumulus congestus (Cu con)**
 : The stage of strong vertical growth of a cumulus, before cumulonimbus. Its “cauliflower” towers, with outlines still sharp, signal vigorous convection and a risk of overdevelopment into Cb. When the top loses its definition and turns fibrous, the Cb is already under way.
@@ -97,14 +100,17 @@ This glossary contains the most relevant definitions and acronyms of aeronautica
 **FZRA (Freezing Rain)**
 : Liquid precipitation falling through a layer with a temperature below 0 °C. The supercooled droplets freeze on hitting the glider's surfaces, forming mainly clear (transparent) ice on the leading edge. An emergency: leave the area at once (a 180° turn) towards air with no precipitation; the warmer air is usually above, and descending may not take you out of the below-freezing layer.
 
-**GAMET (General Area Meteorological Forecast)**
-: An area weather forecast for general aviation flights at low levels (in Spain, up to FL150), issued by national meteorological providers. It reports hazards such as icing, turbulence, fog and thunderstorms en route.
+**GAMET (area forecast for low-level flights)**
+: ICAO defines it as an *area forecast for low-level flights*; the expansion *General Area Meteorological Forecast*, often seen, is not official. An area weather forecast for general aviation flights at low levels (in Spain, up to FL150), issued by national meteorological providers. It reports hazards such as icing, turbulence, fog and thunderstorms en route.
 
 **Geostrophic wind**
 : Wind that blows parallel to the isobars at levels more than 1,000 m above the ground, resulting from the balance between the pressure gradient force and the Coriolis force. At the surface, friction breaks this balance and the wind crosses the isobars towards the low pressure at an angle of about 30°.
 
 **Hail (GR)**
-: Solid precipitation made up of alternating layers of clear and opaque ice, the result of droplets being carried round again and again in the updraughts of a cumulonimbus. Hailstones more than 2 cm across can puncture the canopy or cause structural damage to a composite fuselage. Hail can fall far from the visible core of the Cb, under the anvil.
+: Solid precipitation made up of alternating layers of clear and opaque ice, the result of droplets being carried round again and again in the updraughts of a cumulonimbus. Hailstones of little more than 1 cm already damage the structure, and larger ones can puncture the canopy or cause structural damage to a composite fuselage. Hail can fall far from the visible core of the Cb, under the anvil.
+
+**Haze (HZ)**
+: A suspension in the air of very small dry particles, invisible to the naked eye, that give the landscape an opalescent look and reduce visibility. In Spain it usually comes with tropical continental air from North Africa. It is not mist, which is made of water droplets: when the origin is identified, the METAR codes `DU` (dust) or `FU` (smoke).
 
 **Hypoxia**
 : A physiological state in which the body's cells and tissues lack oxygen, caused when flying at high altitude by the fall in the partial pressure of oxygen in the atmosphere. There are four types: hypoxic (low atmospheric pressure, the most frequent in gliders), hypaemic (transport impaired by carbon monoxide or smoking), stagnant (reduced circulation, for example from high G in tight turns) and histotoxic (alcohol, drugs or medicines).
@@ -113,10 +119,13 @@ This glossary contains the most relevant definitions and acronyms of aeronautica
 : The aircraft's speed relative to the surrounding air as shown by the airspeed indicator, without corrections for temperature or density. It is the reference for all aerodynamic and structural limits (V~NE~, V~A~, stall speeds and the polar curve). In navigation it is also the starting point of the calculation: corrected for density it gives the TAS and, combined with the wind, the GS; you never reason with the IAS alone.
 
 **Icing**
-: The formation of ice on the glider's surfaces when flying in visible moisture at below-zero temperatures (especially between 0 °C and −15 °C). It distorts the aerofoil, raises the **stall speed** and can make the canopy opaque. Gliders have no anti-icing systems: the remedy is to descend to levels where the temperature is above zero.
+: The formation of ice on the glider's surfaces when flying in visible moisture at below-zero temperatures (especially between 0 °C and −15 °C). It distorts the aerofoil, raises the **stall speed** and can make the canopy opaque. Gliders have no anti-icing systems: the remedy is to leave the cloud with a 180° turn and descend to levels where the temperature is above zero. In freezing rain (FZRA) the warm air is usually above, and descending may not get you out of the below-freezing layer: get out of the area of precipitation and, if that is not possible, land as soon as possible.
+
+**IMC (Instrument Meteorological Conditions)**
+: Conditions of visibility, distance from cloud and ceiling below the minima for visual meteorological conditions (VMC). You must not enter them when flying VFR; for a glider, flying in cloud requires the Part-SFCL cloud flying rating, which Spain does not grant.
 
 **International Standard Atmosphere (ISA)**
-: An idealised reference model that defines standard values of pressure (1013.25 hPa), temperature (15 °C) and air density at sea level, with a standard temperature lapse rate of 2 °C/1,000 ft. It is the calibration basis for all aeronautical instruments.
+: An idealised reference model that defines standard values of pressure (1,013.25 hPa), temperature (15 °C) and air density at sea level, with a standard temperature lapse rate of 2 °C/1,000 ft. It is the calibration basis for all aeronautical instruments.
 
 **Katabatic wind**
 : A descending air current that forms in the evening and at night when the air in contact with the slopes cools by radiation and flows down by gravity. Where it flows down both slopes, restitution can produce gentle lift in the middle of the valley.
@@ -125,7 +134,7 @@ This glossary contains the most relevant definitions and acronyms of aeronautica
 : An atmospheric stability index that combines the vertical temperature gradient between 850 hPa and 500 hPa with humidity at low and middle levels. It is the daily indicator most used by glider pilots: K < 5 (weak day), 5–15 (good thermals), 15–20 (excellent), 20–30 (excellent with showers), > 30 (high probability of thunderstorms). The upper bands agree with George's scale of air-mass thunderstorm probability (15–20 ≈ 20 %, 31–35 ≈ 60–80 %); the lower ones are an adaptation for soaring, because below 15 the meteorological scale makes no distinction: to it they are all days without thunderstorms.
 
 **LCL (Lifted Condensation Level)**
-: The altitude at which a parcel of air, lifted adiabatically, reaches saturation and starts to condense. In practice, it is the height of the cumulus base. On the Skew-T sounding it is found by crossing two lines: the dry adiabat drawn from the surface temperature and the saturation mixing ratio line drawn from the surface dew point. It must not be confused with the point where the temperature and dew point curves meet, which marks a layer that is already saturated (fog, stratus or existing cloud). Quick estimate: (T − Td) × 400 = height in feet. Spanish texts call it NCA (*Nivel de Condensación por Ascenso*).
+: The level at which a parcel of air, lifted adiabatically, reaches saturation and starts to condense. In practice, it is the cumulus base. On the Skew-T sounding it is found by crossing two lines: the dry adiabat drawn from the surface temperature and the saturation mixing ratio line drawn from the surface dew point. It must not be confused with the point where the temperature and dew point curves meet, which marks a layer that is already saturated (fog, stratus or existing cloud). Quick estimate: (T − T~dew~) × 400 = height in feet above the ground (AGL). Spanish texts call it NCA (*Nivel de Condensación por Ascenso*).
 
 **LFC (Level of Free Convection)**
 : The altitude above which a parcel of air that has been lifted becomes warmer than its surroundings and rises freely with no need for an external force. Crossing it means that convection can set itself off. If it is too low on a hot day, the risk of overdevelopment into Cb is high.
@@ -149,13 +158,19 @@ This glossary contains the most relevant definitions and acronyms of aeronautica
 : A frontal structure that forms when a cold front catches up and merges with the warm front ahead of it, pinching the warm air in between and forcing it to rise. It produces complex conditions: extensive precipitation, embedded convective cores and poor visibility. Of little or no use for soaring.
 
 **Pressure altitude**
-: The altitude the altimeter shows when set to 1013.25 hPa: the altitude in the standard atmosphere that corresponds to the current pressure.
+: The altitude the altimeter shows when set to 1,013.25 hPa: the altitude in the standard atmosphere that corresponds to the current pressure.
+
+**QFE (Altimeter setting referred to aerodrome datum)**
+: Setting that makes the altimeter show height relative to the datum for which it was calculated and, at that point, read approximately zero.
 
 **QNH (Altimeter setting to mean sea level)**
 : Setting that lets the altimeter show altitude and, on the ground, approximately the elevation of the point considered.
 
 **Radiation fog**
 : Fog that forms on clear autumn and winter nights when the ground loses heat by radiation into space, cools the air in contact with it to the dew point and causes condensation. It can be very dense and last until mid-morning. Especially common in winter anticyclones with light winds.
+
+**Restitution**
+: Gentle, widespread lift that appears in valleys in the evening: the cold air flowing down the slopes (katabatic winds) pushes up the warmer air in the middle, and surfaces that have stored heat during the day (forests, lakes, villages) give it back. It lets you prolong the flight until sunset in calm air.
 
 **Ridge (of high pressure)**
 : A tongue-shaped extension of an anticyclone towards an area of lower pressure. It shares the characteristics of its parent system: subsidence, little cloud, fine weather and thermals capped in height by the subsidence.
@@ -164,7 +179,7 @@ This glossary contains the most relevant definitions and acronyms of aeronautica
 : A small-scale turbulent vortex that forms downwind of the foot of a slope or mountain range, under the first crest of the mountain wave. It produces severe, unpredictable turbulence at low level. **Rotor clouds** are ragged cumuliform clouds (fractocumulus) under the wave that mark this dangerous zone.
 
 **SALR (Saturated Adiabatic Lapse Rate)**
-: The rate at which a saturated parcel of air (forming cloud) cools as it rises adiabatically: about 1.5 °C per 1,000 ft. It is lower than the DALR because condensation releases latent heat that “slows down” the cooling.
+: The rate at which a saturated parcel of air (forming cloud) cools as it rises adiabatically: about 1.5 °C per 1,000 ft near the surface in temperate air, and more in cold air and at height, until it approaches the DALR. It is lower than the DALR because condensation releases latent heat that “slows down” the cooling.
 
 **Sea breeze**
 : Wind that blows from the sea towards the land during the day, caused by the difference in heating between the land surface (which warms faster) and the sea. Where it meets the warm continental air, it creates a convergence line that can be used as a source of lift on cross-country flights.
@@ -184,11 +199,20 @@ This glossary contains the most relevant definitions and acronyms of aeronautica
 **Stau (upslope cloud)**
 : The counterpart of the Foehn: a build-up of cloud and heavy precipitation on the windward slope of a mountain range, where moist air rises and condenses. While it rains on the windward side (Stau), on the lee side the sky may be clear and the temperature several degrees higher (Foehn).
 
+**Subsidence**
+: The slow, widespread sinking of a mass of air, typical of anticyclones. As it sinks, the air is compressed and warms, dries out and usually forms an inversion aloft that caps the thermals and leaves a clear sky or one with flat cumulus.
+
 **Supercooled droplets**
 : Droplets of water that remain liquid at temperatures below 0 °C (down to −40 °C). They are unstable: on hitting any solid surface they freeze almost instantly. They are the main cause of in-flight icing.
 
+**SWL (low-level significant weather chart)**
+: The low-level SIGWX chart that AEMET publishes for Spain, from the surface to FL150. It shows fronts, the 0 °C isotherm, areas of cloud with their bases and tops, reduced visibility, obscured mountains and areas of turbulence, icing and mountain wave. It is the reference chart for soaring.
+
 **TAF (Terminal Aerodrome Forecast)**
 : A coded weather forecast describing the conditions expected at a specific aerodrome over a given period (9, 24 or 30 hours; in Spain, 24 or 30, renewed every 6 hours).
+
+**TAS (True Airspeed)**
+: Actual speed relative to the air mass. It is the IAS corrected for density (it increases by about 2 % for every 300 m of altitude, about 6.5–7 % for every 1,000 m) and the vector showing where the nose is pointing.
 
 **TCU (Towering Cumulus)**
 : A cumulus of great vertical development (cumulus congestus) that is not yet a cumulonimbus. It is reported in the METAR and the TAF, and its presence, at any level, rules out CAVOK.
@@ -203,7 +227,7 @@ This glossary contains the most relevant definitions and acronyms of aeronautica
 : A diagram showing the vertical profile of temperature, dew point and wind in the atmosphere, obtained by radiosonde. It lets the pilot estimate the height of the cumulus bases (LCL), the thermal ceiling, the risk of overdevelopment (LFC) and the stability indices (K-Index, CAPE, LI).
 
 **Total Totals (TT)**
-: A stability index that adds two differences from the temperature at 500 hPa: that of the temperature at 850 hPa and that of the dew point at 850 hPa. TT = (T850 + Td850) − 2·T500. Its thunderstorm thresholds vary from one region to another (see chapter 3).
+: A stability index that adds two differences from the temperature at 500 hPa: that of the temperature at 850 hPa and that of the dew point at 850 hPa. TT = (T~850~ + Td~850~) − 2·T~500~. Its thunderstorm thresholds vary from one region to another (see chapter 3).
 
 **TREND (trend forecast)**
 : A forecast for the next two hours added at the end of the METAR: `BECMG` (permanent change), `TEMPO` (temporary change) or `NOSIG` (no significant change).
@@ -217,6 +241,9 @@ This glossary contains the most relevant definitions and acronyms of aeronautica
 **Trough (of low pressure)**
 : A long, tongue-shaped extension of a depression towards an area of higher pressure. It concentrates the effects of low pressure: instability, convective cumulus, showers and turbulence. It produces dynamic convergence lines.
 
+**VFR (Visual Flight Rules)**
+: Rules applicable to flights conducted with visual references and within the corresponding weather and operating minima; the separation provided by ATC depends on the airspace class and the traffic involved.
+
 **Virga**
 : Precipitation that falls from the base of a cloud but evaporates before reaching the ground. Evaporation takes heat from the column of air, which becomes dense and descends violently, producing a downburst or a microburst. Virga is a visual warning of severe turbulence and wind shear beneath it, even in apparently clear skies.
 
@@ -224,7 +251,7 @@ This glossary contains the most relevant definitions and acronyms of aeronautica
 : Counter-rotating tubular vortices produced by fixed-wing aircraft as they generate lift, or by the rotor downwash and vortices of helicopters. They sink slowly and persist for several minutes after the aircraft has passed. Entering them aligned with the track of the aircraft that produced them can induce a roll greater than the authority of the ailerons; crossing them produces jolts and sudden loads. The recommended minimum separation is at least 3 minutes behind heavy aircraft and 3 rotor diameters from hovering helicopters.
 
 **Warm front**
-: The boundary surface where a mass of warm air advances over an existing mass of cold air. The ascent is gradual (gentle slope), producing light, continuous precipitation, low cloud ceilings and stability: poor operating conditions for soaring. Its forerunners are cirrus clouds that lower progressively (Ci → Cs → As → Ns).
+: The boundary surface where a mass of warm air advances over an existing mass of cold air. The ascent is gradual (gentle slope), producing light, continuous precipitation, low cloud ceilings and, as a rule, stability: poor operating conditions for soaring. If the warm air is unstable, it can hide Cb embedded in the stratiform cloud. It is heralded by cloud that gets steadily lower and thicker (Ci → Cs → As → Ns).
 
 **Wind shear**
 : A sudden change in wind speed and/or direction over a short distance, horizontally or vertically. Especially dangerous on final approach, where it can cause a sudden loss of lift through a drop in indicated airspeed.

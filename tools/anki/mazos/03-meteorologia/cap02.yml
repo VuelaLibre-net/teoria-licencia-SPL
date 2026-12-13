@@ -17,6 +17,16 @@ tarjetas:
 
       Cuanto más juntas estén las isobaras, más fuerte sopla.
 
+  - id: direccion-y-racha
+    tipo: basica
+    anverso: Un viento «de 270°», ¿hacia dónde sopla? ¿Y qué es la **racha**?
+    reverso: |
+      **Sopla desde el oeste hacia el este: el viento se nombra por la dirección
+      de la que viene.**
+
+      La racha es el máximo breve que alcanza por encima del viento medio. En
+      aviación se da en nudos (1 kt son unos 1,85 km/h).
+
   - id: coriolis-y-geostrofico
     tipo: basica
     anverso: ¿Qué hace la fuerza de **Coriolis** en el hemisferio norte?
@@ -30,6 +40,10 @@ tarjetas:
     reverso: |
       **En el hemisferio norte, de espaldas al viento, la baja presión queda a
       tu izquierda.**
+
+      Vale para el viento sinóptico. En superficie, por la fricción, la baja
+      queda a la izquierda y algo adelantada; no sirve para brisas ni para el
+      viento desviado por el relieve.
     etiquetas: [Regla de oro]
 
   - id: friccion-y-gradiente-de-viento
@@ -43,6 +57,26 @@ tarjetas:
       mantén margen de velocidad en la aproximación para no perder sustentación
       en la recogida.
     etiquetas: [Seguridad]
+
+  - id: veering-y-backing
+    tipo: basica
+    anverso: En el hemisferio norte, ¿cómo cambia el viento al **descender** hacia el suelo?
+    reverso: |
+      **Amaina y rola a la izquierda (*backing*), en sentido contrario a las
+      agujas del reloj.**
+
+      Al subir por encima de la capa de fricción, arrecia y rola a la derecha
+      (*veering*).
+
+  - id: variacion-diurna-del-viento
+    tipo: basica
+    anverso: ¿Cómo cambia el viento en superficie **del día a la noche**?
+    reverso: |
+      **De día, la mezcla térmica lo acerca al de altura: arrecia y rola a la
+      derecha. Al anochecer amaina, rola a la izquierda y puede quedar en
+      calma.**
+
+      Por eso las tardes de verano son más ventosas que las mañanas.
 
   - id: anabatico-y-catabatico
     tipo: basica
@@ -104,6 +138,34 @@ tarjetas:
 
       Es un minifrente con ascendencias útiles para el *cross-country*, aunque
       turbulentas; tras su paso, el aire marino puede acabar con las térmicas.
+
+  - id: brisa-terrestre
+    tipo: basica
+    anverso: ¿Qué es la **brisa terrestre**?
+    reverso: |
+      **La brisa marina invertida: de noche la tierra se enfría antes que el
+      mar y el aire sopla de tierra hacia el mar.**
+
+      Es más débil y somera que la brisa marina.
+
+  - id: calles-de-nubes
+    tipo: basica
+    anverso: ¿Qué son las **calles de nubes** y dónde está la ascendencia?
+    reverso: |
+      **Hileras de cúmulos paralelas al viento, con aire inestable y viento
+      moderado: se sube bajo cada calle y se baja entre ellas.**
+
+      Están separadas unas tres veces la altura de la capa convectiva, limitada
+      por una inversión.
+
+  - id: convergencia-del-relieve
+    tipo: basica
+    anverso: ¿Dónde se forma una **convergencia** al rodear el viento una sierra aislada?
+    reverso: |
+      **A sotavento, donde los dos flujos se reencuentran y el aire se ve
+      forzado a subir en una franja estrecha.**
+
+      Se reconoce por una hilera de cúmulos o por un cambio brusco de viento.
 
 
 # ==========================================================================

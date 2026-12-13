@@ -12,7 +12,25 @@ tarjetas:
   - id: que-anuncian-los-cirros
     tipo: basica
     anverso: ¿Qué anuncian los **cirros** altos?
-    reverso: "**Un frente: mal tiempo en 24-48 horas.**"
+    reverso: "**La llegada de un frente.**"
+
+  - id: pisos-de-nubes-omm
+    tipo: basica
+    anverso: ¿Cuáles son los **tres pisos** de nubes de la OMM en latitudes medias y qué géneros tiene cada uno?
+    reverso: |
+      **Alto (5–13 km): Ci, Cc, Cs. Medio (2–7 km): Ac, As, Ns. Bajo
+      (superficie–2 km): St, Sc.**
+
+      Cu y Cb, con la base en el piso bajo, se agrupan aparte como nubes de
+      desarrollo vertical.
+
+  - id: fg-br-hz
+    tipo: basica
+    anverso: ¿Qué diferencia hay entre `FG`, `BR` y `HZ`?
+    reverso: |
+      **`FG`, niebla: visibilidad por debajo de 1.000 m. `BR`, neblina: de
+      1.000 a 5.000 m, por gotitas de agua. `HZ`, calima: partículas secas de
+      polvo o humo.**
 
   - id: cumulos-como-mapa
     tipo: basica
@@ -72,7 +90,8 @@ tarjetas:
     tipo: basica
     anverso: ¿Cómo se delata visualmente el **rotor** bajo la zona de onda?
     reverso: |
-      **Por fractocúmulos deshilachados e inestables.**
+      **A veces por fractocúmulos deshilachados e inestables; en aire seco
+      («onda azul») no forma ninguna nube y es igual de violento.**
 
       Es un cilindro de turbulencia giratoria muy violento. En remolque, el
       avión zarandeará con fuerza al atravesarlo: mantén altura suficiente y

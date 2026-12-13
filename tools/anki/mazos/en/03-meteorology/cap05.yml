@@ -7,6 +7,28 @@ libro: en/03-meteorology
 capitulo: 5
 titulo: "Precipitation"
 tarjetas:
+  - id: como-se-forma-la-precipitacion
+    tipo: basica
+    anverso: By what two routes do cloud droplets grow until they precipitate?
+    reverso: |
+      **Bergeron process**: in clouds that rise above the freezing level, ice
+      crystals grow at the expense of the supercooled droplets.
+      **Coalescence**: in warm clouds, drops grow by colliding and merging.
+
+  - id: nube-y-tipo-de-precipitacion
+    tipo: basica
+    anverso: What type of precipitation does each type of cloud give?
+    reverso: |
+      **Stratiform (Ns, As): continuous. Convective (towering Cu, Cb):
+      showers. Low stratus: drizzle.**
+
+  - id: granulos-de-hielo
+    tipo: basica
+    anverso: What do **ice pellets** reaching the ground tell you?
+    reverso: |
+      **That there is freezing rain above.**
+    etiquetas: [Safety]
+
   - id: lluvia-y-rendimiento
     tipo: basica
     anverso: What does **rain** do to a glider?
@@ -37,8 +59,10 @@ tarjetas:
       **Supercooled drops that freeze on impact: ice builds up in seconds, adds
       weight and deforms the aerofoil.**
 
-      It is a serious emergency. Leave the area at once, usually by changing
-      altitude.
+      It is a serious emergency. Leave the area at once **by turning 180°
+      towards where it is not raining**: the warm air is usually above, and
+      descending may not get you out of the sub-zero layer. If you cannot get
+      out, land as soon as possible.
 
   - id: virga
     tipo: basica

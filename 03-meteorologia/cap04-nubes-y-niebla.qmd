@@ -9,9 +9,9 @@
 
 Para la tripulación de un planeador, las nubes son el mapa visual de la atmósfera (@fig-03-cap04-familias-nubes-perfil).
 
-![Perfil vertical de las cuatro familias de nubes con altitudes de base aproximadas.](imagenes/03-cap04-familias-nubes-perfil.png){#fig-03-cap04-familias-nubes-perfil width="100%"}
+![Los diez géneros de nubes de la Organización Meteorológica Mundial (OMM) en sus tres pisos de altura en latitudes medias, con los cúmulos y los cumulonimbos aparte, como nubes de desarrollo vertical.](imagenes/03-cap04-familias-nubes-perfil.png){#fig-03-cap04-familias-nubes-perfil width="100%"}
 
-La OMM clasifica la nubosidad en **diez géneros**, repartidos en tres pisos según la altura a la que suelen aparecer. En latitudes medias, los pisos son aproximadamente: alto, de 5 a 13 km; medio, de 2 a 7 km (se solapa con el alto); y bajo, de la superficie a 2 km. Los cúmulos y los cumulonimbos tienen la base en el piso bajo, aunque crecen hasta los otros: aquí se agrupan aparte, como nubes de desarrollo vertical, que es como los trata buena parte de la formación aeronáutica.
+La OMM clasifica la nubosidad en **diez géneros**, repartidos en tres pisos según la altura a la que suelen aparecer. En latitudes medias, los pisos son aproximadamente: alto, de 5 a 13 km; medio, de 2 a 7 km (se solapa con el alto); y bajo, de la superficie a 2 km. Los cúmulos y los cumulonimbos tienen la base en el piso bajo, aunque crecen hasta los otros: aquí se agrupan aparte, como nubes de desarrollo vertical, que es como los trata buena parte de la formación aeronáutica (@tbl-03-cap04-generos-nubes).
 
 | Piso | Altura aproximada (latitudes medias) | Géneros |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ La OMM clasifica la nubosidad en **diez géneros**, repartidos en tres pisos seg
 | Medio | 2–7 km | Altocúmulos (Ac), Altoestratos (As), Nimboestratos (Ns) |
 | Bajo | superficie–2 km | Estratos (St), Estratocúmulos (Sc) |
 | Desarrollo vertical | base en el piso bajo | Cúmulos (Cu), Cumulonimbos (Cb) |
-: Los diez géneros de nubes de la OMM
+: Los diez géneros de nubes de la OMM {#tbl-03-cap04-generos-nubes}
 
 Para el vuelo a vela no todos pesan igual: los cúmulos marcan las térmicas, el cumulonimbo es el peligro máximo, los cirros anuncian la llegada de un frente y los nimboestratos traen precipitación persistente. Aun así conviene reconocer los diez, porque cada uno cuenta algo del estado de la atmósfera.
 
@@ -35,17 +35,17 @@ El Cumulonimbus abarca una notable extensión vertical, culminando a menudo, al 
 * **Engelamiento masivo:** Al penetrar en las zonas superenfriadas del Cb, el borde de ataque acumula hielo claro en segundos, destruyendo el perfil laminar y disparando la velocidad de pérdida.
 
 ::: {.callout-warning title="Seguridad"}
-El piloto debe evitar en todo momento volar en las inmediaciones de un Cumulonimbus. Ninguna norma fija la distancia para el planeador; como orientación, la FAA aconseja rodear las tormentas severas por al menos 20 millas náuticas. Si un sistema convectivo amenaza el aeródromo, inicie de inmediato el procedimiento de aterrizaje.
+El piloto debe evitar en todo momento volar en las inmediaciones de un Cumulonimbus. Ninguna norma fija la distancia para el planeador; como orientación, la FAA, la autoridad de aviación civil de Estados Unidos, aconseja rodear las tormentas severas por al menos 20 millas náuticas (NM). Si un sistema convectivo amenaza el aeródromo, inicia de inmediato el procedimiento de aterrizaje.
 :::
 
 ## Reducciones de visibilidad: niebla y neblina
 
-   Una degradación significativa en la visibilidad penaliza las Reglas de Vuelo Visual (VFR).
+Una degradación significativa en la visibilidad penaliza las Reglas de Vuelo Visual (VFR).
 
-* **Neblina o bruma (BR):** La visibilidad horizontal queda en 1.000 m o más; en el METAR se cifra `BR` cuando está entre 1.000 y 5.000 m. No hay que confundirla con la calima (`HZ`), que producen partículas secas de polvo o humo.
+* **Neblina o bruma (BR):** La visibilidad horizontal queda en 1.000 m o más; en el METAR se cifra `BR` cuando está entre 1.000 y 5.000 m. No hay que confundirla con la calima (`HZ`), que producen partículas secas en suspensión; cuando se identifica su origen, el METAR cifra `DU` (polvo) o `FU` (humo).
 * **Niebla:** Fenómeno de suspensión de agua al nivel del terreno que restringe la visibilidad inferior a los 1.000 m. En estas condiciones, está inhabilitada la operación VFR.
 
-Resulta de particular interés la **niebla de radiación**. Se forma en madrugadas invernales tras noches despejadas bajo condiciones anticiclónicas. El rápido enfriamiento del terreno arrastra térmicamente la capa inferior de aire, saturándola y originando espesos bancos de niebla localizados.
+Resulta de particular interés la **niebla de radiación**. Se forma en madrugadas invernales tras noches despejadas bajo condiciones anticiclónicas, con viento flojo, de unos 2 a 5 kt, que mezcla el aire enfriado sin dispersarlo: en calma total sólo se deposita rocío o escarcha, y con más viento la mezcla da estratos bajos en lugar de niebla. El rápido enfriamiento del terreno arrastra térmicamente la capa inferior de aire, saturándola y originando espesos bancos de niebla localizados.
 
 Otro tipo relevante para los operadores de aeródromos costeros y de valle es la **niebla de advección** (**advection fog**). A diferencia de la de radiación, no depende del enfriamiento nocturno del suelo: se forma cuando una masa de aire cálido y húmedo se desplaza horizontalmente sobre una superficie más fría (el mar frío, un valle nevado o una costa). El contraste de temperatura basta para saturar la base de esa masa y producir un banco de niebla denso que puede persistir día y noche mientras dure el flujo. Es típica de los sectores costeros, sobre todo en verano.
 
@@ -55,21 +55,24 @@ Presta especial atención a la tarde en los días que hayan empezado con niebla 
 
 ## Altocúmulos lenticulares y vuelo de onda
 
-  Las **nubes lenticulares** (**Altocumulus lenticularis**) exhiben formas alisadas y características convexas, similares a una lente. A pesar de formarse bajo vientos de intensidad notable en altura, su estructura permanece totalmente estacionaria respecto al relieve.
+Las **nubes lenticulares** (**Altocumulus lenticularis**) exhiben formas alisadas y características convexas, similares a una lente. A pesar de formarse bajo vientos de intensidad notable en altura, su estructura permanece totalmente estacionaria respecto al relieve.
 
 Estas formaciones son la prueba visible de un flujo laminar constante interactuando transversalmente y rebotando a sotavento de un obstáculo orográfico. En la práctica, señalan el sistema de **Onda de Montaña**, donde es posible remontar sin turbulencia sostenidamente ganando gran altitud en un plano de aire terso (@fig-03-cap04-nubes-onda-montana).
 
-![Sistema de onda de montaña a sotavento.](imagenes/03-cap04-onda-montana.jpg){#fig-03-cap04-nubes-onda-montana}
+En @fig-03-cap04-nubes-onda-montana, el panel de la izquierda muestra lo que hace falta para que se forme la onda: un viento que crece con la altura y una **capa estable** cerca de las cimas, en la que la temperatura apenas baja. A la derecha, el flujo ondula a sotavento de la montaña: sube en una rama de la onda (flechas moradas) y baja en la otra (flechas rojas), y en las crestas se forman las lenticulares (ACSL y, más arriba, CCSL). Sobre la cima se queda la **nube de casquete**, y bajo las crestas de la onda, cerca del suelo, las nubes rotor (las «nubes rodillo» de la figura) marcan los rotores de la zona turbulenta inferior.
+
+![Sistema de onda de montaña a sotavento. *(CORREGIR: cambiar la sigla «CCLS» por «CCSL», como «ACSL», y retirar la leyenda «Temperatura» con la escala de colores al pie del panel izquierdo.)*](imagenes/03-cap04-onda-montana.jpg){#fig-03-cap04-nubes-onda-montana .corregir}
 
 ::: {.callout-warning title="Seguridad"}
-Bajo la zona de onda, a baja altura, se esconde el **rotor**: un cilindro de turbulencia giratoria muy violento que se delata visualmente por fractocúmulos deshilachados e inestables. Si haces un remolque en zona de onda, el avión remolcador zarandeará con fuerza al atravesar el rotor. Mantén siempre altura suficiente para evitarlo y sigue las indicaciones del piloto remolcador en todo momento.
+Bajo la zona de onda, a baja altura, se esconde el **rotor**: un cilindro de turbulencia giratoria muy violento que a veces se delata por fractocúmulos deshilachados e inestables. Pero si el aire es seco, en la llamada **onda azul**, el rotor no forma ninguna nube y es igual de violento: que no lo veas no quiere decir que no esté. Si haces un remolque en zona de onda, el avión remolcador zarandeará con fuerza al atravesar el rotor. Mantén siempre altura suficiente para evitarlo y sigue las indicaciones del piloto remolcador en todo momento.
 :::
 
 ::: {.postit}
 **Resumen del capítulo: nubes y niebla**
 
-* **Significado de las nubes**: Para el piloto de planeador, las nubes son el mapa del cielo. Los **Cúmulos (Cu)** pequeños y algodonosos son nuestros mejores amigos (marcan térmicas). Los **Cirros** altos suelen anunciar un frente (mal tiempo en 24-48h).
+* **Significado de las nubes**: Para el piloto de planeador, las nubes son el mapa del cielo. Los **Cúmulos (Cu)** pequeños y algodonosos son nuestros mejores amigos (marcan térmicas). Los **Cirros** altos suelen anunciar la llegada de un frente.
+* **Diez géneros, tres pisos**: La OMM reparte las nubes por altura. En latitudes medias, el piso alto (5–13 km) tiene cirros, cirrocúmulos y cirroestratos; el medio (2–7 km), altocúmulos, altoestratos y nimboestratos; y el bajo (superficie–2 km), estratos y estratocúmulos. Los cúmulos y los cumulonimbos, con la base en el piso bajo, se agrupan aparte como nubes de desarrollo vertical.
 * **Peligro de Desarrollo Vertical**: Si un cúmulo crece mucho verticalmente (**Cu congestus**), vigílalo de cerca. Si pasa a **Cumulonimbus (Cb)**, aléjate millas: hay turbulencia severa, granizo y rayos que pueden destruir el planeador.
-* **Niebla vs Neblina**: Ambas reducen la visibilidad. La niebla (< 1 km) es crítica para el aterrizaje y despegue. Hay dos tipos frecuentes: la **de radiación** (noches frías y despejadas, suele disiparse con el sol por la mañana) y la **de advección** (aire cálido sobre superficie fría, puede presentarse a cualquier hora y no depende de la noche).
-* **Nubes Lenticulares**: Tienen forma de lenteja o platillo y se quedan "quietas" aunque sople mucho viento. Indican **Onda de Montaña**, un fenómeno que permite subir muy alto pero advierte de turbulencia (rotores) muy peligrosa a baja altura.
+* **Niebla vs Neblina**: Ambas reducen la visibilidad. La niebla (`FG`, < 1 km) es crítica para el aterrizaje y despegue; la neblina (`BR`) deja entre 1.000 y 5.000 m, y no hay que confundirla con la calima (`HZ`), que producen partículas secas de polvo o humo. Hay dos tipos frecuentes: la **de radiación** (noches frías y despejadas, suele disiparse con el sol por la mañana) y la **de advección** (aire cálido sobre superficie fría, puede presentarse a cualquier hora y no depende de la noche).
+* **Nubes Lenticulares**: Tienen forma de lenteja o platillo y se quedan «quietas» aunque sople mucho viento. Indican **Onda de Montaña**, un fenómeno que permite subir muy alto pero advierte de turbulencia (rotores) muy peligrosa a baja altura, que en aire seco puede no verse.
 :::

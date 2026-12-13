@@ -34,7 +34,7 @@ master_editable: "tools/figuras/03_meteorologia.py"
 
 Carta oficial real de AEMET (`SIGWX 150/SFC LEVA`, código `QGQE70LEMM`, válida para las 12 UTC del 11 de diciembre de 2026), aportada por Ramón el 11-12-2026 y archivada íntegra junto a esta ficha en `03-meteorologia/prompts/aemet-swl-2026-12-11-12utc.png`. Al pie de la propia carta consta la autorización expresa: *«© AEMET. Autorizado el uso de la información y su reproducción citando a AEMET como autora de la misma»*. `tools/figuras/03_meteorologia.py` (`sigwx`) compone la carta oficial sin recortes ni alteraciones —conservando su leyenda oficial y el aviso de autoría— y añade seis distintivos discretos (`A`–`F`, en letras para no confundir con las zonas `1`–`4` de AEMET) sobre huecos libres junto a cada elemento, con una clave de lectura debajo en Libertinus Sans (en español para `03-meteorologia/` y en inglés para `en/03-meteorology/`, 330 ppp, ancho fijo 15 cm, `width="100%"`, PNG sRGB sin EXIF) y cita expresa `(Fuente: © AEMET)` / `(Source: © AEMET)` en el pie. Al tratarse de la carta oficial real anotada, quedan resueltos de raíz todos los errores de la recreación anterior.
 
-## Qué falla en la figura actual
+## Qué fallaba en la figura anterior
 
 * «Altitudes en hectopiescales (hPa). Ej.: 100 = FL100»: la leyenda de la propia carta dice hectopiés, es decir, centenas de pies.
 * «V5: visibilidad entre 5 y 8 km»; es de 1.000 a 5.000 m.

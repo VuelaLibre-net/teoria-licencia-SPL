@@ -1,6 +1,6 @@
 ---
 origen: 03-meteorologia/cap07-sistemas-de-presion.qmd
-origen-commit: dcc5089
+origen-commit: 272f06b
 ---
 
 # Pressure systems
@@ -27,7 +27,7 @@ Not all anticyclones are the same. Depending on how they form, there are two typ
 * **Cold or thermal anticyclone** (**cold high**): it forms when large continental surfaces cool strongly and chill the air in contact with the ground. It is dense and cold in the lower layers but shallow. In winter the Peninsula usually lies under the European continental anticyclone, the Azores high or both, with the same effect: freezing nights, persistent radiation fog in the Duero and Ebro basins, and low temperature inversions that block any convective activity.
 
 ::: {.callout-tip title="Golden rule"}
-To plan the day's flight, look at the synoptic chart the evening before: if Spain is under a ridge or an anticyclone (H), plan a cross-country flight; if a trough or depression is approaching, do not. The movement of the isobars gives you 24–48 hours to make an informed decision.
+To plan the day's flight, look at the synoptic chart the evening before. In spring and summer, a weak ridge or the rear of a depression that has already passed are good candidates for a cross-country flight; a very strong anticyclone can flatten the thermals under its subsidence, and in winter it brings inversions and fog. If a trough or an active front is approaching, do not plan. The movement of the isobars gives you 24–48 hours to make an informed decision.
 :::
 
 ## Depressions (L)
@@ -46,7 +46,7 @@ Never set off when an active depression is forecast to be approaching. VFR condi
 
 Anticyclones and depressions are not always perfect circles: they often send out tongue-shaped “arms” that stretch across the chart.
 
-* **Trough:** an elongated extension of low pressure reaching out from a depression, like a tentacle. It produces the same conditions as its parent depression: instability, showers, turbulence and gusts. On the chart it shows up as a ‘U’ or ‘V’ bend in the isobars pointing towards the equator.
+* **Trough:** an elongated extension of low pressure reaching out from a depression, like a tentacle. It produces the same conditions as its parent depression: instability, showers, turbulence and gusts. On the chart it shows up as a ‘U’ or ‘V’ bend in the isobars that sticks out from the low towards higher pressure: along its axis the pressure is lower than on either side. It can point in any direction, although in our latitudes it most often points south.
 * **Ridge:** an elongated extension of an anticyclone, which carries its subsidence and fine weather with it. While a ridge dominates your area, the air sinks, the sky clears and thermals are capped in height by that same subsidence.
 
 ## Slack pressure: the barometric col
@@ -54,8 +54,9 @@ Anticyclones and depressions are not always perfect circles: they often send out
 A **col**, or **barometric col**, forms when two high-pressure centres and two low-pressure centres sit alternately around a central area and cancel each other's gradients. That leaves an area of light, variable winds, with no clear dominant direction and no isobars with any appreciable push.
 
 Although its calm makes it look harmless, this pattern brings its own operational problems, which depend on the season:
+
 1.  **In summer:** it stops cold fronts from clearing away the strong daytime heating. This stored energy can produce very violent, stationary, isolated local thunderstorms, which often bring hazards such as virga.
-2.  **In winter:** the complete stability favours dense, persistent fog banks. With freezing air stagnating near the ground, with no wind to renew it, visibility can stay too poor to fly for days.
+2.  **In winter:** strong stability, with an inversion near the ground, favours dense, persistent fog banks. With freezing air stagnating near the ground, with no wind to renew it, visibility can stay too poor to fly for days.
 
 ::: {.callout-note title="Airmanship"}
 When the synoptic chart shows a col centred over your flying area, do not improvise: conditions evolve slowly and unpredictably. Wait until the pattern clearly resolves, towards an anticyclone or towards a post-frontal situation with a northerly wind, before committing to a cross-country flight.
@@ -63,14 +64,16 @@ When the synoptic chart shows a col centred over your flying area, do not improv
 
 ## Reference table: pressure systems and soaring
 
+@tbl-03-cap07-sistemas-presion brings together what each pressure system means for soaring.
+
 | System | Symbol | Circulation in the northern hemisphere | Typical cloud | What it means for the glider |
 | --- | --- | --- | --- | --- |
 | Anticyclone | H / A | Clockwise, divergent at the surface (subsidence) | Little or none | Good VFR weather; inversion caps thermal height. Radiation fog in winter. |
 | Depression | L / B | Anticlockwise, convergent (rising air) | Abundant; active fronts | Strong, gusty wind, precipitation, VFR not viable. Excellent after the front. |
 | Trough | — | Cyclonic (anticlockwise), with rising air | Cumuliform, showers | Isolated thunderstorms and turbulence. Avoid, or plan before the daytime heating. |
 | Ridge | — | Anticyclonic (clockwise), with subsidence | Little or none | Favourable VFR conditions, moderate thermals. No significant convective risk. |
-| Col / slack pressure | — | Light and variable, no dominant direction | Variable (fog in winter; stationary Cb in summer) | Unpredictable. Do not plan cross-country flights until the pattern resolves. |
-: Synoptic pressure systems and what they mean operationally for the glider
+| Col / slack pressure | — | Light and variable winds, no dominant direction | Variable (fog in winter; stationary Cb in summer) | Unpredictable. Do not plan cross-country flights until the pattern resolves. |
+: Synoptic pressure systems and what they mean operationally for the glider {#tbl-03-cap07-sistemas-presion}
 
 ::: {.postit}
 **Chapter summary: pressure systems**

@@ -1,14 +1,15 @@
 ---
 origen: 03-meteorologia/cap10-informacion-meteorologica.qmd
-origen-commit: dcc5089
+origen-commit: 272f06b
 ---
 
 # Meteorological information
 
 > Knowing how to fly is necessary; knowing how to read the weather before you take off is
-> essential. In this chapter you will learn to interpret METARs, TAFs, SIGWX charts and
-> thermodynamic soundings as they apply to gliding: from deciphering a four-letter code
-> to deciding, with sound judgement, whether the day is worth getting the glider out of the hangar.
+> essential. In this chapter you will learn to interpret METAR and TAF reports, SIGWX charts,
+> radar, satellite images and weather charts, and you will take a first look at thermodynamic
+> soundings, which go beyond the exam: from deciphering a four-letter code to deciding, with
+> sound judgement, whether the day is worth getting the glider out of the hangar.
 
 ## METAR and TAF reports
 
@@ -20,11 +21,11 @@ Soaring depends so heavily on the atmosphere that reading aeronautical weather i
   * `FM` (**from**): a rapid, permanent change from the time given. Everything before it no longer applies.
   * `BECMG` (**becoming**): a gradual, permanent change within the period given.
   * `TEMPO`: temporary fluctuations, each lasting less than an hour and together less than half the period.
-  * `PROB30` and `PROB40`: a 30 % or 40 % probability of what follows. **These are the only two that exist**: if the probability reaches 50 %, the phenomenon is coded as a change (`BECMG` or `FM`), and below 30 % it is not coded at all.
+  * `PROB30` and `PROB40`: a 30 % or 40 % probability of what follows. **These are the only two that exist**: if the probability reaches 50 %, the phenomenon is coded as a change (`BECMG`, `TEMPO` or `FM`, depending on the nature of the change), and below 30 % it is not coded at all.
 
 You must be fluent in this code. The indicators that matter most in practice include:
 
-* CAVOK: indicates ideal VFR conditions, and requires four things **at the same time**: horizontal visibility of 10 km or more; no cloud below 5,000 ft or the highest minimum sector altitude, whichever is greater; **no Cb or TCU at any level**; and no significant weather. That “at any level” is often overlooked: a cumulonimbus with its base at 7,000 ft rules out CAVOK even though it is well above the 5,000 ft threshold. The label is the ICAO one; around the club you will hear the backronym *Ceiling And Visibility OK*, which is not the official name.
+* CAVOK: indicates ideal VFR conditions, and requires four things **at the same time**: horizontal visibility of 10 km or more; no cloud below 5,000 ft or the highest minimum sector altitude, whichever is greater; **no Cb or TCU (towering cumulus) at any level**; and no significant weather. That “at any level” is often overlooked: a cumulonimbus with its base at 7,000 ft rules out CAVOK even though it is well above the 5,000 ft threshold. And CAVOK says nothing about wind or turbulence: you can have CAVOK with gusts of 30 knots or with wave and rotors downwind of the mountains. The label is the ICAO one; around the club you will hear the backronym *Ceiling And Visibility OK*, which is not the official name.
 * NSC (No Significant Cloud): no cloud below 5,000 ft (or the highest minimum sector altitude, whichever is greater) and no Cb or TCU, when the CAVOK criteria are not met, typically because visibility is below 10 km.
 * NCD (**No Cloud Detected**) and SKC (**Sky Clear**): often confused with NSC, but they mean different things. `NSC` does not say there is no cloud: it says none is operationally significant, and it is what a human observer writes when the sky is clear (or `CAVOK`, if all its conditions are met). `NCD` is reported only by an **automatic** station whose sensors have detected no cloud. `SKC` is a US code that does not appear in European METARs.
 * Reduced visibility: abbreviations such as `FG` (**Fog**) or `BR` (**Mist**) indicate marginal or restrictive VFR conditions and can hold up take-offs for a while.
@@ -42,7 +43,7 @@ Cloud cover is coded in **eighths of the sky covered**, or oktas, and there are 
 Note the jump in @tbl-03-cap10-octas between `SCT` and `BKN`. There, in a single eighth of sky, lies the difference between a day of usable cumulus and a sky that closes in and switches the thermals off.
 
 ::: {.callout-important title="Regulation"}
-In written METARs and TAFs, the wind direction is given relative to **true north**. The wind that the Tower or the ATIS gives you by radio is relative to **magnetic north**, like the runway numbers, so that you can compare it directly with the runway heading without correcting anything. It is the same figure measured against two different norths, and it is often confused. The Communications book covers it in detail.
+In written METARs and TAFs, the wind direction is given relative to **true north**. The wind that the Tower or the ATIS (automatic terminal information service) gives you by radio is relative to **magnetic north**, like the runway numbers, so that you can compare it directly with the runway heading without correcting anything. It is the same figure measured against two different norths, and it is often confused. The Communications book covers it in detail.
 :::
 
 ### A worked example of METAR decoding
@@ -63,18 +64,18 @@ Group by group:
 * **FEW028**: few clouds (**Few**, 1 to 2 oktas) with a base 2,800 feet above aerodrome elevation.
 * **OVC040**: overcast (**Overcast**, 8 oktas) at 4,000 feet.
 * **16/09**: air temperature 16 °C and dew point 9 °C. (Apply the golden rule from the thermodynamics chapter: (16 − 9) × 400 = 2,800 feet, a perfect match for the cloud reported at 2,800 feet.)
-* **Q1019**: altimeter setting (QNH) of 1019 hPa.
+* **Q1019**: altimeter setting (QNH) of 1,019 hPa.
 * **NOSIG**: TREND forecast indicating that **no** **sig**nificant changes are expected in the next 2 hours. The `=` marks the end of the message.
 
-Decoding is the easy part. Deciding is harder. This METAR is a **no-go** for soaring, and a single word says so: `OVC040`. With overcast at 4,000 feet no sun reaches the ground, and without sun there is no differential heating, no thermals and no flying. It does not matter that the visibility is excellent, the wind light and the QNH comfortable. And notice how close the two came: `FEW028` matched the golden rule and promised cumulus at 2,800 feet, and the layer covering them is only 1,200 feet higher. Get into the habit of asking yourself, group by group, what each one does to the day.
+Decoding is the easy part. Deciding is harder. This METAR is a **no-go** for thermal or cross-country flying (a local or circuit flight may still make sense), and a single word says so: `OVC040`. With overcast at 4,000 feet no sun reaches the ground, and without sun there is no differential heating, no thermals and no flying. It does not matter that the visibility is excellent, the wind light and the QNH comfortable. And notice how close the two came: `FEW028` matched the golden rule and promised cumulus at 2,800 feet, and the layer covering them is only 1,200 feet higher. Get into the habit of asking yourself, group by group, what each one does to the day.
 
 Other groups that turn up every day and are not in this example:
 
-* **Wind**: `G` marks the gust (`18012G25KT`, 12 knots gusting 25); `VRB` means variable direction; and two headings joined by `V` (`180V240`) give the range over which the direction varies.
-* **Visibility and cloud**: `VVnnn` is vertical visibility (the sky cannot be seen, so the measurement is made upwards through the fog), and `VV///` means it could not be determined; `NSW` (**No Significant Weather**) is used in the TAF and the TREND to announce the expected end of a significant phenomenon.
+* **Wind**: `G` marks the gust (`18012G25KT`, 12 knots gusting 25); `VRB` means variable direction; and two directions joined by `V` (`180V240`) give the range over which the direction varies.
+* **Visibility and cloud**: `VVnnn` is vertical visibility, in hundreds of feet (`VV002`, 200 ft) (the sky cannot be seen, so the measurement is made upwards through the fog), and `VV///` means it could not be determined; `NSW` (**No Significant Weather**) is used in the TAF and the TREND to announce the expected end of a significant phenomenon.
 * **Weather**: `RE` prefixes recent weather (`RETS`, recent thunderstorm); `WS` warns of wind shear (`WS R18`).
 * **Below-zero temperature**: marked with `M` (`M02/M05` is −2 °C and −5 °C).
-* **Pressure**: `Q1019` is in hectopascals; `A2992` is in inches of mercury, the United States format.
+* **Pressure**: `Q1019` is in hectopascals; `A2992` is in inches of mercury (29.92 inHg), the United States format.
 * **Source and corrections**: `AUTO` means the report comes from an automatic station (in Spain, some are supervised on site); `COR` is a corrected report and `AMD` an amended TAF.
 
 | Aspect | METAR | TAF |
@@ -87,7 +88,31 @@ Other groups that turn up every day and are not in this example:
 | Key indicators | `CAVOK`, `NSC`, `FG`, `BR`, `NOSIG` | `FM`, `BECMG`, `TEMPO`, `PROB30`, `PROB40` |
 : METAR vs TAF: key differences for flight planning {#tbl-03-cap10-metar-taf}
 
-In @tbl-03-cap10-metar-taf, the issue frequency depends on the validity: the short TAF is refreshed often and the long one rarely. A 24-hour TAF issued five hours ago may be well out of date and still be the one in force.
+In @tbl-03-cap10-metar-taf, the issue frequency depends on the validity: the short TAF is refreshed often and the long one rarely. A 24-hour TAF issued five hours ago may be well out of date and still be the one in force. When the weather departs from the forecast, the office issues a `TAF AMD` (amended) that replaces the previous one: always check that you are reading the latest version.
+
+### A worked example of TAF decoding
+
+A TAF is read like a METAR, group by group, but with one difference: each change group opens a time window, and whatever it does not mention stays as it was. This is an illustrative example, in the format AEMET uses, for a summer day at Valladolid:
+
+```
+TAF LEVD 140500Z 1406/1506 24008KT 9999 FEW040
+  BECMG 1410/1412 27012G22KT SCT050
+  TEMPO 1413/1418 SCT050TCU
+  PROB30 TEMPO 1415/1418 4000 TSRA BKN040CB
+  BECMG 1420/1422 VRB03KT=
+```
+
+The TAF arrives as a single line; here it has been split into its change groups to make it easier to read.
+
+* **TAF LEVD 140500Z**: forecast for Valladolid, issued on the 14th at 05:00 UTC.
+* **1406/1506**: valid from the 14th at 06 UTC to the 15th at 06 UTC: 24 hours.
+* **24008KT 9999 FEW040**: conditions at the start of the validity period. Wind 240° at 8 knots, visibility 10 km or more and few clouds at 4,000 ft.
+* **BECMG 1410/1412 27012G22KT SCT050**: between 10 and 12 UTC, the wind veers to 270° and picks up to 12 knots gusting 22, and scattered cloud appears at 5,000 ft: the day's cumulus. The change is permanent.
+* **TEMPO 1413/1418 SCT050TCU**: between 13 and 18 UTC, spells of less than an hour in which those cumulus grow into towering cumulus (`TCU`).
+* **PROB30 TEMPO 1415/1418 4000 TSRA BKN040CB**: a 30 % probability that, between 15 and 18 UTC, there will be spells of thunderstorm with rain (`TSRA`), visibility of 4,000 m and broken cumulonimbus at 4,000 ft.
+* **BECMG 1420/1422 VRB03KT=**: in the evening the wind becomes light and variable. The `=` marks the end of the message.
+
+The decision for soaring: it is a good thermal day from 11–12 UTC (13–14 h local summer time), with gusts of 22 knots to bear in mind on take-off and landing. The `TEMPO` for `TCU` and the `PROB30` for thunderstorms say the afternoon may turn bad, so it is not a **no-go**: it is a day with a deadline. Plan a flight that keeps you close to the field from 15 UTC, watch in flight how the cumulus grow, the radar and the SPECIs, and if you see them building, land earlier.
 
 ## Significant weather charts (SIGWX)
 
@@ -98,13 +123,32 @@ While METAR and TAF cover specific airports, **Significant Weather Charts (SIGWX
 
 The same services also issue specific warnings. They are easy to confuse; the difference is the level they cover:
 
-* **SIGMET** (**Significant Meteorological Information**): phenomena hazardous to any aircraft, **at any level** and throughout the FIR: severe icing (`SEV ICE`), severe turbulence (`SEV TURB`), embedded cumulonimbus, volcanic ash. Most of these phenomena live above FL100, but the warning still concerns you: the Cb whose top justifies the SIGMET has its base at your height.
+* **SIGMET** (**Significant Meteorological Information**): phenomena hazardous to any aircraft, **at any level** and throughout the flight information region (FIR): severe icing (`SEV ICE`), severe turbulence (`SEV TURB`), embedded cumulonimbus, volcanic ash. Most of these phenomena live above FL100, but the warning still concerns you: the Cb whose top justifies the SIGMET has its base at your height.
 * **AIRMET** (**Airmen's Meteorological Information**): phenomena less severe than those in a SIGMET, **below FL100** (FL150 in mountainous areas, or higher if needed) under the European rule. In Spain, AEMET issues it for the whole FIR up to **FL150**. This is the one made to measure for us.
-* **GAMET** (**General Area Meteorological Forecast**): an area forecast in abbreviated plain language for low levels (in Spain, up to FL150, like the low-level SIGWX chart), not a one-off warning.
+* **GAMET** (to ICAO, an **area forecast for low-level flights**; *General Area Meteorological Forecast* is an unofficial expansion): an area forecast in abbreviated plain language for low levels (in Spain, up to FL150, like the low-level SIGWX chart), not a one-off warning.
 
-Before a cross-country flight you must study the available reports and forecasts (SERA.2010(b)), and that includes the active SIGMETs and AIRMETs.
+In Spain, the Valencia Meteorological Watch Office issues the SIGMETs and AIRMETs for the Madrid and Barcelona FIRs, and the Las Palmas office those for the Canarias FIR. An AIRMET reads like this (an illustrative example in the ICAO format used by AEMET):
 
-![Example of a real AEMET low-level significant weather chart (SWL), from the surface to FL150, valid for 12 UTC on 11 December 2026 (QGQE70LEMM). (Source: © AEMET)](imagenes/03-cap10-sigwx.png){#fig-03-cap10-sigwx width="100%"}
+```
+LECM AIRMET 1 VALID 141200/141600 LEVA-
+LECM MADRID FIR MOD MTW OBS AT 1130Z N OF N4030 AND W OF W00300
+FL080/120 STNR NC=
+```
+
+* **LECM AIRMET 1**: the first AIRMET in the series for the Madrid FIR (`LECM`).
+* **VALID 141200/141600**: valid on the 14th from 12:00 to 16:00 UTC.
+* **LEVA-**: issued by the Valencia Meteorological Watch Office.
+* **MOD MTW**: moderate mountain wave.
+* **OBS AT 1130Z**: observed at 11:30 UTC; if it were forecast, it would say `FCST`.
+* **N OF N4030 AND W OF W00300**: north of 40° 30′ N and west of 3° W, an area that covers the Sistema Central.
+* **FL080/120**: between flight levels 80 and 120.
+* **STNR NC**: stationary and no change in intensity.
+
+For a wave pilot, this AIRMET is almost an invitation; for everyone else, it is a warning of turbulence and rotors downwind of the mountains on any flight in that area.
+
+Before a flight that takes you away from the vicinity of the aerodrome, such as a cross-country flight, you must carefully study the current reports and forecasts^[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.2010(b).], and that includes the active SIGMETs and AIRMETs.
+
+![Example of a real AEMET low-level significant weather chart (SWL), from the surface to FL150, valid for 12 UTC on 11 December 2026 (QGQE70LEMM). There were no fronts over the Peninsula that day: the blue scalloped lines are areas of cloud, not fronts. (Source: © AEMET)](imagenes/03-cap10-sigwx.png){#fig-03-cap10-sigwx width="100%"}
 
 ## Radar, satellite and weather charts
 
@@ -117,25 +161,25 @@ The coded reports are completed by images and charts that AEMET publishes and th
 ::: {.mas-alla}
 ## Thermodynamic soundings and temperature curves
 
-[**↗ BEYOND THE EXAM.**]{.mas-alla-tag} Skew-T soundings and the indices calculated from them (K, CAPE, LI) belong to cross-country training and should not be exam material. Read them as an introduction to cross-country flying.
+[**↗ BEYOND THE EXAM.**]{.mas-alla-tag} Skew-T soundings and the indices calculated from them (K, CAPE, LI) belong to cross-country training and are not part of the SPL theoretical exam: the rest of the chapter is. Read them as an introduction to cross-country flying.
 
 The thermodynamic sounding is the X-ray of the day: it shows how temperature and humidity change with height at a given place. It is plotted on **Skew-T log-P** or **Stüve** diagrams, and the tools that publish it (free and paid, general and gliding-specific) are listed with their addresses in the “Weather Sources for Soaring” appendix of this book. Learning to read a sounding will save you unnecessary tows and warns you of thunderstorms before they can be seen from the ground (@fig-03-cap10-indices-estabilidad).
 
-![A sounding over Fuentemilanos on Windy.com, with the flyXC Soundings and SoarCalc plug-ins](imagenes/03-cap10-indices-estabilidad.jpg){#fig-03-cap10-indices-estabilidad}
+![A sounding over Fuentemilanos on Windy.com, with the flyXC Soundings and SoarCalc plug-ins. The heights on the vertical axis are altitudes above mean sea level (AMSL), not heights above the terrain. *(FIX: replace with a clean native screenshot, with no artefacts or retouching, and with the AMSL altitudes legible.)*](imagenes/03-cap10-indices-estabilidad.jpg){#fig-03-cap10-indices-estabilidad .corregir}
 
-* The blue line shows the dew point
-* the red line shows the air temperature
-* the green line shows the temperature of a rising parcel
-* the hatched area along the plot shows the cloud layer (the cumulus)
-* the wind plot shows wind from 0–30 km/h on the left (white background) and from 30 up to the maximum speed on the right (red background)
+* **Blue line:** the dew point.
+* **Red line:** the air temperature.
+* **Green line:** the temperature of a rising parcel.
+* **Hatched area:** the cloud layer (the cumulus).
+* **Wind plot:** from 0 to 30 km/h on the left (white background), and from 30 up to the maximum speed on the right (red background).
 
 The three key readings are:
 
-1. **Cumulus base (LCL):** watch out for a common mistake. Where the temperature and dew point curves touch is **not** the LCL but a layer that is already saturated: fog, stratus or a cloud that exists at that moment. The LCL comes from crossing two different lines: from the surface temperature you go up along the **dry adiabat**, from the surface dew point you go up along the **saturation mixing ratio line**, and where they cross is the height at which the parcel condenses. It is the same calculation as the golden rule in the thermodynamics chapter ((T − T~dew~) × 400 is its arithmetic approximation), so the sounding and the rule of thumb should give you the same answer; if not, you have misread one of them. For the day you are going to fly, do the construction with the **forecast maximum temperature** instead of the current one: what you then get is the forecast base of the afternoon cumulus, close to the convective condensation level (CCL). The thermal ceiling is plotted on the same basis.
-2. **Thermal ceiling:** draw the dry adiabat from the forecast maximum temperature. Where that line crosses the environment curve again is the top of the thermals. The quality of the day lies in **how far it is from the base**: if the ceiling is well above the LCL, the convective layer is deep and the thermals will be strong; if the two almost coincide, thermal flying will be weak and short.
+1. **Cumulus base (LCL, the NCA of chapter 3):** watch out for a common mistake. Where the temperature and dew point curves touch is **not** the LCL but a layer that is already saturated: fog, stratus or a cloud that exists at that moment. The LCL comes from crossing two different lines: from the surface temperature you go up along the **dry adiabat**, from the surface dew point you go up along the **saturation mixing ratio line**, and where they cross is the height at which the parcel condenses. It is the same calculation as the golden rule in the thermodynamics chapter ((T − T~dew~) × 400 is its arithmetic approximation), so the sounding and the rule of thumb should give you the same answer; if not, you have misread one of them. For the day you are going to fly, do the construction with the **forecast maximum temperature** instead of the current one: what you then get is the forecast base of the afternoon cumulus, close to the convective condensation level (CCL). The thermal ceiling is plotted on the same basis.
+2. **Thermal ceiling:** draw the dry adiabat from the forecast maximum temperature. Where that line crosses the environment curve again is the top of the dry thermals. The layer you can use runs **from the ground up to the lower of the two levels**: the LCL if there are cumulus, because you cannot climb higher without entering cloud, or the dry ceiling if the day is blue. The thicker that layer, the higher and stronger the thermals; if it is only a few hundred metres above the ground, thermal flying will be low and weak. Above the LCL the parcel is already saturated and follows the saturated adiabat inside the cloud: what happens there decides how much the cumulus grow, not how high you climb.
 3. **Risk of overdevelopment (Cb):** if the environment curve becomes very unstable above the **Level of Free Convection** (LFC), the height above which the parcel rises on its own without anything pushing it, the midday cumulus may turn into cumulonimbus in the afternoon. CAPE quantifies that available energy: above 2,500 J/kg convection is vigorous and you need to watch the sky, and above 3,500 J/kg severe convection is likely. Combined with a K-Index above 25, it is the signature of a day that may end badly.
 
-Those two numbers always go **as a pair**. You get cumulus when the LCL is below the thermal ceiling, because the parcel condenses before it stops rising; and you get blue thermals, without a single cloud to show you where the air is rising, when it is above. An LCL at 3,000 m with the ceiling at 4,000 gives cloud streets and a magnificent day; an LCL at 1,200 m with the ceiling at 1,100 gives a blue day. The height of the LCL on its own tells you nothing.
+Those two numbers always go **as a pair**. You get cumulus when the LCL is below the thermal ceiling, because the parcel condenses before it stops rising; and you get blue thermals, without a single cloud to show you where the air is rising, when it is above. In the Fuentemilanos sounding (@fig-03-cap10-indices-estabilidad), with the ground at about 1,000 m, the cumulus base at about 2,800 m and the top of the convective layer at about 3,100 m (all altitudes above sea level), you have almost 1,800 m of usable layer and cumulus that can hardly grow above their base: a magnificent day, with no risk of overdevelopment. If instead the instability continues well above the LCL, the cloud fattens: the cumulus spread out and cover the sun, or grow into congestus and cumulonimbus. And an LCL at 1,200 m with the dry ceiling at 1,100 m gives a blue day. The height of the LCL on its own tells you nothing: measure it from the ground and compare it with the ceiling.
 
 ::: {.callout-tip title="Golden rule"}
 An exceptional convection day (known informally in competition slang as a “thermonuclear day”) has a precise numerical signature: K-Index between 15 and 20, CAPE between 1,000 and 2,500 J/kg, negative LI, temperature at 850 hPa several degrees above **its climatological average for the date**, and light winds. That same signature does not rule out a thunderstorm if there is moisture and a trigger: watch for overdevelopment. Be careful with the 850 hPa figure, which is easily misremembered: it is compared with the climatology, not with the surface. At 850 hPa (about 1,500 m) the air on a normal day is between 5 and 15 °C **below** the ground temperature, depending on the airfield's altitude; if it were above, that would mean a massive inversion, in other words the day on which there is not a single thermal. Look for these indices directly in the day's sounding, in any of the sources in the appendix.
@@ -145,7 +189,15 @@ An exceptional convection day (known informally in competition slang as a “the
 
 ## Analysing the data and making decisions
 
-Before you go out to the launch point, studying the available reports and forecasts is mandatory (SERA.2010(b)); cross-checking several sources is prudent. Do not trust a single model or a single parameter.
+Before any flight, even a local one, the pilot-in-command must make sure that the weather will allow it to be completed safely^[Commission Regulation (EU) 2018/1976 (Part-SAO), SAO.OP.120(b).]. And they may only start or continue it if the latest available meteorological information indicates that a safe landing option remains available^[SAO.OP.135.]. Cross-checking several sources is prudent. Do not trust a single model or a single parameter.
+
+An orderly pre-flight briefing goes from the general to the particular, in five steps:
+
+1. **General situation:** the surface chart, the low-level significant weather chart (SWL), satellite and radar. Where the depressions, fronts and areas of showers are, and where they are heading.
+2. **Warnings:** the SIGMETs and AIRMETs in force, the GAMET for your area and any NOTAMs affecting the route.
+3. **Aerodromes:** the METAR, recent SPECIs and the TAF for the home field and the alternates.
+4. **Soaring:** the sounding and the specialist tools, to find the cumulus base, the top of the thermals, the trigger time and the risk of overdevelopment.
+5. **At the launch point:** compare all of the above with the sky you can see, decide whether you fly and set a time by which you must be on the ground.
 
 * **Compare what you see with what the model forecasts:** if you arrive at the field and cloud is already covering the sunny slope when the sounding promised thermals until 3 in the afternoon, something has gone wrong. Reality rules: cancel or wait.
 * **The pilot-in-command's judgement:** the last word is always yours, not the model's. Cross-check at least two independent sources from those listed in the appendix (one general and one aimed at soaring), check the METAR and TAF for your home aerodrome and for nearby alternates, see whether there is a recent SPECI, and note the K and CAPE indices from the day's sounding. But remember: no favourable forecast on paper carries more weight than what you see at the launch point.
@@ -161,7 +213,9 @@ If the actual weather at the launch point differs from a favourable forecast (un
 ::: {.postit}
 **Chapter summary: meteorological information**
 
-* **METAR, SPECI and TAF**: your essential reports. METAR = current snapshot (every 30 min); SPECI = urgent snapshot, outside the cycle, because something has changed; TAF = forecast (in Spain, for 24 or 30 h). Learn to decode them fluently (CAVOK means visibility ≥ 10 km, no cloud below 5,000 ft and no Cb or TCU **at any level**; FG means fog; BR mist; oktas go FEW 1–2, SCT 3–4, BKN 5–7, OVC 8).
+* **METAR, SPECI and TAF**: your essential reports. METAR = current snapshot (every 30 min); SPECI = urgent snapshot, outside the cycle, because something has changed; TAF = forecast (in Spain, for 24 or 30 h). Learn to decode them fluently (CAVOK means visibility ≥ 10 km, no cloud below 5,000 ft or the highest MSA, no Cb or TCU **at any level** and no significant weather, but it says nothing about wind or turbulence; FG means fog; BR mist; oktas go FEW 1–2, SCT 3–4, BKN 5–7, OVC 8).
 * **Significant weather charts (SIGWX)**: they show fronts and areas of turbulence and icing. Crucial for planning long routes. Warnings differ by level: SIGMET at any level, AIRMET at low levels (in Spain, up to FL150).
+* **Radar, satellite and charts**: radar sees precipitation and how it moves, not thermals or dry cloud. The visible satellite channel works only by day; the infrared one, always, and Cb show up as very white blobs. The surface chart gives isobars and fronts; the 500 hPa chart, troughs and cut-off lows (DANA).
+* **Soundings (beyond the exam)**: the Skew-T gives the cumulus base, the thermal ceiling and the risk of overdevelopment. It is a cross-country tool, not exam material.
 * **Decision-making**: do not trust a single source. Cross-check: METAR and TAF for the field and the alternates + SIGWX + the day's sounding + what you see at the launch point. If the weather looks doubtful, the best flight is the one that stays on the ground (no-go).
 :::

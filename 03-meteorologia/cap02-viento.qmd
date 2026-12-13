@@ -9,6 +9,8 @@
 
 El viento es fundamentalmente aire en movimiento, y su motor principal son las diferencias de presión atmosférica en distintas zonas.
 
+El viento se nombra siempre por la dirección **de la que viene**: un viento de 270°, o del oeste, sopla desde el oeste hacia el este. En aviación su velocidad se da en **nudos** (kt), y las previsiones de vuelo a vela y los partes generales la dan también en **km/h** o en **m/s** (1 kt son unos 1,85 km/h y algo más de 0,5 m/s). El viento medio, o **sostenido**, no lo es todo: la **racha** es el máximo breve que alcanza por encima de él, y es la que te sorprende en el despegue y en la recogida. En los mensajes escritos, la dirección va referida al norte verdadero; la que da la Torre por radio, al magnético (lo verás en el capítulo 10).
+
 El aire fluye de forma natural desde las zonas de alta presión (anticiclones) hacia las zonas de baja presión (depresiones o borrascas). Esta tendencia a igualar las presiones genera lo que conocemos como **Fuerza del Gradiente de Presión** (Fg). La regla es sencilla: cuanto mayor es la diferencia de presión en una distancia corta, mayor es la fuerza del gradiente. En los mapas meteorológicos, esto se visualiza con las isobaras (líneas que unen puntos de igual presión): cuanto más juntas estén las isobaras, más fuerte soplará el viento (@fig-03-cap02-gradiente-isobaras).
 
 ![La fuerza del gradiente de presión y las isobaras.](imagenes/03-cap02-gradiente-isobaras.png){#fig-03-cap02-gradiente-isobaras width="100%"}
@@ -20,45 +22,49 @@ Si la Tierra no rotase, el viento fluiría directamente de las altas a las bajas
 En el hemisferio norte, la fuerza de Coriolis desvía cualquier masa de aire en movimiento hacia la **derecha**. A medida que el viento acelera impulsado por el gradiente de presión, Coriolis tira de él hacia la derecha. Por encima de unos 1.000 metros sobre el terreno (nivel de fricción), ambas fuerzas (gradiente y Coriolis) se equilibran. El resultado es que el viento deja de cruzar las isobaras y acaba soplando **paralelo** a ellas. A este viento libre en altura se le denomina **viento geostrófico**.
 
 ::: {.callout-tip title="Regla de oro"}
-La Ley de Buys Ballot es una regla clásica que resume este efecto: en el hemisferio norte, si te pones de espaldas al viento, el centro de baja presión siempre estará a tu lado izquierdo.
+La Ley de Buys Ballot es una regla clásica que resume este efecto: en el hemisferio norte, si te pones de espaldas al viento, el centro de baja presión estará a tu lado izquierdo. Vale para el viento sinóptico. En superficie, por la fricción que verás a continuación, la baja queda a la izquierda y algo adelantada, y la regla no sirve para las brisas locales ni para el viento desviado por el relieve.
 :::
 
 ## El efecto de la fricción en superficie
 
-Cerca del suelo (por debajo de esos 1.000 metros), entra en juego un tercer actor: el rozamiento con el terreno o fricción superficial. Los árboles, edificios, montañas y la propia textura del suelo "frenan" el flujo del aire.
+Cerca del suelo (por debajo de esos 1.000 metros), entra en juego un tercer actor: el rozamiento con el terreno o fricción superficial. Los árboles, edificios, montañas y la propia textura del suelo «frenan» el flujo del aire.
 
 Al reducirse la velocidad del viento por esta fricción, el efecto de Coriolis (que depende de la velocidad) también disminuye. Sin embargo, la fuerza del gradiente de presión se mantiene intacta. Como Coriolis ya no puede contrarrestar del todo al gradiente, el viento en superficie se desvía y **cruza las isobaras hacia la baja presión** (típicamente unos 30 grados sobre tierra; unos 10 sobre el mar y hasta 45 sobre terreno abrupto).
 
+Visto desde la cabina, eso da una regla fácil para el hemisferio norte. Al **descender** hacia el suelo, el viento amaina y **rola a la izquierda**, en sentido contrario a las agujas del reloj (en inglés, **backing**). Al **ascender** por encima de la capa de fricción, arrecia y **rola a la derecha**, en el sentido de las agujas (**veering**). Un viento de 270° y 20 kt a 2.000 ft puede quedarse en superficie en 240° y 10 kt.
+
+El viento en superficie cambia además a lo largo del día. Con el sol, las térmicas mezclan la capa baja con el aire de arriba, y el viento de superficie **arrecia y rola a la derecha**, acercándose al de altura: por eso las tardes de verano son más ventosas que las mañanas. Al anochecer el suelo se enfría, la mezcla se corta y el viento de superficie **amaina y rola a la izquierda**, hasta quedarse en calma en muchas noches despejadas, mientras unos cientos de pies más arriba sigue soplando.
+
 ::: {.callout-warning title="Seguridad"}
-Debido a la fricción, cuando te acercas al suelo para aterrizar experimentarás el "gradiente de viento" (*wind shear* en capa límite). En los últimos metros, el viento no solo será más flojo que en el circuito, sino que su dirección cruzará más hacia la baja presión. Debes mantener tu velocidad de aproximación con un margen de seguridad adecuado para evitar la pérdida de sustentación en la recogida (**flare**).
+Debido a la fricción, cuando te acercas al suelo para aterrizar experimentarás el «gradiente de viento» (*wind shear* en capa límite). En los últimos metros, el viento no solo será más flojo que en el circuito, sino que su dirección cruzará más hacia la baja presión. Debes mantener tu velocidad de aproximación con un margen de seguridad adecuado para evitar la pérdida de sustentación en la recogida (**flare**).
 :::
 
 ## Brisas locales: el motor en la montaña
 
-  El calentamiento desigual del terreno por el sol genera vientos locales fundamentales para el piloto de planeador, especialmente en áreas montañosas:
+El calentamiento desigual del terreno por el sol genera vientos locales fundamentales para el piloto de planeador, especialmente en áreas montañosas:
 
-* **Vientos Anabáticos (Brisas de Valle)**: De día, el sol calienta antes las laderas y crestas de las montañas que el fondo del valle. El aire en contacto con las cimas se calienta, se hace menos denso y sube, "succionando" aire más fresco del fondo del valle hacia arriba a lo largo de las vertientes. Estas brisas anabáticas son excelentes disparadores de corrientes térmicas (**lift**). Busca siempre las laderas orientadas al sol (solanas) (@fig-03-cap02-ciclo-anabatico-catabatico).
-* **Vientos Catabáticos (Brisas de Montaña)**: Al atardecer y durante la noche ocurre lo inverso. Las cimas se enfrían rápidamente emitiendo radiación al espacio. El aire frío y denso "resbala" ladera abajo acumulándose en el fondo del valle (@fig-03-cap02-ciclo-anabatico-catabatico).
+* **Vientos Anabáticos (Brisas de Valle)**: De día, el sol calienta antes las laderas y crestas de las montañas que el fondo del valle. El aire en contacto con las cimas se calienta, se hace menos denso y sube, «succionando» aire más fresco del fondo del valle hacia arriba a lo largo de las vertientes. Estas brisas anabáticas son excelentes disparadores de corrientes térmicas. Busca siempre las laderas orientadas al sol (solanas) (@fig-03-cap02-ciclo-anabatico-catabatico).
+* **Vientos Catabáticos (Brisas de Montaña)**: Al atardecer y durante la noche ocurre lo inverso. Las cimas se enfrían rápidamente emitiendo radiación al espacio. El aire frío y denso «resbala» ladera abajo acumulándose en el fondo del valle (@fig-03-cap02-ciclo-anabatico-catabatico).
 
 No hay que confundir la brisa anabática, que es térmica, con la ascendencia dinámica de ladera: cuando el viento sopla contra una ladera, el aire forzado a subir por barlovento da ascendencia aunque no haya sol, y es la base del vuelo de ladera (@fig-03-cap02-vuelo-ladera). Su técnica se estudia en el **Libro 6 — Procedimientos operativos**, capítulo 3.
 
-![Ciclo diurno de brisas de ladera: anabática (mañana) y catabática (tarde/noche)](imagenes/03-cap02-ciclo-anabatico-catabatico.jpg){#fig-03-cap02-ciclo-anabatico-catabatico}
+![Ciclo diurno de brisas de ladera: anabática (mañana) y catabática (tarde/noche). *(CORREGIR: en el panel diurno las térmicas deben nacer en las laderas soleadas y las crestas, con subsidencia compensatoria suave sobre el centro del valle; retirar «(LIFT)».)*](imagenes/03-cap02-ciclo-anabatico-catabatico.jpg){#fig-03-cap02-ciclo-anabatico-catabatico .corregir}
 
 ![Zona de ascendencia para planeo de ladera](imagenes/03-cap02-vuelo-ladera.jpg){#fig-03-cap02-vuelo-ladera}
 
 ::: {.callout-note title="Airmanship"}
-A última hora de la tarde, cuando los fríos vientos catabáticos bajan por ambas laderas de un valle, "estrujan" el aire residual cálido que queda en el centro, forzándolo a subir. Este fenómeno se conoce como **restitución**. Crea zonas muy amplias y suaves de ascendencia en el centro del valle, permitiendo prolongar vuelos al atardecer en aire completamente calmado.
+A última hora de la tarde, cuando los fríos vientos catabáticos bajan por ambas laderas de un valle, «estrujan» el aire residual cálido que queda en el centro, forzándolo a subir. Este fenómeno se conoce como **restitución**. Crea zonas muy amplias y suaves de ascendencia en el centro del valle, permitiendo prolongar vuelos al atardecer en aire completamente calmado.
 :::
 
 ## Efecto Foehn y Stau: cuando la montaña calienta el aire
 
-  Cuando el viento húmedo del Atlántico choca con una cordillera, ocurre algo que parece casi magia: el mismo aire que llega frío y cargado de nubes por barlovento puede aterrizar en el valle de sotavento seco, transparente y varios grados más caliente. Esto es el **efecto Foehn** (**Foehn effect**), y su gemelo el **Stau** (**Stau effect**), y tienen consecuencias directas para el piloto.
+Cuando el viento húmedo del Atlántico choca con una cordillera, ocurre algo que parece casi magia: el mismo aire que llega frío y cargado de nubes por barlovento puede aterrizar en el valle de sotavento seco, transparente y varios grados más caliente. Esto es el **efecto Foehn** (**Foehn effect**), y su gemelo el **Stau** (**Stau effect**), y tienen consecuencias directas para el piloto.
 
-El mecanismo es asimétrico: en la ladera de **barlovento** (la que recibe el viento), el aire asciende enfriándose primero al ritmo DALR (3 °C/1.000 ft) hasta que alcanza el punto de rocío, condensa y precipita. A partir de ese nivel, sube ya saturado a solo 1,5 °C/1.000 ft (SALR), porque la condensación libera calor latente en la propia masa de aire. En sotavento, el aire ya ha perdido su humedad al barlovento y desciende **seco** durante todo el recorrido, calentándose al DALR completo (3 °C/1.000 ft). El resultado: llega al valle de sotavento más caliente que cuando partió (@fig-03-cap02-fohn-stau). La ganancia depende de cuánto ascenso hizo el aire ya saturado, y con este mecanismo es del orden de 5–10 °C. Por ejemplo, si el aire sale del valle de barlovento a 15 °C, condensa a 500 m y cruza una cresta a 2.000 m, vuelve al mismo nivel en sotavento a unos 22 °C.
+El mecanismo es asimétrico: en la ladera de **barlovento** (la que recibe el viento), el aire asciende enfriándose primero al ritmo de la adiabática seca (DALR: 3 °C/1.000 ft, o 1 °C/100 m) hasta que alcanza el punto de rocío, condensa y precipita. A partir de ese nivel, sube ya saturado a sólo unos 1,5 °C/1.000 ft (la adiabática saturada o SALR, unos 0,5 °C/100 m), porque la condensación libera calor latente en la propia masa de aire. En sotavento, el aire ya ha perdido su humedad al barlovento y desciende **seco** durante todo el recorrido, calentándose al DALR completo (3 °C/1.000 ft). El resultado: llega al valle de sotavento más caliente que cuando partió (@fig-03-cap02-fohn-stau). La ganancia depende de cuánto ascenso hizo el aire ya saturado, y con este mecanismo es del orden de 5–10 °C. Los dos gradientes adiabáticos se explican con detalle en el capítulo 3. Por ejemplo, si el aire sale del valle de barlovento a 15 °C, condensa a 500 m y cruza una cresta a 2.000 m: sube 500 m en seco (de 15 a 10 °C), 1.500 m saturado (de 10 a 2,5 °C) y baja 2.000 m en seco hasta el nivel de partida (de 2,5 a 22,5 °C). Vuelve a sotavento a unos 22 °C.
 
 La **pared de Foehn** (**Foehn wall**) es la acumulación de nubes que permanece estacionaria sobre la cresta del lado de barlovento, marcando visualmente la zona de precipitación. En sotavento: ventana despejada, temperatura alta y humedad baja. El **Stau** es el nombre del mismo proceso visto desde el barlovento: acumulación de nubes y precipitación intensa mientras el otro valle disfruta del sol.
 
-![Mecanismo del efecto Foehn: ascenso húmedo en barlovento y descenso seco en sotavento](imagenes/03-cap02-fohn-stau.jpg){#fig-03-cap02-fohn-stau}
+![Mecanismo del efecto Foehn: ascenso húmedo en barlovento y descenso seco en sotavento. *(CORREGIR: ajustar las temperaturas al ejemplo del texto, de 15 °C a unos 22 °C; cambiar «vientos catabáticos cálidos» por «viento descendente cálido y seco (Foehn)»; escribir «Foehn» sin diéresis y con espacio en «15 °C»; y retirar el planeador de la descendente baja de sotavento.)*](imagenes/03-cap02-fohn-stau.jpg){#fig-03-cap02-fohn-stau .corregir}
 
 Un ejemplo cercano: los naranjos y limoneros del **Valle del Tiétar** (al pie sur de la Sierra de Gredos, en Ávila y Cáceres) deben su microclima mediterráneo al Foehn que baja por la vertiente de sotavento cuando el viento viene del norte. Mientras en el páramo castellano hace frío, en el Tiétar recogen naranjas.
 
@@ -67,12 +73,12 @@ El sotavento de una cordillera bajo un Foehn activo puede esconder rotores de tu
 :::
 
 ::: {.callout-tip title="Regla de oro"}
-Si a pie de pista el termómetro marca varios grados por encima de lo habitual para el mes, la humedad relativa es inusualmente baja y ves una masa de nubes estacionaria sobre la sierra al norte: estás bajo un Foehn. Las bases de nube serán muy altas y las térmicas explosivas. Aprovéchalo, pero vigila los rotores cerca del terreno en el sotavento.
+Si a pie de pista el termómetro marca varios grados por encima de lo habitual para el mes, la humedad relativa es inusualmente baja y ves una masa de nubes estacionaria sobre la sierra, del lado de donde viene el viento (a barlovento): estás bajo un Foehn. Las bases de nube serán muy altas y las térmicas explosivas. Aprovéchalo, pero vigila los rotores cerca del terreno en el sotavento.
 :::
 
 ## Brisas marinas y líneas de convergencia: el frente que no aparece en el mapa
 
-  Las **brisas marinas** (**sea breeze**) son el resultado del mismo principio que las brisas de montaña: calentamiento desigual. La tierra se calienta mucho más rápido que el mar durante el día. El aire cálido sobre el continente asciende, y el aire fresco marino avanza tierra adentro para rellenar ese hueco, formando un flujo que puede penetrar decenas de kilómetros al interior (@fig-03-cap02-brisa-marina).
+Las **brisas marinas** (**sea breeze**) son el resultado del mismo principio que las brisas de montaña: calentamiento desigual. La tierra se calienta mucho más rápido que el mar durante el día. El aire cálido sobre el continente asciende, y el aire fresco marino avanza tierra adentro para rellenar ese hueco, formando un flujo que puede penetrar decenas de kilómetros al interior (@fig-03-cap02-brisa-marina). De noche el proceso se invierte: la tierra se enfría antes que el mar y sopla una **brisa terrestre** (**land breeze**) de tierra hacia el mar, más débil y somera que la marina. Para el vuelo a vela importa poco, porque llega cuando ya no hay térmicas, pero completa el ciclo: entre una y otra, a primera hora de la mañana y al atardecer, suele haber un rato de calma.
 
 Lo más valioso para el volovelista no es el viento en sí, sino la **línea de convergencia** que genera (@fig-03-cap02-brisa-marina). Cuando ese aire frío y húmedo marino topa con la masa cálida y seca continental, se crea un límite nítido —un minifrente— donde el aire se ve forzado a ascender. Esa línea avanza lentamente tierra adentro durante la tarde y puede ofrecer ascendencias continuas durante kilómetros, muy útiles para el vuelo de distancia. Pero en la zona de mezcla las térmicas suelen ser turbulentas, y cuando el frente pasa, el aire marino fresco puede acabar con las del resto del día. Si el aire es inestable, el frente puede organizar además una línea de tormentas.
 
@@ -85,14 +91,14 @@ Identificar la línea de convergencia es cuestión de observación:
 * A ras de suelo puede notarse como un cambio repentino de viento y frescor al cruzarla.
 
 ::: {.callout-note title="Airmanship"}
-En verano, los pilotos que operan desde Fuentemilanos (Segovia) trabajan frecuentemente la convergencia de brisa del SW que penetra desde el Atlántico a través del Sistema Central. La Baja Térmica Peninsular (ver capítulo de Climatología) actúa como un gran aspirador que succiona la brisa marina tierra adentro, creando líneas de convergencia NW–SE que funcionan como autopistas de ascendencias para el cross-country. Revisa modelos RASP o Skysight —o su equivalente en Topmeteo o Meteo Parapente— la tarde anterior para anticipar su posición.
+En verano, los pilotos que operan desde Fuentemilanos (Segovia) trabajan frecuentemente la convergencia de brisa del SW que penetra desde el Atlántico a través del Sistema Central. La Baja Térmica Peninsular (ver capítulo de Climatología) actúa como un gran aspirador que succiona la brisa marina tierra adentro, creando líneas de convergencia NW–SE que funcionan como autopistas de ascendencias para el cross-country. Revisa modelos RASP (*Regional Atmospheric Soaring Prediction*) o SkySight —o su equivalente en Top Meteo o Meteo-Parapente— la tarde anterior para anticipar su posición.
 :::
 
 ## Calles de nubes y convergencias del relieve
 
-Con viento moderado y aire inestable, las térmicas se organizan a veces en hileras paralelas al viento: las **calles de nubes** (**cloud streets**). Bajo cada hilera de cúmulos hay ascendencia y entre dos hileras, descendencia, así que volar a lo largo de una calle permite avanzar con pocas vueltas (@fig-03-cap02-calles-nubes). La separación entre calles suele ser de unas tres veces la altura de la capa convectiva.
+Con viento moderado y aire inestable, las térmicas se organizan a veces en hileras paralelas al viento: las **calles de nubes** (**cloud streets**). Bajo cada hilera de cúmulos hay ascendencia y entre dos hileras, descendencia, así que volar a lo largo de una calle permite avanzar con pocas vueltas (@fig-03-cap02-calles-nubes). La capa convectiva, que en la figura tiene una altura *H*, suele estar limitada por arriba por una **inversión** (una capa en la que la temperatura sube con la altura en vez de bajar; la verás en el capítulo 3), que frena las térmicas y aplana la cima de los cúmulos. El aire sube bajo cada hilera, se extiende bajo la inversión y baja en el claro, formando rodillos que giran en sentidos opuestos, y la separación entre calles suele ser de unas tres veces esa altura (*3H*).
 
-![Circulación a través de una calle de nubes](imagenes/03-cap02-calles-nubes.jpg){#fig-03-cap02-calles-nubes}
+![Circulación a través de dos calles de nubes, vista en corte con el viento entrando en el papel: cuatro rodillos que giran en sentidos alternos suben juntos bajo cada hilera de cúmulos y bajan juntos en el claro intermedio.](imagenes/03-cap02-calles-nubes.png){#fig-03-cap02-calles-nubes width="100%"}
 
 El relieve también crea convergencias. Cuando el viento rodea una sierra o una colina aislada, los dos flujos se reencuentran a sotavento y el aire se ve forzado a subir en una franja estrecha (@fig-03-cap02-convergencia-topografica). Como en la brisa marina, la línea se reconoce por una hilera de cúmulos o por un cambio brusco de viento.
 
@@ -102,9 +108,11 @@ El relieve también crea convergencias. Cuando el viento rodea una sierra o una 
 **Resumen del capítulo: viento**
 
 * **El motor del viento**: El aire fluye naturalmente de las Altas (H) a las Bajas (L) presiones debido a la fuerza de gradiente. Cuanto más juntas estén las isobaras, más fuerte soplará.
+* **Dirección y unidades**: El viento se nombra por la dirección de la que viene, en kt (también km/h o m/s). La racha es el máximo breve por encima del viento medio.
 * **Fuerza de Coriolis**: En el hemisferio norte, la rotación terrestre desvía el viento hacia la derecha. Por eso, en altura, el viento acaba soplando paralelo a las isobaras (viento geostrófico).
-* **Efecto de la Fricción**: Cerca del suelo, el rozamiento frena el viento y debilita el efecto Coriolis, haciendo que el viento cruce las isobaras hacia la baja presión. Al aterrizar, espera que el viento cambie de dirección e intensidad en los últimos metros.
+* **Efecto de la Fricción**: Cerca del suelo, el rozamiento frena el viento y debilita el efecto Coriolis, haciendo que el viento cruce las isobaras hacia la baja presión. Al aterrizar, espera que el viento cambie de dirección e intensidad en los últimos metros. Al bajar hacia el suelo, el viento amaina y rola a la izquierda (**backing**); al subir, arrecia y rola a la derecha (**veering**). De día la mezcla térmica lo refuerza en superficie; de noche amaina y puede quedar en calma.
 * **Brisas Locales**: El sol calienta las laderas antes que el valle, generando brisas ascendentes (anabáticas) de día. De noche, el aire frío baja (catabático). Conocer este ciclo es vital para encontrar ascendencias o evitar descendencias peligrosas en montaña.
-* **Efecto Foehn y Stau**: El aire que sube en barlovento precipita y cede calor latente (SALR). Al descender en sotavento —ya seco— se calienta al DALR completo y llega varios grados más caliente (del orden de 5–10 °C). La "pared de Foehn" marca visualmente la cresta. Cuidado con los rotores en el sotavento.
-* **Brisas Marinas y Convergencias**: La brisa marina penetra tierra adentro creando una línea de convergencia (minifrente) con ascendencias útiles para el cross-country, aunque turbulentas; tras su paso, el aire marino puede acabar con las térmicas. Identifícala por las diferentes alturas de base de los cúmulos a cada lado y por la franja de nubosidad activa sobre el límite.
+* **Efecto Foehn y Stau**: El aire que sube en barlovento precipita y cede calor latente (SALR). Al descender en sotavento —ya seco— se calienta al DALR completo y llega varios grados más caliente (del orden de 5–10 °C). La «pared de Foehn» marca visualmente la cresta. Cuidado con los rotores en el sotavento.
+* **Brisas Marinas y Convergencias**: La brisa marina penetra tierra adentro creando una línea de convergencia (minifrente) con ascendencias útiles para el cross-country, aunque turbulentas; tras su paso, el aire marino puede acabar con las térmicas. Identifícala por las diferentes alturas de base de los cúmulos a cada lado y por la franja de nubosidad activa sobre el límite. De noche se invierte y sopla una brisa terrestre, más débil.
+* **Calles de nubes y convergencias del relieve**: Con viento moderado y aire inestable, las térmicas se alinean con el viento en calles de cúmulos, separadas unas tres veces la altura de la capa convectiva: sube bajo cada calle y baja entre ellas. El viento que rodea una sierra se reencuentra a sotavento y crea otra línea de convergencia.
 :::

@@ -30,7 +30,7 @@ master_editable: "tools/figuras/03_meteorologia.py"
 
 Dibujada por código con `tools/figuras/03_meteorologia.py` (`gradiente-isobaras`) y `tools/figuras/estilo.py` (Libertinus Sans, 330 ppp, ancho fijo 15 cm). Campo barométrico analítico suave sin costas (hemisferio norte), con isobaras monótonas cada 4 hPa de 1024 a 1000 hPa, flechas navy discontinuas perpendiculares para la fuerza del gradiente de presión y flechas azules huecas desviadas ~25° hacia la baja para el viento en superficie (más largas donde las isobaras están juntas). Sin desviaciones respecto al encargo.
 
-## Qué falla en la figura actual
+## Qué fallaba en la figura anterior
 
 * Las flechas «Dirección del viento» van rectas del anticiclón a la borrasca, cruzando las isobaras, con el rótulo «El viento sopla desde el anticiclón hacia la borrasca»; el capítulo explica dos párrafos después que no es así.
 * Alrededor de la L los rótulos van 1000, 1004, 1006, 1006, 1000, 1012, y hay más de diez isobaras sin rotular entre 1016 y 1012.

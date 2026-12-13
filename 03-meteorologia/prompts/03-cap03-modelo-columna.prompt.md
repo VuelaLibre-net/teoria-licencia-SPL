@@ -29,7 +29,7 @@ master_editable: ""
 
 Edición directa sobre la figura anterior (adaptación de FAA, *Glider Flying Handbook*, FAA-H-8083-13B, 2024, fig. 9-7, dominio público): se eliminan la curva azul oscura, la línea vertical con punto negro y la raya discontinua horizontal ajenas al original, conservando la columna térmica y las flechas. Al no llevar texto, la misma imagen (JPEG sRGB sin EXIF) sirve para las dos ediciones. Sin desviaciones respecto al encargo.
 
-## Qué falla en la figura actual
+## Qué fallaba en la figura anterior
 
 * Lleva una curva, una línea con punto y una raya discontinua que no están en el original del Glider Flying Handbook (fig. 9-7) ni los explica el texto.
 

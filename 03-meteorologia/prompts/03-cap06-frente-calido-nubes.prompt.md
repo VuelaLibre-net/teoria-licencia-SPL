@@ -24,7 +24,7 @@ master_editable: ""
 
 # 03-cap06-frente-calido-nubes
 
-**Qué enseña.** La secuencia de nubes que anuncia un frente cálido y cómo degrada el VFR. Texto en `cap06-masas-de-aire-y-frentes.qmd`, «Frentes cálidos y subsidencia pre-frontal».
+**Qué enseña.** La secuencia de nubes que anuncia un frente cálido y cómo degrada el VFR. Texto en `cap06-masas-de-aire-y-frentes.qmd`, «Frentes cálidos y nubosidad estratiforme».
 
 **Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75); se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (TEC-19). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
 
@@ -32,7 +32,7 @@ master_editable: ""
 
 Generada en español (1.344×756 px, PNG sRGB de 8 bits) siguiendo el estilo plano de `03-cap06-frente-frio-estructura.png` y todas las restricciones de esta ficha: aire frío delante del frente (a la derecha, bajo la nubosidad y donde se sitúa el observador), aire cálido ascendiendo suavemente desde la izquierda, secuencia Ci → Cs → As → Ns con lluvia continua y estratos/nieblas frontales, miles con punto y nota «Aire normalmente estable; si es inestable, Cb embebidos». La versión inglesa conserva exactamente la geometría española y sustituye los rótulos por la lista de «Edición inglesa» en Libertinus Sans mediante Pillow. Sin desviaciones respecto al encargo.
 
-## Qué falla en la figura actual
+## Qué fallaba en la figura anterior
 
 * El rótulo «AIRE TOTALMENTE ESTABLE»: si el aire cálido que asciende es inestable, el frente cálido puede llevar cumulonimbos embebidos.
 * Los miles van con coma («10,000 m», «6,000 m», «3,000 m», «<1,000 m»).

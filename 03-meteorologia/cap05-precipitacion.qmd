@@ -24,7 +24,7 @@ Los planeadores están diseñados con perfiles laminares calibrados para una alt
 En vuelo con lluvia, las consecuencias son directas:
 
 * **Aumento de la velocidad de pérdida (stall speed):** El ala perderá su sustentación a una velocidad significativamente mayor que en configuración seca.
-* **Reducción del coeficiente de planeo:** El ratio de planeo (**glide ratio**) se penaliza, lo que obliga a recalcular el cono de planeo y buscar alternativas de aterrizaje con menor alcance.
+* **Reducción de la relación de planeo:** La relación de planeo (**glide ratio**) se penaliza, lo que obliga a recalcular el cono de planeo y buscar alternativas de aterrizaje con menor alcance.
 * **Mayor tasa de descenso:** Se aprecia un incremento notorio en la tasa de caída o hundimiento (**sink rate**) para lograr mantener una misma velocidad de vuelo.
 
 ::: {.callout-warning title="Seguridad"}
@@ -43,7 +43,7 @@ No asumas que el granizo cae solo bajo la vertical del Cb: el viento en altura p
 
 ## Lluvia engelante (FZRA) y formación rápida de hielo
 
-  La **lluvia engelante** (**FZRA**) es lluvia que cae ya superenfriada: gotas líquidas por debajo de 0°C que aún no se han congelado, las **gotículas superenfriadas**. El escenario clásico es un frente cálido en invierno, cuando la lluvia atraviesa una capa de aire bajo cero cerca del suelo. No hace falta estar dentro de una nube: al impactar contra cualquier superficie sólida del planeador —borde de ataque, cúpula, morro— como las gotas son grandes, sólo una parte se congela al instante y el resto escurre antes de helarse, formando **hielo claro** (transparente), el más peligroso. Dentro de nube, entre 0°C y -15°C, esas mismas gotículas producen el engelamiento que se detalla en el capítulo 9.
+La **lluvia engelante** (**FZRA**) es lluvia que cae ya superenfriada: gotas líquidas por debajo de 0 °C que aún no se han congelado. Son **gotas grandes superenfriadas** (**SLD**, *supercooled large droplets*), mucho mayores que las **gotículas superenfriadas** que forman una nube. El escenario clásico es un frente cálido en invierno, cuando la lluvia atraviesa una capa de aire bajo cero cerca del suelo. No hace falta estar dentro de una nube: al impactar contra cualquier superficie sólida del planeador —borde de ataque, cúpula, morro— como las gotas son grandes, sólo una parte se congela al instante y el resto escurre antes de helarse, formando **hielo claro** (transparente), el más peligroso. Dentro de nube, entre 0 °C y −15 °C, son las gotículas superenfriadas, mucho más pequeñas, las que producen el engelamiento que se detalla en el capítulo 9.
 
 El resultado es el **engelamiento** (**icing**), uno de los peligros más rápidos y graves del vuelo a vela:
 
@@ -53,21 +53,22 @@ El resultado es el **engelamiento** (**icing**), uno de los peligros más rápid
 
 Al primer síntoma de engelamiento —hielo en el borde del ala o en la cúpula— sal de la zona de inmediato: gira 180° hacia donde no llueve. En la lluvia engelante el aire más cálido suele estar **por encima**, y descender puede no sacarte de la capa bajo cero; si no puedes salir de ella, aterriza cuanto antes. No esperes: el engelamiento se acelera a medida que más superficie queda cubierta.
 
-## Virga: la cortina descendente e invisibilidad
+## Virga: la cortina descendente y la microrráfaga
 
-  La **Virga** es una cortina de precipitación que cae desde la base de una nube pero se evapora antes de llegar al suelo. Visualmente aparece como franjas grises o azuladas que se difuminan en el aire a media altura, sin tocar el terreno.
+La **Virga** es una cortina de precipitación que cae desde la base de una nube pero se evapora antes de llegar al suelo. Visualmente aparece como franjas grises o azuladas que se difuminan en el aire a media altura, sin tocar el terreno.
 
 El peligro no está en la lluvia en sí, sino en lo que ocurre cuando esas gotas se evaporan: la evaporación enfría el aire circundante, que se vuelve más denso y cae en masa hacia el suelo formando una violenta corriente descendente: el **reventón** (**downburst**). Si afecta a una zona de menos de unos 4 km se llama **microrráfaga** (**microburst**) (@fig-03-cap05-virga-microrrafaga).
 
 ![Peligro bajo la virga: el nacimiento de una microrráfaga](imagenes/03-cap05-virga-microburst.jpg){#fig-03-cap05-virga-microrrafaga}
 
-Estas corrientes descendentes localizadas pueden alcanzar velocidades de descenso que superan la capacidad de ascenso del planeador. Volar bajo una virga, especialmente durante la aproximación final, puede causar un hundimiento irrecuperable antes del umbral. Ante cualquier cortina de virga visible, mantén siempre distancia de seguridad lateral y vertical.
+Estas corrientes descendentes localizadas alcanzan velocidades verticales muy superiores a cualquier ascendencia aprovechable y, combinadas con la cizalladura cerca del suelo, desploman a la vez el ángulo de planeo y la velocidad indicada. Volar bajo una virga, especialmente durante la aproximación final, puede causar un hundimiento irrecuperable antes del umbral. Ante cualquier cortina de virga visible, mantén siempre distancia de seguridad lateral y vertical.
 
 ::: {.postit}
 **Resumen del capítulo: precipitación**
 
-* **Lluvia y Performance**: Para un planeador, la lluvia es kryptonita. El agua en las alas arruina el perfil laminar, aumentando drásticamente la velocidad de pérdida y la tasa de descenso. Si llueve, añade velocidad de seguridad al aterrizar.
+* **Formación y tipos**: Para llover, las gotículas tienen que crecer. En nubes que superan el nivel de congelación, los cristales de hielo crecen a costa de las gotículas superenfriadas (proceso de Bergeron); en nubes cálidas, las gotas crecen chocando y uniéndose (coalescencia). Nubes estratiformes (Ns, As): precipitación continua; convectivas (Cu de gran desarrollo, Cb): chubascos; estratos bajos: llovizna. Los gránulos de hielo avisan de lluvia engelante por encima.
+* **Lluvia y rendimiento**: Para un planeador, la lluvia es kryptonita. El agua en las alas arruina el perfil laminar, aumentando drásticamente la velocidad de pérdida y la tasa de descenso. Si llueve, añade velocidad de seguridad al aterrizar.
 * **Granizo (GR)**: Asociado a los Cumulonimbus (Cb). Puede encontrarse incluso fuera de la nube, bajo el yunque. Es destructivo para la estructura de fibra. NUNCA vueles debajo de un yunque de tormenta.
-* **Lluvia Engelante (FZRA)**: Gotas superenfriadas que se congelan al impactar. Es una emergencia grave: el hielo se acumula en segundos, pesando y deformando el perfil. Sal inmediatamente de esa zona (generalmente cambiando de altitud).
+* **Lluvia Engelante (FZRA)**: Gotas superenfriadas que se congelan al impactar. Es una emergencia grave: el hielo se acumula en segundos, pesando y deformando el perfil. Sal inmediatamente de esa zona girando 180° hacia donde no llueve: el aire cálido suele estar encima, y descender puede no sacarte de la capa bajo cero. Si no puedes salir, aterriza cuanto antes.
 * **Virga**: Cortina de lluvia que se evapora antes de tocar el suelo. Es un aviso visual de fuertes corrientes descendentes y posible turbulencia severa debajo de ella.
 :::

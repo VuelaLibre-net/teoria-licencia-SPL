@@ -9,7 +9,7 @@ Este glosario contiene las definiciones y acrónimos más relevantes de la meteo
 : Altitud de presión corregida por la temperatura no estándar: la altitud de la atmósfera estándar en la que el aire tendría la densidad real. Un día caluroso en un campo alto puede tener una altitud de densidad miles de pies por encima de su elevación, y las aeronaves rinden como si estuvieran allí.
 
 **Altitud de presión (pressure altitude)**
-: Altitud que indica el altímetro calado a 1013,25 hPa: la altitud de la atmósfera estándar que corresponde a la presión del momento.
+: Altitud que indica el altímetro calado a 1.013,25 hPa: la altitud de la atmósfera estándar que corresponde a la presión del momento.
 
 **Altocúmulo lenticular (ACSL)**
 : Nube en forma de lenteja o platillo, estacionaria respecto al terreno a pesar de los vientos intensos. Su presencia indica flujo laminar de onda de montaña en la vertical. Es la señal visual que invita al vuelo de onda.
@@ -18,16 +18,16 @@ Este glosario contiene las definiciones y acrónimos más relevantes de la meteo
 : Sistema de alta presión caracterizado por subsidencia (descenso suave y divergente del aire). Al descender, el aire se comprime y calienta, inhibiendo el desarrollo de nubes convectivas. En verano favorece las térmicas aunque limita su techo; en invierno puede atrapar nieblas y crear inversiones persistentes.
 
 **Atmósfera Estándar Internacional (ISA)**
-: Modelo idealizado de referencia que define los valores estándar de presión (1013,25 hPa), temperatura (15 °C) y densidad del aire a nivel del mar, con un gradiente térmico estándar de 2 °C/1.000 ft. Es la base de calibración de todos los instrumentos aeronáuticos.
+: Modelo idealizado de referencia que define los valores estándar de presión (1.013,25 hPa), temperatura (15 °C) y densidad del aire a nivel del mar, con un gradiente térmico estándar de 2 °C/1.000 ft. Es la base de calibración de todos los instrumentos aeronáuticos.
 
 **Bataneo (buffet)**
 : Vibración de la estructura provocada por el aire desprendido del ala que golpea el fuselaje y la cola al acercarse al ángulo de ataque crítico. Es el aviso previo a la pérdida más perceptible, junto al morro alto y los mandos blandos. Importa en meteorología porque el hielo estructural puede reducirlo o anularlo: con el perfil contaminado, el planeador puede entrar en pérdida muy por encima de su velocidad habitual y sin ningún aviso.
 
 **Borrasca (Depresión / L)**
-: Sistema de baja presión atmosférica caracterizado por convergencia de aire en superficie que fuerza el ascenso, el enfriamiento y la formación de nubes, frentes y precipitación. Los vientos en superficie circulan en sentido antihorario en el hemisferio norte. La zona post-frontal es a menudo la más favorable para el vuelo a vela.
+: Sistema de baja presión atmosférica caracterizado por convergencia de aire en superficie que fuerza el ascenso, el enfriamiento y la formación de nubes, frentes y precipitación. Los vientos en superficie circulan en sentido antihorario en el hemisferio norte. La zona postfrontal es a menudo la más favorable para el vuelo a vela.
 
 **Brisa anabática (viento anabático)**
-: Corriente de aire ascendente que se desarrolla de día a lo largo de las laderas de montaña cuando el sol calienta las vertientes orientadas al sur antes que el fondo del valle. Es una de las principales fuentes de térmicas en terreno montañoso.
+: Corriente de aire ascendente que se desarrolla de día a lo largo de las laderas de montaña cuando el sol calienta las laderas soleadas antes que el fondo del valle. Es una de las principales fuentes de térmicas en terreno montañoso.
 
 **Brisa catabática (viento catabático)**
 : Corriente de aire descendente que se forma al atardecer y durante la noche cuando el aire en contacto con las laderas se enfría por radiación y desciende por gravedad. En la restitución de ambas laderas puede generar ascendencias suaves en el centro del valle.
@@ -35,8 +35,11 @@ Este glosario contiene las definiciones y acrónimos más relevantes de la meteo
 **Brisa marina (sea breeze)**
 : Viento que sopla desde el mar hacia la tierra durante el día, originado por el calentamiento diferencial entre la superficie terrestre (que se calienta más rápido) y el mar. Al encontrarse con la masa cálida continental genera una línea de convergencia que puede explotarse como fuente de ascendencias para el cross-country.
 
+**Calima (HZ)**
+: Suspensión en el aire de partículas secas muy pequeñas, invisibles a simple vista, que dan al paisaje un aspecto opalescente y reducen la visibilidad. En España suele venir con aire tropical continental del norte de África. No es neblina, que es de gotículas de agua: si se identifica el origen, el METAR cifra `DU` (polvo) o `FU` (humo).
+
 **CAPE (Energía Potencial Convectiva Disponible / Convective Available Potential Energy)**
-: Cuantifica la flotabilidad acumulada de una parcela de aire desde el nivel de convección libre (LFC) hasta el nivel de equilibrio. Se representa como el área entre la curva de la parcela y la curva de estado en el sondeo termodinámico. Valores orientativos: 0 J/kg (sin energía convectiva), 1.000–2.500 J/kg (térmicas potentes, aunque no descarta la tormenta), > 3.500 J/kg (convección severa probable).
+: Cuantifica la flotabilidad acumulada de una parcela de aire desde el nivel de convección libre (LFC) hasta el nivel de equilibrio. Se representa como el área positiva entre la curva de la parcela y la curva de estado en el sondeo termodinámico. Valores orientativos (NWS): 0 J/kg (sin energía para la convección profunda, aunque puede haber térmicas secas), 1–1.000 J/kg (inestabilidad marginal), 1.000–2.500 J/kg (moderadamente inestable: térmicas potentes, aunque no descarta la tormenta), 2.500–3.500 J/kg (muy inestable: riesgo de sobredesarrollo), más de 3.500 J/kg (extremadamente inestable: convección severa probable).
 
 **CAVOK (Visibilidad, nubes y tiempo presente mejores que los valores o condiciones prescritos)**
 : Término de los informes meteorológicos que sustituye determinados datos de visibilidad, tiempo presente y nubes cuando se cumplen simultáneamente las condiciones establecidas: visibilidad de 10 km o más (sin que se notifique la visibilidad mínima); ninguna nube por debajo de 5.000 ft o de la altitud mínima de sector más alta, la que sea mayor, ni cumulonimbos ni torrecúmulos a ninguna altura; y ninguna condición meteorológica significativa para la aviación (Reglamento de Ejecución (UE) 2017/373). El rótulo es el de OACI; en el club se oye el retroacrónimo *Ceiling And Visibility OK*, que no es la denominación oficial.
@@ -50,14 +53,17 @@ Este glosario contiene las definiciones y acrónimos más relevantes de la meteo
 **Collado barométrico (pantano barométrico)**
 : Región de transición entre dos anticiclones y dos borrascas opuestas en la que el gradiente de presión es prácticamente nulo. Genera vientos flojos y variables, visibilidad reducida por niebla o bruma en invierno, y riesgo de tormentas locales aisladas en verano.
 
+**Coriolis (fuerza de Coriolis)**
+: Fuerza aparente debida a la rotación de la Tierra que desvía el aire en movimiento hacia la derecha en el hemisferio norte. Es nula en el ecuador y máxima en los polos. Junto con la fuerza del gradiente de presión explica que en altura el viento sople paralelo a las isobaras (viento geostrófico) y que en superficie, frenado por el rozamiento, las cruce hacia la baja.
+
 **Cúmulo (Cu)**
-: Nube convectiva de desarrollo vertical con base plana y contornos bien definidos. Su presencia indica inestabilidad y térmicas activas. La base de los cúmulos marca el nivel de condensación por ascenso (NCA/LCL) y su altura sobre el aeródromo puede calcularse con la fórmula: (T − Td) × 400 = altura en pies.
+: Nube convectiva de desarrollo vertical con base plana y contornos bien definidos. Su presencia indica inestabilidad y térmicas activas. La base de los cúmulos marca el nivel de condensación por ascenso (NCA/LCL) y su altura sobre el aeródromo puede calcularse con la fórmula: (T − T~rocío~) × 400 = altura en pies.
 
 **Cúmulo congestus (Cu con)**
-: Fase de desarrollo vertical intenso del cúmulo, previa al cumulonimbus. Sus torres de "coliflor" con contornos aún definidos señalan convección vigorosa y riesgo de sobredesarrollo hacia Cb. Cuando la parte superior pierde definición y se hace fibrosa, el Cb ya está en marcha.
+: Fase de desarrollo vertical intenso del cúmulo, previa al cumulonimbus. Sus torres de «coliflor» con contornos aún definidos señalan convección vigorosa y riesgo de sobredesarrollo hacia Cb. Cuando la parte superior pierde definición y se hace fibrosa, el Cb ya está en marcha.
 
 **Cumulonimbus (Cb)**
-: Nube de desarrollo vertical extremo que puede alcanzar la tropopausa. Representa el peligro meteorológico más grave para la aviación ligera: turbulencia severa, granizo, rayos, lluvia torrencial y microbursts. La distancia de seguridad recomendada es de al menos 10–20 NM.
+: Nube de desarrollo vertical extremo que puede alcanzar la tropopausa. Representa el peligro meteorológico más grave para la aviación ligera: turbulencia severa, granizo, rayos, lluvia torrencial y microbursts. Como orientación, mantente al menos a 20 NM de un Cb severo.
 
 **DALR (Gradiente Adiabático Seco / Dry Adiabatic Lapse Rate)**
 : Ritmo al que se enfría una parcela de aire sin saturar al ascender adiabáticamente: 3 °C por cada 1.000 ft. Es la clave del efecto Foehn en sotavento y de la fórmula de base de nubes.
@@ -75,22 +81,19 @@ Este glosario contiene las definiciones y acrónimos más relevantes de la meteo
 : Fenómeno por el que el aire que asciende en barlovento de una cordillera precipita y cede calor latente (siguiendo el SALR en la zona de nube), pero desciende en sotavento completamente seco, calentándose al DALR completo durante todo el descenso. Con este mecanismo, el aire llega a sotavento del orden de 5–10 °C más caliente. La pared de Foehn (**Foehn wall**) es la acumulación de nubes estacionaria sobre la cresta en barlovento.
 
 **Engelamiento (icing)**
-: Formación de hielo en las superficies del planeador al volar en zonas con humedad visible y temperatura negativa (especialmente entre 0 °C y −15 °C). Altera el perfil alar, aumenta la velocidad de pérdida (**stall speed**) y puede opacificar la cúpula. Los planeadores no disponen de sistemas antihielo: la medida correctiva es descender a niveles de temperatura positiva.
+: Formación de hielo en las superficies del planeador al volar en zonas con humedad visible y temperatura negativa (especialmente entre 0 °C y −15 °C). Altera el perfil alar, aumenta la velocidad de pérdida (**stall speed**) y puede opacificar la cúpula. Los planeadores no disponen de sistemas antihielo: la medida correctiva es salir de la nube con un giro de 180° y descender a niveles de temperatura positiva. En la lluvia engelante (FZRA) el aire cálido suele estar encima y descender puede no sacar de la capa bajo cero: hay que salir de la zona de precipitación y, si no es posible, aterrizar cuanto antes.
 
 **Estabilidad atmosférica**
 : Propiedad de la atmósfera que describe la tendencia de una parcela de aire desplazada verticalmente a regresar a su posición original (estable) o a continuar alejándose (inestable). El vuelo a vela vive de la inestabilidad. Una atmósfera estable impide el desarrollo de térmicas; una inestable las fomenta.
 
-**Estabilidad condicional**
-: Estado de la atmósfera que es estable para parcelas de aire seco pero inestable para parcelas saturadas. Si el aire asciende lo suficiente para condensar, el calor latente liberado lo mantiene más caliente que el entorno y la inestabilidad se dispara. Es la clave del sobredesarrollo de cúmulos hacia cumulonimbus en días húmedos.
-
 **Frente cálido**
-: Superficie de separación entre una masa de aire cálido que avanza sobre una masa fría preexistente. El ascenso es gradual (pendiente suave), lo que produce precipitaciones débiles y continuas, techos nubosos bajos y estabilidad: condiciones operativas pobres para el vuelo a vela. Sus precursores son los cirros descendentes (Ci → Cs → As → Ns).
+: Superficie de separación entre una masa de aire cálido que avanza sobre una masa fría preexistente. El ascenso es gradual (pendiente suave), lo que produce precipitaciones débiles y continuas, techos nubosos bajos y, por lo general, estabilidad: condiciones operativas pobres para el vuelo a vela. Si el aire cálido es inestable, puede esconder Cb embebidos en la nubosidad estratiforme. Lo anuncian nubes cada vez más bajas y espesas (Ci → Cs → As → Ns).
 
 **Frente estacionario (stationary front)**
 : Frontera casi inmóvil entre dos masas de aire distintas, ninguna de las cuales tiene fuerza para desplazar a la otra. Puede persistir días, con lluvias y nieblas a lo largo de su eje. En los mapas se dibuja con triángulos azules y semicírculos rojos alternados en lados opuestos de la línea.
 
 **Frente frío**
-: Superficie de separación donde una masa de aire frío y denso avanza en cuña bajo el aire cálido, forzándolo a ascender bruscamente. El paso del frente trae precipitaciones convectivas, chubascos y vientos racheados. La fase post-frontal suele ser la mejor del año para el vuelo a vela: atmósfera limpia, inestable y con buenas térmicas bajo cúmulos bien definidos.
+: Superficie de separación donde una masa de aire frío y denso avanza en cuña bajo el aire cálido, forzándolo a ascender bruscamente. El paso del frente trae precipitaciones convectivas, chubascos y vientos racheados. La fase postfrontal suele ser la mejor del año para el vuelo a vela: atmósfera limpia, inestable y con buenas térmicas bajo cúmulos bien definidos.
 
 **Frente ocluido (oclusión)**
 : Estructura frontal que se forma cuando un frente frío alcanza y fusiona con el frente cálido que le precede, pinzando el aire cálido intermedio y forzándolo a ascender. Genera condiciones complejas: precipitaciones extensas, núcleos convectivos embebidos y mala visibilidad. Poco o nada aprovechable para el vuelo a vela.
@@ -98,20 +101,26 @@ Este glosario contiene las definiciones y acrónimos más relevantes de la meteo
 **FZRA (Lluvia engelante / Freezing Rain)**
 : Precipitación líquida que cae a través de una capa con temperatura inferior a 0 °C. Las gotículas superenfriadas se congelan al impactar con las superficies del planeador, formando sobre todo hielo claro (transparente) en el borde de ataque. Situación de emergencia: sal de la zona de inmediato (giro de 180°) hacia aire sin precipitación; el aire más cálido suele estar encima, y descender puede no sacarte de la capa bajo cero.
 
-**GAMET (General Area Meteorological Forecast)**
-: Pronóstico meteorológico de área para vuelos de aviación general en niveles bajos (en España, hasta el FL150), emitido por los proveedores meteorológicos nacionales. Informa de peligros como engelamiento, turbulencia, nieblas y tormentas en ruta.
+**GAMET (pronóstico de área para vuelos a baja altura)**
+: La OACI lo define como *area forecast for low-level flights*; la expansión *General Area Meteorological Forecast*, que se ve a menudo, no es oficial. Pronóstico meteorológico de área para vuelos de aviación general en niveles bajos (en España, hasta el FL150), emitido por los proveedores meteorológicos nacionales. Informa de peligros como engelamiento, turbulencia, nieblas y tormentas en ruta.
 
 **Gotículas superenfriadas**
 : Gotículas de agua líquida que permanecen en estado líquido a temperaturas por debajo de 0 °C (hasta −40 °C). Son inestables: al impactar con cualquier superficie sólida se congelan casi instantáneamente. Son la causa principal del engelamiento en vuelo.
 
 **Granizo (GR)**
-: Precipitación sólida formada por capas alternas de hielo transparente y opaco, resultado de múltiples recirculaciones de las gotículas en las corrientes ascendentes de un cumulonimbus. Granos de más de 2 cm de diámetro pueden perforar la cúpula o dañar estructuralmente el fuselaje de fibra. El granizo puede caer lejos del núcleo visible del Cb, bajo el yunque.
+: Precipitación sólida formada por capas alternas de hielo transparente y opaco, resultado de múltiples recirculaciones de las gotículas en las corrientes ascendentes de un cumulonimbus. Piedras de algo más de 1 cm ya dañan la estructura, y las mayores pueden perforar la cúpula o dañar estructuralmente el fuselaje de fibra. El granizo puede caer lejos del núcleo visible del Cb, bajo el yunque.
 
 **Hipoxia**
 : Estado fisiológico de deficiencia de oxígeno en las células y tejidos del cuerpo humano, provocado al volar a gran altura por la reducción de la presión parcial de oxígeno en la atmósfera. Existen cuatro tipos: hipóxica (baja presión atmosférica, la más frecuente en planeador), hipémica (transporte mermado por monóxido de carbono o tabaquismo), estancada (circulación reducida, por ejemplo por fuerzas G elevadas en virajes cerrados) e histotóxica (alcohol, drogas o medicamentos).
 
 **IAS (Velocidad indicada / Indicated Air Speed)**
 : Velocidad de la aeronave respecto al aire circundante tal como la indica el anemómetro, sin correcciones por temperatura ni densidad. Es la referencia para todos los límites aerodinámicos y estructurales (V~NE~, V~A~, velocidades de pérdida y curva polar). En navegación es además el punto de partida del cálculo: corregida por densidad da la TAS y, combinada con el viento, la GS; nunca se razona con la IAS a secas.
+
+**IMC (Condiciones meteorológicas de vuelo por instrumentos / Instrument Meteorological Conditions)**
+: Condiciones de visibilidad, distancia a las nubes y techo inferiores a los mínimos de las condiciones meteorológicas de vuelo visual (VMC). Volando en VFR no se puede entrar en ellas; para el planeador, volar en nube exige la habilitación de vuelo en nube de la Part-SFCL, que en España no se concede.
+
+**Inestabilidad condicional**
+: Estado de la atmósfera que es estable para parcelas de aire seco pero inestable para parcelas saturadas. Si el aire asciende lo suficiente para condensar, el calor latente liberado lo mantiene más caliente que el entorno y la inestabilidad se dispara. Es la clave del sobredesarrollo de cúmulos hacia cumulonimbus en días húmedos.
 
 **Inversión térmica**
 : Capa atmosférica en la que la temperatura aumenta con la altitud en lugar de disminuir. Actúa como techo invisible que frena las térmicas por completo, limita la altura máxima de vuelo y atrapa contaminación y bruma en los niveles inferiores, degradando la visibilidad.
@@ -120,7 +129,7 @@ Este glosario contiene las definiciones y acrónimos más relevantes de la meteo
 : Índice de estabilidad atmosférica que combina el gradiente vertical de temperatura entre 850 hPa y 500 hPa con la humedad en niveles bajos y medios. Es el indicador diario más usado por los volovelistas: K < 5 (día débil), 5–15 (buenas térmicas), 15–20 (excelente), 20–30 (excelente con chubascos), > 30 (alta probabilidad de tormentas). Las bandas altas concuerdan con la escala de George de probabilidad de tormenta de masa de aire (15–20 ≈ 20 %, 31–35 ≈ 60–80 %); las bajas son una adaptación al vuelo a vela, porque por debajo de 15 la escala meteorológica no distingue: para ella son todo días sin tormenta.
 
 **LCL (Nivel de Condensación por Ascenso / Lifted Condensation Level)**
-: Altitud a la que una parcela de aire, al ser elevada adiabáticamente, alcanza su punto de saturación y comienza a condensar. En la práctica, es la altura de la base de los cúmulos. En el sondeo Skew-T se construye cruzando dos líneas: la adiabática seca trazada desde la temperatura en superficie y la línea de relación de mezcla saturante trazada desde el punto de rocío en superficie. No debe confundirse con el punto en que las curvas de temperatura y de punto de rocío se juntan, que señala una capa ya saturada (niebla, estratos o nube existente). Estimación rápida: (T − Td) × 400 = altura en pies.
+: Nivel al que una parcela de aire, al ser elevada adiabáticamente, alcanza su punto de saturación y comienza a condensar. En la práctica, es la base de los cúmulos. En el sondeo Skew-T se construye cruzando dos líneas: la adiabática seca trazada desde la temperatura en superficie y la línea de relación de mezcla saturante trazada desde el punto de rocío en superficie. No debe confundirse con el punto en que las curvas de temperatura y de punto de rocío se juntan, que señala una capa ya saturada (niebla, estratos o nube existente). Estimación rápida: (T − T~rocío~) × 400 = altura en pies sobre el terreno (AGL).
 
 **LFC (Nivel de Convección Libre / Level of Free Convection)**
 : Altitud por encima de la cual una parcela de aire levantada artificialmente se vuelve más cálida que el entorno y asciende libremente sin necesidad de fuerza externa. Su cruce indica que la convección puede dispararse de forma autónoma. Si es demasiado bajo en un día caluroso, el riesgo de sobredesarrollo hacia Cb es alto.
@@ -129,7 +138,7 @@ Este glosario contiene las definiciones y acrónimos más relevantes de la meteo
 : Diferencia entre la temperatura del ambiente y la de una parcela elevada adiabáticamente desde la superficie hasta el nivel de 500 hPa. Valores negativos indican inestabilidad: cuanto más negativo, mayor el potencial convectivo y la fuerza de las térmicas.
 
 **Línea de convergencia**
-: Franja del espacio aéreo donde dos masas de aire de distinta procedencia se encuentran y el aire se ve forzado a ascender. Puede originarse por el choque de la brisa marina con la masa continental, por vientos catabáticos de dos laderas opuestas (restitución) o por diferencias orográficas. Ofrece ascendencias continuas y regulares, ideales para el vuelo de distancia.
+: Franja del espacio aéreo donde dos masas de aire de distinta procedencia se encuentran y el aire se ve forzado a ascender. Puede originarse por el choque de la brisa marina con la masa continental, por vientos catabáticos de dos laderas opuestas (restitución) o por diferencias orográficas. Ofrece ascendencias continuas y regulares, ideales para el vuelo de distancia, aunque en ella puede haber turbulencia y, si la convergencia se desplaza o se disuelve, las térmicas de su entorno mueren con ella.
 
 **Masa de aire**
 : Gran volumen de aire troposférico con propiedades físicas (temperatura y humedad) horizontalmente homogéneas adquiridas en su zona de origen. Su temperatura relativa respecto al suelo que sobrevuela determina si la atmósfera es inestable (aire frío sobre suelo caliente) o estable (aire cálido sobre suelo frío).
@@ -147,7 +156,7 @@ Este glosario contiene las definiciones y acrónimos más relevantes de la meteo
 : Modelo conceptual de la térmica en el que fuentes de calor intensas y persistentes generan un flujo convectivo continuo, similar al humo de una chimenea. El ascenso es más regular y duradero que en el modelo burbuja. Favorece el vuelo de distancia al reducir las maniobras de centrado.
 
 **NCA (Nivel de Condensación por Ascenso)**
-: Ver LCL. En terminología española, equivalente al LCL: la altura a la que se forma la base de los cúmulos. Estimación rápida: (T − Td) × 400 = altura en pies.
+: Ver LCL. En terminología española, equivalente al LCL: la altura a la que se forma la base de los cúmulos. Estimación rápida: (T − T~rocío~) × 400 = altura en pies sobre el terreno (AGL).
 
 **Niebla**
 : Suspensión de gotículas de agua microscópicas que reduce la visibilidad por debajo de 1.000 m. Invalida las operaciones VFR. Se distingue de la neblina o bruma (**mist**), con visibilidad de 1.000 m o más, que en el METAR se cifra `BR` hasta los 5.000 m y también impide el CAVOK, que exige 10 km o más. En METAR se codifica como `FG` (niebla) o `BR` (neblina o bruma).
@@ -170,20 +179,26 @@ Este glosario contiene las definiciones y acrónimos más relevantes de la meteo
 **Punto de rocío (dew point)**
 : Temperatura a la que hay que enfriar el aire, sin cambiar su presión ni su contenido de vapor, para que se sature. Cuanto más se acerca a la temperatura, más húmedo está el aire. En el METAR va después de la temperatura (en `16/09`, 9 °C).
 
+**QFE (Reglaje altimétrico referido a un datum de aeródromo)**
+: Reglaje que hace que el altímetro indique la altura respecto del datum para el que se ha calculado y, en ese punto, marque aproximadamente cero.
+
 **QNH (Reglaje altimétrico reducido al nivel medio del mar)**
 : Reglaje que permite al altímetro indicar altitud y, en tierra, aproximadamente la elevación del punto considerado.
+
+**Restitución**
+: Ascendencia suave y extensa que aparece al atardecer en los valles: el aire frío que baja por las laderas (vientos catabáticos) empuja hacia arriba el aire más cálido del centro, y las superficies que han acumulado calor durante el día (bosques, lagos, pueblos) lo devuelven. Permite prolongar el vuelo hasta el ocaso en aire tranquilo.
 
 **Rotor**
 : Vórtice turbulento de pequeña escala que se forma a sotavento del pie de una ladera o cordillera bajo la primera cresta de la onda de montaña. Genera turbulencia severa e impredecible a baja altura. Las nubes de rotor (**rotor clouds**) son nubes cumuliformes desflecadas (fractocúmulos) bajo la onda que señalan esta zona peligrosa.
 
 **SALR (Gradiente Adiabático Saturado / Saturated Adiabatic Lapse Rate)**
-: Ritmo al que se enfría una parcela de aire saturada (en formación de nube) al ascender adiabáticamente: aproximadamente 1,5 °C por cada 1.000 ft. Es menor que el DALR porque la condensación libera calor latente que "frena" el enfriamiento.
+: Ritmo al que se enfría una parcela de aire saturada (en formación de nube) al ascender adiabáticamente: unos 1,5 °C por cada 1.000 ft cerca de la superficie en aire templado, y más con el frío y la altura, hasta acercarse al DALR. Es menor que el DALR porque la condensación libera calor latente que «frena» el enfriamiento.
 
 **SIGMET (Significant Meteorological Information)**
 : Mensaje de alerta que informa a las tripulaciones de fenómenos meteorológicos en ruta de gran relevancia para la seguridad: tormentas oscurecidas, embebidas, frecuentes o en línea (`TS`), engelamiento severo (`SEV ICE`), turbulencia severa (`SEV TURB`), onda orográfica severa (`SEV MTW`), tempestades de polvo o arena, cenizas volcánicas o ciclones tropicales.
 
 **SIGWX (Mapa de Tiempo Significativo / Significant Weather Chart)**
-: Pronóstico a escala sinóptica que muestra la distribución de sistemas frontales, zonas de turbulencia e engelamiento, y otras áreas de meteorología significativa en una región geográfica. Imprescindible para la planificación de vuelos de distancia.
+: Pronóstico a escala sinóptica que muestra la distribución de sistemas frontales, zonas de turbulencia y engelamiento, y otras áreas de meteorología significativa en una región geográfica. Imprescindible para la planificación de vuelos de distancia.
 
 **Sondeo termodinámico (Skew-T / Stüve)**
 : Diagrama que representa el perfil vertical de temperatura, temperatura del punto de rocío y viento en la atmósfera, obtenido mediante radiosondeo. Permite al piloto estimar la altura de las bases de cúmulos (LCL), el techo térmico, el riesgo de sobredesarrollo (LFC) y los índices de estabilidad (K-Index, CAPE, LI).
@@ -194,8 +209,17 @@ Este glosario contiene las definiciones y acrónimos más relevantes de la meteo
 **Stau**
 : Efecto complementario al Foehn: acumulación de nubes y precipitación intensa en la ladera de barlovento de una cordillera, donde el aire húmedo asciende y condensa. Mientras en barlovento llueve (Stau), en sotavento el cielo puede estar despejado y la temperatura es varios grados más alta (Foehn).
 
+**Subsidencia**
+: Descenso lento y extenso de una masa de aire, típico de los anticiclones. Al bajar, el aire se comprime y se calienta, se seca y suele formar una inversión en altura que pone techo a las térmicas y deja un cielo despejado o con cúmulos planos.
+
+**SWL (Mapa de tiempo significativo de niveles bajos)**
+: Mapa SIGWX de niveles bajos que AEMET publica para España, de la superficie al FL150. Da los frentes, la isoterma de 0 °C, las zonas de nubosidad con sus bases y cimas, la visibilidad reducida, las montañas oscurecidas y las zonas de turbulencia, engelamiento y onda de montaña. Es el mapa de referencia para el vuelo a vela.
+
 **TAF (Terminal Aerodrome Forecast)**
 : Pronóstico meteorológico codificado que describe las condiciones meteorológicas esperadas en un aeródromo específico durante un periodo de tiempo determinado (9, 24 o 30 horas; en España, 24 o 30, renovados cada 6 horas).
+
+**TAS (Velocidad verdadera / True Air Speed)**
+: Velocidad real respecto a la masa de aire. Es la IAS corregida por densidad (crece aproximadamente un 2 % por cada 300 m de altitud, unos 6,5-7 % por cada 1.000 m) y el vector que marca hacia dónde apunta el morro.
 
 **TCU (Towering Cumulus)**
 : Cúmulo de gran desarrollo vertical (cúmulo congestus) que todavía no es un cumulonimbo. Se notifica en el METAR y el TAF, y su presencia, a cualquier nivel, impide el CAVOK.
@@ -204,7 +228,7 @@ Este glosario contiene las definiciones y acrónimos más relevantes de la meteo
 : Corriente convectiva ascendente de aire formada por el calentamiento diferencial del suelo. El sol calienta el terreno, el terreno calienta el aire en contacto y este asciende por flotabilidad. Es la fuente principal de sustentación en el vuelo a vela de distancia. Su intensidad depende del diferencial de temperatura suelo–atmósfera libre.
 
 **Total Totals (TT)**
-: Índice de estabilidad que suma dos diferencias con la temperatura a 500 hPa: la de la temperatura a 850 hPa y la del punto de rocío a 850 hPa. TT = (T850 + Td850) − 2·T500. Sus umbrales de tormenta cambian de una región a otra (ver capítulo 3).
+: Índice de estabilidad que suma dos diferencias con la temperatura a 500 hPa: la de la temperatura a 850 hPa y la del punto de rocío a 850 hPa. TT = (T~850~ + Td~850~) − 2·T~500~. Sus umbrales de tormenta cambian de una región a otra (ver capítulo 3).
 
 **TREND (pronóstico de tendencia)**
 : Pronóstico para las dos horas siguientes que se añade al final del METAR: `BECMG` (cambio permanente), `TEMPO` (cambio temporal) o `NOSIG` (sin cambios significativos).
@@ -220,6 +244,9 @@ Este glosario contiene las definiciones y acrónimos más relevantes de la meteo
 
 **Vaguada (surco de bajas presiones / trough)**
 : Extensión de una borrasca en forma de lengua alargada hacia una zona de mayor presión. Concentra los efectos de la baja presión: inestabilidad, cúmulos convectivos, chubascos y turbulencia. Genera líneas de convergencia dinámica.
+
+**VFR (Reglas de vuelo visual / Visual Flight Rules)**
+: Reglas aplicables a vuelos realizados con referencias visuales y dentro de los mínimos meteorológicos y operativos correspondientes; la separación proporcionada por ATC depende de la clase de espacio aéreo y de los tráficos implicados.
 
 **Viento geostrófico**
 : Viento que sopla paralelo a las isobaras en niveles superiores a 1.000 m sobre el suelo, resultado del equilibrio entre la fuerza del gradiente de presión y la fuerza de Coriolis. En superficie, la fricción rompe este equilibrio y el viento cruza las isobaras hacia la baja presión con un ángulo de unos 30°.

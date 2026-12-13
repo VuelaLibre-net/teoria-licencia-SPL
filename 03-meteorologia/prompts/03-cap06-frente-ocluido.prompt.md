@@ -33,7 +33,7 @@ master_editable: ""
 
 Generada en español (1.344×756 px, PNG sRGB de 8 bits) siguiendo el estilo plano de `03-cap06-frente-frio-estructura.png` y todas las restricciones de esta ficha: oclusión fría con aire muy frío a la izquierda metiéndose bajo el aire fresco de la derecha, aire cálido completamente separado del suelo, nimboestratos en el piso medio con lluvia continua, altoestratos en el medio y cirroestratos en el alto, sin semicírculos rojos ni cabeceras ajenas. Sobre la imagen generada se corrigieron con Pillow los dos semicírculos morados del símbolo frontal para que apunten a la derecha junto con los triángulos (patrón alterno coherente con los otros dos frentes). La versión inglesa conserva exactamente la geometría española y sustituye los rótulos por la lista de «Edición inglesa» en Libertinus Sans mediante Pillow. Sin desviaciones respecto al encargo.
 
-## Qué falla en la figura actual
+## Qué fallaba en la figura anterior
 
 * Dibuja el nimboestrato en el piso bajo; va en el medio.
 * El rótulo «ALTOESTRATOS» cae en la franja de las nubes altas.

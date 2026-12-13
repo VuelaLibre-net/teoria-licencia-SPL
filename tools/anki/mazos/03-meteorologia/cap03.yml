@@ -67,8 +67,8 @@ tarjetas:
       Los dos usan el nivel de 850 hPa: en montaña, si queda cerca del suelo,
       ninguno es representativo.
 
-      No te fíes de uno solo: úsalos juntos antes de cada *preflight*.
-    etiquetas: [Airmanship]
+      No te fíes de uno solo: úsalos juntos antes de cada prevuelo.
+    etiquetas: [Airmanship, Mas-alla-del-examen]
 
   - id: limitaciones-del-tt
     tipo: basica
@@ -79,7 +79,7 @@ tarjetas:
       humedad elevada por debajo de 850 hPa.**
 
       En esos casos, refuerza con el K-Index y el CAPE.
-    etiquetas: [Seguridad]
+    etiquetas: [Seguridad, Mas-alla-del-examen]
 
   - id: limitaciones-del-k
     tipo: basica
@@ -90,7 +90,7 @@ tarjetas:
       queda cerca del suelo.
 
       Fue diseñado para predecir tormentas, no la calidad del vuelo a vela.
-    etiquetas: [Airmanship]
+    etiquetas: [Airmanship, Mas-alla-del-examen]
 
   - id: cape-en-contexto-volovelista
     tipo: basica
@@ -102,19 +102,19 @@ tarjetas:
       Los manuales lo clasifican como «moderadamente inestable»: con humedad
       y disparo, ese CAPE puede dar tormentas. Léelo junto con los otros
       índices, nunca aislado.
-    etiquetas: [Airmanship]
+    etiquetas: [Airmanship, Mas-alla-del-examen]
 
   - id: dia-termonuclear
     tipo: basica
     anverso: Firma numérica de un **día de convección excepcional**.
     reverso: |
-      **TT entre 44 y 48, K entre 15 y 20, CAPE entre 1.000 y 2.500 J/kg, LI
+      **TT entre 44 y 47, K entre 15 y 20, CAPE entre 1.000 y 2.500 J/kg, LI
       negativo y vientos flojos de componente variable.**
 
       Son los días de récords de distancia, pero la misma firma puede acabar
       en tormenta si la humedad y el disparo acompañan: vigila el
       sobredesarrollo.
-    etiquetas: [Regla de oro]
+    etiquetas: [Regla de oro, Mas-alla-del-examen]
 
   - id: umbrales-de-riesgo-de-tormenta
     tipo: basica
@@ -122,9 +122,10 @@ tarjetas:
     reverso: |
       **TT de 52 o más o K > 25, junto con CAPE > 2.500 J/kg.**
 
-      Planifica el aterrizaje antes de las 16:00 y ten identificado un campo
-      alternativo antes de que se levante la convección.
-    etiquetas: [Seguridad]
+      Planifica el aterrizaje antes de la hora prevista de disparo convectivo
+      (como orientación, antes de media tarde en hora local; antes aún en la
+      sierra) y ten identificado un campo alternativo.
+    etiquetas: [Seguridad, Mas-alla-del-examen]
 
 
 # ==========================================================================
