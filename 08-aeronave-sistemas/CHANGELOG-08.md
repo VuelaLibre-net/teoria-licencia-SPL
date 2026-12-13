@@ -16,6 +16,11 @@ rompe la compilación.
 
 ## [En curso]
 
+### Corregido
+
+* **cap14, remisión al libro 02** — «tiempo útil de conciencia», como en el libro 02. Hallazgo
+  COH-03 de la auditoría del libro 02.
+
 ### Cambiado
 
 * **Reconocimientos (preliminares)** — se explica qué significa la marca ✓: quien la lleva ha

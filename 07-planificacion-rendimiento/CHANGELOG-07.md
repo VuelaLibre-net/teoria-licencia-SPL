@@ -18,6 +18,8 @@ rompe la compilación.
 
 ### Corregido
 
+* **cap05, remisión al libro 02** — «tiempo útil de conciencia», como en el libro 02. Hallazgo
+  COH-03 de la auditoría del libro 02.
 * **cap03, remisión al libro 03** — la onda se estudia en el capítulo 4 del libro 03, además del 2
   y el 8, y el efecto se escribe «Foehn», como allí. Hallazgo COH-12 de la auditoría del libro 03.
 
