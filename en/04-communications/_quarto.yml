@@ -33,12 +33,6 @@ book:
     - colophon.qmd
     - back-cover.qmd
 
-# Watermark «IN REVIEW» on figures with the .corregir class, in all outputs
-# (PDF, EPUB and web).
-filters:
-  - path: _extensions/orange-book-es/figura-corregir.lua
-    at: post-quarto
-
 format:
   orange-book-es-typst:
     toc: true

@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap03-procedimientos-operativos-generales.qmd
-origen-commit: efe6a77
+origen-commit: 3644bb0
 ---
 
 # General operating procedures
@@ -125,7 +125,7 @@ The consequences are serious:
 
 The cure is simple: **a visual check after every transmission** (@fig-04-cap03-luz-tx). Most panel radios have a **TX** indicator on the display that lights up while you transmit. Always check that it **goes out** when you release the button.
 
-![Checking the transmit (TX) indicator. *(FIX: correct corrupted airspeed and altimeter dials, and switch Spanish text from formal usted to informal tú.)*](imagenes/04-cap03-luz-tx.jpg){#fig-04-cap03-luz-tx .corregir}
+![Checking the transmit (TX) indicator.](imagenes/04-cap03-luz-tx.jpg){#fig-04-cap03-luz-tx}
 
 ## Message hierarchy and priority
 

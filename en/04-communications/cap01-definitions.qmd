@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap01-definiciones-y-tecnica-de-comunicacion.qmd
-origen-commit: efe6a77
+origen-commit: 3644bb0
 ---
 
 # Definitions
@@ -67,7 +67,7 @@ These are the terms you need to know from day one,^[SERA.14045, Table S14-4, and
 The radio frequency is a shared resource. A short, precise message without hesitation frees the frequency for other traffic and for emergencies. Plan the message before you press the PTT: who is calling, whom you are calling, and what you need.
 :::
 
-![Press the PTT (*Push-to-Talk*) on the stick and wait a second before speaking; speak at a normal volume and keep the microphone close to your mouth without touching it. When you have finished, release the PTT and make sure you are no longer transmitting (the *TX* indicator goes out). *(FIX: clean up corrupted radio labels —`OPR/IMP SOL`, `PUSH SOL`, `SOL` → `SQL`— and show the microphone to the side of the mouth as in chapter 3.)*](imagenes/04-cap01-disciplina-radio.jpg){#fig-04-cap01-microfono .corregir}
+![Press the PTT (*Push-to-Talk*) on the stick and wait a second before speaking; speak at a normal volume and keep the microphone close to your mouth without touching it. When you have finished, release the PTT and make sure you are no longer transmitting (the *TX* indicator goes out).](imagenes/04-cap01-disciplina-radio.jpg){#fig-04-cap01-microfono}
 
 ## Transmitting numbers, times and frequencies
 

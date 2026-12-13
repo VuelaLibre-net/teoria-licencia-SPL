@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap02-comunicaciones-vfr.qmd
-origen-commit: efe6a77
+origen-commit: 3644bb0
 ---
 
 # VFR communications
@@ -42,7 +42,7 @@ Three things you must not forget:
 A fatal mistake is to start a turn (for example, from base leg onto final) trusting only that “nobody has called their position on the radio”. Always make sure visually that the runway and the final approach are clear of traffic before you turn.
 :::
 
-![Listening to the frequency before arrival: over time, you have heard events 1, 2, 3 and so on. *(FIX: redraw with a 3-decimal uncontrolled airfield frequency —123.500 or 123.400—, consistent left-hand circuit for runway 27, aligned aerotow and valid EC-… registrations.)*](imagenes/04-cap02-frecuencia-correcta.jpg){#fig-04-cap02-escucha-previa .corregir}
+![Listening to the frequency before arrival: calls from other traffic (1, 2 and 3) let you build a picture of the runway in use, the wind and the traffic density.](imagenes/04-cap02-frecuencia-correcta.jpg){#fig-04-cap02-escucha-previa}
 
 ### The right frequency at the right time
 
@@ -265,7 +265,7 @@ When you need to change frequency, there are two cases (@fig-04-cap02-cambio-fre
 * **If you are under ATC control**: ask for permission. “Tower, EC-DPE, request to leave the frequency for club operations on 123.400” (*Torre, EC-DPE, solicito abandonar frecuencia para pasar a operaciones de club en 123.400*).
 * **If you are on an Information (FIS) frequency**: it is not control, so you just tell them. “Madrid Information, EC-DPE, leaving your frequency for Fuentemilanos 123.500. Good day” (*Madrid Información, EC-DPE, abandonamos su frecuencia para pasar con Fuentemilanos 123.500. Buen día*).
 
-![An orderly transition between units and frequencies. *(FIX: replace placeholder `[123.500 / la que corresponda en la zona]` with a concrete frequency and fix spelling `auto-información` → `autoinformación`.)*](imagenes/04-cap02-cambio-frecuencia.jpg){#fig-04-cap02-cambio-frecuencia .corregir}
+![An orderly transition between units and frequencies.](imagenes/04-cap02-cambio-frecuencia.jpg){#fig-04-cap02-cambio-frecuencia}
 
 ### The transponder en route: the squawk code
 

@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap04-terminos-de-informacion-meteorologica-relevantes-vfr.qmd
-origen-commit: efe6a77
+origen-commit: 3644bb0
 ---
 
 # Relevant weather information terms (VFR)
@@ -27,7 +27,7 @@ Each broadcast carries a letter of the phonetic alphabet as its **information co
 Listen to the whole ATIS **before** calling the Tower. Then include the code in your first call: “Jerez Tower, glider EC-DPE, 10 miles north, with information Bravo, request…” (*Jerez Torre, velero EC-DPE, a 10 millas al norte, con información Bravo, solicito…*). The controller knows you already have all the data and can get straight to the point.
 :::
 
-![The sequence of listening to the ATIS before contacting the Tower. *(FIX: show a glider cockpit without multi-engine throttles, a single 3-decimal radio, remove duplicated text and unify the callsign to `EC-DPE`.)*](imagenes/04-cap04-atis-escucha.jpg){#fig-04-cap04-atis-escucha .corregir}
+![The sequence of listening to the ATIS before contacting the Tower.](imagenes/04-cap04-atis-escucha.jpg){#fig-04-cap04-atis-escucha}
 
 ## VOLMET: weather information for aircraft in flight
 
@@ -67,7 +67,7 @@ A glider's altimeter is a barometer: it needs a reference pressure in its window
 * **QNH** is the atmospheric pressure reduced to mean sea level. Set it on the altimeter and it will give you **your actual altitude** above sea level. It is the setting you use en route and to respect the vertical limits of airspace (CTR ceilings are given as QNH altitudes).
 * **QFE** is the pressure at aerodrome elevation. With QFE set, the altimeter reads **zero feet** on the ground: it shows height above the field, not altitude. It is hardly used in gliders any more, except for very local operations or aerobatics over the aerodrome. QNH is the reference setting in ATS communications (@fig-04-cap04-qnh-qfe).
 
-![The altimeter with QNH and with QFE set. *(FIX: show the aircraft on the ground on an elevated runway above sea level so QFE reads zero, correct the pointers and include the Kollsman window.)*](imagenes/04-cap04-qnh-qfe.png){#fig-04-cap04-qnh-qfe .corregir}
+![The altimeter with QNH and with QFE set.](imagenes/04-cap04-qnh-qfe.png){#fig-04-cap04-qnh-qfe}
 
 ### Two kinds of wind: magnetic and true
 
