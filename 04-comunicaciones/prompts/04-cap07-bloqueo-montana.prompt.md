@@ -2,8 +2,8 @@
 schema: 1
 figura: 04-cap07-bloqueo-montana.jpg
 tipo: diagrama-tecnico
-estado: marcado-corregir
-fecha: "2026-12-12"
+estado: sustituida
+fecha: "2026-12-13"
 herramienta:
   nombre: "ilustración vectorial o matplotlib"
   version: ""
@@ -12,8 +12,8 @@ fuentes:
     licencia: "documentación oficial / contenido propio del manual"
 hallazgo: "TEC-04"
 revision:
-  persona: ""
-  fecha: ""
+  persona: "Ramón"
+  fecha: "2026-12-13"
 master_editable: ""
 ---
 
@@ -21,7 +21,7 @@ master_editable: ""
 
 **Qué enseña.** Propagación estrictamente rectilínea de las ondas VHF, bloqueo orográfico detrás de una sierra y relé aéreo mediante dos segmentos rectos a través de una aeronave puente (`cap07`).
 
-**Estado.** Marcada con `.corregir` en ES y EN (fase 2, #83 / #90). Pendiente de rehacer en Lote 1.
+**Estado.** Sustituida en ES y EN (Lote 1, #83 / #90); retirada la marca `.corregir`.
 
 ## Qué falla en la figura original
 

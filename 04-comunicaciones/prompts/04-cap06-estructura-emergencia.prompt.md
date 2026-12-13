@@ -2,8 +2,8 @@
 schema: 1
 figura: 04-cap06-estructura-emergencia.jpg
 tipo: diagrama-operativo
-estado: marcado-corregir
-fecha: "2026-12-12"
+estado: sustituida
+fecha: "2026-12-13"
 herramienta:
   nombre: "ilustración vectorial"
   version: ""
@@ -12,8 +12,8 @@ fuentes:
     licencia: "documentación oficial / contenido propio del manual"
 hallazgo: "TEC-05, NOR-11"
 revision:
-  persona: ""
-  fecha: ""
+  persona: "Ramón"
+  fecha: "2026-12-13"
 master_editable: ""
 ---
 
@@ -21,7 +21,7 @@ master_editable: ""
 
 **Qué enseña.** Secuencia oficial preferente de una llamada de socorro (MAYDAY ×3) o urgencia (PAN PAN ×3) conforme a `SERA.14095(b)(1)(ii)` (`cap06`).
 
-**Estado.** Marcada con `.corregir` en ES y EN (fase 3, #83). Pendiente de rehacer en Lote 2 (prioritaria dentro de `TEC-05`).
+**Estado.** Sustituida en ES y EN (Lote 2, #83 / #90); retirada la marca `.corregir`.
 
 ## Qué falla en la figura original
 

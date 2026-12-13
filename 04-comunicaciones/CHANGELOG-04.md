@@ -91,6 +91,16 @@ rompe la compilación.
   *AIP España AD 2-LESA VAC 1.1* (`ENAIRE, WEF 04-SEP-25, AIRAC AMDT 08/25`, solo uso didáctico) con
   los cinco puntos de notificación visual resaltados (`N`, `N-1`, `S`, `E`, `E-1`), retirando la
   marca `.corregir` en español e inglés.
+* **cap01–cap04, cap06 y cap07, cierre de ilustraciones (`TEC-03`, `TEC-04`, `TEC-05`)** — se
+  sustituyen en español e inglés `04-cap02-frecuencia-correcta.jpg` (vista desde cabina de planeador
+  con `123.500`, pista 27 a izquierdas y matrículas `EC-…`), `04-cap07-bloqueo-montana.jpg`
+  (propagación VHF rectilínea y relé aéreo), `04-cap04-atis-escucha.jpg` (cabina de planeador,
+  `118.905` y `EC-DPE`), `04-cap04-qnh-qfe.png` (planeador en tierra a 2.000 ft y altímetros con
+  ventanilla Kollsman) y `04-cap06-estructura-emergencia.jpg` (6 bloques según
+  `SERA.14095(b)(1)(ii)` con POB); revisadas `04-cap01-disciplina-radio.jpg`,
+  `04-cap02-cambio-frecuencia.jpg` y `04-cap03-luz-tx.jpg` (se mantienen en español y se actualizan
+  en inglés). Retiradas todas las marcas `.corregir` y el filtro `figura-corregir.lua` de
+  `_quarto.yml`.
 * **cap02 y cap04** — se corrige la remisión residual de códigos de emergencia en `cap02`
   (`capítulo 7` → `capítulos 5 y 6`) y la glosa de `FEW` en la lectura rápida del ATIS de `cap04`
   («nubes dispersas» → «pocas nubes», coherente con la tabla de octas).

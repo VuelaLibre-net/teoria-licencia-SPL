@@ -2,8 +2,8 @@
 schema: 1
 figura: 04-cap04-qnh-qfe.png
 tipo: diagrama-tecnico
-estado: marcado-corregir
-fecha: "2026-12-12"
+estado: sustituida
+fecha: "2026-12-13"
 herramienta:
   nombre: "ilustración vectorial o matplotlib"
   version: ""
@@ -12,8 +12,8 @@ fuentes:
     licencia: "documentación oficial / contenido propio del manual"
 hallazgo: "TEC-05"
 revision:
-  persona: ""
-  fecha: ""
+  persona: "Ramón"
+  fecha: "2026-12-13"
 master_editable: ""
 ---
 
@@ -21,7 +21,7 @@ master_editable: ""
 
 **Qué enseña.** Diferencia entre altímetro calado a QNH (indica elevación del campo en tierra y altitud AMSL en vuelo) y a QFE (indica 0 pies en tierra y altura sobre el campo) (`cap04`).
 
-**Estado.** Marcada con `.corregir` en ES y EN (fase 3, #83). Pendiente de rehacer en Lote 2 (prioritaria dentro de `TEC-05`).
+**Estado.** Sustituida en ES y EN (Lote 2, #83 / #90); retirada la marca `.corregir`.
 
 ## Qué falla en la figura original
 

@@ -2,8 +2,8 @@
 schema: 1
 figura: 04-cap02-cambio-frecuencia.jpg
 tipo: diagrama-operativo
-estado: marcado-corregir
-fecha: "2026-12-12"
+estado: revisada
+fecha: "2026-12-13"
 herramienta:
   nombre: "edición o ilustración vectorial"
   version: ""
@@ -12,8 +12,8 @@ fuentes:
     licencia: "documentación oficial / contenido propio del manual"
 hallazgo: "TEC-05"
 revision:
-  persona: ""
-  fecha: ""
+  persona: "Ramón"
+  fecha: "2026-12-13"
 master_editable: ""
 ---
 
@@ -21,7 +21,7 @@ master_editable: ""
 
 **Qué enseña.** Transición ordenada entre dependencias (pedir permiso bajo ATC, avisar en FIS y colacionar la nueva frecuencia antes de cambiar el dial).
 
-**Estado.** Marcada con `.corregir` en ES y EN (fase 3, #83). Pendiente de editar en Lote 2.
+**Estado.** Revisada y aceptada en ES (sin cambios relevantes necesarios) y sustituida en EN (Lote 2, #83 / #90); retirada la marca `.corregir`.
 
 ## Qué falla en la figura original
 
