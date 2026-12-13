@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap03-procedimientos-operativos-generales.qmd
-origen-commit: 8390229
+origen-commit: 3644bb0
 ---
 
 # General operating procedures
@@ -21,11 +21,11 @@ The initial call always goes in this order:
 *Example of a first call at a controlled aerodrome:*
 — “Sabadell Tower, Delta Kilo India Alfa Victor, holding point runway one two, ready for departure.” (*Sabadell Torre, Delta Kilo India Alfa Victor, en punto de espera pista uno dos, listo para salida.*)
 
-The controller replies. From the second exchange onwards you may abbreviate the callsign to its last three letters, but only if the ground station has done so first.
+The controller replies. From the second exchange onwards you may abbreviate the callsign to the **first character of the registration followed by at least the last two characters**,^[Commission Implementing Regulation (EU) No 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.14050(b)(1).] just as you saw in chapter 1, but only if the ground station has done so first.
 
-When you **read back** an instruction, the callsign goes at the end:
+When you **read back** an instruction, the callsign goes at the end (without repeating the wind):
 
-— “Cleared for take-off runway one two, wind zero nine zero degrees six knots, Alfa Victor.” (*Autorizado despegar pista uno dos, viento cero nueve cero grados seis nudos, Alfa Victor.*)
+— “Cleared for take-off runway one two, Delta Alfa Victor.” (*Autorizado a despegar pista uno dos, Delta Alfa Victor.*)
 
 In a **blind broadcast** (uncontrolled aerodrome), with no designated station to talk to, the callsign goes at the beginning:
 
@@ -54,8 +54,11 @@ Reception quality is assessed on a readability scale from 1 to 5:
 * **5:** Perfectly readable (clear audio, no noise).
 
 **Example exchange:**
-— “Fuentemilanos, good afternoon, Echo Charlie Delta Papa Echo, request radio check on 123.400.” (*Fuentemilanos, buenas tardes, Eco Charlie Delta Papa Eco, solicito prueba de radio en 123.400.*)
+
+— “Fuentemilanos, good afternoon, Echo Charlie Delta Papa Echo, request radio check on 123.400.” (*Fuentemilanos, buenas tardes, Eco Charlie Delta Papa Eco, solicito prueba de radio en 123,400.*)
+
 — “Echo Papa Echo, readability 5.” (*Eco Papa Eco, le recibo 5.*)
+
 — “Five, thank you, Echo Papa Echo.” (*Cinco, gracias, Eco Papa Eco.*)
 
 The check should not last more than 10 seconds. Saying the numbers slowly and clearly is usually enough.
@@ -84,6 +87,14 @@ If FIS or ATC require it, you add:
 ::: {.callout-note title="Airmanship"}
 On cross-country flights in a glider, update your position with FIS whenever you depart significantly from your planned route or change sector. A well-informed FIS can coordinate a search more quickly if you stop making contact.
 :::
+
+## Corrections, repetitions and termination of communications
+
+In real flight you will occasionally slip up while speaking or lose part of a message to interference. The SERA Regulation sets out the exact phrases to resolve this cleanly:^[SERA.14075(b)–(c).]
+
+* **Correcting an error on the fly:** if you make a mistake during a transmission, say **“Correction”** (*Corrección*), repeat the last correct group or phrase and continue with the correct version. If it is clearer to start again, use **“Correction, I say again…”** (*Corrección, repito…*).
+* **Requesting a partial repetition:** when only part of a longer message was missed, do not ask for the whole transmission again: say **“Say again all before…”**, **“Say again all after…”** or **“Say again between… and…”** (*Repita todo lo anterior a… / todo lo posterior a… / entre… y…*).
+* **Ending a communication:** an exchange with an ATS unit ends when the unit closes with its callsign (or when you read back the final instruction). To indicate that no further reply is expected, the word **“Out”** (*Terminado*) is used —never combined with “Over” (*Cambio*)—, though it is normally omitted in routine VHF radiotelephony.
 
 ## Simultaneous calls and waiting on the frequency
 
@@ -114,13 +125,13 @@ The consequences are serious:
 
 The cure is simple: **a visual check after every transmission** (@fig-04-cap03-luz-tx). Most panel radios have a **TX** indicator on the display that lights up while you transmit. Always check that it **goes out** when you release the button.
 
-![Checking the transmit (TX) indicator](imagenes/04-cap03-luz-tx.jpg){#fig-04-cap03-luz-tx}
+![Checking the transmit (TX) indicator.](imagenes/04-cap03-luz-tx.jpg){#fig-04-cap03-luz-tx}
 
 ## Message hierarchy and priority
 
 Not all messages are equal. ICAO sets a clear order of priority so that the most urgent always gets through first:
 
-1. **DISTRESS messages (MAYDAY)**: absolute priority. They indicate that the aircraft or the people on board are in grave and imminent danger (fire, structural failure, extreme medical emergency) and need immediate help. If you hear a Mayday, keep quiet. Total silence on that frequency, unless the aircraft in distress calls you or you are in a position to relay its call to a distant tower. The phrase for imposing silence is “Stop transmitting, Mayday” (*Cesen transmisiones, Mayday*).
+1. **DISTRESS messages (MAYDAY)**: absolute priority. They indicate that the aircraft or the people on board are in grave and imminent danger (fire, structural failure, extreme medical emergency) and need immediate help. If you hear a Mayday, keep quiet. Total silence on that frequency, unless the aircraft in distress calls you or you are in a position to relay its call to a distant tower. The official phrase for imposing silence^[SERA.14095(b)(3)(i).] is **“STOP TRANSMITTING — MAYDAY”** (*«CESE DE TRANSMITIR — MAYDAY»*).
 2. **URGENCY messages (PAN PAN)**: second priority. There is a serious problem (a failing engine in a motor glider that is still flying, a critical loss of position, a passenger taken ill with no immediate threat to life) but no rescue is needed at that very second. They take priority over ordinary traffic and require others not to interfere, though without the total silence imposed by a Mayday.
 3. **Direction-finding communications (VDF)**: requests for a magnetic heading or bearing (QDM or QDR requests).
 4. **Flight safety messages**: ATC traffic warnings, separation and urgent weather information (SIGMET/AIRMET).
@@ -128,7 +139,7 @@ Not all messages are equal. ICAO sets a clear order of priority so that the most
 6. **Flight regularity communications**: closing a flight plan, position confirmations and operational coordination.
 
 ::: {.callout-important title="Regulation"}
-The malicious or false transmission of emergency signals (Mayday / Pan Pan) is no joke: in Spain, if it causes the rescue services to be mobilised, it is a criminal offence punishable by imprisonment or a fine (Código Penal, the Spanish Criminal Code, Article 561), quite apart from the real operational risk it creates by diverting emergency resources. Use them only when the real situation demands it.
+The malicious or false transmission of emergency signals (Mayday / Pan Pan) is no joke: in Spain, if it causes the rescue services to be mobilised, it is a criminal offence punishable by imprisonment or a fine,^[Código Penal (Spanish Criminal Code), Article 561.] quite apart from the real operational risk it creates by diverting emergency resources. Use them only when the real situation demands it.
 :::
 
 ## Microphone technique
@@ -141,7 +152,7 @@ Using the **headset** microphone or the **boom mic** properly is simpler than it
 
 ## Radio equipment
 
-Aeronautical VHF radios work from **118 MHz to 136.975 MHz** with amplitude modulation (AM). There are two types, depending on how they are installed:
+Aeronautical VHF radios operate in the **117.975 MHz to 137.000 MHz** band, with amplitude modulation (AM). Voice channels run from `118.000` to `136.975 MHz` in 25 kHz spacing and up to channel `136.990` in 8.33 kHz. There are two types, depending on how they are installed:
 
 **Panel-mounted radio**: fixed in the instrument panel and connected to the aircraft's external antenna. More power (typically 6–10 W), better range and controls that are easier to use in flight. It is the standard in two-seat gliders and single-seat competition gliders.
 
@@ -155,17 +166,36 @@ Aeronautical VHF radios work from **118 MHz to 136.975 MHz** with amplitude modu
 
 ### Mandatory 8.33 kHz spacing
 
-The technical details and regulations on VHF channel spacing are covered in chapter 7. As a practical rule for operations: check that your equipment is **8.33 kHz compliant** before you fly, because a 25 kHz radio cannot tune most of today's European ATC frequencies. In practice, compliance is shown by the **ETSO-C169a** marking, the European technical standard that certifies a VHF radio for 8.33 kHz channel spacing.
+The technical details and regulations on VHF channel spacing are covered in chapter 7. As a practical rule for operations: check that your equipment is **8.33 kHz compliant** before you fly, because a 25 kHz radio cannot tune most of today's European ATC frequencies.^[Commission Implementing Regulation (EU) 2023/1770, AUR.COM.3001–3005; detailed in chapter 7.] In practice, compliance is shown by the **ETSO-2C169a** marking (or its current revision **ETSO-2C169b**), the EASA European technical standard that certifies a VHF radio for 8.33 kHz channel spacing.
+
+### Operating procedure exercises
+
+::: {.ejercicio}
+**Exercise 1 — Position report to FIS.**
+
+You are flying glider `EC-DPE` cross-country northbound. You have just passed over Linares reservoir at 6,500 feet QNH at 13:15 UTC and estimate Aranda at 13:40 UTC. Compose your position report to Madrid Information.
+
+**Solution.** “Madrid Information, Echo Charlie Delta Papa Echo, over Linares reservoir at one five, six thousand five hundred feet QNH, estimating Aranda at four zero.” It includes the three mandatory elements (callsign, position, altitude with reference) plus UTC time and next reporting point with estimate.
+:::
+
+::: {.ejercicio}
+**Exercise 2 — Correction and partial repetition.**
+
+While reading back a QNH you say “one zero two one” when it was `1012`, and in the controller's next call static blocks everything after the word “report”. What phrases do you use?
+
+**Solution.** To correct yourself immediately: “QNH one zero two one, correction, one zero one two, Echo Papa Echo.” To ask only for the missed part: “Say again all after ‘report’, Echo Papa Echo.”
+:::
 
 ::: {.postit}
 **Chapter summary: general operating procedures**
 
-* **Call structure**: Whom → Who I am → Where I am → What I need. In a readback, the callsign goes at the end. In a blind broadcast, the callsign goes at the beginning.
+* **Call structure**: Whom → Who I am → Where I am → What I need. In a readback, the callsign goes at the end. In a blind broadcast, the callsign goes at the beginning. Abbreviation: first character + at least the last two letters, only after the unit uses it first.
 * **Radio check**: ask for one only if you have doubts about the equipment. Use the readability scale from 1 (unreadable) to 5 (perfect): “Readability 5” (*Le recibo 5*).
 * **Position reports**: identification + position + altitude (QNH or FL). On a cross-country flight add the UTC time and the next point with its estimate. Update FIS if you leave your route.
+* **Corrections and repetitions**: “Correction” (or “Correction, I say again…”) to fix an error on air; “Say again all before/after…” or “Say again between… and…” to recover only the missed segment.
 * **Simultaneous calls**: if the frequency is busy, wait. After a call with no answer, wait 10 seconds before trying again. ATC decides the order when several aircraft call at once.
 * **Blocked microphone**: check that the TX light goes out when you release the PTT. A stuck PTT knocks out the frequency for every user.
-* **Message priority**: DISTRESS (Mayday) has absolute priority and imposes total silence; URGENCY (Pan Pan) asks for priority without requiring that silence. If you hear someone else's Mayday, keep quiet unless you can assist or relay.
+* **Message priority**: DISTRESS (Mayday) has absolute priority and imposes total silence (“STOP TRANSMITTING — MAYDAY”); URGENCY (Pan Pan) asks for priority without requiring that silence. If you hear someone else's Mayday, keep quiet unless you can assist or relay.
 * **Microphone technique**: microphone close to the lips but not touching them. Normal, steady volume. Shouting saturates the signal and reduces intelligibility.
-* **Radio equipment**: panel (6–10 W, external antenna) or handheld (1–5 W, backup). 8.33 kHz spacing is mandatory (Regulation (EU) No 1079/2012); the **ETSO-C169a** marking certifies that the radio meets that channel spacing.
+* **Radio equipment**: panel (6–10 W, external antenna) or handheld (1–5 W, backup). 8.33 kHz spacing is mandatory; the **ETSO-2C169a** (or current **ETSO-2C169b**) marking certifies that the radio meets that channel spacing.
 :::

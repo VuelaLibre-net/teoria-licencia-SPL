@@ -8,9 +8,9 @@
 
 La radio es el canal principal entre tú y los servicios de tránsito aéreo. Todo lo que ocurre en el espacio aéreo controlado pasa por ahí, en tiempo real. La regulación no es cosa de cada país: el **Anexo 10 al Convenio sobre Aviación Civil Internacional** de la OACI (*International Civil Aviation Organization*) fija los estándares técnicos y procedimentales que todos los Estados miembro aplican.
 
-Las comunicaciones de voz van en la banda de VHF (*Very High Frequency*), entre **118 MHz y 136,975 MHz**, con modulación de amplitud (AM). Las ondas VHF no doblan el horizonte: su alcance depende de la línea de visión (*line of sight*), así que cuanto más alto vueles, más lejos llegas. En zonas montañosas o a baja altura puede que necesites un **relay**, otra estación que retransmita tu mensaje. El espaciado de canales en Europa es **8,33 kHz** (la parte técnica y la normativa están en el capítulo 9).
+Las comunicaciones de voz van en la banda aeronáutica de VHF (*Very High Frequency*), entre **117,975 MHz y 137,000 MHz**, con modulación de amplitud (AM). Los canales de voz van de `118,000` a `136,975 MHz` con separación de 25 kHz, y hasta el canal `136,990` con 8,33 kHz. Las ondas VHF no doblan el horizonte: su alcance depende de la línea de visión (*line of sight*), así que cuanto más alto vueles, más lejos llegas. En zonas montañosas o a baja altura puede que necesites un *relay*, otra estación que retransmita tu mensaje. El espaciado de canales en Europa es **8,33 kHz**^[Reglamento de Ejecución (UE) 2023/1770; la parte técnica y el detalle normativo están en el capítulo 7.].
 
-En el vocabulario OACI, la estación en tierra es la **estación aeronáutica** (**aeronautical station**), identificada por el sufijo «Radio» en las llamadas. Tú, desde el planeador, operas como **estación de aeronave** (**aircraft station**).
+En el vocabulario OACI y SERA, la estación en tierra es la **estación aeronáutica** (*aeronautical station*). Las dependencias de tránsito aéreo se identifican con el sufijo del servicio que prestan (*Torre*, *Aproximación*, *Control*, *Información*, *Rodadura*, *Autorizaciones*); el sufijo **«Radio»** corresponde específicamente a estaciones aeronáuticas aire-tierra que no prestan servicio ATS^[OACI, Anexo 10, Vol. II, § 5.2.1.7.1.1.]. Tú, desde el planeador, operas como **estación de aeronave** (*aircraft station*).
 
 ::: {.callout-important title="Normativa"}
 El **Anexo 10 de la OACI** (Volumen II, Comunicaciones) es la norma de referencia internacional para las telecomunicaciones aeronáuticas. El equipo de radio debe estar homologado y calibrado según sus especificaciones antes de cualquier vuelo en espacio aéreo controlado.
@@ -18,108 +18,127 @@ El **Anexo 10 de la OACI** (Volumen II, Comunicaciones) es la norma de referenci
 
 ## La colación (*readback*)
 
-Hablar por radio con el ATC no es una conversación. Es un procedimiento, y tiene sus reglas. La más importante es la **colación** (**readback**): repetir al controlador sus propias palabras, exactamente como las dijo.
+Hablar por radio con el ATC sigue un procedimiento concreto, y su regla más importante es la **colación** (*readback*): repetir al controlador sus propias palabras, exactamente como las dijo.
 
-¿Por qué? Porque es la única forma que tiene el Controlador de Tráfico Aéreo (*Air Traffic Controller*, ATC) de saber que recibiste la instrucción correctamente. Si no escucha tu colación, no sabe si llegaste, si entendiste, o si captaste algo diferente.
+¿Por qué? Porque es la única forma que tiene el controlador de tránsito aéreo (*Air Traffic Controller*, ATC) de saber que recibiste la instrucción correctamente. Si no escucha tu colación, no sabe si le has oído o si entendiste otra cosa.
 
-Por normativa de la OACI (Anexo 10) y del SERA (*Standardised European Rules of the Air*), es **obligatorio** colacionar:
+Conforme al reglamento europeo SERA^[Reglamento de Ejecución (UE) n.º 923/2012 (*Standardised European Rules of the Air*), SERA.8015(e); coherente con OACI, Anexo 11 y PANS-ATM (Doc 4444).], es **obligatorio** colacionar:
 
-* Todas las autorizaciones y permisos (despegues, aterrizajes, cruces de pista).
+* Todas las autorizaciones de ruta y los permisos o instrucciones relativos a pista (entrar, aterrizar, despegar, mantenerse en espera a distancia, cruzar, rodar o retroceder en cualquier pista).
 * Instrucciones de rumbo, velocidad, altitud o nivel de vuelo.
-* La pista en servicio (**runway in use**).
-* El ajuste del altímetro (**QNH** o QFE). A un QNH nunca se responde con «Recibido»: repites el valor numérico, sin excepción.
-* El código del transpondedor (**squawk code**), cuando el ATC te asigne uno.
+* La pista en servicio (*runway in use*).
+* El ajuste del altímetro (**QNH** o QFE) y los **niveles de transición** (incluso cuando procedan de una emisión ATIS). A un QNH nunca se responde con «Recibido»: repites el valor numérico, sin excepción.
+* El código del transpondedor (*squawk code*), cuando el ATC te asigne uno.
 * Las instrucciones de cambio de frecuencia.
 * Las transferencias a otras dependencias ATC.
 
 ::: {.callout-important title="Normativa"}
-La obligación de colacionar autorizaciones e instrucciones críticas está establecida en el Anexo 10 al Convenio sobre Aviación Civil Internacional de la OACI. Las comunicaciones grabadas se conservan un mínimo de 30 días, y pueden retenerse indefinidamente si son relevantes para una investigación o reclamación. Una colación incorrecta o ausente constituye una desviación de los procedimientos estándar y puede dar lugar a incidente o accidente.
+La obligación de colacionar autorizaciones e instrucciones críticas está fijada en el reglamento europeo **SERA**. Por su parte, la normativa europea de proveedores ATS^[Reglamento de Ejecución (UE) 2017/373, ATS.OR.455.] obliga a conservar las comunicaciones grabadas un mínimo de 30 días —y durante más tiempo si son relevantes para una investigación o reclamación—. Omitir una colación o hacerla mal es una desviación de procedimiento que puede acabar en incidente o accidente.
 :::
 
 ::: {.callout-warning title="Seguridad"}
-La omisión de la colación de una autorización de despegue o aterrizaje es una de las causas más frecuentes de incursiones en pista (**runway incursions**). Si el controlador no escucha la colación correcta, puede autorizar simultáneamente a otra aeronave a operar en la misma pista. Ante cualquier duda sobre una instrucción recibida, solicite confirmación inmediata antes de ejecutarla.
+No colacionar una autorización de despegue o aterrizaje es una de las causas más frecuentes de incursiones en pista (*runway incursions*). Si el controlador no escucha la colación correcta, puede autorizar simultáneamente a otra aeronave a operar en la misma pista. Ante cualquier duda sobre una instrucción recibida, solicita confirmación inmediata antes de ejecutarla.
 :::
 
 ## Fraseología estándar
 
-En la radio no hay sitio para el lenguaje coloquial. Cada palabra tiene un significado exacto, y usarla mal crea ambigüedad donde no puede haberla. La **fraseología estándar** existe precisamente para eso: transmitir información sin margen de error y sin bloquear la frecuencia más de lo necesario.
+En la radio no hay sitio para el lenguaje coloquial. Cada palabra tiene un significado exacto, y usarla mal crea ambigüedad donde no puede haberla. La **fraseología estándar**^[SERA.14045, Tabla S14-4, y SERA.14075(c).] existe precisamente para eso: transmitir información sin margen de error y sin bloquear la frecuencia más de lo necesario.
 
 Los términos que tienes que conocer desde el primer día:
 
-* **Afirma**: «Sí», «El permiso ha sido concedido» o «Es correcto». Es la palabra normalizada en español por la fraseología oficial (Guía de fraseología y comunicaciones de AESA), equivalente del **AFFIRM** inglés: la OACI lo acortó desde **Affirmative** precisamente para que no se confundiera con **Negative** cuando hay ruido en la frecuencia. En la práctica oirás también «Afirmo»; lo que hay que evitar siempre es «Afirmativo».
-* **Negativo**: «No», «El permiso no ha sido concedido» o «Incorrecto».
-* **Wilco** (**Will comply**): «Entendido, actuaré en consecuencia». Lo usas cuando recibes una instrucción larga que no exige readback obligatorio.
-* **Solicito**: Para pedir una autorización, un servicio o información. Por ejemplo: «Solicito autorización de rodaje».
-* **Recibido** (**Roger**): «He recibido tu transmisión». Ojo: no es una respuesta a una pregunta, y no sustituye a una colación cuando esta es obligatoria.
+* **Afirma** (*Affirm*): «Sí», «El permiso ha sido concedido» o «Es correcto». La OACI lo acortó desde *Affirmative* para evitar confusiones con *Negative* cuando hay ruido en la frecuencia, así que «Afirmativo» se evita siempre. En la tabla oficial en español de SERA figura como **AFIRMO** (*AFFIRM*), mientras que la normativa española y la guía de fraseología de AESA^[SERA.14045(b), Tabla S14-4; Real Decreto 1180/2018 y Guía A-ASA-FRAS-01 de AESA.] normalizan **AFIRMA**.
+* **Negativo** (*Negative*): «No», «El permiso no ha sido concedido» o «Incorrecto».
+* **Wilco** (*Will comply*): «Entendido, actuaré en consecuencia». Lo usas cuando recibes una instrucción que no exige colación obligatoria.
+* **Solicito** (*Request*): Para pedir una autorización, un servicio o información. Por ejemplo: «Solicito autorización de rodaje».
+* **Recibido** (*Roger*): «He recibido tu transmisión». Ojo: no es una respuesta a una pregunta, y no sustituye a una colación cuando esta es obligatoria.
+* **Imposible** (*Unable*): «No puedo cumplir su solicitud, instrucción o autorización». Es imprescindible en planeador sin motor —por ejemplo, si el ATC pide mantener una altitud o una espera que no puedes sostener— y suele acompañarse del motivo.
+* **Espere** (*Standby*): «Espere y le llamaré». No equivale ni a aprobación ni a denegación^[GM7 SERA.14045.]: mantente a la escucha y no ejecutes todavía la maniobra solicitada.
+* **Corrección** (*Correction*): «Ha habido un error en esta transmisión; la versión correcta es…».
+* **Repita** (*Say again*): «Repítame todo o parte de su última transmisión».
+* **Confirme** (*Confirm*): «Solicito verificación de…» (autorización, instrucción, medida o información).
+* **Anule** (*Disregard*): «Haga caso omiso».
+* **Hable más lento** (*Speak slower*): «Reduzca la velocidad al hablar».
+* **Separación** (*Break*): Indica la separación entre distintas partes de un mismo mensaje (o, repetida como *Separación, separación*, entre mensajes dirigidos a distintas aeronaves en frecuencia saturada).
 
 ::: {.callout-tip title="Regla de oro"}
-La frecuencia de radio es un recurso compartido. Un mensaje breve, preciso y sin vacilaciones libera la frecuencia para otros tráficos y para emergencias. Planifique el mensaje antes de pulsar el PTT: quién llama, a quién, qué necesita.
+La frecuencia de radio es un recurso compartido. Un mensaje breve y preciso libera la frecuencia para otros tráficos y para emergencias. Planifica el mensaje antes de pulsar el PTT: quién llama, a quién, qué necesita.
 :::
 
 ![Pulsa el PTT (*Push-to-Talk*) de la palanca y espera un segundo antes de hablar; habla con un volumen normal y mantén el micrófono cerca de la boca sin tocarla. Cuando termines, suelta el PTT y asegúrate de que ya no estás emitiendo (se apagará el indicador *TX*).](imagenes/04-cap01-disciplina-radio.jpg){#fig-04-cap01-microfono}
 
 ## Transmisión de números, horas y frecuencias
 
-Un número mal entendido en la radio puede ser un QNH erróneo, una frecuencia equivocada o un nivel de vuelo que no es el tuyo. Las reglas de la OACI para transmitir cifras cierran esa puerta.
+Un dígito mal entendido puede cambiarte el QNH, la frecuencia o el nivel de vuelo. Para evitarlo, la OACI fija reglas estrictas sobre cómo se dicen las cifras.
 
 ### Transmisión de números
 
-Los números van **dígito a dígito**, sin agrupar:
+Por norma general^[SERA.14035(a)(1).], todos los números se transmiten **dígito a dígito**, sin agrupar:
 
-* «34»  «*tres cuatro*» (nunca «treinta y cuatro»)
-* «2576»  «*dos cinco siete seis*»
+* «34» → «*tres cuatro*» (nunca «treinta y cuatro»)
+* «2576» → «*dos cinco siete seis*»
 
-La excepción: centenas y miles exactos se dicen como unidades:
+Esta regla **no admite excepciones** en los números de **distintivo de llamada, rumbo, dirección y velocidad del viento, y pista**: un rumbo `200°` o un viento de `200°` es siempre «*dos cero cero*», nunca «*doscientos*».
 
-* «200»  «*doscientos*»
-* «2000»  «*dos mil*»
-* «2600»  «*dos mil seiscientos*»
-* «25000»  «*dos cinco mil*»
+También van dígito a dígito, salvo una única forma redonda en cada caso:
+
+* **Reglaje de altímetro**: siempre dígito a dígito, salvo `1.000 hPa`, que se dice «*mil*».
+* **Niveles de vuelo**: siempre dígito a dígito, salvo centenas redondas (`FL 100` → «*nivel de vuelo cien*»).
+* **Códigos de transpondedor**: siempre dígito a dígito, salvo millares redondos (`7000` → «*siete mil*»).
+
+En las demás magnitudes —**altitudes, alturas de nubes, visibilidad y alcance visual en pista (RVR)**—, las centenas y los millares redondos sí se dicen como unidades^[SERA.14035(a)(2).]:
+
+* «200» → «*doscientos*»
+* «2000» → «*dos mil*»
+* «2600» → «*dos mil seiscientos*»
+* «25000» → «*dos cinco mil*»
 
 ### Transmisión de horas
 
 En aviación la hora es siempre **UTC** (*Coordinated Universal Time*), también llamada Zulú. Si no hay riesgo de confusión, basta transmitir los minutos. Si puede haber ambigüedad, usas los cuatro dígitos:
 
-* 09:20  «*dos cero*» o «*cero nueve dos cero*» si puede confundirse
-* 17:55  «*cinco cinco*» o «*uno siete cinco cinco*»
+* 09:20 → «*dos cero*» o «*cero nueve dos cero*» si puede confundirse
+* 17:55 → «*cinco cinco*» o «*uno siete cinco cinco*»
 
-### Transmisión de frecuencias
+### Transmisión de canales y frecuencias VHF
 
-Dígito a dígito, con la palabra **«coma»** para el decimal:
+Para identificar un canal de voz VHF se pronuncian los **seis dígitos** del designador con la palabra **«coma»** para el decimal^[SERA.14035(a)(6).]. La única excepción son los canales cuyos dígitos 5.º y 6.º son cero: en ese caso se transmiten solo los **cuatro primeros dígitos**:
 
-* 123.500  «*uno dos tres coma cinco cero cero*»
-* 124.400  «*uno dos cuatro coma cuatro cero cero*»
+* 123,500 → «*uno dos tres coma cinco*» (4 dígitos: 5.º y 6.º son cero)
+* 124,400 → «*uno dos cuatro coma cuatro*» (4 dígitos: 5.º y 6.º son cero)
+* 123,375 → «*uno dos tres coma tres siete cinco*» (6 dígitos: canal de 25 kHz acabado en `.x75`)
+* 118,005 → «*uno uno ocho coma cero cero cinco*» (6 dígitos: canal de 8,33 kHz)
+* 118,050 → «*uno uno ocho coma cero cinco cero*» (6 dígitos: el 5.º dígito no es cero)
 
 ::: {.callout-tip title="Regla de oro"}
-Antes de abandonar una frecuencia, colaciona siempre el nuevo valor completo. Así ambas partes confirman que el piloto ha comprendido el canal correcto antes de cambiar de dial.
+Antes de abandonar una frecuencia, colaciona siempre el nuevo valor completo. Así ambos confirmáis que llevas el canal correcto antes de cambiar de dial.
 :::
 
 ## Disciplina de radio: piensa, escucha y luego habla
 
-Tener buen equipo no basta. La calidad de tus comunicaciones depende sobre todo de ti. La **disciplina de radio** es lo que hace que la frecuencia funcione para todos.
+Una buena radio no sirve de mucho si la usas mal: la **disciplina de radio** es lo que mantiene la frecuencia usable para todos.
 
 Cuatro pasos, siempre en este orden:
 
-1. **Piensa**: Antes de pulsar, organiza mentalmente lo que vas a decir. Anótalo si hace falta. Los mensajes llenos de «ehm…​» y pausas bloquean la frecuencia. Si ya presentaste un plan de vuelo VFR, no repitas datos que el controlador ya tiene salvo que te los pida.
+1. **Piensa**: Antes de pulsar, organiza mentalmente lo que vas a decir. Anótalo si hace falta. Los mensajes llenos de «ehm…» y pausas bloquean la frecuencia. Si ya presentaste un plan de vuelo VFR, no repitas datos que el controlador ya tiene salvo que te los pida.
 2. **Escucha**: Sintoniza la frecuencia y escucha unos segundos antes de transmitir. No interrumpas ni «pises» una transmisión en curso. Si hay tráfico activo, espera tu turno.
-3. **Pulsa y cuenta uno**: Pulsa el botón de PTT (*Push-To-Talk*) un segundo **antes** de hablar (@fig-04-cap01-microfono). Así la primera sílaba no se corta mientras el transmisor abre la portadora.
+3. **Pulsa y cuenta uno**: Pulsa el botón de PTT (*Push-to-Talk*) un segundo **antes** de hablar (@fig-04-cap01-microfono). Así la primera sílaba no se corta mientras el transmisor abre la portadora.
 4. **Habla**: Claro, constante, sin prisas. Menos de 100 palabras por minuto, volumen uniforme. Cuando termines, suelta el PTT de inmediato.
 
 ::: {.callout-note title="Airmanship"}
-Para verificar la calidad de la señal de radio, utilice la escala normalizada del 1 (ilegible) al 5 (perfectamente legible). La prueba de radio no debe superar los 10 segundos. Si no obtiene respuesta tras la primera llamada a una torre, espere un mínimo de 10 segundos antes de reintentar, para no interferir con otras gestiones del controlador.
+Para verificar la calidad de la señal de radio, utiliza la escala normalizada del 1 (ilegible) al 5 (perfectamente legible). La prueba de radio no debe superar los 10 segundos. Si no obtienes respuesta tras la primera llamada a una torre, espera un mínimo de 10 segundos antes de reintentar, para no interferir con otras gestiones del controlador.
 :::
 
 ## Identificación de la aeronave
 
-Tu indicativo (**callsign**) es tu nombre en el espacio aéreo. El ATC necesita saber en todo momento con quién habla. Nunca transmitas sin identificarte, y nunca uses un indicativo que no sea el tuyo.
+Tu indicativo (*callsign*) identifica tu aeronave en el espacio aéreo, y el ATC necesita saber en todo momento con quién habla. Nunca transmitas sin identificarte, y nunca uses un indicativo que no sea el tuyo.
 
 En planeadores, el indicativo es la matrícula asignada por la autoridad de registro. Las matrículas civiles siguen el esquema OACI de prefijos nacionales: en España es **EC-** seguido de tres letras, por ejemplo «EC-DPE». Alemania usa «D-», Francia «F-». Hay combinaciones prohibidas porque pueden confundirse con señales de socorro o urgencia internacionales (SOS, PAN, MAY).
 
 Cómo identificarte:
 
-* **Primer contacto**: Matrícula completa, deletreada con el alfabeto fonético OACI. «*Eco Charlie Delta Papa Eco*».
+* **Primer contacto**: Matrícula completa, deletreada con el alfabeto fonético OACI (@tbl-tabla-alfabeto-fonetico). «*Eco Charlie Delta Papa Eco*».
 * **Matrícula abreviada**: En contactos posteriores puedes usar la primera letra del prefijo nacional más las dos últimas letras de la matrícula. «*Eco Papa Eco*».
-* **Quién abre la puerta**: Solo puedes abreviar si la dependencia ya usó la matrícula abreviada al dirigirse a ti. Hasta entonces, indicativo completo siempre.
+* **Cuándo puedes abreviar**: Solo puedes abreviar si la dependencia ya usó la matrícula abreviada al dirigirse a ti. Hasta entonces, indicativo completo siempre.
 
 Añade siempre tu indicativo al final de cada colación. Así el controlador confirma que la instrucción la recibió la aeronave correcta, no otra que también escuchó.
 
@@ -129,7 +148,7 @@ Añade siempre tu indicativo al final de cada colación. Así el controlador con
 | B | Bravo | K | Kilo | T | Tango |
 | C | Charlie | L | Lima | U | Uniform |
 | D | Delta | M | Mike | V | Victor |
-| E | Eco | N | November | W | Whiskey |
+| E | Echo | N | November | W | Whiskey |
 | F | Foxtrot | O | Oscar | X | X-ray |
 | G | Golf | P | Papa | Y | Yankee |
 | H | Hotel | Q | Quebec | Z | Zulu |
@@ -145,16 +164,34 @@ Añade siempre tu indicativo al final de cada colación. Así el controlador con
 : Dígitos fonéticos OACI
 
 ::: {.callout-note title="Airmanship"}
-(*) En frecuencias internacionales, el dígito 9 se pronuncia **«Niner»** para evitar confusiones con «Nein» (no, en alemán). El alfabeto fonético OACI está diseñado para ser reconocible en cualquier idioma y en condiciones de radio degradadas. Memorícelo hasta que el deletreo sea automático.
+(*) En frecuencias internacionales, el dígito 9 se pronuncia **«Niner»** para evitar confusiones con «Nein» (no, en alemán). El alfabeto fonético OACI está diseñado para ser reconocible en cualquier idioma y en condiciones de radio degradadas. Memorízalo hasta que el deletreo sea automático.
+:::
+
+### Ejercicios de fraseología y números
+
+::: {.ejercicio}
+**Ejercicio 1 — Números y canales VHF.**
+
+¿Cómo transmitirías por radio los siguientes elementos: a) rumbo `200°`, b) altitud `2.600 pies`, c) canal VHF `124,400`, d) canal VHF `118,005` y e) canal VHF `123,375`?
+
+**Solución.** a) *«Rumbo dos cero cero»* (los rumbos van siempre dígito a dígito, nunca «doscientos»); b) *«Dos mil seiscientos pies»* (en altitudes sí se pronuncian centenas y millares redondos); c) *«Uno dos cuatro coma cuatro»* (4 dígitos porque 5.º y 6.º son cero); d) *«Uno uno ocho coma cero cero cinco»* (6 dígitos, canal 8,33 kHz); e) *«Uno dos tres coma tres siete cinco»* (6 dígitos, 25 kHz acabado en `.x75`).
+:::
+
+::: {.ejercicio}
+**Ejercicio 2 — Colación obligatoria y respuesta *Imposible*.**
+
+La Torre te instruye: *«Eco Papa Eco, mantenga 4.000 pies QNH 1018, nivel de transición 070, y notifique sobre punto Sierra.»* Estás en planeador sin térmica y no puedes mantener 4.000 pies. ¿Qué respondes y qué elementos colacionas?
+
+**Solución.** No respondes «Recibido» ni «Wilco»: comunicas de inmediato **«Imposible»** con el motivo y colacionas los parámetros aplicables: *«Imposible mantener cuatro mil pies, planeador en descenso; QNH uno cero uno ocho, nivel de transición cero siete cero, notificaré sobre Sierra, Eco Papa Eco.»*
 :::
 
 ::: {.postit}
 **Resumen del capítulo: definiciones y técnica**
 
-* **Introducción**: Las comunicaciones aeronáuticas de voz se realizan en VHF (118–136,975 MHz), reguladas por el Anexo 10 de la OACI. El espaciado de canales en Europa es de 8,33 kHz (Reglamento UE 1079/2012). La estación en tierra es la «estación aeronáutica»; el piloto opera desde la «estación de aeronave».
-* **La colación (readback)**: Repetir textualmente las instrucciones del ATC es obligatorio para: autorizaciones, rumbos/altitudes, pista en uso, QNH, cambios de frecuencia, transferencias ATC y código de transpondedor cuando sea asignado.
-* **Fraseología estándar**: La radio no admite lenguaje coloquial. Términos clave: **Afirma**, **Negativo**, **Wilco**, **Solicito**, **Recibido**. «Recibido» nunca sustituye a una colación obligatoria, y «Afirmativo» se evita siempre.
+* **Introducción**: Las comunicaciones aeronáuticas de voz se realizan en la banda VHF `117,975–137 MHz` (canales de `118,000` a `136,975 MHz` en 25 kHz y hasta `136,990` en 8,33 kHz), reguladas por el Anexo 10 de la OACI. El espaciado de canales en Europa es de 8,33 kHz. La estación en tierra es la «estación aeronáutica» (sufijo de servicio ATS, o «Radio» si no presta ATS); el piloto opera desde la «estación de aeronave».
+* **La colación (*readback*)**: Repetir textualmente las instrucciones del ATC es obligatorio para: autorizaciones de ruta y de pista (incluido espera a distancia), rumbos/altitudes/velocidades, pista en uso, QNH y niveles de transición, cambios de frecuencia, transferencias ATC y código de transpondedor asignado. Las grabaciones ATS se conservan al menos 30 días.
+* **Fraseología estándar**: La radio no admite lenguaje coloquial. Términos clave: **Afirma**, **Negativo**, **Wilco**, **Solicito**, **Recibido**, **Imposible**, **Espere** (no aprueba ni deniega), **Corrección**, **Repita**, **Confirme**, **Anule**. «Recibido» nunca sustituye a una colación obligatoria, y «Afirmativo» se evita siempre.
 * **Disciplina de radio**: Piensa → Escucha → Pulsa y cuenta uno → Habla. Menos de 100 palabras por minuto, mensaje preparado antes de pulsar el PTT.
-* **Transmisión de números, horas y frecuencias**: Números dígito a dígito («*tres cuatro*», nunca «treinta y cuatro»); centenas y miles exactos como unidades («*dos mil seiscientos*»). Horas en UTC, normalmente solo los minutos. Frecuencias con «coma»: «*uno dos cuatro coma cuatro cero*». Colaciona siempre el nuevo canal antes de cambiar.
-* **Identificación**: La matrícula es el nombre de la aeronave. Primer contacto: matrícula completa en fonético. Matrícula abreviada: solo cuando la torre la use primero.
+* **Transmisión de números, horas y canales VHF**: Distintivo de llamada, rumbo, viento y pista van **siempre dígito a dígito**; altitudes, techos y visibilidad admiten centenas y millares redondos («*dos mil seiscientos*»). Horas en UTC, normalmente solo los minutos. Canales VHF con «coma»: **4 dígitos** si el 5.º y 6.º son cero (`124,400` → «*uno dos cuatro coma cuatro*») y **6 dígitos** en el resto (`123,375`, `118,005`, `118,050`). Colaciona siempre el nuevo canal antes de cambiar.
+* **Identificación**: La matrícula es tu indicativo en radio. Primer contacto: matrícula completa en fonético. Matrícula abreviada: solo cuando la dependencia la use primero.
 :::

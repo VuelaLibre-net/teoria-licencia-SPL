@@ -9,7 +9,7 @@ Acrónimos y términos técnicos de comunicaciones aeronáuticas para la licenci
 : El operador AFIS da a los pilotos información sobre viento, pista en uso y tráfico conocido, pero no emite autorizaciones ni controla el tráfico. La separación sigue siendo responsabilidad del piloto al mando.
 
 **AIREP (Informe meteorológico en vuelo / Aircraft Report)**
-: Informe meteorológico oral que el piloto transmite por radio al FIS o ATC al encontrar condiciones peligrosas no pronosticadas: turbulencia fuerte, engelamiento severo, ondas orográficas intensas, tormentas o ceniza volcánica. Obligatorio conforme al Reglamento SERA y la normativa EASA Part-SAO.
+: Informe meteorológico oral que el piloto transmite por radio al FIS o ATC al encontrar condiciones peligrosas no pronosticadas: turbulencia fuerte, engelamiento severo, ondas orográficas intensas, tormentas o ceniza volcánica. Obligatorio conforme al Reglamento SERA (`SERA.12005`).
 
 **ATC (Control de Tránsito Aéreo / Air Traffic Control)**
 : Servicio de tránsito aéreo destinado a prevenir colisiones y a acelerar y mantener ordenadamente el movimiento del tránsito aéreo.
@@ -27,7 +27,7 @@ Acrónimos y términos técnicos de comunicaciones aeronáuticas para la licenci
 : Término de los informes meteorológicos que sustituye determinados datos de visibilidad, tiempo presente y nubes cuando se cumplen simultáneamente las condiciones establecidas: visibilidad de 10 km o más (sin que se notifique la visibilidad mínima); ninguna nube por debajo de 5.000 ft o de la altitud mínima de sector más alta, la que sea mayor, ni cumulonimbos ni torrecúmulos a ninguna altura; y ninguna condición meteorológica significativa para la aviación (Reglamento de Ejecución (UE) 2017/373). El rótulo es el de OACI; en el club se oye el retroacrónimo *Ceiling And Visibility OK*, que no es la denominación oficial.
 
 **Colación (readback)**
-: El piloto repite textualmente al controlador las instrucciones o autorizaciones recibidas, confirmando que las ha escuchado y entendido. Obligatoria para autorizaciones de pista, rumbos, altitudes, QNH, códigos de transpondedor y cambios de frecuencia. Responder solo «Recibido» o «Wilco» en estos casos es una desviación del procedimiento OACI/EASA.
+: El piloto repite textualmente al controlador las instrucciones o autorizaciones recibidas, confirmando que las ha escuchado y entendido. Obligatoria conforme a **`SERA.8015(e)`** para autorizaciones de ruta y de pista (incluido espera a distancia y retroceso), pista en uso, rumbos, velocidades, altitudes o niveles de vuelo, QNH y niveles de transición, códigos de transpondedor y cambios de frecuencia. Responder solo «Recibido» o «Wilco» en estos casos es una desviación del procedimiento OACI/EASA.
 
 **CTR (Zona de control / Control Zone)**
 : Espacio aéreo controlado que se extiende hacia arriba desde la superficie terrestre hasta un límite superior definido.
@@ -93,7 +93,7 @@ Acrónimos y términos técnicos de comunicaciones aeronáuticas para la licenci
 : Espacio aéreo en el que es obligatorio llevar y operar un transpondedor con las capacidades exigidas; no impone por sí solo comunicación o escucha radio, salvo que también sea RMZ o así se publique.
 
 **Transmisión a ciegas (blind transmission)**
-: Procedimiento para cuando sospechas que tu receptor ha fallado pero el emisor sigue funcionando. Transmites regularmente posición e intenciones en la frecuencia correcta, precediendo cada mensaje con «Transmitiendo a ciegas debido a fallo del receptor», aunque no llegue ninguna respuesta.
+: Procedimiento para cuando sospechas que tu receptor ha fallado pero el emisor sigue funcionando (`SERA.14085(b)`). Transmites regularmente posición e intenciones en la frecuencia correcta precediendo cada mensaje con «Transmitiendo a ciegas debido a fallo del receptor», repitiendo cada mensaje completo dos veces e indicando la hora prevista de la siguiente transmisión, aunque no llegue ninguna respuesta.
 
 **Transpondedor (transponder, XPDR)**
 : Equipo de a bordo que responde automáticamente a las interrogaciones del radar secundario (SSR) emitiendo un código **squawk** y, según el modo, la altitud barométrica o datos extendidos de identificación. Opera en la banda UHF (1.030/1.090 MHz), independientemente de la radio de voz. Imprescindible para ser visible por el TCAS de otros tráficos.
@@ -111,7 +111,7 @@ Acrónimos y términos técnicos de comunicaciones aeronáuticas para la licenci
 : Reglas aplicables a vuelos realizados con referencias visuales y dentro de los mínimos meteorológicos y operativos correspondientes; la separación proporcionada por ATC depende de la clase de espacio aéreo y de los tráficos implicados.
 
 **VHF (Muy Alta Frecuencia / Very High Frequency)**
-: Banda de radiofrecuencia entre 30 MHz y 300 MHz. Las comunicaciones aeronáuticas civiles de voz van en la sub-banda de 118,000 a 136,975 MHz con modulación de amplitud (AM). Las ondas VHF viajan en línea recta (**line of sight**), por lo que el alcance crece con la altitud. Espaciado de canales en Europa: 8,33 kHz desde el Reglamento (UE) n.º 1079/2012.
+: Banda de radiofrecuencia entre 30 MHz y 300 MHz. Las comunicaciones aeronáuticas civiles de voz ocupan la banda de **117,975 a 137,000 MHz** (canales de `118,000` a `136,975 MHz` en 25 kHz y hasta el canal `136,990` en 8,33 kHz) con modulación de amplitud (AM). Las ondas VHF viajan en línea recta (**line of sight**), por lo que el alcance crece con la altitud. Espaciado de canales en Europa: 8,33 kHz (Reglamento de Ejecución (UE) 2023/1770, que sustituyó al Reglamento (UE) n.º 1079/2012).
 
 **VMC (Condiciones meteorológicas visuales / Visual Meteorological Conditions)**
 : Condiciones de visibilidad y distancia a nubes iguales o superiores a los mínimos aplicables.

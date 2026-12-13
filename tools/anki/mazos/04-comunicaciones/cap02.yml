@@ -16,7 +16,7 @@ tarjetas:
       **Por autoinformación: tú eres el controlador.** Transmites al aire tu
       posición e intenciones.
 
-      «Fuentemilanos, velero EC-BRT, viento en cola pista 34». En
+      «Fuentemilanos, velero EC-DPE, viento en cola pista 34». En
       autoinformación el indicativo va **al principio**.
 
   - id: afis-no-controla
@@ -68,7 +68,9 @@ tarjetas:
       {{c2::planeadores}} > {{c3::dirigibles}} > {{c4::aeronaves con motor}}.
     extra: |
       El planeador tiene prioridad sobre todo aerodino propulsado y **cede el
-      paso a los globos**. Nunca justifica descuidar la vigilancia visual.
+      paso a los globos**. Además, las aeronaves con motor ceden el paso a las
+      que **remolquen otras aeronaves** (`SERA.3210(c)(2)(iv)`). Nunca justifica
+      descuidar la vigilancia visual.
 
       *Fundamento: SERA.3210.*
 
@@ -86,7 +88,7 @@ tarjetas:
     tipo: basica
     anverso: Fraseología de lanzamiento con **torno**.
     reverso: |
-      «**Listo tensando**» → «**Remolcando** ×3» → «**Cable libre**».
+      «**Listo para tensar**» → «**Remolcando** ×3» → «**Velero libre**».
 
       Para abortar: «**Stop torno** ×3».
 
@@ -132,8 +134,8 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué son los **puntos de notificación** y dónde se estudian?
     reverso: |
-      **Las puertas de entrada y salida visual del CTR** (Sierra, Norte, Eco…),
-      y están en la **carta VAC**.
+      **Las puertas de entrada y salida visual del CTR** (Sierra, November,
+      Eco…), y están en la **carta VAC**.
 
   - id: fis-no-separa
     tipo: basica
@@ -148,7 +150,7 @@ tarjetas:
     reverso: |
       **No.** Solicita el cambio o avisa de que la abandonas.
 
-      «Madrid, EC-DPE, para pasar a frecuencia de club 123.500».
+      «Madrid, EC-DPE, para pasar a frecuencia de club 123,500».
 
   - id: rmz
     tipo: basica

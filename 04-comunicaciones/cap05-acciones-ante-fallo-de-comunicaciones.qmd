@@ -4,9 +4,9 @@
 
 ## El código 7600: señal de fallo de radio
 
-Perder toda la radio en vuelo —técnicamente, pérdida de comunicaciones bidireccionales o situación **NORDO** (**No Radio**)— es un problema serio, especialmente cerca de espacio aéreo controlado. No entres en pánico: hay un procedimiento.
+Perder toda la radio en vuelo —técnicamente, pérdida de comunicaciones bidireccionales o situación **NORDO** (*No Radio*)— es un problema serio, especialmente cerca de espacio aéreo controlado. No entres en pánico: hay un procedimiento.
 
-Primero repasa lo básico: volumen, silenciador (**squelch**), conectores de los auriculares (**jacks**), fusibles y frecuencias alternativas. Si nada funciona, ve al transpondedor.
+Primero repasa lo básico: volumen, silenciador (*squelch*), conectores de los auriculares (*jacks*), fusibles y frecuencias alternativas. Antes de declarar el fallo, intenta restablecer contacto en el canal usado previamente o en otro adecuado para la ruta, probando con tu dependencia ATS, con otras dependencias o con otras aeronaves por **todos los medios disponibles** (incluido el teléfono móvil si hay cobertura)^[Reglamento de Ejecución (UE) n.º 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.14083(a).]. Si nada funciona, ve al transpondedor.
 
 Pon el **código 7600** ahora.
 
@@ -22,7 +22,7 @@ Con la situación NORDO declarada, el plan es este:
 4. **Llama por teléfono en cuanto estés en tierra.** Contacta con la dependencia ATC correspondiente para confirmar el aterrizaje. Si no lo haces, los servicios ATS activarán la fase de Búsqueda y Salvamento (SAR).
 
 ::: {.callout-warning title="Seguridad"}
-Si no tienes más remedio que aterrizar en un aeródromo controlado, acércate a la Torre por zonas que no interfieran con las operaciones y haz balanceos de alas (**wing rock**) para que te vean. Luego colócate paralelo a la pista, por delante de la torre, y mira las señales luminosas del ATC.
+Si no tienes más remedio que aterrizar en un aeródromo controlado, acércate a la Torre por zonas que no interfieran con las operaciones y haz balanceos de alas (*wing rock*) para que te vean. Luego colócate paralelo a la pista, por delante de la torre, y mira las señales luminosas del ATC.
 :::
 
 ![Señales con pistola de luces desde la Torre de Control](imagenes/04-cap05-senales-luces.jpg){#fig-04-cap05-pistola-luces}
@@ -32,17 +32,19 @@ Si no tienes más remedio que aterrizar en un aeródromo controlado, acércate a
 Desde los primeros aeródromos, las torres de control tienen focos direccionales con filtros de color —la «pistola de luces»— precisamente para esto: guiar a aeronaves sin radio (@fig-04-cap05-pistola-luces). Memoriza estas señales. Si algún día las necesitas, no habrá tiempo para buscarlas.
 
 ::: {.callout-important title="Normativa"}
-Las señales luminosas de la Torre de Control están reguladas por el Reglamento de Ejecución (UE) n.º 923/2012 —Reglas Europeas Estandarizadas del Aire (**SERA**)—. Su correcto conocimiento e interpretación es obligatorio para todo piloto que opere en espacios aéreos con servicio ATC (Fuente: documentación oficial SERA, EASA / AESA).
+Las señales luminosas de la Torre de Control están reguladas por el reglamento europeo **SERA**^[SERA, Apéndice 1, Tabla AP 1-1.]. Su correcto conocimiento e interpretación es obligatorio para todo piloto que opere en espacios aéreos con servicio ATC.
 :::
 
 **Señales para aeronaves en vuelo:**
 
 * [●]{.luz-verde} **Luz verde fija**: Autorizado a aterrizar.
 * [●]{.luz-roja} **Luz roja fija**: Ceda el paso a otras aeronaves y continúe en circuito de espera.
-* [●●●]{.luz-verde} **Serie de destellos verdes**: Regrese para aterrizar.
+* [●●●]{.luz-verde} **Serie de destellos verdes**: Regrese para aterrizar\*.
 * [●●●]{.luz-roja} **Serie de destellos rojos**: Aeródromo peligroso o inseguro, no aterrice.
-* ○○○ **Serie de destellos blancos**: Aterrice en este aeródromo.
+* ○○○ **Serie de destellos blancos**: Aterrice en este aeródromo y diríjase a la plataforma\*.
 * [★]{.luz-roja} **Luz pirotécnica roja**: A pesar de las instrucciones previas, no aterrice por el momento.
+
+\* *«A su debido tiempo se le dará permiso para aterrizar y para el rodaje»*: ni los destellos verdes ni los blancos autorizan todavía a aterrizar; el permiso de aterrizaje es la **luz verde fija**.
 
 **Señales para aeronaves en tierra:**
 
@@ -53,24 +55,42 @@ Las señales luminosas de la Torre de Control están reguladas por el Reglamento
 * ○○○ **Serie de destellos blancos**: Regrese al punto de partida en el aeródromo.
 
 ::: {.callout-tip title="Regla de oro"}
-Al recibir una señal de la Torre en vuelo, acusa recibo de la única forma posible: de día, guiñadas con el timón o balanceos de alas bien visibles. De noche, encendiendo y apagando las luces de aterrizaje o de navegación. En tierra, moviendo los alerones o el timón de dirección.
+Al recibir una señal de la Torre en vuelo, acusa recibo conforme a SERA^[SERA, Apéndice 1, § 3.1.2.]: de día, **alabeando —excepto en los tramos base y final de la aproximación—**; de noche, **emitiendo dos destellos** con los faros de aterrizaje o encendiendo y apagando **dos veces** las luces de navegación. En tierra, de día, moviendo los alerones o el timón de dirección.
 :::
 
 ## La transmisión a ciegas (*blind transmission*)
 
-A veces el fallo es solo del receptor: tu voz sale al exterior con normalidad, pero no recibes nada. No puedes saberlo con certeza desde el aire, pero si sospechas que es así, aplica la **transmisión a ciegas** (**blind transmission**).
+A veces el fallo es solo del receptor: tu voz sale al exterior con normalidad, pero no recibes nada. No puedes saberlo con certeza desde el aire, pero si sospechas que es así, aplica la **transmisión a ciegas** (*blind transmission*).
 
 La idea es simple: sigues transmitiendo posición e intenciones en la frecuencia correcta, pero cada mensaje va precedido de un aviso:
 
-*«Transmitiendo a ciegas debido a fallo del receptor. Transmitiendo a ciegas. Torre de San Javier, planeador EC-EPE, a 5 millas del punto Sierra a 2.000 pies, intención entrar en zona y proceder a inicial de pista 23 para toma completa.»*
+*«Transmitiendo a ciegas debido a fallo del receptor. Transmitiendo a ciegas. Torre de San Javier, planeador EC-DPE, a 5 millas del punto Sierra a 2.000 pies, intención entrar en zona y proceder a inicial de pista 23 para toma completa. Próxima transmisión prevista a las uno dos cuatro cinco.»*
 
-Transmite cada mensaje completo dos veces: sin acuse de recibo, la repetición es tu única garantía de que llegue entero. Y repite el aviso en cada cambio de tramo del circuito o al iniciar el descenso en final. El controlador puede estar recibiéndote perfectamente en tierra y coordinando el tráfico a partir de lo que narras, aunque tú no puedas confirmarlo.
+Transmite cada mensaje completo **dos veces**, informa de tus **intenciones** y comunica siempre la **hora prevista de tu siguiente transmisión**^[SERA.14085(b).]. Sin acuse de recibo, la repetición es tu única garantía de que llegue entero. Repite además el aviso en cada cambio de tramo del circuito o al iniciar el descenso en final: el controlador puede estar recibiéndote perfectamente en tierra y coordinando el tráfico a partir de lo que narras, aunque tú no puedas confirmarlo.
+
+### Ejercicios ante fallo de comunicaciones
+
+::: {.ejercicio}
+**Ejercicio 1 — Señales luminosas y acuse de recibo.**
+
+Te quedas NORDO cerca de un aeródromo controlado sin alternativa cercana. Tras seleccionar `7600`, la Torre te emite una **serie de destellos verdes** en vuelo y, minutos después, cuando ya estás virando a final, ves una **luz verde fija**. ¿Qué significa cada señal y cómo acusas recibo de la segunda?
+
+**Solución.** La serie de destellos verdes significa «Regrese para aterrizar» (pero **todavía no** autoriza el aterrizaje: el permiso queda diferido). La luz verde fija sí te autoriza a aterrizar. Como ya estás en el tramo final, **no alabeas** para acusar recibo: el reglamento SERA excluye expresamente el alabeo en los tramos base y final de la aproximación por seguridad.
+:::
+
+::: {.ejercicio}
+**Ejercicio 2 — Transmisión a ciegas.**
+
+Sospechas que solo ha fallado el receptor de tu radio mientras vuelas el planeador `EC-DPE` a las 14:10 UTC, a 4 millas al sur de un campo controlado a 2.500 pies QNH, con intención de incorporarte al circuito de pista 27 y emitir de nuevo a las 14:15 UTC. Redacta la transmisión a ciegas.
+
+**Solución.** *«Transmitiendo a ciegas debido a fallo del receptor. Transmitiendo a ciegas. [Dependencia], planeador Eco Charlie Delta Papa Eco, a 4 millas al sur, 2.500 pies QNH, intención entrar en circuito pista 27 para toma completa. Próxima transmisión prevista a las uno cuatro uno cinco.»* El mensaje completo se repite **dos veces** y se actualiza en cada cambio de tramo.
+:::
 
 ::: {.postit}
 **Resumen del capítulo: fallo de comunicaciones**
 
-* **Código 7600**: Al confirmar el fallo de radio, seleccione 7600 en el transpondedor. La aeronave aparecerá destacada en la pantalla del radar secundario (SSR) como situación NORDO.
-* **Procedimiento en vuelo**: Mantenga VMC. Aterrice preferentemente en un aeródromo no controlado. Si debe acudir a uno controlado, sobrevuele la Torre por zona no operativa, efectúe balanceos de alas y observe las señales de luces. Notifique por teléfono en cuanto tome tierra.
-* **Señales de luces (SERA)**: *Verde fija* (vuelo) = autorizado a aterrizar. *Roja fija* (vuelo) = ceda el paso. *Destellos rojos* (vuelo) = aeródromo peligroso. *Destellos verdes* (vuelo) = regrese para aterrizar. *Destellos blancos* (vuelo) = aterrice en este aeródromo. Las señales equivalentes en tierra tienen significados distintos: *verde fija* = autorizado para despegar; *destellos verdes* = autorizado para rodar.
-* **Transmisión a ciegas**: Si solo falla el receptor, transmita posición e intenciones en la frecuencia correcta precediendo el mensaje con «Transmitiendo a ciegas debido a fallo del receptor». Repítalo en cada cambio de tramo.
+* **Código 7600**: Al confirmar el fallo de radio, selecciona 7600 en el transpondedor. La aeronave aparecerá destacada en la pantalla del radar secundario (SSR) como situación NORDO.
+* **Procedimiento en vuelo**: Antes de declarar fallo, intenta restablecer contacto en el canal previo, en otro canal de ruta o con otras dependencias/aeronaves por todos los medios disponibles. Mantén VMC y aterriza preferentemente en un aeródromo no controlado. Si debes acudir a uno controlado, sobrevuela la Torre por zona no operativa, haz balanceos de alas y observa las señales de luces. Notifica por teléfono en cuanto tomes tierra.
+* **Señales de luces (SERA)**: En **vuelo**: *verde fija* = autorizado a aterrizar; *roja fija* = ceda el paso; *destellos verdes* = regrese para aterrizar (permiso diferido); *destellos rojos* = aeródromo peligroso, no aterrice; *destellos blancos* = aterrice en este aeródromo y diríjase a la plataforma (permiso diferido); *pirotécnica roja* = no aterrice por el momento. En **tierra**: *verde fija* = autorizado para despegar; *roja fija* = alto; *destellos verdes* = autorizado para rodar; *destellos rojos* = apártese del área de aterrizaje; *destellos blancos* = regrese al punto de partida.
+* **Transmisión a ciegas**: Si solo falla el receptor, transmite posición e intenciones en la frecuencia correcta precediendo el mensaje con «Transmitiendo a ciegas debido a fallo del receptor», repítelo completo dos veces e indica siempre la **hora prevista de la siguiente transmisión**. Repítelo en cada cambio de tramo.
 :::

@@ -11,11 +11,12 @@ tarjetas:
     tipo: basica
     anverso: When do you declare **MAYDAY** (×3), and what does it do?
     reverso: |
-      **In grave and imminent danger with a risk to life** (fire, collision,
-      structural failure).
+      **In grave and/or imminent danger requiring immediate assistance**
+      (`SERA.14095(a)(1)(i)`: fire, collision, structural failure,
+      incapacitation).
 
       It gives absolute priority and imposes **total radio silence** on
-      everyone else.
+      everyone else until ATS transmits **“DISTRESS TRAFFIC ENDED”**.
 
   - id: cuando-pan-pan
     tipo: basica
@@ -37,11 +38,12 @@ tarjetas:
 
   - id: estructura-mensaje-emergencia
     tipo: basica
-    anverso: The structure of a distress or urgency message.
+    anverso: Preferred structure of a distress or urgency message.
     reverso: |
-      **WHOM** (station) + **WHO** (callsign) + **WHERE** (position) + **WHAT
-      IS HAPPENING** (problem) + **WHAT YOU REQUEST** (intentions and
-      assistance).
+      **WHOM** (station) + **WHO** (identification) + **WHAT IS HAPPENING**
+      (nature of distress/urgency) + **INTENTIONS** (pilot's intentions and
+      assistance) + **WHERE** (position, level/altitude and heading) +
+      **PERSONS ON BOARD (POB)** and other useful data (`SERA.14095`).
 
   - id: frecuencia-de-emergencia
     tipo: basica

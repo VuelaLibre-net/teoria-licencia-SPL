@@ -73,7 +73,8 @@ tarjetas:
     tipo: basica
     anverso: Diferencia de prioridad entre **socorro** y **urgencia**.
     reverso: |
-      **SOCORRO (Mayday)**: prioridad absoluta e impone **silencio total**.
+      **SOCORRO (Mayday)**: prioridad absoluta e impone **silencio total**
+      (frase oficial: *«CESE DE TRANSMITIR — MAYDAY»*).
       **URGENCIA (Pan Pan)**: pide prioridad, sin exigir silencio.
 
       Ante un Mayday ajeno, calla salvo que puedas asistir o retransmitir.
@@ -97,9 +98,10 @@ tarjetas:
     tipo: basica
     anverso: ¿Cómo se sabe que una radio cumple la canalización de **8,33 kHz**?
     reverso: |
-      **Por su marcado ETSO-C169a.**
+      **Por su marcado ETSO-2C169a** (o la revisión vigente **ETSO-2C169b**).
 
-      *Fundamento: Reglamento (UE) 1079/2012, que impone ese espaciado.*
+      *Fundamento: Reglamento de Ejecución (UE) 2023/1770 (`AUR.COM.3001`–`3005`),
+      que sustituyó al Reglamento (UE) 1079/2012.*
     etiquetas: [Normativa]
 
   - id: saludo-en-el-primer-contacto
@@ -111,6 +113,18 @@ tarjetas:
       No es fraseología OACI, que busca economía de palabras, pero al otro lado
       hay una persona. En frecuencia saturada o en emergencia, al grano.
     etiquetas: [Airmanship]
+
+  - id: correccion-y-repeticion-parcial
+    tipo: basica
+    anverso: ¿Qué fraseología se usa para **corregir un error** sobre la marcha o pedir una **repetición parcial**?
+    reverso: |
+      Para corregir sobre la marcha: **«Corrección»** (repitiendo el último
+      grupo correcto) o **«Corrección, repito…»**.
+
+      Para pedir sólo el fragmento perdido: **«Repita todo lo anterior a…»**,
+      **«Repita todo lo posterior a…»** o **«Repita entre… y…»**
+      (`SERA.14075(c)`).
+    etiquetas: [Normativa]
 
 
 # ==========================================================================

@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap02-comunicaciones-vfr.qmd
-origen-commit: 81e9b80
+origen-commit: 3644bb0
 ---
 
 # VFR communications
@@ -11,8 +11,6 @@ origen-commit: 81e9b80
 
 ### Blind broadcast at aerodromes without a control tower
 
-*At a field without a tower, the pilot acts as their own controller.*
-
 Most of the aerodromes that gliders fly from (club sites, forest strips, private aerodromes) are **uncontrolled aerodromes**. They operate in Class G airspace and there is no air traffic control (ATC) tower to clear you, separate you or give you headings.
 
 Here safety comes from the **blind broadcast**: you transmit your position, altitude and intentions on the field frequency so that everyone knows where you are. Nobody will give you permission to take off or land. You report, and you decide.
@@ -21,6 +19,10 @@ The basics:
 
 * **Whom you call**: the name of the aerodrome, not “Tower”. “Fuentemilanos, good morning…” (*Fuentemilanos, buenos días…*) or “Santa Cilia traffic…” (*Santa Cilia, tráfico…*)
 * **What you say**: callsign, position, altitude and intention. “…glider Echo Papa Echo, 5 minutes east of the field at 1,500 metres, will report joining the circuit.” (*…velero Eco Papa Eco, a 5 minutos al este del campo a 1.500 metros, notificaré entrando al circuito.*)
+
+::: {.callout-note title="Airmanship"}
+**Metres and feet in Spain:** many gliders have altimeters calibrated in **metres**, but VAC charts, CTR/TMA limits and ATC/FIS units in Spain work consistently in **feet (ft)** and flight levels (FL).^[AIP España, GEN 2.1-1.] When talking to a controlled Tower or FIS, always state your altitude in **feet** —multiply metres mentally by `3.3`, or keep a quick conversion table on your kneeboard. If you operate in metres at a local gliding site, state the unit explicitly: confusing metres and feet introduces a vertical error of a factor of `3.28`.
+:::
 
 ::: {.callout-important title="Regulation"}
 Even where a radio operator provides an AFIS (**Aerodrome Flight Information Service**) at a field, that operator **does not provide control**, only information (wind, runway in use, weather). The final decision and the responsibility for separation remain entirely with the pilot-in-command.
@@ -40,7 +42,7 @@ Three things you must not forget:
 A fatal mistake is to start a turn (for example, from base leg onto final) trusting only that “nobody has called their position on the radio”. Always make sure visually that the runway and the final approach are clear of traffic before you turn.
 :::
 
-![Listening to the frequency before arrival: over time, you have heard events 1, 2, 3 and so on.](imagenes/04-cap02-frecuencia-correcta.jpg){#fig-04-cap02-escucha-previa}
+![Listening to the frequency before arrival: calls from other traffic (1, 2 and 3) let you build a picture of the runway in use, the wind and the traffic density.](imagenes/04-cap02-frecuencia-correcta.jpg){#fig-04-cap02-escucha-previa}
 
 ### The right frequency at the right time
 
@@ -73,7 +75,7 @@ At fields with a lot of gliding activity, the glider circuit may be flown on one
 :::
 
 ::: {.callout-important title="Regulation"}
-Under the SERA Regulation (SERA.3210), the order of right of way, from highest to lowest, is: balloons > gliders > airships > power-driven aircraft. A glider has priority over every power-driven heavier-than-air aircraft and **gives way to balloons**. This priority applies in flight and around the aerodrome; it never justifies relaxing your active lookout.
+Under the European **SERA** Regulation,^[Commission Implementing Regulation (EU) No 923/2012 (*Standardised European Rules of the Air*), SERA.3210 and SERA.3210(c)(2)(iv).] the order of right of way, from highest to lowest, is: balloons > gliders > airships > power-driven aircraft. In addition, power-driven aircraft must give way to aircraft **towing other aircraft** or objects (such as a tug towing a glider). A glider has priority over every power-driven heavier-than-air aircraft and **gives way to balloons**. This priority applies in flight and around the aerodrome; it never justifies relaxing your active lookout.
 :::
 
 ::: {.callout-note title="Airmanship"}
@@ -82,19 +84,22 @@ SERA does not name paragliders and hang gliders in that hierarchy, but the prude
 
 ### Coordinating with the tug and the winch
 
-The launch has no equivalent in any other kind of aviation: your take-off depends on coordinating with someone outside the aircraft, and doing it well makes all the difference.
+The launch has no equivalent in any other kind of aviation: your take-off depends on coordinating with someone outside the aircraft. A misunderstanding here happens in seconds and close to the ground.
 
 #### Winch launch
 
 If the field has air-to-ground radio with the winch, the sequence is:
 
 1. Canopy closed, aircraft ready. You transmit:
-  
-  “Winch, glider EC-DPE, dual, ready to take up slack.” (*Torno, velero EC-DPE, doble mando, listo para tensar.*)
+
+    “Winch, glider EC-DPE, dual, ready to take up slack.” (*Torno, velero EC-DPE, doble mando, listo para tensar.*)
+
 2. The operator takes up the slack gently. Airbrakes closed, wings level, you confirm:
-  
-  “All out, all out, all out.” (*Remolcando, remolcando, remolcando.*) The winch applies full power.
+
+    “All out, all out, all out.” (*Remolcando, remolcando, remolcando.*) The winch applies full power.
+
 3. When you release the cable: “Glider released, Echo Papa Echo.” (*Velero libre, Eco Papa Eco.*)
+
 4. If something goes wrong: “Stop winch, stop winch, stop winch.” (*Stop torno, stop torno, stop torno.*)
 
 Without air-to-ground radio, the **wing runner** coordinates with visual signals:
@@ -150,19 +155,25 @@ A clearance to “line up” or “line up and wait” on the active runway **ne
 
 ### The flight plan (FPL)
 
-To enter airspace where you receive an air traffic control service (classes B, C and D, or any controlled aerodrome), you must file a **Flight Plan (FPL)** with the relevant ATS units, ahead of the estimated off-block time (EOBT) by the period set in the AIP-España and the aerodrome VAC. Class E is the exception within controlled airspace: VFR flights receive no control service there, so they need no flight plan, radio or clearance (SERA.4001(b)).
+You must file a **flight plan (FPL)** with the relevant ATS units in three cases:^[SERA.4001(b).]
 
-A glider nearly always flies in Class G. But if you need to cross a CTR or enter airspace where you will be controlled, file the FPL in good time. The deadlines and formats are in the AIP-España (ENR 1.10) and are binding, so check them before every flight that involves controlled airspace.
+* When entering airspace where an air traffic control service is provided (classes B, C and D, or any controlled aerodrome).
+* When crossing an international border.
+* When flying within areas or along routes designated to facilitate flight information, alerting and search and rescue.
+
+The general minimum deadline for controlled or cross-border flights is **at least 60 minutes** before estimated off-block time (EOBT).^[AIP España, ENR 1.10.] Class E is the exception within controlled airspace: VFR flights receive no control service there, so they need no flight plan, radio or clearance.
+
+A glider nearly always flies in Class G, but if you need to cross a CTR or enter airspace where you will be controlled, file the FPL in good time.
 
 ::: {.callout-note title="Airmanship"}
-If you unexpectedly need to enter controlled airspace without a flight plan, you can file one in the air (AFIL, Airborne Flight Plan) by calling the ATC unit on the radio and giving the aircraft type, position, intentions and estimated times. This option depends on the availability of the service and on the controller's workload.
+If you unexpectedly need to enter controlled airspace without a flight plan, you can file one in the air (**AFIL**, *Airborne Flight Plan*) by calling the ATS unit on the radio and giving the aircraft type, position, intentions and estimated times. An AFIL must be transmitted **at least 10 minutes before** the estimated time of entering the control area or crossing an airway or advisory route.^[SERA.4001(d)(4); AIP España, ENR 1.10.] This option also depends on service availability and controller workload.
 :::
 
 ::: {.callout-important title="Regulation"}
-The exact deadlines for filing a flight plan are set out in **AIP-España ENR 1.10** and may vary with the type of operation and the ATC unit. Check it before every flight that involves controlled airspace; failing to comply may lead to the clearance being refused.
+The exact deadlines for filing a flight plan are set out in **AIP España ENR 1.10** and may vary with the type of operation and the ATC unit. Check it before every flight that involves controlled airspace; failing to comply may lead to the clearance being refused.
 :::
 
-![Visual reporting points (VFR) in a CTR](imagenes/04-cap02-puntos-notificacion.jpg){#fig-04-cap02-puntos-notificacion}
+![Visual reporting points (VFR) in the Salamanca/Matacán (LESA) CTR. Excerpt from the official *AIP Spain AD 2-LESA VAC 1.1* chart (ENAIRE, WEF 04-SEP-25, AIRAC AMDT 08/25); for training only, not for navigation.](imagenes/04-cap02-puntos-notificacion.png){#fig-04-cap02-puntos-notificacion}
 
 ### Visual reporting points
 
@@ -173,6 +184,7 @@ These are the **visual reporting points**: physical references on the ground (a 
 Call the Tower 3 to 5 minutes before you reach the CTR entry point:
 
 — “Jerez Tower, EC-DPE, over point Sierra at 1,000 feet, to enter the zone and land.” (*Jerez Torre, EC-DPE, sobre punto Sierra a 1000 pies, para entrar en zona y aterrizar.*)
+
 — “EC-DPE, cleared to enter the zone via point Sierra at 1,000 feet or below, report right-hand downwind runway 02.” (*EC-DPE, autorizado a entrar en zona por punto Sierra a 1000 pies o inferior, notifique viento en cola derecha pista 02.*)
 
 From then on you follow the Tower's instructions on altitude and route. No improvising.
@@ -196,7 +208,7 @@ If a controller's instruction includes a landing or take-off runway clearance, a
 
 ### Phraseology exercises
 
-In communications, theory is not enough: you have to practise the voice. Work out these transmissions before looking at the solution; imagine you are the glider **EC-EPE**, “Echo Papa Echo” (*Eco Papa Eco*).
+In communications, theory is not enough: you have to practise the voice. Work out these transmissions before looking at the solution; imagine you are the glider **EC-DPE**, “Echo Papa Echo” (*Eco Papa Eco*).
 
 ::: {.ejercicio}
 **Exercise 1 — Reading back a clearance.**
@@ -211,7 +223,7 @@ The Tower tells you: “Echo Papa Echo, taxi to holding point runway 30, QNH 101
 
 You are going to enter the CTR of a controlled aerodrome from visual reporting point November. Put these elements of your initial call in order and complete them: intentions, callsign, position and altitude, and whom you are calling.
 
-**Solution.** The order is **whom → who I am → where I am → what I want**: “[Aerodrome] Tower, Echo Papa Echo, glider, over November, 900 metres QNH, request entry to the CTR for transit southbound.” (*Torre de [aeródromo], Eco Papa Eco, planeador, sobre November, 900 metros QNH, solicito entrada al CTR para tránsito hacia el sur.*) Wait for the clearance before entering the CTR: in controlled airspace you go in with a clearance, not on your own initiative.
+**Solution.** The order is **whom → who I am → where I am → what I want**: “[Aerodrome] Tower, Echo Charlie Delta Papa Echo, glider, over November, 3,000 feet QNH, request entry to the CTR for transit southbound.” (*Torre de [aeródromo], Eco Charlie Delta Papa Eco, planeador, sobre November, 3.000 pies QNH, solicito entrada al CTR para tránsito hacia el sur.*) Wait for the clearance before entering the CTR: in controlled airspace you go in with a clearance, not on your own initiative (and with full callsign on first contact).
 :::
 
 ::: {.ejercicio}
@@ -238,7 +250,7 @@ What you can ask for or receive:
 
 To make contact, tune the “Information” frequency for your area (**Madrid Información**, **Zaragoza Información**…) and identify yourself with your callsign, aircraft type, position, route and what you need:
 
-“Madrid Information, glider EC-DPE, over the Sierra de Ayllón at 2,000 metres, heading south towards Fuentemilanos, request traffic information.” (*Madrid Información, velero EC-DPE, sobre la sierra de Ayllón a 2000 metros, rumbo sur hacia Fuentemilanos, solicito información de tráfico.*)
+“Madrid Information, glider EC-DPE, over the Sierra de Ayllón at 6,500 feet QNH, heading south towards Fuentemilanos, request traffic information.” (*Madrid Información, velero EC-DPE, sobre la sierra de Ayllón a 6.500 pies QNH, rumbo sur hacia Fuentemilanos, solicito información de tráfico.*)
 
 ::: {.callout-note title="Airmanship"}
 On gliding **cross-country** flights, listening out on the relevant regional FIS frequency adds an extra layer of safety, especially on days with thunderstorm development, when real-time weather information is critical. Being in contact with FIS also speeds up the activation of the Search and Rescue (SAR) services if you land out away from an aerodrome.
@@ -253,11 +265,11 @@ When you need to change frequency, there are two cases (@fig-04-cap02-cambio-fre
 * **If you are under ATC control**: ask for permission. “Tower, EC-DPE, request to leave the frequency for club operations on 123.400” (*Torre, EC-DPE, solicito abandonar frecuencia para pasar a operaciones de club en 123.400*).
 * **If you are on an Information (FIS) frequency**: it is not control, so you just tell them. “Madrid Information, EC-DPE, leaving your frequency for Fuentemilanos 123.500. Good day” (*Madrid Información, EC-DPE, abandonamos su frecuencia para pasar con Fuentemilanos 123.500. Buen día*).
 
-![An orderly transition between units and frequencies](imagenes/04-cap02-cambio-frecuencia.jpg){#fig-04-cap02-cambio-frecuencia}
+![An orderly transition between units and frequencies.](imagenes/04-cap02-cambio-frecuencia.jpg){#fig-04-cap02-cambio-frecuencia}
 
 ### The transponder en route: the squawk code
 
-If your glider has a **transponder**, it transmits a four-digit code (*squawk*) that ATC uses to identify you on the screen. In VFR, the default code is **7000**, unless ATC assigns you a different one. You will find the emergency codes in chapter 7.
+If your glider has a **transponder**, it transmits a four-digit code (*squawk*) that ATC uses to identify you on the screen. In VFR, the default code is **7000**, unless ATC assigns you a different one. You will find the emergency codes in chapters 5 and 6.
 
 ::: {.callout-important title="Regulation"}
 Codes 7600 (radio failure) and 7700 (emergency) trigger immediate alerts at every control centre. Select them only when that situation is real, and take great care when changing code so as not to set them off by accident.
@@ -284,22 +296,22 @@ RMZs are governed by the SERA Regulation, which allows a Member State to set rad
 
 **At uncontrolled aerodromes**
 
-* **Blind broadcast**: at a field without a tower, you are the controller. Broadcast your position and intentions “into the air”. “Fuentemilanos traffic, glider EC-BRT, downwind runway 34” (*Fuentemilanos, velero EC-BRT, viento en cola pista 34*).
+* **Blind broadcast**: at a field without a tower, you are the controller. Broadcast your position and intentions “into the air”. “Fuentemilanos traffic, glider EC-DPE, downwind runway 34” (*Fuentemilanos, velero EC-DPE, viento en cola pista 34*).
 * **See and avoid**: the radio helps, but your eyes are in charge. Do not assume everyone has a radio or has heard you. Actively look for other traffic.
 * **The right frequency**: tune the field frequency 10 minutes before arrival. Listening to others will tell you the runway in use, the wind and the traffic density.
 * **Standard circuit**: unless told otherwise, the circuit is left-hand. Report: joining, downwind, base and final.
-* **Launch (winch/tug)**: on the winch: “ready, take up slack” (*listo, tensando*) → “all out” ×3 (*remolcando*) → “cable released” (*cable libre*). To abort: “stop winch” ×3 (*stop torno*). Failure at low height (below 150 m on the winch): straight ahead, never turn back.
+* **Launch (winch/tug)**: on the winch: “ready to take up slack” (*listo para tensar*) → “all out” ×3 (*remolcando*) → “glider released” (*velero libre*). To abort: “stop winch” ×3 (*stop torno*). Failure at low height (below 150 m on the winch): straight ahead, never turn back.
 
 **At controlled aerodromes**
 
 * **Clearance**: in controlled airspace, the Tower's word is law. You need an explicit clearance for everything: start-up, taxi, take-off, entering the zone. If you do not hear “cleared” (*autorizado*), do not move.
-* **Flight plan (FPL)**: your entry ticket. File it at least 60 minutes in advance; the exact deadlines are in AIP-España ENR 1.10.
-* **Reporting points**: the visual entry and exit gates to the CTR (Sierra, North, Echo…). Know them well on the VAC and report over them accurately.
+* **Flight plan (FPL)**: your entry ticket. File it at least 60 minutes in advance (or AFIL at least 10 minutes before entering a control area); exact deadlines in AIP España ENR 1.10.
+* **Reporting points**: the visual entry and exit gates to the CTR (**Sierra**, **November**, **Echo**…). Know them well on the VAC and report over them accurately (in feet when talking to Tower or FIS).
 * **Read back everything**: vital in controlled airspace. Repeat every instruction, without the wind and with your callsign at the end. “Cleared to land runway 36, Echo Papa Echo” (*Autorizado a aterrizar pista 36, Eco Papa Eco*).
 
 **With ATC, en route**
 
 * **Flight Information Service (FIS)**: an advisory service, not a control service. They tell you about traffic and weather (workload permitting), but separation is still your responsibility. “For information, contact Madrid Information…” (*Para información, contacte con Madrid Información…*).
-* **Changing frequency**: never “vanish” from a controlled or information frequency. Ask for the change or report that you are leaving the frequency. “Madrid, EC-DPE, changing to club frequency 123.500” (*Madrid, EC-DPE, paso a frecuencia de club 123.500*).
-* **Transponder en route**: if you have a transponder, the default VFR code is **7000**. Emergencies: **7700** (active emergency, **Mayday**) and **7600** (radio failure, see chapter 7). Use them only in a real emergency.
+* **Changing frequency**: never “vanish” from a controlled or information frequency. Ask for the change or report that you are leaving the frequency. “Madrid, EC-DPE, changing to club frequency 123.500” (*Madrid, EC-DPE, paso a frecuencia de club 123,500*).
+* **Transponder en route**: if you have a transponder, the default VFR code is **7000**. Emergencies: **7700** (active emergency, **Mayday**; see chapter 6) and **7600** (radio failure; see chapter 5). Use them only in a real emergency.
 :::

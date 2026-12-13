@@ -13,8 +13,9 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué banda usa la voz aeronáutica y con qué espaciado de canal en Europa?
     reverso: |
-      **VHF, 118-136,975 MHz, con espaciado de 8,33 kHz** (Reglamento UE
-      1079/2012).
+      **VHF, 117,975–137 MHz** (canales de voz de `118,000` a `136,975 MHz` en
+      25 kHz y hasta el canal `136,990` en 8,33 kHz), **con espaciado de
+      8,33 kHz** (Reglamento de Ejecución (UE) 2023/1770).
 
       La norma internacional de referencia es el **Anexo 10 de la OACI**
       (volumen II).
@@ -31,8 +32,10 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué es obligatorio **colacionar**?
     reverso: |
-      Autorizaciones, rumbos y altitudes, pista en uso, **QNH**, cambios de
-      frecuencia, transferencias ATC y el código de transpondedor asignado.
+      Autorizaciones de ruta y de pista (incluido espera a distancia y
+      retroceso), rumbos, velocidades y altitudes/FL, pista en uso, **QNH y
+      niveles de transición**, cambios de frecuencia, transferencias ATC y
+      código de transpondedor asignado (`SERA.8015(e)`).
 
   - id: recibido-no-sustituye-colacion
     tipo: basica
@@ -58,10 +61,11 @@ tarjetas:
 
   - id: conservacion-de-grabaciones
     tipo: basica
-    anverso: ¿Cuánto se conservan las comunicaciones grabadas?
+    anverso: ¿Cuánto se conservan las comunicaciones grabadas y qué norma lo exige?
     reverso: |
-      **Un mínimo de 30 días**, e indefinidamente si son relevantes para una
-      investigación o reclamación.
+      **Un mínimo de 30 días**, y más tiempo si son relevantes para una
+      investigación o reclamación (**Reglamento de Ejecución (UE) 2017/373,
+      `ATS.OR.455`**).
     etiquetas: [Normativa]
 
   - id: disciplina-de-radio
@@ -78,14 +82,22 @@ tarjetas:
     tipo: basica
     anverso: ¿Cómo se transmiten los **números** por radio?
     reverso: |
-      **Dígito a dígito** («tres cuatro», nunca «treinta y cuatro»), salvo
-      centenas y miles exactos, que van como unidades («dos mil seiscientos»).
+      **Dígito a dígito** («tres cuatro», nunca «treinta y cuatro»).
+
+      **Siempre dígito a dígito** (`SERA.14035(a)(1)`): distintivo de llamada,
+      rumbo, viento y pista («dos cero cero», nunca «doscientos»). Centenas y
+      miles redondos se dicen como unidades en altitudes, alturas de nubes,
+      visibilidad y RVR («dos mil seiscientos»), y también en `1.000 hPa`,
+      niveles de vuelo en centenas (`FL 100`) y transpondedor en millares
+      (`7000`).
 
   - id: transmision-de-frecuencias
     tipo: basica
-    anverso: ¿Cómo se dicen las **frecuencias**, y qué se hace antes de cambiar?
+    anverso: ¿Cómo se dicen los **canales VHF**, y qué se hace antes de cambiar?
     reverso: |
-      **Con «coma»: «uno dos cuatro coma cuatro cero».**
+      **Con «coma» (`SERA.14035(a)(6)`):** **4 dígitos** si el 5.º y el 6.º son
+      cero (`124,400` → «uno dos cuatro coma cuatro») y **6 dígitos** en el
+      resto (`123,375`, `118,005`, `118,050`).
 
       Y **colaciona siempre el nuevo canal completo** antes de abandonar la
       frecuencia.
@@ -95,7 +107,7 @@ tarjetas:
     tipo: basica
     anverso: ¿Cuándo se puede abreviar la **matrícula**?
     reverso: |
-      **Sólo cuando la torre la haya usado abreviada primero.**
+      **Sólo cuando la dependencia la haya usado abreviada primero.**
 
       El primer contacto va siempre con la matrícula completa en fonético.
 

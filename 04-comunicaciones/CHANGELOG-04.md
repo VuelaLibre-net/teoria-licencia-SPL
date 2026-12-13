@@ -16,20 +16,111 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0-rc.19] — 13 de diciembre de 2026
+
+**Qué releer:** auditoría completa del libro 04 (`cap01`–`cap07`, apéndices y glosario): Reg. (UE) 2023/1770 y `ETSO-2C169a/b`, transmisión de números y canales VHF (`SERA.14035`), abreviación de indicativos (`SERA.14050`), señales luminosas y fallo de radio (`SERA.14083`/`14085`), transpondedor (`SERA.13001`, `ENR 6.11`), emergencias con POB (`SERA.14095`), notas normativas al pie y las 7 figuras sustituidas (`TEC-01`–`TEC-05`).
+
 ### Corregido
 
+* **cap01, cap03, cap07, Glosario y mazos Anki (`NOR-01`)** — se sustituye el derogado Reglamento
+  (UE) n.º 1079/2012 por el vigente Reglamento de Ejecución (UE) 2023/1770 (`AUR.COM.3001`–`3005`),
+  se precisa que la exención VFR española expiró el 1 de enero de 2023 (`AIP España ENR 1.8-1`), y
+  se corrige el estándar europeo de radios 8,33 kHz de `ETSO-C169a` a **`ETSO-2C169a`** (o su
+  revisión vigente **`ETSO-2C169b`**).
+* **cap01 y mazo Anki (`NOR-02`)** — se explicitan las magnitudes que se transmiten siempre dígito
+  a dígito (`SERA.14035(a)(1)`: distintivo de llamada, rumbo, viento y pista) frente a las que
+  admiten centenas y millares redondos (`SERA.14035(a)(2)`), y se corrige la transmisión de canales
+  VHF a la regla de 4 dígitos si el 5.º y el 6.º son cero y 6 dígitos en el resto
+  (`SERA.14035(a)(6)`).
+* **cap03 (`NOR-03`)** — se corrige la regla de abreviación de indicativos al primer carácter de la
+  matrícula seguido de al menos las dos últimas letras (`SERA.14050(b)(1)`) y se corrige el ejemplo
+  de colación (`Delta Alfa Victor`, sin colacionar el viento).
+* **cap05 y mazo Anki (`NOR-04`)** — se corrige el acuse de recibo de señales luminosas en vuelo
+  conforme a `SERA Apéndice 1, §3.1.2`: alabeo diurno **excepto en tramos base y final**, dos
+  destellos nocturnos, y movimiento de alerones o timón de dirección sólo en tierra.
+* **cap05, Glosario y mazo Anki (`NOR-05`)** — se incorporan los intentos previos de contacto por
+  todos los medios disponibles (`SERA.14083(a)`), la nota de autorización diferida en destellos
+  verdes y blancos (`SERA Apéndice 1, Tabla AP 1-1`) y la obligación de indicar la hora prevista de
+  la siguiente transmisión en transmisión a ciegas (`SERA.14085(b)(2)`).
+* **cap07 y mazo Anki (`NOR-06`)** — se precisan las zonas obligatorias de transpondedor en España
+  (`AIP España ENR 1.6`, carta `ENR 6.11`), la obligación general de llevarlo encendido si está
+  instalado y operativo (`SERA.13001(a)`) y la exención por suministro eléctrico limitado fuera de
+  zonas obligatorias (`SERA.13001(c)`).
+* **cap01, cap02 y cap03 (`COH-01`)** — se corrigen cuatro remisiones internas rotas tras la
+  renumeración a siete capítulos (`capítulo 9` → `capítulo 7` y `ver cap. 7` → `ver cap. 5`).
+* **cap04, figura de viento magnético y geográfico (`TEC-02`)** — se sustituye la figura generada
+  por IA (`04-cap04-viento-mag-geo.jpg`) por un diagrama programático en
+  `tools/figuras/04_comunicaciones.py` (`04-cap04-viento-mag-geo.png`) con rosa exacta cada 10°,
+  vector de viento entrante y arco de declinación acotado en el Norte.
+* **cap02 y cap07, figuras graves (`TEC-01`, `TEC-03`, `TEC-04`)** — se activa el filtro
+  `figura-corregir.lua` en `_quarto.yml` y se marcan con `.corregir` las tres figuras manuales
+  prioritarias mientras se rehacen.
+* **cap01, cap03, cap07, Glosario y Anki (`NOR-07`)** — se actualiza la banda VHF aeronáutica a
+  `117,975–137,000 MHz` (canales hasta `136,975 MHz` en 25 kHz y hasta `136,990` en 8,33 kHz).
+* **cap01, Glosario y Anki (`NOR-08`, `NOR-09`)** — se atribuye la colación a `SERA.8015(e)`
+  (añadiendo autorizaciones de ruta, espera a distancia y niveles de transición), las grabaciones de
+  30 días al Reg. (UE) 2017/373 (`ATS.OR.455`) y el AIREP exclusivamente a `SERA.12005`; se precisa
+  el sufijo «Radio» frente a dependencias ATS (`cap01`) y «zona de control (CTR)» (`cap02`).
+* **cap02, cap07 y Anki (`NOR-10`)** — se incorporan al cuerpo de `cap02` los plazos FPL (60 min) y
+  AFIL (10 min, `SERA.4001(d)(4)` / `AIP ENR 1.10`); en `cap07` se añade la exclusión de aeródromos
+  de uso público (`AD 1.3-1`) en la exención de 25 kHz, se retira la atribución falsa a `GEN 3.4` y
+  se aclara el ámbito local de las frecuencias y el uso oficial de `123,450 MHz`.
+* **cap03, cap06 y Anki (`NOR-11`)** — se corrige el literal de silencio radio a `CESE DE
+  TRANSMITIR — MAYDAY`, se alinea la estructura de llamada de emergencia al orden preferente de
+  `SERA.14095(b)(1)(ii)` recuperando «personas a bordo» en resumen y Anki, se ajusta la definición
+  de MAYDAY y se incorpora la cancelación de emergencia y `TRÁNSITO DE SOCORRO TERMINADO`
+  (`DISTRESS TRAFFIC ENDED`).
+* **cap01–cap07 y Anki (`PED-01`, `PED-02`, `PED-03`, `SYL-01`, `COH-02`, `COH-03`, `TEC-05`)** — se
+  añaden 8 ejercicios prácticos (`cap01`, `cap03`, `cap05`, `cap06`), recuadro de convivencia
+  metros/pies unificando a pies las llamadas ATC/FIS, fraseología ampliada (`SERA.14045`/`14075`),
+  ejemplos de ATIS (en inglés según `AIP GEN 3.4`) y AIREP especial, vocabulario de nubes/techo,
+  fórmula VHF de dos estaciones elevadas $1{,}23(\sqrt{H_1}+\sqrt{H_2})$ y nota sobre fibra de
+  carbono; se alinean post-it y Anki (unidades `[NM]`/`[pies]`, CAVOK completo, señales luminosas
+  completas, `November`, `EC-DPE`, torno y `SERA.3210(c)(2)(iv)`), se unifica el tuteo, se citan
+  `@fig-04-cap06-interceptacion-serie1` y `@tbl-tabla-alfabeto-fonetico`, se sangra la lista de
+  interceptación y se marcan con `.corregir` las seis figuras de `TEC-05`.
+* **cap01–cap07 y apéndices (`ED-02`)** — grafía oficial `Echo` en tabla fonética, matiz
+  `AFIRMO`/`AFIRMA`, unificación de coma decimal y comillas latinas `«…»`, retirada de caracteres
+  invisibles `U+200B`, erratas menores (`delegues`, `aéreas`, `de Gredos`), definición exacta de
+  QFU en `apendice-codigos-q` y título + formato oficial de examen (`10 preguntas, 20 min`,
+  `AMC1 SFCL.135(b)–(c)`) en `apendice-syllabus`.
 * **cap04, VOLMET, y su glosario y tarjeta Anki** — decía que difunde «METAR, TAF y SIGMET».
   El VOLMET español difunde el informe MET, el QNH y la tendencia (AIP España GEN 3.5, §7); en
   otros países puede incluir también TAF y SIGMET. Encontrado en la auditoría del libro 03.
 * **cap04, validez del SIGMET** — las 6 horas no son para «zonas oceánicas», sino para cenizas
   volcánicas y ciclones tropicales (Reglamento de Ejecución (UE) 2017/373, MET.OR.250). Encontrado
   en la auditoría del libro 03.
+* **cap02, figura de puntos de notificación visual (`TEC-01`)** — se sustituye
+  `04-cap02-puntos-notificacion.jpg` por un recorte oficial anotado en PNG de la carta
+  *AIP España AD 2-LESA VAC 1.1* (`ENAIRE, WEF 04-SEP-25, AIRAC AMDT 08/25`, solo uso didáctico) con
+  los cinco puntos de notificación visual resaltados (`N`, `N-1`, `S`, `E`, `E-1`), retirando la
+  marca `.corregir` en español e inglés.
+* **cap01–cap04, cap06 y cap07, cierre de ilustraciones (`TEC-03`, `TEC-04`, `TEC-05`)** — se
+  sustituyen en español e inglés `04-cap02-frecuencia-correcta.jpg` (vista desde cabina de planeador
+  con `123.500`, pista 27 a izquierdas y matrículas `EC-…`), `04-cap07-bloqueo-montana.jpg`
+  (propagación VHF rectilínea y relé aéreo), `04-cap04-atis-escucha.jpg` (cabina de planeador,
+  `118.905` y `EC-DPE`), `04-cap04-qnh-qfe.png` (planeador en tierra a 2.000 ft y altímetros con
+  ventanilla Kollsman) y `04-cap06-estructura-emergencia.jpg` (6 bloques según
+  `SERA.14095(b)(1)(ii)` con POB); revisadas `04-cap01-disciplina-radio.jpg`,
+  `04-cap02-cambio-frecuencia.jpg` y `04-cap03-luz-tx.jpg` (se mantienen en español y se actualizan
+  en inglés). Retiradas todas las marcas `.corregir` y el filtro `figura-corregir.lua` de
+  `_quarto.yml`.
+* **cap02 y cap04** — se corrige la remisión residual de códigos de emergencia en `cap02`
+  (`capítulo 7` → `capítulos 5 y 6`) y la glosa de `FEW` en la lectura rápida del ATIS de `cap04`
+  («nubes dispersas» → «pocas nubes», coherente con la tabla de octas).
 * **Glosario, TAF** — en España sólo se emiten TAF de 24 y 30 horas, renovados cada 6 horas (AIP
   España GEN 3.5). La entrada es común con el libro 03. Hallazgo TEC-34 de la auditoría del libro
   03.
 
 ### Cambiado
 
+* **cap01–cap07 y Anki (`cap01.yml`, `cap02.yml`)** — se trasladan a notas al pie homogéneas los
+  artículos, apartados, reglamentos y referencias del AIP en los siete capítulos (sin duplicarlos en
+  ejercicios ni en el resumen `.postit`), se desdensifican los bloques normativos más largos
+  (excepciones de transmisión de números en `cap01`, plan de vuelo en `cap02`, exención de 8,33 kHz
+  y obligatoriedad del transpondedor en `cap07`) y se unifican la cursiva en extranjerismos y las
+  mayúsculas españolas, sin alterar obligaciones, cifras ni excepciones. En Anki, ajustes menores en
+  `matricula-abreviada` («dependencia») y `no-esfumarse-de-una-frecuencia` (`123,500`).
 * **Reconocimientos (preliminares)** — se explica qué significa la marca ✓: quien la lleva ha
   revisado el libro con criterio de instructor, lo que no certifica cada afirmación técnica ni
   normativa. La frase de los autores de los manuales clásicos se separa de la lista de revisores.
@@ -40,6 +131,15 @@ rompe la compilación.
 * **Bibliografía, anexos de la OACI** — el Anexo 3 (servicio meteorológico para la navegación
   aérea) pasa a la lista de los más relevantes para el piloto de planeador. Común a los nueve
   libros. Hallazgo PED-12 de la auditoría del libro 03.
+
+### Maqueta y producción
+
+* **Bloque `.postit` (PDF)** — `_extensions/orange-book-es/postit.lua` envuelve el título y los
+  subtítulos en negrita del `.postit` con `block(sticky: true)` para evitar títulos viudos al final
+  de página (común a los nueve libros).
+* **cap02, cap03, cap04 y cap06** — corregida la sangría de la lista numerada de lanzamiento con
+  torno en `cap02` y separados en párrafos los diálogos y ejemplos de radio para evitar que se
+  fundan en un solo bloque en el PDF.
 
 ## [1.0-rc.18] — 21 de noviembre de 2026
 

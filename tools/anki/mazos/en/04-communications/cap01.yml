@@ -11,8 +11,9 @@ tarjetas:
     tipo: basica
     anverso: Which band does aeronautical voice use, and with what channel spacing in Europe?
     reverso: |
-      **VHF, 118–136.975 MHz, with 8.33 kHz spacing** (Regulation (EU)
-      No 1079/2012).
+      **VHF, 117.975–137 MHz** (voice channels `118.000–136.975 MHz` in 25 kHz
+      and up to channel `136.990` in 8.33 kHz), **with 8.33 kHz spacing**
+      (Commission Implementing Regulation (EU) 2023/1770).
 
       The international reference standard is **ICAO Annex 10**
       (Volume II).
@@ -29,8 +30,10 @@ tarjetas:
     tipo: basica
     anverso: What must you **read back**?
     reverso: |
-      Clearances, headings and altitudes, runway in use, **QNH**, frequency
-      changes, ATC transfers and the assigned transponder code.
+      Route and runway clearances (including holding short and backtracking),
+      headings, speeds and altitudes/FLs, runway in use, **QNH and transition
+      levels**, frequency changes, ATC transfers and the assigned transponder
+      code (`SERA.8015(e)`).
 
   - id: recibido-no-sustituye-colacion
     tipo: basica
@@ -56,10 +59,11 @@ tarjetas:
 
   - id: conservacion-de-grabaciones
     tipo: basica
-    anverso: How long are recorded communications kept?
+    anverso: How long are recorded communications kept, and under which rule?
     reverso: |
-      **At least 30 days**, and indefinitely if they are relevant to an
-      investigation or a claim.
+      **At least 30 days**, and longer if relevant to an investigation or a
+      claim (**Commission Implementing Regulation (EU) 2017/373,
+      `ATS.OR.455`**).
     etiquetas: [Regulation]
 
   - id: disciplina-de-radio
@@ -76,15 +80,21 @@ tarjetas:
     tipo: basica
     anverso: How are **numbers** transmitted on the radio?
     reverso: |
-      **Digit by digit** (*«tres cuatro»*, “three four”, never *«treinta y
-      cuatro»*), except whole hundreds and thousands, which are said as units
-      (*«dos mil seiscientos»*, “two thousand six hundred”).
+      **Digit by digit** (“three four”, never “thirty-four”).
+
+      **Always digit by digit** (`SERA.14035(a)(1)`): callsign, heading, wind
+      and runway (“two zero zero”, never “two hundred”). Whole hundreds and
+      thousands are said as units for altitudes, cloud heights, visibility and
+      RVR (“two thousand six hundred”), as well as `1,000 hPa`, whole-hundred
+      flight levels (`FL 100`) and whole-thousand squawks (`7000`).
 
   - id: transmision-de-frecuencias
     tipo: basica
-    anverso: How are **frequencies** said, and what do you do before changing?
+    anverso: How are **VHF channels** said, and what do you do before changing?
     reverso: |
-      **With *«coma»* (“decimal”): *«uno dos cuatro coma cuatro cero»*.**
+      **With “decimal” (*coma*, `SERA.14035(a)(6)`):** **4 digits** when the
+      5th and 6th digits are zero (`124.400` → “one two four decimal four”)
+      and **6 digits** otherwise (`123.375`, `118.005`, `118.050`).
 
       And **always read back the full new channel** before leaving the
       frequency.
@@ -94,7 +104,7 @@ tarjetas:
     tipo: basica
     anverso: When may you abbreviate the **registration**?
     reverso: |
-      **Only once the tower has used it in abbreviated form first.**
+      **Only once the ATS unit has used it in abbreviated form first.**
 
       First contact is always made with the full registration in phonetics.
 

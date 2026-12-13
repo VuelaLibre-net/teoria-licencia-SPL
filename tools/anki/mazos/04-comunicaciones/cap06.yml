@@ -13,10 +13,13 @@ tarjetas:
     tipo: basica
     anverso: ¿Cuándo se declara **MAYDAY** (×3) y qué efecto tiene?
     reverso: |
-      **Ante peligro grave e inminente con riesgo vital** (fuego, colisión,
-      fallo estructural).
+      **Ante peligro grave y/o inminente con necesidad de ayuda inmediata**
+      (`SERA.14095(a)(1)(i)`: fuego, colisión, fallo estructural,
+      incapacitación).
 
-      Da prioridad absoluta e impone **silencio total de radio** al resto.
+      Da prioridad absoluta e impone **silencio total de radio** al resto hasta
+      que el ATS emita **«TRÁNSITO DE SOCORRO TERMINADO»** (*DISTRESS TRAFFIC
+      ENDED*).
 
   - id: cuando-pan-pan
     tipo: basica
@@ -38,10 +41,12 @@ tarjetas:
 
   - id: estructura-mensaje-emergencia
     tipo: basica
-    anverso: Estructura del mensaje de socorro o urgencia.
+    anverso: Estructura preferente del mensaje de socorro o urgencia.
     reverso: |
-      **A QUIÉN** (estación) + **QUIÉN** (indicativo) + **DÓNDE** (posición) +
-      **QUÉ PASA** (problema) + **QUÉ SOLICITA** (intenciones y asistencia).
+      **A QUIÉN** (estación) + **QUIÉN** (identificación) + **QUÉ PASA**
+      (naturaleza del peligro/urgencia) + **INTENCIONES** (del piloto y
+      asistencia) + **DÓNDE** (posición, nivel/altitud y rumbo) + **PERSONAS A
+      BORDO (POB)** y otros datos útiles (`SERA.14095`).
 
   - id: frecuencia-de-emergencia
     tipo: basica

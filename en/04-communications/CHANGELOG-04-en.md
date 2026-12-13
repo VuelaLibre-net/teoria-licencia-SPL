@@ -13,15 +13,30 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
-**What to reread:** **cap04, VOLMET and SIGMET**, and the glossary entries *TAF* and *VOLMET*.
+## [0.8.4] — 13 December 2026
+
+**What to reread:** full December 2026 audit of Book 04 (`cap01`–`cap07`, glossary and appendices): Reg. (EU) 2023/1770 and `ETSO-2C169a/b`, `SERA.14035` number/channel rules, `SERA.14050` callsigns, `SERA.14083`/`14085` comms failure, `SERA.13001`/`ENR 6.11` transponder, `SERA.14095` emergencies with POB, regulatory footnotes, and the replaced illustrations (`TEC-01`–`TEC-05`).
 
 ### Fixed
 
+* **cap01–cap07, glossary, appendices and Anki (December 2026 audit, phases 1–5)** — ported all Spanish audit fixes: Regulation (EU) 2023/1770 (`AUR.COM.3001`–`3005`) and `ETSO-2C169a`/`b` (`NOR-01`); `SERA.14035` number and 4/6-digit VHF channel rules (`NOR-02`); `SERA.14050` callsign abbreviation and readback (`NOR-03`); light-signal acknowledgement excluding base and final (`NOR-04`); `SERA.14083` contact attempts, deferred landing-clearance note and `SERA.14085` next-transmission time (`NOR-05`); `SERA.13001(a)`/`(c)` and `AIP ENR 1.6` / `ENR 6.11` transponder rules (`NOR-06`); `117.975–137 MHz` band, `SERA.8015(e)`, `ATS.OR.455`, `SERA.12005`, `AIP ENR 1.10` FPL/AFIL deadlines and `AD 1.3-1` exclusion (`NOR-07`–`NOR-10`); `SERA.14095` distress/urgency order with POB, cancellation and `DISTRESS TRAFFIC ENDED` (`NOR-11`); 8 practical exercises, metres/feet guidance, ATIS/AIREP examples, cloud/visibility terms, two-station VHF formula and carbon-fibre note (`PED-01`–`PED-03`, `SYL-01`, `COH-01`–`COH-03`); exact QFU definition and `AMC1 SFCL.135` exam format (`ED-02`); new programmatic wind diagram `04-cap04-viento-mag-geo.png` (`TEC-02`) and `.corregir` markers on the nine figures awaiting redesign (`TEC-01`, `TEC-03`–`TEC-05`).
 * **cap04, glossary and Anki, VOLMET** — in Spain it broadcasts each airport's METAR with its QNH and TREND; TAFs and SIGMETs only in other countries. Ported from the Spanish edition.
 * **cap04, SIGMET** — the 6-hour validity applies to volcanic ash and tropical cyclones, not to oceanic areas (Part-MET, MET.OR.250(c)).
 * **Glossary, TAF** — 9, 24 or 30 hours; in Spain, 24 or 30, renewed every 6 hours.
 * **Bibliography** — Annex 3 joins the ICAO annexes most relevant to the glider pilot; the editions of the Glider Flying Handbook (2024), the Easy Access Rules for Sailplanes (September 2020 revision) and Reichmann's Spanish edition (Paraninfo, 1992) are given. Ported from the Spanish edition.
+* **cap02, visual reporting points figure (`TEC-01`)** — replaced `04-cap02-puntos-notificacion.jpg` with an annotated official PNG excerpt of *AIP Spain AD 2-LESA VAC 1.1* (`ENAIRE, WEF 04-SEP-25, AIRAC AMDT 08/25`, for training only) highlighting the five visual reporting points (`N`, `N-1`, `S`, `E`, `E-1`), and removed the `.corregir` marker.
+* **cap01–cap04, cap06 and cap07, remaining illustrations (`TEC-03`, `TEC-04`, `TEC-05`)** — replaced all eight remaining `.corregir` figures in English (`04-cap02-frecuencia-correcta.jpg`, `04-cap07-bloqueo-montana.jpg`, `04-cap04-atis-escucha.jpg`, `04-cap04-qnh-qfe.png`, `04-cap06-estructura-emergencia.jpg`, `04-cap01-disciplina-radio.jpg`, `04-cap02-cambio-frecuencia.jpg` and `04-cap03-luz-tx.jpg`), removed all `.corregir` markers and removed `figura-corregir.lua` from `_quarto.yml`.
+* **cap02** — fixed residual emergency-code cross-reference (`chapter 7` → `chapters 5 and 6`).
 * **Acknowledgements** — the ✓ legend now says that the review is an instructor's judgement and does not certify every technical or regulatory statement; the sentence on the classic manuals no longer runs into the list of names.
+
+### Changed
+
+* **cap01–cap07** — moved detailed regulatory citations (articles, paragraphs, regulations and AIP sections) into consistent footnotes without repeating them in exercises or chapter summaries, broke up dense legal paragraphs (number exceptions in `cap01`, flight plan rules in `cap02`, 8.33 kHz exemption and transponder rules in `cap07`), and aligned typography across all seven chapters without altering obligations, figures or exceptions.
+
+### Layout and production
+
+* **Chapter summary block (`.postit`)** — `_extensions/orange-book-es/postit.lua` wraps `.postit` titles and bold subheadings in `block(sticky: true)` to prevent widowed titles at the bottom of a page (shared across all books).
+* **cap02, cap03, cap04 and cap06** — fixed numbered list indentation for winch launch (`cap02`) and added paragraph breaks in radio dialogue examples.
 
 ## [0.8.3] — 21 November 2026
 

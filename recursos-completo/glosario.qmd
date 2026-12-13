@@ -42,7 +42,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Sistema de fechas comunes para publicar y hacer efectivos cambios aeronáuticos importantes y previsibles.
 
 **AIREP (Informe meteorológico en vuelo / Aircraft Report)**
-: Informe meteorológico oral que el piloto transmite por radio al FIS o ATC al encontrar condiciones peligrosas no pronosticadas: turbulencia fuerte, engelamiento severo, ondas orográficas intensas, tormentas o ceniza volcánica. Obligatorio conforme al Reglamento SERA y la normativa EASA Part-SAO.
+: Informe meteorológico oral que el piloto transmite por radio al FIS o ATC al encontrar condiciones peligrosas no pronosticadas: turbulencia fuerte, engelamiento severo, ondas orográficas intensas, tormentas o ceniza volcánica. Obligatorio conforme al Reglamento SERA (`SERA.12005`).
 
 **AIRMET (Airmen’s Meteorological Information)**
 : Mensaje de información meteorológica para la aviación que alerta de fenómenos en ruta significativos para aeronaves que vuelan por debajo del FL100 (o FL150 en zonas montañosas, o más si hace falta), según la regla europea; en España, AEMET los emite hasta el FL150 en toda la FIR. De especial relevancia para el vuelo VFR sin motor.
@@ -240,7 +240,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Documento que certifica que una aeronave se ajusta al diseño aprobado y se considera apta para el vuelo mientras se mantenga aeronavegable y cumpla los requisitos aplicables.
 
 **Colación (readback)**
-: El piloto repite textualmente al controlador las instrucciones o autorizaciones recibidas, confirmando que las ha escuchado y entendido. Obligatoria para autorizaciones de pista, rumbos, altitudes, QNH, códigos de transpondedor y cambios de frecuencia. Responder solo «Recibido» o «Wilco» en estos casos es una desviación del procedimiento OACI/EASA.
+: El piloto repite textualmente al controlador las instrucciones o autorizaciones recibidas, confirmando que las ha escuchado y entendido. Obligatoria conforme a **`SERA.8015(e)`** para autorizaciones de ruta y de pista (incluido espera a distancia y retroceso), pista en uso, rumbos, velocidades, altitudes o niveles de vuelo, QNH y niveles de transición, códigos de transpondedor y cambios de frecuencia. Responder solo «Recibido» o «Wilco» en estos casos es una desviación del procedimiento OACI/EASA.
 
 **Collado barométrico (pantano barométrico)**
 : Región de transición entre dos anticiclones y dos borrascas opuestas en la que el gradiente de presión es prácticamente nulo. Genera vientos flojos y variables, visibilidad reducida por niebla o bruma en invierno, y riesgo de tormentas locales aisladas en verano.
@@ -921,7 +921,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Volumen de espacio aéreo reservado temporalmente para una actividad determinada, cuyo tránsito por otras aeronaves puede autorizarse conforme a las condiciones aplicables.
 
 **Transmisión a ciegas (blind transmission)**
-: Procedimiento para cuando sospechas que tu receptor ha fallado pero el emisor sigue funcionando. Transmites regularmente posición e intenciones en la frecuencia correcta, precediendo cada mensaje con «Transmitiendo a ciegas debido a fallo del receptor», aunque no llegue ninguna respuesta.
+: Procedimiento para cuando sospechas que tu receptor ha fallado pero el emisor sigue funcionando (`SERA.14085(b)`). Transmites regularmente posición e intenciones en la frecuencia correcta precediendo cada mensaje con «Transmitiendo a ciegas debido a fallo del receptor», repitiendo cada mensaje completo dos veces e indicando la hora prevista de la siguiente transmisión, aunque no llegue ninguna respuesta.
 
 **Transpondedor (transponder, XPDR)**
 : Equipo de a bordo que responde automáticamente a las interrogaciones del radar secundario (SSR) emitiendo un código **squawk** y, según el modo, la altitud barométrica o datos extendidos de identificación. Opera en la banda UHF (1.030/1.090 MHz), independientemente de la radio de voz. Imprescindible para ser visible por el TCAS de otros tráficos.
@@ -990,7 +990,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Reglas aplicables a vuelos realizados con referencias visuales y dentro de los mínimos meteorológicos y operativos correspondientes; la separación proporcionada por ATC depende de la clase de espacio aéreo y de los tráficos implicados.
 
 **VHF (Muy Alta Frecuencia / Very High Frequency)**
-: Banda de radiofrecuencia entre 30 MHz y 300 MHz. Las comunicaciones aeronáuticas civiles de voz van en la sub-banda de 118,000 a 136,975 MHz con modulación de amplitud (AM). Las ondas VHF viajan en línea recta (**line of sight**), por lo que el alcance crece con la altitud. Espaciado de canales en Europa: 8,33 kHz desde el Reglamento (UE) n.º 1079/2012.
+: Banda de radiofrecuencia entre 30 MHz y 300 MHz. Las comunicaciones aeronáuticas civiles de voz ocupan la banda de **117,975 a 137,000 MHz** (canales de `118,000` a `136,975 MHz` en 25 kHz y hasta el canal `136,990` en 8,33 kHz) con modulación de amplitud (AM). Las ondas VHF viajan en línea recta (**line of sight**), por lo que el alcance crece con la altitud. Espaciado de canales en Europa: 8,33 kHz (Reglamento de Ejecución (UE) 2023/1770, que sustituyó al Reglamento (UE) n.º 1079/2012).
 
 **Viento en cola (Tramo de viento en cola / Downwind)**
 : Tramo del circuito de tráfico aéreo paralelo a la pista activa realizado en sentido contrario a la dirección de aterrizaje, donde se ejecutan las comprobaciones previas al aterrizaje (lista FUSTALL).

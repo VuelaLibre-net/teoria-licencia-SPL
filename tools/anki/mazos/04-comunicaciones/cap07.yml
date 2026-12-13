@@ -11,12 +11,16 @@ titulo: "Principios generales de propagación VHF y asignación de frecuencias"
 tarjetas:
   - id: propagacion-vhf
     tipo: basica
-    anverso: ¿Cómo se propagan las ondas **VHF** y qué fórmula da el alcance?
+    anverso: ¿Cómo se propagan las ondas **VHF** y qué fórmulas dan el alcance?
     reverso: |
       **En línea recta (alcance visual).** Una montaña de por medio te deja sin
       contacto.
 
-      Alcance ≈ **1,23 × √H**: la altura es tu aliada.
+      * Estación en tierra: **d [NM] = 1,23 × √H [pies]**.
+      * Dos estaciones elevadas: **d [NM] = 1,23 × (√H₁ + √H₂)** (con H₁ y H₂
+        en pies).
+
+      Los fuselajes de fibra de carbono atenúan las antenas interiores.
 
   - id: bloqueo-en-valles
     tipo: basica
@@ -40,11 +44,13 @@ tarjetas:
     anverso: Frecuencias clave del vuelo a vela en España.
     reverso: |
       * **121,500** — emergencia internacional, escucha permanente.
-      * **122,600 / 123,375 / 123,400** — vuelo a vela.
-      * **123,450** — charla entre pilotos.
-      * **123,500** — aeródromo no controlado genérico.
+      * **122,600 / 123,375 / 123,400 / 123,500** — sub-bandas nacionales
+        (`AIP ENR 1.8-2`), muchas asignadas localmente a aeródromos (consultar
+        Guía VFR/VAC).
+      * **123,450** — oficialmente aire-aire en áreas oceánicas/remotas (no
+        saturar en zonas locales ni usar con ATC/FIS).
 
-      Los FIS regionales, en el AIP-España **GEN 3.3**.
+      Los FIS regionales, en el AIP España **GEN 3.3**.
 
   - id: radios-de-25-khz
     tipo: basica
@@ -52,10 +58,11 @@ tarjetas:
     reverso: |
       **Como regla general no, pero hay exención.**
 
-      El AIP-España (**ENR 1.8**) mantiene sub-bandas nacionales en 25 kHz para
-      aire-aire y aire-tierra **hasta el 31-12-2028**, justo las de vuelo a vela
-      (122,600; 123,375; 123,400; 123,450; 123,500). Aun así, sin 8,33 kHz no te
-      comunicarás con la mayoría de las dependencias ATC.
+      El AIP España (**`ENR 1.8-2`**) mantiene sub-bandas nacionales en 25 kHz
+      para aire-aire y aire-tierra **hasta el 31-12-2028**, **excepto** en los
+      aeródromos y helipuertos de uso público listados en **`AD 1.3-1`**. Aun
+      así, sin 8,33 kHz no te comunicarás con la mayoría de las dependencias
+      ATC.
     etiquetas: [Normativa]
 
   - id: canales-no-frecuencias
@@ -75,11 +82,16 @@ tarjetas:
 
   - id: tmz-transpondedor
     tipo: basica
-    anverso: ¿Dónde es obligatorio el transpondedor?
+    anverso: ¿Dónde es obligatorio el transpondedor, y qué exige SERA si lo llevas instalado?
     reverso: |
-      **En las TMZ (SERA.6005 b), descritas en AIP-España ENR 2.1 y carta ENR 6)
-      y donde lo exijan la clase de espacio aéreo o el AIP (ENR 1.6)**: clases A
-      y C, y D generalmente.
+      **Obligatorio llevarlo y operarlo** en las **TMZ** (`SERA.6005(b)`, carta
+      **`ENR 6.11`**) y en las áreas de **`AIP España ENR 1.6`**: **FL145+** en
+      FIR/UIR Madrid, Barcelona y Canarias, y TMAs de Madrid, Zaragoza, Sevilla,
+      Barcelona, Palma, Valencia y Canarias.
+
+      Si está instalado y operativo, es **obligatorio llevarlo encendido en todo
+      momento** (`SERA.13001(a)`), salvo la **exención por suministro eléctrico
+      limitado** fuera de zonas obligatorias (`SERA.13001(c)`).
     etiquetas: [Normativa]
 
   - id: apuntar-frecuencias-fis

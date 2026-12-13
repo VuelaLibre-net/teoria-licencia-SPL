@@ -40,11 +40,12 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué significa **CAVOK** y qué condiciones implica?
     reverso: |
-      **Visibilidad ≥ 10 km, sin nubes bajas y sin fenómenos significativos.**
-      En la jerga, *Ceiling and Visibility OK*, que no es la denominación de
-      OACI.
+      **Visibilidad ≥ 10 km, ninguna nube por debajo de 5.000 ft o de la MSA
+      más alta (la que sea mayor), sin CB ni TCU a ninguna altura, y sin
+      fenómenos significativos.**
 
-      Las mejores condiciones posibles para VFR.
+      En la jerga, *Ceiling and Visibility OK*, que no es la denominación de
+      OACI. Las mejores condiciones posibles para VFR.
 
   - id: qnh-para-que
     tipo: basica
