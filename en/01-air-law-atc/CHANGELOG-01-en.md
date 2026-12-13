@@ -13,6 +13,8 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
+## [0.8.4] — 13 December 2026
+
 **What to reread:** December 2026 audit updates ported across chapters 1–14, the glossary and Anki
 decks (high-severity regulatory and syllabus fixes in ch. 2, 4, 6, 7, 10, 12 and 13; syllabus pills,
 `@fig-`/`@tbl-` cross-references, worked case studies in ch. 6–7, regulatory footnotes and four
