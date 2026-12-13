@@ -1,33 +1,39 @@
 ---
 origen: 02-factores-humanos/cap04-uso-de-oxigeno.qmd
-origen-commit: 440cb9b
+origen-commit: b29d82b
 ---
 
 # Use of oxygen
 
 > As the glider climbs, atmospheric pressure falls and less oxygen is available to the body. This chapter explains what causes hypoxia and hyperventilation, how to recognise and treat them, and what the rules and your oxygen equipment require of you at altitude.
+>
+>
+> In this chapter you will learn:
+>
+>
+> * **The gas laws**: why less oxygen reaches your blood as you climb.
+> * **Hypoxia**: its four types, its symptoms and the time of useful consciousness.
+> * **Hyperventilation**: how to tell it from hypoxia and how to treat it.
+> * **The rules on oxygen**: when you must use it and what equipment they require.
+> * **The equipment**: continuous flow, EDS and pulse oximeter, and how to use them safely.
 
 ## The atmosphere and the gas laws
 
 A glider cockpit is not pressurised. To understand what altitude does to you in it, you need three gas laws.
 
-The atmosphere is made up of 78% nitrogen and 21% oxygen. Those percentages stay the same as you climb. What changes is the **atmospheric pressure**.
+The atmosphere is made up of 78 % nitrogen and 21 % oxygen. Those percentages stay the same as you climb. What changes is the **atmospheric pressure**.
 
-**Dalton's law** states that the total pressure of a mixture of gases is the sum of the partial pressures of its components. As you climb, there is less air above you, so the total pressure falls; and since oxygen is always 21% of the mixture, its **partial pressure** falls in the same proportion. That partial pressure is what “pushes” oxygen molecules through the alveoli of the lungs into the blood. The higher you go, the weaker the push and the less oxygen reaches the blood: you are still breathing 21% oxygen, but your blood carries less and less of it. There is no threshold above which oxygen stops getting through, just a gradual decline.
+**Dalton's law** states that the total pressure of a mixture of gases is the sum of the partial pressures of its components. As you climb, there is less air above you, so the total pressure falls; and since oxygen is always 21 % of the mixture, its **partial pressure** falls in the same proportion. That partial pressure is what “pushes” oxygen molecules through the alveoli of the lungs into the blood. The higher you go, the weaker the push and the less oxygen reaches the blood: you are still breathing 21 % oxygen, but your blood carries less and less of it. There is no threshold above which oxygen stops getting through, just a gradual decline.
 
-**Boyle's law** says that the volume of a confined gas increases when the outside pressure falls. As you climb, any pocket of air trapped in the body (stomach, intestines, sinuses or ears) expands to match the outside pressure.
+**Boyle's law** says that the volume of a confined gas increases when the outside pressure falls. As you climb, any pocket of air trapped in the body (stomach, intestines, sinuses or ears) expands to match the outside pressure. Its effects on the body, dysbarism, and why you do not fly with a cold are covered in Chapter 2.
 
 **Henry's law** completes the picture: the amount of gas dissolved in a liquid depends on the pressure of that gas above it. As the pressure falls, nitrogen dissolved in the blood and tissues tends to come out of solution and can form bubbles: **decompression sickness** (*the bends*). According to ICAO, it starts to be a threat above about 25,000 ft, and diving before flying makes it far more likely, because the body then carries extra nitrogen (Chapter 2).
-
-::: {.callout-note title="Airmanship"}
-Do not fly with a bad cold or a blocked nose, especially if you expect high thermal tops or wave flights. Air trapped in the sinuses or the middle ear cannot equalise with the outside pressure, especially in the descent, and can cause sharp, intense pain (barotrauma) that leaves you unable to fly safely.
-:::
 
 ## The respiratory system
 
 The lungs contain millions of alveoli covered in capillaries. When you breathe in, oxygen reaches the alveoli and, driven by barometric pressure, crosses into the blood. There, the **haemoglobin** in the red blood cells carries the oxygen to the brain, the retina and the muscles, and picks up the waste carbon dioxide (CO~2~), which you breathe out with the next breath.
 
-At altitude, the lungs and the heart work normally, but the lower partial pressure loads less oxygen onto the haemoglobin. Blood saturation falls gradually —to about 89% at 10,000 ft and 65% at 20,000 ft, according to ICAO— and the brain gets less oxygen than it needs. That shortage of oxygen is **hypoxia**.
+At altitude, the lungs and the heart work normally, but the lower partial pressure loads less oxygen onto the haemoglobin. Blood saturation falls gradually —to about 89 % at 10,000 ft and 65 % at 20,000 ft, according to ICAO— and the brain gets less oxygen than it needs. That shortage of oxygen is **hypoxia**.
 
 ## Hypoxia
 
@@ -50,25 +56,25 @@ One of the first symptoms, and the most dangerous, is usually **euphoria**: the 
 Euphoria is the most treacherous symptom of hypoxia: the pilot does not suspect they are in danger. If you notice blurred vision, tingling in your hands and feet, unjustified euphoria or a headache after a fast climb to high altitude, assume hypoxia. Turn your equipment up to its maximum oxygen supply and start descending immediately.
 :::
 
-![Cyanosis: a bluish colour in the extremities caused by lack of oxygen](imagenes/02-cap04-cianosis.jpg){#fig-02-cap04-cianosis}
+![Cyanosis: a bluish colour in the extremities caused by lack of oxygen. *(FIX: redraw as a flat vector drawing on a white background, a neutral bust and an enlarged hand; no open cockpit, no clouds and no photographic shading.)*](imagenes/02-cap04-cianosis.jpg){#fig-02-cap04-cianosis .corregir}
 
 ### Time of Useful Consciousness (TUC)
 
 The TUC is the time from losing your oxygen supply to losing the ability to protect yourself. The higher you are, the shorter it is.
 
-The FAA's reference values are: at 22,000 ft, 5 to 10 minutes; at 25,000 ft, 3 to 5 minutes; at 30,000 ft, 1 to 2 minutes; and at 35,000 ft, 30 to 60 seconds (@fig-02-cap04-hipoxia-tiempo-conciencia). They are averages: they vary a great deal from one person to another and get shorter with physical effort, and other tables, such as ICAO's, give somewhat lower figures.
+The FAA's reference values are: at 20,000 ft, 30 minutes or more; at 22,000 ft, 5 to 10 minutes; at 25,000 ft, 3 to 5 minutes; at 28,000 ft, 2½ to 3 minutes; at 30,000 ft, 1 to 2 minutes; and at 35,000 ft, 30 to 60 seconds (@fig-02-cap04-hipoxia-tiempo-conciencia). They are averages: they vary a great deal from one person to another and get shorter with physical effort, and other tables, such as ICAO's, give somewhat lower figures.
 
-![Time of Useful Consciousness by altitude.](imagenes/02-cap04-hipoxia-tiempo-conciencia.png){#fig-02-cap04-hipoxia-tiempo-conciencia}
+![Time of Useful Consciousness by altitude, with the FAA values. Both axes are to scale; the time axis is logarithmic.](imagenes/02-cap04-hipoxia-tiempo-conciencia.png){#fig-02-cap04-hipoxia-tiempo-conciencia width="100%"}
 
 A descent from 7,000 m to 3,000 m at a rate of 5 m/s takes more than 13 minutes, often longer than the TUC available at that altitude. If you start down without oxygen, you may not get there in time.
 
 ::: {.callout-tip title="Golden rule"}
-At any failure of the oxygen supply, or any suspicion of hypoxia, apply the rule: **“oxygen and descend”**. Turn your equipment up to its maximum supply —the 100% setting on a regulator with a mask, maximum flow on an EDS or the flow for the next altitude up on a continuous-flow system— and get below 10,000 ft without hesitation. Above a certain altitude, the TUC is too short to think or act properly.
+At any failure of the oxygen supply, or any suspicion of hypoxia, apply the rule: **“oxygen and descend”**. Turn your equipment up to its maximum supply —the 100 % setting on a regulator with a mask, maximum flow on an EDS or the flow for the next altitude up on a continuous-flow system— and get below 10,000 ft without hesitation. Above a certain altitude, the TUC is too short to think or act properly.
 :::
 
 ### Prevention and treatment
 
-The best prevention is to see the risk coming and use the oxygen equipment as a matter of routine, almost without thinking.
+The best prevention is to see the risk coming and use the oxygen equipment as a matter of routine, always in the same way.
 
 Before the flight, check the equipment:
 
@@ -92,7 +98,7 @@ Carry an emergency *checklist* for hypoxia, because your reasoning may be impair
 
 Hyperventilation is breathing that is too fast or too deep. It usually comes from stress or anxiety, but it can also be the body's reaction to hypoxia itself. In a glider, severe turbulence, a difficult field landing or a hard decision in flight can set it off.
 
-When you hyperventilate, you breathe out too much CO~2~. The body sets blood flow to the brain by the level of CO~2~ in the blood. When that level falls (hypocapnia), the blood vessels in the brain constrict and less oxygen gets through, even though your lungs are full of it. You end up, paradoxically, suffocating with full lungs.
+When you hyperventilate, you breathe out too much CO~2~ and its level in the blood falls (hypocapnia). That has two effects that add up. The main one: the body sets blood flow to the brain by the level of CO~2~ in the blood, and when that level falls, the blood vessels in the brain constrict and less blood reaches the brain, and with it less oxygen. On top of that, the blood becomes more alkaline (respiratory alkalosis), and the haemoglobin holds on to its oxygen more tightly and releases it less readily to the cells (the Bohr effect). The paradoxical result is that the brain gets less oxygen while the lungs are full of air.
 
 ### Symptoms
 
@@ -127,17 +133,17 @@ If in doubt between hypoxia and hyperventilation, treat hypoxia first: turn the 
 ## Regulatory requirements for the use of oxygen
 
 ::: {.callout-important title="Regulation"}
-**SAO.OP.150:** “The pilot-in-command shall ensure that all persons on board use supplemental oxygen whenever he or she determines that, at the altitude of the intended flight, lack of oxygen might result in impairment of their faculties or harmfully affect them.”
+Part-SAO, the sailplane operations regulation, says: “The pilot-in-command shall ensure that all persons on board use supplemental oxygen whenever he or she determines that, at the altitude of the intended flight, lack of oxygen might result in impairment of their faculties or harmfully affect them”^[Regulation (EU) 2018/1976 (Part-SAO), SAO.OP.150.].
 
-**AMC1 SAO.OP.150** (an acceptable means of compliance, not binding in the way the regulation is): when the pilot-in-command cannot determine that effect, they should ensure that everyone uses oxygen whenever the pressure altitude is above **10,000 ft**.
+Its acceptable means of compliance, which is not binding in the way the regulation is, adds that, when the pilot-in-command cannot determine that effect, they should ensure that everyone uses oxygen whenever the pressure altitude is above **10,000 ft**^[AMC1 SAO.OP.150.].
 
-**SAO.IDE.115:** when SAO.OP.150 requires oxygen, the sailplane must be “equipped with oxygen storage and dispensing apparatus capable of storing and dispensing the required oxygen supplies”. That equipment must be approved and must let the crew check in flight that oxygen is being delivered (CS 22.1441 and CS 22.1449).
+When oxygen is required, the sailplane must carry equipment capable of storing and dispensing it, accessible from the seat^[SAO.IDE.115 and SAO.IDE.100(c).]. If the equipment is **permanently installed**, it must be approved in accordance with the airworthiness rules^[SAO.IDE.100(a)(3).]. In a sailplane certified to CS-22 (the certification specifications for sailplanes), its requirements also call for the pilot to be able to check in flight how much oxygen is left and that it is being delivered, and for the cylinder to be secured against an emergency landing^[CS 22.1441 and CS 22.1449.]. **Portable** equipment, like most EDS units used in wave flying, does not need that approval, but it must be properly secured and must not compromise the safety of the flight.
 :::
 
 So 10,000 ft is not an absolute legal limit. It is the default for when you cannot judge how a lack of oxygen will affect the people on board. The real obligation is the first one: assess, and make sure.
 
 ::: {.callout-note title="Airmanship"}
-**At night or at dusk**, start using oxygen from **5,000 ft** (FAA, AIM 8-1-2). The rules do not require it, but night vision suffers first: the rods in the peripheral retina are the first cells hit by a lack of oxygen.
+**At night or at dusk**, it is recommended —the rules do not require it— to start using oxygen from **5,000 ft** (FAA, AIM 8-1-2): night vision is especially sensitive to a lack of oxygen, because the rods in the peripheral retina are the first cells to be affected.
 :::
 
 ## Oxygen equipment and systems in gliders
@@ -165,25 +171,25 @@ The pulse oximeter is a non-invasive device that measures the oxygen saturation 
 
 ![Finger pulse oximeter showing oxygen saturation and heart rate.](imagenes/02-cap04-pulsioximetro.jpg){#fig-02-cap04-pulsioximetro}
 
-Put the pulse oximeter on your index finger before take-off and keep the reading in view throughout the flight. For wave flights, fix it in the cockpit with Velcro or use an adapted glove so that you can read it without taking off your cold-weather gear.
+Keep it to hand from take-off, stowed where it does not get in the way of the stick, airbrakes, trim or release, and put it on to check your saturation at regular intervals, when you change level in wave and whenever in doubt. A clip on your finger for hours gets in the way of flying, and movement and pressure on the stick distort the reading. In wave, you can fix it in the cockpit with Velcro or use an adapted glove that lets you put it on and read it without taking off your cold-weather gear.
 
-An SpO~2~ below **90%** is a signal to act: turn on the supplemental oxygen and start descending. For reference, at 10,000 ft a healthy person without oxygen reads about 89%.
+An SpO~2~ below **90 %** is a signal to act: turn on the supplemental oxygen and start descending. For reference, at 10,000 ft a healthy person without oxygen reads about 89 %.
 
 ::: {.callout-note title="Airmanship"}
-Note your SpO~2~ at different altitudes on normal flights, with your oxygen system working, to learn how your own body responds. Pilots differ.
+Note your SpO~2~ at different altitudes on normal flights, with your oxygen system working, to learn how your own body responds and have personal reference values. Pilots differ in how they respond to altitude.
 :::
 
 ::: {.postit}
 **Chapter summary: use of oxygen**
 
-* **Gas laws:** Atmospheric pressure falls with altitude and, with it, the partial pressure of oxygen, which is always 21% of the total (Dalton's law): the higher you go, the less oxygen reaches the blood. Body gases expand as you climb and contract as you descend (Boyle's law); do not fly with a badly blocked nose: in the descent the pressure does not equalise and causes painful barotrauma.
+* **Gas laws:** Atmospheric pressure falls with altitude and, with it, the partial pressure of oxygen, which is always 21 % of the total (Dalton's law): the higher you go, the less oxygen reaches the blood. Gases trapped in the body expand as you climb and contract as you descend (Boyle's law; their effects, dysbarism, in Chapter 2). As the pressure falls, nitrogen dissolved in the blood can form bubbles (Henry's law): this is decompression sickness, far more likely if you have been diving before flying (Chapter 2).
 * **Respiratory system and hypoxia:** Haemoglobin carries oxygen from the alveoli to the brain. With altitude, the blood carries less and less oxygen and hypoxia sets in, gradually.
 * **Types of hypoxia:** There are four: **hypoxic** (low atmospheric pressure, the most frequent in gliders), **hypaemic** (carbon monoxide or smoking), **stagnant** (high G in tight turns) and **histotoxic** (alcohol, narcotics or poisons).
 * **Symptoms and diagnosis:** One of the first symptoms, and the most treacherous, is usually euphoria; the pilot does not see the danger on their own. The order varies from one person to another. Then come drowsiness, difficulty with calculations, cyanosis and loss of consciousness. The pulse oximeter helps to detect hypoxia before the symptoms become obvious, but carbon monoxide and cold distort its reading.
 * **Time of Useful Consciousness (TUC):** At 25,000 ft, the TUC is 3 to 5 minutes; at 30,000 ft, 1 to 2 minutes. A long descent can take longer than the TUC available: always act before you need to.
-* **Rules (SAO.OP.150 and its AMC):** Supplemental oxygen is mandatory when the pilot determines that a lack of it may impair the occupants' faculties; when they cannot determine this, the AMC's default rule is to use it whenever above **10,000 ft**. At night or at dusk it is **recommended** (not a rule) from **5,000 ft**.
+* **Rules on oxygen:** Supplemental oxygen is mandatory when the pilot determines that a lack of it may impair the occupants' faculties; when they cannot determine this, the AMC's default rule is to use it whenever above **10,000 ft**. At night or at dusk it is **recommended** (not a rule) from **5,000 ft**.
 * **Oxygen systems:** Continuous flow is simple but uses more oxygen and dries the nasal passages. A cannula is only good up to about 18,000 ft; above that, a mask. The pulse-demand system (EDS) makes the cylinder last much longer but depends on batteries that can fail in the cold. Always use aviation oxygen: medical oxygen does not meet its specifications.
 * **Equipment safety:** Keep grease and creams away from oxygen connections: risk of explosive combustion. Before every flight, check that the cylinder pressure is enough for the planned flight with a reserve.
-* **Hyperventilation:** Caused mainly by stress or anxiety, although it can also come with hypoxia. Breathing out too much CO~2~ constricts the blood vessels in the brain, producing symptoms similar to hypoxia (tingling, cramps, dizziness). Treatment: slow your breathing, talk out loud or breathe CO~2~ back in with a bag over your nose and mouth. If in doubt about hypoxia, oxygen first.
-* **Pulse oximeter:** Keep your saturation (SpO~2~) above **90%**; below that threshold, turn on the oxygen and descend immediately. It is an aid, not a substitute: if you have symptoms, act even if the reading looks good.
+* **Hyperventilation:** Caused mainly by stress or anxiety, although it can also come with hypoxia. Breathing out too much CO~2~ constricts the blood vessels in the brain and makes the haemoglobin release its oxygen less readily, producing symptoms similar to hypoxia (tingling, cramps, dizziness). Treatment: slow your breathing, talk out loud or breathe CO~2~ back in with a bag over your nose and mouth. If in doubt about hypoxia, oxygen first.
+* **Pulse oximeter:** Keep your saturation (SpO~2~) above **90 %**; below that threshold, turn on the oxygen and descend immediately. Check it at regular intervals and whenever in doubt. It is an aid, not a substitute: if you have symptoms, act even if the reading looks good.
 :::

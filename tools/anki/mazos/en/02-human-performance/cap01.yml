@@ -41,9 +41,10 @@ tarjetas:
     tipo: basica
     anverso: According to the EASA safety review, which are the **most critical phases** of a glider flight?
     reverso: |
-      **Landing (≈50 % of accidents) and take-off (21 %).**
+      **Landing (half of all accidents) and take-off (21 %).**
 
-      *Source: EASA, Annual Safety Review 2019, average for 2008 to 2017.*
+      *Source: EASA, Annual Safety Review 2025, average for 2014 to 2023, with
+      known phase.*
     etiquetas: [Safety]
 
   - id: reducir-probabilidad-de-error
@@ -74,3 +75,34 @@ tarjetas:
     reverso: |
       **Behaviour under pressure, motivation set against unmet needs (Maslow's
       pyramid) and pressure from fellow pilots at the hangar.**
+
+  - id: error-y-violacion
+    tipo: basica
+    anverso: What is the difference between an **error** and a **violation**?
+    reverso: |
+      **An error is unintentional; a violation is a deliberate breach of a rule
+      or procedure.**
+
+      A violation repeated without consequences breeds false confidence and
+      makes risky behaviour normal.
+
+  - id: errores-latentes-y-activos
+    tipo: basica
+    anverso: What is the difference between a **latent** error and an **active** one?
+    reverso: |
+      **A latent error is a weakness already present in the system (poor
+      training, a flawed procedure); an active error is the immediate mistake
+      that sets off the accident.**
+
+      Example of an active error: attempting a turn at low speed and low
+      height.
+
+  - id: queso-suizo
+    tipo: basica
+    anverso: What does James Reason's **Swiss cheese model** represent?
+    reverso: |
+      **Each safety barrier is a slice with holes in it; the accident happens
+      when the holes in every layer line up.**
+
+      The layers are, for example, training, procedures, checklists and
+      supervision.

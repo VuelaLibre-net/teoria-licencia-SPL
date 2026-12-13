@@ -1,6 +1,6 @@
 ---
 origen: 02-factores-humanos/cap03-psicologia-aeronautica-basica.qmd
-origen-commit: 440cb9b
+origen-commit: 076acce
 ---
 
 # Basic aviation psychology
@@ -109,13 +109,21 @@ Your attitudes (how you are disposed towards the world around you) shape how you
 
 **Antidote:** Never stop flying the aircraft. There is always something you can do to improve the situation; trust your training. “I'm not helpless. I can make a difference.”
 
+::: {.ejercicio}
+**Exercise 3.1 — A thermal dying far from the field.**
+
+You are on a cross-country 35 km from the aerodrome, 700 m above the ground. The thermals are weakening, the sky is clouding over and the last one gave you no more than 0.3 m/s. You think: “I always find something; there's bound to be another one further on.” Which hazardous attitude do you recognise, and how do you apply DECIDE?
+
+**Solution.** The thought is **invulnerability** (“it won't happen to me”), with a touch of **arrogance**; its antidote is “it could happen to me”. With DECIDE: you **detect** the change (weaker thermals and an overcast sky); you **estimate** that it calls for a reaction, because at that height and distance you can no longer reach the aerodrome; you **choose** the outcome, which is to land safely; you **identify** the possible actions: fly towards the nearest area of landable fields, look for lift only over it and set a height at which you will stop searching; you **do** what you chose, and you **evaluate**: if you have not climbed by that height, you set up the circuit and land in the field. A field landing prepared in good time is a good decision, not a failure.
+:::
+
 ## Managing workload and psychological stress in flight
 
-Stress is the body's general response to any physical, environmental or psychological demand. In flying, it acts as an ancient alarm that warns us of possible danger.
+Stress is the body's response to any physical, environmental or psychological demand. Its physiological side —the Yerkes-Dodson curve, Selye's stages and hyperventilation— was covered in Chapter 2: a moderate level (like the one on your first solo) puts you on alert and improves performance. What matters here is what stress does to your attention and your decisions.
 
-Not all stress is harmful. A moderate dose (the kind you feel on your first solo) does you good: it raises your alertness, sharpens your senses and speeds up your reactions.
+If the psychological pressure keeps building (say you stray into severe instrument conditions, ignoring your limits), that manageable stress quickly turns into panic. Performance plummets and you are flooded with sensory input. Unable to cope, the brain locks up and pours whatever attention it has left into a single detail of the flight (often the least important one), shutting out everything else. This deadly effect is known informally as **tunnel vision** (@fig-02-cap03-vision-tunel).
 
-But if the psychological pressure keeps building (say you stray into severe instrument conditions, ignoring your limits), that manageable stress quickly turns into panic. Performance plummets and you are flooded with sensory input. Unable to cope, the brain locks up and pours whatever attention it has left into a single detail of the flight (often the least important one), shutting out everything else. This deadly effect is known informally as **tunnel vision** (@fig-02-cap03-vision-tunel).
+Stress also pushes you into poor decisions. Pressure (winning a task, keeping up with a more experienced pilot, or just wanting to get there) leads you to take risks you would find unacceptable on the ground, and it feeds **overconfidence** or switches off critical thinking. Assess what you can do strictly and honestly. The best competition pilots have one thing in common: after landing, they are hard on themselves when they review their own decisions.
 
 ::: {.callout-warning title="Safety"}
 Under extreme stress and panic, basic survival instincts such as trying to “get away from the ground by hauling back on the stick” can override your reasoning. At low height, that sudden, instinctive pull uses up all your glider's energy and ends in a loss of control or an unrecoverable spin. Know your limits, and stay out of situations you are not fully prepared for.
@@ -136,7 +144,7 @@ SRM is the art of making good use of every resource on board and outside the gli
 In a multi-crew cockpit, tasks are shared out. In a glider you make every decision yourself, so you have to use everything available to avoid overloading your head. SRM resources include your own equipment (instruments, the trim on board), radio communications (asking ATC or getting weather information) and tools on the ground (a good pre-flight, or an instructor on the radio).
 
 ::: {.callout-note title="Airmanship"}
-Planning on the ground beats reacting in the air. Not taking on several new things at once (a new glider at an unfamiliar aerodrome in poor weather) is the clearest sign that you know how to manage your resources. Most of it is common sense.
+Planning on the ground beats reacting in the air. Do not stack up several “firsts” on the same flight: a glider type new to you, an aerotow from an aerodrome you do not know and a day of gusty crosswind are too many new things at once, and your mind goes straight to over-arousal. Add them one at a time: knowing how to do that is the clearest sign that you manage your resources well.
 :::
 
 ## Complacency and lack of operational discipline
@@ -151,12 +159,12 @@ Two of the most insidious enemies, both linked to hazardous attitudes, are compl
 **Chapter summary: aviation psychology**
 
 * **Situational awareness**: The ability to perceive accurately what is happening, understand what it means and project its future state. Its loss often appears in accident chains.
-* **Decision-making (ADM)**: A systematic mental process (such as the DECIDE model) that pilots use to choose the best course of action consistently in response to a set of circumstances.
+* **Decision-making (ADM)**: A systematic mental process that pilots use to choose the best course of action consistently in response to a set of circumstances. The **DECIDE** model has six steps: detect the change, estimate whether it calls for a reaction, choose the outcome you want, identify the actions that achieve it, do it and evaluate the result.
 * **Stress**: The body's response to a physical or psychological demand. A moderate level improves performance (alertness), but excessive or chronic stress blocks decision-making and fixes attention on irrelevant details (tunnel vision).
 * **Workload and performance**: Your processing capacity is limited (like a glass of water). If the complexity of the flight (bad weather, traffic, a defect) fills the glass, you overflow. Simplify the task (aviate, navigate, communicate) to win back your safety margin.
 * **Information processing**: It covers perception (interpreting the environment), attention (focus) and sensory, short-term and long-term memory. Too much outside information that you cannot take in can cause work overload.
-* **Risk management (PAVE)**: A systematic assessment of the critical factors, divided into Pilot, Aircraft, enVironment (**Environment**) and External pressures.
-* **Hazardous attitudes**: The five attitudes to avoid are anti-authority, impulsivity, invulnerability, arrogance (overconfidence) and resignation.
+* **Risk management (PAVE)**: A systematic assessment of the critical factors, divided into Pilot, Aircraft, enVironment (**Environment**) and External pressures. PAVE is used within the **3 P** model: perceive the hazards, process their effect and perform.
+* **Hazardous attitudes**: The five attitudes to avoid are anti-authority, impulsivity, invulnerability, arrogance (overconfidence) and resignation. Their antidotes: follow the rules; not so fast, think first; it could happen to me; taking chances is foolish; I'm not helpless, I can make a difference.
 * **Resource management (SRM)**: The solo pilot's ability to make full use of the equipment on board, information, communications and outside help so as not to exceed their limits.
 * **Complacency and indiscipline**: Complacency comes from too much routine and creates a false sense of security, while indiscipline spreads a poor safety culture around the aerodrome as people ignore the rules.
 :::

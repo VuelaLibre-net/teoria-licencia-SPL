@@ -18,15 +18,16 @@ tarjetas:
 
   - id: cuando-consultar-ame
     tipo: basica
-    anverso: When must you consult an **AME** before flying again?
+    anverso: When must you consult an **AME** or an **AeMC** before flying again?
     reverso: |
       **After surgery or an invasive medical procedure, when you start regular
       medication, after a significant injury or illness that makes you unfit
       to fly, in pregnancy, after a hospital admission or when you first need
       corrective lenses.**
 
-      With an LAPL medical certificate, the GMP who signed it also counts. You
-      do not exercise the privileges of your licence until the doctor declares
+      With an LAPL certificate, the rule also allows the GMP who signed it, but
+      only where national law allows it; Spain does not, so you must go to an
+      AME or an AeMC. You do not exercise the privileges of your licence until the doctor declares
       you fit (**MED.A.020, *Decrease in medical fitness***).
     etiquetas: [Regulation]
 
@@ -34,13 +35,17 @@ tarjetas:
     tipo: basica
     anverso: When does a glider pilot need **safe colour perception**?
     reverso: |
-      **With an LAPL medical certificate, only when applying for a night
-      rating.**
+      **With an LAPL medical certificate, only when applying for the night
+      rating, which in the SPL exists only for touring motor gliders (TMG).**
 
-      With a class 2 certificate, the initial examination includes the
-      Ishihara test, and anyone who fails it is limited to daytime flight.
+      The LAPL certificate is enough for non-commercial operations; commercial
+      operations require at least class 2. With class 2, the initial
+      examination includes the Ishihara test; anyone who fails it goes on to
+      further tests and, if those do not show safe colour perception either,
+      is limited to daytime flight.
 
-      *Source: Part-MED, MED.A.030 and MED.B.075.*
+      *Source: Part-MED, MED.A.030, MED.B.075 and AMC14 MED.B.095; Part-SFCL,
+      SFCL.210.*
     etiquetas: [Regulation]
 
   - id: disbarismos-congestion
@@ -55,13 +60,14 @@ tarjetas:
 
   - id: ilusiones-sensoriales
     tipo: basica
-    anverso: "With no visible horizon, what do you trust: your inner ear or the instruments?"
+    anverso: "In a glider, what is the defence against spatial disorientation, and what do you do if you lose the horizon?"
     reverso: |
-      **The instruments**: airspeed indicator, yaw string, slip ball and
-      artificial horizon.
+      **Never lose the outside visual reference: the SPL does not allow flight
+      in cloud and hardly any club glider has an artificial horizon.**
 
-      Once outside references are lost, the inner ear lies to you; ignore your
-      instinct.
+      If you lose it, the inner ear lies to you: ignore the sensations, control
+      speed and bank with the instruments you have (airspeed indicator, yaw
+      string, slip ball) and get back into visual conditions at once.
     etiquetas: [Safety]
 
   - id: angulo-muerto-antes-de-virar
@@ -121,13 +127,13 @@ tarjetas:
 
   - id: hiperventilacion-tratamiento
     tipo: basica
-    anverso: What causes **hyperventilation**, and how do you stop it?
+    anverso: How do you stop **hyperventilation** caused by stress?
     reverso: |
-      **Panic makes you pant, the CO₂ in your blood drops and numbness and
-      visual disturbances set in.**
+      **By deliberately slowing your breathing, with long breaths out, talking
+      out loud or singing.**
 
-      You stop it by deliberately slowing your breathing, with long breaths out,
-      talking out loud or singing.
+      At altitude, if you cannot rule out hypoxia, oxygen first. The mechanism
+      and the diagnosis are covered with hypoxia, in Chapter 4.
 
   - id: evitar-primeras-veces
     tipo: basica
@@ -165,8 +171,8 @@ tarjetas:
     anverso: What does the acceptable means of compliance set out for the **“bottle to throttle”** rule?
     reverso: |
       * **8 hours** without alcohol before the flight.
-      * A blood alcohol level at the start of the flight below **0.2 g/l**, or
-        the national limit if stricter.
+      * A blood alcohol level at the start of the flight of no more than
+        **0.2 g/l**, or the national limit if stricter.
       * **No alcohol during the flight.**
 
       It is an AMC, not a legal limit: the rule (SAO.GEN.130(f) and SERA.2020)
@@ -195,3 +201,70 @@ tarjetas:
       depending on your level, and only covers the authorised use: that
       substance, that dose and that route.
     etiquetas: [Airmanship]
+
+  - id: buceo-y-donacion-24-horas
+    tipo: basica
+    anverso: How long must you wait to fly after **diving** or **giving blood**, and why?
+    reverso: |
+      **At least 24 hours after normal recreational diving or a normal blood
+      donation.**
+
+      After diving with breathing apparatus, the extra dissolved nitrogen can
+      form bubbles as you climb: decompression sickness.
+
+      *Source: AMC1 and GM1 SAO.GEN.130(f), non-binding EASA material.*
+    etiquetas: [Regulation]
+
+  - id: conos-y-bastones
+    tipo: basica
+    anverso: What do the **cones** and **rods** of the retina do?
+    reverso: |
+      **Cones see detail and colour in good light, at the centre of the visual
+      field; rods, in the periphery, see in dim light and detect movement, but
+      not colour.**
+
+      There is also a blind spot where the optic nerve joins the retina.
+
+  - id: escaneo-fijaciones-cortas
+    tipo: basica
+    anverso: How do you scan the sky to spot other traffic?
+    reverso: |
+      **Sector by sector, holding your gaze for at least 1 second in each and
+      moving on in steps of about 10°; never in one continuous sweep.**
+
+      Distant traffic is only picked up by the centre of the retina, and while
+      the eye is moving it hardly sees. *Source: FAA, AIM 8-1-6.*
+    etiquetas: [Safety]
+
+  - id: miopia-de-campo-vacio
+    tipo: basica
+    anverso: What is **empty-field myopia**, and how do you counter it?
+    reverso: |
+      **In a sky with no clouds or terrain, the resting eye focuses a few
+      metres from the cockpit and a distant glider goes unnoticed.**
+
+      Before each round of scanning, focus on a distant point (a cloud, a
+      mountain, the horizon). When you look up from the panel, the eye takes 1
+      or 2 seconds to refocus at a distance.
+    etiquetas: [Safety]
+
+  - id: ilusiones-nocturnas
+    tipo: basica
+    anverso: What do the **black hole** and **autokinetic** illusions cause?
+    reverso: |
+      **Black hole: on final towards a lit runway surrounded by darkness, the
+      pilot believes they are higher than they are and tends to push the nose
+      down. Autokinetic: a single light stared at steadily seems to move.**
+
+      Remedies: cross-check the approach path against objective references and
+      do not descend below it; keep your scan going without fixing your eyes on
+      a single light.
+
+  - id: curva-yerkes-dodson
+    tipo: basica
+    anverso: What relationship does the **Yerkes-Dodson curve** describe?
+    reverso: |
+      **Arousal against performance, in the shape of an inverted U.**
+
+      With too little tension the pilot is apathetic; with too much, frozen.
+      Peak performance comes with moderate arousal.

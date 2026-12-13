@@ -16,6 +16,14 @@ rompe la compilación.
 
 ## [En curso]
 
+### Corregido
+
+* **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
+  errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
+  de la auditoría del libro 02.
+* **cap14, remisión al libro 02** — «tiempo útil de conciencia», como en el libro 02. Hallazgo
+  COH-03 de la auditoría del libro 02.
+
 ### Cambiado
 
 * **Reconocimientos (preliminares)** — se explica qué significa la marca ✓: quien la lleva ha

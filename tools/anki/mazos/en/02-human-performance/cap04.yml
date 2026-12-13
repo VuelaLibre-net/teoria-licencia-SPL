@@ -108,7 +108,8 @@ tarjetas:
     reverso: |
       **Mainly stress or anxiety**, although it can also come with hypoxia.
 
-      Breathing out too much CO₂ constricts the blood vessels in the brain:
+      Breathing out too much CO₂ constricts the blood vessels in the brain and
+      makes the haemoglobin release its oxygen less readily (the Bohr effect):
       tingling, cramps and dizziness, very similar to hypoxia.
 
   - id: sao-op-150-oxigeno
@@ -177,6 +178,7 @@ tarjetas:
     anverso: What saturation (SpO₂) should you keep, and what do you do below it?
     reverso: |
       **Above 90 %.** Below that, turn on the oxygen and descend immediately.
+      Check it at regular intervals and whenever in doubt.
 
       The pulse oximeter helps to detect hypoxia before the symptoms become
       obvious, but it is not a substitute: with carbon monoxide it reads
@@ -191,3 +193,13 @@ tarjetas:
       **Because your reasoning may already be impaired just when you need it
       most.**
     etiquetas: [Airmanship]
+
+  - id: ley-de-henry
+    tipo: basica
+    anverso: What does **Henry's law** explain in flight?
+    reverso: |
+      **That, as the pressure falls, nitrogen dissolved in the blood and tissues
+      comes out of solution and can form bubbles: decompression sickness.**
+
+      According to ICAO it starts to be a threat above about 25,000 ft, and it
+      is far more likely if you have been diving before flying.

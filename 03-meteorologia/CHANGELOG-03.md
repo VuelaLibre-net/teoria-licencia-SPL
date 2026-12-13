@@ -18,6 +18,9 @@ rompe la compilación.
 
 ### Corregido
 
+* **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
+  errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
+  de la auditoría del libro 02.
 * **Glosario, presentación** — decía que las entradas van «organizadas según el programa de
   formación»; van en orden alfabético. Hallazgo PED-11 de la auditoría del libro 03.
 * **cap05 y Glosario, lluvia engelante** — decía que forma «hielo opaco o escarcha» y mandaba

@@ -95,7 +95,7 @@ seguimiento de la ronda anterior (octubre de 2026) queda archivado en
 | `09-navegacion/cap07-uso-de-ats.qmd:44, 95` | `COH-01` | Alinear obligatoriedad de transpondedor con AIP `ENR 1.6` y Libro 01; retirar remisión a columna inexistente en la tabla del Libro 01 | 4 | pendiente | |
 | `07-planificacion-rendimiento/cap04-plan-de-vuelo-icao.qmd:47` | `COH-04` | Corregir la denominación `FIC` para Madrid y Barcelona Información (en Península el FIS en ruta lo presta el ACC; sólo Canarias tiene FIC según AIP `GEN 3.3`) | 4 | pendiente | |
 | `bibliografia.qmd` (los 9 libros; editar en libro 01 y propagar) | `ED-02i` | Añadir el Reglamento (UE) n.º 748/2012 (Parte 21) y el Real Decreto 141/2026 | 4 | pendiente | |
-| `reconocimientos.qmd:22` (los 9 libros; editar en libro 01 y propagar si procede) | `ED-02i` | Comprobar si `FES(A)` es intencionado o errata de `FE(S)`/`FE(A)` y actualizar en los nueve libros si corresponde | 4 | pendiente | |
+| `reconocimientos.qmd:22` (los 9 libros; editar en libro 01 y propagar si procede) | `ED-02i` | Comprobar si `FES(A)` es intencionado o errata de `FE(S)`/`FE(A)` y actualizar en los nueve libros si corresponde | 4 | aplicado | `036b85f` (rama `correccion-02-dic26`) |
 
 ## Banco de examen
 
@@ -181,5 +181,5 @@ pie, *(CORREGIR: …)* (ver `GUIA_ILUSTRACIONES.md`); las generadas por código 
 | Respaldo documental de la fórmula «Validación por AESA» (`licencia.qmd`) | editor | `NOR-19 (oct. 2026)` | |
 | Sigla oficial de la nueva Autoridad de investigación (confirmado que el art. 1 del RD 141/2026 no define sigla; vigilar si adopta acrónimo oficial) | editor | `NOR-04 (oct. 2026)` | |
 | Dimensión mínima de 2,5 m de las señales tierra-aire en el texto original del Anexo 12 OACI | consulta del Anexo 12 | `PED-13 (oct. 2026)` | |
-| ¿La sigla `FES(A)` en `reconocimientos.qmd:22` es intencionada o errata de `FE(S)`/`FE(A)`? | editor | `ED-02i` | |
+| ¿La sigla `FES(A)` en `reconocimientos.qmd:22` es intencionada o errata de `FE(S)`/`FE(A)`? | editor | `ED-02i` | Errata: es `FE(S)` (Ramón, 13 dic 2026). Corregida en `036b85f`. |
 | Seguimiento de la sustitución reglamentaria del Reglamento (CE) n.º 2150/2005 (FUA) tras el despliegue del Reglamento (UE) 2024/2803 (SES2+) | consulta normativa / editor | `informe dic. 2026` | |

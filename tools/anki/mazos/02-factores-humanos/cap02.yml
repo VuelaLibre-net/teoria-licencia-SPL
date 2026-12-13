@@ -20,15 +20,16 @@ tarjetas:
 
   - id: cuando-consultar-ame
     tipo: basica
-    anverso: ¿Cuándo hay que consultar a un **AME** antes de volver a volar?
+    anverso: ¿Cuándo hay que consultar a un **AME** o a un **AeMC** antes de volver a volar?
     reverso: |
       **Tras una operación o un procedimiento médico invasivo, al empezar una
       medicación regular, tras una lesión o una enfermedad importantes que
       incapaciten para volar, en el embarazo, tras un ingreso hospitalario o
       al necesitar lentes correctoras por primera vez.**
 
-      Con certificado LAPL vale también el médico de cabecera que lo firmó.
-      No se ejercen las atribuciones de la licencia hasta que el médico declare
+      Con certificado LAPL, la norma admite también al médico de cabecera que lo
+      firmó, pero sólo donde la legislación nacional lo habilita; en España no lo
+      está, así que hay que ir a un AME o a un AeMC. No se ejercen las atribuciones de la licencia hasta que el médico declare
       apto al piloto (**MED.A.020, *Decrease in medical fitness***).
     etiquetas: [Normativa]
 
@@ -37,12 +38,16 @@ tarjetas:
     anverso: ¿Cuándo se exige una **percepción de los colores** segura al piloto de planeador?
     reverso: |
       **Con certificado médico LAPL, sólo si pide la habilitación de vuelo
-      nocturno.**
+      nocturno, que en la SPL sólo existe para motoveleros (TMG).**
 
-      Con certificado de clase 2, el reconocimiento inicial incluye el test de
-      Ishihara, y quien no lo supera queda limitado al vuelo diurno.
+      El certificado LAPL basta en operaciones no comerciales; las comerciales
+      exigen al menos clase 2. Con clase 2, el reconocimiento inicial incluye
+      el test de Ishihara; quien no lo supera pasa a pruebas complementarias y,
+      si tampoco demuestra una percepción segura, queda limitado al vuelo
+      diurno.
 
-      *Fundamento: Part-MED, MED.A.030 y MED.B.075.*
+      *Fundamento: Part-MED, MED.A.030, MED.B.075 y AMC14 MED.B.095; Part-SFCL,
+      SFCL.210.*
     etiquetas: [Normativa]
 
   - id: disbarismos-congestion
@@ -57,13 +62,15 @@ tarjetas:
 
   - id: ilusiones-sensoriales
     tipo: basica
-    anverso: "Sin horizonte visible, ¿a quién se hace caso: al oído interno o a los instrumentos?"
+    anverso: "En planeador, ¿cuál es la defensa contra la desorientación espacial, y qué hacer si se pierde el horizonte?"
     reverso: |
-      **A los instrumentos**: anemómetro, hilo de lana, bola y horizonte
-      artificial.
+      **No perder nunca la referencia visual exterior: la SPL no habilita para
+      volar en nube y casi ningún planeador de club lleva horizonte
+      artificial.**
 
-      Al perder las referencias exteriores el oído interno engaña; ignora el
-      instinto.
+      Si se pierde, el oído interno engaña: ignora las sensaciones, controla la
+      velocidad y el alabeo con los instrumentos que lleves (anemómetro, hilo de
+      lana, bola) y sal de inmediato a condiciones visuales.
     etiquetas: [Seguridad]
 
   - id: angulo-muerto-antes-de-virar
@@ -123,13 +130,13 @@ tarjetas:
 
   - id: hiperventilacion-tratamiento
     tipo: basica
-    anverso: ¿Qué provoca la **hiperventilación** y cómo se corta?
+    anverso: ¿Cómo se corta una **hiperventilación** por estrés?
     reverso: |
-      **El pánico hace jadear, baja el CO₂ en sangre y aparecen entumecimiento y
-      alteraciones visuales.**
+      **Ralentizando conscientemente la respiración, alargando la exhalación,
+      hablando en voz alta o cantando.**
 
-      Se corta ralentizando conscientemente la respiración, prolongando la
-      exhalación, hablando en voz alta o cantando.
+      En altitud, si no descartas la hipoxia, primero oxígeno. El mecanismo y
+      el diagnóstico se estudian con la hipoxia, en el capítulo 4.
 
   - id: evitar-primeras-veces
     tipo: basica
@@ -170,8 +177,8 @@ tarjetas:
     anverso: ¿Qué concreta el medio aceptable de cumplimiento con la regla **«de la botella al mando»**?
     reverso: |
       * **8 horas** sin alcohol antes del vuelo.
-      * Alcoholemia al inicio inferior a **0,2 g/l**, o al límite nacional si es
-        más estricto.
+      * Alcoholemia al inicio que no supere **0,2 g/l**, o el límite nacional si
+        es más estricto.
       * **Nada de alcohol durante el vuelo.**
 
       Es un AMC, no una tasa legal: la norma (SAO.GEN.130 f) y SERA.2020)
@@ -200,6 +207,74 @@ tarjetas:
       Se pide a la organización nacional antidopaje o a la FAI, según el nivel,
       y sólo ampara el uso autorizado: esa sustancia, esa dosis y esa vía.
     etiquetas: [Airmanship]
+
+  - id: buceo-y-donacion-24-horas
+    tipo: basica
+    anverso: ¿Cuánto hay que esperar para volar tras **bucear** o **donar sangre**, y por qué?
+    reverso: |
+      **Como mínimo, 24 horas tras un buceo deportivo normal o una donación de
+      sangre normal.**
+
+      Tras bucear con botella, el nitrógeno disuelto en exceso puede formar
+      burbujas al subir: la enfermedad descompresiva.
+
+      *Fundamento: AMC1 y GM1 SAO.GEN.130(f), material no vinculante de EASA.*
+    etiquetas: [Normativa]
+
+  - id: conos-y-bastones
+    tipo: basica
+    anverso: ¿Qué hacen los **conos** y los **bastones** de la retina?
+    reverso: |
+      **Los conos ven el detalle y los colores con buena luz, en el centro del
+      campo visual; los bastones, en la periferia, ven con luz tenue y detectan
+      el movimiento, pero no los colores.**
+
+      Hay además un punto ciego donde el nervio óptico se une a la retina.
+
+  - id: escaneo-fijaciones-cortas
+    tipo: basica
+    anverso: ¿Cómo se recorre el cielo para detectar otro tráfico?
+    reverso: |
+      **Por sectores, deteniendo la mirada al menos 1 segundo en cada uno y
+      avanzando a saltos de unos 10°; nunca en un barrido continuo.**
+
+      Un tráfico lejano sólo se detecta con el centro de la retina, y mientras
+      el ojo se mueve apenas ve. *Fuente: FAA, AIM 8-1-6.*
+    etiquetas: [Seguridad]
+
+  - id: miopia-de-campo-vacio
+    tipo: basica
+    anverso: ¿Qué es la **miopía de campo vacío** y cómo se combate?
+    reverso: |
+      **En un cielo sin nubes ni relieve, el ojo en reposo enfoca a pocos
+      metros de la cabina y un planeador lejano pasa inadvertido.**
+
+      Antes de cada vuelta de escaneo, enfoca un punto lejano (una nube, una
+      montaña, el horizonte). Al levantar la vista del panel, el ojo tarda 1 o 2
+      segundos en volver a enfocar de lejos.
+    etiquetas: [Seguridad]
+
+  - id: ilusiones-nocturnas
+    tipo: basica
+    anverso: ¿Qué provocan la ilusión del **agujero negro** y la **autocinética**?
+    reverso: |
+      **Agujero negro: en una final hacia una pista iluminada rodeada de
+      oscuridad, el piloto cree volar más alto de lo real y tiende a picar.
+      Autocinética: una luz aislada que se mira fijamente parece moverse.**
+
+      Remedios: contrastar la senda con referencias objetivas y no descender por
+      debajo de ella; mantener el escaneo activo sin fijar la vista en un solo
+      foco.
+
+  - id: curva-yerkes-dodson
+    tipo: basica
+    anverso: ¿Qué relación describe la **curva de Yerkes-Dodson**?
+    reverso: |
+      **La del nivel de activación con el rendimiento, en forma de U
+      invertida.**
+
+      Con muy poca tensión el piloto está apático; con demasiada, bloqueado. El
+      rendimiento máximo está en una activación moderada.
 
 # ==========================================================================
 # MATERIAL DE ORIGEN — no lo lee ninguna herramienta, es para redactar.

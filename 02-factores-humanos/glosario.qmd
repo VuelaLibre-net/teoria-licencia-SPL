@@ -5,8 +5,14 @@ Este glosario contiene las definiciones y acrónimos más relevantes de Factores
 **ADM (Toma de decisiones aeronáuticas / Aeronautical Decision-Making)**
 : Proceso mental sistemático (por ejemplo, mediante el modelo DECIDE) empleado por el piloto para elegir la opción más segura como respuesta a un conjunto de circunstancias.
 
+**AeMC (Centro Médico Aeronáutico / Aero-Medical Centre)**
+: Centro autorizado para realizar reconocimientos médicos aeronáuticos y expedir certificados médicos. Junto con el AME, es a quien hay que consultar tras una baja, una operación o una medicación nueva (MED.A.020).
+
 **AESA (Agencia Estatal de Seguridad Aérea)**
 : Autoridad española responsable de la supervisión de la seguridad de la aviación civil y de la aplicación de la normativa aeronáutica dentro de sus competencias.
+
+**AMC (Medio aceptable de cumplimiento / Acceptable Means of Compliance)**
+: Texto no vinculante de EASA que describe una forma de cumplir un reglamento. Quien lo sigue cumple; quien se aparta de él tiene que demostrar que cumple igual. Ejemplo: el AMC1 SAO.OP.150, que fija la regla por defecto de los 10.000 ft para el oxígeno.
 
 **AME (Médico Examinador Aéreo / Aero-Medical Examiner)**
 : Médico autorizado para realizar reconocimientos y emitir o tramitar certificados médicos aeronáuticos dentro de sus atribuciones.
@@ -19,6 +25,9 @@ Este glosario contiene las definiciones y acrónimos más relevantes de Factores
 
 **Cadena del error**
 : Sucesión de pequeñas decisiones erróneas, condiciones previas y errores latentes que, al alinearse e interactuar (como en el **modelo del queso suizo**), desencadenan un accidente o incidente.
+
+**CELAD (Comisión Española para la Lucha Antidopaje en el Deporte)**
+: Organización nacional antidopaje de España. Realiza controles en las competiciones nacionales y tramita las autorizaciones de uso terapéutico (AUT) de los deportistas de ese nivel.
 
 **Cianosis**
 : Coloración azulada en la piel, labios y yemas de los dedos producida por una acusada deficiencia de oxígeno en la sangre, siendo uno de los síntomas físicos avanzados propios de la hipoxia.
@@ -39,7 +48,7 @@ Este glosario contiene las definiciones y acrónimos más relevantes de Factores
 : Modelo estandarizado para la toma de decisiones aeronáuticas, en seis pasos: **D**etect (detectar el cambio), **E**stimate (estimar si exige reacción), **C**hoose (elegir el resultado buscado), **I**dentify (identificar las acciones posibles), **D**o (ejecutar la elegida) y **E**valuate (evaluar su efecto).
 
 **Desorientación espacial**
-: Falsa apreciación de la posición, actitud o movimiento de la aeronave como consecuencia de ilusiones sensoriales originadas en el oído interno, obligando al piloto a desconfiar de sus sentidos y ampararse en los instrumentos.
+: Falsa apreciación de la posición, actitud o movimiento de la aeronave como consecuencia de ilusiones sensoriales originadas en el oído interno, obligando al piloto a desconfiar de sus sentidos. En planeador, la defensa principal es no perder la referencia visual exterior, porque la SPL no habilita para volar en nube y la mayoría de los planeadores no llevan horizonte artificial.
 
 **Disbarismos (Barotraumas)**
 : Trastornos causados por los cambios de presión atmosférica. Incluyen los barotraumas, por la expansión y contracción del gas atrapado en el cuerpo (senos paranasales, oído medio, intestinos) según la ley de Boyle, y la enfermedad descompresiva, por el gas disuelto en la sangre que forma burbujas al bajar la presión, más probable tras bucear.
@@ -50,17 +59,35 @@ Este glosario contiene las definiciones y acrónimos más relevantes de Factores
 **EDS (Sistema de Oxígeno a Demanda / Electronic Delivery System)**
 : Sistema electrónico de suministro de oxígeno a demanda que detecta la inspiración del piloto y libera un pulso de oxígeno en ese instante, multiplicando la autonomía de la botella de oxígeno al interrumpir el flujo durante la exhalación.
 
+**FAA (Administración Federal de Aviación / Federal Aviation Administration)**
+: Autoridad de aviación civil de Estados Unidos. Sus manuales y circulares se citan en este libro como material formativo, no como norma aplicable en Europa.
+
+**FAI (Federación Aeronáutica Internacional / Fédération Aéronautique Internationale)**
+: Organización que rige el deporte aéreo, incluidas las competiciones y los récords de vuelo a vela. En sus competiciones aplica el Código Mundial Antidopaje.
+
 **Fatiga**
 : Deterioro fisiológico del rendimiento físico o mental provocado por pérdida de sueño, ritmos circadianos alterados o esfuerzo mental sostenido; reduce drásticamente el tiempo de reacción o la capacidad para evaluar riesgos con sensatez.
 
+**GM (Material guía / Guidance Material)**
+: Texto no vinculante de EASA que explica o ilustra un reglamento o su AMC, sin fijar por sí mismo ninguna obligación.
+
+**GMP (Médico de cabecera / General Medical Practitioner)**
+: Médico de familia. La Part-MED le permite expedir certificados médicos LAPL y atender las consultas de MED.A.020 sólo donde la legislación nacional lo autoriza (MED.A.040 b) 3)). En España no está habilitado: esas funciones corresponden a un AME o a un AeMC.
+
 **Hiperventilación**
-: Respiración anormalmente rápida desencadenada por el estrés, el pánico o la ansiedad, generando una expulsión drástica de dióxido de carbono que provoca el estrechamiento de los vasos sanguíneos en el cerebro, reduciendo el flujo de oxígeno a pesar de volar a altitudes seguras.
+: Respiración anormalmente rápida desencadenada por el estrés, el pánico o la ansiedad, generando una expulsión drástica de dióxido de carbono: los vasos sanguíneos del cerebro se estrechan y la hemoglobina cede peor el oxígeno, de modo que al cerebro le llega menos aunque se vuele a altitudes seguras.
 
 **Hipoxia**
-: Estado fisiológico de deficiencia de oxígeno en las células y tejidos del cuerpo humano, provocado al volar a gran altura por la reducción de la presión parcial de oxígeno en la atmósfera. Existen cuatro tipos: hipóxica (baja presión atmosférica, la más frecuente en planeador), hipémica (transporte mermado por monóxido de carbono o tabaquismo), estancada (circulación reducida, por ejemplo por fuerzas G elevadas en virajes cerrados) e histotóxica (alcohol, drogas o medicamentos).
+: Estado fisiológico de deficiencia de oxígeno en las células y tejidos del cuerpo humano, provocado al volar a gran altura por la reducción de la presión parcial de oxígeno en la atmósfera. Existen cuatro tipos: hipóxica (baja presión atmosférica, la más frecuente en planeador), hipémica (transporte mermado por monóxido de carbono o tabaquismo), estancada (circulación reducida, por ejemplo por fuerzas G elevadas en virajes cerrados) e histotóxica (alcohol, narcóticos o tóxicos, que impiden a las células usar el oxígeno).
 
 **IMSAFE**
 : Acrónimo nemotécnico de autoevaluación psicofísica recomendado antes de cada vuelo: Illness (Enfermedad), Medication (Medicación), Stress (Estrés), Alcohol (Alcohol), Fatigue (Fatiga) y Eating (Alimentación). En la versión de la FAA, la E es Emotion (estado emocional).
+
+**LAPL, certificado médico (Light Aircraft Pilot Licence)**
+: El certificado médico más sencillo de la Part-MED. Basta para la SPL en operaciones no comerciales; las comerciales exigen al menos un certificado de clase 2.
+
+**Miopía de campo vacío (Empty-field myopia)**
+: Tendencia del ojo a enfocar a pocos metros cuando mira un cielo sin nubes ni relieve en que fijarse, de modo que un tráfico lejano pasa inadvertido. Se combate enfocando un punto lejano antes de cada vuelta de escaneo.
 
 **Monóxido de carbono (CO)**
 : Gas letal, inodoro e invisible derivado de los sistemas de escape. Se une a la hemoglobina bloqueando el transporte de oxígeno (hipoxia anémica), afectando a los pilotos de motovelero (TMG) incluso a baja altitud.
@@ -69,16 +96,19 @@ Este glosario contiene las definiciones y acrónimos más relevantes de Factores
 : Agencia especializada de las Naciones Unidas que establece normas y métodos recomendados para la aviación civil internacional.
 
 **Part-MED (Requisitos médicos aeronáuticos)**
-: Anexo IV del Reglamento (UE) n.º 1178/2011, que fija las condiciones médicas exigibles a las tripulaciones de vuelo y el régimen de los certificados médicos. Para la SPL basta el certificado médico LAPL.
+: Anexo IV del Reglamento (UE) n.º 1178/2011, que fija las condiciones médicas exigibles a las tripulaciones de vuelo y el régimen de los certificados médicos. Para la SPL basta el certificado médico LAPL en operaciones no comerciales; las comerciales exigen al menos clase 2.
 
 **PAVE**
 : Esquema simplificado y fundamental para ejecutar la evaluación sistemática y mitigación profiláctica de los riesgos de cualquier vuelo, dividido en: Piloto, Aeronave (**Aircraft**), Entorno (**enVironment**) y Presiones Externas.
 
 **Pulsioxímetro**
-: Dispositivo de dedo recomendado en vuelos a gran altura que muestra la saturación de oxígeno en sangre (SpO₂). Ayuda a detectar la hipoxia antes de que aparezcan los primeros síntomas, pero no sustituye a la atención a los síntomas: el monóxido de carbono, el frío y el movimiento falsean su lectura.
+: Dispositivo de dedo recomendado en vuelos a gran altura que muestra la saturación de oxígeno en sangre (SpO~2~). Ayuda a detectar la hipoxia antes de que aparezcan los primeros síntomas, pero no sustituye a la atención a los síntomas: el monóxido de carbono, el frío y el movimiento falsean su lectura.
 
 **SAO (Operaciones de Planeadores / Sailplane Air Operations)**
 : Normativa operativa específica de EASA para planeadores, en el anexo II del Reglamento de Ejecución (UE) 2018/1976. Sus reglas son de criterio antes que de umbral: **SAO.OP.150** obliga al piloto al mando a garantizar que todos los ocupantes usen oxígeno suplementario cuando determine que, a la altitud prevista, su falta puede mermarles las facultades. El Reglamento no fija ninguna cifra; los **10.000 ft** salen del **AMC1 SAO.OP.150**, y sólo como regla por defecto para cuando el piloto no pueda hacer esa valoración.
+
+**SERA (Reglas del aire europeas / Standardised European Rules of the Air)**
+: Reglamento de Ejecución (UE) n.º 923/2012, que fija las reglas del aire comunes a toda la Unión Europea: entre ellas, la de virar a la derecha en un encuentro frontal (SERA.3210) y la prohibición de volar con las facultades mermadas por sustancias psicoactivas (SERA.2020).
 
 **SFCL (Licencias de Tripulación de Vuelo de Planeadores / Sailplane Flight Crew Licensing)**
 : Anexo III del Reglamento de Ejecución (UE) 2018/1976, que regula las licencias, atribuciones, instructores y examinadores de planeadores (SPL). El programa de estudios está en su medio aceptable de cumplimiento AMC1 SFCL.130.

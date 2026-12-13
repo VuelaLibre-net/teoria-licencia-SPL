@@ -113,8 +113,9 @@ tarjetas:
       **Sobre todo el estrés o la ansiedad**, aunque también puede acompañar a
       la hipoxia.
 
-      Al exhalar CO₂ en exceso los vasos cerebrales se contraen: hormigueo,
-      calambres y mareo, muy parecidos a los de la hipoxia.
+      Al exhalar CO₂ en exceso, los vasos cerebrales se contraen y la
+      hemoglobina cede peor el oxígeno (efecto Bohr): hormigueo, calambres y
+      mareo, muy parecidos a los de la hipoxia.
 
   - id: sao-op-150-oxigeno
     tipo: basica
@@ -184,7 +185,7 @@ tarjetas:
     anverso: ¿Qué saturación (SpO₂) hay que mantener, y qué hacer por debajo?
     reverso: |
       **Por encima del 90 %.** Por debajo, activa el oxígeno y desciende de
-      inmediato.
+      inmediato. Compruébala a intervalos regulares y ante cualquier duda.
 
       El pulsioxímetro ayuda a detectar la hipoxia antes de que los síntomas
       sean evidentes, pero no es un sustituto: con monóxido de carbono marca
@@ -199,6 +200,17 @@ tarjetas:
       **Porque el razonamiento puede estar ya deteriorado justo cuando más se
       necesita.**
     etiquetas: [Airmanship]
+
+  - id: ley-de-henry
+    tipo: basica
+    anverso: ¿Qué explica la **ley de Henry** en vuelo?
+    reverso: |
+      **Que, al bajar la presión, el nitrógeno disuelto en la sangre y los
+      tejidos sale de solución y puede formar burbujas: la enfermedad
+      descompresiva.**
+
+      Según la OACI empieza a ser una amenaza por encima de unos 25.000 ft, y es
+      mucho más probable si se ha buceado antes de volar.
 
 # ==========================================================================
 # MATERIAL DE ORIGEN — no lo lee ninguna herramienta, es para redactar.

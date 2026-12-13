@@ -42,9 +42,10 @@ tarjetas:
     tipo: basica
     anverso: Según el informe de seguridad de EASA, ¿cuáles son las **fases más críticas** del vuelo en planeador?
     reverso: |
-      **El aterrizaje (≈50 % de los accidentes) y el despegue (21 %).**
+      **El aterrizaje (la mitad de los accidentes) y el despegue (21 %).**
 
-      *Fuente: EASA, Annual Safety Review 2019, promedio de 2008 a 2017.*
+      *Fuente: EASA, Annual Safety Review 2025, promedio de 2014 a 2023, con
+      fase conocida.*
     etiquetas: [Seguridad]
 
   - id: reducir-probabilidad-de-error
@@ -76,6 +77,37 @@ tarjetas:
       **El comportamiento bajo presión, la motivación frente a necesidades
       insatisfechas (pirámide de Maslow) y la presión de los compañeros de
       hangar.**
+
+  - id: error-y-violacion
+    tipo: basica
+    anverso: ¿Qué diferencia un **error** de una **violación**?
+    reverso: |
+      **El error es involuntario; la violación es un incumplimiento deliberado
+      de una norma o un procedimiento.**
+
+      Una violación que se repite sin consecuencias da falsa confianza y
+      normaliza la conducta de riesgo.
+
+  - id: errores-latentes-y-activos
+    tipo: basica
+    anverso: ¿Qué diferencia un error **latente** de uno **activo**?
+    reverso: |
+      **El latente es una vulnerabilidad previa del sistema (una instrucción
+      deficiente, un procedimiento inadecuado); el activo es la equivocación
+      inmediata que precipita el accidente.**
+
+      Ejemplo de error activo: intentar un viraje a baja velocidad y baja
+      altura.
+
+  - id: queso-suizo
+    tipo: basica
+    anverso: ¿Qué representa el **modelo del queso suizo** de James Reason?
+    reverso: |
+      **Cada barrera de seguridad es una loncha con agujeros; el accidente se
+      produce cuando los agujeros de todas las capas se alinean.**
+
+      Las capas son, por ejemplo, la instrucción, los procedimientos, las listas
+      de verificación y la supervisión.
 
 # ==========================================================================
 # MATERIAL DE ORIGEN — no lo lee ninguna herramienta, es para redactar.

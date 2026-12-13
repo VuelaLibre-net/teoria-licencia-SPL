@@ -20,6 +20,9 @@ formulas and table labels.
 
 ### Fixed
 
+* **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
+  “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
+  audit.
 * **cap05, freezing rain** — it forms clear ice, not opaque ice; the escape is to leave the area towards air with no precipitation, because the warmer air is usually above and descending may not get you out. Also in the glossary.
 * **cap03, CAPE and stability indices** — a CAPE of 1,000–2,500 J/kg no longer rules out thunderstorms; the TT and K formulas are restored; the TT scale is attributed to the western United States (AWS/TR-79/006) with Miller's lower scale as a comparison; the flat-country/mountain rule for TT and K is removed; one band per index in the summary table; the LI sign is corrected; the three stabilities (absolute, conditional) are defined against the dry and saturated lapse rates; the cumulus-base formula gives height above the aerodrome, also in the summary.
 * **cap10, METAR and TAF** — SPECI is issued for improvement as well as deterioration and, in Spain, not for wind; SKC is a US code; NSC is what a human observer writes; `VVnnn`/`VV///`, `NSW` and `WS R18` corrected; TAF in Spain is 24 or 30 hours, renewed every 6 hours; AIRMET and GAMET up to FL150 in Spain; the obligation to study the reports is SERA.2010(b), and AEMET is the official source as designated provider, not a “binding” one; the 850 hPa offset depends on the airfield's altitude and the CCL is qualified.

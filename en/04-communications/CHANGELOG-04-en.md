@@ -13,6 +13,12 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
+### Fixed
+
+* **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
+  “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
+  audit.
+
 ## [0.8.4] — 13 December 2026
 
 **What to reread:** full December 2026 audit of Book 04 (`cap01`–`cap07`, glossary and appendices): Reg. (EU) 2023/1770 and `ETSO-2C169a/b`, `SERA.14035` number/channel rules, `SERA.14050` callsigns, `SERA.14083`/`14085` comms failure, `SERA.13001`/`ENR 6.11` transponder, `SERA.14095` emergencies with POB, regulatory footnotes, and the replaced illustrations (`TEC-01`–`TEC-05`).

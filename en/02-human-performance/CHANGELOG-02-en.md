@@ -13,12 +13,107 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
-**What to reread:** nothing of substance; only the bibliography and the acknowledgements.
+## [0.8.5] — 13 December 2026
+
+**What to reread:** the whole of **cap02** and **cap04**; in **cap01**, the accident figures, the
+error chain figure and the summary; in **cap03**, the stress section, Exercise 3.1, the SRM box and
+the summary; the new glossary entries and the new Anki cards. Ported from the Spanish edition, which
+applies the December 2026 audit of book 02.
 
 ### Fixed
 
+* **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
+  “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
+  audit.
+* **cap02, Glossary and Anki deck (`NOR-02`)** — after an illness, an operation or a new
+  medication you consult an AME or an Aero-Medical Centre (AeMC). The general medical practitioner
+  (GMP) who signed an LAPL certificate only counts where national law allows it
+  (`MED.A.040(b)(3)`), and Spain does not. New glossary entries `AeMC` and `GMP`.
+* **cap02, Glossary and Anki deck (`PED-01`)** — spatial disorientation is put in a glider
+  context: the defence is not to lose the visual reference, because the SPL does not allow flight
+  in cloud (`SFCL.215`) and most gliders have no artificial horizon (`SAO.IDE.105`). If it is
+  lost, you control speed and bank with the instruments you have and get back into visual
+  conditions. “Trust the instruments completely” is withdrawn.
+* **cap04 (`NOR-01`)** — the `SAO.IDE.115` box tells permanently installed oxygen equipment, which
+  needs approval (`SAO.IDE.100(a)(3)`, `CS 22.1441` and `CS 22.1449`), from portable equipment,
+  which does not but must be properly secured.
+* **cap04, time of useful consciousness figure (`TEC-01`)** — redrawn from code
+  (`tools/figuras/02_factores_humanos.py --lang en`) with both axes to scale: altitude, linear, and
+  time, logarithmic, with the descent from 7,000 to 3,000 m (13.3 min) drawn in. The text adds the
+  values for 20,000 and 28,000 ft.
+* **cap01, error chain figure (`COH-01`)** — marked *in review*: the checklist shows a green tick
+  on the very pin that is not secured.
+* **Glossary (`COH-02`)** — histotoxic hypoxia is caused by alcohol, narcotics and some poisons,
+  not by medicines in general, as cap04 already said.
+* **cap02, Glossary and Anki deck (`NOR-03`)** — the LAPL medical certificate is enough for
+  non-commercial operations; commercial ones require class 2 (`MED.A.030`). With an LAPL, colour
+  vision is assessed for the night rating, which in the SPL exists only for TMG
+  (`AMC14 MED.B.095`, `SFCL.210`). Unfitness for substances refers to disorders due to the use of
+  alcohol or other psychoactive substances (`MED.B.055`, `AMC11 MED.B.095`). In the summary and in
+  Anki, the blood alcohol level is one of “no more than” 0.2 g/l, as the AMC says.
+* **cap02, cap04, Glossary and Anki decks (`TEC-02`)** — hyperventilation is explained the same
+  way throughout the book: the fall in CO₂ constricts the blood vessels in the brain and also makes
+  the haemoglobin release its oxygen less readily (the Bohr effect). *Black out* is withdrawn from
+  heatstroke: in aviation medicine it means loss of vision under G.
+* **cap04 (`SYL-01`)** — the pulse oximeter is kept to hand and used to check saturation at
+  intervals and whenever in doubt, instead of being worn on the index finger for the whole flight.
+* **cap04, cyanosis figure (`PED-04`)** — marked *in review*: it is not the flat drawing its brief
+  asks for, and it shows an impossible scene (the canopy open in flight).
 * **Bibliography** — Annex 3 joins the ICAO annexes most relevant to the glider pilot; the editions of the Glider Flying Handbook (2024), the Easy Access Rules for Sailplanes (September 2020 revision) and Reichmann's Spanish edition (Paraninfo, 1992) are given. Ported from the Spanish edition.
 * **Acknowledgements** — the ✓ legend now says that the review is an instructor's judgement and does not certify every technical or regulatory statement; the sentence on the classic manuals no longer runs into the list of names.
+
+### Added
+
+* **cap02, Glossary and Anki deck (`PED-02`)** — the scanning technique explains that you work
+  through the sky with pauses of at least 1 s in sectors of about 10°, not in one continuous
+  sweep, and covers empty-field myopia and its remedy (FAA, AIM 8-1-6 and AC 90-48E).
+* **Summaries of cap01, cap02 and cap04 (`COH-02`)** — cap01's covers the Swiss cheese model,
+  error versus violation and latent versus active errors; cap02's, the 24 hours after diving or
+  giving blood; cap04's, Henry's law and decompression sickness.
+* **Anki decks (`COH-02`)** — new cards: error and violation, latent and active errors and the
+  Swiss cheese model (cap01); diving and blood donation, cones and rods, scanning by fixations,
+  empty-field myopia, night illusions and the Yerkes-Dodson curve (cap02); the six steps of
+  DECIDE, the 3 P model and the antidotes to the hazardous attitudes (cap03); and Henry's law
+  (cap04).
+* **cap02 (`SYL-01`)** — new section “Accelerations and G-forces”: +Gz (tunnel vision, *grey-out*,
+  *blackout* and G-LOC) and −Gz (*red-out*), what reduces tolerance and why the semi-reclined
+  position improves it. Also in the summary.
+* **cap03 (`PED-03`)** — worked Exercise 3.1: a thermal dying far from the field, solved with
+  DECIDE and by recognising the hazardous attitude and its antidote.
+* **Glossary (`COH-03`)** — new entries `AMC`, `CELAD`, `Empty-field myopia`, `FAA`, `FAI`, `GM`,
+  `LAPL medical certificate` and `SERA`. `FAA` (cap01), `SERA`, `FAI` and `CELAD` (cap02) and
+  `CS-22` (cap04) are spelt out where they first appear.
+
+### Changed
+
+* **cap02, cap03 and cap04 (`PED-03`)** — each repeated topic now has a single chapter, the one of
+  its syllabus item. Dysbarism and why you do not fly with a cold stay in cap02 (physiology) and
+  are no longer duplicated in cap04; hyperventilation in full stays in cap04 (use of oxygen), and
+  cap02 summarises it and refers to it; physiological stress (Yerkes-Dodson, Selye) stays in
+  cap02, and cap03 no longer reintroduces it from scratch but deals with its effect on attention
+  and decisions. The overconfidence paragraph moves from cap02 to cap03, and the box on not
+  stacking “firsts” stays only in cap03. The cap03 summary covers the six steps of DECIDE, the 3 P
+  model and the antidotes to the hazardous attitudes.
+* **cap01, cap02 and cap04** — the articles and paragraphs of the regulations (Part-MED, Part-SAO,
+  Part-SFCL, SERA, Ley 209/1964, Regulation (EU) No 376/2014) move to consistent footnotes, not
+  repeated in the summaries, which stop quoting codes. The boxes on colour vision (cap02) and on
+  the oxygen rules (cap04) are split into shorter paragraphs. No obligation, figure or exception
+  changes.
+* **cap01 and Anki deck (`ED-02a`)** — the critical phases come from the *Annual Safety Review
+  2025* (landing, half of all accidents, and take-off, 21 %, in 2014–2023), with the most frequent
+  accident categories of 2020–2024. The breakdown of fatal accidents in 2014–2018 is kept, dated
+  to the 2019 review.
+* **cap02 and cap04 (`ED-02b`)** — opening list “In this chapter you will learn”, as in cap01 and
+  cap03.
+* **cap02 (`ED-02i`)** — the three questions about a new medicine cite their source,
+  `GM1 MED.A.020`.
+* **Summary of cap01 (`ED-02f`)** — the bullet on influences on behaviour is split in two: peer
+  pressure and Maslow, and just culture.
+
+### Layout and production
+
+* **cap02, cap04 and Glossary (`ED-02c`, `ED-02d`)** — subscripts with a single convention
+  (`CO~2~`, `SpO~2~`) and a space between the number and the percent sign (`78 %`).
 
 ## [0.8.4] — 21 November 2026
 

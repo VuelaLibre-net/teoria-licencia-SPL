@@ -11,6 +11,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **ADM (Toma de decisiones aeronáuticas / Aeronautical Decision-Making)**
 : Proceso mental sistemático (por ejemplo, mediante el modelo DECIDE) empleado por el piloto para elegir la opción más segura como respuesta a un conjunto de circunstancias.
 
+**AeMC (Centro Médico Aeronáutico / Aero-Medical Centre)**
+: Centro autorizado para realizar reconocimientos médicos aeronáuticos y expedir certificados médicos. Junto con el AME, es a quien hay que consultar tras una baja, una operación o una medicación nueva (MED.A.020).
+
 **Aerofrenos (airbrakes)**
 : Superficies móviles situadas generalmente en el extradós alar, accionadas por el piloto, cuya función es destruir la sustentación y aumentar la resistencia aerodinámica para controlar la senda de aproximación. Se les llama coloquialmente *spoilers*, pero el spoiler propiamente dicho sólo estropea la sustentación desde el extradós; los aerofrenos de planeador, del tipo Schempp-Hirth, salen por arriba y por abajo y añaden además resistencia.
 
@@ -224,6 +227,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **CDR (Ruta condicional / Conditional Route)**
 : Ruta ATS disponible únicamente cuando se cumplen las condiciones publicadas.
 
+**CELAD (Comisión Española para la Lucha Antidopaje en el Deporte)**
+: Organización nacional antidopaje de España. Realiza controles en las competiciones nacionales y tramita las autorizaciones de uso terapéutico (AUT) de los deportistas de ese nivel.
+
 **Centro de Presiones (CP)**
 : Punto de la cuerda aerodinámica donde se considera aplicado el vector resultante de la sustentación total del ala. No es fijo: se desplaza hacia adelante al aumentar el ángulo de ataque y hacia atrás al disminuirlo. Su movilidad obliga a situar el CG delante de su rango de movimiento para mantener la estabilidad longitudinal.
 
@@ -336,7 +342,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Desviación lateral de la trayectoria del planeador respecto al suelo provocada por el viento de costado (en navegación). En aerodinámica, se refiere a la superficie fija vertical de la cola (estabilizador vertical) que aporta estabilidad de guiñada.
 
 **Desorientación espacial**
-: Falsa apreciación de la posición, actitud o movimiento de la aeronave como consecuencia de ilusiones sensoriales originadas en el oído interno, obligando al piloto a desconfiar de sus sentidos y ampararse en los instrumentos.
+: Falsa apreciación de la posición, actitud o movimiento de la aeronave como consecuencia de ilusiones sensoriales originadas en el oído interno, obligando al piloto a desconfiar de sus sentidos. En planeador, la defensa principal es no perder la referencia visual exterior, porque la SPL no habilita para volar en nube y la mayoría de los planeadores no llevan horizonte artificial.
 
 **Desvío**
 : Error local de la brújula causado por los campos magnéticos del propio planeador (tubos de acero, radio, instrumentos). Se corrige consultando la tablilla de desvíos de la cabina.
@@ -431,8 +437,14 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **EUROCONTROL (Organización Europea para la Seguridad de la Navegación Aérea)**
 : Organización intergubernamental europea que coordina la gestión del tránsito aéreo (ATM), la afluencia de tráfico y el uso eficiente del espacio aéreo entre sus Estados miembros.
 
+**FAA (Administración Federal de Aviación / Federal Aviation Administration)**
+: Autoridad de aviación civil de Estados Unidos. Sus manuales y circulares se citan en este libro como material formativo, no como norma aplicable en Europa.
+
 **Factor de carga (n)**
 : Relación entre la sustentación aerodinámica total y el peso del planeador, expresada en unidades *g*. En vuelo recto y nivelado: n = 1g. En un viraje de 60° de inclinación: n = 2g. El factor de carga eleva la velocidad de pérdida en proporción a su raíz cuadrada: a 2g, sube un 41%. Deflexiones bruscas y maniobras mal coordinadas en turbulencia pueden superar los límites del diagrama V-n.
+
+**FAI (Federación Aeronáutica Internacional / Fédération Aéronautique Internationale)**
+: Organización que rige el deporte aéreo, incluidas las competiciones y los récords de vuelo a vela. En sus competiciones aplica el Código Mundial Antidopaje.
 
 **Fallo de lanzamiento**
 : Interrupción involuntaria de la tracción durante el despegue (por ejemplo, rotura de cable en torno o remolque, o fallo de motor del avión remolcador) que exige la ejecución inmediata del briefing de emergencia preestablecido.
@@ -524,6 +536,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **GM (Material Guía / Guidance Material)**
 : Material explicativo no vinculante que ayuda a interpretar los requisitos y los medios aceptables de cumplimiento.
 
+**GMP (Médico de cabecera / General Medical Practitioner)**
+: Médico de familia. La Part-MED le permite expedir certificados médicos LAPL y atender las consultas de MED.A.020 sólo donde la legislación nacional lo autoriza (MED.A.040 b) 3)). En España no está habilitado: esas funciones corresponden a un AME o a un AeMC.
+
 **GNSS (Sistema Global de Navegación por Satélite / Global Navigation Satellite System)**
 : Término genérico para los sistemas de posicionamiento por satélite (GPS, Galileo, GLONASS, BeiDou). Necesita captar al menos cuatro satélites para una posición tridimensional.
 
@@ -543,10 +558,10 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Referencia lineal grande y bien definida (una costa, una cordillera, una autopista) que se sigue para reorientarse cuando hay incertidumbre de posición.
 
 **Hiperventilación**
-: Respiración anormalmente rápida desencadenada por el estrés, el pánico o la ansiedad, generando una expulsión drástica de dióxido de carbono que provoca el estrechamiento de los vasos sanguíneos en el cerebro, reduciendo el flujo de oxígeno a pesar de volar a altitudes seguras.
+: Respiración anormalmente rápida desencadenada por el estrés, el pánico o la ansiedad, generando una expulsión drástica de dióxido de carbono: los vasos sanguíneos del cerebro se estrechan y la hemoglobina cede peor el oxígeno, de modo que al cerebro le llega menos aunque se vuele a altitudes seguras.
 
 **Hipoxia**
-: Estado fisiológico de deficiencia de oxígeno en las células y tejidos del cuerpo humano, provocado al volar a gran altura por la reducción de la presión parcial de oxígeno en la atmósfera. Existen cuatro tipos: hipóxica (baja presión atmosférica, la más frecuente en planeador), hipémica (transporte mermado por monóxido de carbono o tabaquismo), estancada (circulación reducida, por ejemplo por fuerzas G elevadas en virajes cerrados) e histotóxica (alcohol, drogas o medicamentos).
+: Estado fisiológico de deficiencia de oxígeno en las células y tejidos del cuerpo humano, provocado al volar a gran altura por la reducción de la presión parcial de oxígeno en la atmósfera. Existen cuatro tipos: hipóxica (baja presión atmosférica, la más frecuente en planeador), hipémica (transporte mermado por monóxido de carbono o tabaquismo), estancada (circulación reducida, por ejemplo por fuerzas G elevadas en virajes cerrados) e histotóxica (alcohol, narcóticos o tóxicos, que impiden a las células usar el oxígeno).
 
 **IAIP (Documentación integrada de información aeronáutica / Integrated Aeronautical Information Package)**
 : Conjunto coordinado de publicaciones y productos de información aeronáutica, incluido el AIP y sus actualizaciones.
@@ -583,6 +598,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 
 **LAPL (Licencia de Piloto de Aeronave Ligera / Light Aircraft Pilot Licence)**
 : Licencia europea para operaciones no comerciales con aeronaves ligeras; da nombre también al **certificado médico LAPL**, válido para ejercer las atribuciones no comerciales de la licencia SPL (60 meses hasta los 40 años, con tope a los 42, y 24 meses a partir de los 40).
+
+**LAPL, certificado médico (Light Aircraft Pilot Licence)**
+: El certificado médico más sencillo de la Part-MED. Basta para la SPL en operaciones no comerciales; las comerciales exigen al menos un certificado de clase 2.
 
 **Larguero (Spar)**
 : Principal elemento resistente longitudinal del ala. Soporta buena parte de las cargas de flexión, mientras el revestimiento y otros elementos comparten cargas según el diseño. Un daño real o sospechado obliga a dejar el planeador fuera de servicio hasta su evaluación.
@@ -646,6 +664,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 
 **Milla náutica (NM)**
 : Unidad de distancia de la navegación, igual a 1852 m, equivalente a un minuto de arco de latitud medido sobre un meridiano.
+
+**Miopía de campo vacío (Empty-field myopia)**
+: Tendencia del ojo a enfocar a pocos metros cuando mira un cielo sin nubes ni relieve en que fijarse, de modo que un tráfico lejano pasa inadvertido. Se combate enfocando un punto lejano antes de cada vuelta de escaneo.
 
 **Modelo burbuja (bubble model)**
 : Modelo conceptual de la térmica en el que el calor se acumula sobre la fuente hasta que la masa de aire se desprende formando un vórtice anular. El ascenso es intermitente y el núcleo central sube más rápido que los bordes. El planeador debe centrarse en el núcleo para obtener el máximo ascenso.
@@ -729,7 +750,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Dispositivo individual de salvamento de accionamiento manual que el piloto de planeador lleva integrado como respaldo obligatorio o recomendado en el cockpit.
 
 **Part-MED (Requisitos médicos aeronáuticos)**
-: Anexo IV del Reglamento (UE) n.º 1178/2011, que fija las condiciones médicas exigibles a las tripulaciones de vuelo y el régimen de los certificados médicos. Para la SPL basta el certificado médico LAPL.
+: Anexo IV del Reglamento (UE) n.º 1178/2011, que fija las condiciones médicas exigibles a las tripulaciones de vuelo y el régimen de los certificados médicos. Para la SPL basta el certificado médico LAPL en operaciones no comerciales; las comerciales exigen al menos clase 2.
 
 **Part-ML (Parte de mantenimiento de aeronaves ligeras)**
 : Parte del régimen europeo de aeronavegabilidad continuada aplicable a aeronaves ligeras, incluidos muchos planeadores.
@@ -765,7 +786,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Botón de transmisión. Al pulsarlo, la radio pasa de recepción a emisión. Al soltarlo, vuelve a escuchar. En planeadores suele estar en la palanca de mando. Si se queda atascado, provoca la situación de micrófono bloqueado.
 
 **Pulsioxímetro**
-: Dispositivo de dedo recomendado en vuelos a gran altura que muestra la saturación de oxígeno en sangre (SpO₂). Ayuda a detectar la hipoxia antes de que aparezcan los primeros síntomas, pero no sustituye a la atención a los síntomas: el monóxido de carbono, el frío y el movimiento falsean su lectura.
+: Dispositivo de dedo recomendado en vuelos a gran altura que muestra la saturación de oxígeno en sangre (SpO~2~). Ayuda a detectar la hipoxia antes de que aparezcan los primeros síntomas, pero no sustituye a la atención a los síntomas: el monóxido de carbono, el frío y el movimiento falsean su lectura.
 
 **Punto de rocío (dew point)**
 : Temperatura a la que hay que enfriar el aire, sin cambiar su presión ni su contenido de vapor, para que se sature. Cuanto más se acerca a la temperatura, más húmedo está el aire. En el METAR va después de la temperatura (en `16/09`, 9 °C).

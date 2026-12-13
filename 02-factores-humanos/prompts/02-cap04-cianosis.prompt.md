@@ -26,10 +26,21 @@ master_editable: ""
 piloto que sonríe (la euforia de la hipoxia). La cita `@fig-02-cap04-cianosis` está en
 `cap04-uso-de-oxigeno.qmd`.
 
-**Estado.** Rehecha el 9 de octubre de 2026 (issue #60) como dibujo plano, que no puede confundirse
-con una fotografía, con el encargo de abajo. La redacción del pie («extremidades» o «labios y uñas»)
-sigue pendiente del médico aeronáutico. Vuelve a `borrador`: falta la revisión técnica de la figura
-nueva y su versión inglesa, que sigue siendo la anterior.
+**Estado.** Regenerada el 9 y el 20 de octubre de 2026 (issue #60) con el encargo de abajo, pero el
+resultado no lo cumple (auditoría de diciembre de 2026, PED-04). Desde el 13 de diciembre de 2026
+lleva la clase `.corregir` y la nota *(CORREGIR: …)* en el pie, en las dos ediciones. La rehace
+Ramón con el mismo prompt, reforzado en las restricciones. La redacción del pie («extremidades» o
+«labios y uñas») sigue pendiente del médico aeronáutico; el texto del capítulo y los rótulos de la
+figura ya dicen «labios y uñas».
+
+## Qué falla en la figura actual (auditoría de diciembre de 2026, PED-04)
+
+* No es un dibujo plano: tiene sombreado semifotográfico, justo lo que la ficha quería evitar.
+* La escena es imposible en vuelo: el piloto vuela sobre las nubes **con la cúpula abierta**, con
+  las dos manos levantadas fuera de los mandos y el estabilizador en T justo detrás del
+  reposacabezas. Distrae a cualquier lector que vuele y resta credibilidad al libro.
+* El pie del capítulo dice «en extremidades», mientras que el texto y los rótulos de la figura
+  dicen «labios» y «uñas».
 
 ## Procedencia
 
@@ -50,7 +61,7 @@ Genera una ilustración didáctica para un manual teórico de piloto de planeado
 
 Tipo de figura: ilustración médica didáctica, claramente dibujada (estilo plano, no fotográfico, que no pueda confundirse con la foto de un caso real).
 Objetivo didáctico: reconocer la cianosis, la coloración azulada de labios y uñas por falta de oxígeno.
-Composición: busto de un piloto genérico (sin rasgos reconocibles), sonriente, con los labios azulados; al lado, una mano con los lechos de las uñas azulados. Líneas guía finas hacia cada zona.
+Composición: busto de un piloto genérico (sin rasgos reconocibles), sonriente, con los labios azulados, sobre fondo blanco liso; al lado, una mano ampliada con los lechos de las uñas azulados. Líneas guía finas hacia cada zona. Sin cabina, sin planeador, sin cielo ni nubes: sólo el busto y la mano.
 Etiquetas visibles exactas: «Labios azulados», «Uñas azuladas». Título: «Cianosis».
 Datos técnicos verificados: no aplica.
 

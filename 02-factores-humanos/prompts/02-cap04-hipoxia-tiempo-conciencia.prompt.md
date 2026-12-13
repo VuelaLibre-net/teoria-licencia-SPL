@@ -3,9 +3,9 @@ schema: 1
 figura: 02-cap04-hipoxia-tiempo-conciencia.png
 tipo: grafico-cuantitativo
 estado: borrador
-fecha: "2026-10-09"
+fecha: "2026-12-13"
 herramienta:
-  nombre: "ChatGPT (chatgpt.com)"
+  nombre: "matplotlib (tools/figuras/02_factores_humanos.py)"
   version: ""
 fuentes:
   - referencia: "FAA, *Pilot's Handbook of Aeronautical Knowledge*, FAA-H-8083-25C (2023), cap. 17, tabla del tiempo útil de conciencia"
@@ -23,7 +23,8 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+hallazgo: "TEC-01"
+master_editable: "tools/figuras/02_factores_humanos.py"
 ---
 
 # 02-cap04-hipoxia-tiempo-conciencia
@@ -32,18 +33,39 @@ master_editable: ""
 que un descenso largo puede durar más que ese tiempo. Texto en `cap04-uso-de-oxigeno.qmd`,
 «Tiempo útil de conciencia», con los mismos valores de la FAA.
 
-**Estado.** Sustituida el 9 de octubre de 2026 (issue #60) por una versión generada con el encargo
-de abajo, no dibujada por código: la revisión técnica tiene que cotejar cada cifra con la tabla de
-la FAA. En la edición española se quitan la clase `.corregir` y la nota del pie. Vuelve a
-`borrador`: falta la revisión técnica de la figura nueva y su versión inglesa, que sigue siendo la
-anterior.
+**Estado.** Rehecha por código el 13 de diciembre de 2026 (auditoría de diciembre de 2026,
+TEC-01) con `python3 tools/figuras/02_factores_humanos.py` (y `--lang en` para la edición
+inglesa), con `width="100%"`. Sigue en `borrador` hasta la revisión técnica humana.
 
 ## Procedencia
 
-Generada con ChatGPT (chatgpt.com) el 09-10-2026 con el prompt de esta ficha, sin retoques
-posteriores. La figura anterior no tenía la procedencia documentada.
+Dibujada con matplotlib desde la tabla de la FAA, con el estilo común de `tools/figuras/estilo.py`.
+La versión del 9 de octubre de 2026 la había generado ChatGPT con el prompt que se conserva al
+final de esta ficha, como registro; ya no se usa.
 
-## Qué fallaba en la figura anterior
+## Qué fallaba en la versión generada con IA (auditoría de diciembre de 2026, TEC-01)
+
+* Las cifras de la FAA estaban bien rotuladas, pero **ninguno de los dos ejes tenía escala**: la
+  barra de «30 min o más» medía 1,5 veces la de «5 a 10 min» y 6 veces la de «30 a 60 s», cuando
+  las proporciones reales son de 3 a 6 y de 30 a 60 veces; y saltos de 2.000, 3.000 y 5.000 ft
+  ocupaban la misma altura. La caída casi exponencial del TUC parecía suave y lineal.
+* El pie del capítulo decía «Tiempo de conciencia útil» frente al «Tiempo útil de conciencia» del
+  título, la figura y el glosario.
+
+## Cómo está dibujada
+
+* Eje vertical: altitud de presión en ft, lineal, de 0 a 37.500 ft, con los metros en el eje
+  derecho.
+* Eje horizontal: tiempo en escala logarítmica, rotulada (30 s, 1, 2, 3, 5, 10, 30 y 60 min).
+* Cada altitud de la FAA lleva una barra del mínimo al máximo; la de 20.000 ft («30 min o más»)
+  queda abierta hacia la derecha.
+* La franja por encima de 10.000 ft (regla por defecto del AMC1 SAO.OP.150) va en ámbar suave,
+  con la nota de la visión nocturna por debajo.
+* La flecha roja es el descenso del capítulo: sale de 7.000 m (22.966 ft), llega a 3.000 m
+  (9.843 ft) y está en la abscisa de los 13,3 min que dura (800 s a 5 m/s), más que el TUC a la
+  altitud de partida.
+
+## Qué fallaba en la figura anterior a octubre de 2026
 
 * El rótulo rojo dice «Por encima de 3.000 m (≈ 10.000 ft) el oxígeno suplementario es
   obligatorio». No es una obligación legal: SAO.OP.150 obliga a valorar si la falta de oxígeno
@@ -54,11 +76,10 @@ posteriores. La figura anterior no tenía la procedencia documentada.
   nocturna se degrada desde unos 5.000 ft.
 * La franja «3.000–5.500 m: 30 min → varias horas» no sale de ninguna tabla de la FAA.
 
-## Cómo rehacerla
+## Datos y rótulos
 
-Es un gráfico cuantitativo: según `GUIA_ILUSTRACIONES.md` se construye desde los datos, no con un
-generador de imágenes. Lo natural es una función en un `tools/figuras/02_factores_humanos.py`
-nuevo, con el estilo de `tools/figuras/estilo.py`, como en los libros 07 y 09.
+Son los que usa la función `hipoxia_tiempo_conciencia()`. Si el texto del capítulo cambia una
+cifra, se cambia allí y se regenera.
 
 **Datos (FAA-H-8083-25C, cap. 17).** Altitud en ft; la conversión a metros, redondeada, sólo como
 apoyo.
@@ -82,7 +103,7 @@ apoyo.
 * El recuadro del descenso se conserva: de 7.000 m a 3.000 m a 5 m/s son 800 s, unos 13 minutos.
 * Fuente al pie: «FAA-H-8083-25C, cap. 17». Sin el lema «Conocimiento que salva vidas».
 
-## Prompt usado
+## Prompt usado en octubre de 2026 (sustituido, se conserva como registro)
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -110,6 +131,5 @@ lean a 9 pt al imprimirse.
 
 ## Edición inglesa
 
-`en/02-human-performance/imagenes/` lleva desde el 20 de octubre de 2026 la figura española con los
-textos traducidos al inglés, editada con ChatGPT a partir de ella (issue #60); la traducción sigue
-`en/terminologia.yml`. Se quita la marca *(FIX: …)* del pie inglés, si la tenía.
+La misma función dibuja la figura inglesa con `--lang en`, en
+`en/02-human-performance/imagenes/`, con la traducción de `en/terminologia.yml`.

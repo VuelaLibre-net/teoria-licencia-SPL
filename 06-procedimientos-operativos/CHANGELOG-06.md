@@ -18,6 +18,12 @@ rompe la compilación.
 
 ### Corregido
 
+* **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
+  errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
+  de la auditoría del libro 02.
+* **Resumen de cap01, IMSAFE** — decía que «un solo sí» basta para quedarse en tierra, pero las
+  preguntas de la lista tienen polaridad mixta (en F y E, «sí» es estar apto). Ahora dice «un solo
+  punto desfavorable», como el cuerpo del capítulo. Hallazgo COH-03 de la auditoría del libro 02.
 * **Glosario, turbulencia de estela** — decía que el balanceo peligroso llega al cruzar los
   vórtices; llega al entrar alineado con la trayectoria de la aeronave que los generó (FAA, AC
   90-23G). La entrada es común con el libro 03. Hallazgo TEC-28 de la auditoría del libro 03.
