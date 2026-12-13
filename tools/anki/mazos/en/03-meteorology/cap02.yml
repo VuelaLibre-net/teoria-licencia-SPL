@@ -15,6 +15,15 @@ tarjetas:
 
       The closer together the isobars, the stronger it blows.
 
+  - id: direccion-y-racha
+    tipo: basica
+    anverso: Which way does a “270°” wind blow? And what is a **gust**?
+    reverso: |
+      **From the west towards the east: wind is named after the direction it
+      comes from.**
+
+      The gust is the brief maximum it reaches above the mean wind. In aviation
+      it is given in knots (1 kt is about 1.85 km/h).
   - id: coriolis-y-geostrofico
     tipo: basica
     anverso: What does the **Coriolis** force do in the northern hemisphere?
@@ -28,6 +37,10 @@ tarjetas:
     reverso: |
       **In the northern hemisphere, with your back to the wind, the low
       pressure is on your left.**
+
+      It holds for the synoptic wind. At the surface, because of friction, the
+      low lies to your left and slightly ahead; it does not work for breezes or
+      for wind deflected by terrain.
     etiquetas: [Golden rule]
 
   - id: friccion-y-gradiente-de-viento
@@ -42,6 +55,23 @@ tarjetas:
       lose lift in the round-out.
     etiquetas: [Safety]
 
+  - id: veering-y-backing
+    tipo: basica
+    anverso: In the northern hemisphere, how does the wind change as you **descend** towards the ground?
+    reverso: |
+      **It drops and backs, turning anticlockwise.**
+
+      As you climb above the friction layer, it strengthens and veers, turning
+      clockwise.
+
+  - id: variacion-diurna-del-viento
+    tipo: basica
+    anverso: How does the surface wind change **from day to night**?
+    reverso: |
+      **By day, thermal mixing brings it closer to the wind aloft: it
+      strengthens and veers. At dusk it drops, backs and may fall calm.**
+
+      That is why summer afternoons are windier than mornings.
   - id: anabatico-y-catabatico
     tipo: basica
     anverso: What is the difference between an **anabatic** and a **katabatic** wind?
@@ -101,3 +131,31 @@ tarjetas:
 
       It is a mini-front with lift that is useful for *cross-country* flying,
       though turbulent; after it has passed, the sea air can kill the thermals.
+
+  - id: brisa-terrestre
+    tipo: basica
+    anverso: What is a **land breeze**?
+    reverso: |
+      **The sea breeze in reverse: at night the land cools before the sea and
+      the air blows from the land out to sea.**
+
+      It is weaker and shallower than the sea breeze.
+
+  - id: calles-de-nubes
+    tipo: basica
+    anverso: What are **cloud streets**, and where is the lift?
+    reverso: |
+      **Rows of cumulus parallel to the wind, with unstable air and moderate
+      wind: you climb under each street and sink between them.**
+
+      They are spaced about three times the depth of the convective layer,
+      which is capped by an inversion.
+
+  - id: convergencia-del-relieve
+    tipo: basica
+    anverso: Where does a **convergence** form when the wind flows round an isolated range?
+    reverso: |
+      **Downwind, where the two streams meet again and the air is forced to
+      rise in a narrow band.**
+
+      You can spot it by a line of cumulus or a sudden change of wind.

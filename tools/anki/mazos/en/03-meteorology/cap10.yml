@@ -18,8 +18,8 @@ tarjetas:
     tipo: cloze
     texto: |
       In a METAR, {{c1::CAVOK}} means visibility ≥ 10 km, no cloud below
-      5,000 ft and no {{c2::Cb or TCU at any level}}; {{c3::FG}} means fog and
-      {{c4::BR}} mist.
+      5,000 ft, no {{c2::Cb or TCU at any level}} and no significant weather;
+      {{c3::FG}} means fog and {{c4::BR}} mist.
 
   - id: speci
     tipo: basica
@@ -78,7 +78,7 @@ tarjetas:
       TAF, SIGMET and AIRMET.
 
       Not NOTAMs: those are published by the aeronautical information service
-      (AIS; in Spain, ENAIRE). Windy, Meteoblue, SkySight, TopMeteo, RASP or
+      (AIS; in Spain, ENAIRE). Windy, Meteoblue, SkySight, Top Meteo, RASP or
       Meteo-Parapente are part of everyday operational reality, but they never
       replace the official briefing.
     etiquetas: [Airmanship]
@@ -88,7 +88,8 @@ tarjetas:
     anverso: Is a single weather source enough?
     reverso: |
       **No: cross-check the METAR and TAF for the field and the alternates +
-      SIGWX + the day's sounding + what you see at the launch point.**
+      SIGWX + what you see at the launch point; for a cross-country flight,
+      the day's sounding too.**
 
       If the weather looks doubtful, the best flight is the one that stays on
       the ground.
@@ -102,3 +103,34 @@ tarjetas:
       A cancelled flight has never been an accident. A **no-go** culture is not
       cowardice: it is the judgement that marks a mature pilot.
     etiquetas: [Safety]
+
+  - id: radar-y-satelite
+    tipo: basica
+    anverso: What does weather **radar** see, and what does the **satellite** see?
+    reverso: |
+      **Radar: precipitation, its intensity and its movement; it does not see
+      cloud without rain or dry thermals. Satellite: cloud; visible imagery
+      only by day, infrared by day and night, from the cloud-top
+      temperature.**
+
+      In infrared, the whiter the top, the colder and higher it is: Cb stand
+      out as very white, rounded blobs.
+
+  - id: cavok-viento-turbulencia
+    tipo: basica
+    anverso: A METAR gives **CAVOK**. Does it tell you anything about wind or turbulence?
+    reverso: |
+      **No. CAVOK only covers visibility, cloud and significant weather.**
+
+      You can have CAVOK with strong gusts, or with wave and rotors in the lee
+      of the sierra: read the wind in its own group.
+    etiquetas: [Safety]
+
+  - id: probabilidad-50-en-taf
+    tipo: basica
+    anverso: In a TAF, how is a change with a 50 % probability coded?
+    reverso: |
+      **As a change, without PROB: with `BECMG`, `TEMPO` or `FM`, depending
+      on the nature of the change.**
+
+      Only `PROB30` and `PROB40` exist; below 30 % it is not coded.

@@ -42,8 +42,11 @@ tarjetas:
     tipo: basica
     anverso: What do you do at the first sign of **icing**?
     reverso: |
-      1. **Turn through 180°** and get out of the cloud.
-      2. **Descend** towards levels where the temperature is above zero.
+      1. **Turn through 180°** and get out of the cloud or the precipitation.
+      2. In cloud, **descend** towards levels where the temperature is above
+         zero. In **freezing rain** (FZRA) the warm air is usually above and
+         descending may not help: get out of the rain or land as soon as
+         possible.
       3. **Do not wait**: it speeds up as more of the surface is covered.
 
       A glider with structural ice stalls well above its usual speed and
@@ -65,3 +68,27 @@ tarjetas:
 
       Wind shear is a sudden change of wind on final; losing headwind speed can
       put you on the ground.
+
+  - id: defensa-ante-cizalladura-en-final
+    tipo: basica
+    anverso: How do you defend yourself against **wind shear** and a **microburst** on final?
+    reverso: |
+      1. **Approach speed with a margin** for wind and gusts (AFM and circuit
+         correction).
+      2. **Do not approach** under virga, a shower or a gust front.
+      3. **Do not give away the energy** of the initial surge with a
+         headwind: do not lower the nose or open more airbrake; the sink comes
+         next.
+    etiquetas: [Safety]
+
+  - id: escarcha-en-tierra
+    tipo: basica
+    anverso: You wake to **frost** on the wings. Can you take off?
+    reverso: |
+      No. Frost, ice or snow must be removed completely before take-off,
+      unless the flight manual allows otherwise: a thin, rough layer is enough
+      to degrade the aerofoil.
+    extra: |
+      After a wave flight, the cold canopy can frost or mist up when you
+      descend into moist air, just as you make your approach.
+    etiquetas: [Safety]

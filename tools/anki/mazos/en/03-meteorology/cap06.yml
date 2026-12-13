@@ -41,6 +41,33 @@ tarjetas:
       Unsettled weather, mixed cloud and precipitation. Of little use for
       flying.
 
+  - id: oclusion-fria-y-calida
+    tipo: basica
+    anverso: When is an occlusion **cold** and when is it **warm**?
+    reverso: |
+      **Cold if the air arriving behind is colder than the air that was ahead;
+      warm if it is less cold.**
+
+  - id: frente-estacionario
+    tipo: basica
+    anverso: What is a **stationary front**, and what weather does it bring?
+    reverso: |
+      **The boundary between two air masses that cannot displace each
+      other.**
+
+      It can persist for days, with rain and fog along its axis. On the chart
+      it alternates blue triangles and red semicircles on opposite sides.
+
+  - id: clasificacion-masas-de-aire
+    tipo: basica
+    anverso: By what two criteria are **air masses** classified?
+    reverso: |
+      **By the latitude of origin, which sets the temperature (tropical T,
+      polar P, arctic A), and by whether they form over land (c, dry) or over
+      sea (m, moist).**
+
+      Maritime polar air (mP) comes in through the coast with low bases and
+      raises them as it warms over the Meseta.
   - id: masas-de-aire-temperatura-relativa
     tipo: basica
     anverso: What decides whether an air mass gives thermals?
@@ -52,16 +79,31 @@ tarjetas:
 
   - id: sera-5001-minimos-vfr
     tipo: basica
-    anverso: What minimum visibility does VFR require in **class G** at and below 3,000 ft AMSL or 1,000 ft above terrain (whichever is higher)?
+    anverso: What minimum visibility does VFR require in **class G** at or below 3,000 ft AMSL or 1,000 ft above terrain (whichever is higher)?
     reverso: |
       **5 km, clear of cloud and with the surface in sight.**
 
       SERA allows it to be reduced to 1,500 m at 140 kt or less if the
       authority prescribes it, but in Spain that does not apply to gliders
-      (RD 1180/2018, Article 30). Entering IMC without an instrument rating
-      breaks the rules of the air and is a classic cause of accidents.
+      (RD 1180/2018, Article 30). Entering IMC while flying VFR breaks the
+      rules of the air and is a classic cause of accidents; flying inside a
+      cloud requires the Part-SFCL cloud flying rating, which Spain does not
+      grant.
 
-      *Basis: SERA.5001; RD 1180/2018, Article 30.*
+      *Basis: SERA.5001; SERA.5005(a); SFCL.215; RD 1180/2018, Article 30.*
+    etiquetas: [Regulation]
+
+  - id: clase-g-por-encima-de-3000-ft
+    tipo: basica
+    anverso: In **class G**, above 3,000 ft AMSL or 1,000 ft above terrain, which VMC minima apply?
+    reverso: |
+      **5 km visibility below FL100 and 8 km at and above FL100; in both
+      cases, 1,500 m horizontally and 1,000 ft vertically from cloud.**
+
+      Below that threshold, 5 km, clear of cloud and with the surface in
+      sight, is enough.
+
+      *Basis: SERA.5001.*
     etiquetas: [Regulation]
 
   - id: despegar-con-visibilidad-marginal

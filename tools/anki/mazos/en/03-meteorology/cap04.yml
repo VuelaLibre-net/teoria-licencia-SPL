@@ -10,8 +10,25 @@ tarjetas:
   - id: que-anuncian-los-cirros
     tipo: basica
     anverso: What do high **cirrus** clouds announce?
-    reverso: "**A front: bad weather within 24–48 hours.**"
+    reverso: "**The arrival of a front.**"
 
+  - id: pisos-de-nubes-omm
+    tipo: basica
+    anverso: What are the WMO's **three étages** of cloud in middle latitudes, and which genera does each contain?
+    reverso: |
+      **High (5–13 km): Ci, Cc, Cs. Middle (2–7 km): Ac, As, Ns. Low
+      (surface–2 km): St, Sc.**
+
+      Cu and Cb, with their base in the low étage, are grouped separately as
+      clouds of vertical development.
+
+  - id: fg-br-hz
+    tipo: basica
+    anverso: What is the difference between `FG`, `BR` and `HZ`?
+    reverso: |
+      **`FG`, fog: visibility below 1,000 m. `BR`, mist: from 1,000 to
+      5,000 m, caused by water droplets. `HZ`, haze: dry particles of dust or
+      smoke.**
   - id: cumulos-como-mapa
     tipo: basica
     anverso: What do small, cotton-wool **cumulus** mark?
@@ -69,7 +86,8 @@ tarjetas:
     tipo: basica
     anverso: How does the **rotor** below the wave give itself away?
     reverso: |
-      **Through ragged, unstable fractocumulus.**
+      **Sometimes through ragged, unstable fractocumulus; in dry air (“blue
+      wave”) it forms no cloud at all and is just as violent.**
 
       It is a very violent cylinder of rotating turbulence. On tow, the tug
       will be thrown about hard as it crosses it: keep enough height and follow

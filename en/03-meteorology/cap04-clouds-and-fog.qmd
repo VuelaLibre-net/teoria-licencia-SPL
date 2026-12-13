@@ -1,6 +1,6 @@
 ---
 origen: 03-meteorologia/cap04-nubes-y-niebla.qmd
-origen-commit: 589cf20
+origen-commit: 272f06b
 ---
 
 # Clouds and fog
@@ -14,9 +14,9 @@ origen-commit: 589cf20
 
 For a glider crew, clouds are a map of the atmosphere you can see (@fig-03-cap04-familias-nubes-perfil).
 
-![Vertical profile of the four cloud families with approximate base heights.](imagenes/03-cap04-familias-nubes-perfil.png){#fig-03-cap04-familias-nubes-perfil width="100%"}
+![The ten cloud genera of the World Meteorological Organization (WMO) in their three height étages in middle latitudes, with cumulus and cumulonimbus shown separately as clouds of vertical development.](imagenes/03-cap04-familias-nubes-perfil.png){#fig-03-cap04-familias-nubes-perfil width="100%"}
 
-The WMO classifies clouds into **ten genera**, spread over three étages according to the height at which they usually appear. In middle latitudes the étages are roughly: high, from 5 to 13 km; middle, from 2 to 7 km (it overlaps the high one); and low, from the surface to 2 km. Cumulus and cumulonimbus have their base in the low étage, although they grow up into the others: here they are grouped separately, as clouds of vertical development, which is how much of aviation training treats them.
+The WMO classifies clouds into **ten genera**, spread over three étages according to the height at which they usually appear. In middle latitudes the étages are roughly: high, from 5 to 13 km; middle, from 2 to 7 km (it overlaps the high one); and low, from the surface to 2 km. Cumulus and cumulonimbus have their base in the low étage, although they grow up into the others: here they are grouped separately, as clouds of vertical development, which is how much of aviation training treats them (@tbl-03-cap04-generos-nubes).
 
 | Étage | Approximate height (middle latitudes) | Genera |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ The WMO classifies clouds into **ten genera**, spread over three étages accordi
 | Middle | 2–7 km | Altocumulus (Ac), Altostratus (As), Nimbostratus (Ns) |
 | Low | surface–2 km | Stratus (St), Stratocumulus (Sc) |
 | Vertical development | base in the low étage | Cumulus (Cu), Cumulonimbus (Cb) |
-: The ten WMO cloud genera
+: The ten WMO cloud genera {#tbl-03-cap04-generos-nubes}
 
 For soaring they do not all carry the same weight: cumulus mark thermals, cumulonimbus is the greatest danger, cirrus announce an approaching front and nimbostratus bring persistent precipitation. Even so, you should recognise all ten, because each one tells you something about the state of the atmosphere.
 
@@ -40,17 +40,17 @@ A cumulonimbus is very tall, often spreading into an anvil where it reaches the 
 * **Massive icing:** on entering the supercooled zones of a Cb, the leading edge picks up clear ice in seconds, destroying the laminar profile and sending the stall speed soaring.
 
 ::: {.callout-warning title="Safety"}
-Always avoid flying near a cumulonimbus. No rule sets the distance for a glider; as a guide, the FAA advises avoiding severe thunderstorms by at least 20 nautical miles. If a convective system threatens the airfield, start your landing procedure at once.
+Always avoid flying near a cumulonimbus. No rule sets the distance for a glider; as a guide, the FAA, the United States civil aviation authority, advises avoiding severe thunderstorms by at least 20 nautical miles (NM). If a convective system threatens the airfield, start your landing procedure at once.
 :::
 
 ## Reduced visibility: fog and mist
 
 Any significant drop in visibility is bad news for flight under the Visual Flight Rules (VFR).
 
-* **Mist (BR):** horizontal visibility stays at 1,000 m or more; the METAR codes `BR` when it is between 1,000 and 5,000 m. Do not confuse it with haze (`HZ`), which is caused by dry particles of dust or smoke.
+* **Mist (BR):** horizontal visibility stays at 1,000 m or more; the METAR codes `BR` when it is between 1,000 and 5,000 m. Do not confuse it with haze (`HZ`), which is caused by dry particles in suspension; when their origin is identified, the METAR codes `DU` (dust) or `FU` (smoke).
 * **Fog:** water suspended at ground level that restricts visibility to less than 1,000 m. In these conditions, VFR operation is not possible.
 
-**Radiation fog** matters most. It forms at dawn in winter after clear nights under anticyclonic conditions. The rapid cooling of the ground chills the lowest layer of air, saturating it and producing thick, localised banks of fog.
+**Radiation fog** matters most. It forms at dawn in winter after clear nights under anticyclonic conditions, with a light wind of about 2 to 5 kt that mixes the cooled air without dispersing it: in a dead calm only dew or frost forms, and with more wind the mixing gives low stratus instead of fog. The rapid cooling of the ground chills the lowest layer of air, saturating it and producing thick, localised banks of fog.
 
 Another type that matters at coastal and valley airfields is **advection fog**. Unlike radiation fog, it does not depend on the ground cooling overnight: it forms when a mass of warm, moist air moves horizontally over a colder surface (a cold sea, a snow-covered valley or a coastline). The temperature contrast is enough to saturate the base of that air mass and produce a dense fog bank that can persist day and night for as long as the flow lasts. It is typical of coastal areas, above all in summer.
 
@@ -64,17 +64,20 @@ Pay special attention to the late afternoon on days that began with persistent r
 
 They show a steady laminar flow that has crossed a mountain barrier and is bouncing downwind of it. In practice they signal a **mountain wave** system, where you can climb steadily without turbulence and gain a great deal of height in silky-smooth air (@fig-03-cap04-nubes-onda-montana).
 
-![Mountain wave system downwind of a ridge.](imagenes/03-cap04-onda-montana.jpg){#fig-03-cap04-nubes-onda-montana}
+In @fig-03-cap04-nubes-onda-montana, the left-hand panel shows what the wave needs in order to form: a wind that increases with height and a **stable layer** near the summits, in which the temperature hardly falls. On the right, the flow undulates downwind of the mountain: it rises in one branch of the wave (purple arrows) and sinks in the other (red arrows), and lenticulars form at the crests (ACSL and, higher up, CCSL). The **cap cloud** sits over the summit, and under the wave crests, near the ground, rotor clouds (the “roll clouds” in the figure) mark the rotors of the lower turbulent zone.
+
+![Mountain wave system downwind of a ridge. *(FIX: change the abbreviation “CCLS” to “CCSL”, like “ACSL”, and remove the “Temperature” legend with its colour scale at the foot of the left-hand panel.)*](imagenes/03-cap04-onda-montana.jpg){#fig-03-cap04-nubes-onda-montana .corregir}
 
 ::: {.callout-warning title="Safety"}
-Below the wave, at low level, lurks the **rotor**: a very violent cylinder of rotating turbulence that gives itself away with ragged, unstable fractocumulus. If you are towed in a wave area, the tug will be thrown about hard as it crosses the rotor. Always keep enough height to avoid it and follow the tug pilot's instructions at all times.
+Below the wave, at low level, lurks the **rotor**: a very violent cylinder of rotating turbulence that sometimes gives itself away with ragged, unstable fractocumulus. But if the air is dry, in what is called **blue wave**, the rotor forms no cloud at all and is just as violent: not seeing it does not mean it is not there. If you are towed in a wave area, the tug will be thrown about hard as it crosses the rotor. Always keep enough height to avoid it and follow the tug pilot's instructions at all times.
 :::
 
 ::: {.postit}
 **Chapter summary: clouds and fog**
 
-* **What clouds mean**: for the glider pilot, clouds are the map of the sky. Small, cotton-wool **cumulus (Cu)** are our best friends (they mark thermals). High **cirrus** often announce a front (bad weather within 24–48 h).
+* **What clouds mean**: for the glider pilot, clouds are the map of the sky. Small, cotton-wool **cumulus (Cu)** are our best friends (they mark thermals). High **cirrus** often announce the arrival of a front.
+* **Ten genera, three étages**: the WMO sorts clouds by height. In middle latitudes the high étage (5–13 km) has cirrus, cirrocumulus and cirrostratus; the middle one (2–7 km), altocumulus, altostratus and nimbostratus; and the low one (surface–2 km), stratus and stratocumulus. Cumulus and cumulonimbus, with their base in the low étage, are grouped separately as clouds of vertical development.
 * **Hazard of vertical development**: if a cumulus grows tall (**Cu congestus**), watch it closely. If it becomes a **cumulonimbus (Cb)**, stay miles away: severe turbulence, hail and lightning can destroy a glider.
-* **Fog vs mist**: both reduce visibility. Fog (< 1 km) is critical for landing and take-off. There are two common types: **radiation** fog (cold, clear nights; it usually clears with the morning sun) and **advection** fog (warm air over a cold surface; it can appear at any time and does not depend on the night).
-* **Lenticular clouds**: lens- or saucer-shaped, they stay “still” even in strong winds. They indicate a **mountain wave**, which lets you climb very high but warns of very dangerous turbulence (rotors) at low level.
+* **Fog vs mist**: both reduce visibility. Fog (`FG`, < 1 km) is critical for landing and take-off; mist (`BR`) leaves between 1,000 and 5,000 m, and must not be confused with haze (`HZ`), caused by dry particles of dust or smoke. There are two common types: **radiation** fog (cold, clear nights; it usually clears with the morning sun) and **advection** fog (warm air over a cold surface; it can appear at any time and does not depend on the night).
+* **Lenticular clouds**: lens- or saucer-shaped, they stay “still” even in strong winds. They indicate a **mountain wave**, which lets you climb very high but warns of very dangerous turbulence (rotors) at low level, which in dry air may be invisible.
 :::

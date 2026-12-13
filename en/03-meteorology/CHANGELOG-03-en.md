@@ -16,7 +16,9 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 **What to reread:** the whole book. The corrections from the audit of the Spanish edition
 (21 November 2026) have been ported: they change figures, thresholds and rules of thumb in every
 chapter. Chapters cap03 and cap07 are also brought up to date with the Spanish wording of their
-formulas and table labels.
+formulas and table labels. The corrections from the second audit (December 2026) are ported as
+well: icing, CAPE, VMC minima, wind shear on final, worked TAF and AIRMET examples and new summary
+points and cards in every chapter.
 
 ### Fixed
 
@@ -41,6 +43,26 @@ formulas and table labels.
 * **cap09, thunderstorm life cycle** — new English PNG figure (adaptation of NOAA JetStream public-domain illustrations with feet/kilometre height scales, 0 °C isotherm, three stages and source credit in the caption); `.corregir` class and *(FIX: …)* note removed (issue #75).
 * **cap10, low-level SIGWX chart (SWL)** — replaced the previous recreation with an official real AEMET SWL chart (surface to FL150, valid 12 UTC on 11 December 2026, `QGQE70LEMM`), reproducing it under AEMET's printed reuse notice with credit in the caption; `.corregir` class, *(FIX: …)* note and the `figura-corregir.lua` filter in `_quarto.yml` removed now that no flagged figures remain (issue #75).
 
+* **cap02, cloud streets** — the figure's roller arrows were broken: each arc had two opposing heads and none of them turned. Redrawn in code (`03-cap02-calles-nubes.png`) with rollers turning in alternate directions, lift under each cumulus row and sink in the gap; the text explains the convective-layer depth *H*, the capping inversion and the street spacing of about *3H*.
+* **cap03 and Glossary, CAPE** — 0 J/kg is not “absolute stability”: there can be good dry thermals. CAPE is now the **positive** area between the level of free convection (LFC) and the equilibrium level (EL), on the five NWS bands with no gaps.
+* **cap05, cap09, Glossary and Anki, icing and freezing rain** — the summaries and cards said to leave freezing rain “by changing altitude” or to descend to warm air as a general remedy. All now match the body of cap05: turn through 180° to leave the cloud or the rain; in freezing rain the warm air is usually above, so if you cannot get out, land as soon as possible.
+* **cap06, warm front** — the section was titled “Warm fronts and pre-frontal subsidence”, the opposite of what happens; it becomes “Warm fronts and stratiform cloud”.
+* **cap06 and Anki, IMC and cloud flying** — an “instrument rating” does not exist for sailplanes. Entering IMC while flying VFR breaks SERA, and flying in cloud requires the Part-SFCL cloud flying rating (SFCL.215), which Spain does not grant; also in the Glossary. The citations move to footnotes.
+* **cap06 and Anki, VMC minima in class G above 3,000 ft** — 5 km below FL100 and 8 km at and above FL100, with 1,500 m and 1,000 ft from cloud; the lower threshold is stated inclusively (“at or below 3,000 ft AMSL”). New card.
+* **cap10, sounding: thermal top and LCL** — the usable layer runs from the ground to the lower of the two levels; above the LCL the parcel follows the saturated adiabat inside the cloud. The example now relies on the chapter's own figure.
+* **cap01, pressure lapse with height** — the 1 hPa per 27–30 ft rule is not linear (27, 30, 37 and 48 ft per hPa at 0, 5,000, 10,000 and 18,000 ft) and holds up to about 5,000–6,000 ft. Also in the summary and Anki.
+* **cap02, Buys Ballot and Foehn** — the law holds for the synoptic wind, away from the ground and from breezes, not “always”; the Foehn example moves to metric units (15 → 10 → 2.5 → 22.5 °C) with a reference to chapter 3.
+* **cap03, cumulus base** — the environment curve of the code-drawn figure no longer crosses the parcel curve below the base; the 4,000 ft are above the aerodrome (AGL); the SALR varies with temperature; isolated thunderstorms are TT 44–47; the landing time is a guide, in local time and before the convective trigger.
+* **cap04, cloud and wave figures** — the nimbostratus of the code-drawn cloud-family figure was a cumulus and is now a thick stratiform layer; the caption gives ten genera in three étages; the Safety box warns of the invisible rotor under blue wave.
+* **cap05 to cap08, technical details** — the rain and aerofoil sentence; maritime polar air and its continental modification in the air-mass table; the trough extends from the low towards higher pressure; the anticyclone warning separates summer and winter; Pyrenean wave at Santa Cilia and Jaca, the Cerdanya and Lumbier.
+* **cap09, shelf cloud, ridge-flow caption and frost on the ground** — the cloud on the edge of a Cb is the shelf cloud, only sometimes a detached roll cloud; the caption explains panels A, B and C; you do not take off with frost, ice or snow on the glider unless the AFM allows it (SAO.OP.140, in a footnote), with the canopy frost after a wave flight. Summary and new card.
+* **cap10, TAF, CAVOK and the briefing obligation** — a 50 % change is coded with `BECMG`, `TEMPO` or `FM`; CAVOK also requires no significant weather and says nothing about wind or turbulence; the example METAR is no-go for thermal and cross-country flying, not for every flight; `TAF AMD` is added; the obligations are cited in footnotes (SERA.2010(b), SAO.OP.120(b), SAO.OP.135). Also in Anki.
+* **cap10, SWL and sounding figures** — legends B and C of the code-drawn SWL chart separate tops (030–080) and bases (005–040), give V5 as 1,000 to under 5,000 m and “=” as mist; the caption notes that day had no fronts; the sounding caption says the heights are AMSL.
+* **Glossary** — the 20 NM Cb distance is a guide; warm front with possible embedded Cb; hail damaging from just over 1 cm; anabatic breeze on the sunny slopes; LCL as height above the ground; turbulence and the end of thermals on the convergence line; variable SALR; “Conditional stability” becomes “Conditional instability”.
+* **Appendices and bibliography** — the official source (AEMET's AMA) heads the sources appendix; the Wyoming soundings link points to its current page; the spellings SkySight, Top Meteo and Meteo-Parapente; the bibliography cites the *Aviation Weather Handbook* (FAA-H-8083-28A, 2024), which replaces AC 00-6B and AC 00-24C; the syllabus appendix title is homogenised.
+* **cap03 to cap10, short technical notes** — neutral stability, the LFC in conditional instability, radiation and subsidence inversions and guide values for the LI (cap03); haze versus `DU` and `FU`, and the light wind radiation fog needs (cap04); supercooled large drops (SLD) (cap05); the international notation `cT`, `mT`, `cP`, `mP` and `cA` (cap06); “strong stability, with an inversion near the ground” (cap07); the Peninsula and the Balearics under the Ferrel cell and the Canaries under the Hadley cell (cap08); `VVnnn` in hundreds of feet and `A2992` in inHg (cap10); the GAMET expansion is not official (cap10 and Glossary).
+* **Acronyms and tables** — WMO, FAA, AEMET, AMA, RASP, TCU, NM, FIR, FL, ATIS, AMSL and IMC are spelled out at first use and the LCL is spelled out where the bubble reaches its dew point; the six untagged tables get identifiers and are cited in the text; the virga section is titled “…and the microburst”.
+* **cap06, occluded front identifier** — the occluded-front figure was labelled `tipos-frentes`; it becomes `#fig-03-cap06-frente-ocluido`.
 ### Added
 
 * **cap01** — composition and layers of the atmosphere; pressure altitude and density altitude.
@@ -48,10 +70,16 @@ formulas and table labels.
 * **cap10** — radar, satellite and weather charts.
 * **Bibliography** — a “Meteorology” section with Part-MET, AIP España GEN 3.5, the WMO Cloud Atlas, FAA AC 00-6B and AC 00-24C, AWS/TR-79/006 and the National Atlas of Spain. Annex 3 joins the ICAO annexes most relevant to the glider pilot, and the editions of the Glider Flying Handbook (2024), the Easy Access Rules for Sailplanes (September 2020 revision) and Reichmann's Spanish edition (Paraninfo, 1992) are given. Ported from the Spanish edition.
 * **Anki** — the cards of cap01 to cap10 follow the changes above; the ids are unchanged.
+* **cap09** — a *Safety* box on wind shear on final: approach speed with a margin for wind and gusts, no approach under virga or a gust front, and do not give away the energy of a microburst's initial surge. Summary and new card.
+* **cap10** — a 24-hour TAF decoded group by group (`BECMG`, `TEMPO`, `PROB30 TEMPO`) with its go/no-go decision, a decoded AIRMET for the Madrid FIR and a five-step pre-flight briefing.
+* **cap01 to cap10, summaries and Anki** — the summaries now cover what the body already explained: composition, tropopause and pressure and density altitudes (cap01); direction and gusts, veering and backing, diurnal variation, land breeze, cloud streets and convergence (cap02); ten genera in three étages, `FG`/`BR`/`HZ` and the invisible rotor (cap04); formation and types of precipitation and ice pellets (cap05); cold and warm occlusions, stationary front and air-mass classification (cap06); winter (cap08); radar, satellite and charts, and soundings as “beyond the exam” (cap10). New cards keep every existing `id`; the sounding-index cards carry the “Beyond-the-exam” tag.
+* **cap02** — how wind direction, units and gusts are given, veering and backing, diurnal variation and the land breeze.
+* **cap03** — a paragraph on what an adiabatic process is, before stability is classified.
+* **Glossary** — nine entries the chapters used without defining: Coriolis force, Haze (HZ), IMC, QFE, Restitution, Subsidence, SWL, TAS and VFR. QFE, TAS and VFR follow books 01 and 09.
 
 ### Layout and production
 
-* **Figures under review** — twelve figures carry the class `.corregir`, the “IN REVIEW” watermark and a *(FIX: …)* note at the end of the caption until they are redrawn; the filter is enabled in `_quarto.yml`.
+* **Figures under review** — five figures carry the class `.corregir`, the “IN REVIEW” watermark and a *(FIX: …)* note at the end of the caption until they are redrawn: the anabatic and katabatic cycle and Foehn (cap02), mountain wave (cap04), wind shear (cap09) and the sounding capture (cap10). The filter is enabled again in `_quarto.yml`. The stability figure, marked in Spanish for “3,000 ft”, is correct in English and is not marked.
 * **Acknowledgements** — the ✓ legend now says that the review is an instructor's judgement and does not certify every technical or regulatory statement; the sentence on the classic manuals no longer runs into the list of names.
 
 ## [0.8.3] — 21 November 2026

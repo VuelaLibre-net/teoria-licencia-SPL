@@ -636,7 +636,7 @@
   en: "Atmospheric stability"
   origen: revisado
   libros: ["03"]
-- es: "Estabilidad condicional"
+- es: "Inestabilidad condicional"
   en: "Conditional instability"
   origen: revisado
   libros: ["03"]
@@ -795,9 +795,9 @@
   en: "FZRA (Freezing Rain)"
   origen: glosario
   libros: ["03"]
-- es: "GAMET (General Area Meteorological Forecast)"
-  en: "GAMET (General Area Meteorological Forecast)"
-  origen: glosario
+- es: "GAMET (pronóstico de área para vuelos a baja altura)"
+  en: "GAMET (area forecast for low-level flights)"
+  origen: propuesta
   libros: ["03"]
   nota: "ICAO: «area forecast for low-level flights»"
 - es: "Gancho de remolque (Towhook)"
@@ -1245,7 +1245,7 @@
 - es: "QFE (Reglaje altimétrico referido a un datum de aeródromo)"
   en: "QFE (Altimeter setting referred to aerodrome datum)"
   origen: revisado
-  libros: ["01", "04"]
+  libros: ["01", "03", "04"]
 - es: "QNE (Indicación con el reglaje altimétrico estándar)"
   en: "QNE (Standard altimeter setting indication)"
   origen: revisado
@@ -1416,7 +1416,7 @@
 - es: "TAS (Velocidad verdadera / True Air Speed)"
   en: "TAS (True Airspeed)"
   origen: glosario
-  libros: ["09"]
+  libros: ["03", "09"]
 - es: "TCU (Towering Cumulus)"
   en: "TCU (Towering Cumulus)"
   origen: propuesta
@@ -1567,7 +1567,7 @@
 - es: "VFR (Reglas de vuelo visual / Visual Flight Rules)"
   en: "VFR (Visual Flight Rules)"
   origen: glosario
-  libros: ["01", "02", "04"]
+  libros: ["01", "02", "03", "04"]
 - es: "VHF (Muy Alta Frecuencia / Very High Frequency)"
   en: "VHF (Very High Frequency)"
   origen: glosario
@@ -1703,3 +1703,65 @@
   en: "UIR (Upper Information Region)"
   origen: propuesta
   libros: ["01"]
+- es: "Calima (HZ)"
+  en: "Haze (HZ)"
+  origen: propuesta
+  libros: ["03"]
+- es: "Coriolis (fuerza de Coriolis)"
+  en: "Coriolis force"
+  origen: propuesta
+  libros: ["03"]
+- es: "IMC (Condiciones meteorológicas de vuelo por instrumentos / Instrument Meteorological Conditions)"
+  en: "IMC (Instrument Meteorological Conditions)"
+  origen: propuesta
+  libros: ["03"]
+- es: "Restitución"
+  en: "Restitution"
+  origen: propuesta
+  libros: ["03"]
+  nota: "Ascendencia vespertina en los valles; en inglés de vuelo a vela también «evening restitution» o «magic lift»."
+- es: "Subsidencia"
+  en: "Subsidence"
+  origen: propuesta
+  libros: ["03"]
+- es: "SWL (Mapa de tiempo significativo de niveles bajos)"
+  en: "SWL (low-level significant weather chart)"
+  origen: propuesta
+  libros: ["03"]
+- es: "rolar a la derecha (viento)"
+  en: "veer"
+  origen: propuesta
+  libros: ["03"]
+- es: "rolar a la izquierda (viento)"
+  en: "back"
+  origen: propuesta
+  libros: ["03"]
+- es: "brisa terrestre"
+  en: "land breeze"
+  origen: propuesta
+  libros: ["03"]
+- es: "nube estante"
+  en: "shelf cloud"
+  origen: propuesta
+  libros: ["03"]
+- es: "empapado de frío (planeador tras vuelo de onda)"
+  en: "cold-soaked"
+  origen: propuesta
+  libros: ["03"]
+- es: "gotas grandes superenfriadas (SLD)"
+  en: "supercooled large droplets (SLD)"
+  origen: propuesta
+  libros: ["03"]
+- es: "onda azul"
+  en: "blue wave"
+  origen: propuesta
+  libros: ["03"]
+- es: "Oficina de Vigilancia Meteorológica"
+  en: "Meteorological Watch Office (MWO)"
+  origen: propuesta
+  libros: ["03"]
+- es: "habilitación de vuelo en nube"
+  en: "cloud flying rating"
+  origen: propuesta
+  libros: ["02", "03"]
+  nota: "SFCL.215; no es una habilitación instrumental. En España no se concede."
