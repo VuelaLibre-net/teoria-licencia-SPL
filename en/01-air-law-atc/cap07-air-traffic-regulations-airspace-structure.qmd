@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/cap07-reglamentacion-de-transito-aereo-estructura-del-espacio-aereo.qmd
-origen-commit: 7ee3ea1
+origen-commit: 15c23b5
 ---
 
 # Air traffic regulations: airspace structure
@@ -79,7 +79,7 @@ Some airspace is “locked” for safety or defence reasons and marked with code
 ![ENAIRE VFR aeronautical chart showing P, R and D areas (drawn in magenta; red circles highlight four examples): LEP141 (prohibited, Almaraz nuclear power station), LER170 and LER71C (restricted) and LED125 (danger), with limits shown as ceiling/base. Data checked against the AIP España in force on 1 October 2026; the chart changes, so always use the current edition.](imagenes/01-cap07-zonas-prd.png){#fig-01-cap07-zonas-prd}
 
 ::: {.ejercicio}
-**Case study — Reading volumes and zones on a cross-country.**
+**Exercise 7.1 — Reading volumes and zones on a cross-country.**
 
 Along your track lies a class D TMA sector with limits FL145 / 4500 ft ALT and, further ahead, area LER170 with limits FL090 / SFC. You are flying at 4,000 ft QNH without a transponder. Can you continue underneath the TMA? And can you cross LER170 at that same altitude?
 
