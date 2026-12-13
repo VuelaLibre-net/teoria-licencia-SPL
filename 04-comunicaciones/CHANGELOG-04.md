@@ -16,6 +16,10 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0-rc.19] — 13 de diciembre de 2026
+
+**Qué releer:** auditoría completa del libro 04 (`cap01`–`cap07`, apéndices y glosario): Reg. (UE) 2023/1770 y `ETSO-2C169a/b`, transmisión de números y canales VHF (`SERA.14035`), abreviación de indicativos (`SERA.14050`), señales luminosas y fallo de radio (`SERA.14083`/`14085`), transpondedor (`SERA.13001`, `ENR 6.11`), emergencias con POB (`SERA.14095`), notas normativas al pie y las 7 figuras sustituidas (`TEC-01`–`TEC-05`).
+
 ### Corregido
 
 * **cap01, cap03, cap07, Glosario y mazos Anki (`NOR-01`)** — se sustituye el derogado Reglamento

@@ -13,7 +13,9 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
-**What to reread:** **cap04, VOLMET and SIGMET**, and the glossary entries *TAF* and *VOLMET*.
+## [0.8.4] — 13 December 2026
+
+**What to reread:** full December 2026 audit of Book 04 (`cap01`–`cap07`, glossary and appendices): Reg. (EU) 2023/1770 and `ETSO-2C169a/b`, `SERA.14035` number/channel rules, `SERA.14050` callsigns, `SERA.14083`/`14085` comms failure, `SERA.13001`/`ENR 6.11` transponder, `SERA.14095` emergencies with POB, regulatory footnotes, and the replaced illustrations (`TEC-01`–`TEC-05`).
 
 ### Fixed
 
