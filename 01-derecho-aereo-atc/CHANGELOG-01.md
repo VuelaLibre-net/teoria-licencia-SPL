@@ -22,6 +22,12 @@ syllabus, citas `@fig-`/`@tbl-`, micro-casos prácticos en cap06–cap07, notas 
 cuatro figuras regeneradas por código en cap01, cap02, cap06 y cap14). Nueve figuras manuales quedan
 marcadas «EN REVISIÓN» (`.corregir`).
 
+### Corregido
+
+* **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
+  errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
+  de la auditoría del libro 02.
+
 ### Cambiado
 
 * **cap02, prórroga del ARC y documentación** — se añade la segunda condición acumulativa de

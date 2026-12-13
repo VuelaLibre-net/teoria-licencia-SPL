@@ -13,6 +13,12 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
+### Fixed
+
+* **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
+  “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
+  audit.
+
 ## [0.8.4] — 13 December 2026
 
 **What to reread:** December 2026 audit updates ported across chapters 1–14, the glossary and Anki

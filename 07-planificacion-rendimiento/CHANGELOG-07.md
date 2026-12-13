@@ -18,6 +18,9 @@ rompe la compilación.
 
 ### Corregido
 
+* **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
+  errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
+  de la auditoría del libro 02.
 * **cap05, remisión al libro 02** — «tiempo útil de conciencia», como en el libro 02. Hallazgo
   COH-03 de la auditoría del libro 02.
 * **cap03, remisión al libro 03** — la onda se estudia en el capítulo 4 del libro 03, además del 2

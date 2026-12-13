@@ -17,6 +17,9 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ### Fixed
 
+* **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
+  “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
+  audit.
 * **cap03** — the cross-reference to Book 3 covers chapters 2, 4 and 8.
 * **Bibliography** — Annex 3 joins the ICAO annexes most relevant to the glider pilot; the editions of the Glider Flying Handbook (2024), the Easy Access Rules for Sailplanes (September 2020 revision) and Reichmann's Spanish edition (Paraninfo, 1992) are given. Ported from the Spanish edition.
 * **Acknowledgements** — the ✓ legend now says that the review is an instructor's judgement and does not certify every technical or regulatory statement; the sentence on the classic manuals no longer runs into the list of names.

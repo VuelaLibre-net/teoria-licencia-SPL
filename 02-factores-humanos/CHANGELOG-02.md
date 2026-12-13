@@ -18,6 +18,9 @@ rompe la compilación.
 
 ### Corregido
 
+* **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
+  errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
+  de la auditoría del libro 02.
 * **cap02, Glosario y mazo Anki (`NOR-02`)** — tras una baja, una operación o una medicación nueva
   se consulta a un AME o a un centro médico aeronáutico (AeMC). El médico de cabecera (GMP) que
   firmó un certificado LAPL sólo vale donde la legislación nacional lo habilita
