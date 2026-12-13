@@ -101,10 +101,10 @@ Consolidación de las **74 preguntas abiertas** repartidas en los nueve ficheros
 | 01 | `NOR-19 (oct. 2026)` | editor | Respaldo documental de la fórmula «Validación por AESA» (`licencia.qmd`) | |
 | 01 | `NOR-04 (oct. 2026)` | editor | Sigla oficial de la nueva Autoridad de investigación (confirmado que el art. 1 del RD 141/2026 no define sigla; vigilar si adopta acrónimo oficial) | |
 | 01 | `PED-13 (oct. 2026)` | consulta del Anexo 12 | Dimensión mínima de 2,5 m de las señales tierra-aire en el texto original del Anexo 12 OACI | |
-| 01 | `ED-02i` | editor | ¿La sigla `FES(A)` en `reconocimientos.qmd:22` es intencionada o errata de `FE(S)`/`FE(A)`? | |
+| 01 | `ED-02i` | editor | ¿La sigla `FES(A)` en `reconocimientos.qmd:22` es intencionada o errata de `FE(S)`/`FE(A)`? | Errata: es `FE(S)` (Ramón, 13 dic 2026). Corregida en los nueve libros en `036b85f`. |
 | 01 | `informe dic. 2026` | consulta normativa / editor | Seguimiento de la sustitución reglamentaria del Reglamento (CE) n.º 2150/2005 (FUA) tras el despliegue del Reglamento (UE) 2024/2803 (SES2+) | |
 | 02 | `NOR-01 (oct. 2026)` | autor | Fuente del «formulario de AESA» sobre alcoholemia en rampa (frase retirada provisionalmente en oct. 2026) | |
 | 02 | `NOR-06 (oct. 2026)` | autor | Fuente de «hay controles al aterrizar» (frase retirada provisionalmente en oct. 2026) | |
 | 02 | `PED-07 (oct. 2026)` | autor | Fuente primaria de la cita de Frank Borman | |
-| 02 | `ED-02h` | autor / editor | ¿La sigla `FES(A)` en `reconocimientos.qmd:22` (común a los nueve libros) es intencionada o errata de `FE(S)`/`FE(A)`? | |
+| 02 | `ED-02h` | autor / editor | ¿La sigla `FES(A)` en `reconocimientos.qmd:22` (común a los nueve libros) es intencionada o errata de `FE(S)`/`FE(A)`? | Errata: es `FE(S)` (Ramón, 13 dic 2026). Corregida en los nueve libros en `036b85f`. |
 | 03 | `ED-01f`, `PED-03 (nov. 2026)` | editor / revisión humana | Visto bueno editorial final a las 12 fichas de `03-meteorologia/prompts/` (en `estado: borrador`) y nota de estado del Makefile («revisión técnica completada») | |
