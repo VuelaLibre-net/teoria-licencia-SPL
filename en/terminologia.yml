@@ -27,6 +27,10 @@
   en: "ADM (Aeronautical Decision-Making)"
   origen: glosario
   libros: ["02"]
+- es: "AeMC (Centro Médico Aeronáutico / Aero-Medical Centre)"
+  en: "AeMC (Aero-Medical Centre)"
+  origen: glosario
+  libros: ["02"]
 - es: "Aeródromo eventual"
   en: "aeródromo eventual (occasional aerodrome)"
   origen: revisado
@@ -124,7 +128,7 @@
 - es: "AMC (Medios Aceptables de Cumplimiento / Acceptable Means of Compliance)"
   en: "AMC (Acceptable Means of Compliance)"
   origen: glosario
-  libros: ["01"]
+  libros: ["01", "02"]
 - es: "AME (Médico Examinador Aéreo / Aero-Medical Examiner)"
   en: "AME (Aero-Medical Examiner)"
   origen: glosario
@@ -340,6 +344,11 @@
   en: "CDR (Conditional Route)"
   origen: glosario
   libros: ["01"]
+- es: "CELAD (Comisión Española para la Lucha Antidopaje en el Deporte)"
+  en: "CELAD (Spanish Commission for the Fight against Doping in Sport)"
+  origen: propuesta
+  libros: ["02"]
+  nota: "nombre propio: se mantiene «CELAD»; la glosa inglesa es descriptiva"
 - es: "Centro de Presiones (CP)"
   en: "Centre of pressure (CP)"
   origen: revisado
@@ -656,10 +665,19 @@
   en: "ETE (Estimated Time En Route)"
   origen: glosario
   libros: ["09"]
+- es: "FAA (Administración Federal de Aviación / Federal Aviation Administration)"
+  en: "FAA (Federal Aviation Administration)"
+  origen: glosario
+  libros: ["02"]
 - es: "Factor de carga (n)"
   en: "Load factor (n)"
   origen: revisado
   libros: ["05", "08"]
+- es: "FAI (Federación Aeronáutica Internacional / Fédération Aéronautique Internationale)"
+  en: "FAI (Fédération Aéronautique Internationale)"
+  origen: glosario
+  libros: ["02"]
+  nota: "nombre oficial en francés, también en inglés"
 - es: "Fallo de lanzamiento"
   en: "Launch failure"
   origen: revisado
@@ -790,10 +808,19 @@
   en: "Gelcoat"
   origen: revisado
   libros: ["08"]
+- es: "G-LOC (pérdida de consciencia inducida por fuerzas G)"
+  en: "G-LOC (G-induced Loss Of Consciousness)"
+  origen: propuesta
+  libros: ["02"]
+  nota: "término del texto (cap02), sin entrada en el glosario"
 - es: "GM (Material Guía / Guidance Material)"
   en: "GM (Guidance Material)"
   origen: glosario
-  libros: ["01"]
+  libros: ["01", "02"]
+- es: "GMP (Médico de cabecera / General Medical Practitioner)"
+  en: "GMP (General Medical Practitioner)"
+  origen: glosario
+  libros: ["02"]
 - es: "GNSS (Sistema Global de Navegación por Satélite / Global Navigation Satellite System)"
   en: "GNSS (Global Navigation Satellite System)"
   origen: glosario
@@ -894,6 +921,10 @@
   en: "Bungee launch"
   origen: revisado
   libros: ["01", "06"]
+- es: "LAPL, certificado médico (Light Aircraft Pilot Licence)"
+  en: "LAPL medical certificate (Light Aircraft Pilot Licence)"
+  origen: propuesta
+  libros: ["02"]
 - es: "LAPL (Licencia de Piloto de Aeronave Ligera / Light Aircraft Pilot Licence)"
   en: "LAPL (Light Aircraft Pilot Licence)"
   origen: glosario
@@ -1003,6 +1034,10 @@
   en: "Nautical mile (NM)"
   origen: revisado
   libros: ["09"]
+- es: "Miopía de campo vacío (Empty-field myopia)"
+  en: "Empty-field myopia"
+  origen: glosario
+  libros: ["02"]
 - es: "Modelo burbuja (bubble model)"
   en: "Bubble model"
   origen: glosario
@@ -1228,6 +1263,11 @@
   origen: revisado
   libros: ["01", "03"]
   nota: "Desarrolla SERA en España; derogó el Real Decreto 552/2014."
+- es: "Red-out (visión enrojecida por fuerzas G negativas)"
+  en: "Red-out"
+  origen: propuesta
+  libros: ["02"]
+  nota: "término del texto (cap02), sin entrada en el glosario; se usa en cursiva también en español, como grey-out y blackout"
 - es: "Regla del 1 en 60"
   en: "1 in 60 rule"
   origen: revisado
@@ -1283,7 +1323,7 @@
 - es: "SERA (Reglas Europeas Estandarizadas del Aire / Standardised European Rules of the Air)"
   en: "SERA (Standardised European Rules of the Air)"
   origen: glosario
-  libros: ["01", "04", "09"]
+  libros: ["01", "02", "04", "09"]
 - es: "SFCL (Licencias de Tripulación de Vuelo de Planeadores / Sailplane Flight Crew Licensing)"
   en: "SFCL (Sailplane Flight Crew Licensing)"
   origen: glosario

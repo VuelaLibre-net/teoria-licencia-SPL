@@ -1,6 +1,6 @@
 ---
 origen: 02-factores-humanos/glosario.qmd
-origen-commit: 0b42784
+origen-commit: 076acce
 ---
 
 # Glossary of terms
@@ -10,8 +10,14 @@ This glossary contains the most relevant definitions and acronyms of human facto
 **ADM (Aeronautical Decision-Making)**
 : A systematic mental process (for example, using the DECIDE model) that the pilot uses to choose the safest option in response to a set of circumstances.
 
+**AeMC (Aero-Medical Centre)**
+: Centre authorised to carry out aero-medical examinations and issue medical certificates. Together with the AME, it is the one to consult after an illness, an operation or a new medication (MED.A.020).
+
 **AESA (Spanish Aviation Safety Agency)**
 : Agencia Estatal de Seguridad Aérea: the Spanish authority responsible for overseeing civil aviation safety and applying aviation regulations within its remit.
+
+**AMC (Acceptable Means of Compliance)**
+: Non-binding EASA text describing one way of complying with a regulation. If you follow it, you comply; if you depart from it, you have to show that you comply just as well. Example: AMC1 SAO.OP.150, which sets the default 10,000 ft rule for oxygen.
 
 **AME (Aero-Medical Examiner)**
 : Doctor authorised to carry out examinations and to issue or process aviation medical certificates within their privileges.
@@ -21,6 +27,9 @@ This glossary contains the most relevant definitions and acronyms of human facto
 
 **Carbon monoxide (CO)**
 : A lethal gas with no smell and no colour, produced by exhaust systems. It binds to haemoglobin and blocks the transport of oxygen (anaemic hypoxia), affecting motor glider (TMG) pilots even at low altitude.
+
+**CELAD (Spanish Commission for the Fight against Doping in Sport)**
+: Spain's national anti-doping organisation. It carries out testing at national competitions and handles the therapeutic use exemptions (TUE) of athletes at that level.
 
 **Complacency**
 : A limiting state of mind bred by routine and familiarity with the environment, which creates a false sense of security and leads you to skip basic procedures such as checklists.
@@ -40,17 +49,32 @@ This glossary contains the most relevant definitions and acronyms of human facto
 **EDS (Electronic Delivery System)**
 : Electronic on-demand oxygen system that senses the pilot's breath and releases a pulse of oxygen at that moment, making the cylinder last much longer by shutting off the flow while the pilot breathes out.
 
+**Empty-field myopia**
+: The eye's tendency to focus a few metres away when it looks at a sky with no clouds or terrain to fix on, so that distant traffic goes unnoticed. You counter it by focusing on a distant point before each round of scanning.
+
 **Error chain**
 : A series of small wrong decisions, pre-existing conditions and latent errors that, when they line up and interact (as in the **Swiss cheese model**), trigger an accident or incident.
+
+**FAA (Federal Aviation Administration)**
+: The civil aviation authority of the United States. Its handbooks and circulars are cited in this book as training material, not as rules applicable in Europe.
+
+**FAI (Fédération Aéronautique Internationale)**
+: The body that governs air sports, including gliding competitions and records. Its competitions apply the World Anti-Doping Code.
 
 **Fatigue**
 : Physiological decline in physical or mental performance caused by lack of sleep, disrupted circadian rhythms or sustained mental effort; it drastically slows reaction time and weakens the ability to assess risks sensibly.
 
+**GM (Guidance Material)**
+: Non-binding EASA text that explains or illustrates a regulation or its AMC, without setting any obligation of its own.
+
+**GMP (General Medical Practitioner)**
+: Family doctor. Part-MED allows a GMP to issue LAPL medical certificates and handle MED.A.020 consultations only where national law allows it (MED.A.040(b)(3)). In Spain GMPs are not allowed to: those tasks belong to an AME or an AeMC.
+
 **Hyperventilation**
-: Abnormally fast breathing triggered by stress, panic or anxiety, which flushes out large amounts of carbon dioxide; this narrows the blood vessels in the brain and reduces the oxygen supply even when flying at safe altitudes.
+: Abnormally fast breathing triggered by stress, panic or anxiety, which flushes out large amounts of carbon dioxide: the blood vessels in the brain narrow and the haemoglobin releases its oxygen less readily, so the brain gets less of it even when flying at safe altitudes.
 
 **Hypoxia**
-: A physiological state in which the body's cells and tissues lack oxygen, caused when flying at high altitude by the fall in the partial pressure of oxygen in the atmosphere. There are four types: hypoxic (low atmospheric pressure, the most frequent in gliders), hypaemic (transport impaired by carbon monoxide or smoking), stagnant (reduced circulation, for example from high G in tight turns) and histotoxic (alcohol, drugs or medicines).
+: A physiological state in which the body's cells and tissues lack oxygen, caused when flying at high altitude by the fall in the partial pressure of oxygen in the atmosphere. There are four types: hypoxic (low atmospheric pressure, the most frequent in gliders), hypaemic (transport impaired by carbon monoxide or smoking), stagnant (reduced circulation, for example from high G in tight turns) and histotoxic (alcohol, narcotics or poisons, which stop the cells from using oxygen).
 
 **ICAO (International Civil Aviation Organization)**
 : Specialised agency of the United Nations that sets standards and recommended practices for international civil aviation.
@@ -61,20 +85,26 @@ This glossary contains the most relevant definitions and acronyms of human facto
 **Just culture**
 : An organisational approach that accepts that unintentional human error is inevitable and treats it as a chance for everyone to learn, without reprisals, rejecting both cover-ups and irrational punishment. It does not cover gross negligence, wilful violations or destructive acts (Regulation (EU) No 376/2014, Art. 2(12)).
 
+**LAPL medical certificate (Light Aircraft Pilot Licence)**
+: The simplest medical certificate in Part-MED. It is enough for the SPL in non-commercial operations; commercial operations require at least a class 2 certificate.
+
 **Motion sickness**
 : Sickness caused by movement (**motion sickness**), triggered in flight by a conflict between what the visual system perceives (a cockpit that is not moving) and what the vestibular system of the inner ear registers (the aircraft's accelerations and turns).
 
 **Part-MED (Aeromedical requirements)**
-: Annex IV to Regulation (EU) No 1178/2011, which sets the medical requirements for flight crew and the rules for medical certificates. For the SPL, an LAPL medical certificate is enough.
+: Annex IV to Regulation (EU) No 1178/2011, which sets the medical requirements for flight crew and the rules for medical certificates. For the SPL, an LAPL medical certificate is enough in non-commercial operations; commercial operations require at least class 2.
 
 **PAVE**
 : A simple, basic framework for systematically assessing and mitigating the risks of any flight in advance, divided into: Pilot, Aircraft (**Aircraft**), enVironment (**enVironment**) and External pressures.
 
 **Pulse oximeter**
-: Finger device recommended for high-altitude flights that shows the oxygen saturation of the blood (SpO₂). It helps to detect hypoxia before the first symptoms appear, but it does not replace watching for symptoms: carbon monoxide, cold and movement distort its reading.
+: Finger device recommended for high-altitude flights that shows the oxygen saturation of the blood (SpO~2~). It helps to detect hypoxia before the first symptoms appear, but it does not replace watching for symptoms: carbon monoxide, cold and movement distort its reading.
 
 **SAO (Sailplane Air Operations)**
 : EASA's operational rules for sailplanes, in Annex II to Commission Implementing Regulation (EU) 2018/1976. Its rules rely on judgement rather than thresholds: **SAO.OP.150** requires the pilot-in-command to ensure that all occupants use supplemental oxygen when they determine that, at the intended altitude, a lack of it may impair their faculties. The Regulation sets no figure; the **10,000 ft** comes from **AMC1 SAO.OP.150**, and only as the default rule when the pilot cannot make that assessment.
+
+**SERA (Standardised European Rules of the Air)**
+: Commission Implementing Regulation (EU) No 923/2012, which sets the rules of the air common to the whole European Union: among them, turning right in a head-on encounter (SERA.3210) and the ban on flying with faculties impaired by psychoactive substances (SERA.2020).
 
 **SFCL (Sailplane Flight Crew Licensing)**
 : Annex III to Commission Implementing Regulation (EU) 2018/1976, governing licences, privileges, instructors and examiners for sailplanes (SPL). The syllabus is in its acceptable means of compliance AMC1 SFCL.130.
@@ -86,7 +116,7 @@ This glossary contains the most relevant definitions and acronyms of human facto
 : **Situational Awareness**. Full perception and proper understanding of the elements of the flight in the present, analytical understanding of their current status and an accurate projection of how they will develop.
 
 **Spatial disorientation**
-: A false sense of the aircraft's position, attitude or movement caused by sensory illusions originating in the inner ear, which forces the pilot to distrust their senses and rely on the instruments.
+: A false sense of the aircraft's position, attitude or movement caused by sensory illusions originating in the inner ear, which forces the pilot to distrust their senses. In a glider, the main defence is not to lose the outside visual reference, because the SPL does not allow flight in cloud and most gliders have no artificial horizon.
 
 **SPL (Sailplane Pilot Licence)**
 : European Union licence, governed by Part-SFCL, that allows the holder to exercise the privileges of a sailplane pilot under the applicable conditions.

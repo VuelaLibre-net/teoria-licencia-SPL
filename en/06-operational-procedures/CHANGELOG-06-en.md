@@ -13,13 +13,16 @@ file it was translated from (`origen-commit`). Terminology follows `en/terminolo
 
 ## [In progress]
 
-**What to reread:** the glossary entry *Wake turbulence*.
+**What to reread:** the glossary entry *Wake turbulence* and the IMSAFE bullet in the cap01 summary.
 
 ### Fixed
 
 * **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
   “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
   audit.
+* **Summary of cap01, IMSAFE** — it said that a single “yes” is enough to keep you on the ground,
+  but the questions on the list have mixed polarity (for F and E, “yes” means fit). It now says “a
+  single unfavourable item”, as in the body of the chapter. Finding COH-03 of the book 02 audit.
 * **Glossary, wake turbulence** — the dangerous roll comes from entering the vortex aligned with the generating aircraft's track; crossing it gives jolts and sudden loads. Same wording as in Book 3.
 * **Bibliography** — Annex 3 joins the ICAO annexes most relevant to the glider pilot; the editions of the Glider Flying Handbook (2024), the Easy Access Rules for Sailplanes (September 2020 revision) and Reichmann's Spanish edition (Paraninfo, 1992) are given. Ported from the Spanish edition.
 * **Acknowledgements** — the ✓ legend now says that the review is an instructor's judgement and does not certify every technical or regulatory statement; the sentence on the classic manuals no longer runs into the list of names.
