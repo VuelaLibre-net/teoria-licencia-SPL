@@ -23,7 +23,7 @@ $$d\,[\text{NM}] = 1.23\sqrt{H\,[\text{ft}]}$$
 
 When **both stations are elevated** —for example, two gliders in flight or a glider calling a mountain-top FIS repeater—, both radio horizons add up:
 
-$$d\,[\text{NM}] = 1.23\left(\sqrt{H_1} + \sqrt{H_2}\right)$$
+$$d\,[\text{NM}] = 1.23(\sqrt{H_1} + \sqrt{H_2})$$
 
 with $H_1$ and $H_2$ in **feet**. *Air-to-air example: two gliders at 4,900 feet ($\sqrt{4{,}900} = 70$) and 6,400 feet ($\sqrt{6{,}400} = 80$) achieve a theoretical range of $1.23 \times (70 + 80) \approx 185\text{ NM}$ (~342 km) with no terrain between them.*
 

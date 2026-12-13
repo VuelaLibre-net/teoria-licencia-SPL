@@ -18,7 +18,7 @@ $$d\,[\text{NM}] = 1{,}23\sqrt{H\,[\text{pies}]}$$
 
 Cuando **ambas estaciones están elevadas** —por ejemplo, dos planeadores en vuelo o un planeador comunicándose con un repetidor FIS situado en una cumbre—, los dos horizontes radioeléctricos se suman:
 
-$$d\,[\text{NM}] = 1{,}23\left(\sqrt{H_1} + \sqrt{H_2}\right)$$
+$$d\,[\text{NM}] = 1{,}23(\sqrt{H_1} + \sqrt{H_2})$$
 
 con $H_1$ y $H_2$ expresados en **pies**. *Ejemplo aire-aire: dos planeadores volando a 4.900 pies ($\sqrt{4.900} = 70$) y a 6.400 pies ($\sqrt{6.400} = 80$) alcanzan teóricamente $1{,}23 \times (70 + 80) \approx 185\text{ NM}$ (~342 km) sin obstáculos entre ambos.*
 
