@@ -13,6 +13,8 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
+## [0.8.5] — 13 December 2026
+
 **What to reread:** the whole of **cap02** and **cap04**; in **cap01**, the accident figures, the
 error chain figure and the summary; in **cap03**, the stress section, Exercise 3.1, the SRM box and
 the summary; the new glossary entries and the new Anki cards. Ported from the Spanish edition, which

@@ -16,6 +16,17 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0-rc.18] — 13 de diciembre de 2026
+
+**Qué releer:** auditoría de diciembre de 2026 del libro 02. Enteros **cap02** y **cap04**; en
+**cap01**, las cifras de accidentes, la figura de la cadena del error y el resumen; en **cap03**, el
+estrés, el ejercicio 3.1, el recuadro del SRM y el resumen; las entradas nuevas del glosario y las
+tarjetas nuevas de Anki. Lo esencial: la consulta al AME o al AeMC (el GMP no está habilitado en
+España), la desorientación espacial en planeador, el escaneo por fijaciones y la miopía de campo
+vacío, las fuerzas G, la hiperventilación (vasoconstricción y efecto Bohr), la normativa del
+oxígeno (equipo instalado frente a portátil) y la figura del tiempo útil de conciencia, dibujada a
+escala.
+
 ### Corregido
 
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
