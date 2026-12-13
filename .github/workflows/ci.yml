@@ -343,6 +343,13 @@ jobs:
         fi
         echo 'Ninguna fuente ha caído a otra.'
 
+    - name: Comprobar que ninguna nota al pie precede a su llamada
+      # Typst 0.15 puede imprimir una nota al pie de una página y dejar su
+      # llamada en la siguiente (typst/typst#5314). En los callouts lo evita
+      # callout-notas.lua (issue #98); en párrafos y listas aún puede pasar.
+      # De momento avisa sin fallar: ver el docstring del guardián.
+      run: python3 .github/comprobar-notas-pie.py
+
     - name: Verificar los entregables
       run: |
         errores=0

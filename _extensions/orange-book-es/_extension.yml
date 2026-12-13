@@ -27,3 +27,5 @@ contributes:
           at: post-quarto
         - path: glosario-enlaces.lua
           at: post-quarto
+        - path: callout-notas.lua
+          at: post-render

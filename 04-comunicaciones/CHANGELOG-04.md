@@ -22,6 +22,12 @@ rompe la compilación.
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.
 
+### Maqueta y producción
+
+* **cap02, nota al pie del recuadro de airmanship (PDF)** — el recuadro sobre la entrada imprevista
+  en espacio controlado saltaba a la página siguiente y dejaba su nota al pie de la anterior. Lo
+  causaba el bloque con que Quarto envuelve cada recuadro; la extensión lo retira. Issue #98.
+
 ## [1.0-rc.19] — 13 de diciembre de 2026
 
 **Qué releer:** auditoría completa del libro 04 (`cap01`–`cap07`, apéndices y glosario): Reg. (UE) 2023/1770 y `ETSO-2C169a/b`, transmisión de números y canales VHF (`SERA.14035`), abreviación de indicativos (`SERA.14050`), señales luminosas y fallo de radio (`SERA.14083`/`14085`), transpondedor (`SERA.13001`, `ENR 6.11`), emergencias con POB (`SERA.14095`), notas normativas al pie y las 7 figuras sustituidas (`TEC-01`–`TEC-05`).
