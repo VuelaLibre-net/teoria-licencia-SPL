@@ -119,16 +119,23 @@ informe no audita directamente `examenes/`, pero los hallazgos de las fases 2 y 
 post-it del libro 02 (y el post-it IMSAFE del Libro 06); al aplicarlos conviene revisar preguntas,
 citas y regenerar el JSON web (`make check` y `make lecciones-check`).
 
+Hecho en `409c271`: 42 citas de post-it puestas al día, línea de versión a `1.0-rc.18` y retoques en
+las preguntas de desorientación espacial, alcohol, hipoxia histotóxica, consulta al AME e
+hiperventilación. `make check` y el guardián de las lecciones pasan para el libro 02; los demás
+libros fallan por versiones anotadas antiguas, ajenas a esta corrección.
+
 | Fase | Commit en `examenes/` | Revisión prevista |
 | --- | --- | --- |
-| 2 | | Revisar preguntas y citas afectadas por los cambios de post-it de `cap01` (`COH-02`: queso suizo y error/violación), `cap02` (`PED-01`: desorientación/horizonte artificial; `COH-02`: buceo y donación 24 h) y `cap04` (`COH-02`: ley de Henry y enfermedad descompresiva) |
-| 3 | | Revisar citas afectadas por `NOR-03` («no supere 0,2 g/l» en `cap02:254`) y por la unificación al tuteo en los post-it de `cap01`, `cap02` y `cap04` (`ED-01`) |
-| 4 | | Revisar la pregunta de IMSAFE en el banco del Libro 06 al corregir la polaridad del post-it `06/cap01:172` (`COH-03`) |
+| 2 | `409c271` (rama local `correccion-02-dic26`) | Revisar preguntas y citas afectadas por los cambios de post-it de `cap01` (`COH-02`: queso suizo y error/violación), `cap02` (`PED-01`: desorientación/horizonte artificial; `COH-02`: buceo y donación 24 h) y `cap04` (`COH-02`: ley de Henry y enfermedad descompresiva) |
+| 3 | `409c271` | Revisar citas afectadas por `NOR-03` («no supere 0,2 g/l» en `cap02:254`) y por la unificación al tuteo en los post-it de `cap01`, `cap02` y `cap04` (`ED-01`) |
+| 4 | `409c271` | Revisar la pregunta de IMSAFE en el banco del Libro 06 al corregir la polaridad del post-it `06/cap01:172` (`COH-03`) |
 
 ## Edición inglesa
 
-Estado: `pendiente` (fase 6, aplicando la skill `traduccion-spl` y actualizando `origen-commit` en
-cada archivo).
+Estado: `aplicado` en `ff53794` (edición inglesa 0.8.5, `cfba327`). Las figuras de la cadena del
+error y de la cianosis llevan «IN REVIEW» y *(FIX: …)* hasta que Ramón las redibuje; la del tiempo
+útil de conciencia se genera en inglés con `--lang en`. `origen-commit` actualizado en cap01–cap04,
+el glosario y los derivados de 06, 07 y 08.
 
 - **Capítulos y anexos de `en/02-human-performance/`:** portar los cambios de las fases 2, 3 y 5 en
   `cap01`–`cap04` (en especial `cap02:15, 54-60, 110, 180, 212, 253, 259` por `NOR-02`, `PED-02`,
