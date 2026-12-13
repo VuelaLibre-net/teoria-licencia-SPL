@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/cap01-derecho-internacional-convenios-acuerdos-y-organizaciones.qmd
-origen-commit: c1fc13b
+origen-commit: 7ee3ea1
 ---
 
 # International law: conventions, agreements and organisations
@@ -22,15 +22,15 @@ Modern air law starts with the **1944 Chicago Convention**. The nations that sig
 
 The convention created **ICAO** (International Civil Aviation Organization), a specialised agency of the United Nations. Its job is to develop the principles and techniques of international air navigation, to foster air transport between countries and to promote **safety** around the world.
 
-ICAO sets the minimum standards its 193 member States must meet. It is not a “world police”, though. Each country remains sovereign and writes these standards into its own legislation; what the Convention does oblige it to do is notify any difference where it does not comply with a standard.
+ICAO sets the minimum standards its 193 member States must meet, grouped into **19 technical Annexes** to the Convention. Each Annex contains **SARPS** (*Standards and Recommended Practices*): **Standards** are mandatory for uniformity and safety —if a State does not adopt one, it must notify a difference— whereas **Recommended Practices** are desirable but not compulsory. ICAO is not a “world police”: each State remains sovereign over its airspace.
 
-To make international air transport possible, the Chicago Convention laid the foundations of the **freedoms of the air** (see @fig-01-cap01-chicago-freedoms): agreements that allow the aircraft of one State to enter or overfly the airspace of another. The Chicago conference defined the first five in agreements annexed to the Convention (overflight, technical stops and the basic commercial rights), but air law has kept evolving and nine are recognised today.
+To make international flights possible, Article 5 of the Chicago Convention recognises the right of aircraft on **non-scheduled flights** —such as a glider on a cross-border cross-country— to overfly or make a technical stop in another State without prior commercial permission, subject to the rules of the air and each State's flight-plan and border requirements.^[Convention on International Civil Aviation (Chicago Convention, 1944), Article 5.] The Chicago conference also laid the foundations of the **freedoms of the air** (@fig-01-cap01-chicago-freedoms): agreements that allow the aircraft of one State to enter or overfly the airspace of another. Five freedoms were defined in agreements annexed to the Convention (overflight, technical stops and the basic commercial rights), and air law has since evolved to recognise nine.
 
-![The freedoms of the air under the Chicago Convention.](imagenes/01-cap01-libertades-chicago.jpg){#fig-01-cap01-chicago-freedoms}
+![The freedoms of the air under the Chicago Convention. *(FIX: in panel 1 the track should cross the foreign country towards a third State; in panel 2 borders and the foreign country should be visible.)*](imagenes/01-cap01-libertades-chicago.jpg){#fig-01-cap01-chicago-freedoms .corregir}
 
-## The authority in Europe: EASA and the common system
+## The authority in Europe: EASA, EUROCONTROL and the common system
 
-In Europe we have gone a step beyond simple cooperation. The member States of the European Union have transferred powers to a common authority: **EASA** (European Union Aviation Safety Agency).
+In Europe we have gone a step beyond simple cooperation. The member States of the European Union have transferred powers to a common authority: **EASA** (European Union Aviation Safety Agency). Alongside it, **EUROCONTROL** —an intergovernmental organisation of more than forty European States— coordinates air traffic management (ATM), traffic flow and the efficient use of airspace across the continent.
 
 In practice, almost everything that affects you as a pilot (licences, operations, airworthiness) is decided at European level and is **directly applicable** in Spain. The Spanish government does not have to transpose it into national law.
 
@@ -44,20 +44,20 @@ EASA regulations are organised in layers with different legal force (@fig-01-cap
 
 These are mandatory. Nobody is exempt unless the authority grants an exemption in writing. There are two levels:
 
-* **Basic Regulation**: the “constitution” of aviation safety in Europe, currently Regulation (EU) 2018/1139. It sets out the essential principles and the high-level objectives.
-* **Implementing Rules** (IRs): the detailed rules that put the Basic Regulation into practice. For example, Implementing Regulation (EU) 2018/1976 (amended by 2020/358) specifically governs sailplane licences.
+* **Basic Regulation**: the “constitution” of aviation safety in Europe.^[Regulation (EU) 2018/1139 of the European Parliament and of the Council.] It sets out the essential principles and the high-level objectives.
+* **Implementing Rules** (IR): the detailed rules that put the Basic Regulation into practice. For example, sailplane licensing and operations are governed by a dedicated implementing regulation.^[Commission Implementing Regulation (EU) 2018/1976, as amended by Implementing Regulation (EU) 2020/358.]
 
 ::: {.callout-important title="Regulation"}
-Regulation (EU) 2018/1139 (the Basic Regulation) lays down common rules in the field of civil aviation and establishes the European Union Aviation Safety Agency (EASA). It is the highest-ranking rule in the EASA regulatory system; only the EU Treaties stand above it.
+The Basic Regulation^[Regulation (EU) 2018/1139.] lays down common rules in the field of civil aviation and establishes the European Union Aviation Safety Agency (EASA). It is the highest-ranking rule in the EASA regulatory system; only the EU Treaties stand above it.
 :::
 
 ### Non-binding standards (soft law): how to comply with the law
 
 These are documents that help you comply with the law without being law themselves. Do not be fooled by the “non-binding” label: in aviation they are followed almost to the letter.
 
-* **AMC** (**Acceptable Means of Compliance**): methods and procedures that EASA publishes as a recognised way of showing that you comply with the binding rules. If you prefer to do it another way (an alternative means of compliance, AltMoC), you must be able to show that you still comply fully with the rule. In sailplane operations that alternative means does not need to be approved by the authority, although in commercial operations requiring a declaration it has to be notified to it (GM1 SAO.GEN.110(b)(2)).
-* **GM** (**Guidance Material**): explanations, interpretations and examples to help you understand the requirements. It does not oblige; it helps.
-* **CS** (**Certification Specifications**): technical standards for certifying aircraft and products. The one that matters to us is CS-22, for sailplanes.
+* **AMC** (*Acceptable Means of Compliance*): methods and procedures that EASA publishes as a recognised way of showing that you comply with the binding rules. If you prefer to do it another way (an alternative means of compliance, AltMoC), you must be able to show that you still comply fully with the rule. In sailplane operations that alternative means does not need approval by the authority, although in commercial operations requiring a declaration it must be notified to it.^[GM1 SAO.GEN.110(b)(2).]
+* **GM** (*Guidance Material*): explanations, interpretations and examples to help you understand the requirements. It does not oblige; it helps.
+* **CS** (*Certification Specifications*): technical standards for certifying aircraft and products. The one that matters to us is CS-22, for sailplanes and powered sailplanes.
 
 ![EASA regulatory structure: binding rules vs non-binding standards.](imagenes/01-cap01-estructura-normativa-easa.png){#fig-01-cap01-hard-soft-law width="100%"}
 
@@ -72,22 +72,22 @@ Out of the whole regulatory alphabet soup, three regulations are the ones you wi
 
 ### 1. Part-SFCL (licensing)
 
-**Sailplane Flight Crew Licensing** governs everything to do with your licence: the requirements for obtaining the SPL (**Sailplane Pilot Licence**), the recent experience you need to keep it, the extension to the touring motor glider (TMG), the aerobatic privileges and the towing rating, and the privileges of instructors and examiners. It comes from Implementing Regulation (EU) 2018/1976 and its amendments, such as 2020/358.
+*Sailplane Flight Crew Licensing* governs everything to do with your licence: the requirements for obtaining the SPL (*Sailplane Pilot Licence*), the recent experience you need to keep it, the extension to the touring motor glider (TMG), aerobatic privileges, towing ratings, and the privileges of instructors and examiners.^[Commission Implementing Regulation (EU) 2018/1976, Annex III (Part-SFCL), as amended by Implementing Regulation (EU) 2020/358.]
 
 ### 2. Part-SAO (operations)
 
-**Sailplane Air Operations** covers how to operate the glider safely: the responsibilities of the pilot-in-command, the documents you must carry on board, emergency procedures, the carriage of passengers and the use of aerodromes. It comes from the same regulation as Part-SFCL.
+*Sailplane Air Operations* covers how to operate the glider safely: the responsibilities of the pilot-in-command, the documents you must carry on board, emergency procedures, the carriage of passengers and the use of aerodromes.^[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO).]
 
 ::: {.callout-note title="Airmanship"}
-Under SAO.GEN.130 (Part-SAO), the pilot-in-command is responsible for the safety of the aircraft and of all persons on board during operations. This responsibility cannot be delegated: you are the final authority in your cockpit.
+The pilot-in-command is responsible for the safety of the aircraft and of all persons on board during operations.^[Part-SAO, SAO.GEN.130.] This responsibility cannot be delegated: you are the final authority in your cockpit.
 :::
 
 ### 3. SERA (Rules of the Air)
 
-**Standardised European Rules of the Air** is the highway code of the sky: right of way, cruising levels, visibility and distance-from-cloud minima (VMC), signals and lights. As an EU implementing regulation, it applies **directly** in Spain, with no need for a national rule to transpose it; Real Decreto 1180/2018 (Royal Decree 1180/2018), which repealed the earlier Real Decreto 552/2014, **supplements** it and fills in the details SERA leaves to each State.
+*Standardised European Rules of the Air* is the highway code of the sky:^[Commission Implementing Regulation (EU) No 923/2012 (SERA).] right of way, cruising levels, visibility and distance-from-cloud minima (VMC), signals and lights. As an EU implementing regulation, it applies **directly** in Spain, with no need for a national rule to transpose it; Real Decreto 1180/2018 (Royal Decree 1180/2018) **supplements** it and fills in the details SERA leaves to each State.^[Real Decreto 1180/2018 of 21 September (repealing Real Decreto 552/2014).]
 
 ::: {.callout-warning title="Safety"}
-SERA.3210 sets out the right-of-way rules to avoid collisions. When converging, a power-driven aircraft gives way to a glider, and a glider gives way to a balloon; but head-on, both alter heading to the right, an overtaking aircraft keeps out of the way whatever its category, and everyone gives way to an aircraft that is landing or whose manoeuvrability is impaired. The detail is in chapter 5; know these rules by heart.
+SERA sets out the right-of-way rules to avoid collisions.^[SERA.3210.] When converging, a power-driven aircraft gives way to a glider, and a glider gives way to a balloon; but head-on, both alter heading to the right, an overtaking aircraft keeps out of the way whatever its category, and everyone gives way to an aircraft that is landing or whose manoeuvrability is impaired. The detail is in chapter 5; know these rules by heart.
 :::
 
 ::: {.postit}

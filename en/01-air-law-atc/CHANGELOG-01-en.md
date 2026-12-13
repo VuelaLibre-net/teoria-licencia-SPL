@@ -13,10 +13,28 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
-**What to reread:** nothing of substance; only the bibliography and the acknowledgements.
+## [0.8.4] — 13 December 2026
+
+**What to reread:** December 2026 audit updates ported across chapters 1–14, the glossary and Anki
+decks (high-severity regulatory and syllabus fixes in ch. 2, 4, 6, 7, 10, 12 and 13; syllabus pills,
+`@fig-`/`@tbl-` cross-references, worked case studies in ch. 6–7, regulatory footnotes and four
+code-generated figures updated in ch. 1, 2, 6 and 14). Nine manual figures are marked “IN REVIEW”
+(`.corregir`).
 
 ### Fixed
 
+* **Chapters 1–14, glossary, figures and Anki** — ported all December 2026 audit corrections from
+  the Spanish edition: ARC extension maintenance condition (`ML.A.902(b)(2)`), solo under FI(S)
+  supervision in 5-15-2 recency (`SFCL.160(a)(1)`), 10,000 ft AMSL / FL 100 VMC boundary
+  (`SERA.5001`), Transition Level and Transition Layer (`ENR 1.7`), airspace volumes (FIR/UIR, CTR,
+  TMA, CTA, AWY, ATZ), VFR prohibition above FL195 (`SERA.5005(d)(2)`), modulated airbrakes on
+  final, `SFCL.045` documentation obligation and dangerous goods (*safety*) vs *security* separation,
+  composite skin damage nuance (`Reg. 996/2010`), syllabus additions, worked case studies, updated
+  code-generated PNGs (`01-cap01-estructura-normativa-easa.png`, `01-cap02-ciclo-arc.png`,
+  `01-cap06-minimos-vmc.png`, `01-cap14-escala-infracciones.png`), `.corregir` markers on the nine
+  manual figures pending redraw, regulatory footnotes, glossary cleanup and Anki deck updates.
+  Appendix title aligned with the Spanish edition (“Official EASA syllabus — Air law”) and
+  `origen-commit` updated to `7ee3ea1`.
 * **Bibliography** — Annex 3 joins the ICAO annexes most relevant to the glider pilot; the editions of the Glider Flying Handbook (2024), the Easy Access Rules for Sailplanes (September 2020 revision) and Reichmann's Spanish edition (Paraninfo, 1992) are given. Ported from the Spanish edition.
 * **Acknowledgements** — the ✓ legend now says that the review is an instructor's judgement and does not certify every technical or regulatory statement; the sentence on the classic manuals no longer runs into the list of names.
 

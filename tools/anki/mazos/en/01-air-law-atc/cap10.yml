@@ -14,18 +14,17 @@ tarjetas:
 
   - id: area-de-senales
     tipo: basica
-    anverso: What do the signals in the **signals area** mean?
+    anverso: What do the main visual signals in the **signals area** mean?
     reverso: |
-      * **Windsock**: wind direction and strength.
-      * **Landing T**: landing and take-off direction.
-      * **Right-hand arrow**: turns to the right.
-      * **Red square with yellow diagonals**: landing prohibited.
-      * **Red panel with one diagonal**: caution, manoeuvring area in poor
-        condition.
+      * **Landing T**: landing and take-off direction (land towards the cross
+        arm).
+      * **Right-hand bent arrow**: right-hand circuit turns.
+      * **Red square panel with yellow diagonals**: landing prohibited.
+      * **Red square panel with one yellow diagonal**: caution, manoeuvring
+        area in poor condition.
       * **Double white cross**: gliders in operation.
-      * **Dumb-bell**: land, take off and taxi only on runways and taxiways
-        (with black bars: land and take off on runways only).
-      * **Crosses on a runway or taxiway**: that area is unfit for use.
+      * **White dumb-bell**: land, take off and taxi only on runways and
+        taxiways (with black bars: land and take off on runways only).
 
   - id: buscar-el-area-de-senales
     tipo: basica
@@ -34,3 +33,28 @@ tarjetas:
       **The signals area**: it gives you the runway in use and the direction of
       turns at a glance.
     etiquetas: [Golden rule]
+
+  - id: campos-externos-aerodromo-eventual
+    tipo: basica
+    anverso: What do the rules require to take off from an **external site** or **occasional aerodrome** in Spain?
+    reverso: |
+      * An **adequate operating site** assessed by the pilot-in-command
+        (dimensions, obstacles, third parties; **SAO.OP.100**).
+      * **Prior consent of the landowner**.
+      * Occasional use (up to **40 operations/year** and **15/month**): an
+        **aeródromo eventual** (RD 1189/2011), authorised by the regional
+        government (with an airspace compatibility report in controlled, R or D
+        airspace, or prior notice to AESA elsewhere).
+    etiquetas: [Regulation]
+
+  - id: toma-fuera-de-campo-obligaciones
+    tipo: basica
+    anverso: What are your legal duties after a **field landing**?
+    reverso: |
+      * If you filed a **flight plan**, send an **arrival report** to ATS as
+        soon as possible so the alerting service is not triggered
+        (**SERA.4020**).
+      * Locate the landowner, record any damage (covered by compulsory
+        third-party liability insurance, **Reg. (EC) No 785/2004**) and agree
+        how to retrieve the glider.
+    etiquetas: [Regulation]

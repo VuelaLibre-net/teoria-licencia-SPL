@@ -25,10 +25,9 @@ master_editable: ""
 **Qué enseña.** Las tres dependencias del servicio de control y la fase de vuelo de cada una. Texto
 en `cap08-servicio-de-transito-aereo.qmd`, «1. Servicio de control (ATC)».
 
-**Estado.** Sustituida el 20 de noviembre de 2026 (issue #58) por una versión generada con
-ChatGPT, en las dos ediciones; se quitan la clase `.corregir` y la nota del pie. Estuvo marcada
-desde el 1 de octubre de 2026 (PED-10). Sigue en `borrador`: falta la revisión técnica de la
-figura nueva.
+**Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, ED-02h) para
+eliminar el doble dos puntos del panel inferior TWR («Torre (TWR): aeródromo y circuito (despegues,
+aterrizajes y rodaje)»). Retoque menor en Lote 2 de ilustraciones.
 
 ## Procedencia
 
@@ -55,7 +54,7 @@ Composición: conserva las tres bandas de la imagen adjunta, con estos cambios.
 Banda superior, ACC: a la izquierda, un edificio de oficinas bajo y sin torre, con una antena de radar al lado y una sala de pantallas sugerida por la ventana; ningún avión ni pista junto a él. A la derecha, dos aviones en crucero a gran altura unidos al edificio por líneas finas discontinuas de comunicación.
 Banda central, APP: un avión que asciende y otro que desciende alrededor de un aeropuerto lejano.
 Banda inferior, TWR: la torre junto a la pista. Alrededor de la pista, el rectángulo del circuito de tránsito dibujado con trazo continuo y flechas en sentido antihorario, con un avión en él; otro despegando y otro rodando. La torre se une con líneas finas a los tres.
-Etiquetas visibles exactas: «Centro de control de área (ACC): vuelos en ruta», «Control de aproximación (APP): entradas y salidas de la zona del aeropuerto», «Torre (TWR): aeródromo y circuito: despegues, aterrizajes y rodaje», «Circuito de tránsito».
+Etiquetas visibles exactas: «Centro de control de área (ACC): vuelos en ruta», «Control de aproximación (APP): entradas y salidas de la zona del aeropuerto», «Torre (TWR): aeródromo y circuito (despegues, aterrizajes y rodaje)», «Circuito de tránsito».
 
 Estilo: ilustración técnica vectorial plana sobre fondo blanco puro #FFFFFF. Líneas
 limpias y uniformes; estructura y líneas guía en azul navy #003366; etiquetas en gris
@@ -73,5 +72,5 @@ espacio suficiente para que las etiquetas se lean a 9 pt al imprimirse.
 ## Edición inglesa
 
 «Area control centre (ACC): en-route flights», «Approach control (APP): arrivals and departures
-around the airport», «Aerodrome control tower (TWR): aerodrome and circuit: take-offs, landings and
-taxiing», «Traffic circuit». Términos de `en/terminologia.yml`.
+around the airport», «Aerodrome control tower (TWR): aerodrome and circuit (take-offs, landings and
+taxiing)», «Traffic circuit». Términos de `en/terminologia.yml`.

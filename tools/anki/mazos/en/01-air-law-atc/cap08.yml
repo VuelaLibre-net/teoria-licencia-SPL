@@ -18,6 +18,32 @@ tarjetas:
         collision is still up to you.
       * **ALRS (alerting)**: alerts search and rescue.
 
+  - id: afis-y-fiz
+    tipo: basica
+    anverso: What does an **AFIS** provide inside its **FIZ**, and what does it require of the pilot?
+    reverso: |
+      At uncontrolled aerodromes with AFIS you **must establish radio contact**
+      when entering the FIZ and report your position and intentions. The AFIS
+      officer provides **information and alerting**, but **neither clears you
+      nor separates you**.
+
+      *Basis: AIP España, GEN 3.3.*
+    etiquetas: [Regulation]
+
+  - id: plazos-incerfa-alerfa
+    tipo: basica
+    anverso: When are **INCERFA**, **ALERFA** and direct **DETRESFA** declared?
+    reverso: |
+      * **INCERFA**: no communication within **30 min** (or since the first
+        failed attempt), or **30 min** overdue after estimated arrival.
+      * **ALERFA**: no news after INCERFA, or **5 min** after estimated landing
+        time following a landing clearance with no contact re-established.
+      * **Direct DETRESFA**: on a **MAYDAY** call or confirmed accident,
+        without going through the earlier phases.
+
+      *Basis: Commission Implementing Regulation (EU) 2017/373, ATS.TR.405.*
+    etiquetas: [Regulation]
+
   - id: informacion-de-trafico-no-es-separacion
     tipo: basica
     anverso: The practical difference between an ATC call and a FIS call.

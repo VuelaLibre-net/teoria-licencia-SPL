@@ -354,12 +354,12 @@ def escala_infracciones():
     fig, ax = lienzo_cajas(alto)
 
     caja(ax, 50, 92, 98, 10,
-         t("Incumples una obligación de seguridad: volar con un título válido, con la capacidad\n"
-           "física y psíquica intacta, en una aeronave aeronavegable, siguiendo las reglas\n"
-           "operacionales, con la documentación requerida y con el seguro obligatorio",
-           "You breach a safety obligation: flying with a valid licence, with unimpaired physical\n"
-           "and mental capacity, in an airworthy aircraft, following the operating rules, carrying\n"
-           "the required documents and holding the compulsory insurance"),
+         t("Incumples alguna obligación de seguridad (tener título válido, aptitud física y psíquica,\n"
+           "aeronave aeronavegable, respetar las reglas operacionales, llevar la documentación\n"
+           "requerida o contar con el seguro obligatorio)",
+           "You breach a safety obligation (holding a valid licence, physical and mental fitness,\n"
+           "an airworthy aircraft, following operating rules, carrying the required documents\n"
+           "or holding compulsory insurance)"),
          trazo=1.8)
 
     xs = (17, 50, 83)
@@ -434,28 +434,31 @@ def minimos_vmc():
     ⚠️ Sin la visibilidad de 1.500 m: en España no vale para planeadores
     (RD 1180/2018, art. 30; hallazgo NOR-01).
     """
-    alto = 0.92
+    alto = 0.98
     fig, ax = lienzo_cajas(alto)
     mil_pies, mil_quinientos = t("1.000 ft", "1,000 ft"), t("1.500 m", "1,500 m")
 
     def franja_completa(c, titulo, visibilidad):
-        ax.text(1, c + 13, titulo, ha="left", va="center", fontsize=CUERPO,
+        ax.text(1, c + 12.2, titulo, ha="left", va="center", fontsize=CUERPO,
                 fontweight="bold", color=ESTRUCTURA)
-        planeador(ax, 50, c, 13)
-        nube(ax, 50, c + 10.5, 4.2)
-        nube(ax, 50, c - 10, 4.2)
-        nube(ax, 85, c + 0.5, 4.2)
-        cota(ax, (50, c + 3.2), (50, c + 7.6), mil_pies, dx=1.2, dy=0, ha="left", va="center")
-        cota(ax, (50, c - 1.6), (50, c - 7.2), mil_pies, dx=1.2, dy=0, ha="left", va="center")
-        cota(ax, (58.5, c), (79.5, c), mil_quinientos)
-        cota(ax, (8, c), (40.5, c), visibilidad)
+        planeador(ax, 57, c, 13)
+        nube(ax, 57, c + 10.2, 4.0)
+        nube(ax, 57, c - 9.8, 4.0)
+        nube(ax, 90, c + 0.5, 4.0)
+        cota(ax, (57, c + 3.2), (57, c + 7.4), mil_pies, dx=1.2, dy=0, ha="left", va="center")
+        cota(ax, (57, c - 1.6), (57, c - 7.0), mil_pies, dx=1.2, dy=0, ha="left", va="center")
+        cota(ax, (65.5, c), (84.5, c), mil_quinientos)
+        cota(ax, (6, c), (47.5, c), visibilidad)
 
-    franja_completa(76, t("Por encima de FL 100 · clases B a G", "Above FL 100 · classes B to G"),
+    franja_completa(81.5, t("A y por encima de 10.000 ft AMSL · clases B a G",
+                            "At and above 10,000 ft AMSL · classes B to G"),
                     t("Visibilidad 8 km", "Visibility 8 km"))
-    franja_completa(46, t("Hasta FL 100 · clases B a G", "Up to FL 100 · classes B to G"),
+    franja_completa(47.0, t("Por debajo de 10.000 ft AMSL · clases B a G",
+                            "Below 10,000 ft AMSL · classes B to G"),
                     t("Visibilidad 5 km", "Visibility 5 km"))
 
-    for y, rotulo in ((61.5, "FL 100"),
+    for y, rotulo in ((65.0, t("10.000 ft AMSL (o FL 100 si la TA < 10.000 ft)",
+                               "10,000 ft AMSL (or FL 100 if TA < 10,000 ft)")),
                       (30.5, t("3.000 ft AMSL o 1.000 ft AGL, el mayor de los dos",
                                "3,000 ft AMSL or 1,000 ft AGL, whichever is higher"))):
         ax.plot([0, 100], [y, y], color=ESTRUCTURA, lw=1.8, zorder=1)
@@ -585,9 +588,9 @@ def ciclo_arc():
     aeronavegabilidad sin interrupción. Al cumplirse el tercer año, nueva
     revisión de la aeronavegabilidad.
     """
-    alto = 0.42
+    alto = 0.46
     fig, ax = lienzo_cajas(alto)
-    ax.set_ylim(3, 3 + 100 * alto)
+    ax.set_ylim(-1, -1 + 100 * alto)
     xs = (7, 31, 55, 79)
     y0, y1 = 22, 29
 
@@ -626,10 +629,12 @@ def ciclo_arc():
 
     ax.plot([xs[1], xs[1], xs[2], xs[2]], [11.4, 10.4, 10.4, 11.4], color=ESTRUCTURA, lw=1.2)
     ax.text((xs[1] + xs[2]) / 2, 9.4,
-            t("Prórrogas: sólo si la misma CAMO o CAO ha gestionado\n"
-              "la aeronavegabilidad sin interrupción (ML.A.902)",
-              "Extensions: only if the same CAMO or CAO has managed\n"
-              "continuing airworthiness without interruption (ML.A.902)"),
+            t("Prórrogas: sólo si desde su expedición la misma CAMO o CAO ha gestionado la\n"
+              "aeronavegabilidad sin interrupción y el mantenimiento lo ha hecho una organización\n"
+              "aprobada (Parte 145 o CAO, salvo tareas de piloto-propietario) (ML.A.902 b))",
+              "Extensions: only if since issue the same CAMO or CAO has managed continuing\n"
+              "airworthiness without interruption and maintenance was performed by an approved\n"
+              "organisation (Part-145 or CAO, except pilot-owner tasks) (ML.A.902(b))"),
             ha="center", va="top", fontsize=MENOR, color=TEXTO, linespacing=1.2)
     return guardar(fig, destino("01-cap02-ciclo-arc.png"))
 
@@ -897,10 +902,14 @@ def estructura_normativa_easa():
     fig, ax = lienzo_cajas(alto)
     izq = 12
 
-    ax.annotate("", xy=(7, 4), xytext=(7, 58),
+    ax.annotate("", xy=(7, 54.5), xytext=(7, 7.5),
                 arrowprops=dict(arrowstyle="-|>,head_length=0.8,head_width=0.45",
                                 color=ESTRUCTURA, lw=2.4))
-    ax.text(3.2, 31, t("Fuerza legal", "Legal force"), ha="center", va="center",
+    ax.text(7, 56.5, t("Mayor", "Higher"), ha="center", va="bottom",
+            fontsize=MENOR, fontweight="bold", color=ESTRUCTURA)
+    ax.text(7, 5.5, t("Menor", "Lower"), ha="center", va="top",
+            fontsize=MENOR, fontweight="bold", color=ESTRUCTURA)
+    ax.text(2.6, 31, t("Fuerza legal", "Legal force"), ha="center", va="center",
             rotation=90, fontsize=CUERPO, fontweight="bold", color=ESTRUCTURA)
 
     ax.add_patch(mpatches.FancyBboxPatch((izq, 32), 99 - izq, 27,
@@ -932,7 +941,7 @@ def estructura_normativa_easa():
          estilo=(0, (4, 2)))
     ax.text(38, 21.5, t("ayudan a cumplir los IR", "help you comply with the IR"),
             ha="center", va="center", fontsize=MENOR, color=TEXTO, style="italic")
-    ax.text(82, 21.5, t("otra cosa: certificación", "something else: certification"),
+    ax.text(82, 21.5, t("certificación de diseño", "design certification"),
             ha="center", va="center", fontsize=MENOR, color=TEXTO, style="italic")
     return guardar(fig, destino("01-cap01-estructura-normativa-easa.png"))
 

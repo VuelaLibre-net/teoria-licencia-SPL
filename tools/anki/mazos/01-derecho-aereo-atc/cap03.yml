@@ -38,6 +38,17 @@ tarjetas:
 
       *Fundamento: Orden FOM/1687/2015, anexo II.*
 
+  - id: dimensiones-marcas-matricula
+    tipo: basica
+    anverso: ¿Qué altura mínima tienen las marcas de matrícula en las alas y en el fuselaje o cola?
+    reverso: |
+      * **Alas** (intradós del ala izquierda, parte superior hacia el borde de
+        ataque): mínimo **50 cm**.
+      * **Fuselaje o cola** (ambos lados): mínimo **30 cm**.
+
+      *Fundamento: Orden FOM/1687/2015, anexo II; Anexo 7 OACI.*
+    etiquetas: [Normativa]
+
   - id: placa-de-identificacion
     tipo: basica
     anverso: ¿Cómo es y dónde va la **placa de identificación**?

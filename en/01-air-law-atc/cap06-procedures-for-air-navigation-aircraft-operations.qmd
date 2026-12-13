@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/cap06-procedimientos-para-navegacion-aerea-operaciones-de-aeronaves.qmd
-origen-commit: c1fc13b
+origen-commit: 15c23b5
 ---
 
 # Procedures for air navigation: aircraft operations
@@ -13,34 +13,40 @@ origen-commit: c1fc13b
 >
 > * The weather minima (VMC): when visual flight is legal and which exceptions apply to gliders.
 > * The semicircular rule: how to choose your cruising altitude according to your track.
-> * The critical difference between QNH (altitude), QFE (height) and QNE (flight levels).
-> * When oxygen is mandatory, so that hypoxia does not creep up on you.
+> * The critical difference between QNH (altitude), QFE (height) and QNE (flight levels), and how the transition altitude and transition level work.
+> * When oxygen is mandatory so that hypoxia does not creep up on you, what to check before take-off and the minimum instruments required by law.
 
 ## VFR minima: visibility and distance from cloud
 
 Visual flight (VFR) needs minimum weather conditions (**VMC**). Below those minima, VFR flight is prohibited. The general rule changes with altitude.
 
-### Below 3,000 ft AMSL (or 1,000 ft AGL)
+### At and below 3,000 ft AMSL (or 1,000 ft AGL)
 
 The upper limit of this band is the **higher** of the two values: 3,000 ft above sea level or 1,000 ft above the terrain. Over the Meseta, with the ground at about 2,600 ft, the band reaches up to about 3,600 ft AMSL. This is where gliders usually fly, and the minima depend on the airspace you are in:
 
 * **Controlled airspace (classes B, C, D, E)**: 5 km visibility, and a distance from cloud of 1,500 m horizontally and 1,000 ft vertically.
 * **Uncontrolled airspace (classes F, G)**: 5 km visibility, clear of cloud and in sight of the surface.
 
-Watch out for an exception you will often see quoted: in uncontrolled airspace, at 140 kt or less, SERA allows the competent authority to permit flight visibilities down to **1,500 m**. Spain has done so, in Real Decreto 1180/2018 (Royal Decree 1180/2018), Article 30, only for helicopters and for aeroplanes on specialised operations, so **for a glider the minimum is still 5 km**, however slowly you fly (@fig-01-cap06-vmc-minima).
+Watch out for an exception you will often see quoted: in uncontrolled airspace, at 140 kt or less, SERA allows the competent authority to permit flight visibilities down to **1,500 m**. Spain has done so only for helicopters and for aeroplanes on specialised operations,^[Real Decreto 1180/2018 (Royal Decree 1180/2018), Article 30.] so **for a glider the minimum is still 5 km**, however slowly you fly (@fig-01-cap06-vmc-minima).
 
-### Above 3,000 ft AMSL (up to FL 100)
+### Above 3,000 ft AMSL and below 10,000 ft AMSL
 
-5 km visibility, and a distance from cloud of 1,500 m horizontally and 1,000 ft vertically, whatever airspace you are in. Remember this on big wave days: above FL 100, the minimum visibility rises to **8 km**.
+5 km visibility, and a distance from cloud of 1,500 m horizontally and 1,000 ft vertically, whatever airspace you are in. Remember this on big wave days: **at and above 10,000 ft AMSL** —or **FL 100** whenever the transition altitude is lower than 10,000 ft AMSL, as in most of Spain except areas such as the Madrid TMA (TA = 13,000 ft)—, the minimum visibility rises to **8 km**.^[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.5001, Table S5-1.]
 
-![VMC (Visual Meteorological Conditions) minima for visual flight (VFR).](imagenes/01-cap06-minimos-vmc.png){#fig-01-cap06-vmc-minima width="100%"}
+### Take-off and landing in a CTR, and special VFR (SVFR)
+
+To take off, land or enter the aerodrome traffic zone or traffic pattern within a control zone (**CTR**), the general VFR rule also requires a **cloud ceiling of at least 1,500 ft (450 m)** and a **ground visibility of at least 5 km**.^[SERA.5005(a).] If the weather falls below those values inside a CTR, you may only operate with a specific **special VFR (SVFR)** clearance from ATC, remaining clear of cloud and in sight of the surface under the reduced minima laid down in the regulation.^[SERA.5010.]
+
+![VMC (*Visual Meteorological Conditions*) minima for visual flight (VFR).](imagenes/01-cap06-minimos-vmc.png){#fig-01-cap06-vmc-minima width="100%"}
 
 ## Semicircular rule for cruising levels
 
-To keep aircraft from meeting head-on en route, each one flies at an altitude that depends on its magnetic track. In Spain (Real Decreto 1180/2018, Article 6 and Annex I; AIP España, ENR 1.7), the semicircular rule for VFR flights above **3,000 ft AGL** is oriented **North-South**:
+To keep aircraft from meeting head-on en route, each aircraft in **level cruising flight** chooses its altitude according to its magnetic track. VFR flights add **+ 500 ft** to whole thousands precisely to maintain **500 ft of vertical separation** from IFR traffic, which cruises at whole thousands. In Spain, the semicircular rule for VFR flights above **3,000 ft AGL** is oriented **North-South**^[Real Decreto 1180/2018, Article 6 and Annex I; AIP España, ENR 1.7.] (keep in mind that most other European countries follow the ICAO/SERA **East-West** standard: 000°–179° odd + 500 ft and 180°–359° even + 500 ft):
 
-* **Northbound tracks (270° to 089°)**: **even** altitudes or levels + 500 ft (4,500 ft, 6,500 ft…; above the transition altitude, FL 65, FL 85…).
-* **Southbound tracks (090° to 269°)**: **odd** altitudes or levels + 500 ft (3,500 ft, 5,500 ft…; above the transition altitude, FL 75, FL 95…).
+* **Northbound tracks (270° to 089°)**: **even** altitudes or levels + 500 ft (4,500 ft, 6,500 ft…; from the transition level upwards, FL 65, FL 85…).
+* **Southbound tracks (090° to 269°)**: **odd** altitudes or levels + 500 ft (3,500 ft, 5,500 ft…; from the transition level upwards, FL 75, FL 95…).
+
+Watch the transition: with a 6,000 ft transition altitude you do not cruise at 6,500 ft QNH, and when pressure is low FL 65 may fall inside the transition layer and be unusable. Nor do you have to hold a semicircular level while circling in a thermal or climbing in wave: the rule applies to level cruising flight.
 
 ::: {.callout-tip title="Golden rule"}
 **North Even / South Odd**
@@ -66,7 +72,15 @@ As a memory aid (Q codes are not abbreviations; this is only a prompt):
 :::
 
 ::: {.callout-important title="Regulation"}
-Below the **transition altitude** (6,000 ft in most of Spain, with exceptions such as Madrid or Granada), we fly on **QNH** (altitude). Above it, we set **1013.25 hPa** and fly **flight levels (FL)**.
+When **climbing**, as you pass the **transition altitude (TA)** (6,000 ft in most of Spain, with exceptions such as Madrid at 13,000 ft or Granada at 7,000 ft), you change from **QNH** to **1013.25 hPa** and fly **flight levels (FL)**. When **descending**, you do not change back at the TA, but as you pass the **transition level (TL)** —the lowest usable flight level above the TA, which varies with QNH—: passing it, you reset **QNH** and return to altitudes. Between the TA and the TL lies the **transition layer** (at least 1,000 ft deep), in which level cruising flight is not maintained.^[AIP España, ENR 1.7.]
+:::
+
+::: {.ejercicio}
+**Exercise 6.1 — Wave cruise over the Meseta.**
+
+You are flying in class G southbound (magnetic track 195°) in an area with TA = 6,000 ft and QNH = 1008 hPa. You want to level off in cruise near 10,500 ft. Which altimeter setting do you use, which semicircular level do you pick and what minimum visibility do you need?
+
+**Solution.** Since you climbed above the 6,000 ft TA, you set **1013.25 hPa** and fly flight levels. On track 195° (southbound sector, 090°–269° in Spain), **odd + 500 ft** levels apply: **FL 95** or **FL 115**. If you climb to FL 115 (at and above FL 100), minimum VMC visibility rises from 5 km to **8 km** (with 1,500 m horizontal and 1,000 ft vertical distance from cloud), and you should already have supplemental oxygen connected. On your descent back down, you will reset QNH passing the **TL** (not at 6,000 ft).
 :::
 
 ## Supplemental oxygen
@@ -77,7 +91,7 @@ The higher you climb, the less oxygen there is, and hypoxia gives no warning: yo
 2. If the pilot cannot determine that effect, EASA's acceptable means of compliance (AMC) is for everyone to use it above **10,000 ft**.
 
 ::: {.callout-important title="Regulation"}
-**SAO.OP.150** requires the pilot-in-command to ensure that oxygen is used when they determine that its lack might impair the occupants' faculties. Its **AMC1** adds the acceptable means of compliance: when the pilot-in-command cannot determine this, they **should** ensure that all occupants use it whenever the pressure altitude is above **10,000 ft**. An AMC is not binding in the way the regulation is, but departing from it means showing that you comply just as well.
+**Part-SAO** requires the pilot-in-command to ensure that oxygen is used when they determine that its lack might impair the occupants' faculties.^[Commission Implementing Regulation (EU) 2018/1976 (Part-SAO), SAO.OP.150 and AMC1 SAO.OP.150.] Its **AMC** adds the acceptable means of compliance: when the pilot-in-command cannot determine this, they **should** ensure that all occupants use it whenever the pressure altitude is above **10,000 ft**. An AMC is not binding in the way the regulation is, but departing from it means showing that you comply just as well.
 :::
 
 ::: {.callout-warning title="Safety"}
@@ -89,19 +103,19 @@ The legal rule is only the minimum. Physiologically, many pilots are already imp
 The same operations rules set the glider's minimum equipment for each type of flight.
 
 ::: {.callout-important title="Regulation"}
-**SAO.IDE.105(a)**: every sailplane must carry a means of measuring and displaying the time (in hours and minutes), pressure altitude and indicated airspeed; powered sailplanes add magnetic heading. **SAO.IDE.105(b)**: when the sailplane cannot be maintained on a desired flight path without reference to instruments, in cloud flying or at night, a means of measuring and displaying vertical speed, attitude (or turn and slip) and magnetic heading is added.
+Every sailplane must carry a means of measuring and displaying the time (in hours and minutes), pressure altitude and indicated airspeed; powered sailplanes add magnetic heading.^[Part-SAO, SAO.IDE.105(a).] When the sailplane cannot be maintained on a desired flight path without reference to instruments, in cloud flying or at night, a means of measuring and displaying vertical speed, attitude (or turn and slip) and magnetic heading is added.^[SAO.IDE.105(b).]
 :::
 
-In practice, by day and in VFR, a wristwatch, the altimeter and the airspeed indicator are enough. Powered sailplanes add the compass. Before each flight, the pilot-in-command also checks that the sailplane is airworthy and registered, that the necessary instruments and equipment are on board and operative, and that mass, balance, loading and limitations are within what the AFM sets (SAO.GEN.130). Cloud or night flying also needs the variometer, an attitude or turn-and-slip indicator, and magnetic heading. The same applies, even in VMC, when you have no external reference to hold the attitude: no horizon, over the sea, desert or snow (GM1 SAO.IDE.105(b)).
+In practice, by day and in VFR, a wristwatch, the altimeter and the airspeed indicator are enough. Powered sailplanes add the compass. Before each flight, the pilot-in-command also checks that the sailplane is airworthy and registered, that the necessary instruments and equipment are on board and operative, and that mass, balance, loading and limitations are within what the AFM sets.^[SAO.GEN.130.] Cloud or night flying also needs the variometer, an attitude or turn-and-slip indicator, and magnetic heading. The same applies, even in VMC, when you have no external reference to hold the attitude: no horizon, over the sea, desert or snow.^[GM1 SAO.IDE.105(b).]
 
 One operational procedure from the syllabus is covered in other volumes of this collection: the **flight plan**. Its radio procedure is in **Book 4 — Communications** (ch. 2), the ICAO form item by item in **Book 7 — Flight Performance and Planning** (ch. 4), and its relationship with the ATS services in **Book 9 — Navigation** (ch. 7).
 
 ::: {.postit}
 **Chapter summary: procedures for air navigation**
 
-* **VMC minima**: general rule, 5 km visibility and cloud 1,500 m horizontally / 1,000 ft vertically. Below 3,000 ft AMSL (or 1,000 ft AGL, if higher) in uncontrolled airspace, 5 km, clear of cloud and with the surface in sight is enough; the reduction to 1,500 m that SERA allows does not apply to gliders in Spain. Above FL 100, 8 km.
+* **VMC minima**: general rule, 5 km visibility and cloud 1,500 m horizontally / 1,000 ft vertically. At and below 3,000 ft AMSL (or 1,000 ft AGL, if higher) in uncontrolled airspace, 5 km, clear of cloud and with the surface in sight is enough; the reduction to 1,500 m that SERA allows does not apply to gliders in Spain. At and above 10,000 ft AMSL (or FL 100 if the transition altitude is lower), 8 km.
 * **Semicircular rule (Spain, North-South)**: northbound (270°–089°), even + 500 ft; southbound (090°–269°), odd + 500 ft. “North Even / South Odd”.
-* **Altimeter**: QNH = altitude (navigation and circuits); QFE = height above the aerodrome; QNE (1013.25 hPa) = flight levels above the transition altitude (6,000 ft generally in Spain).
+* **Altimeter**: QNH = altitude (navigation and circuits); QFE = height above the aerodrome; QNE (1013.25 hPa) = flight levels. Climbing, set 1013.25 hPa passing the transition altitude (TA, 6,000 ft generally in Spain); descending, reset QNH passing the transition level (TL). Between them sits the transition layer (≥ 1,000 ft), with no level cruising flight.
 * **Oxygen**: under SAO.OP.150, the pilot-in-command must ensure it is used when they determine that the lack of oxygen may impair faculties or be harmful. If they cannot assess that effect, AMC1 SAO.OP.150 sets the default: use oxygen above 10,000 ft. For your body's sake, connect it earlier.
 * **Pre-flight (SAO.GEN.130)**: before starting the flight, the pilot-in-command checks that the sailplane is airworthy and registered, with the necessary instruments and equipment installed and working. They also check mass, balance, loading and the AFM limits.
 * **Minimum instruments (SAO.IDE.105)**: time, pressure altitude and indicated airspeed; powered sailplanes add magnetic heading. In cloud, at night or with no external reference to hold the attitude: vertical speed, attitude or turn/slip, and magnetic heading.

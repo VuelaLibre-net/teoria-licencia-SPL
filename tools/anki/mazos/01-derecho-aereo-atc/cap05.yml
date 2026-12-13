@@ -23,22 +23,25 @@ tarjetas:
     tipo: basica
     anverso: Orden de prioridad de paso, y qué se hace de frente.
     reverso: |
-      **En convergencia: globo > planeador > motor.** Cede quien más capacidad
-      de maniobra tiene; entre iguales, paso para el que viene por la derecha.
+      **En convergencia: globo > planeador > dirigible > motor.** Cede quien
+      más capacidad de maniobra tiene; entre iguales, paso para el que viene por
+      la derecha.
 
-      **De frente, ambos a la derecha**, y quien alcanza se aparta, sea cual
-      sea su categoría.
+      **De frente, ambos a la derecha**, y quien alcanza (sector menor de 70°)
+      se aparta, sea cual sea su categoría. Quien tiene prioridad mantiene rumbo
+      y velocidad.
     etiquetas: [Regla de oro]
 
   - id: prioridad-en-aterrizaje-y-ladera
     tipo: basica
-    anverso: ¿Quién manda en aterrizaje y en ladera?
+    anverso: ¿Quién manda en aterrizaje, en ladera y en térmica en grupo?
     reverso: |
-      **En aterrizaje, el velero más bajo**, y los planeadores tienen
-      preferencia sobre los aviones a motor.
-
-      **En ladera, quien lleva la montaña a su derecha** — es convención del
-      vuelo a vela, **no** regla de SERA.
+      * **Aterrizaje**: el velero más bajo, y los planeadores tienen preferencia
+        sobre los aviones a motor (salvo emergencia de estos).
+      * **Ladera**: quien lleva la montaña a su derecha (convención del vuelo a
+        vela, **no** regla de SERA).
+      * **Térmica en grupo**: el primero marca el sentido de giro y los demás
+        giran igual (convención de seguridad).
 
   - id: alturas-minimas-sera-5005
     tipo: basica

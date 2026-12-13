@@ -21,10 +21,24 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué te toca a ti en materia de **security**?
     reverso: |
-      **No dejar el avión abierto o accesible a desconocidos, no permitir
-      mercancías peligrosas a bordo** (salvo las cantidades razonables para la
-      seguridad del vuelo) **y respetar las zonas restringidas de los
-      aeropuertos.**
+      **No dejar el planeador abierto o accesible a desconocidos**, revisar en
+      la inspección prevuelo que nadie lo haya manipulado y **respetar las zonas
+      restringidas de los aeropuertos**.
+
+      (Las mercancías peligrosas no son *security*, sino *safety*: Anexo 18 /
+      SAO.GEN.150.)
+
+  - id: articulos-prohibidos-vs-mercancias-peligrosas
+    tipo: basica
+    anverso: ¿Qué diferencia los **artículos prohibidos** de las **mercancías peligrosas**?
+    reverso: |
+      * **Artículos prohibidos** → **security** (Anexo 17 / Reg. (CE)
+        300/2008): armas, explosivos u objetos usables para un acto ilícito.
+      * **Mercancías peligrosas** → **safety** (Anexo 18 / SAO.GEN.150):
+        sustancias o artículos que ponen en riesgo la salud, la seguridad, los
+        bienes o el medio ambiente aunque nadie quiera hacer daño (p. ej.,
+        baterías de litio o botellas de oxígeno).
+    etiquetas: [Normativa]
 
   - id: mercancias-peligrosas-planeador
     tipo: basica

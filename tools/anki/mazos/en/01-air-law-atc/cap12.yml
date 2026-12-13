@@ -20,9 +20,24 @@ tarjetas:
     tipo: basica
     anverso: What is your part in **security**?
     reverso: |
-      **Not leaving the aircraft open or accessible to strangers, not permitting
-      dangerous goods on board** (except reasonable quantities for flight
-      safety) **and respecting the restricted areas of airports.**
+      **Not leaving the glider open or accessible to strangers**, checking
+      during the pre-flight inspection that nobody has tampered with it and
+      **respecting the restricted areas of airports**.
+
+      (Dangerous goods are not *security*, but *safety*: Annex 18 /
+      SAO.GEN.150.)
+
+  - id: articulos-prohibidos-vs-mercancias-peligrosas
+    tipo: basica
+    anverso: What is the difference between **prohibited articles** and **dangerous goods**?
+    reverso: |
+      * **Prohibited articles** → **security** (Annex 17 / Reg. (EC) No
+        300/2008): weapons, explosives or items usable for an unlawful act.
+      * **Dangerous goods** → **safety** (Annex 18 / SAO.GEN.150): substances
+        or articles that pose a risk to health, safety, property or the
+        environment even with no harmful intent (e.g. lithium batteries or
+        oxygen cylinders).
+    etiquetas: [Regulation]
 
   - id: mercancias-peligrosas-planeador
     tipo: basica

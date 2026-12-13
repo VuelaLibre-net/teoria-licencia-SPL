@@ -32,7 +32,8 @@ tarjetas:
     tipo: cloze
     texto: |
       Señales tierra-aire: **V** = {{c1::necesito ayuda}}; **X** =
-      {{c2::necesito ayuda médica}}; **N** = {{c3::no}}; **Y** = {{c4::sí}}.
+      {{c2::necesito ayuda médica}}; **N** = {{c3::no}}; **Y** = {{c4::sí}};
+      **→** = {{c5::procedemos en esta dirección}}.
 
   - id: interceptar-una-senal-de-socorro
     tipo: basica

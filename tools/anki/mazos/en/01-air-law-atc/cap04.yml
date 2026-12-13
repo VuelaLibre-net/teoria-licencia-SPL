@@ -25,6 +25,18 @@ tarjetas:
       Class 2 is only required for commercial operations with a sailplane
       (MED.A.030(c)(4)).
 
+  - id: validez-certificado-medico
+    tipo: basica
+    anverso: How long are the **LAPL** and **Class 2** medical certificates valid, and what are their age cut-offs?
+    reverso: |
+      * **LAPL**: **60 months** (< 40 years, expires at age **42** at the
+        latest); **24 months** from 40 onwards.
+      * **Class 2**: **60 months** (< 40 years, cap at **42**); **24 months**
+        from 40 to 50 (cap at **51**); **12 months** from 50 onwards.
+
+      *Basis: Part-MED, MED.A.045.*
+    etiquetas: [Regulation]
+
   - id: spl-y-tmg
     tipo: basica
     anverso: With an SPL obtained on sailplanes, can you fly a touring motor glider (TMG)?
@@ -43,8 +55,9 @@ tarjetas:
       Recent experience in the last **24 months**: {{c1::5}} hours of flight
       time, {{c2::15}} launches and {{c3::2}} training flights with an FI(S).
     extra: |
-      Mnemonic **5, 15, 2**. If you fall short: fly with an instructor until you
-      meet them, or pass a proficiency check with an FE(S).
+      Mnemonic **5, 15, 2** (as PIC, dual or solo under the supervision of an
+      FI(S)). If you fall short: make up what is missing dual or solo under the
+      supervision of an FI(S), or pass a proficiency check with an FE(S).
 
   - id: recencia-por-metodo-de-lanzamiento
     tipo: basica
@@ -52,7 +65,8 @@ tarjetas:
     reverso: |
       **No.** Only with the methods you were trained in, and each one requires
       at least **5 launches in the last 24 months** (for bungee launches,
-      **2**). If you fall short, make up the missing ones with an instructor.
+      **2**). If you fall short, make up the missing ones dual or solo under
+      the supervision of an FI(S).
 
       *Basis: SFCL.155.*
     etiquetas: [Regulation]

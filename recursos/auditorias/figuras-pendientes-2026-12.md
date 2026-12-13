@@ -12,10 +12,10 @@ Consolidación de las **90 figuras** listadas en los nueve ficheros `seguimiento
 
 | Libro | Cap. | Figura | Hallazgo | Prioridad | Acción prevista |
 | :---: | :---: | --- | --- | --- | --- |
-| 01 | cap02 | `01-cap02-ciclo-arc.png` | `NOR-01` | Alta / .corregir | Ajuste puntual por código (`tools/figuras/01_derecho_aereo.py`): añadir la 2.ª condición de prórroga (`ML.A.902 b) 2)`, mantenimiento en organización aprobada Parte 145 o CAO) |
-| 01 | cap06 | `01-cap06-minimos-vmc.png` | `NOR-03` | Alta / .corregir | Ajuste puntual por código (`tools/figuras/01_derecho_aereo.py`): cambiar frontera a «Por debajo de / A y por encima de 10.000 ft AMSL (FL 100)» |
-| 01 | cap01 | `01-cap01-estructura-normativa-easa.png` | `PED-02` | Media / menor | Ajuste puntual por código (`tools/figuras/01_derecho_aereo.py`): añadir «Mayor / Menor» en flecha `Fuerza legal` y pulir rótulo `otra cosa: certificación` |
-| 01 | cap14 | `01-cap14-escala-infracciones.png` | `ED-02h` | Media / menor | Retoque menor por código (`tools/figuras/01_derecho_aereo.py`): desambiguar la cabecera («Incumples una obligación de seguridad…») |
+| 01 | cap02 | `01-cap02-ciclo-arc.png` | `NOR-01` | **Resuelta (`7ee3ea1` ES / `2419590` EN)** | Regenerada por código (`tools/figuras/01_derecho_aereo.py`, ES y EN) añadiendo la 2.ª condición `ML.A.902(b)(2)`. |
+| 01 | cap06 | `01-cap06-minimos-vmc.png` | `NOR-03` | **Resuelta (`7ee3ea1` ES / `2419590` EN)** | Regenerada por código (`tools/figuras/01_derecho_aereo.py`, ES y EN) con frontera «A y por encima de / Por debajo de 10.000 ft AMSL (o FL 100 si TA < 10.000 ft)». |
+| 01 | cap01 | `01-cap01-estructura-normativa-easa.png` | `PED-02` | **Resuelta (`7ee3ea1` ES / `2419590` EN)** | Regenerada por código (`tools/figuras/01_derecho_aereo.py`, ES y EN) con flecha «Fuerza legal» hacia arriba («Mayor / Menor») y rótulo «certificación de diseño». |
+| 01 | cap14 | `01-cap14-escala-infracciones.png` | `ED-02h` | **Resuelta (`7ee3ea1` ES / `2419590` EN)** | Regenerada por código (`tools/figuras/01_derecho_aereo.py`, ES y EN) con cabecera desambiguada. |
 | 02 | cap04 | `02-cap04-hipoxia-tiempo-conciencia.png` | `TEC-01` | Alta / .corregir | Rehacer por código (prioritaria, `tools/figuras/02_factores_humanos.py`): eje vertical a escala real de altitud (10.000–35.000 ft) y eje horizontal explícito de tiempo con línea de referencia en `13,3 min`; actualizar ficha `prompts/02-cap04-hipoxia-tiempo-conciencia.prompt.md` |
 | 03 | cap02 | `03-cap02-calles-nubes.jpg` | `TEC-02` | Alta / .corregir | Rehacer (prioritaria, preferiblemente en `tools/figuras/03_meteorologia.py`): 4 rodillos contrarrotatorios limpios (ascenso bajo cúmulos, descenso en claros); nueva ficha en `prompts/` |
 | 03 | cap10 | `03-cap10-sigwx.png` | `COH-05` | Media / menor | Ajuste puntual por código (`tools/figuras/03_meteorologia.py:831-836`): precisar leyendas B (`030–080` = cimas, `005–040` = bases) y C (`V5 = 1.000 a < 5.000 m; «=» neblina`) |
