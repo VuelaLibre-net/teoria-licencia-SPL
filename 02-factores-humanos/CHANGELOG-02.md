@@ -16,8 +16,93 @@ rompe la compilación.
 
 ## [En curso]
 
+### Corregido
+
+* **cap02, Glosario y mazo Anki (`NOR-02`)** — tras una baja, una operación o una medicación nueva
+  se consulta a un AME o a un centro médico aeronáutico (AeMC). El médico de cabecera (GMP) que
+  firmó un certificado LAPL sólo vale donde la legislación nacional lo habilita
+  (`MED.A.040 b) 3)`), y en España no lo está. Entradas nuevas `AeMC` y `GMP` en el glosario.
+* **cap02, Glosario y mazo Anki (`PED-01`)** — la desorientación espacial se contextualiza para el
+  planeador: la defensa es no perder la referencia visual, porque la SPL no habilita para volar en
+  nube (`SFCL.215`) y la mayoría de los planeadores no llevan horizonte artificial
+  (`SAO.IDE.105`). Si se pierde, se controlan velocidad y alabeo con los instrumentos que se
+  lleven y se sale a condiciones visuales. Se retira el «confíe ciegamente en los instrumentos».
+* **cap04 (`NOR-01`)** — el recuadro de `SAO.IDE.115` distingue los equipos de oxígeno instalados
+  de forma permanente, que necesitan aprobación (`SAO.IDE.100 a) 3)`, `CS 22.1441` y
+  `CS 22.1449`), de los portátiles, que no la necesitan pero deben ir bien sujetos.
+* **cap04, figura del tiempo útil de conciencia (`TEC-01`)** — se rehace por código
+  (`tools/figuras/02_factores_humanos.py`) con los dos ejes a escala: la altitud, lineal, y el
+  tiempo, logarítmico, con el descenso de 7.000 a 3.000 m (13,3 min) dibujado. La versión
+  generada con IA no tenía escala. El texto añade los valores de 20.000 y 28.000 ft, y el pie
+  pasa a «Tiempo útil de conciencia».
+* **cap01, figura de la cadena del error (`COH-01`)** — se marca *en revisión*: la lista de chequeo
+  dibuja un visto verde en el perno que precisamente está sin asegurar.
+* **Glosario (`COH-02`)** — la hipoxia histotóxica la causan el alcohol, los narcóticos y algunos
+  tóxicos, no los medicamentos en general, como ya decía el cap04.
+* **cap02, Glosario y mazo Anki (`NOR-03`)** — el certificado médico LAPL basta en operaciones no
+  comerciales; las comerciales exigen clase 2 (`MED.A.030`). La visión del color con LAPL se
+  evalúa para la habilitación nocturna, que en la SPL sólo existe para TMG (`AMC14 MED.B.095`,
+  `SFCL.210`). La no aptitud por sustancias se refiere a los trastornos por uso de alcohol u otras
+  sustancias psicoactivas (`MED.B.055`, `AMC11 MED.B.095`). En el resumen y en Anki, la alcoholemia
+  es la que «no supere» 0,2 g/l, como dice el AMC.
+* **cap02, cap04, Glosario y mazos Anki (`TEC-02`)** — la hiperventilación se explica igual en
+  todo el libro: la caída del CO₂ contrae los vasos cerebrales y, además, hace que la hemoglobina
+  ceda peor el oxígeno (efecto Bohr), que lo dificulta, no lo impide. Se retira *black out* del
+  golpe de calor, que en medicina aeronáutica designa la pérdida de visión por fuerzas G.
+* **cap04 (`SYL-01`)** — el pulsioxímetro se lleva a mano y se usa para comprobar la saturación a
+  intervalos y ante cualquier duda, en lugar de llevarlo puesto en el índice todo el vuelo.
+* **cap04, figura de la cianosis (`PED-04`)** — se marca *en revisión*: no es el dibujo plano que
+  pide su ficha y muestra una escena imposible (la cúpula abierta en vuelo).
+
+### Añadido
+
+* **cap02, Glosario y mazo Anki (`PED-02`)** — la técnica de escaneo explica que el cielo se
+  recorre con pausas de al menos 1 s en sectores de unos 10°, no en un barrido continuo, y la
+  miopía de campo vacío, con su remedio (FAA, AIM 8-1-6 y AC 90-48E).
+* **Resúmenes de cap01, cap02 y cap04 (`COH-02`)** — el de cap01 recoge el modelo del queso suizo,
+  el error frente a la violación y los errores latentes frente a los activos; el de cap02, las
+  24 horas tras un buceo o una donación de sangre; el de cap04, la ley de Henry y la enfermedad
+  descompresiva.
+* **Mazos Anki (`COH-02`)** — tarjetas nuevas: error y violación, errores latentes y activos y
+  queso suizo (cap01); buceo y donación, conos y bastones, escaneo por fijaciones, miopía de
+  campo vacío, ilusiones nocturnas y curva de Yerkes-Dodson (cap02); los seis pasos de DECIDE, el
+  modelo de las 3 P y los antídotos de las actitudes peligrosas (cap03), y la ley de Henry (cap04).
+* **cap02 (`SYL-01`)** — sección nueva «Aceleraciones y fuerzas G»: +Gz (visión de túnel,
+  *grey-out*, *blackout* y G-LOC) y −Gz (*red-out*), qué reduce la tolerancia y por qué la posición
+  semirreclinada la mejora. También en el resumen.
+* **cap03 (`PED-03`)** — ejercicio resuelto 3.1: una térmica que se apaga lejos del campo,
+  resuelta con DECIDE y reconociendo la actitud peligrosa y su antídoto.
+* **Glosario (`COH-03`)** — entradas nuevas `AMC`, `CELAD`, `FAA`, `FAI`, `GM`, `LAPL` (certificado
+  médico) y `SERA`. Se despliegan en su primera aparición `FAA` (cap01), `SERA`, `FAI` y `CELAD`
+  (cap02) y `CS-22` (cap04).
+
 ### Cambiado
 
+* **cap02, cap03 y cap04 (`PED-03`)** — cada tema repetido tiene un solo capítulo, el de su epígrafe
+  del syllabus. Los disbarismos y por qué no se vuela resfriado quedan en cap02 (fisiología), que
+  deja de duplicarse en cap04; la hiperventilación completa queda en cap04 (uso de oxígeno), y
+  cap02 la resume y remite; el estrés fisiológico (Yerkes-Dodson, Selye) queda en cap02, y cap03
+  ya no lo reintroduce desde cero, sino que trata su efecto sobre la atención y las decisiones. El
+  párrafo del exceso de confianza pasa de cap02 a cap03, y el recuadro de no sumar «primeras veces»
+  queda sólo en cap03. El resumen de cap03 recoge los seis pasos de DECIDE, el modelo de las 3 P y
+  los antídotos de las actitudes peligrosas.
+* **cap01, cap02 y cap04 (`ED-01`)** — se unifica el trato de *tú* en la prosa, los recuadros y los
+  resúmenes, como en la introducción y en cap03.
+* **cap01, cap02 y cap04** — los artículos y apartados de los reglamentos (Part-MED, Part-SAO,
+  Part-SFCL, SERA, Ley 209/1964, Reglamento (UE) n.º 376/2014) pasan a notas al pie homogéneas, sin
+  duplicarlos en el resumen, que deja de citar códigos. Se desdensifican los recuadros de la visión
+  del color (cap02) y de la normativa del oxígeno (cap04). No cambian obligaciones, cifras ni
+  excepciones.
+* **cap01 y mazo Anki (`ED-02a`)** — las fases críticas salen de la *Annual Safety Review 2025*
+  (aterrizaje, la mitad de los accidentes, y despegue, 21 %, en 2014–2023), con las categorías de
+  accidente más frecuentes de 2020–2024. El desglose de los accidentes mortales de 2014–2018 se
+  conserva, fechado en la revisión de 2019.
+* **cap02 y cap04 (`ED-02b`)** — entradilla con la lista «En este capítulo aprenderás», como en
+  cap01 y cap03.
+* **cap02 (`ED-02i`)** — las tres preguntas sobre un medicamento nuevo citan su fuente,
+  `GM1 MED.A.020`.
+* **Resumen de cap01 (`ED-02f`)** — la viñeta de las influencias en el comportamiento se divide en
+  dos: presión de grupo y Maslow, y cultura justa.
 * **Reconocimientos (preliminares)** — se explica qué significa la marca ✓: quien la lleva ha
   revisado el libro con criterio de instructor, lo que no certifica cada afirmación técnica ni
   normativa. La frase de los autores de los manuales clásicos se separa de la lista de revisores.
@@ -28,6 +113,12 @@ rompe la compilación.
 * **Bibliografía, anexos de la OACI** — el Anexo 3 (servicio meteorológico para la navegación
   aérea) pasa a la lista de los más relevantes para el piloto de planeador. Común a los nueve
   libros. Hallazgo PED-12 de la auditoría del libro 03.
+
+### Maqueta y producción
+
+* **cap01–cap04 y Glosario (`ED-02c`, `ED-02d`, `ED-02e`)** — subíndices con una sola convención
+  (`CO~2~`, `SpO~2~`), espacio entre la cifra y el signo de porcentaje (`78 %`) y comillas
+  angulares en lugar de las rectas.
 
 ## [1.0-rc.17] — 21 de noviembre de 2026
 

@@ -1,22 +1,28 @@
 # Uso de oxígeno
 
 > Al subir, la presión del aire baja y el cuerpo recibe menos oxígeno. Este capítulo explica por qué aparecen la hipoxia y la hiperventilación, cómo reconocerlas y tratarlas, qué dice la norma sobre el oxígeno y qué equipos se usan en planeador.
+>
+>
+> En este capítulo aprenderás:
+>
+>
+> * **Las leyes de los gases**: por qué con la altitud llega menos oxígeno a la sangre.
+> * **La hipoxia**: sus cuatro clases, sus síntomas y el tiempo útil de conciencia.
+> * **La hiperventilación**: cómo distinguirla de la hipoxia y cómo tratarla.
+> * **La norma sobre el oxígeno**: cuándo hay que usarlo y qué equipo exige.
+> * **Los equipos**: flujo continuo, EDS y pulsioxímetro, y su uso seguro.
 
 ## La atmósfera y las leyes de los gases
 
 Para entender cómo afecta la altitud en la cabina de un planeador —que no está presurizada—, conviene conocer tres leyes de los gases.
 
-La atmósfera está compuesta por un 78% de nitrógeno y un 21% de oxígeno. Ese porcentaje se mantiene constante conforme se gana altura, pero lo que cambia de forma significativa es la **presión atmosférica**.
+La atmósfera está compuesta por un 78 % de nitrógeno y un 21 % de oxígeno. Ese porcentaje se mantiene constante conforme se gana altura, pero lo que cambia de forma significativa es la **presión atmosférica**.
 
 La **ley de Dalton** establece que la presión total de una mezcla de gases es la suma de las presiones parciales de cada componente. Al ascender, la columna de aire sobre nosotros es menor, por lo que la presión total disminuye; y como el oxígeno es siempre el 21 % de la mezcla, su **presión parcial** baja en la misma proporción. Esa presión parcial es la que «empuja» las moléculas de oxígeno a través de los alvéolos pulmonares hacia la sangre. Cuanto más alto, menos empuje y menos oxígeno pasa a la sangre: el piloto sigue respirando un 21 % de oxígeno, pero su sangre se carga cada vez menos. No hay un umbral a partir del cual el oxígeno deje de pasar, sino una degradación progresiva.
 
-La **ley de Boyle** indica que el volumen de un gas confinado aumenta si la presión exterior disminuye. Al ascender, cualquier bolsa de aire atrapada en el organismo —estómago, intestinos, senos paranasales u oídos— se expande para igualar la presión exterior.
+La **ley de Boyle** indica que el volumen de un gas confinado aumenta si la presión exterior disminuye. Al ascender, cualquier bolsa de aire atrapada en el organismo —estómago, intestinos, senos paranasales u oídos— se expande para igualar la presión exterior. Sus efectos sobre el cuerpo, los disbarismos, y por qué no se vuela resfriado se estudian en el capítulo 2.
 
 La **ley de Henry** completa el cuadro: la cantidad de gas disuelto en un líquido depende de la presión de ese gas sobre él. Al bajar la presión, el nitrógeno disuelto en la sangre y los tejidos tiende a salir de solución y puede formar burbujas: la **enfermedad descompresiva** (*bends*). Según la OACI, empieza a ser una amenaza por encima de unos 25.000 ft, y bucear antes de volar la hace mucho más probable, porque el cuerpo lleva entonces nitrógeno de más (capítulo 2).
-
-::: {.callout-note title="Airmanship"}
-No vuele con un resfriado severo o congestión nasal, especialmente si prevé techos térmicos elevados o vuelos de onda. El aire atrapado en los senos paranasales o en el oído medio no puede igualar la presión, sobre todo al descender, y puede causar un dolor intenso y agudo (barotrauma) que incapacita para pilotar con seguridad.
-:::
 
 ## El sistema respiratorio
 
@@ -42,43 +48,43 @@ Los síntomas de la hipoxia varían entre individuos y dependen de factores como
 Uno de los primeros síntomas, y el más peligroso, suele ser la **euforia**: el piloto se siente excepcionalmente bien y no detecta el peligro. El orden de los síntomas varía de una persona a otra, pero en cada piloto tiende a repetirse: conocer los propios es la mejor alarma. A continuación aparecen irritabilidad, dificultad para hablar, pérdida de memoria a corto plazo, disminución de la capacidad de cálculo y somnolencia. En fases avanzadas se produce **cianosis**: coloración azulada en labios y uñas, y finalmente pérdida de conciencia (@fig-02-cap04-cianosis).
 
 ::: {.callout-warning title="Seguridad"}
-La euforia es el síntoma más traicionero de la hipoxia: el piloto no sospecha que está en peligro. Si percibe visión borrosa, hormigueo en las extremidades, euforia injustificada o dolor de cabeza tras un ascenso rápido a gran altitud, asuma hipoxia. Aumente al máximo el aporte de oxígeno de su equipo e inicie el descenso de inmediato.
+La euforia es el síntoma más traicionero de la hipoxia: el piloto no sospecha que está en peligro. Si notas visión borrosa, hormigueo en las extremidades, euforia injustificada o dolor de cabeza tras un ascenso rápido a gran altitud, da por hecho que es hipoxia. Lleva al máximo el aporte de oxígeno de tu equipo e inicia el descenso de inmediato.
 :::
 
-![Cianosis: coloración azulada en extremidades por falta de oxígeno](imagenes/02-cap04-cianosis.jpg){#fig-02-cap04-cianosis}
+![Cianosis: coloración azulada en extremidades por falta de oxígeno. *(CORREGIR: rehacer como dibujo vectorial plano sobre fondo blanco, un busto neutro y una mano ampliada; sin cabina abierta, sin nubes y sin sombreado fotográfico.)*](imagenes/02-cap04-cianosis.jpg){#fig-02-cap04-cianosis .corregir}
 
 ### Tiempo útil de conciencia (*Time of Useful Consciousness*, TUC)
 
 El TUC es el intervalo que transcurre desde que se interrumpe el suministro de oxígeno hasta que el piloto pierde la capacidad de tomar medidas protectoras. A mayor altitud, menor tiempo disponible para reaccionar.
 
-Los valores de referencia de la FAA son: a 22.000 ft, de 5 a 10 minutos; a 25.000 ft, de 3 a 5 minutos; a 30.000 ft, de 1 a 2 minutos, y a 35.000 ft, de 30 a 60 segundos (@fig-02-cap04-hipoxia-tiempo-conciencia). Son valores medios: varían mucho de una persona a otra y se acortan con el esfuerzo físico, y otras tablas, como la de la OACI, dan cifras algo menores.
+Los valores de referencia de la FAA son: a 20.000 ft, 30 minutos o más; a 22.000 ft, de 5 a 10 minutos; a 25.000 ft, de 3 a 5 minutos; a 28.000 ft, de 2½ a 3 minutos; a 30.000 ft, de 1 a 2 minutos, y a 35.000 ft, de 30 a 60 segundos (@fig-02-cap04-hipoxia-tiempo-conciencia). Son valores medios: varían mucho de una persona a otra y se acortan con el esfuerzo físico, y otras tablas, como la de la OACI, dan cifras algo menores.
 
-![Tiempo de conciencia útil (*Time of Useful Consciousness*) según la altitud.](imagenes/02-cap04-hipoxia-tiempo-conciencia.png){#fig-02-cap04-hipoxia-tiempo-conciencia}
+![Tiempo útil de conciencia (*Time of Useful Consciousness*) según la altitud, con los valores de la FAA. Los dos ejes están a escala; el del tiempo es logarítmico.](imagenes/02-cap04-hipoxia-tiempo-conciencia.png){#fig-02-cap04-hipoxia-tiempo-conciencia width="100%"}
 
 Un descenso desde 7.000 m hasta 3.000 m a 5 m/s de tasa de descenso tarda más de 13 minutos, tiempo con frecuencia superior al TUC disponible a esa altitud. Iniciar el descenso sin oxígeno puede ser demasiado tarde.
 
 ::: {.callout-tip title="Regla de oro"}
-Ante cualquier fallo en el suministro de oxígeno o sospecha de hipoxia, aplique la regla: **«Oxígeno y desciende»**. Lleve el equipo al máximo aporte —el ajuste de 100 % en un regulador con mascarilla, el de máximo flujo en un EDS o el caudal de la altitud superior en un flujo continuo— y baje por debajo de los 10.000 ft sin dudarlo. A partir de cierta altitud, el TUC no permite pensar ni actuar correctamente.
+Ante cualquier fallo en el suministro de oxígeno o sospecha de hipoxia, aplica la regla: **«Oxígeno y desciende»**. Lleva el equipo al máximo aporte —el ajuste de 100 % en un regulador con mascarilla, el de máximo flujo en un EDS o el caudal de la altitud superior en un flujo continuo— y baje por debajo de los 10.000 ft sin dudarlo. A partir de cierta altitud, el TUC no permite pensar ni actuar correctamente.
 :::
 
 ### Prevención y tratamiento
 
 La mejor prevención es anticiparse y usar el equipo de oxígeno por rutina, siempre de la misma manera.
 
-Antes del vuelo, compruebe el equipo:
+Antes del vuelo, comprueba el equipo:
 
-* Compruebe en el manómetro que la presión de la botella, según su capacidad y la temperatura, basta para el vuelo previsto con reserva (consulte la tabla de autonomía del fabricante). La presión de llenado depende de la botella, y baja con el frío.
-* Compruebe que la cánula o mascarilla está bien conectada, sin pliegues ni obstrucciones.
-* Confirme que el regulador de flujo funciona correctamente.
+* Comprueba en el manómetro que la presión de la botella, según su capacidad y la temperatura, basta para el vuelo previsto con reserva (consulta la tabla de autonomía del fabricante). La presión de llenado depende de la botella, y baja con el frío.
+* Comprueba que la cánula o mascarilla está bien conectada, sin pliegues ni obstrucciones.
+* Confirma que el regulador de flujo funciona correctamente.
 
 Si aparecen síntomas de hipoxia durante el vuelo:
 
-1. Lleve el equipo al **máximo aporte de oxígeno** de forma inmediata.
-2. Compruebe que la cánula o mascarilla sella correctamente y no tiene fugas.
-3. Si los síntomas no remiten en pocos segundos, inicie el descenso por debajo de los 10.000 ft.
+1. Lleva el equipo al **máximo aporte de oxígeno** de forma inmediata.
+2. Comprueba que la cánula o mascarilla sella correctamente y no tiene fugas.
+3. Si los síntomas no remiten en pocos segundos, inicia el descenso por debajo de los 10.000 ft.
 
 ::: {.callout-note title="Airmanship"}
-Disponga de un *checklist* de emergencia para hipoxia, ya que el razonamiento puede estar deteriorado en el momento en que más lo necesita. Si lleva pulsioxímetro a bordo, compruebe la saturación (SpO~2~) ante cualquier duda.
+Lleva un *checklist* de emergencia para hipoxia, porque el razonamiento puede estar deteriorado justo cuando más lo necesitas. Si llevas pulsioxímetro a bordo, comprueba la saturación (SpO~2~) ante cualquier duda.
 :::
 
 ## Hiperventilación
@@ -87,7 +93,7 @@ Disponga de un *checklist* de emergencia para hipoxia, ya que el razonamiento pu
 
 La hiperventilación es una respiración anormalmente rápida o profunda. Suele estar causada por el estrés o la ansiedad, pero también puede ser una reacción del cuerpo a la propia hipoxia. En el planeador puede desencadenarse por turbulencias intensas, situaciones fuera de campo complicadas o decisiones difíciles en vuelo.
 
-Al hiperventilar, el piloto expulsa CO~2~ en exceso. El organismo regula el flujo sanguíneo cerebral en función del nivel de CO~2~ disuelto en sangre: cuando ese nivel cae (hipocapnia), los vasos sanguíneos cerebrales se contraen, reduciendo el aporte de oxígeno al cerebro a pesar de que los pulmones están cargados de él. El resultado paradójico es que el piloto se asfixia con los pulmones llenos.
+Al hiperventilar, el piloto expulsa CO~2~ en exceso y su nivel en la sangre cae (hipocapnia). Eso tiene dos efectos que se suman. El principal: el organismo regula el flujo sanguíneo cerebral en función del CO~2~ de la sangre, y cuando ese nivel cae, los vasos sanguíneos cerebrales se contraen y llega al cerebro menos sangre, y con ella menos oxígeno. Además, la sangre se vuelve más alcalina (alcalosis respiratoria), y la hemoglobina retiene con más fuerza el oxígeno y lo cede peor a las células (efecto Bohr). El resultado paradójico es que el cerebro recibe menos oxígeno con los pulmones llenos de aire.
 
 ### Síntomas
 
@@ -100,33 +106,33 @@ Los síntomas de la hiperventilación son similares a los de la hipoxia, lo que 
 * En casos graves, pérdida de conciencia.
 
 ::: {.callout-tip title="Regla de oro"}
-No intente un diagnóstico fino en vuelo: el hormigueo, la sudoración o el mareo pueden ser de las dos, y la hipoxia también aparece por debajo de 10.000 ft (monóxido de carbono, vuelo nocturno, tabaco). Actúe por orden:
+No intentes un diagnóstico fino en vuelo: el hormigueo, la sudoración o el mareo pueden ser de las dos, y la hipoxia también aparece por debajo de 10.000 ft (monóxido de carbono, vuelo nocturno, tabaco). Actúa por orden:
 
-1. **Primero, la hipoxia:** lleve el oxígeno al máximo aporte, compruebe el equipo y, si está alto, descienda.
-2. **Si los síntomas no mejoran,** trate la hiperventilación: reduzca el ritmo respiratorio.
+1. **Primero, la hipoxia:** lleva el oxígeno al máximo aporte, comprueba el equipo y, si estás alto, desciende.
+2. **Si los síntomas no mejoran,** trata la hiperventilación: reduce el ritmo respiratorio.
 :::
 
 ### Tratamiento
 
 El objetivo es restablecer el nivel de CO~2~ en sangre. Para ello:
 
-1. **Reduzca el ritmo respiratorio:** Respire más despacio, alargando la exhalación.
-2. **Hable en voz alta:** Recite el *checklist* o cuente en voz alta. Hablar obliga a controlar la exhalación y dificulta el jadeo.
-3. **En casos graves:** Cubra la nariz y la boca con una bolsa de mareo para reinhalar parte del CO~2~ exhalado y restablecer el equilibrio.
-4. Si la hiperventilación persiste, dé por concluido el vuelo y regrese al campo.
+1. **Reduce el ritmo respiratorio:** Respira más despacio, alargando la exhalación.
+2. **Habla en voz alta:** Recita el *checklist* o cuenta en voz alta. Hablar obliga a controlar la exhalación y dificulta el jadeo.
+3. **En casos graves:** Cúbrete la nariz y la boca con una bolsa de mareo para reinhalar parte del CO~2~ exhalado y restablecer el equilibrio.
+4. Si la hiperventilación persiste, da por concluido el vuelo y regresa al campo.
 
 ::: {.callout-warning title="Seguridad"}
-Ante la duda entre hipoxia e hiperventilación, trate primero la hipoxia: active o aumente el oxígeno y compruebe el equipo; después, controle el ritmo respiratorio. Los primeros síntomas de las dos se parecen y pueden darse a la vez, porque la hipoxia también hace respirar más deprisa. Respirar oxígeno no empeora una hiperventilación: el CO~2~ se pierde por el ritmo de la respiración, no por el oxígeno que se respira.
+Ante la duda entre hipoxia e hiperventilación, trata primero la hipoxia: activa o aumenta el oxígeno y comprueba el equipo; después, controla el ritmo respiratorio. Los primeros síntomas de las dos se parecen y pueden darse a la vez, porque la hipoxia también hace respirar más deprisa. Respirar oxígeno no empeora una hiperventilación: el CO~2~ se pierde por el ritmo de la respiración, no por el oxígeno que se respira.
 :::
 
 ## Requisitos normativos para el uso de oxígeno
 
 ::: {.callout-important title="Normativa"}
-**SAO.OP.150:** «El piloto al mando deberá garantizar que todas las personas a bordo utilicen oxígeno suplementario cuando determine que, a la altitud de vuelo prevista, la falta de oxígeno podría ocasionar la disminución de sus facultades o resultarles dañina.»
+La Part-SAO, el reglamento de operaciones de planeadores, dice: «El piloto al mando deberá garantizar que todas las personas a bordo utilicen oxígeno suplementario cuando determine que, a la altitud de vuelo prevista, la falta de oxígeno podría ocasionar la disminución de sus facultades o resultarles dañina»^[Reglamento (UE) 2018/1976 (Part-SAO), SAO.OP.150.].
 
-**AMC1 SAO.OP.150** (medio aceptable de cumplimiento, no vinculante como el reglamento): cuando el piloto no pueda determinar ese efecto, debería asegurarse de que todos usen oxígeno siempre que la altitud de presión supere los **10.000 ft**.
+Su medio aceptable de cumplimiento, que no es vinculante como el reglamento, añade que, cuando el piloto no pueda determinar ese efecto, debería asegurarse de que todos usen oxígeno siempre que la altitud de presión supere los **10.000 ft**^[AMC1 SAO.OP.150.].
 
-**SAO.IDE.115:** cuando SAO.OP.150 exija oxígeno, el planeador debe llevar un equipo capaz de almacenarlo y suministrarlo. Ese equipo debe estar aprobado y permitir comprobar en vuelo que el oxígeno llega (CS 22.1441 y CS 22.1449).
+Cuando haga falta oxígeno, el planeador debe llevar un equipo capaz de almacenarlo y suministrarlo, accesible desde el asiento^[SAO.IDE.115 y SAO.IDE.100(c).]. Si el equipo va **instalado de forma permanente**, debe estar aprobado conforme a la normativa de aeronavegabilidad^[SAO.IDE.100(a)(3).]. En un planeador certificado según la CS-22 (especificaciones de certificación de planeadores), sus requisitos piden además que el piloto pueda comprobar en vuelo cuánto oxígeno le queda y que le llega, y que la botella vaya sujeta de forma segura ante un aterrizaje de emergencia^[CS 22.1441 y CS 22.1449.]. Un equipo **portátil**, como la mayoría de los EDS que se usan en onda, no necesita esa aprobación, pero debe ir bien sujeto y sin comprometer la seguridad del vuelo.
 :::
 
 El umbral de los 10.000 ft no es, por tanto, un límite legal incondicional: es la regla por defecto cuando no puedes valorar cómo afecta la falta de oxígeno a los ocupantes. La obligación de fondo es la primera: evaluar y garantizar.
@@ -142,43 +148,43 @@ Para vuelos **nocturnos o al atardecer** se recomienda —no lo exige la norma�
 En los planeadores se utilizan principalmente dos tipos de sistemas:
 
 * **Sistema de flujo continuo:** Suministra un caudal constante de oxígeno que el piloto regula según la altitud: el caudalímetro va graduado en pies. Es sencillo, fiable y económico, pero consume oxígeno también durante la exhalación, lo que limita la autonomía y reseca las mucosas nasales. Con **cánula**, la interfaz habitual en planeador, sólo es adecuado hasta unos **18.000 ft (FL180)**: por encima hace falta mascarilla, porque al hablar o al respirar por la boca la cánula deja de aportar oxígeno suficiente. Con mascarilla, la FAA lo considera adecuado hasta unos 25.000 ft. En vuelos de onda altos conviene llevar además un oxígeno de respaldo.
-* **Sistema a demanda pulsada (EDS, *Electronic Delivery System*, nombre comercial de un fabricante):** Detecta el inicio de cada inspiración mediante sensores barométricos y libera únicamente el volumen necesario, interrumpiendo el flujo durante la exhalación. Puede multiplicar por tres o cuatro la autonomía de la botella respecto al flujo continuo. El principal inconveniente es su dependencia de pilas, que pueden fallar a temperaturas muy bajas: lleve pilas de repuesto. Conectarlo a la batería del planeador es una modificación de la aeronave, que sólo puede hacerse conforme a su manual de vuelo y a la normativa de aeronavegabilidad.
+* **Sistema a demanda pulsada (EDS, *Electronic Delivery System*, nombre comercial de un fabricante):** Detecta el inicio de cada inspiración mediante sensores barométricos y libera únicamente el volumen necesario, interrumpiendo el flujo durante la exhalación. Puede multiplicar por tres o cuatro la autonomía de la botella respecto al flujo continuo. El principal inconveniente es su dependencia de pilas, que pueden fallar a temperaturas muy bajas: lleva pilas de repuesto. Conectarlo a la batería del planeador es una modificación de la aeronave, que sólo puede hacerse conforme a su manual de vuelo y a la normativa de aeronavegabilidad.
 
 ### Inspección, uso, mantenimiento y seguridad
 
-Antes de cada vuelo en altitud, compruebe visualmente la botella, las conexiones y los tubos. Verifique la presión con el manómetro y asegúrese de que la cánula o mascarilla no presenta pliegues.
+Antes de cada vuelo en altitud, revisa visualmente la botella, las conexiones y los tubos. Comprueba la presión con el manómetro y asegúrate de que la cánula o mascarilla no tiene pliegues.
 
 ::: {.callout-warning title="Seguridad"}
-**Oxígeno de aviación, no medicinal.** Utilice exclusivamente oxígeno de aviación. Ni el medicinal ni el industrial cumplen sus mismas especificaciones, de modo que su idoneidad para el uso aeronáutico no está garantizada.
+**Oxígeno de aviación, no medicinal.** Usa exclusivamente oxígeno de aviación. Ni el medicinal ni el industrial cumplen sus mismas especificaciones, de modo que su idoneidad para el uso aeronáutico no está garantizada.
 
-**Prohibido el contacto con grasas.** No aplique cremas hidratantes, protectores solares ni lubricantes cerca de las conexiones, reguladores o boquillas. El oxígeno a presión en contacto con sustancias grasas puede provocar una combustión explosiva sin necesidad de llama o chispa.
+**Prohibido el contacto con grasas.** No te pongas cremas hidratantes, protectores solares ni lubricantes cerca de las conexiones, reguladores o boquillas. El oxígeno a presión en contacto con sustancias grasas puede provocar una combustión explosiva sin necesidad de llama o chispa.
 :::
 
 ## Pulsioxímetro
 
-El pulsioxímetro es un dispositivo no invasivo que mide la saturación de oxígeno en sangre (SpO~2~) y la frecuencia cardíaca en tiempo real (@fig-02-cap04-pulsioximetro). Es una ayuda muy útil para detectar la hipoxia antes de que los síntomas sean evidentes para el propio piloto, pero no un sustituto de la atención a los síntomas. Tiene límites importantes: con **monóxido de carbono** marca valores normales aunque haya hipoxia, porque confunde la hemoglobina ocupada por el CO con la saturada de oxígeno; y con los dedos fríos, el movimiento o el sol directo da lecturas bajas o inestables. Ante síntomas, actúe aunque la lectura sea buena.
+El pulsioxímetro es un dispositivo no invasivo que mide la saturación de oxígeno en sangre (SpO~2~) y la frecuencia cardíaca en tiempo real (@fig-02-cap04-pulsioximetro). Es una ayuda muy útil para detectar la hipoxia antes de que los síntomas sean evidentes para el propio piloto, pero no un sustituto de la atención a los síntomas. Tiene límites importantes: con **monóxido de carbono** marca valores normales aunque haya hipoxia, porque confunde la hemoglobina ocupada por el CO con la saturada de oxígeno; y con los dedos fríos, el movimiento o el sol directo da lecturas bajas o inestables. Ante síntomas, actúa aunque la lectura sea buena.
 
 ![Pulsioxímetro de dedo mostrando lectura de saturación de oxígeno y frecuencia cardíaca.](imagenes/02-cap04-pulsioximetro.jpg){#fig-02-cap04-pulsioximetro}
 
-Coloque el pulsioxímetro en el dedo índice antes del despegue y mantenga la lectura visible durante el vuelo. Para vuelos de onda, fíjelo con velcro en la cabina o utilice un guante adaptado que permita leerlo sin quitarse el equipo de frío.
+Llévalo a mano desde el despegue, sujeto donde no estorbe a la palanca, los aerofrenos, el compensador ni la suelta, y póntelo para comprobar la saturación a intervalos regulares, al cambiar de nivel en onda y ante cualquier duda. Una pinza en el dedo durante horas estorba al pilotar, y el movimiento y la presión sobre el mando alteran la lectura. En onda, puedes fijarlo con velcro en la cabina o usar un guante adaptado que permita ponértelo y leerlo sin quitarte el equipo de frío.
 
-Un valor de SpO~2~ por debajo del **90%** es una señal para actuar: activar el oxígeno suplementario e iniciar el descenso. Como referencia, a 10.000 ft una persona sana sin oxígeno marca en torno al 89 %.
+Un valor de SpO~2~ por debajo del **90 %** es una señal para actuar: activar el oxígeno suplementario e iniciar el descenso. Como referencia, a 10.000 ft una persona sana sin oxígeno marca en torno al 89 %.
 
 ::: {.callout-note title="Airmanship"}
-Registre sus valores de SpO~2~ a distintas altitudes durante los vuelos habituales, con su sistema de oxígeno funcionando, para conocer su respuesta individual y tener referencias personales. No todos los pilotos responden igual a la altitud.
+Apunta tus valores de SpO~2~ a distintas altitudes durante los vuelos habituales, con tu sistema de oxígeno funcionando, para conocer tu respuesta individual y tener referencias personales. No todos los pilotos responden igual a la altitud.
 :::
 
 ::: {.postit}
 **Resumen del capítulo: uso de oxígeno**
 
-* **Leyes de los gases:** La presión atmosférica disminuye con la altitud y, con ella, la presión parcial del oxígeno, que es siempre el 21 % de la total (ley de Dalton): cuanto más alto, menos oxígeno pasa a la sangre. Los gases corporales se expanden al ascender y se contraen al descender (ley de Boyle); no vuele con congestión nasal intensa: en el descenso la presión no se iguala y causa barotraumas dolorosos.
+* **Leyes de los gases:** La presión atmosférica disminuye con la altitud y, con ella, la presión parcial del oxígeno, que es siempre el 21 % de la total (ley de Dalton): cuanto más alto, menos oxígeno pasa a la sangre. Los gases atrapados en el cuerpo se expanden al ascender y se contraen al descender (ley de Boyle; sus efectos, los disbarismos, en el capítulo 2). Al bajar la presión, el nitrógeno disuelto en la sangre puede formar burbujas (ley de Henry): es la enfermedad descompresiva, mucho más probable si se ha buceado antes de volar (capítulo 2).
 * **Sistema respiratorio e hipoxia:** La hemoglobina transporta el oxígeno desde los alvéolos al cerebro. Con la altitud, la sangre se carga cada vez menos de oxígeno y se produce hipoxia, de forma progresiva.
 * **Clases de hipoxia:** Existen cuatro tipos: **hipóxica** (baja presión atmosférica, la más frecuente en planeador), **hipémica** (monóxido de carbono o tabaquismo), **estancada** (fuerzas G elevadas en virajes cerrados) e **histotóxica** (alcohol, narcóticos o tóxicos).
 * **Síntomas y diagnóstico:** Uno de los primeros síntomas, y el más traicionero, suele ser la euforia; el piloto no percibe el peligro por sí mismo. El orden varía de una persona a otra. Después aparecen somnolencia, dificultad para calcular, cianosis y pérdida de conciencia. El pulsioxímetro ayuda a detectar la hipoxia antes de que los síntomas sean evidentes, pero el monóxido de carbono y el frío falsean su lectura.
-* **Tiempo útil de conciencia (TUC):** A 25.000 ft, el TUC es de 3 a 5 minutos; a 30.000 ft, de 1 a 2 minutos. Un descenso largo puede superar el TUC disponible: actúe siempre antes de necesitarlo.
-* **Normativa (SAO.OP.150 y su AMC):** El oxígeno suplementario es obligatorio cuando el piloto determine que su falta puede disminuir las facultades de los ocupantes; cuando no pueda determinarlo, la regla por defecto del AMC es usarlo siempre por encima de **10.000 ft**. En vuelo nocturno o al atardecer se **recomienda** (no es norma) desde los **5.000 ft**.
-* **Sistemas de oxígeno:** El flujo continuo es sencillo pero consume más oxígeno y reseca las mucosas. La cánula sólo sirve hasta unos 18.000 ft; por encima, mascarilla. El sistema a demanda pulsada (EDS) multiplica la autonomía de la botella, pero depende de pilas que pueden fallar con el frío. Use siempre oxígeno de aviación: el medicinal no cumple sus especificaciones.
-* **Seguridad del equipo:** No use grasas ni cremas cerca de conexiones de oxígeno: riesgo de combustión explosiva. Antes de cada vuelo, compruebe que la presión de la botella basta para el vuelo previsto con reserva.
-* **Hiperventilación:** Causada sobre todo por el estrés o la ansiedad, aunque también puede acompañar a la hipoxia. Al exhalar CO~2~ en exceso, los vasos cerebrales se contraen, produciendo síntomas similares a la hipoxia (hormigueo, calambres, mareo). Tratamiento: reducir el ritmo respiratorio, hablar en voz alta o reinhalar CO~2~ con una bolsa sobre la nariz y la boca. Ante la duda con la hipoxia, oxígeno primero.
-* **Pulsioxímetro:** Mantenga la saturación (SpO~2~) por encima del **90%**; por debajo de ese umbral, active el oxígeno y descienda de inmediato. Es una ayuda, no un sustituto: ante síntomas, actúe aunque la lectura sea buena.
+* **Tiempo útil de conciencia (TUC):** A 25.000 ft, el TUC es de 3 a 5 minutos; a 30.000 ft, de 1 a 2 minutos. Un descenso largo puede superar el TUC disponible: actúa siempre antes de necesitarlo.
+* **Normativa sobre el oxígeno:** El oxígeno suplementario es obligatorio cuando el piloto determine que su falta puede disminuir las facultades de los ocupantes; cuando no pueda determinarlo, la regla por defecto del AMC es usarlo siempre por encima de **10.000 ft**. En vuelo nocturno o al atardecer se **recomienda** (no es norma) desde los **5.000 ft**.
+* **Sistemas de oxígeno:** El flujo continuo es sencillo pero consume más oxígeno y reseca las mucosas. La cánula sólo sirve hasta unos 18.000 ft; por encima, mascarilla. El sistema a demanda pulsada (EDS) multiplica la autonomía de la botella, pero depende de pilas que pueden fallar con el frío. Usa siempre oxígeno de aviación: el medicinal no cumple sus especificaciones.
+* **Seguridad del equipo:** No uses grasas ni cremas cerca de conexiones de oxígeno: riesgo de combustión explosiva. Antes de cada vuelo, comprueba que la presión de la botella basta para el vuelo previsto con reserva.
+* **Hiperventilación:** Causada sobre todo por el estrés o la ansiedad, aunque también puede acompañar a la hipoxia. Al exhalar CO~2~ en exceso, los vasos cerebrales se contraen y la hemoglobina cede peor el oxígeno, con síntomas similares a los de la hipoxia (hormigueo, calambres, mareo). Tratamiento: reducir el ritmo respiratorio, hablar en voz alta o reinhalar CO~2~ con una bolsa sobre la nariz y la boca. Ante la duda con la hipoxia, oxígeno primero.
+* **Pulsioxímetro:** Mantén la saturación (SpO~2~) por encima del **90 %**; por debajo de ese umbral, activa el oxígeno y desciende de inmediato. Compruébala a intervalos regulares y ante cualquier duda. Es una ayuda, no un sustituto: ante síntomas, actúa aunque la lectura sea buena.
 :::
