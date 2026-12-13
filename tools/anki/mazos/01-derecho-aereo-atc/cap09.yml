@@ -42,12 +42,28 @@ tarjetas:
 
   - id: icaro-e-insignia
     tipo: basica
-    anverso: ¿Dónde se consulta gratis el AIS en España?
+    anverso: ¿Qué ofrece cada portal gratuito de **ENAIRE** para consultar el AIS en España?
     reverso: |
-      **En los portales ICARO e Insignia de ENAIRE.**
-
-      Insignia muestra los NOTAM sobre el mapa; acostúmbrate a usarla.
+      * **Portal AIS**: AIP, enmiendas (AIP AMDT), suplementos (SUP), AIC y
+        **Guía VFR**.
+      * **ICARO**: boletines previos al vuelo (**PIB**) y presentación de planes
+        de vuelo.
+      * **Insignia**: visor cartográfico con espacio aéreo y NOTAM sobre el
+        mapa.
     etiquetas: [Regla de oro]
+
+  - id: pib-y-campos-notam
+    tipo: basica
+    anverso: ¿Qué es un **PIB** y qué indican los campos **A, B/C, D, E y F/G** de un NOTAM?
+    reverso: |
+      El **PIB** (*Pre-flight Information Bulletin*) agrupa los NOTAM vigentes
+      para tu ruta y aeródromos.
+
+      * **A**: aeródromo o FIR afectados.
+      * **B / C**: inicio y fin de validez (UTC).
+      * **D**: horario de actividad si no es continuo.
+      * **E**: texto del aviso.
+      * **F / G**: límites verticales inferior y superior.
 
 
 # ==========================================================================

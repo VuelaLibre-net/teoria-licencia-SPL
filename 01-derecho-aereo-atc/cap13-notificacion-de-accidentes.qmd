@@ -8,14 +8,14 @@
 >
 > * Las diferencias legales entre accidente, incidente grave e incidente.
 > * Cuándo debes reportar un suceso a la autoridad de investigación de accidentes y a AESA, y sus plazos: sin demora a la primera, 72 horas a la segunda.
-> * El principio de "cultura justa": reportar errores honestos sin miedo al castigo.
+> * El principio de «cultura justa»: reportar errores honestos sin miedo al castigo.
 
-## Definiciones clave (Reglamento UE 996/2010 y 376/2014)
+## Definiciones clave
 
-En aviación no todo es un accidente. Hay matices legales que importan (@fig-01-cap13-piramide-sucesos):
+En aviación no todo es un accidente. La normativa europea distingue tres niveles de gravedad (@fig-01-cap13-piramide-sucesos)^[Reglamento (UE) n.º 996/2010, art. 2, y Reglamento (UE) n.º 376/2014, art. 2.]:
 
-1. **ACCIDENTE**: entre el momento en que alguien embarca con intención de volar y el momento en que todos desembarcan, alguien sufre lesiones mortales o graves; la aeronave sufre daños estructurales importantes o fallos que afectan a su resistencia o capacidad de vuelo; o la aeronave desaparece o queda inaccesible. Ojo: los daños limitados a piezas como los extremos de las alas, las ruedas, los frenos o el revestimiento no bastan, por sí solos, para que sea un accidente (Reglamento (UE) 996/2010, art. 2).
-2. **INCIDENTE GRAVE**: un suceso con alta probabilidad de haber acabado en accidente. El clásico "casi pasa".
+1. **ACCIDENTE**: entre el momento en que alguien embarca con intención de volar y el momento en que todos desembarcan, alguien sufre lesiones mortales o **graves** (por ejemplo, hospitalización de más de 48 horas dentro de los 7 días siguientes a la lesión, o fracturas distintas de las simples de dedos o nariz); la aeronave sufre daños estructurales importantes o fallos que afectan a su resistencia o capacidad de vuelo; o la aeronave desaparece o queda inaccesible. Ojo: los daños limitados a piezas como los extremos de las alas, las ruedas, los frenos o daños menores en el revestimiento (como pequeñas abolladuras o perforaciones) no bastan, por sí solos, para que sea un accidente; en un planeador de materiales compuestos, sin embargo, una rotura o deslaminación del revestimiento sí puede afectar a la resistencia estructural y constituir accidente.
+2. **INCIDENTE GRAVE**: un suceso con alta probabilidad de haber acabado en accidente. El clásico «casi pasa».
 3. **INCIDENTE**: cualquier otro suceso que afecte o pueda afectar a la seguridad, sin llegar a lo anterior.
 
 ![Pirámide de gravedad de sucesos (Reglamento (UE) 996/2010).](imagenes/01-cap13-piramide-sucesos.png){#fig-01-cap13-piramide-sucesos width="100%"}
@@ -24,18 +24,18 @@ En aviación no todo es un accidente. Hay matices legales que importan (@fig-01-
 
 Para mejorar la seguridad hacen falta datos, y se recogen para prevenir, no para castigar. Hay dos vías:
 
-* **Notificación obligatoria**: los accidentes e incidentes graves y, además, los sucesos de la lista del Reglamento de Ejecución (UE) 2015/1018 (anexo V, sección 2, planeadores). Entre ellos, una violación de espacio aéreo, una suelta del cable que haya puesto en peligro el planeador, una cuasicolisión que exija una maniobra evasiva de emergencia, una llamada de emergencia o quedarte sin ninguna zona de aterrizaje segura.
+* **Notificación obligatoria**: los accidentes e incidentes graves y, además, los sucesos de la lista del Reglamento 2015/1018 para planeadores^[Reglamento de Ejecución (UE) 2015/1018, anexo V, sección 2.]. Entre ellos, una violación de espacio aéreo, una suelta del cable que haya puesto en peligro el planeador, una cuasicolisión que exija una maniobra evasiva de emergencia, una llamada de emergencia o quedarte sin ninguna zona de aterrizaje segura.
 * **Notificación voluntaria**: si te pasa algo que no es obligatorio reportar pero crees que otros pueden aprender de ello, repórtalo igualmente.
 
 ### ¿A quién y cuándo?
 
-1. **La autoridad de investigación de accidentes**: investiga las causas técnicas, para que no vuelva a pasar. Desde el 15 de julio de 2026 es la Autoridad Administrativa Independiente para la Investigación Técnica de Accidentes e Incidentes ferroviarios, marítimos y de aviación civil, que sustituyó a la CIAIAC (Ley 2/2024).
-2. **AESA** (Agencia Estatal de Seguridad Aérea): gestiona el Sistema de Notificación de Sucesos (SNS) para analizar los riesgos. Lo que sepa sólo por tu notificación no puede usarlo para abrirte un expediente por un error involuntario o un descuido (Reglamento (UE) 376/2014, art. 16.6).
+1. **La autoridad de investigación de accidentes**: investiga las causas técnicas, para que no vuelva a pasar. Desde el 15 de julio de 2026 es la Autoridad Administrativa Independiente para la Investigación Técnica de Accidentes e Incidentes ferroviarios, marítimos y de aviación civil, que sustituyó a la CIAIAC^[Ley 2/2024, de 1 de agosto, y Real Decreto 141/2026, de 25 de febrero.].
+2. **AESA** (Agencia Estatal de Seguridad Aérea): gestiona el Sistema de Notificación de Sucesos (SNS), completado en España por normativa nacional^[Real Decreto 1088/2020, de 9 de diciembre.] e integrado con el portal europeo **ECCAIRS 2**, para analizar los riesgos. Lo que sepa solo por tu notificación no puede usarlo para abrirte un expediente por un error involuntario o un descuido^[Reglamento (UE) n.º 376/2014, art. 16.6.].
 
-Los plazos no son iguales: a la autoridad de investigación, comunica el accidente o incidente grave **sin demora** (Reglamento (UE) 996/2010, art. 9); a AESA, notifica el suceso en un plazo de **72 horas** desde que tengas conocimiento de él (Reglamento (UE) 376/2014, art. 4.7), a través del sistema de tu organización o, si no perteneces a ninguna, directamente al Sistema de Notificación de Sucesos (SNS) de AESA.
+Los plazos y los destinatarios no son iguales (@fig-01-cap13-flujo-notificacion): a la autoridad de investigación se comunican los **accidentes e incidentes graves** **sin demora**^[Reglamento (UE) n.º 996/2010, art. 9.]; a AESA se notifican los accidentes, los incidentes graves y el resto de sucesos obligatorios en un plazo de **72 horas** desde que tengas conocimiento de ellos^[Reglamento (UE) n.º 376/2014, art. 4.7.], a través del sistema de tu organización o, si no perteneces a ninguna, directamente al SNS de AESA (vía ECCAIRS 2).
 
 ::: {.callout-tip title="Regla de oro"}
-La normativa europea promueve la "Cultura Justa". El objetivo de notificar **NO es buscar culpables** (salvo negligencia grave o dolo), sino **aprender**. No tengas miedo a contar tus errores: así aprenden los demás.
+La normativa europea promueve la «Cultura Justa». El objetivo de notificar **NO es buscar culpables** (salvo negligencia grave o dolo), sino **aprender**. No tengas miedo a contar tus errores: así aprenden los demás.
 :::
 
 ![Proceso de notificación de un suceso.](imagenes/01-cap13-flujo-notificacion.png){#fig-01-cap13-flujo-notificacion width="100%"}
@@ -44,7 +44,7 @@ La normativa europea promueve la "Cultura Justa". El objetivo de notificar **NO 
 Si sufres o presencias un accidente:
 
 1. Prioridad: **Salvar vidas** y evitar más peligros (fuego, etc.).
-2. Después: **NO TOQUES NADA**. Los restos son la prueba principal de la investigación técnica. Solo muévelos si es necesario por razones de seguridad o para socorrer a los heridos, o si te lo autoriza quien controle el lugar; y, si puedes, fotografía antes lo que vayas a mover (Reglamento (UE) 996/2010, art. 13).
+2. Después: **NO TOQUES NADA**. Los restos son la prueba principal de la investigación técnica. Solo muévelos si es necesario por razones de seguridad o para socorrer a los heridos, o si te lo autoriza quien controle el lugar; y, si puedes, fotografía antes lo que vayas a mover^[Reglamento (UE) n.º 996/2010, art. 13.].
 :::
 
 ::: {.postit}
@@ -52,7 +52,8 @@ Si sufres o presencias un accidente:
 
 * **Accidente**: hay lesiones mortales o graves, daños estructurales al avión, o la aeronave desaparece o queda inaccesible.
 * **Incidente grave**: un incidente en el que las circunstancias indican que hubo una alta probabilidad de accidente (el Reglamento 996/2010 da ejemplos en su anexo).
-* **Obligación**: comunicarlo **sin demora** a la **autoridad de investigación de accidentes** (la antigua CIAIAC); notificar el suceso a **AESA** en un plazo máximo de **72 horas**.
-* **Qué se notifica**: no sólo accidentes e incidentes graves. También los sucesos de la lista del Reglamento 2015/1018, como una violación de espacio aéreo, una cuasicolisión con maniobra evasiva o una suelta del cable que haya puesto en peligro el planeador.
+* **A quién y en qué plazo**: los **accidentes e incidentes graves** se comunican **sin demora** a la **autoridad de investigación de accidentes** (la antigua CIAIAC); a **AESA** (a través del SNS / ECCAIRS 2) se notifican en un máximo de **72 horas** tanto esos casos como el resto de sucesos obligatorios.
+* **Qué se notifica a AESA**: no solo accidentes e incidentes graves. También los sucesos de la lista del Reglamento 2015/1018, como una violación de espacio aéreo, una cuasicolisión con maniobra evasiva o una suelta del cable que haya puesto en peligro el planeador.
+* **Cultura Justa**: el objetivo de notificar es aprender, no sancionar errores honestos o descuidos (salvo negligencia grave o dolo).
 * **Pruebas**: no toques nada, salvo para salvar vidas o evitar otro peligro. Preservar los restos es vital para la investigación.
 :::

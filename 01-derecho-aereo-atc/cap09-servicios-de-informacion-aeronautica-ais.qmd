@@ -12,9 +12,9 @@
 
 ## Informarse antes de volar
 
-Antes de despegar, el piloto debe "familiarizarse con toda la información disponible". No es un consejo: es una **obligación legal** (SERA.2010). Para que puedas cumplirla, los estados prestan los Servicios de Información Aeronáutica (**AIS**).
+Antes de despegar, el piloto debe «familiarizarse con toda la información disponible». No es un consejo: es una **obligación legal**^[Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.2010.]. Para que puedas cumplirla, los estados prestan los Servicios de Información Aeronáutica (**AIS**).
 
-En España, el proveedor principal es **ENAIRE**, y todo se agrupa en la "Documentación integrada de información aeronáutica" (IAIP).
+En España, el proveedor principal es **ENAIRE**, y todo se agrupa en la «Documentación integrada de información aeronáutica» (IAIP).
 
 ## El manual AIP (Publicación de Información Aeronáutica)
 
@@ -24,21 +24,21 @@ El **AIP** reúne la información permanente que necesitas para navegar por un p
 2. **ENR (En Ruta)**: estructura del espacio aéreo (vías aéreas, zonas prohibidas y restringidas), radioayudas, alertas para la navegación.
 3. **AD (Aeródromos)**: datos detallados de cada aeropuerto: pistas, frecuencias, horarios, mapas de aproximación y rodaje.
 
-![Estructura del AIP España](imagenes/01-cap09-estructura-aip.jpg){#fig-01-cap09-estructura-aip}
+![Estructura del AIP España. *(CORREGIR: eliminar el triple «GEN - General» usando «Generalidades» y retirar la flecha bidireccional «FLUJO DE INFORMACIÓN».)*](imagenes/01-cap09-estructura-aip.jpg){#fig-01-cap09-estructura-aip .corregir}
 
-### El ciclo AIRAC
+### Enmiendas al AIP (AIP AMDT) y el ciclo AIRAC
 
-El AIP no cambia cada día. Las actualizaciones importantes y previsibles (nuevas rutas, frecuencias) se publican siguiendo el sistema **AIRAC** (Reglamentación y Control de la Información Aeronáutica), para que los cambios lleguen a todos con tiempo: entran en vigor en fechas comunes, cada **28 días**, y ENAIRE los distribuye con 42 días de antelación para que lleguen al menos 28 días antes (AIP España, GEN 3.1).
+El AIP no cambia cada día. Las modificaciones **permanentes** se publican mediante **Enmiendas al AIP (AIP AMDT)**, que sustituyen a las páginas afectadas^[AIP España, GEN 3.1.]. Cuando esos cambios permanentes son importantes y previsibles (nuevas rutas, límites de espacio aéreo, frecuencias), siguen el sistema **AIRAC** (Reglamentación y Control de la Información Aeronáutica), para que lleguen a todos con tiempo: entran en vigor en fechas comunes, cada **28 días**, y ENAIRE los distribuye con 42 días de antelación para que lleguen al menos 28 días antes.
 
 ### Suplementos al AIP (SUP)
 
 Cuando un cambio es temporal pero largo —tres meses o más— o necesita textos extensos o gráficos, no va en un NOTAM: se publica como **suplemento al AIP** (**SUP**), en páginas amarillas, o rosas si sigue el ciclo AIRAC. En vuelo a vela son frecuentes: zonas temporales para un campeonato, cambios en un aeródromo durante unas obras. Consulta los SUP en vigor junto con el AIP.
 
-## Noticias urgentes: NOTAM (Notice to airmen)
+## Noticias urgentes: NOTAM (*Notice to Airmen*)
 
-Hay cosas que no pueden esperar al ciclo AIRAC: una grúa en final de pista, un VOR inoperativo, un festival aéreo el sábado…​ Para eso existen los **NOTAM**: avisos temporales (generalmente de 3 meses como máximo) sobre el establecimiento, estado o modificación de cualquier instalación, servicio o procedimiento aeronáutico, o sobre un peligro para la navegación.
+Hay cosas que no pueden esperar al ciclo AIRAC: una grúa en final de pista, un VOR inoperativo, un festival aéreo el sábado… Para eso existen los **NOTAM**: avisos temporales (generalmente de 3 meses como máximo) sobre el establecimiento, estado o modificación de cualquier instalación, servicio o procedimiento aeronáutico, o sobre un peligro para la navegación.
 
-Cada NOTAM tiene sus campos (@fig-01-cap09-ejemplo-notam). Los que más vas a mirar son el **A**, el aeródromo o la región afectados; el **B** y el **C**, el inicio y el final de la validez, con el año, el mes, el día, la hora y los minutos en UTC (2310250800 es el 25 de octubre de 2023 a las 08:00 UTC); y el **E**, el texto del aviso.
+Cada NOTAM tiene sus campos (@fig-01-cap09-ejemplo-notam). Los que más vas a mirar son el **A**, el aeródromo o la región afectados; el **B** y el **C**, el inicio y el final de la validez, con el año, el mes, el día, la hora y los minutos en UTC (2310250800 es el 25 de octubre de 2023 a las 08:00 UTC); el **D**, el horario concreto de actividad si no es continuo; el **E**, el texto del aviso; y, en restricciones de espacio aéreo o actividades en vuelo, el **F** y el **G**, que indican el límite vertical inferior y superior (clave en travesía para saber si pasas por debajo o por encima).
 
 ![Decodificación básica de un NOTAM.](imagenes/01-cap09-ejemplo-notam.png){#fig-01-cap09-ejemplo-notam width="100%"}
 
@@ -49,7 +49,7 @@ Consultar los NOTAM de tu aeródromo de salida, destino, alternativos y la ruta 
 Son avisos que no justifican un NOTAM (no afectan a la operación de forma urgente y directa) pero conviene conocer: asuntos administrativos como nuevas tasas, recomendaciones de seguridad estacionales, prevención de engelamiento o explicaciones técnicas.
 
 ::: {.callout-tip title="Regla de oro"}
-En España, puedes consultar todo esto gratis en los portales **ICARO** e **Insignia** de ENAIRE. Insignia, además, te pinta los NOTAM sobre el mapa. Acostúmbrate a usarla.
+En España puedes consultar todo esto gratis en tres herramientas de ENAIRE: el **portal AIS** (donde se publican el AIP, sus enmiendas, los SUP, las AIC y la **Guía VFR**), **ICARO** (para generar el PIB de tu ruta y presentar planes de vuelo) e **Insignia** (el visor cartográfico que te pinta el espacio aéreo y los NOTAM sobre el mapa). Acostúmbrate a usarlos antes de salir.
 :::
 
 ::: {.postit}
@@ -57,7 +57,7 @@ En España, puedes consultar todo esto gratis en los portales **ICARO** e **Insi
 
 La información es seguridad. Tus fuentes:
 
-* **AIP**: el "manual gordo" y permanente. Mapas, frecuencias, zonas peligrosas, horarios de aeropuertos. Es la base.
+* **AIP**: el «manual gordo» y permanente. Mapas, frecuencias, zonas peligrosas, horarios de aeropuertos. Es la base.
 * **SUP**: suplementos al AIP para cambios temporales largos (tres meses o más). Se consultan junto con el AIP.
 * **NOTAM**: la actualidad. Avisos temporales urgentes (una pista cerrada, un festival aéreo, una restricción temporal). Consultarlos antes de cada vuelo es obligatorio.
 * **AIC**: circulares informativas sobre seguridad y cambios administrativos.

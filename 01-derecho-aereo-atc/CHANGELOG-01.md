@@ -16,11 +16,56 @@ rompe la compilación.
 
 ## [En curso]
 
-**Qué releer:** cap10, figura «Manga de viento.»: nueva ilustración elegida por Ramón;
-se mantienen las velocidades aproximadas y la advertencia de que no son una norma.
+**Qué releer:** correcciones de la auditoría de diciembre de 2026 en los 14 capítulos y el glosario
+(altas normativas y de syllabus en cap02, cap04, cap06, cap07, cap10, cap12 y cap13; píldoras de
+syllabus, citas `@fig-`/`@tbl-`, micro-casos prácticos en cap06–cap07, notas al pie normativas y
+cuatro figuras regeneradas por código en cap01, cap02, cap06 y cap14). Nueve figuras manuales quedan
+marcadas «EN REVISIÓN» (`.corregir`).
 
 ### Cambiado
 
+* **cap02, prórroga del ARC y documentación** — se añade la segunda condición acumulativa de
+  `ML.A.902(b)(2)` (mantenimiento en organización aprobada Parte 145 o CAO, salvo tareas de
+  piloto-propietario) en el texto y en `01-cap02-ciclo-arc.png`; se introducen Anexo 8, TC, AD,
+  CRS, CAMO/CAO y aeronaves no-EASA (Anexo I); y se precisan `SAO.GEN.155(d)`, certificado de ruido
+  y autorización de vuelo solo (`SFCL.045(b)`).
+* **cap04, licencias y recencia** — se incorpora el vuelo solo bajo supervisión de un FI(S) en la
+  recencia «5-15-2» (`SFCL.160(a)(1)`), se introduce `FE(S)` en el cuerpo, se añaden los requisitos
+  mínimos de obtención de la SPL (`SFCL.130`/`145`), `SFCL.050`, `SFCL.125`, atribuciones
+  adicionales (`SFCL.200–215`), Anexo 1, definición de TMG no retráctil, *car launch* y recencia de
+  pasajeros en TMG (`SFCL.160(e)`).
+* **cap06, mínimos VMC, transición y operaciones** — se corrige la frontera VMC de 8 km a «a y por
+  encima de 10.000 ft AMSL (o FL 100 si la TA es inferior)» en texto, `01-cap06-minimos-vmc.png` y
+  Anki; se incorporan Nivel de Transición (TL) y Capa de Transición (`ENR 1.7`), mínimos de CTR y
+  SVFR (`SERA.5005(a)`, `SERA.5010`), explicación de `+ 500 ft` y del estándar europeo Este–Oeste, y
+  un caso práctico resuelto.
+* **cap07, espacio aéreo y volúmenes** — se añade la prohibición general de vuelo VFR sobre FL195
+  (`SERA.5005(d)(2)`), la subsección de volúmenes estructurales (FIR/UIR, CTR, TMA, CTA, AWY, ATZ),
+  el asesoramiento anticolisión en Clase D (SERA Apéndice 4), la lectura `techo / suelo` de la carta
+  VFR, un caso práctico, la viñeta P/R/D en el post-it y el matiz de espacios delegados en
+  transpondedor (`ENR 1.6`).
+* **cap01, cap03, cap05, cap08, cap09, cap11 y cap14** — se completan las píldoras del syllabus
+  (Anexos/SARPS, EUROCONTROL y art. 5 Chicago en cap01; combinaciones prohibidas, orientación y
+  art. 18 en cap03; térmica en grupo, `SERA.3210(c)`, sector < 70°, luces `SERA.3215`, reglas
+  generales y excepción de emergencia en cap05; radio en FIZ, DETRESFA directa, TSA vs. TRA y
+  AUP/UUP en cap08; AIP AMDT, campos D/F/G de NOTAM y portales AIS/ICARO/Insignia en cap09; SAR sin
+  plan de vuelo y 5.ª señal `→` en cap11; AIP `GEN 1.7` y competencias de AESA en cap14).
+* **cap10, aeródromos y campos externos** — se corrige el tramo final a control de senda modulando
+  frenos, se cita `SERA.3225`, se precisan las denominaciones de las señales visuales (panel
+  cuadrado rojo, flecha acodada, manga de viento Anexo 14), se diferencia toma fuera de campo de
+  despegue posterior y se completa `cap10.yml` con campos externos y tomas fuera de campo.
+* **cap12 y cap13, *security* y notificación de accidentes** — en cap12 se saca la documentación
+  obligatoria (`SFCL.045(a)`, con datos del libro de vuelo) de las «buenas prácticas», se separan
+  *security* y mercancías peligrosas (*safety*) en post-it y Anki y se adaptan los ejemplos a
+  planeadores (baterías de litio, oxígeno); en cap13 se matiza «daños menores en el revestimiento»
+  frente a composite (`Reg. 996/2010 art. 2`), lesión grave, RD 1088/2020, SNS/ECCAIRS 2 y Cultura
+  Justa en el post-it.
+* **Glosario, figuras, Anki y edición** — se añaden 17 entradas usadas en el glosario, se amplía
+  `LAPL` al certificado médico y se eliminan 14 entradas sin uso en el libro; se regeneran por
+  código `01-cap01-estructura-normativa-easa.png` y `01-cap14-escala-infracciones.png`; se marcan
+  `.corregir` las 9 figuras manuales pendientes (con fichas actualizadas en `prompts/`); se citan
+  `@fig-` y `@tbl-` en todas las figuras y tablas; se pasan las citas normativas a notas al pie y se
+  unifica ortotipografía y mazos Anki (`cap01`–`cap13`).
 * **cap10, manga de viento** — se sustituye la versión dibujada por código por la
   imagen proporcionada por Ramón, con cinco mangas progresivamente extendidas,
   dirección del viento y conversiones a km/h y m/s. Se conserva el pie y el

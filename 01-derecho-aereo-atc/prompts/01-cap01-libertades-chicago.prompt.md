@@ -26,10 +26,9 @@ master_editable: ""
 Chicago. Texto en `cap01-derecho-internacional-convenios-acuerdos-y-organizaciones.qmd`, «El origen
 de las normas: Convenio de Chicago y OACI».
 
-**Estado.** Sustituida el 20 de noviembre de 2026 (issue #58) por una versión generada con
-ChatGPT, en las dos ediciones; se quitan la clase `.corregir` y la nota del pie. Estuvo marcada
-desde el 1 de octubre de 2026 (PED-04). Sigue en `borrador`: falta la revisión técnica de la
-figura nueva.
+**Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, PED-02): en la
+viñeta 1 la flecha debe cruzar el país extranjero hacia un tercero, y en la viñeta 2 deben verse las
+fronteras y el país extranjero. Pendiente de rehacer en Lote 2 de ilustraciones.
 
 ## Procedencia
 
@@ -57,7 +56,7 @@ Genera una ilustración didáctica para un manual teórico de piloto de planeado
 
 Tipo de figura: diagrama conceptual en cinco bandas horizontales numeradas del 1 al 5.
 Objetivo didáctico: distinguir las cinco primeras libertades del aire. Regla de color fija en las cinco bandas: el país de la aeronave es siempre azul y lleva el rótulo «País de origen»; los demás países son siempre grises y llevan «País extranjero».
-Composición: conserva la de la imagen adjunta en las bandas 1 a 4. En la banda 5, tres países en fila: a la izquierda el azul «País de origen (A)», en el centro el gris «País extranjero (B)» y a la derecha el gris «País extranjero (C)». Un avión vuela de A a B y luego de B a C. El tramo de B a C, que es el que concede la quinta libertad, va en trazo más grueso y con un corchete debajo: «Pasajeros y carga entre B y C».
+Composición: cinco bandas horizontales numeradas del 1 al 5. En la banda 1 (sobrevuelo sin aterrizar), el avión sale del país de origen (azul), cruza por completo un país extranjero intermedio (gris) sin aterrizar y continúa hacia un tercer país. En la banda 2 (escala técnica), se ven claramente la frontera entre el país de origen (azul) y el país extranjero (gris) donde hace escala técnica antes de proseguir. En las bandas 3 y 4 conserva la composición clara entre país de origen (azul) y país extranjero (gris). En la banda 5, tres países en fila: a la izquierda el azul «País de origen (A)», en el centro el gris «País extranjero (B)» y a la derecha el gris «País extranjero (C)». Un avión vuela de A a B y luego de B a C. El tramo de B a C, que es el que concede la quinta libertad, va en trazo más grueso y con un corchete debajo: «Pasajeros y carga entre B y C».
 Etiquetas visibles exactas: título «Las cinco primeras libertades del aire». Banda 1 «Sobrevolar sin aterrizar»; banda 2 «Escala técnica, sin fines comerciales»; banda 3 «Transporte del país de origen a un país extranjero»; banda 4 «Transporte de un país extranjero al país de origen»; banda 5 «Transporte entre dos países extranjeros, en un vuelo que empieza o acaba en el país de origen». Países: «País de origen (A)», «País extranjero (B)», «País extranjero (C)».
 
 Estilo: ilustración técnica vectorial plana sobre fondo blanco puro #FFFFFF. Líneas

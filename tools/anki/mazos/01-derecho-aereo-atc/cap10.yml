@@ -16,18 +16,18 @@ tarjetas:
 
   - id: area-de-senales
     tipo: basica
-    anverso: ¿Qué indican las señales del **área de señales**?
+    anverso: ¿Qué indican las principales señales visuales del **área de señales**?
     reverso: |
-      * **Manga de viento**: dirección e intensidad del viento.
-      * **T tumbada**: dirección de aterrizaje y despegue.
-      * **Flecha a la derecha**: virajes a la derecha.
-      * **Cruz roja con diagonales amarillas**: prohibido aterrizar.
-      * **Panel rojo con una diagonal**: precaución, área de maniobras en mal
-        estado.
+      * **T de aterrizaje**: dirección de aterrizaje y despegue (aterriza hacia
+        el travesaño).
+      * **Flecha acodada a la derecha**: circuito con virajes a la derecha.
+      * **Panel cuadrado rojo con diagonales amarillas**: prohibido aterrizar.
+      * **Panel cuadrado rojo con una diagonal amarilla**: precaución por mal
+        estado del área de maniobras.
       * **Doble cruz blanca**: planeadores en actividad.
-      * **Mancuerna**: aterrizar, despegar y rodar sólo en pistas y calles de
-        rodaje (con barras negras: sólo aterrizar y despegar en pista).
-      * **Cruces sobre pista o calle de rodaje**: esa zona no se puede usar.
+      * **Mancuerna blanca**: aterrizar, despegar y rodar sólo en pistas y
+        calles de rodaje (con barras negras: sólo aterrizar y despegar en
+        pista).
 
   - id: buscar-el-area-de-senales
     tipo: basica
@@ -35,6 +35,31 @@ tarjetas:
     reverso: |
       **El área de señales**: da pista en uso y sentido de giro de un vistazo.
     etiquetas: [Regla de oro]
+
+  - id: campos-externos-aerodromo-eventual
+    tipo: basica
+    anverso: ¿Qué exige la normativa para despegar desde un **campo externo** o **aeródromo eventual** en España?
+    reverso: |
+      * **Lugar adecuado** valorado por el piloto al mando (dimensiones,
+        obstáculos, terceros; **SAO.OP.100**).
+      * **Permiso previo del propietario** del terreno.
+      * Si se usa ocasionalmente (hasta **40 operaciones/año** y **15/mes**):
+        es un **aeródromo eventual** (RD 1189/2011), autorizado por la
+        comunidad autónoma (con informe de compatibilidad en espacio controlado,
+        R o D, o comunicación previa a AESA fuera de ellos).
+    etiquetas: [Normativa]
+
+  - id: toma-fuera-de-campo-obligaciones
+    tipo: basica
+    anverso: ¿Qué obligaciones legales tienes tras una **toma fuera de campo**?
+    reverso: |
+      * Si habías presentado **plan de vuelo**, dar **aviso de llegada** cuanto
+        antes a ATS para evitar que se active el servicio de alerta
+        (**SERA.4020**).
+      * Localizar al propietario, documentar posibles daños (cubiertos por el
+        seguro obligatorio frente a terceros, **Reg. (CE) 785/2004**) y acordar
+        la retirada del planeador.
+    etiquetas: [Normativa]
 
 
 # ==========================================================================

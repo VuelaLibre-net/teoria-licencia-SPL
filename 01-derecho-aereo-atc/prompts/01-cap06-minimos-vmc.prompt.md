@@ -3,7 +3,7 @@ schema: 1
 figura: 01-cap06-minimos-vmc.png
 tipo: grafico-cuantitativo
 estado: borrador
-fecha: "2026-11-20"
+fecha: "2026-12-13"
 herramienta:
   nombre: "matplotlib"
   version: "3.10.9"
@@ -28,10 +28,10 @@ master_editable: "tools/figuras/01_derecho_aereo.py"
 espacio aéreo. Texto en `cap06-procedimientos-para-navegacion-aerea-operaciones-de-aeronaves.qmd`,
 «Mínimos VFR: visibilidad y distancia a nubes».
 
-**Estado.** Sustituida el 20 de noviembre de 2026 (issue #58) por una versión dibujada por código,
-en las dos ediciones; se quitan la clase `.corregir` y la nota del pie, y la figura pasa de `.jpg` a
-`.png`. Estuvo marcada desde el 1 de octubre de 2026 (TEC-04). Sigue en `borrador`: falta la
-revisión técnica de la figura nueva.
+**Estado.** Regenerada el 13 de diciembre de 2026 (auditoría dic. 2026, NOR-03) en ES y EN para
+corregir la frontera de 8 km conforme a `SERA.5001` Tabla S5-1 («A y por encima de 10.000 ft AMSL»
+y separador «10.000 ft AMSL (o FL 100 si la TA < 10.000 ft)»). Sigue en `borrador`: falta la
+revisión técnica humana final.
 
 ## Procedencia
 
@@ -56,7 +56,7 @@ La figura anterior no tenía la procedencia documentada.
 
 **Composición.** Tres franjas horizontales apiladas, separadas por líneas navy rotuladas:
 
-* Línea superior: «FL 100».
+* Línea superior: «10.000 ft AMSL (o FL 100 si la TA < 10.000 ft)».
 * Línea inferior: «3.000 ft AMSL o 1.000 ft AGL, el mayor de los dos».
 
 En cada franja, un planeador esquemático con sus cotas: visibilidad a la izquierda, distancia
@@ -64,10 +64,10 @@ horizontal a una nube a la derecha, distancia vertical arriba y abajo.
 
 | Franja | Clases | Visibilidad | Distancia a nubes |
 | --- | --- | --- | --- |
-| Por encima de FL 100 | B a G | 8 km | 1.500 m horizontal, 1.000 ft vertical |
-| De la línea inferior a FL 100 | B a G | 5 km | 1.500 m horizontal, 1.000 ft vertical |
-| Por debajo de la línea inferior | B, C, D, E | 5 km | 1.500 m horizontal, 1.000 ft vertical |
-| Por debajo de la línea inferior | F, G | 5 km | libre de nubes y con la superficie a la vista |
+| A y por encima de 10.000 ft AMSL (o FL 100 si TA < 10.000 ft) | B a G | 8 km | 1.500 m horizontal, 1.000 ft vertical |
+| Por debajo de 10.000 ft AMSL (sobre la franja inferior) | B a G | 5 km | 1.500 m horizontal, 1.000 ft vertical |
+| A y por debajo de la línea inferior | B, C, D, E | 5 km | 1.500 m horizontal, 1.000 ft vertical |
+| A y por debajo de la línea inferior | F, G | 5 km | libre de nubes y con la superficie a la vista |
 
 La franja inferior se parte en dos mitades verticales, controlado y no controlado. Bajo
 la mitad F-G, una nota: «En España, también 5 km para planeadores (RD 1180/2018, art. 30)».

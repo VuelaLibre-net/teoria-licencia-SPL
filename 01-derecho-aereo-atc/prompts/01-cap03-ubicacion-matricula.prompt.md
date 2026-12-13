@@ -27,11 +27,11 @@ master_editable: ""
 colores de España. Texto en `cap03-marcas-de-nacionalidad-y-matricula-de-aeronaves.qmd`, «Ubicación
 y dimensiones de las marcas» y «La bandera de España».
 
-**Estado.** Marcada con `.corregir` desde el 1 de octubre de 2026 (COH-06). El 20 de noviembre de
-2026 (issue #58) Ramón da la figura española por buena sin rehacerla y se quitan la clase
-`.corregir` y la nota del pie en las dos ediciones. La edición inglesa pasa a ser esta misma figura
-con los rótulos traducidos (ChatGPT, 20-11-2026). Sigue en `borrador`. Los reparos de la auditoría,
-abajo, quedan como observaciones: si se rehace, el prompt de esta ficha sigue valiendo.
+**Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, PED-02): la
+ubicación de la matrícula en el intradós del ala izquierda ya es correcta, pero falta apuntar el
+rótulo «NACIONALIDAD» al prefijo `EC` (no a la bandera) y retirar o corregir «CÓDIGO DE COMPETENCIA»
+por «indicativo de competición» identificando al planeador en competición. Pendiente en Lote 2 de
+ilustraciones; el prompt de abajo sigue vigente si se rehace completa.
 
 ## Observaciones de la auditoría
 

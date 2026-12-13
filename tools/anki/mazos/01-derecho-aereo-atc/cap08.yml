@@ -20,6 +20,32 @@ tarjetas:
         colisión sigue siendo tuyo.
       * **ALRS (alerta)**: avisa a búsqueda y salvamento.
 
+  - id: afis-y-fiz
+    tipo: basica
+    anverso: ¿Qué ofrece un servicio **AFIS** dentro de su **FIZ**, y qué exige al piloto?
+    reverso: |
+      En aeródromos no controlados con AFIS es **obligatorio establecer
+      comunicación radio** al entrar en la FIZ y notificar posición e
+      intenciones. El operador AFIS da **información y alerta**, pero **ni
+      autoriza ni separa**.
+
+      *Fundamento: AIP España, GEN 3.3.*
+    etiquetas: [Normativa]
+
+  - id: plazos-incerfa-alerfa
+    tipo: basica
+    anverso: ¿Cuándo se declaran **INCERFA**, **ALERFA** y **DETRESFA** directa?
+    reverso: |
+      * **INCERFA**: sin comunicación a los **30 min** (o desde el primer
+        intento fallido), o retraso de **30 min** sobre la llegada prevista.
+      * **ALERFA**: tras INCERFA sin noticias, o **5 min** después de la hora
+        prevista de aterrizaje autorizado sin aterrizar ni restablecer contacto.
+      * **DETRESFA directa**: ante un **MAYDAY** o accidente confirmado, sin
+        recorrer las fases previas.
+
+      *Fundamento: Reglamento (UE) 2017/373, ATS.TR.405.*
+    etiquetas: [Normativa]
+
   - id: informacion-de-trafico-no-es-separacion
     tipo: basica
     anverso: Diferencia práctica entre una llamada de ATC y una de FIS.

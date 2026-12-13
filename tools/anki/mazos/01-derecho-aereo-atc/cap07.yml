@@ -32,12 +32,41 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué clases de espacio aéreo no se usan en la práctica en España?
     reverso: |
-      **La B y la F.** Y por encima de FL195 todo el espacio es de clase C
-      (SERA.6001 b)).
+      **La B y la F.** Por encima de FL195 todo el espacio es de clase C
+      (SERA.6001 b)), pero **el vuelo VFR sobre FL195 está prohibido** por
+      norma general, salvo espacio aéreo reservado (ventanas de onda) o hasta
+      FL285 inclusive con autorización ATS según el AIP (SERA.5005 d) 2)).
 
       El espacio español es mayoritariamente G, y A, C, D y E en rutas y
       entornos aeroportuarios.
     etiquetas: [Airmanship]
+
+  - id: volumenes-espacio-aereo-ctr-tma
+    tipo: basica
+    anverso: ¿Qué diferencia práctica tiene para un planeador un **CTR** frente a un **TMA**?
+    reverso: |
+      * **CTR** (Zona de Control): controlado **desde el suelo (SFC)**. No
+        puedes pasar por debajo: toca rodearlo o pedir autorización.
+      * **TMA** (Área de Control Terminal): controlado con **suelo escalonado
+        en altura**. Puedes volar por debajo en Clase G respetando su límite
+        inferior.
+
+      Otros volúmenes: **FIR/UIR**, **CTA**, **aerovías (AWY)** y **ATZ**.
+
+  - id: transpondedor-obligatorio-espana
+    tipo: basica
+    anverso: ¿En qué tres casos es obligatorio llevar y operar el **transpondedor** en España?
+    reverso: |
+      No depende de la clase de espacio; es obligatorio (salvo exenciones de la
+      DGAC):
+
+      1. A **FL145 o superior** (clave en vuelos de onda).
+      2. Dentro de los **TMA** de Madrid, Zaragoza, Sevilla, Barcelona, Palma,
+         Valencia (con sus espacios delegados) y Canarias a cualquier nivel.
+      3. En las **TMZ**.
+
+      *Fundamento: AIP España, ENR 1.6.*
+    etiquetas: [Normativa]
 
   - id: autorizacion-no-exime
     tipo: basica

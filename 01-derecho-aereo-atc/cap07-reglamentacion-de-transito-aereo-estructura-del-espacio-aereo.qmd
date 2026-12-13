@@ -1,14 +1,14 @@
 # Reglamentación de tránsito aéreo: estructura del espacio aéreo
 
-> El cielo está dividido en "cajones" invisibles. Si sabes en cuál estás, te ahorras infracciones y sustos.
+> El cielo está dividido en «cajones» invisibles. Si sabes en cuál estás, te ahorras infracciones y sustos.
 >
 >
 > En este capítulo aprenderás:
 >
 >
-> * Las clases de espacio aéreo: qué cambia entre el controlado (A-E) y el no controlado (G).
-> * Cuándo necesitas autorización, radio y transponder para entrar.
-> * Cómo operar en las zonas RMZ (radio obligatoria) y TMZ (transponder obligatorio).
+> * Las clases de espacio aéreo: qué cambia entre el controlado (A-E) y el no controlado (G), y cómo se organizan sus volúmenes (FIR/UIR, CTR, TMA, CTA, aerovías, ATZ).
+> * Cuándo necesitas autorización, radio y transpondedor para entrar.
+> * Cómo operar en las zonas RMZ (radio obligatoria) y TMZ (transpondedor obligatorio).
 > * Dónde está prohibido o es peligroso volar: las áreas P, R y D.
 
 ## El mapa de carreteras del cielo
@@ -17,63 +17,83 @@ El aire no es libre, o al menos no todo. Para ordenar el tráfico, el espacio a�
 
 ## Espacio aéreo controlado vs no controlado
 
-Es la primera división. En el **controlado** hay un ATC que te da autorizaciones y, según la clase, te separa de otros tráficos o sólo te informa de ellos: lo ves en la tabla de abajo. En el **no controlado** vas por tu cuenta, eso sí, con la radio a mano.
+Es la primera división. En el **controlado** hay un ATC que te da autorizaciones y, según la clase, te separa de otros tráficos o sólo te informa de ellos (@tbl-01-cap07-clases). En el **no controlado** vas por tu cuenta, eso sí, con la radio a mano.
 
-### Clases de espacio aéreo (SERA.6001)
+### Clases de espacio aéreo
 
-La OACI define 7 clases, pero en España usamos principalmente las clases **A, C, D y E** (controladas) y la **G** (no controlada) (@fig-01-cap07-clases-espacio).
+La OACI y SERA definen 7 clases^[Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.6001.], pero en España usamos principalmente las clases **A, C, D y E** (controladas) y la **G** (no controlada) (@fig-01-cap07-clases-espacio).
 
 | Clase | Tipo | Requisitos para VFR (Planeadores) |
 | --- | --- | --- |
-| **A** | **Controlado** (Exclusivo IFR) | **PROHIBIDO VFR**. No puedes entrar. (Ej: Madrid TMA Area A). |
+| **A** | **Controlado** (Exclusivo IFR) | **PROHIBIDO VFR**. No puedes entrar. (p. ej., Madrid TMA Area A). |
 | **C** | **Controlado** | **Separación**: ATC te separa del IFR. De otros VFR solo recibes información de tráfico (y asesoramiento anticolisión si lo pides): **de los VFR te separas tú**. **Requisitos**: Autorización + Radio. |
-| **D** | **Controlado** | **Separación**: ninguna para el VFR. ATC te da información de tráfico del IFR y de otros VFR, pero **ver y evitar es cosa tuya**. **Requisitos**: Autorización + Radio. |
-| **E** | **Controlado** (Para IFR) | **Híbrido**: Controlado para IFR, "libre" para VFR. **VFR**: No necesitas autorización ni radio (aunque es muy recomendable). ATC no te separa de nadie, pero da información de tráfico si puede. |
+| **D** | **Controlado** | **Separación**: ninguna para el VFR. ATC te da información de tráfico del IFR y de otros VFR (y asesoramiento anticolisión si lo pides), pero **ver y evitar es cosa tuya**. **Requisitos**: Autorización + Radio. |
+| **E** | **Controlado** (Para IFR) | **Híbrido**: Controlado para IFR, «libre» para VFR. **VFR**: No necesitas autorización ni radio (aunque es muy recomendable). ATC no te separa de nadie, pero da información de tráfico si puede. |
 | **G** | **NO Controlado** | **Libre**: Vuelas bajo tu responsabilidad. **Servicio**: Solo Información de Vuelo (FIS) si la pides. |
-: Clases de espacio aéreo y requisitos VFR para planeadores
+: Clases de espacio aéreo y requisitos VFR para planeadores. {#tbl-01-cap07-clases}
 
-Ojo también con las autorizaciones: una autorización o una instrucción del ATC no te quita la responsabilidad de evitar una colisión (SERA.3201). Si no puedes cumplirla con seguridad, dilo de inmediato y pide otra.
+Ojo también con las autorizaciones: una autorización o una instrucción del ATC no te quita la responsabilidad de evitar una colisión^[SERA.3201.]. Si no puedes cumplirla con seguridad, dilo de inmediato y pide otra.
 
-El **transpondedor** no depende de la clase de espacio. En España es obligatorio, salvo las excepciones que conceda la Dirección General de Aviación Civil, en tres casos: a **FL145 o superior** (cuenta en los días de onda), dentro de los TMA de Madrid, Zaragoza, Sevilla, Barcelona, Palma, Valencia y Canarias a cualquier nivel, y en las **TMZ** (AIP España, ENR 1.6).
+El **transpondedor** no depende de la clase de espacio. En España es obligatorio, salvo las excepciones que conceda la Dirección General de Aviación Civil, en tres casos: a **FL145 o superior** (cuenta en los días de onda), dentro de los TMA de Madrid, Zaragoza, Sevilla, Barcelona, Palma, Valencia —junto con sus espacios aéreos delegados— y Canarias a cualquier nivel, y en las **TMZ**^[AIP España, ENR 1.6.].
 
 ::: {.callout-note title="Airmanship"}
-Aunque la normativa OACI define teóricamente las clases **B** y **F**, en la práctica no se utilizan para la aviación general o la formación en España. Por debajo de FL195 y fuera de TMA, CTR y aerovías, el espacio aéreo español es mayoritariamente Clase G; las clases A, C, D y E están en rutas y entornos aeroportuarios. Y por encima de FL195 todo es clase C (SERA.6001 b)).
+Aunque la normativa OACI define teóricamente las clases **B** y **F**, en la práctica no se utilizan para la aviación general o la formación en España. Por debajo de FL195 y fuera de TMA, CTR y aerovías, el espacio aéreo español es mayoritariamente Clase G; las clases A, C, D y E están en rutas y entornos aeroportuarios. Y por encima de FL195 todo es clase C^[SERA.6001(b).], pero el vuelo VFR por encima de FL195 está prohibido por norma general, salvo en espacio aéreo reservado al efecto (como ventanas de onda) o hasta FL285 inclusive con autorización ATS según los procedimientos publicados en el AIP^[SERA.5005(d)(2).].
 :::
 
-![Resumen visual de clases de espacio aéreo utilizadas en España (A,C,D,E,G)](imagenes/01-cap07-clases-espacio-aereo.jpg){#fig-01-cap07-clases-espacio}
+![Resumen visual de clases de espacio aéreo utilizadas en España (A, C, D, E, G). *(CORREGIR: sustituir la pirámide por un corte vertical real SFC–FL195+ con CTR, TMA, aerovías, Clase G, separación C frente a D y planeadores.)*](imagenes/01-cap07-clases-espacio-aereo.jpg){#fig-01-cap07-clases-espacio .corregir}
+
+## Los volúmenes del espacio aéreo
+
+Las clases A–G dicen qué reglas rigen dentro de un volumen, pero en la carta VFR el cielo está recortado en piezas con nombre propio:
+
+* **FIR / UIR** (**Región de Información de Vuelo** y **Región Superior de Información de Vuelo**): son las grandes demarcaciones que cubren todo el territorio y sus aguas adyacentes —en España, Madrid, Barcelona y Canarias—; la UIR corresponde al espacio superior (por encima de FL195).
+* **CTR** (**Zona de Control**): espacio aéreo controlado que protege las salidas y llegadas de un aeropuerto **desde el suelo (SFC)** hasta un techo publicado. Como nace en tierra, un planeador no puede pasar por debajo: o lo rodea, o pide autorización por radio.
+* **TMA** (**Área de Control Terminal**): espacio aéreo controlado situado alrededor de uno o varios aeropuertos importantes, con un **suelo escalonado en altura** (por ejemplo, 2.000 ft AGL o 4.500 ft ALT) que se ensancha a medida que sube. Para un planeador, esta diferencia frente al CTR es vital: bajo el suelo de un TMA puedes volar en Clase G sin autorización, siempre que respetes ese techo y tengas claro dónde baja el siguiente escalón.
+* **CTA** (**Área de Control**) y **aerovías (AWY)**: una CTA es un volumen de espacio controlado cuyo límite inferior se sitúa a una altura especificada sobre el terreno (incluye TMA y áreas en ruta); las **aerovías** son corredores de control que canalizan el tráfico IFR entre radioayudas y puntos de ruta.
+* **ATZ** (**Zona de Tránsito de Aeródromo**): volumen de dimensiones definidas alrededor de un aeródromo (controlado o no) destinado a proteger el tránsito de circuito.
 
 ## Zonas especiales: RMZ y TMZ
 
 A veces el espacio es Clase G, libre, pero la autoridad quiere algo de orden sin llegar a controlarlo. Para eso hay dos figuras:
 
-* **RMZ** (**Radio Mandatory Zone**): zona, normalmente en espacio de clase E, F o G, donde es **obligatorio llevar radio y comunicar**. Antes de entrar debes hacer una llamada inicial: quién eres (indicativo y tipo), dónde estás (posición y nivel) y qué quieres (SERA.6005 a)).
-* **TMZ** (**Transponder Mandatory Zone**): es obligatorio llevar y operar el **transponder** con las capacidades exigidas. La escucha o comunicación por radio solo es obligatoria si la zona también es RMZ o si así se publica.
+* **RMZ** (*Radio Mandatory Zone*): zona, normalmente en espacio de clase E, F o G, donde es **obligatorio llevar radio y comunicar**. Antes de entrar debes hacer una llamada inicial: quién eres (indicativo y tipo), dónde estás (posición y nivel) y qué quieres^[SERA.6005(a).].
+* **TMZ** (*Transponder Mandatory Zone*): es obligatorio llevar y operar el **transpondedor** con las capacidades exigidas. La escucha o comunicación por radio solo es obligatoria si la zona también es RMZ o si así se publica.
 
 ::: {.callout-tip title="Regla de oro"}
-Si ves una RMZ en el mapa, no entres mudo. Llama a la frecuencia indicada **antes de entrar** e informa: "Juliana Información, EC-OJE, planeador, cinco millas al norte de la RMZ, cuatro mil quinientos pies, entraré en la RMZ rumbo sur…​".
+Si ves una RMZ en el mapa, no entres mudo. Llama a la frecuencia indicada **antes de entrar** e informa: «Juliana Información, EC-OJE, planeador, cinco millas al norte de la RMZ, cuatro mil quinientos pies, entraré en la RMZ rumbo sur…».
 :::
 
 ## Zonas prohibidas, restringidas y peligrosas
 
-El espacio aéreo puede tener "candados" por seguridad o defensa, marcados con códigos como LER71:
+El espacio aéreo puede tener «candados» por seguridad o defensa, marcados con códigos como LER71. En la carta VFR de ENAIRE estas zonas se dibujan en **magenta**, y junto a cada código figura su **fracción vertical techo / suelo**: el número de arriba marca el límite superior y el de abajo el inferior (SFC significa desde la superficie). Así, FL090 / SFC abarca desde el suelo hasta FL090, 6000 ft ALT / SFC llega hasta 6.000 ft de altitud y FL240 / 2000 ft AGL deja libre el espacio por debajo de 2.000 ft sobre el terreno:
 
-* **P** (**Prohibited**) - Prohibida: no se entra jamás. Piensa en el Palacio Real o en centrales nucleares.
-* **R** (**Restricted**) - Restringida: entrada sujeta a condiciones, que son las que publica el AIP (ENR 5.1) para cada zona. Algunas se activan sólo a ratos; otras son permanentes y prohíben el sobrevuelo salvo excepciones, como **LER170**, el Parque Nacional de Monfragüe, desde el suelo hasta FL090.
-* **D** (**Danger**) - Peligrosa: hay actividades peligrosas para el vuelo (pruebas, ejercicios aéreos, tiro). Lee sus observaciones en el AIP antes de entrar: algunas exigen coordinación previa, como **LED125**, que pide coordinar con la Base Aérea de Talavera. Y, en todo caso, mejor evítalas (@fig-01-cap07-zonas-prd).
+* **P** (*Prohibited*) — Prohibida: no se entra jamás. Piensa en el Palacio Real o en centrales nucleares.
+* **R** (*Restricted*) — Restringida: entrada sujeta a condiciones, que son las que publica el AIP España para cada zona^[AIP España, ENR 5.1.]. Algunas se activan solo a ratos; otras son permanentes y prohíben el sobrevuelo salvo excepciones, como **LER170**, el Parque Nacional de Monfragüe, desde el suelo hasta FL090.
+* **D** (*Danger*) — Peligrosa: hay actividades peligrosas para el vuelo (pruebas, ejercicios aéreos, tiro). Lee sus observaciones en el AIP antes de entrar: algunas exigen coordinación previa, como **LED125**, que pide coordinar con la Base Aérea de Talavera. Y, en todo caso, mejor evítalas (@fig-01-cap07-zonas-prd).
 
-![Carta aeronáutica VFR mostrando zonas LEP141 (Prohibida, rojo, por central nuclear de Almaraz); LER170 y LER71C (Restringidas); LED125 (Peligrosa). Datos contrastados con el AIP España vigente el 1 de octubre de 2026; la carta cambia, así que consulta siempre la edición en vigor.](imagenes/01-cap07-zonas-prd.png){#fig-01-cap07-zonas-prd}
+![Carta aeronáutica VFR de ENAIRE con zonas P, R y D (trazadas en magenta; los círculos rojos destacan cuatro ejemplos): LEP141 (Prohibida, central nuclear de Almaraz), LER170 y LER71C (Restringidas) y LED125 (Peligrosa), con sus límites en formato techo/suelo. Datos contrastados con el AIP España vigente el 1 de octubre de 2026; la carta cambia, así que consulta siempre la edición en vigor.](imagenes/01-cap07-zonas-prd.png){#fig-01-cap07-zonas-prd}
+
+::: {.ejercicio}
+**Caso práctico — Lectura de volúmenes y zonas en travesía.**
+
+En tu ruta aparece un sector de TMA Clase D con límites FL145 / 4500 ft ALT y, más adelante, la zona LER170 con límites FL090 / SFC. Vuelas a 4.000 ft QNH sin transpondedor. ¿Puedes continuar por debajo del TMA? ¿Y cruzar LER170 a esa misma altitud?
+
+**Solución.** Debajo del TMA sí: a 4.000 ft QNH estás **por debajo** de su suelo (4.500 ft ALT), en espacio aéreo Clase G, así que no entras en el TMA ni necesitas autorización ni transpondedor (vigila el margen vertical y dónde desciende el siguiente escalón). En cambio, **LER170** nace en el suelo (SFC) y llega hasta FL090: a 4.000 ft QNH estarías dentro de una zona restringida permanente (Parque Nacional de Monfragüe), de modo que debes rodearla o superarla por encima de FL090 si las condiciones y el resto del espacio aéreo lo permiten.
+:::
 
 ::: {.callout-warning title="Seguridad"}
-Infringir una zona P o R activa puede llevar a sanciones graves e incluso a la interceptación por aviones militares. Planifica tu vuelo y comprueba los NOTAM para saber si las zonas R están activas. Las señales de interceptación y el procedimiento de respuesta (SERA.11015) se estudian en el Libro 4 (*Comunicaciones*), capítulo 6.
+Infringir una zona P o R activa puede llevar a sanciones graves e incluso a la interceptación por aviones militares. Planifica tu vuelo y comprueba los NOTAM para saber si las zonas R están activas. Las señales de interceptación y el procedimiento de respuesta^[SERA.11015.] se estudian en el **Libro 4 — Comunicaciones**, capítulo 6.
 :::
 
 ::: {.postit}
 **Resumen del capítulo: espacio aéreo**
 
-El cielo está dividido en "cajones" con distintas reglas. No entres sin permiso donde no debes:
+El cielo está dividido en «cajones» con distintas reglas. No entres sin permiso donde no debes:
 
 * **Clases controladas**: la clase A es solo IFR; en B, C y D el VFR necesita autorización ATC y comunicación bilateral —la B no se usa en España—; en E el VFR no necesita autorización ni radio obligatoria. La separación la garantiza ATC según la clase: IFR siempre, y puede incluir VFR en las clases más restrictivas.
-* **Clase G (no controlada)**: vuelas bajo tu responsabilidad, con "ver y evitar". Puedes recibir servicio de información de vuelo (FIS) si está disponible y lo solicitas, pero nadie te separa.
+* **Clase G (no controlada)**: vuelas bajo tu responsabilidad, con «ver y evitar». Puedes recibir servicio de información de vuelo (FIS) si está disponible y lo solicitas, pero nadie te separa.
+* **Volúmenes estructurales**: el espacio se organiza en FIR/UIR, CTR (controlado desde el suelo, SFC), TMA (controlado con suelo escalonado en altura: puedes volar por debajo en Clase G respetando su límite inferior), CTA, aerovías (AWY) y ATZ.
 * **Autorizaciones ATC**: una autorización o instrucción no elimina la responsabilidad del piloto al mando. Si no puedes cumplirla con seguridad, comunícalo de inmediato y coordina una alternativa segura.
-* **Zonas especiales**: en una **RMZ** es obligatorio llevar radio y contactar; en una **TMZ**, llevar y operar el transponder según los requisitos publicados.
+* **Zonas especiales**: en una **RMZ** es obligatorio llevar radio y contactar; en una **TMZ**, llevar y operar el transpondedor según los requisitos publicados.
+* **Zonas P, R y D**: **P** (prohibida: nunca se entra), **R** (restringida: sólo bajo las condiciones del AIP) y **D** (peligrosa: actividades de riesgo; consultar AIP y NOTAM y evitarla).
 :::

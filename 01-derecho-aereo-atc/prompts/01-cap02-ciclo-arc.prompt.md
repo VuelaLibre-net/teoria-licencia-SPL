@@ -3,7 +3,7 @@ schema: 1
 figura: 01-cap02-ciclo-arc.png
 tipo: grafico-cuantitativo
 estado: borrador
-fecha: "2026-11-20"
+fecha: "2026-12-13"
 herramienta:
   nombre: "matplotlib"
   version: "3.10.9"
@@ -26,10 +26,10 @@ aeronavegabilidad cubre hasta tres años, y la condición para prorrogarlo. Text
 `cap02-aeronavegabilidad.qmd`, «La "ITV" anual: certificado de revisión de aeronavegabilidad
 (ARC)».
 
-**Estado.** Sustituida el 20 de noviembre de 2026 (issue #58) por una versión dibujada por código,
-en las dos ediciones; se quitan la clase `.corregir` y la nota del pie, y la figura pasa de `.jpg` a
-`.png`. Estuvo marcada desde el 1 de octubre de 2026 (COH-04). Sigue en `borrador`: falta la
-revisión técnica de la figura nueva.
+**Estado.** Regenerada el 13 de diciembre de 2026 (auditoría dic. 2026, NOR-01) en ES y EN para
+incorporar la segunda condición acumulativa de `ML.A.902(b)(2)` (mantenimiento realizado por
+organización aprobada Parte 145 o CAO, salvo tareas de piloto-propietario). Sigue en `borrador`:
+falta la revisión técnica humana final.
 
 ## Procedencia
 
@@ -62,8 +62,9 @@ La figura anterior no tenía la procedencia documentada.
 
 Una barra verde `#2E7D32` continua de 0 a 3, rotulada «ARC válido», partida en tres tramos de «1
 año». Pasado el 3, un tramo corto gris rayado: «Sin nueva revisión: ARC caducado, no se vuela».
-Debajo de los hitos 1 y 2, una nota: «Sólo si la misma CAMO o CAO ha gestionado la aeronavegabilidad
-sin interrupción (ML.A.902)».
+Debajo de los hitos 1 y 2, una nota: «Prórrogas: sólo si desde su expedición la misma CAMO o CAO ha
+gestionado la aeronavegabilidad sin interrupción y el mantenimiento lo ha hecho una organización
+aprobada (Parte 145 o CAO, salvo tareas de piloto-propietario) (ML.A.902 b))».
 
 **Datos verificados.** ML.A.902 a), consolidado a 07-08-2026: «Un CRA tendrá una validez de un año
 y podrá prorrogarse por un año más, con un máximo de dos prórrogas consecutivas».

@@ -3,7 +3,7 @@ schema: 1
 figura: 01-cap14-escala-infracciones.png
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-11-20"
+fecha: "2026-12-13"
 herramienta:
   nombre: "matplotlib"
   version: "3.10.9"
@@ -26,10 +26,9 @@ master_editable: "tools/figuras/01_derecho_aereo.py"
 según lo que provoca, y cuánto puede costar. Texto en `cap14-derecho-nacional.qmd`, «Infracciones y
 sanciones».
 
-**Estado.** Sustituida el 20 de noviembre de 2026 (issue #58) por una versión dibujada por código,
-en las dos ediciones; se quitan la clase `.corregir` y la nota del pie, y la figura pasa de `.jpg`
-a `.png`. Estuvo marcada desde el 1 de octubre de 2026 (NOR-06) y es una de las tres prioritarias:
-llegó a retirarse. Sigue en `borrador`: falta la revisión técnica de la figura nueva.
+**Estado.** Regenerada el 13 de diciembre de 2026 (auditoría dic. 2026, ED-02h) en ES y EN para
+desambiguar la redacción de la caja superior («Incumples alguna obligación de seguridad (tener
+título válido…)`»). Sigue en `borrador`: falta la revisión técnica humana final.
 
 ## Procedencia
 

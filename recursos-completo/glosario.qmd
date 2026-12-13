@@ -65,6 +65,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Altitud geométrica (ellipsoidal height)**
 : Altitud que calcula el GNSS, medida sobre el elipsoide de referencia del WGS-84. No coincide con la altitud barométrica del altímetro —en la Península, la diferencia entre el elipsoide y el nivel medio del mar ronda los 50 m— y no debe usarse para comprobar límites de espacio aéreo ni la AMA.
 
+**AltMoC (Medio Alternativo de Cumplimiento / Alternative Means of Compliance)**
+: Procedimiento alternativo a los AMC publicados por EASA con el que se demuestra el cumplimiento de una norma vinculante.
+
 **Altocúmulo lenticular (ACSL)**
 : Nube en forma de lenteja o platillo, estacionaria respecto al terreno a pesar de los vientos intensos. Su presencia indica flujo laminar de onda de montaña en la vertical. Es la señal visual que invita al vuelo de onda.
 
@@ -104,6 +107,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **ARC (Certificado de Revisión de la Aeronavegabilidad / Airworthiness Review Certificate)**
 : Certificado que acredita que la aeronave ha superado la revisión de aeronavegabilidad exigida y mantiene su validez durante el periodo aplicable.
 
+**ARCC (Centro Coordinador de Salvamento Aeronáutico / Aeronautical Rescue Coordination Centre)**
+: Denominación empleada en el AIP España para los centros coordinadores de salvamento aeronáutico (Madrid, Palma y Canarias).
+
 **ASM (Gestión del espacio aéreo / Airspace Management)**
 : Función que administra el uso del espacio aéreo según las necesidades de sus distintos usuarios.
 
@@ -125,11 +131,17 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Atmósfera Estándar Internacional (ISA)**
 : Modelo idealizado de referencia que define los valores estándar de presión (1013,25 hPa), temperatura (15 °C) y densidad del aire a nivel del mar, con un gradiente térmico estándar de 2 °C/1.000 ft. Es la base de calibración de todos los instrumentos aeronáuticos.
 
+**ATO (Organización de Formación Aprobada / Approved Training Organisation)**
+: Escuela de vuelo aprobada por la autoridad competente para impartir formación aeronáutica y emitir los certificados correspondientes.
+
 **ATS (Servicios de Tránsito Aéreo / Air Traffic Services)**
 : Término genérico que engloba el control de tránsito aéreo (ATC), el servicio de información de vuelo (FIS) y el servicio de alerta (ALRS).
 
 **ATZ (Zona de tránsito de aeródromo / Aerodrome Traffic Zone)**
 : Espacio aéreo de dimensiones definidas establecido alrededor de un aeródromo para la protección de su tránsito.
+
+**AUP (Plan de Uso del Espacio Aéreo / Airspace Use Plan)**
+: Publicación diaria emitida la víspera dentro del uso flexible del espacio aéreo (FUA) que informa de las zonas TSA, TRA y rutas condicionales activas al día siguiente; sus cambios durante la jornada se difunden mediante el UUP (*Updated Airspace Use Plan*).
 
 **AUT / TUE (Autorización de Uso Terapéutico / Therapeutic Use Exemption)**
 : Permiso oficial que conceden las organizaciones nacionales antidopaje y las federaciones internacionales —no la propia WADA, que fija el estándar y revisa las concesiones— y que permite a un piloto de competición utilizar una medicación específica que normalmente requeriría su suspensión en un control antidopaje, salvaguardando su salud de base.
@@ -170,9 +182,6 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Brisa marina (sea breeze)**
 : Viento que sopla desde el mar hacia la tierra durante el día, originado por el calentamiento diferencial entre la superficie terrestre (que se calienta más rápido) y el mar. Al encontrarse con la masa cálida continental genera una línea de convergencia que puede explotarse como fuente de ascendencias para el cross-country.
 
-**CAA (Autoridad de Aviación Civil / Civil Aviation Authority)**
-: Denominación genérica de la autoridad aeronáutica de un Estado; en España, las competencias se reparten principalmente entre la DGAC y AESA.
-
 **Cable flojo (Slack line)**
 : Pérdida temporal de tensión en el cable de remolque durante el lanzamiento por avión, lo que puede provocar enredos o tirones violentos al tensarse de nuevo.
 
@@ -184,6 +193,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 
 **CAO (Organización Combinada de Aeronavegabilidad / Combined Airworthiness Organisation)**
 : Organización aprobada que puede ejercer privilegios de mantenimiento y de gestión de la aeronavegabilidad continuada dentro de su ámbito de aprobación.
+
+**Capa de transición (Transition Layer)**
+: Espacio aéreo situado entre la altitud de transición (TA) y el nivel de transición (TL), de al menos 1.000 ft de espesor, en el que no se mantiene vuelo horizontal de crucero.
 
 **Capa límite**
 : Delgada capa de aire que fluye directamente en contacto con la superficie del ala, donde la velocidad cae gradualmente desde la del flujo libre hasta cero en la superficie sólida. Puede ser **laminar** (flujo ordenado, mínima resistencia) o **turbulenta** (flujo caótico, mayor resistencia). El punto de transición entre ambos regímenes determina el rendimiento del perfil: unos pocos mosquitos aplastados en el borde de ataque pueden adelantarla y degradar el planeo de forma medible.
@@ -266,14 +278,14 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Cono de alcance**
 : Superficie de terreno alcanzable en planeo desde la posición y altura actuales, $D = h \cdot (L/D)$. En aire en calma es un círculo; el viento lo deforma en la proporción $GS/TAS$, encogiéndolo contra el viento y estirándolo a favor.
 
-**CPL (Licencia de Piloto Comercial / Commercial Pilot Licence)**
-: Licencia que permite ejercer atribuciones de piloto comercial dentro de las condiciones aplicables; no existe una CPL(S) independiente para planeadores.
-
 **Crepúsculo civil**
 : Periodo de transición entre el día y la noche. Para la aviación, la noche comienza al final del crepúsculo civil vespertino y termina al inicio del matutino, cuando el centro del sol está 6º por debajo del horizonte.
 
 **CRISE**
 : Versión tradicional de la lista de cabina en los aeroclubes de habla hispana, para el mismo momento que CB-SIFT-CBE: **C**ontroles (palanca, pedales y aerofrenos), **R**eglajes (cinturones y paracaídas), **I**nstrumentos (altímetro, variómetro y FLARM), **S**eguridad exterior (cúpula, ventanilla, pista y viento) y **E**mergencias (briefing de rotura de cable). También se abrevia CRIS.
+
+**CRS (Certificado de Aptitud para el Servicio / Certificate of Release to Service)**
+: Declaración firmada al concluir una tarea de mantenimiento que certifica que el trabajo se ha realizado conforme a la normativa y que la aeronave está apta para volver al servicio.
 
 **CS (Especificaciones de Certificación / Certification Specifications)**
 : Especificaciones técnicas empleadas en la certificación de aeronaves, productos y equipos.
@@ -344,9 +356,6 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Disbarismos (Barotraumas)**
 : Trastornos causados por los cambios de presión atmosférica. Incluyen los barotraumas, por la expansión y contracción del gas atrapado en el cuerpo (senos paranasales, oído medio, intestinos) según la ley de Boyle, y la enfermedad descompresiva, por el gas disuelto en la sangre que forma burbujas al bajar la presión, más probable tras bucear.
 
-**DME (Equipo Radiotelemétrico / Distance Measuring Equipment)**
-: Radioayuda que permite a una aeronave determinar la distancia oblicua respecto de una estación terrestre.
-
 **DOP (Dilución de la precisión / Dilution of Precision)**
 : Degradación de la precisión del GNSS debida a la geometría de los satélites visibles: cuando están mal repartidos en el cielo, la posición calculada es menos precisa.
 
@@ -356,14 +365,14 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Downburst (reventón / microburst)**
 : Corriente descendente violenta generada bajo un cumulonimbus o cúmulo congestus al precipitar, y también bajo cúmulos con virga. Si afecta a una zona de menos de unos 4 km se llama microrráfaga (**microburst**). Al impactar con el suelo se expande horizontalmente en todas direcciones. Particularmente peligroso en la aproximación final: primero genera un viento de cara falso (ganancia de sustentación engañosa) y segundos después un viento de cola que puede provocar el impacto con el terreno.
 
+**DTO (Organización de Formación Declarada / Declared Training Organisation)**
+: Escuela o club de vuelo que imparte formación para licencias como la SPL tras presentar una declaración ante la autoridad competente.
+
 **EASA (Agencia de la Unión Europea para la Seguridad Aérea / European Union Aviation Safety Agency)**
 : Agencia de la Unión Europea que desarrolla y supervisa el marco común de seguridad de la aviación civil dentro de sus competencias.
 
 **EDS (Sistema de Oxígeno a Demanda / Electronic Delivery System)**
 : Sistema electrónico de suministro de oxígeno a demanda que detecta la inspiración del piloto y libera un pulso de oxígeno en ese instante, multiplicando la autonomía de la botella de oxígeno al interrumpir el flujo durante la exhalación.
-
-**EET (Duración prevista / Estimated Elapsed Time)**
-: Tiempo que se estima necesario para llegar desde un punto de referencia a otro durante un vuelo.
 
 **Efecto Foehn (Foehn effect)**
 : Fenómeno por el que el aire que asciende en barlovento de una cordillera precipita y cede calor latente (siguiendo el SALR en la zona de nube), pero desciende en sotavento completamente seco, calentándose al DALR completo durante todo el descenso. Con este mecanismo, el aire llega a sotavento del orden de 5–10 °C más caliente. La pared de Foehn (**Foehn wall**) es la acumulación de nubes estacionaria sobre la cresta en barlovento.
@@ -416,11 +425,11 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **ETA (Hora prevista de llegada / Estimated Time of Arrival)**
 : Hora a la que se prevé que la aeronave llegue al punto o lugar de referencia correspondiente.
 
-**ETD (Hora prevista de salida / Estimated Time of Departure)**
-: Hora a la que se estima que la aeronave iniciará la salida.
-
 **ETE (Tiempo estimado en ruta / Estimated Time En route)**
 : Tiempo previsto para recorrer un tramo, $ETE = D / GS$. Se calcula en tierra al preparar el vuelo; el ETA que se deriva de él se recalcula en vuelo con la velocidad suelo real.
+
+**EUROCONTROL (Organización Europea para la Seguridad de la Navegación Aérea)**
+: Organización intergubernamental europea que coordina la gestión del tránsito aéreo (ATM), la afluencia de tráfico y el uso eficiente del espacio aéreo entre sus Estados miembros.
 
 **Factor de carga (n)**
 : Relación entre la sustentación aerodinámica total y el peso del planeador, expresada en unidades *g*. En vuelo recto y nivelado: n = 1g. En un viraje de 60° de inclinación: n = 2g. El factor de carga eleva la velocidad de pérdida en proporción a su raíz cuadrada: a 2g, sube un 41%. Deflexiones bruscas y maniobras mal coordinadas en turbulencia pueden superar los límites del diagrama V-n.
@@ -433,9 +442,6 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 
 **Fatiga**
 : Deterioro fisiológico del rendimiento físico o mental provocado por pérdida de sueño, ritmos circadianos alterados o esfuerzo mental sostenido; reduce drásticamente el tiempo de reacción o la capacidad para evaluar riesgos con sensatez.
-
-**FCL (Licencias de la Tripulación de Vuelo / Flight Crew Licensing)**
-: Parte del Reglamento (UE) n.º 1178/2011 relativa a las licencias de tripulación de vuelo; es distinta de la Part-SFCL específica para planeadores.
 
 **FE(S) (Examinador de Vuelo de Planeadores / Flight Examiner (Sailplanes))**
 : Examinador autorizado para realizar pruebas y verificaciones de competencia de planeadores dentro de sus atribuciones.
@@ -542,9 +548,6 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Hipoxia**
 : Estado fisiológico de deficiencia de oxígeno en las células y tejidos del cuerpo humano, provocado al volar a gran altura por la reducción de la presión parcial de oxígeno en la atmósfera. Existen cuatro tipos: hipóxica (baja presión atmosférica, la más frecuente en planeador), hipémica (transporte mermado por monóxido de carbono o tabaquismo), estancada (circulación reducida, por ejemplo por fuerzas G elevadas en virajes cerrados) e histotóxica (alcohol, drogas o medicamentos).
 
-**HJ (Periodo diurno, de orto a ocaso)**
-: Código que indica el periodo comprendido entre el orto y el ocaso.
-
 **IAIP (Documentación integrada de información aeronáutica / Integrated Aeronautical Information Package)**
 : Conjunto coordinado de publicaciones y productos de información aeronáutica, incluido el AIP y sus actualizaciones.
 
@@ -579,7 +582,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Índice de estabilidad atmosférica que combina el gradiente vertical de temperatura entre 850 hPa y 500 hPa con la humedad en niveles bajos y medios. Es el indicador diario más usado por los volovelistas: K < 5 (día débil), 5–15 (buenas térmicas), 15–20 (excelente), 20–30 (excelente con chubascos), > 30 (alta probabilidad de tormentas). Las bandas altas concuerdan con la escala de George de probabilidad de tormenta de masa de aire (15–20 ≈ 20 %, 31–35 ≈ 60–80 %); las bajas son una adaptación al vuelo a vela, porque por debajo de 15 la escala meteorológica no distingue: para ella son todo días sin tormenta.
 
 **LAPL (Licencia de Piloto de Aeronave Ligera / Light Aircraft Pilot Licence)**
-: Licencia europea para determinadas operaciones no comerciales con aeronaves ligeras, sujeta a las atribuciones y limitaciones aplicables.
+: Licencia europea para operaciones no comerciales con aeronaves ligeras; da nombre también al **certificado médico LAPL**, válido para ejercer las atribuciones no comerciales de la licencia SPL (60 meses hasta los 40 años, con tope a los 42, y 24 meses a partir de los 40).
 
 **Larguero (Spar)**
 : Principal elemento resistente longitudinal del ala. Soporta buena parte de las cargas de flexión, mientras el revestimiento y otros elementos comparten cargas según el diseño. Un daño real o sospechado obliga a dejar el planeador fuera de servicio hasta su evaluación.
@@ -749,14 +752,11 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **PIC (Piloto al mando / Pilot in Command)**
 : Piloto designado para el mando y encargado de la realización segura del vuelo.
 
-**PLB (Baliza de localización personal / Personal Locator Beacon)**
-: Baliza portátil de activación manual que el piloto lleva consigo (bolsillo o arnés del paracaídas) y que transmite en 406 MHz a la red satelital de rescate.
+**PLB (Baliza Localizadora Personal / Personal Locator Beacon)**
+: Baliza de emergencia portátil, registrada a nombre del usuario, que emite en 406 MHz para detección satelital Cospas-Sarsat y en 121,5 MHz para localización final.
 
 **Poliuretano (PU)**
 : Sistema de pintura usado como acabado exterior en algunos veleros modernos. No se mantiene ni se repara igual que el gelcoat de poliéster, por lo que limpiadores, ceras, pulimentos y métodos de reparación deben ajustarse al manual de mantenimiento.
-
-**PPL (Licencia de Piloto Privado / Private Pilot Licence)**
-: Licencia que permite ejercer atribuciones de piloto privado dentro de las condiciones aplicables.
 
 **Proyección Lambert (cónica conforme)**
 : Proyección cartográfica empleada en las cartas aeronáuticas de latitudes medias. Es "conforme" (conserva ángulos y formas), su escala es prácticamente constante y una línea recta se aproxima a una ortodrómica.
@@ -806,9 +806,6 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Rotor**
 : Vórtice turbulento de pequeña escala que se forma a sotavento del pie de una ladera o cordillera bajo la primera cresta de la onda de montaña. Genera turbulencia severa e impredecible a baja altura. Las nubes de rotor (**rotor clouds**) son nubes cumuliformes desflecadas (fractocúmulos) bajo la onda que señalan esta zona peligrosa.
 
-**RSC (Subcentro de Salvamento / Rescue Sub-Centre)**
-: Dependencia subordinada a un RCC que coordina operaciones de búsqueda y salvamento en una parte de su región. El AIP España no publica ninguno: sólo los tres ARCC de Madrid, Palma y Canarias.
-
 **SALR (Gradiente Adiabático Saturado / Saturated Adiabatic Lapse Rate)**
 : Ritmo al que se enfría una parcela de aire saturada (en formación de nube) al ascender adiabáticamente: aproximadamente 1,5 °C por cada 1.000 ft. Es menor que el DALR porque la condensación libera calor latente que "frena" el enfriamiento.
 
@@ -817,6 +814,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 
 **SAR (Búsqueda y salvamento / Search and Rescue)**
 : Organización y operaciones destinadas a localizar y auxiliar aeronaves y personas en peligro.
+
+**SARPS (Normas y Métodos Recomendados / Standards and Recommended Practices)**
+: Conjunto de normas obligatorias (salvo notificación de diferencias) y métodos recomendados publicados por la OACI en los 19 Anexos al Convenio de Chicago.
 
 **SB (Boletín de Servicio / Service Bulletin)**
 : Comunicación del fabricante con instrucciones, inspecciones o modificaciones cuya obligatoriedad depende del marco aplicable.
@@ -843,16 +843,13 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Conjunto de tomas de presión que alimenta los instrumentos básicos: el tubo Pitot mide la presión total (estática + dinámica) y las tomas estáticas, la presión ambiental. Su bloqueo (insectos, agua, hielo) deja al piloto sin indicación de velocidad y altura.
 
 **SNS (Sistema de Notificación de Sucesos)**
-: Sistema español para recibir y gestionar notificaciones de sucesos de aviación civil con fines de seguridad.
+: Sistema español gestionado por AESA, integrado con el portal europeo ECCAIRS 2, para recibir y analizar notificaciones de sucesos de aviación civil con fines de seguridad.
 
 **Sondeo termodinámico (Skew-T / Stüve)**
 : Diagrama que representa el perfil vertical de temperatura, temperatura del punto de rocío y viento en la atmósfera, obtenido mediante radiosondeo. Permite al piloto estimar la altura de las bases de cúmulos (LCL), el techo térmico, el riesgo de sobredesarrollo (LFC) y los índices de estabilidad (K-Index, CAPE, LI).
 
 **SPECI (Special Aerodrome Report)**
 : Informe meteorológico especial de aeródromo, con el mismo formato que el METAR, emitido fuera del ciclo regular cuando una condición cambia de forma significativa, a peor o a mejor: cruce de un umbral operativo de visibilidad o de base o cantidad de nubes, inicio o fin de una tormenta o una precipitación. En España no se emite por cambios del viento, salvo criterios locales, ni en modo automático. El informe vigente es el de hora más reciente.
-
-**SPIC (Alumno piloto al mando / Student Pilot-in-Command)**
-: Alumno piloto que actúa como piloto al mando en un vuelo con un instructor que únicamente observa y no influye en el control de la aeronave.
 
 **SPL (Licencia de Piloto de Planeador / Sailplane Pilot Licence)**
 : Licencia de la Unión Europea, regulada por la Part-SFCL, que permite ejercer las atribuciones de piloto de planeador dentro de las condiciones aplicables.
@@ -875,6 +872,12 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Sustentador (Turbo)**
 : Motor auxiliar de baja potencia, generalmente de dos tiempos y escamoteable, incapaz de despegar por sí solo pero suficiente para mantener el vuelo y regresar a la base si fallan las térmicas.
 
+**SVFR (Vuelo VFR Especial / Special VFR)**
+: Vuelo visual autorizado por el ATC para operar dentro de una zona de control (CTR) en condiciones meteorológicas inferiores a los mínimos VMC generales de CTR, conforme a SERA.5010.
+
+**TA (Altitud de Transición / Transition Altitude)**
+: Altitud a la cual, o por debajo de la cual, se controla la posición vertical de una aeronave por referencia a altitudes (QNH); en ascenso, al cruzarla se cala 1013,25 hPa y se pasa a niveles de vuelo (6.000 ft en general en España).
+
 **Tablilla de desvíos**
 : Tarjeta instalada a la vista del piloto que indica la corrección a aplicar a la brújula en cada rumbo para compensar el desvío propio de la aeronave.
 
@@ -883,6 +886,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 
 **TAS (Velocidad verdadera / True Air Speed)**
 : Velocidad real respecto a la masa de aire. Es la IAS corregida por densidad (crece aproximadamente un 2 % por cada 300 m de altitud, unos 6,5-7 % por cada 1.000 m) y el vector que marca hacia dónde apunta el morro.
+
+**TC (Certificado de Tipo / Type Certificate)**
+: Certificado expedido por la autoridad (EASA en Europa) que aprueba el diseño de tipo de un modelo de aeronave, motor o hélice.
 
 **TCU (Towering Cumulus)**
 : Cúmulo de gran desarrollo vertical (cúmulo congestus) que todavía no es un cumulonimbo. Se notifica en el METAR y el TAF, y su presencia, a cualquier nivel, impide el CAVOK.
@@ -899,6 +905,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Tintas hipsométricas**
 : Sistema de coloreado del terreno en la carta (verdes para los valles, marrones para las montañas) que da una idea rápida del relieve.
 
+**TL (Nivel de Transición / Transition Level)**
+: Nivel de vuelo más bajo utilizable por encima de la altitud de transición (variable según el QNH); en descenso, al cruzarlo se vuelve a calar QNH.
+
 **TMA (Área de Control Terminal / Terminal Control Area)**
 : Área de control establecida normalmente en la confluencia de rutas ATS, en las inmediaciones de uno o más aeródromos importantes, cuyos límites son los publicados para cada TMA.
 
@@ -914,17 +923,14 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Total Totals (TT)**
 : Índice de estabilidad que suma dos diferencias con la temperatura a 500 hPa: la de la temperatura a 850 hPa y la del punto de rocío a 850 hPa. TT = (T850 + Td850) − 2·T500. Sus umbrales de tormenta cambian de una región a otra (ver capítulo 3).
 
-**TR (Habilitación de tipo / Type Rating)**
-: Anotación en la licencia que acredita la capacitación para operar un tipo de aeronave cuando la normativa exige esa habilitación.
-
 **TRA (Área temporalmente reservada / Temporary Reserved Area)**
 : Volumen de espacio aéreo reservado temporalmente para una actividad determinada, cuyo tránsito por otras aeronaves puede autorizarse conforme a las condiciones aplicables.
 
 **Transmisión a ciegas (blind transmission)**
 : Procedimiento para cuando sospechas que tu receptor ha fallado pero el emisor sigue funcionando (`SERA.14085(b)`). Transmites regularmente posición e intenciones en la frecuencia correcta precediendo cada mensaje con «Transmitiendo a ciegas debido a fallo del receptor», repitiendo cada mensaje completo dos veces e indicando la hora prevista de la siguiente transmisión, aunque no llegue ninguna respuesta.
 
-**Transpondedor (transponder, XPDR)**
-: Equipo de a bordo que responde automáticamente a las interrogaciones del radar secundario (SSR) emitiendo un código **squawk** y, según el modo, la altitud barométrica o datos extendidos de identificación. Opera en la banda UHF (1.030/1.090 MHz), independientemente de la radio de voz. Imprescindible para ser visible por el TCAS de otros tráficos.
+**Transpondedor (Transponder)**
+: Equipo de a bordo que responde a las interrogaciones del radar secundario de vigilancia (SSR) transmitiendo el código asignado y, según el modo, la altitud de presión e identificación de la aeronave.
 
 **Tren retráctil**
 : Tren de aterrizaje que se recoge dentro del fuselaje para eliminar resistencia aerodinámica, habitualmente mediante una palanca manual. Su gestión disciplinada (extensión en viento en cola, siempre) forma parte de las listas de chequeo.
@@ -955,6 +961,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 
 **TWR (Torre de Control de Aeródromo / Aerodrome Control Tower)**
 : Dependencia ATS establecida para prestar servicio de control al tránsito de aeródromo.
+
+**UIR (Región Superior de Información de Vuelo / Upper Information Region)**
+: Demarcación del espacio aéreo superior (en España, por encima de FL195) asociada a cada región de información de vuelo.
 
 **UOP (Incertidumbre de posición / Uncertainty of Position)**
 : Situación en la que el piloto no está seguro de su posición exacta. El protocolo es mantener el rumbo, confiar en la estima, buscar referencias grandes y, si persiste, asegurar una toma.

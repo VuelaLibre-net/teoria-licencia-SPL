@@ -16,11 +16,12 @@ tarjetas:
       **5 km de visibilidad, y nubes a 1.500 m en horizontal / 1.000 ft en
       vertical.**
 
-      Por encima de FL 100, **8 km**.
+      A y por encima de **10.000 ft AMSL** (o **FL 100** si la altitud de
+      transición es inferior), **8 km** (SERA.5001, Tabla S5-1).
 
   - id: minimos-vmc-baja-cota
     tipo: basica
-    anverso: ¿Qué mínimos rigen por debajo de 3.000 ft AMSL (o 1.000 ft AGL, si es mayor) en espacio no controlado?
+    anverso: ¿Qué mínimos rigen a y por debajo de 3.000 ft AMSL (o 1.000 ft AGL, si es mayor) en espacio no controlado?
     reverso: |
       **5 km, libre de nubes y con el suelo a la vista.**
 
@@ -33,8 +34,8 @@ tarjetas:
     reverso: |
       **«Norte Par / Sur Impar».**
 
-      Hacia el **norte** (270º-089º): niveles **pares** + 500 ft.
-      Hacia el **sur** (090º-269º): niveles **impares** + 500 ft.
+      Hacia el **norte** (270°-089°): niveles **pares** + 500 ft.
+      Hacia el **sur** (090°-269°): niveles **impares** + 500 ft.
     etiquetas: [Regla de oro]
 
   - id: qnh-qfe-qne
@@ -45,16 +46,22 @@ tarjetas:
       1013,25 hPa calados (lectura {{c3::QNE}}) se leen niveles de vuelo.
     extra: |
       Mnemotécnico: **QNH** = *Nautical Height*; **QFE** = *Field Elevation*.
+      Ojo: con **QFE** el altímetro marca **0** en el campo; es con **QNH**
+      cuando marca la elevación del campo.
 
   - id: altitud-de-transicion-espana
     tipo: basica
-    anverso: ¿Cuál es la **altitud de transición** en España y qué implica?
+    anverso: ¿Cómo funcionan la **Altitud de Transición (TA)**, el **Nivel de Transición (TL)** y la **Capa de Transición** en España?
     reverso: |
-      **6.000 ft en la mayor parte del país** (con excepciones como Madrid o
-      Granada).
+      * **TA** (**6.000 ft** en general en España; Madrid 13.000 ft, Granada
+        7.000 ft): al cruzarla **en ascenso**, calas **1013,25 hPa** y pasas a
+        niveles de vuelo (FL).
+      * **TL** (nivel de vuelo más bajo utilizable sobre la TA, variable con el
+        QNH): al cruzarlo **en descenso**, vuelves a calar **QNH** (altitudes).
+      * **Capa de Transición** (≥ 1.000 ft entre TA y TL): no se mantiene vuelo
+        horizontal de crucero.
 
-      Por debajo se vuela con **QNH** (altitud); por encima se cala **1013,25
-      hPa** y se vuela en **niveles de vuelo**.
+      *Fundamento: AIP España, ENR 1.7.*
     etiquetas: [Normativa]
 
   - id: oxigeno-legal-vs-fisiologico
@@ -77,6 +84,20 @@ tarjetas:
       **masa, centrado, estiba y límites del AFM**.
 
       *Fundamento: Part-SAO, SAO.GEN.130.*
+    etiquetas: [Normativa]
+
+  - id: instrumentos-minimos-sao-ide-105
+    tipo: basica
+    anverso: ¿Qué **instrumentos mínimos** exige Part-SAO a bordo de un planeador?
+    reverso: |
+      * **VFR de día**: medios para mostrar la **hora**, la **altitud de
+        presión** y la **velocidad aerodinámica indicada** (los planeadores
+        motorizados añaden el **rumbo magnético**).
+      * **En nube, de noche o sin referencia exterior de actitud**: se añaden
+        **velocidad vertical**, **actitud** (o viraje y resbale) y **rumbo
+        magnético**.
+
+      *Fundamento: Part-SAO, SAO.IDE.105.*
     etiquetas: [Normativa]
 
 

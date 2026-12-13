@@ -3,7 +3,7 @@ schema: 1
 figura: 01-cap01-estructura-normativa-easa.png
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-11-20"
+fecha: "2026-12-13"
 herramienta:
   nombre: "matplotlib"
   version: "3.10.9"
@@ -25,10 +25,9 @@ master_editable: "tools/figuras/01_derecho_aereo.py"
 ayuda a cumplir. Texto en `cap01-derecho-internacional-convenios-acuerdos-y-organizaciones.qmd`,
 «Estructura normativa: normativa vinculante y estándares no vinculantes», y su «Regla de oro».
 
-**Estado.** Sustituida el 20 de noviembre de 2026 (issue #58) por una versión dibujada por código,
-en las dos ediciones; se quitan la clase `.corregir` y la nota del pie, y la figura pasa de `.jpg` a
-`.png`. Estuvo marcada desde el 1 de octubre de 2026 (PED-04). Sigue en `borrador`: falta la
-revisión técnica de la figura nueva.
+**Estado.** Regenerada el 13 de diciembre de 2026 (auditoría dic. 2026, PED-02) en ES y EN: flecha
+«Fuerza legal» orientada hacia arriba con extremos explícitos «Mayor» / «Menor», y rótulo de CS
+pulido a «certificación de diseño». Sigue en `borrador`: falta la revisión técnica humana final.
 
 ## Procedencia
 
@@ -50,7 +49,8 @@ La figura anterior no tenía la procedencia documentada.
 
 ## Cómo está hecha
 
-**Composición.** Dos bloques apilados con una flecha lateral «Fuerza legal» hacia abajo:
+**Composición.** Dos bloques apilados con una flecha lateral «Fuerza legal» orientada hacia arriba
+con extremos «Mayor» y «Menor»:
 
 * **Normativa vinculante: QUÉ debes cumplir.**
   * «Reglamento base: Reglamento (UE) 2018/1139».

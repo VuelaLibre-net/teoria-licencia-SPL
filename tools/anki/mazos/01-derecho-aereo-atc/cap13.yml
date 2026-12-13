@@ -13,8 +13,12 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué es un **accidente**?
     reverso: |
-      **Lesiones mortales o graves, daños estructurales al avión, o desaparición
-      o inaccesibilidad de la aeronave.**
+      **Lesiones mortales o graves, daños estructurales a la aeronave, o
+      desaparición o inaccesibilidad de esta.**
+
+      Los daños menores en el revestimiento (pequeñas abolladuras o
+      perforaciones) no bastan por sí solos, pero en un planeador de composite
+      una rotura o deslaminación sí puede afectar a la resistencia estructural.
 
   - id: incidente-grave
     tipo: basica
@@ -27,10 +31,11 @@ tarjetas:
 
   - id: plazos-de-notificacion
     tipo: basica
-    anverso: ¿A quién y en qué plazo se notifica un accidente?
+    anverso: ¿A quién y en qué plazo se notifica un accidente o incidente grave?
     reverso: |
       **Sin demora a la autoridad de investigación de accidentes** (la antigua
-      CIAIAC), y **a AESA en un máximo de 72 horas.**
+      CIAIAC), y **a AESA (SNS / ECCAIRS 2) en un máximo de 72 horas** (donde
+      también se notifican el resto de sucesos obligatorios del Reg. 2015/1018).
     etiquetas: [Normativa]
 
   - id: sucesos-de-notificacion-obligatoria

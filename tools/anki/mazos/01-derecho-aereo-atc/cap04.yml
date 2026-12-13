@@ -27,6 +27,18 @@ tarjetas:
       La Clase 2 sólo se exige para operaciones comerciales con planeador
       (MED.A.030 c) 4)).
 
+  - id: validez-certificado-medico
+    tipo: basica
+    anverso: ¿Cuánto duran el certificado médico **LAPL** y el **Clase 2**, y qué cortes de edad tienen?
+    reverso: |
+      * **LAPL**: **60 meses** (< 40 años, caduca como tarde al cumplir los
+        **42**); **24 meses** a partir de los 40.
+      * **Clase 2**: **60 meses** (< 40 años, tope a los **42**); **24 meses**
+        de 40 a 50 años (tope a los **51**); **12 meses** a partir de los 50.
+
+      *Fundamento: Part-MED, MED.A.045.*
+    etiquetas: [Normativa]
+
   - id: spl-y-tmg
     tipo: basica
     anverso: Con una SPL obtenida en planeador, ¿puedes volar un motovelero de turismo (TMG)?
@@ -45,8 +57,10 @@ tarjetas:
       vuelo, {{c2::15}} lanzamientos y {{c3::2}} vuelos de entrenamiento con un
       FI(S).
     extra: |
-      Mnemotécnico **5, 15, 2**. Si no llegas: vuela con instructor hasta
-      cumplirlos, o supera una verificación de competencia con un FE(S).
+      Mnemotécnico **5, 15, 2** (como PIC, en doble mando o solo bajo
+      supervisión de un FI(S)). Si no llegas: completa lo que falte en doble
+      mando o solo bajo supervisión de un FI(S), o supera una verificación de
+      competencia con un FE(S).
 
   - id: recencia-por-metodo-de-lanzamiento
     tipo: basica
@@ -54,7 +68,8 @@ tarjetas:
     reverso: |
       **No.** Sólo con los métodos en los que te formaste, y cada uno exige al
       menos **5 lanzamientos en los últimos 24 meses** (con cable elástico,
-      **2**). Si no llegas, completa los que falten con instructor.
+      **2**). Si no llegas, completa los que falten en doble mando o solo bajo
+      la supervisión de un FI(S).
 
       *Fundamento: SFCL.155.*
     etiquetas: [Normativa]

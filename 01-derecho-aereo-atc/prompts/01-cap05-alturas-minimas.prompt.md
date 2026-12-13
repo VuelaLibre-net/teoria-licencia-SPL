@@ -28,10 +28,10 @@ master_editable: ""
 excepción española del vuelo de ladera. Texto en `cap05-reglas-del-aire.qmd`, «Alturas mínimas de
 vuelo» y «Excepciones para el vuelo a vela».
 
-**Estado.** Sustituida el 20 de noviembre de 2026 (issue #58) por una versión generada con
-ChatGPT, en las dos ediciones; se quitan la clase `.corregir` y la nota del pie. Estuvo marcada
-desde el 1 de octubre de 2026 (TEC-03, NOR-08). Sigue en `borrador`: falta la revisión técnica de la
-figura nueva.
+**Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, PED-02): en la
+mitad inferior el planeador a barlovento apunta cuesta arriba hacia la cresta con viento en cola (debe
+volar paralelo a la cresta), y en el panel derecho la cota de 150 m (500 ft) debe medirse desde la
+copa del árbol y no desde el suelo. Pendiente de rehacer en Lote 1 de ilustraciones (issue #90).
 
 ## Procedencia
 
@@ -66,8 +66,8 @@ Tipo de figura: perfil lateral en dos bandas, una encima de otra.
 Objetivo didáctico: desde dónde se miden las alturas mínimas, y por qué el planeador de ladera vuela a barlovento.
 Composición:
 Banda superior, izquierda: una población con edificios de alturas distintas. El más alto está claramente marcado. Una línea horizontal navy por encima de él y una cota vertical con flechas en los dos extremos que va desde lo alto de ese edificio hasta la línea: «300 m (1.000 ft)». Una cota horizontal discontinua bajo la línea, centrada en el avión, rotulada «radio de 600 m».
-Banda superior, derecha: campo abierto con un árbol aislado. Otra línea navy más baja y una cota vertical desde el suelo: «150 m (500 ft)».
-Banda inferior: una ladera larga. El viento entra por la izquierda con flechas huecas azules que suben por la cara izquierda de la ladera. El planeador vuela pegado a esa cara izquierda, a barlovento, por debajo de la cresta. Al otro lado de la cresta, flechas que bajan.
+Banda superior, derecha: campo abierto con un árbol aislado. Otra línea navy más baja y una cota vertical con flechas desde la copa del árbol hasta la línea: «150 m (500 ft)».
+Banda inferior: una ladera larga. El viento entra por la izquierda con flechas huecas azules que suben por la cara izquierda de la ladera. El planeador vuela pegado a esa cara izquierda, a barlovento, paralelo a la cresta (visto de frente o en tres cuartos, nunca apuntando cuesta arriba con el viento por la cola). Al otro lado de la cresta, flechas que bajan.
 Etiquetas visibles exactas: «Sobre aglomeraciones: 300 m (1.000 ft) sobre el obstáculo más alto en un radio de 600 m», «En cualquier otra parte: 150 m (500 ft) sobre el suelo o el obstáculo más alto en 150 m», «Viento», «Barlovento: el aire sube», «Sotavento: el aire baja», «Excepción: vuelo de ladera (RD 1180/2018, art. 33)».
 
 Estilo: ilustración técnica vectorial plana sobre fondo blanco puro #FFFFFF. Líneas
