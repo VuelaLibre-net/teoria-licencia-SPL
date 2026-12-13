@@ -39,9 +39,24 @@ tarjetas:
 
   - id: icaro-e-insignia
     tipo: basica
-    anverso: Where can you consult the AIS free of charge in Spain?
+    anverso: What does each free **ENAIRE** portal offer for consulting AIS in Spain?
     reverso: |
-      **On ENAIRE's ICARO and Insignia portals.**
-
-      Insignia shows the NOTAMs on the map; get into the habit of using it.
+      * **AIS portal**: AIP, amendments (AIP AMDT), supplements (SUP), AICs and
+        the **VFR Guide**.
+      * **ICARO**: pre-flight information bulletins (**PIB**) and flight plan
+        filing.
+      * **Insignia**: chart viewer showing airspace and NOTAMs on a map.
     etiquetas: [Golden rule]
+
+  - id: pib-y-campos-notam
+    tipo: basica
+    anverso: What is a **PIB**, and what do NOTAM fields **A, B/C, D, E and F/G** show?
+    reverso: |
+      A **PIB** (*Pre-flight Information Bulletin*) groups the current NOTAMs
+      for your route and aerodromes.
+
+      * **A**: aerodrome or FIR affected.
+      * **B / C**: start and end of validity (UTC).
+      * **D**: active schedule if not continuous.
+      * **E**: text of the notice.
+      * **F / G**: lower and upper vertical limits.

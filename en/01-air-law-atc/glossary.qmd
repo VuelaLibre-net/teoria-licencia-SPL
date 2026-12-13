@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/glosario.qmd
-origen-commit: 6df5942
+origen-commit: 7ee3ea1
 ---
 
 # Glossary of terms
@@ -46,6 +46,9 @@ This glossary contains the most relevant definitions and acronyms of the aviatio
 **ALRS (Alerting Service)**
 : ATS service that notifies the appropriate organisations of aircraft in need of search and rescue and cooperates with them.
 
+**AltMoC (Alternative Means of Compliance)**
+: Alternative procedure to the AMC published by EASA used to demonstrate compliance with a binding rule.
+
 **AMC (Acceptable Means of Compliance)**
 : Non-binding means published by EASA that offer a recognised way of demonstrating compliance with a rule.
 
@@ -64,6 +67,9 @@ This glossary contains the most relevant definitions and acronyms of the aviatio
 **ARC (Airworthiness Review Certificate)**
 : Certificate showing that the aircraft has passed the required airworthiness review and remains valid for the applicable period.
 
+**ARCC (Aeronautical Rescue Coordination Centre)**
+: Term used in AIP España for the aeronautical rescue coordination centres (Madrid, Palma and Canarias).
+
 **ASM (Airspace Management)**
 : Function that manages the use of airspace according to the needs of its different users.
 
@@ -79,26 +85,26 @@ This glossary contains the most relevant definitions and acronyms of the aviatio
 **ATM (Air Traffic Management)**
 : Integrated management of air traffic and airspace through the air traffic services (ATS), airspace management (ASM) and flow management (ATFM).
 
+**ATO (Approved Training Organisation)**
+: Flight school approved by the competent authority to provide aviation training and issue the corresponding certificates.
+
 **ATS (Air Traffic Services)**
 : Generic term covering air traffic control (ATC), flight information service (FIS) and alerting service (ALRS).
 
 **ATZ (Aerodrome Traffic Zone)**
 : Airspace of defined dimensions established around an aerodrome to protect its traffic.
 
+**AUP (Airspace Use Plan)**
+: Daily publication issued the day before under Flexible Use of Airspace (FUA) announcing which TSAs, TRAs and conditional routes are active the next day; same-day updates are issued via the UUP (*Updated Airspace Use Plan*).
+
 **AWY (Airway)**
 : A control area or part of one established in the form of a corridor.
-
-**CAA (Civil Aviation Authority)**
-: Generic name for a State's aviation authority; in Spain, its powers are shared mainly between the DGAC and AESA.
 
 **CAMO (Continuing Airworthiness Management Organisation)**
 : Organisation approved to manage the continuing airworthiness of aircraft within its privileges.
 
 **CAO (Combined Airworthiness Organisation)**
 : Approved organisation that may exercise maintenance and continuing airworthiness management privileges within the scope of its approval.
-
-**CAVOK (Visibility, cloud and present weather better than prescribed values or conditions)**
-: Term used in weather reports that replaces certain visibility, present weather and cloud data when the established conditions are met at the same time: visibility of 10 km or more (the lowest visibility is not reported); no cloud below 5,000 ft or below the highest minimum sector altitude, whichever is greater, and no cumulonimbus or towering cumulus at any height; and no weather of significance to aviation (Commission Implementing Regulation (EU) 2017/373). The name is ICAO's; at the club you will hear the backronym *Ceiling And Visibility OK*, which is not the official name.
 
 **CDR (Conditional Route)**
 : ATS route available only when the published conditions are met.
@@ -109,8 +115,8 @@ This glossary contains the most relevant definitions and acronyms of the aviatio
 **CofA (Certificate of Airworthiness)**
 : Document certifying that an aircraft conforms to the approved design and is considered fit for flight while it remains airworthy and meets the applicable requirements.
 
-**CPL (Commercial Pilot Licence)**
-: Licence allowing the holder to exercise commercial pilot privileges under the applicable conditions; there is no separate CPL(S) for sailplanes.
+**CRS (Certificate of Release to Service)**
+: Signed statement issued at the end of a maintenance task certifying that the work has been completed in accordance with the rules and the aircraft is fit to return to service.
 
 **CS (Certification Specifications)**
 : Technical specifications used in the certification of aircraft, products and equipment.
@@ -133,29 +139,17 @@ This glossary contains the most relevant definitions and acronyms of the aviatio
 **DGAC (Spanish Directorate General of Civil Aviation)**
 : Dirección General de Aviación Civil: the directorate responsible for formulating aviation policy and exercising the functions assigned to it by Spanish law.
 
-**DME (Distance Measuring Equipment)**
-: Radio navigation aid that allows an aircraft to determine its slant distance from a ground station.
+**DTO (Declared Training Organisation)**
+: Flight school or club providing training for licences such as the SPL after submitting a declaration to the competent authority.
 
 **EASA (European Union Aviation Safety Agency)**
 : European Union agency that develops and oversees the common civil aviation safety framework within its remit.
 
-**EET (Estimated Elapsed Time)**
-: The time estimated to be needed to proceed from one reference point to another during a flight.
-
 **ELT (Emergency Locator Transmitter)**
 : Aircraft beacon designed to transmit an emergency signal and help locate the aircraft. It transmits on 406 MHz, the frequency detected by the Cospas-Sarsat satellites, and on 121.5 MHz, used for final location with a direction finder.
 
-**EOBT (Estimated Off-Block Time)**
-: The estimated time at which the aircraft will start the movement associated with departure.
-
-**ETA (Estimated Time of Arrival)**
-: The time at which the aircraft is expected to arrive at the relevant reference point or place.
-
-**ETD (Estimated Time of Departure)**
-: The time at which the aircraft is estimated to begin its departure.
-
-**FCL (Flight Crew Licensing)**
-: Part of Regulation (EU) No 1178/2011 on flight crew licences; it is distinct from Part-SFCL, which is specific to sailplanes.
+**EUROCONTROL (European Organisation for the Safety of Air Navigation)**
+: European intergovernmental organisation coordinating air traffic management (ATM), traffic flow and efficient airspace use among its member States.
 
 **FE(S) (Flight Examiner (Sailplanes))**
 : Examiner authorised to conduct sailplane skill tests and proficiency checks within their privileges.
@@ -187,9 +181,6 @@ This glossary contains the most relevant definitions and acronyms of the aviatio
 **GM (Guidance Material)**
 : Non-binding explanatory material that helps interpret the requirements and the acceptable means of compliance.
 
-**HJ (Sunrise to sunset)**
-: Code indicating the period between sunrise and sunset.
-
 **IAIP (Integrated Aeronautical Information Package)**
 : Coordinated set of aeronautical information publications and products, including the AIP and its amendments.
 
@@ -206,7 +197,7 @@ This glossary contains the most relevant definitions and acronyms of the aviatio
 : Legally binding requirements that develop the European civil aviation Basic Regulation.
 
 **LAPL (Light Aircraft Pilot Licence)**
-: European licence for certain non-commercial operations with light aircraft, subject to the applicable privileges and limitations.
+: European licence for non-commercial operations with light aircraft; it also gives its name to the **LAPL medical certificate**, valid for exercising non-commercial SPL privileges (60 months under 40, expiring at 42 at the latest, and 24 months from 40 onwards).
 
 **LSA (Spanish Aviation Safety Act)**
 : Short name of Ley 21/2003, de 7 de julio, de Seguridad Aérea (Aviation Safety Act 21/2003 of 7 July).
@@ -215,7 +206,7 @@ This glossary contains the most relevant definitions and acronyms of the aviatio
 : Notice distributed by means of telecommunication containing aeronautical information the timely knowledge of which is essential to flight operations.
 
 **Occurrence reporting system**
-: SNS (Sistema de Notificación de Sucesos): the Spanish system for receiving and managing civil aviation occurrence reports for safety purposes.
+: SNS (Sistema de Notificación de Sucesos): the Spanish system run by AESA, integrated with the European ECCAIRS 2 portal, for receiving and analysing civil aviation occurrence reports for safety purposes.
 
 **Part-ML (Maintenance of light aircraft)**
 : Part of the European continuing airworthiness regime applicable to light aircraft, including many sailplanes.
@@ -232,8 +223,8 @@ This glossary contains the most relevant definitions and acronyms of the aviatio
 **PIC (Pilot in Command)**
 : The pilot designated as being in command and charged with the safe conduct of the flight.
 
-**PPL (Private Pilot Licence)**
-: Licence allowing the holder to exercise private pilot privileges under the applicable conditions.
+**PLB (Personal Locator Beacon)**
+: Portable emergency beacon registered to its owner that transmits on 406 MHz for Cospas-Sarsat satellite detection and on 121.5 MHz for final homing.
 
 **Prohibited area (P)**
 : Airspace of defined dimensions, above the land areas or territorial waters of a State, within which the flight of aircraft is prohibited.
@@ -256,11 +247,11 @@ This glossary contains the most relevant definitions and acronyms of the aviatio
 **RMZ (Radio Mandatory Zone)**
 : Airspace of defined dimensions in which the carriage and use of radio equipment is mandatory in accordance with the published requirements.
 
-**RSC (Rescue Sub-Centre)**
-: Unit subordinate to an RCC that coordinates search and rescue operations in part of its region. The AIP España does not publish any: only the three ARCCs of Madrid, Palma and Canarias.
-
 **SAR (Search and Rescue)**
 : Organisation and operations intended to locate and assist aircraft and persons in distress.
+
+**SARPS (Standards and Recommended Practices)**
+: Binding Standards (unless a difference is notified) and Recommended Practices published by ICAO in the 19 Annexes to the Chicago Convention.
 
 **SB (Service Bulletin)**
 : Manufacturer's communication with instructions, inspections or modifications, whether mandatory or not depending on the applicable framework.
@@ -268,14 +259,23 @@ This glossary contains the most relevant definitions and acronyms of the aviatio
 **SERA (Standardised European Rules of the Air)**
 : Common rules of the air laid down by Commission Implementing Regulation (EU) No 923/2012.
 
-**SPIC (Student Pilot-in-Command)**
-: Student pilot acting as pilot-in-command on a flight with an instructor who only observes and does not influence the control of the aircraft.
-
 **SPL (Sailplane Pilot Licence)**
 : European Union licence, governed by Part-SFCL, that allows the holder to exercise the privileges of a sailplane pilot under the applicable conditions.
 
 **SUP (AIP Supplement)**
 : Publication containing temporary changes of long duration (three months or longer) to the information in the AIP, or temporary information with extensive text or graphics.
+
+**SVFR (Special VFR)**
+: Visual flight cleared by ATC to operate within a control zone (CTR) in weather conditions below general CTR VMC minima, under SERA.5010.
+
+**TA (Transition Altitude)**
+: Altitude at or below which the vertical position of an aircraft is controlled by reference to altitudes (QNH); climbing past it, you set 1013.25 hPa and fly flight levels (6,000 ft generally in Spain).
+
+**TC (Type Certificate)**
+: Certificate issued by the authority (EASA in Europe) approving the type design of an aircraft, engine or propeller model.
+
+**TL (Transition Level)**
+: Lowest usable flight level above the transition altitude (varying with QNH); descending past it, you reset QNH.
 
 **TMA (Terminal Control Area)**
 : Control area normally established at the confluence of ATS routes in the vicinity of one or more major aerodromes, with the limits published for each TMA.
@@ -286,17 +286,23 @@ This glossary contains the most relevant definitions and acronyms of the aviatio
 **TMZ (Transponder Mandatory Zone)**
 : Airspace in which the carriage and operation of a transponder with the required capabilities is mandatory; on its own it does not require radio communication or listening watch, unless it is also an RMZ or it is so published.
 
-**TR (Type Rating)**
-: Endorsement on the licence certifying the qualification to operate a type of aircraft when the rules require that rating.
-
 **TRA (Temporary Reserved Area)**
 : Volume of airspace temporarily reserved for a specific activity, through which other aircraft may be allowed to pass under the applicable conditions.
+
+**Transition Layer**
+: Airspace between the transition altitude (TA) and the transition level (TL), at least 1,000 ft deep, in which level cruising flight is not maintained.
+
+**Transponder**
+: Airborne unit responding to secondary surveillance radar (SSR) interrogations by transmitting the assigned squawk code and, depending on mode, pressure altitude and aircraft identification.
 
 **TSA (Temporary Segregated Area)**
 : Volume of airspace temporarily reserved and segregated from other traffic while it is active.
 
 **TWR (Aerodrome Control Tower)**
 : ATS unit established to provide control service to aerodrome traffic.
+
+**UIR (Upper Information Region)**
+: Upper airspace division (above FL195 in Spain) associated with each flight information region.
 
 **VFR (Visual Flight Rules)**
 : Rules applicable to flights conducted with visual references and within the corresponding weather and operating minima; the separation provided by ATC depends on the airspace class and the traffic involved.

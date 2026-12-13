@@ -1169,7 +1169,7 @@
 - es: "PLB (Baliza de localización personal / Personal Locator Beacon)"
   en: "PLB (Personal Locator Beacon)"
   origen: glosario
-  libros: ["08"]
+  libros: ["01", "08"]
 - es: "Poliuretano (PU)"
   en: "Polyurethane (PU)"
   origen: revisado
@@ -1436,7 +1436,7 @@
 - es: "Transpondedor (transponder, XPDR)"
   en: "Transponder (XPDR)"
   origen: glosario
-  libros: ["04", "08", "09"]
+  libros: ["01", "04", "08", "09"]
 - es: "Tren retráctil"
   en: "Retractable undercarriage"
   origen: revisado
@@ -1611,3 +1611,55 @@
   en: "P/R/D areas"
   origen: revisado
   libros: ["09"]
+- es: "AltMoC (Medio Alternativo de Cumplimiento / Alternative Means of Compliance)"
+  en: "AltMoC (Alternative Means of Compliance)"
+  origen: propuesta
+  libros: ["01"]
+- es: "ATO (Organización de Formación Aprobada / Approved Training Organisation)"
+  en: "ATO (Approved Training Organisation)"
+  origen: propuesta
+  libros: ["01"]
+- es: "AUP (Plan de Uso del Espacio Aéreo / Airspace Use Plan)"
+  en: "AUP (Airspace Use Plan)"
+  origen: propuesta
+  libros: ["01"]
+- es: "Capa de transición (Transition Layer)"
+  en: "Transition Layer"
+  origen: propuesta
+  libros: ["01"]
+- es: "CRS (Certificado de Aptitud para el Servicio / Certificate of Release to Service)"
+  en: "CRS (Certificate of Release to Service)"
+  origen: propuesta
+  libros: ["01"]
+- es: "DTO (Organización de Formación Declarada / Declared Training Organisation)"
+  en: "DTO (Declared Training Organisation)"
+  origen: propuesta
+  libros: ["01"]
+- es: "EUROCONTROL (Organización Europea para la Seguridad de la Navegación Aérea)"
+  en: "EUROCONTROL (European Organisation for the Safety of Air Navigation)"
+  origen: propuesta
+  libros: ["01"]
+- es: "SARPS (Normas y Métodos Recomendados / Standards and Recommended Practices)"
+  en: "SARPS (Standards and Recommended Practices)"
+  origen: propuesta
+  libros: ["01"]
+- es: "SVFR (Vuelo VFR Especial / Special VFR)"
+  en: "SVFR (Special VFR)"
+  origen: propuesta
+  libros: ["01"]
+- es: "TA (Altitud de Transición / Transition Altitude)"
+  en: "TA (Transition Altitude)"
+  origen: propuesta
+  libros: ["01"]
+- es: "TC (Certificado de Tipo / Type Certificate)"
+  en: "TC (Type Certificate)"
+  origen: propuesta
+  libros: ["01"]
+- es: "TL (Nivel de Transición / Transition Level)"
+  en: "TL (Transition Level)"
+  origen: propuesta
+  libros: ["01"]
+- es: "UIR (Región Superior de Información de Vuelo / Upper Information Region)"
+  en: "UIR (Upper Information Region)"
+  origen: propuesta
+  libros: ["01"]

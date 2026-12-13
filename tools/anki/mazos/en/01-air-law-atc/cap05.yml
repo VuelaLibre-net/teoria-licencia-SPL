@@ -21,23 +21,25 @@ tarjetas:
     tipo: basica
     anverso: Order of right of way, and what to do head-on.
     reverso: |
-      **When converging: balloon > glider > powered.** The one most able to
-      manoeuvre gives way; between equals, the one coming from the right has
-      priority.
+      **When converging: balloon > glider > airship > powered.** The one most
+      able to manoeuvre gives way; between equals, the one coming from the
+      right has priority.
 
-      **Head-on, both turn right**, and the overtaking aircraft keeps clear,
-      whatever its category.
+      **Head-on, both turn right**, and the overtaking aircraft (sector less
+      than 70°) keeps clear, whatever its category. The aircraft with right of
+      way maintains heading and speed.
     etiquetas: [Golden rule]
 
   - id: prioridad-en-aterrizaje-y-ladera
     tipo: basica
-    anverso: Who has priority when landing, and on a ridge?
+    anverso: Who has priority when landing, on a ridge and when thermalling in a group?
     reverso: |
-      **When landing, the lowest glider**, and gliders have priority over
-      powered aircraft.
-
-      **On a ridge, the one with the hill on its right**: a gliding convention,
-      **not** a SERA rule.
+      * **Landing**: the lowest glider, and gliders have priority over powered
+        aircraft (unless the powered aircraft is in an emergency).
+      * **Ridge**: the one with the hill on its right (a gliding convention,
+        **not** a SERA rule).
+      * **Thermalling in a group**: the first glider sets the direction of turn
+        and everyone joining turns the same way (safety convention).
 
   - id: alturas-minimas-sera-5005
     tipo: basica

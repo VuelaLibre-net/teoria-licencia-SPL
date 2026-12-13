@@ -14,11 +14,12 @@ tarjetas:
       **5 km visibility, and cloud 1,500 m horizontally / 1,000 ft
       vertically.**
 
-      Above FL 100, **8 km**.
+      At and above **10,000 ft AMSL** (or **FL 100** if the transition altitude
+      is lower), **8 km** (SERA.5001, Table S5-1).
 
   - id: minimos-vmc-baja-cota
     tipo: basica
-    anverso: Which minima apply below 3,000 ft AMSL (or 1,000 ft AGL, if higher) in uncontrolled airspace?
+    anverso: Which minima apply at and below 3,000 ft AMSL (or 1,000 ft AGL, if higher) in uncontrolled airspace?
     reverso: |
       **5 km, clear of cloud and with the surface in sight.**
 
@@ -44,16 +45,22 @@ tarjetas:
       and with 1013.25 hPa set ({{c3::QNE}} reading) you read flight levels.
     extra: |
       Mnemonic: **QNH** = *Nautical Height*; **QFE** = *Field Elevation*.
+      Careful: on **QFE** the altimeter reads **0** at the airfield; it is on
+      **QNH** that it reads the airfield elevation.
 
   - id: altitud-de-transicion-espana
     tipo: basica
-    anverso: What is the **transition altitude** in Spain, and what does it imply?
+    anverso: How do the **Transition Altitude (TA)**, **Transition Level (TL)** and **Transition Layer** work in Spain?
     reverso: |
-      **6,000 ft in most of the country** (with exceptions such as Madrid or
-      Granada).
+      * **TA** (**6,000 ft** generally in Spain; Madrid 13,000 ft, Granada
+        7,000 ft): passing it **climbing**, set **1013.25 hPa** and fly flight
+        levels (FL).
+      * **TL** (lowest usable flight level above the TA, varying with QNH):
+        passing it **descending**, reset **QNH** (altitudes).
+      * **Transition Layer** (≥ 1,000 ft between TA and TL): no level cruising
+        flight.
 
-      Below it you fly on **QNH** (altitude); above it you set **1013.25 hPa**
-      and fly **flight levels**.
+      *Basis: AIP España, ENR 1.7.*
     etiquetas: [Regulation]
 
   - id: oxigeno-legal-vs-fisiologico
@@ -76,4 +83,17 @@ tarjetas:
       balance, loading and the AFM limits**.
 
       *Basis: Part-SAO, SAO.GEN.130.*
+    etiquetas: [Regulation]
+
+  - id: instrumentos-minimos-sao-ide-105
+    tipo: basica
+    anverso: What **minimum instruments** does Part-SAO require on board a sailplane?
+    reverso: |
+      * **Day VFR**: means of displaying **time**, **pressure altitude** and
+        **indicated airspeed** (powered sailplanes add **magnetic heading**).
+      * **In cloud, at night or with no external attitude reference**: add
+        **vertical speed**, **attitude** (or turn and slip) and **magnetic
+        heading**.
+
+      *Basis: Part-SAO, SAO.IDE.105.*
     etiquetas: [Regulation]

@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/cap05-reglas-del-aire.qmd
-origen-commit: c1fc13b
+origen-commit: 7ee3ea1
 ---
 
 # Rules of the air
@@ -13,14 +13,14 @@ origen-commit: c1fc13b
 >
 > * The SERA regulation, the European highway code of the air.
 > * The “see and avoid” principle of visual flight (VFR).
-> * Who gives way to whom (balloons > gliders > powered aircraft).
-> * When you may fly low (ridges, field landings), and when you may not.
+> * Who gives way to whom (balloons > gliders > airships > powered aircraft).
+> * When you may fly low (ridges and forced landing practice), and when you may not.
 
 ## The highway code of the sky: SERA
 
-In Europe we all fly under one regulation: **SERA** (**Standardised European Rules of the Air**). As an EU regulation it applies directly in Spain, and Real Decreto 1180/2018 (Royal Decree 1180/2018) implements it in detail. Whether you fly in Albacete or in Germany, the basic rules are the same.
+In Europe we all fly under one regulation: **SERA** (*Standardised European Rules of the Air*), directly applicable in Spain as an EU regulation and supplemented by national rules.^[Commission Implementing Regulation (EU) No 923/2012 (SERA), supplemented in Spain by Real Decreto 1180/2018 (repealing Real Decreto 552/2014).] Whether you fly in Albacete or in Germany, the basic rules are the same.
 
-The underlying principle is **VFR** (**Visual Flight Rules**): we fly by looking outside.
+The underlying principle is **VFR** (*Visual Flight Rules*): we fly by looking outside.
 
 ## Basic principle: “see and avoid”
 
@@ -32,7 +32,7 @@ Most collisions happen on clear days and close to aerodromes. Never assume the o
 
 ## Right of way
 
-Who goes first when two aircraft meet? SERA.3210 settles it.
+Who goes first when two aircraft meet is laid down by SERA.^[SERA.3210.]
 
 ### 1. The manoeuvrability hierarchy
 
@@ -45,40 +45,49 @@ When two aircraft are **converging** (crossing tracks at roughly the same level)
 
 There is one exception: powered aircraft must give way to aircraft towing other aircraft or objects (a banner, or the tug-glider combination itself), because a tow combination manoeuvres far less freely. The rule does not bind you as a free-flying glider, but common sense does: keep clear of an aerotow combination as soon as you see it.
 
-Careful: this hierarchy only decides when converging. Head-on and when overtaking, category does not count, and any aircraft gives way to one whose manoeuvrability is impaired or that is compelled to land (SERA.3210(b) and (c)(4)).
+Careful: this hierarchy only decides when converging. Head-on and when overtaking, category does not count, and any aircraft gives way to one whose manoeuvrability is impaired or that is compelled to land.^[SERA.3210(b) and (c)(4).]
 
 ### 2. Conflict situations
 
-When two aircraft are on a collision course, who gives way, and how, depends on the way they meet (@fig-01-cap05-prioridades).
+When two aircraft are on a collision course, who gives way, and how, depends on the way they meet (@fig-01-cap05-prioridades). The aircraft that has right of way must **maintain its heading and speed** —so that the other can predict its path—, and the aircraft giving way must avoid passing over, under or in front of the other unless it passes well clear.^[SERA.3210(c).]
 
 ![Right-of-way rules: three encounters between gliders, each with its avoiding manoeuvre.](imagenes/01-cap05-prioridades-paso.jpg){#fig-01-cap05-prioridades}
 
 * **Head-on**: both turn to their **right**.
 
 * **Converging**: on crossing tracks at the same level, the one coming from the **right** has priority. Careful: if you are coming from the right under power and the other aircraft is a glider, the hierarchy wins and the glider has priority.
-* **Overtaking**: if you catch up with another aircraft from behind, the one ahead has priority. Overtake it on its **right**. There is one exception made for us: a glider overtaking another glider may pass **on the right or on the left** (useful on a ridge, where only one side is safe).
+* **Overtaking**: an aircraft is overtaking when it approaches another from the rear on a line forming an **angle of less than 70°** with the plane of symmetry of the aircraft ahead. The one ahead has priority and is overtaken on its **right**. There is one exception made for us: a glider overtaking another glider may pass **on the right or on the left** (useful on a ridge, where only one side is safe).
 * **On a ridge**: if two gliders meet on a collision course while ridge soaring, **the one with the hill on its right has priority**. The other must turn away from the slope to give way (@fig-01-cap05-prioridades-ladera). This rule **is not in SERA**: it is a convention that glider pilots follow everywhere. The regulation's head-on rule has *both* aircraft turn right, which is impossible for the one with the slope on that side.
+* **Thermalling in a group**: when several gliders share a thermal, the **first glider to enter sets the direction of turn** (left or right) and everyone joining afterwards must circle in the same direction, keeping continuous visual contact. Again, this is not a SERA article but an essential gliding safety convention.
 
-![Right of way when ridge soaring](imagenes/01-cap05-preferencias-paso-ladera.jpeg){#fig-01-cap05-prioridades-ladera}
+![Right of way when ridge soaring.](imagenes/01-cap05-preferencias-paso-ladera.jpeg){#fig-01-cap05-prioridades-ladera}
 
-* **Landing**: the lowest glider has priority to land (but you may not dive to cut in). Under SERA.3210, gliders on final and landing also always have priority over powered aircraft.
+* **Landing**: the lowest glider has priority to land (but you may not dive to cut in). Gliders on final and landing also have priority over powered aircraft, unless the powered aircraft is in an emergency or compelled to land.^[SERA.3210(c)(4)(iii).]
 
+## Lights and other general SERA rules
+
+Although gliders normally fly by day, SERA sets general rules of conduct that also apply to us:
+
+* **Aircraft lights**:^[SERA.3215.] between sunset and sunrise —and any other period prescribed by the authority— every aircraft in flight must display anti-collision lights (if fitted) and navigation lights; by day, if anti-collision lights are fitted, they must be switched on provided they do not dazzle or impair the flight.
+* **Dropping objects and ballast**:^[SERA.3115.] nothing may be dropped or sprayed from an aircraft in flight except under conditions set by the authority or operational rules —such as controlled dumping of water ballast well clear of people and property—.
+* **Aerobatic and formation flight**:^[SERA.3130 and SERA.3135.] aerobatic flight is permitted only in accordance with the rules (safe airspace and height, with the required privilege) and formation flight requires prior arrangement among all pilots-in-command.
+* **Psychoactive substances**:^[SERA.2020.] exercising any flight privilege under the influence of alcohol, drugs or medication that could impair your faculties is prohibited.
 
 ## Minimum flight heights
 
-SERA.5005 sets minimum heights to protect people and property on the ground. Except when taking off or landing, you may not fly below:
+SERA sets minimum heights to protect people and property on the ground.^[SERA.5005(f).] Except when taking off or landing, you may not fly below:
 
-1. **300 m** above the highest obstacle within a radius of 600 m, when flying over congested areas (cities, towns, gatherings of people).
-2. **150 m** above ground or water, or above the highest obstacle within a radius of 150 m, anywhere else (@fig-01-cap05-alturas-minimas).
+1. **300 m (1,000 ft)** above the highest obstacle within a radius of 600 m, when flying over congested areas (cities, towns, gatherings of people).
+2. **150 m (500 ft)** above ground or water, or above the highest obstacle within a radius of 150 m, anywhere else (@fig-01-cap05-alturas-minimas).
 
 ### Exceptions for gliding
 
-SERA.5005(f) allows exceptions “by permission from the competent authority”, and its AMC1 leaves it to that same authority to set the minimum heights for ridge soaring and forced landing practice. In Spain they are set by **article 33 of Real Decreto 1180/2018**, which repealed Real Decreto 552/2014. Article 33 (unofficial translation) allows flight below the heights in SERA.5005(f)(2) (the 150 m in open country, not the 300 m over populated areas) in two cases that matter to us:
+SERA allows exceptions to the minimum heights by permission from the competent authority, and leaves it to each State to set the conditions for ridge soaring and forced landing practice.^[AMC1 SERA.5005(f).] In Spain, Real Decreto 1180/2018 *(unofficial translation)* allows flight below the 150 m open-country minimum —never below the 300 m over populated areas— in two cases that matter to us:^[Real Decreto 1180/2018, Article 33.]
 
 * **Ridge soaring**: gliders flying on ridges are exempt, provided they create no risk or nuisance to persons or property on the surface.
-* **Forced landing training**: you may descend to **50 m** (the rule says “50 m (150 ft)”, although 50 m is about 164 ft), provided there is no risk or nuisance to persons or property on the surface, keeping 150 m from any person, vehicle or vessel on the surface and from any artificial obstacle, and meeting the conditions of the operator's safety study: that of your school or club.
+* **Forced landing training**: you may descend to **50 m** (the rule says “50 m (150 ft)”, although 50 m is about 164 ft), provided there is no risk or nuisance to persons or property on the surface. You must also stay at least 150 m from any person, vehicle, vessel or artificial obstacle, and comply with the operator's safety study —that of your school or club—.
 
-![Minimum safe heights.](imagenes/01-cap05-alturas-minimas.jpg){#fig-01-cap05-alturas-minimas}
+![Minimum safe heights. *(FIX: draw the glider on the windward side flying parallel to the ridge —not uphill with a tailwind— and measure the 150 m (500 ft) clearance from the treetop.)*](imagenes/01-cap05-alturas-minimas.jpg){#fig-01-cap05-alturas-minimas .corregir}
 
 ::: {.callout-tip title="Golden rule"}
 **When converging: balloon > glider > airship > powered.**
@@ -92,6 +101,6 @@ Landing aircraft go first.
 The **SERA** regulation is the highway code of the sky:
 
 * **VFR**: we fly to see and be seen. Eyes outside.
-* **Right of way**: when converging, balloons > gliders > powered (the one that can manoeuvre most gives way) and, between equals, the one coming from the right has priority. Head-on, both turn right; the overtaking aircraft keeps clear, whatever its category. When landing, the lowest glider goes first, and gliders have priority over powered aircraft. On a ridge, the one with the hill on its right has priority: a gliding convention, not a SERA rule.
+* **Right of way**: when converging, balloons > gliders > airships > powered (the one that can manoeuvre most gives way) and, between equals, the one coming from the right has priority; the aircraft with right of way maintains heading and speed. Head-on, both turn right; the overtaking aircraft (sector less than 70°) keeps clear, whatever its category. When landing, the lowest glider goes first, and gliders have priority over powered aircraft (unless the powered aircraft is in an emergency). On a ridge (priority to the glider with the hill on its right) and when thermalling (everyone turns in the direction set by the first glider), gliding conventions apply, not SERA rules.
 * **Minimum heights (SERA.5005(f))**: 150 m above the ground or the highest obstacle within a radius of 150 m; 300 m over populated areas. In Spain, Real Decreto 1180/2018 (art. 33) exempts gliders on a ridge from the 150 m, provided there is no risk or nuisance to persons or property, and allows descent to 50 m when practising forced landings, 150 m from any person, vehicle or vessel and from any artificial obstacle, and in line with the operator's safety study.
 :::

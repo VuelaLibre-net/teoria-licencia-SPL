@@ -37,6 +37,17 @@ tarjetas:
 
       *Basis: Orden FOM/1687/2015, Annex II.*
 
+  - id: dimensiones-marcas-matricula
+    tipo: basica
+    anverso: What is the minimum height of registration marks on the wings and on the fuselage or tail?
+    reverso: |
+      * **Wings** (lower surface of the left wing, tops towards the leading
+        edge): at least **50 cm**.
+      * **Fuselage or tail** (both sides): at least **30 cm**.
+
+      *Basis: Orden FOM/1687/2015, Annex II; ICAO Annex 7.*
+    etiquetas: [Regulation]
+
   - id: placa-de-identificacion
     tipo: basica
     anverso: What is the **identification plate** like, and where does it go?

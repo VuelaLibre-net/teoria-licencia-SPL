@@ -14,6 +14,10 @@ tarjetas:
       **Fatal or serious injuries, structural damage to the aircraft, or the
       aircraft missing or inaccessible.**
 
+      Minor damage to the aircraft skin (small dents or puncture holes) does
+      not suffice on its own, but in a composite glider skin cracking or
+      delamination can affect structural strength.
+
   - id: incidente-grave
     tipo: basica
     anverso: What is a **serious incident**?
@@ -25,10 +29,11 @@ tarjetas:
 
   - id: plazos-de-notificacion
     tipo: basica
-    anverso: To whom, and by when, is an accident reported?
+    anverso: To whom, and by when, is an accident or serious incident reported?
     reverso: |
       **Without delay to the accident investigation authority** (formerly the
-      CIAIAC), and **to AESA within 72 hours at most.**
+      CIAIAC), and **to AESA (SNS / ECCAIRS 2) within 72 hours at most** (which
+      also receives all other mandatory occurrences under Reg. 2015/1018).
     etiquetas: [Regulation]
 
   - id: sucesos-de-notificacion-obligatoria

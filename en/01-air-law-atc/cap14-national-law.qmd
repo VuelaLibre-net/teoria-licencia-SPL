@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/cap14-derecho-nacional.qmd
-origen-commit: c1fc13b
+origen-commit: 7ee3ea1
 ---
 
 # National law
@@ -26,33 +26,31 @@ On top of the European regulations (EASA/SERA), Spain has its own legislation, w
 * **Real Decreto 1088/2020** (Royal Decree 1088/2020): completes the occurrence reporting regime.
 * **Ley 2/2024** (Act 2/2024): creates the independent authority that investigates accidents, which replaced the CIAIAC.
 
+In addition, whenever Spain applies a national difference from ICAO Standards and Recommended Practices, it publishes it in **AIP España, section GEN 1.7**.
+
 ## The Directorate General of Civil Aviation (DGAC)
 
 The **Dirección General de Aviación Civil (DGAC)**, the Spanish Directorate General of Civil Aviation, is the part of the Ministry of Transport and Sustainable Mobility that designs the strategy and directs aviation policy.
 
-AESA oversees and sanctions; the DGAC works on the policy and regulatory side. It designs the strategy for the aviation sector, drafts and proposes national rules, represents Spain in bodies such as ICAO and coordinates the different organisations in the sector.
-
-::: {.callout-note title="Airmanship"}
-Think of the **DGAC** as the one that writes the “rules of the game” (policy and strategy), and of **AESA** as the “referee” that makes sure they are followed day to day (oversight and sanctions).
-:::
+AESA oversees and sanctions; the DGAC works on the policy and regulatory side. It designs the strategy for the aviation sector, drafts and proposes national rules, represents Spain in bodies such as ICAO and coordinates the different organisations in the sector. Put simply, the **DGAC** writes the “rules of the game” (policy and strategy), and **AESA** is the “referee” that makes sure they are followed day to day (oversight and sanctions).
 
 ## AESA: Spain's air police
 
-The **Agencia Estatal de Seguridad Aérea (AESA)**, the Spanish Aviation Safety Agency, created by Real Decreto 184/2008 (Royal Decree 184/2008), enforces the civil aviation rules in Spain. It checks that operators, pilots, maintenance workshops and aerodromes comply with them. It also regulates air transport, air navigation and airport security, analyses the risks to air transport safety, and has the power to impose **sanctions** when the rules are broken. It is also the body that **issues your licence** and keeps the aircraft register (Real Decreto 184/2008, Article 9), and it runs the occurrence reporting system.
+The **Agencia Estatal de Seguridad Aérea (AESA)**, the Spanish Aviation Safety Agency, enforces civil aviation rules in Spain.^[Real Decreto 184/2008 of 8 February, Statute of AESA, Article 9.] It directs, oversees and inspects air transport, air navigation and airport security; checks that operators, pilots, maintenance workshops and aerodromes comply with the rules; analyses risks to air transport safety; and has the power to impose **sanctions** when the rules are broken. It is also the body that **issues your licence**, keeps the aircraft register and runs the occurrence reporting system.
 
 ## Infringements and sanctions
 
-The LSA does not classify a pilot's conduct item by item: it grades infringements by what they lead to (Article 44).
+The LSA does not classify a pilot's conduct item by item: it grades infringements by what they lead to:^[Ley 21/2003, de Seguridad Aérea (LSA), Article 44.]
 
 * **Minor**: failing to meet any of your safety obligations (flying with a valid licence, not flying with impaired physical or mental capacity, operating an airworthy aircraft, following the operating rules, carrying the required documents, holding the compulsory insurance), if nothing else happens.
 * **Serious**: the same failure, if it causes a serious incident, serious injuries or damage of between €5,000 and €15,000.
 * **Very serious**: if it causes an accident, a person's death or damage of more than €15,000.
 
-Some conduct is defined separately, with its own severity: failing to report an occurrence is minor; failing to notify a serious incident to the accident investigation authority is serious; failing to notify it of an accident, or obstructing its investigation, is very serious (Article 50).
+Some conduct is defined separately, with its own severity: failing to report an occurrence is minor; failing to notify a serious incident to the accident investigation authority is serious; failing to notify it of an accident, or obstructing its investigation, is very serious.^[LSA, Article 50.]
 
-Fines for a private individual range from a warning or €60 up to €45,000 for minor infringements, from €45,001 to €90,000 for serious ones and from €90,001 to €225,000 for very serious ones (Article 55(1)). In addition, a serious infringement can lead to the suspension of your licence for up to five years, and a very serious one to its revocation; two very serious infringements within a year mean three years' disqualification (Article 56).
+Fines for a private individual range from a warning or €60 up to €45,000 for minor infringements, from €45,001 to €90,000 for serious ones and from €90,001 to €225,000 for very serious ones.^[LSA, Article 55(1).] In addition, a serious infringement can lead to the suspension of your licence for up to five years, and a very serious one to its revocation; two very serious infringements within a year mean three years' disqualification (@fig-01-cap14-infracciones).^[LSA, Article 56.]
 
-And some conduct is more than an administrative infringement: setting out on a flight under the influence of alcohol or drugs is a **criminal offence** (Ley 209/1964, Penal y Procesal de la Navegación Aérea, Article 31).
+And some conduct is more than an administrative infringement: setting out on a flight under the influence of alcohol or drugs is a **criminal offence**.^[Ley 209/1964, Penal y Procesal de la Navegación Aérea, Article 31.]
 
 ![Scale of aviation infringements.](imagenes/01-cap14-escala-infracciones.png){#fig-01-cap14-infracciones width="100%"}
 

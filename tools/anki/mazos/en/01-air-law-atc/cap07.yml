@@ -30,12 +30,41 @@ tarjetas:
     tipo: basica
     anverso: Which airspace classes are not used in practice in Spain?
     reverso: |
-      **B and F.** And above FL195 all airspace is class C
-      (SERA.6001(b)).
+      **B and F.** Above FL195 all airspace is class C (SERA.6001(b)), but
+      **VFR flight above FL195 is prohibited** as a general rule, except in
+      reserved airspace (wave windows) or up to and including FL285 with an ATS
+      clearance under the AIP (SERA.5005(d)(2)).
 
       Spanish airspace is mostly G, and A, C, D and E on routes and around
       airports.
     etiquetas: [Airmanship]
+
+  - id: volumenes-espacio-aereo-ctr-tma
+    tipo: basica
+    anverso: What is the practical difference for a glider between a **CTR** and a **TMA**?
+    reverso: |
+      * **CTR** (Control Zone): controlled **from the surface (SFC)**. You
+        cannot fly underneath it: go round or request a clearance.
+      * **TMA** (Terminal Control Area): controlled with a **stepped base above
+        the ground**. You may fly underneath in class G respecting its lower
+        limit.
+
+      Other volumes: **FIR/UIR**, **CTA**, **airways (AWY)** and **ATZ**.
+
+  - id: transpondedor-obligatorio-espana
+    tipo: basica
+    anverso: In which three cases is carrying and operating a **transponder** mandatory in Spain?
+    reverso: |
+      It does not depend on the airspace class; it is mandatory (subject to
+      DGAC exemptions):
+
+      1. At **FL145 or above** (key on wave days).
+      2. Inside the Madrid, Zaragoza, Sevilla, Barcelona, Palma, Valencia (with
+         their delegated airspace) and Canarias **TMAs** at any level.
+      3. In **TMZs**.
+
+      *Basis: AIP España, ENR 1.6.*
+    etiquetas: [Regulation]
 
   - id: autorizacion-no-exime
     tipo: basica

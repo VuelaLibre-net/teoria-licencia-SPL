@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/cap09-servicios-de-informacion-aeronautica-ais.qmd
-origen-commit: c1fc13b
+origen-commit: 7ee3ea1
 ---
 
 # Aeronautical information services (AIS)
@@ -17,7 +17,7 @@ origen-commit: c1fc13b
 
 ## Information is safety
 
-Before take-off, the pilot must “become familiar with all available information appropriate to the intended operation”. It is not advice but a **legal obligation** (SERA.2010). To help you comply, States provide Aeronautical Information Services (**AIS**).
+Before take-off, the pilot must “become familiar with all available information appropriate to the intended operation”. It is not advice but a **legal obligation**.^[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.2010.] To help you comply, States provide Aeronautical Information Services (**AIS**).
 
 In Spain, the main provider is **ENAIRE**, and it all comes together in the Integrated Aeronautical Information Package (IAIP).
 
@@ -29,11 +29,11 @@ The **AIP** is a country's aviation “bible”. It holds the permanent informat
 2. **ENR (En-route)**: airspace structure (airways, prohibited and restricted areas), radio navigation aids, navigation warnings.
 3. **AD (Aerodromes)**: detailed data for each airport: runways, frequencies, hours, approach and taxi charts.
 
-![Structure of AIP España](imagenes/01-cap09-estructura-aip.jpg){#fig-01-cap09-estructura-aip}
+![Structure of AIP España. *(FIX: remove the triple “GEN - General”, use “General” once, and remove the bidirectional “INFORMATION FLOW” arrow.)*](imagenes/01-cap09-estructura-aip.jpg){#fig-01-cap09-estructura-aip .corregir}
 
-### The AIRAC cycle
+### AIP Amendments (AIP AMDT) and the AIRAC cycle
 
-The AIP does not change every day. Significant changes that can be planned (new routes, frequencies) are published under the **AIRAC** system (Aeronautical Information Regulation and Control), so that everyone receives them well before they come into force: they take effect on common dates, every **28 days**, and ENAIRE distributes them 42 days in advance so that they arrive at least 28 days beforehand (AIP España, GEN 3.1).
+The AIP does not change every day. **Permanent** changes are published as **AIP Amendments (AIP AMDT)**, replacing the affected pages.^[AIP España, GEN 3.1.] When those permanent changes are significant and foreseeable (new routes, airspace limits, frequencies), they follow the **AIRAC** system (Aeronautical Information Regulation and Control), so that everyone receives them well before they come into force: they take effect on common dates, every **28 days**, and ENAIRE distributes them 42 days in advance so that they arrive at least 28 days beforehand.
 
 ### AIP Supplements (SUP)
 
@@ -43,7 +43,7 @@ When a change is temporary but long-lasting (three months or more), or needs len
 
 Some things cannot wait for the AIRAC cycle: a crane on the runway final, an unserviceable VOR, an air show on Saturday… **NOTAMs** cover these: temporary notices (generally for 3 months at most) about the establishment, condition or change of any aeronautical facility, service or procedure, or about a hazard to navigation.
 
-Each NOTAM has its fields (@fig-01-cap09-ejemplo-notam). The ones you will look at most are **A**, the aerodrome or region affected; **B** and **C**, the start and end of validity, as year, month, day, hours and minutes in UTC (2310250800 is 25 October 2023 at 08:00 UTC); and **E**, the text of the notice.
+Each NOTAM has its fields (@fig-01-cap09-ejemplo-notam). The ones you will look at most are **A**, the aerodrome or region affected; **B** and **C**, the start and end of validity, as year, month, day, hours and minutes in UTC (2310250800 is 25 October 2023 at 08:00 UTC); **D**, the active schedule if it is not continuous; **E**, the text of the notice; and, for airspace restrictions or air activities, **F** and **G**, which give the lower and upper vertical limits (key on cross-country flights to know whether you can fly under or over them).
 
 ![Basic decoding of a NOTAM.](imagenes/01-cap09-ejemplo-notam.png){#fig-01-cap09-ejemplo-notam width="100%"}
 
@@ -54,7 +54,7 @@ Before **every** flight you must check the NOTAMs for your departure aerodrome, 
 These cover things that do not need a NOTAM (they do not affect operations urgently and directly) but are still worth knowing: administrative matters such as new charges, seasonal safety advice, icing prevention or technical explanations.
 
 ::: {.callout-tip title="Golden rule"}
-In Spain, you can consult all of this free of charge on ENAIRE's **ICARO** and **Insignia** portals. Insignia shows the NOTAMs on a map, which makes them far easier to read. Get into the habit of using it.
+In Spain you can consult all of this free of charge across three ENAIRE tools: the **AIS portal** (where the AIP, amendments, SUPs, AICs and the **VFR Guide** are published), **ICARO** (to generate the PIB for your route and file flight plans) and **Insignia** (the chart viewer showing airspace and NOTAMs on a map). Get into the habit of using them before you launch.
 :::
 
 ::: {.postit}

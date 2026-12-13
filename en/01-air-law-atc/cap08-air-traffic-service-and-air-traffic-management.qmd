@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/cap08-servicio-de-transito-aereo.qmd
-origen-commit: c1fc13b
+origen-commit: 7ee3ea1
 ---
 
 # Air traffic service (ATS) and air traffic management (ATM)
@@ -18,7 +18,7 @@ origen-commit: c1fc13b
 
 ## What is ATS for?
 
-The Air Traffic Services (**ATS**) do more than “watch”. Under SERA.7001, their tasks are to prevent collisions (between aircraft and, on the manoeuvring area, with obstructions), to expedite and maintain an orderly flow of traffic, to provide advice and information useful for safety, and to notify and assist in emergencies.
+The Air Traffic Services (**ATS**) do more than “watch”. Under SERA,^[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.7001.] their tasks are to prevent collisions (between aircraft and, on the manoeuvring area, with obstructions), to expedite and maintain an orderly flow of traffic, to provide advice and information useful for safety, and to notify and assist in emergencies.
 
 For that, ATS is split into three very different services, and it makes all the difference to know which one you are getting at any given moment.
 
@@ -26,7 +26,7 @@ For that, ATS is split into three very different services, and it makes all the 
 
 The top tier. Its main task is to **separate** aircraft.
 
-Air traffic controllers (ATCOs) provide it, and they give you **clearances** and **instructions**, as well as traffic information. Whom they separate you from depends on the airspace class: in class C, VFR traffic is only separated from IFR; in class D it is separated from nobody, and you separate yourself from other VFR traffic. And in any class, avoiding a collision remains the responsibility of the pilot-in-command (SERA.3201).
+Air traffic controllers (ATCOs) provide it, and they give you **clearances** and **instructions**, as well as traffic information. Whom they separate you from depends on the airspace class: in class C, VFR traffic is only separated from IFR; in class D it is separated from nobody, and you separate yourself from other VFR traffic. And in any class, avoiding a collision remains the responsibility of the pilot-in-command.^[SERA.3201.]
 
 It is organised into three units, one for each phase of flight (@fig-01-cap08-dependencias-atc):
 
@@ -34,9 +34,9 @@ It is organised into three units, one for each phase of flight (@fig-01-cap08-de
 2. **Approach** (APP): controls arrivals to and departures from the airport area.
 3. **Area Control Centre** (ACC): controls flights en route.
 
-In Spain, the ACC also provides the en-route flight information service (in the Canary Islands, outside controlled airspace, the flight information centre, FIC, does it). And some uncontrolled aerodromes have an **AFIS** (aerodrome flight information service), with its flight information zone (**FIZ**): it gives you information and alerting, but it neither clears you nor separates you (AIP España, GEN 3.3).
+In Spain, the ACC also provides the en-route flight information service (in the Canary Islands, outside controlled airspace, the flight information centre, FIC, does it). And some uncontrolled aerodromes have an **AFIS** (aerodrome flight information service), with its flight information zone (**FIZ**): you must establish radio contact when entering a FIZ and report your position and intentions, but the AFIS officer gives you information and alerting; they neither clear you nor separate you.^[AIP España, GEN 3.3.]
 
-![Structure of ATC units.](imagenes/01-cap08-dependencias-atc.jpg){#fig-01-cap08-dependencias-atc}
+![Structure of ATC units. *(FIX: remove the double colon in the lower TWR panel.)*](imagenes/01-cap08-dependencias-atc.jpg){#fig-01-cap08-dependencias-atc .corregir}
 
 ## 2. Flight information service (FIS)
 
@@ -60,9 +60,9 @@ Your life insurance. It is activated when there is an emergency or when there ar
 
   It is not declared when there is no doubt about the safety of the aircraft.
 2. **ALERFA (alert phase)**: concern grows. It is declared, for example, if after the uncertainty phase there is still no news of the aircraft; if, having been cleared to land, it has not landed 5 minutes after the estimated time and contact has not been re-established; or if its operating efficiency is known to be impaired, though not to the extent that a forced landing is likely.
-3. **DETRESFA (distress phase)**: there is reasonable certainty that the aircraft and its occupants are threatened by grave and imminent danger or require immediate assistance; for example, because it is known to have made, or to be about to make, a forced landing. The rescue assets are sent out: SAR helicopters and aircraft.
+3. **DETRESFA (distress phase)**: there is reasonable certainty that the aircraft and its occupants are threatened by grave and imminent danger or require immediate assistance; for example, because it is known to have made, or to be about to make, a forced landing. If a distress call (*MAYDAY*) is received or an accident is confirmed, **DETRESFA is declared directly**, without going through INCERFA or ALERFA first. The rescue assets are sent out: SAR helicopters and aircraft.
 
-From the first phase, the air traffic services unit informs the rescue coordination centre (RCC), which does not wait for the alert phase to start work (Commission Implementing Regulation (EU) 2017/373, ATS.TR.405).
+From the first phase, the air traffic services unit informs the rescue coordination centre (RCC), which does not wait for the alert phase to start work.^[Commission Implementing Regulation (EU) 2017/373, ATS.TR.405.]
 
 ![Emergency phases of the alerting service.](imagenes/01-cap08-fases-emergencia.png){#fig-01-cap08-fases-emergencia width="100%"}
 
@@ -82,12 +82,12 @@ ATS is the part of the system that talks to you on the radio. Above it there is 
 
 Of the three, the one that affects you directly is the second.
 
-For decades, military airspace was military seven days a week, used or not. Today the **flexible use of airspace** (**FUA**) applies: airspace is a single resource, shared out every day according to who really needs it. Each afternoon a management cell decides which areas will be activated tomorrow and which will be released, and publishes the result.
+For decades, military airspace was military seven days a week, used or not. Today the **flexible use of airspace** (**FUA**) applies: airspace is a single resource, shared out every day according to who really needs it. Each afternoon a management cell decides which areas will be activated the next day and publishes them in the **Airspace Use Plan (AUP)** —and any same-day updates in the **Updated Airspace Use Plan (UUP)**—.
 
-The result is areas that only exist at certain times (**TSAs** and **TRAs**, reserved by the hour) and routes that are only open when the area they cross is free (**CDRs**).
+The result is areas that only exist at certain times: **TSAs** (*Temporary Segregated Areas*, closed to all other traffic while active) and **TRAs** (*Temporary Reserved Areas*, where ATC may authorise transit under published conditions). And routes that are only open when the area they cross is free: **CDRs** (*Conditional Routes*).
 
 ::: {.callout-tip title="Golden rule"}
-The chart tells you where an area is, never whether it is active today. For that you need the NOTAMs and the daily airspace publication, and you check them while preparing the flight, not in the air.
+The chart tells you where an area is, never whether it is active today. For that you need the NOTAMs and the daily airspace publication (**AUP/UUP**), and you check them while preparing the flight, not in the air.
 :::
 
 Flow management is another matter and hardly affects you. When there are more aircraft than the system can handle, it rations capacity with **slots**: allocated take-off times that keep aircraft on the ground instead of stacking them in the air. Slots are for IFR traffic with a flight plan. A glider flying VFR in class G neither gets one nor needs one; at most, they explain why an aerodrome with commercial traffic keeps you waiting.
