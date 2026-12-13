@@ -29,7 +29,7 @@ master_editable: ""
 
 Edición directa sobre la figura anterior (adaptación de FAA, *Glider Flying Handbook*, FAA-H-8083-13B, 2024, fig. 9-6, dominio público): en la versión española se borran los rótulos «Ascensor» e «Inversión térmica (Nivel de convergencia)» conservando intacto el resto; en la edición inglesa se sustituyen los rótulos españoles restantes por su traducción en Libertinus Sans («Descending air», «Suction zone», «Updraught (thermal)», «Inflow», «Converging ambient air»). Guardadas en JPEG sRGB sin EXIF. Sin desviaciones respecto al encargo.
 
-## Qué falla en la figura actual
+## Qué fallaba en la figura anterior
 
 * Lleva el rótulo «Ascensor», mala traducción de *lift*, y «Inversión térmica (nivel de convergencia)», que no están en el original del Glider Flying Handbook (fig. 9-6) ni los explica el texto.
 

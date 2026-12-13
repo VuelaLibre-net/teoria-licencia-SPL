@@ -1,7 +1,7 @@
 # Peligros para el vuelo (*flight hazards*)
 
 > La meteorología peligrosa no siempre avisa con tiempo: un Cb puede crecer mientras haces
-> el preflight, el hielo puede formarse en minutos y la cizalladura puede tirarte al suelo
+> el prevuelo, el hielo puede formarse en minutos y la cizalladura puede tirarte al suelo
 > en los últimos metros de final. En este capítulo aprenderás a identificar y evitar los
 > peligros meteorológicos más críticos para el vuelo a vela, y qué decisiones tomar cuando
 > aparecen.
@@ -12,12 +12,12 @@ El Cumulonimbus (Cb) representa la manifestación más severa de la inestabilida
 
 * **Peligros estructurales:** Estas inmensas formaciones convectivas desatan corrientes ascendentes y descendentes contiguas de virulencia extrema. La turbulencia cizallante generada (**updrafts** y **downdrafts**) puede exceder holgadamente los factores de carga límite de diseño de cualquier aeronave ligera, provocando fallos estructurales en vuelo.
 * **Fenómenos asociados:** Los Cb están perimetralmente flanqueados por turbonadas con fortísimos vientos racheados direccionales, alta densidad de descargas eléctricas (rayos), precipitación abundante y, con alta probabilidad, granizo. El granizo puede caer bajo el yunque y en aire despejado a varias millas del núcleo: no vueles bajo el yunque. Incluso piedras de algo más de 1 cm dañan la estructura, y las grandes destruyen el perfil laminar y pueden comprometer la integridad del planeador.
-* **Identificación preventiva:** La acción fundamental es la anticipación. La detección visual del característico "yunque" expansivo en la tropopausa, o el profundo oscurecimiento de avance abovedado en la base (**roll cloud**), exigen maniobra evasiva inmediata y la toma de decisión para aterrizar en campo o en el aeródromo alternativo despejado más cercano.
+* **Identificación preventiva:** La acción fundamental es la anticipación. La detección visual del característico «yunque» expansivo en la tropopausa, o el profundo oscurecimiento de avance abovedado en la base —la nube estante o **shelf cloud**, y en ocasiones una **roll cloud** desprendida delante del frente de racha—, exigen maniobra evasiva inmediata y la toma de decisión para aterrizar en campo o en el aeródromo alternativo despejado más cercano.
 
 ![Chaparrón intenso bajo la base de un cumulonimbo, visto desde una avioneta (Foto: Pedro Berlinches, 2022)](imagenes/03-cap09-cb.jpg){#fig-03-cap09-cumulonimbus}
 
 ::: {.callout-warning title="Seguridad"}
-Las células de tormenta en desarrollo o incrustadas ("embedded Cb") dentro de capas nubosas densas (como frentes cálidos u ocluidos) pueden enmascarar su presencia. Ante pronósticos de sistemas tormentosos severos, alertas meteorológicas marcando núcleos intensos, o indicios de fuerte inestabilidad, debe priorizarse el retorno rápido y seguro a tierra.
+Las células de tormenta en desarrollo o incrustadas («embedded Cb») dentro de capas nubosas densas (como frentes cálidos u ocluidos) pueden enmascarar su presencia. Ante pronósticos de sistemas tormentosos severos, alertas meteorológicas marcando núcleos intensos, o indicios de fuerte inestabilidad, debe priorizarse el retorno rápido y seguro a tierra.
 :::
 
 ### El ciclo de vida de la célula tormentosa
@@ -32,22 +32,24 @@ Una tormenta no es un objeto estático, sino un proceso con principio y fin. Ent
 
 ## Engelamiento en planeadores
 
-El engelamiento (**icing**) es uno de los peligros más rápidos y silenciosos del vuelo a vela. Ocurre cuando el planeador entra en nubosidad o zonas de humedad visible con temperatura negativa —el intervalo de mayor riesgo está entre 0 °C y -15 °C, con el máximo en torno a -10 °C, aunque puede aparecer a temperaturas más bajas. Las gotículas de agua superenfriadas se congelan al tocar el borde de ataque, la cúpula o cualquier superficie frontal de la aeronave: las pequeñas, al instante (hielo opaco); las grandes, sólo en parte, y el resto escurre antes de helarse (hielo claro).
+El engelamiento (**icing**) es uno de los peligros más rápidos y silenciosos del vuelo a vela. Ocurre cuando el planeador entra en nubosidad o zonas de humedad visible con temperatura negativa —el intervalo de mayor riesgo está entre 0 °C y −15 °C, con el máximo en torno a −10 °C, aunque puede aparecer a temperaturas más bajas. Las gotículas de agua superenfriadas se congelan al tocar el borde de ataque, la cúpula o cualquier superficie frontal de la aeronave: las pequeñas, al instante (hielo opaco); las grandes, sólo en parte, y el resto escurre antes de helarse (hielo claro).
 
 No todo el hielo es igual. La escarcha aparte —que no es engelamiento por gotícula superenfriada, sino depósito directo del vapor—, según la temperatura y el tamaño de las gotículas el engelamiento propiamente dicho adopta tres formas con efectos distintos:
 
 * **Escarcha (hoar frost)**: Cristales finos y blancos que se forman por congelación directa del vapor de agua (sublimación inversa) sobre superficies frías, sin gotícula superenfriada de por medio. Por eso, en rigor, no es engelamiento; es la forma más leve: degrada el perfil alar y puede opacar la cúpula, pero el proceso es más lento.
-* **Hielo opaco (rime ice)**: Se forma con gotículas pequeñas y temperaturas bajas, típicamente por debajo de -15 °C. Aspecto blanco y rugoso, se adhiere principalmente en el borde de ataque y aumenta el arrastre de forma notable.
-* **Hielo mixto**: Entre -10 °C y -15 °C conviven gotículas grandes y pequeñas, y el depósito combina lo peor de los otros dos: capas duras y transparentes con incrustaciones blancas y rugosas.
-* **Hielo claro (clear ice)**: El más peligroso. Se forma con gotículas grandes entre 0 °C y -10 °C. Se extiende en una capa transparente y dura por toda la superficie alar, añade peso, altera el equilibrio de la aeronave y destruye la sustentación laminar. Es difícil de detectar visualmente hasta que ya es grave.
+* **Hielo opaco (rime ice)**: Se forma con gotículas pequeñas y temperaturas bajas, típicamente por debajo de −15 °C. Aspecto blanco y rugoso, se adhiere principalmente en el borde de ataque y aumenta el arrastre de forma notable.
+* **Hielo mixto**: Entre −10 °C y −15 °C conviven gotículas grandes y pequeñas, y el depósito combina lo peor de los otros dos: capas duras y transparentes con incrustaciones blancas y rugosas.
+* **Hielo claro (clear ice)**: El más peligroso. Se forma con gotículas grandes entre 0 °C y −10 °C. Se extiende en una capa transparente y dura por toda la superficie alar, añade peso, altera el equilibrio de la aeronave y destruye la sustentación laminar. Es difícil de detectar visualmente hasta que ya es grave.
 
-En cualquiera de sus formas, las consecuencias son las mismas: la velocidad de pérdida (**stall speed**) sube, la relación de planeo cae y la cúpula se opaca. El planeador no dispone de ningún sistema anti-hielo.
+En cualquiera de sus formas, las consecuencias son las mismas: la velocidad de pérdida (**stall speed**) sube, la relación de planeo cae y la cúpula se opaca. El planeador no dispone de ningún sistema antihielo.
+
+El hielo también se forma en tierra. Tras una noche despejada, la escarcha cubre alas y estabilizador aunque el aire ya esté por encima de 0 °C, y una capa fina y rugosa basta para degradar el perfil. No despegues con escarcha, hielo, nieve u otros depósitos sobre la estructura, salvo que el manual de vuelo lo permita^[Reglamento (UE) 2018/1976 (Part-SAO), SAO.OP.140.]: límpialos por completo antes del despegue. Lo mismo ocurre al revés tras un vuelo de onda: el planeador baja «empapado» de frío desde niveles muy negativos, y al entrar en el aire húmedo de capas bajas la cúpula puede cubrirse de escarcha o empañarse en pocos segundos, justo durante la aproximación. Ventila la cúpula y prevé ese efecto antes de iniciar el descenso final.
 
 ::: {.callout-warning title="Seguridad"}
 Al primer síntoma de engelamiento —escarcha en el borde del ala o cristales en la cúpula— actúa de inmediato:
 
-1. Gira 180° y sal de la zona de nubosidad.
-2. Inicia el descenso hacia niveles con temperatura positiva.
+1. Gira 180° y sal de la nube o de la zona de precipitación.
+2. Si el hielo viene de la nube, desciende hacia niveles con temperatura positiva. Si es **lluvia engelante** (FZRA), no cuentes con bajar: el aire cálido suele estar encima, y descender puede dejarte dentro de la capa bajo cero. Sal de la lluvia y, si no puedes, aterriza cuanto antes (capítulo 5).
 3. No esperes: el engelamiento se acelera a medida que más superficie queda cubierta.
 
 Un planeador con hielo estructural puede entrar en pérdida muy por encima de la velocidad habitual, sin ningún aviso previo de bataneo.
@@ -55,7 +57,7 @@ Un planeador con hielo estructural puede entrar en pérdida muy por encima de la
 
 ## Turbulencias de estela y orográficas
 
-  No todas las turbulencias nacen de la meteorología: algunas las generan las propias aeronaves, y otras se esconden al abrigo de las montañas.
+No todas las turbulencias nacen de la meteorología: algunas las generan las propias aeronaves, y otras se esconden al abrigo de las montañas.
 
 * **Estela turbulenta (wake turbulence):** Las aeronaves grandes —reactores pesados o turbohélices de gran tonelaje— desprenden de las puntas de sus alas dos vórtices poderosos que giran como tornillos. Estos vórtices descienden lentamente por debajo de la senda de vuelo y pueden persistir varios minutos en zonas con poco viento. Si un planeador cruza esa estela, el vuelco puede ser instantáneo y superar la capacidad de los mandos para corregirlo. En un aeródromo con tráfico mixto, espera siempre al menos 3 minutos tras el despegue o aterrizaje de una aeronave pesada antes de usar la misma pista (@fig-03-cap09-estela-turbulenta).
 * **Estela de helicópteros:** Los helicópteros generan flujos de aire extremadamente peligrosos debido a la enorme cantidad de energía concentrada por sus palas de rotor. Su peligro se divide en dos escenarios:
@@ -67,23 +69,31 @@ Un planeador con hielo estructural puede entrar en pérdida muy por encima de la
 
 * **Rotores (rotor turbulence):** A sotavento de una cordillera con viento fuerte, a baja altura se forma el **rotor**: un cilindro de aire en rotación caótica, a menudo invisible; con humedad, lo delatan las nubes de rotor (fractocúmulos). Es la contrapartida peligrosa de la onda de montaña: mientras en la onda se sube con suavidad, a baja cota bajo esa misma onda el rotor puede arrebatarte el control del planeador con una única ráfaga. Si haces un remolque en zona de onda, sigue al avión remolcador con precisión, aprieta el arnés y no te acerques a la zona de rotor si puedes evitarlo (@fig-03-cap09-flujo-crestas).
 
-![Flujo de aire sobre diferentes crestas.](imagenes/03-cap09-flujo-crestas.jpg){#fig-03-cap09-flujo-crestas}
+![Flujo de aire sobre diferentes relieves. **A**, cresta aislada y redondeada: el aire la remonta con suavidad y baja ondulando a sotavento, con algo de turbulencia tras la cima. **B**, borde de una meseta o escarpe: el flujo se despega en el borde y deja remolinos sobre la llanura superior, justo donde se vuela bajo. **C**, crestas sucesivas y agudas: se forman rotores entre una cresta y la siguiente, y el aire cae con fuerza por la ladera de sotavento.](imagenes/03-cap09-flujo-crestas.jpg){#fig-03-cap09-flujo-crestas}
 
 ## Cizalladura (Windshear) en el circuito final
 
-  La **cizalladura** (**windshear**) es un cambio brusco de velocidad o dirección del viento que afecta al planeador en un espacio muy corto. Para el velero en aproximación es uno de los peligros más traicioneros: actúa en segundos, sin advertencia visual previa. Aparece asociada a frentes activos, zonas de convergencia, **downbursts** e inversiones térmicas en capas bajas.
+La **cizalladura** (**windshear**) es un cambio brusco de velocidad o dirección del viento que afecta al planeador en un espacio muy corto. Para el velero en aproximación es uno de los peligros más traicioneros: actúa en segundos, sin advertencia visual previa. Aparece asociada a frentes activos, zonas de convergencia, **downbursts** e inversiones térmicas en capas bajas.
 
 * **Riesgo en final:** El planeador estima su energía de planeo sobre el viento de cara reinante. Si ese viento desaparece o gira a cola de forma súbita —lo que ocurre al cruzar una cizalladura— la velocidad aerodinámica (IAS) cae bruscamente, la sustentación se reduce y el planeador desciende de golpe. A escasa altura sobre el umbral no hay margen de recuperación: una pérdida de 10 kt de viento de cara en final puede acabar en un impacto contra el terreno (**crash landing**) en pocos segundos.
 * **Reventones y microrráfagas (Downbursts y microbursts):** Ligados sobre todo a la base de cumulonimbos que descargan lluvia intensa, pero también a cúmulos con virga (capítulo 5). El reventón (**downburst**) que afecta a menos de unos 4 km se llama microrráfaga (**microburst**). Estas masas de aire frío se desploman verticalmente hacia el suelo, donde se expanden horizontalmente provocando ráfagas radiales opuestas. Entrar en una microrráfaga durante la aproximación es extremadamente peligroso: primero el planeador experimenta una ganancia de sustentación engañosa por el viento de cara, para segundos después sufrir un hundimiento masivo por el aire descendente y el repentino viento de cola, que puede llevar a un aterrizaje forzado o accidente si no se tiene suficiente altitud y velocidad (@fig-03-cap09-cizalladura).
 
-![Reventón (**downburst**): el aire descendente se expande en superficie, y quien lo cruza en final pasa bruscamente de viento de cara a viento de cola](imagenes/03-cap09-cizalladura.jpg){#fig-03-cap09-cizalladura}
+![Reventón (**downburst**): el aire descendente se expande en superficie, y quien lo cruza en final pasa bruscamente de viento de cara a viento de cola. *(CORREGIR: el título dice «Micro ráfaga»; escribir «Microrráfaga», en una palabra.)*](imagenes/03-cap09-cizalladura.jpg){#fig-03-cap09-cizalladura .corregir}
+
+::: {.callout-warning title="Seguridad"}
+Contra la cizalladura en final no hay maniobra que lo arregle todo: lo que te salva es el margen. Tres pautas:
+
+1. **Aproxima con velocidad de sobra.** Con viento fuerte o racheado, o si sospechas cizalladura, suma a la velocidad de aproximación del manual de vuelo (AFM) la corrección por viento y racha que se estudia en el **Libro 6 — Procedimientos operativos**, capítulo 4.
+2. **No aproximes bajo virga, un chubasco o un frente de racha** que esté llegando al campo. Espera a que pase o, mientras tengas altura, vete a otro campo.
+3. **No regales la energía.** Si una microrráfaga te da al principio un repunte de velocidad y sustentación con el viento de cara, no bajes el morro para recuperar la senda ni abras más los aerofrenos: segundos después llega el hundimiento con viento de cola, y esa energía es la que te va a sostener. Si aun así el planeador se hunde, cierra los aerofrenos y mantén la velocidad.
+:::
 
 ::: {.postit}
 **Resumen del capítulo: peligros para el vuelo**
 
 * **Tormentas (Cb)**: La madre de todos los peligros. Jamás vueles bajo un Cb ni cerca de él (como orientación, al menos 20 NM de una tormenta severa). Turbulencia extrema, granizo y rayos. Si ves un yunque, da media vuelta.
 * **Ciclo de la tormenta**: tres fases. Desarrollo (cúmulo): ascendente dominante, sin lluvia. Madurez: ascendente y descendente juntas, granizo, rayos y **downburst** — la más peligrosa. Disipación: descendente dominante, la célula se deshace.
-* **Engelamiento**: El hielo destruye la aerodinámica y eleva la velocidad de pérdida sin aviso. Cuatro depósitos —escarcha (en rigor no es engelamiento: es sublimación), hielo opaco, mixto y claro—; el **clear ice** es el más peligroso por invisible e irregular. Mayor riesgo entre 0 y −15 °C. Ante hielo, sal de la nube y baja a aire cálido.
+* **Engelamiento**: El hielo destruye la aerodinámica y eleva la velocidad de pérdida sin aviso. Cuatro depósitos —escarcha (en rigor no es engelamiento: es sublimación), hielo opaco, mixto y claro—; el **clear ice** es el más peligroso por invisible e irregular. Mayor riesgo entre 0 y −15 °C. Ante hielo en nube, gira 180°, sal de ella y baja a aire cálido; en lluvia engelante, bajar puede no servir: sal de la lluvia o aterriza cuanto antes. En tierra, no despegues con escarcha o hielo sobre el planeador.
 * **Turbulencia**: La de estela de aviones pesados desciende lentamente y causa vuelco instantáneo (espera 3 minutos antes de usar la pista). El rotor de onda se forma a sotavento a baja cota, con rotación caótica y a menudo invisible.
-* **Cizalladura (Windshear)**: Cambio brusco de viento en tramo final. Puede tirarte al suelo (caída de velocidad de cara). Los **downbursts** (reventones) provocan primero viento de cara y luego un brusco hundimiento y viento de cola.
+* **Cizalladura (Windshear)**: Cambio brusco de viento en tramo final. Puede tirarte al suelo (caída de velocidad de cara). Los **downbursts** (reventones) provocan primero viento de cara y luego un brusco hundimiento y viento de cola. Defensa: velocidad de aproximación con margen por viento y racha, no aproximar bajo virga o un frente de racha, y no regalar la energía del repunte inicial.
 :::

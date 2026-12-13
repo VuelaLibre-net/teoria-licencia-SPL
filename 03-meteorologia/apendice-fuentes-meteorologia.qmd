@@ -2,6 +2,11 @@
 
 Esta relación reúne algunas de las herramientas de pronóstico meteorológico útiles para el piloto de planeador. Se clasifican según su coste (gratuitas o de pago) y su orientación (específicas para vuelo a vela o de uso general). Las funcionalidades y precios pueden variar; consulta con tu instructor y con cada sitio para información actualizada.
 
+**Fuente oficial**
+
+* **AEMET — Autoservicio Meteorológico Aeronáutico (AMA)**. Servicio oficial español: METAR, TAF, SIGMET, AIRMET, GAMET, mapas de tiempo significativo de niveles bajos (SWL), radar y satélite. Hay que registrarse como usuario aeronáutico. Es la base del briefing; no tiene capas específicas de onda, y las herramientas que siguen lo complementan.
+  [https://ama.aemet.es](https://ama.aemet.es)
+
 **Herramientas específicas para vuelo a vela — de pago**
 
 * **SkySight**. Probablemente la herramienta más completa y usada por pilotos de planeador. Incluye capas específicas de onda (amplitud, longitud de onda, posición del rotor), térmica, convergencia y viento en altura. Suscripción con prueba gratuita.
@@ -26,21 +31,16 @@ Esta relación reúne algunas de las herramientas de pronóstico meteorológico 
 * **EDL-Soaring**. Especializado en onda de montaña, con mapas interactivos que cubren España y Francia. Ofrece datos descargables en formato mbtiles para uso offline en aplicaciones de navegación (XCSoar, SeeYou, etc.).
   [https://www.edl-soaring.com/maps/](https://www.edl-soaring.com/maps/)
 
-**Fuente oficial**
-
-* **AEMET — Autoservicio Meteorológico Aeronáutico (AMA)**. Servicio oficial español: METAR, TAF, SIGMET, AIRMET, GAMET, mapas de tiempo significativo de niveles bajos (SWL), radar y satélite. Hay que registrarse como usuario aeronáutico. Es la base del briefing; no tiene capas específicas de onda, y las herramientas siguientes lo complementan.
-  [https://ama.aemet.es](https://ama.aemet.es)
-
 **Herramientas meteorológicas generales — gratuitas**
 
 * **Windy**. Visualización del viento en múltiples niveles de presión (850, 700, 500 hPa) con modelos ECMWF, GFS e ICON. Permite comprobar rápidamente si hay componente perpendicular a la sierra y comparar el consenso entre modelos. No modela onda específicamente.
   [https://www.windy.com](https://www.windy.com)
 
-* **Meteoblue**. Ofrece una capa de aviación ("AIR") con perfil vertical de viento y temperatura, y cobertura nubosa por capas. Útil como verificación cruzada rápida del perfil atmosférico.
+* **Meteoblue**. Ofrece una capa de aviación («AIR») con perfil vertical de viento y temperatura, y cobertura nubosa por capas. Útil como verificación cruzada rápida del perfil atmosférico.
   [https://www.meteoblue.com](https://www.meteoblue.com)
 
 * **Sondeos — Universidad de Wyoming**. Archivo mundial de radiosondeos con diagramas Skew-T. El sondeo de Madrid/Barajas (estación 08221) permite confirmar el perfil vertical de viento y estabilidad, clave para prever onda en el Sistema Central.
-  [https://weather.uwyo.edu/upperair/sounding.shtml](https://weather.uwyo.edu/upperair/sounding.shtml)
+  [https://weather.uwyo.edu/upperair/](https://weather.uwyo.edu/upperair/)
 
 **Qué buscar para pronóstico de onda**
 

@@ -18,7 +18,7 @@ tarjetas:
 
   - id: dia-post-frontal
     tipo: basica
-    anverso: ¿Por qué son tan buenos los días **post-frontales**?
+    anverso: ¿Por qué son tan buenos los días **postfrontales**?
     reverso: |
       **Excelente visibilidad por ausencia de calima, presión en aumento y
       fuerte calentamiento diurno**, con cúmulos de contornos definidos marcando
@@ -43,6 +43,34 @@ tarjetas:
 
       Tiempo revuelto, mezcla de nubes y precipitaciones. Poco aprovechable.
 
+  - id: oclusion-fria-y-calida
+    tipo: basica
+    anverso: ¿Cuándo es **fría** y cuándo **cálida** una oclusión?
+    reverso: |
+      **Fría, si el aire que llega detrás es más frío que el que había delante;
+      cálida, si es menos frío.**
+
+  - id: frente-estacionario
+    tipo: basica
+    anverso: ¿Qué es un **frente estacionario** y qué tiempo trae?
+    reverso: |
+      **La frontera entre dos masas de aire que no consiguen desplazarse una a
+      otra.**
+
+      Puede persistir días con lluvias y nieblas a lo largo de su eje. En el
+      mapa alterna triángulos azules y semicírculos rojos en lados opuestos.
+
+  - id: clasificacion-masas-de-aire
+    tipo: basica
+    anverso: ¿Con qué dos criterios se clasifican las **masas de aire**?
+    reverso: |
+      **Por la latitud de origen, que da la temperatura (tropical T, polar P,
+      ártica A), y por si se forman sobre continente (c, seca) o sobre mar
+      (m, húmeda).**
+
+      La polar marítima (Pm) entra con bases bajas por la costa y las sube al
+      calentarse sobre la Meseta.
+
   - id: masas-de-aire-temperatura-relativa
     tipo: basica
     anverso: ¿Qué determina si una masa de aire da térmicas?
@@ -54,16 +82,32 @@ tarjetas:
 
   - id: sera-5001-minimos-vfr
     tipo: basica
-    anverso: ¿Qué visibilidad mínima exige el VFR en **clase G** por debajo de 3.000 ft AMSL o 1.000 ft AGL (el mayor de los dos)?
+    anverso: ¿Qué visibilidad mínima exige el VFR en **clase G** a 3.000 ft AMSL o 1.000 ft AGL o por debajo (el mayor de los dos)?
     reverso: |
       **5 km, libre de nubes y con la superficie a la vista.**
 
       SERA permite rebajarla a 1.500 m a 140 kt o menos si lo prescribe la
       autoridad, pero en España no vale para planeadores (RD 1180/2018,
-      art. 30). Entrar en IMC sin habilitación instrumental incumple las
-      reglas del aire y es una causa clásica de accidente.
+      art. 30). Entrar en IMC volando en VFR incumple las reglas del aire y
+      es una causa clásica de accidente; volar dentro de una nube exige la
+      habilitación de vuelo en nube de la Part-SFCL, que en España no se
+      concede.
 
-      *Fundamento: SERA.5001; RD 1180/2018, art. 30.*
+      *Fundamento: SERA.5001; SERA.5005(a); SFCL.215; RD 1180/2018, art. 30.*
+    etiquetas: [Normativa]
+
+  - id: clase-g-por-encima-de-3000-ft
+    tipo: basica
+    anverso: En **clase G**, por encima de 3.000 ft AMSL o 1.000 ft AGL, ¿qué mínimos VMC se aplican?
+    reverso: |
+      **5 km de visibilidad por debajo de FL100 y 8 km a partir de FL100; en
+      los dos casos, 1.500 m de las nubes en horizontal y 1.000 ft en
+      vertical.**
+
+      Por debajo de ese umbral bastan 5 km, libre de nubes y con la superficie
+      a la vista.
+
+      *Fundamento: SERA.5001.*
     etiquetas: [Normativa]
 
   - id: despegar-con-visibilidad-marginal

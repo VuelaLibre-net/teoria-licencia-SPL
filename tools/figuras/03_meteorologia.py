@@ -380,6 +380,134 @@ def gradiente_isobaras():
 
 
 # --------------------------------------------------------------------------
+# cap02 — Circulación a través de una calle de nubes
+# --------------------------------------------------------------------------
+def _rodillo(ax, cx, cy, rx, ry, horario, color, lw=2.0, zorder=4):
+    """Dibuja un rodillo convectivo como dos arcos con punta en el sentido de giro.
+
+    Visto en corte, con el viento entrando en el plano del dibujo. `horario`
+    indica el sentido de giro tal como lo ve el lector.
+    """
+    from matplotlib.path import Path as MPath
+
+    # Cada arco cubre ~160° y deja un hueco para que se lea la punta.
+    tramos = [(96, 254), (276, 434)]
+    for a0, a1 in tramos:
+        ang = np.radians(np.linspace(a0, a1, 60))
+        if horario:
+            ang = ang[::-1]
+        xs = cx + rx * np.cos(ang)
+        ys = cy + ry * np.sin(ang)
+        camino = MPath(np.column_stack([xs, ys]))
+        ax.add_patch(mpatches.FancyArrowPatch(
+            path=camino,
+            arrowstyle="-|>,head_length=5.5,head_width=3.2",
+            color=color, lw=lw, zorder=zorder,
+        ))
+
+
+def _flecha_vertical(ax, x, y0, y1, color, zorder=6):
+    ax.annotate(
+        "", xy=(x, y1), xytext=(x, y0),
+        arrowprops=dict(arrowstyle="-|>,head_length=0.7,head_width=0.38",
+                        color=color, lw=3.0, shrinkA=0, shrinkB=0),
+        zorder=zorder,
+    )
+
+
+def calles_nubes():
+    """Corte transversal de dos calles de nubes: cuatro rodillos contrarrotatorios.
+
+    Fuente: FAA Glider Flying Handbook (FAA-H-8083-13B, 2024), cap. 9,
+    fig. 9-12 «Circulation across a cloud street»; `cap02-viento.qmd`.
+      * La capa convectiva tiene una altura H, limitada por una inversión.
+      * Entre dos calles hay unas 3H.
+      * Los rodillos alternan giro antihorario–horario–antihorario–horario:
+        suben juntos bajo cada hilera de cúmulos y bajan juntos en el claro.
+      * El viento sopla a lo largo de las calles (perpendicular al dibujo).
+    """
+    fig, ax = lienzo(0.52)
+    ax.set_aspect("auto")
+
+    H = 1.0
+    x_min, x_max = -0.62, 6.25
+    y_min, y_max = -0.40, 1.66
+
+    # Suelo y capa de inversión (techo de la capa convectiva).
+    ax.add_patch(mpatches.Rectangle(
+        (0, -0.12), 6.0, 0.12, facecolor=SUELO, edgecolor="none", zorder=1))
+    ax.plot([0, 6.0], [0, 0], color=ESTRUCTURA, lw=1.4, zorder=2)
+    ax.add_patch(mpatches.Rectangle(
+        (0, H), 6.0, 0.16, facecolor=BANDA_MEDIA, edgecolor="none", zorder=1))
+    ax.plot([0, 6.0], [H, H], color=ESTRUCTURA, lw=1.3, ls=(0, (5, 3)),
+            zorder=2)
+    ax.text(6.0, H + 0.08, t("Inversión: techo de la capa convectiva",
+                             "Inversion: top of the convective layer"),
+            fontsize=MENOR, color=ESTRUCTURA, fontweight="bold",
+            ha="right", va="center", zorder=6)
+
+    # Cúmulos de cada calle, con la cima frenada por la inversión.
+    for cx in (1.5, 4.5):
+        dibujar_cumulo(ax, cx=cx, base_y=0.80, ancho=1.15, alto=0.19,
+                       relleno=NUBE_CLARA, borde=ESTRUCTURA, lw=1.1, zorder=5)
+
+    # Cuatro rodillos: antihorario, horario, antihorario, horario.
+    for i, cx in enumerate((0.75, 2.25, 3.75, 5.25)):
+        _rodillo(ax, cx, 0.40, 0.60, 0.30, horario=bool(i % 2),
+                 color=SUSTENTACION, lw=1.8, zorder=4)
+
+    # Ascendencia bajo los cúmulos; descendencia en el claro y en los bordes.
+    for x in (1.5, 4.5):
+        _flecha_vertical(ax, x, 0.14, 0.70, SEGURA)
+    for x in (3.0,):
+        _flecha_vertical(ax, x, 0.70, 0.14, RESISTENCIA)
+    for x, etiqueta, color in (
+        (1.5, t("Ascendencia", "Lift"), SEGURA),
+        (3.0, t("Descendencia", "Sink"), RESISTENCIA),
+        (4.5, t("Ascendencia", "Lift"), SEGURA),
+    ):
+        ax.text(x, -0.24, etiqueta, fontsize=MENOR, fontweight="bold",
+                color=color, ha="center", va="center", zorder=6)
+
+    # Cota H (altura de la capa convectiva).
+    ax.annotate("", xy=(-0.22, H), xytext=(-0.22, 0),
+                arrowprops=dict(arrowstyle="<|-|>,head_length=0.45,head_width=0.22",
+                                color=ESTRUCTURA, lw=1.2, shrinkA=0, shrinkB=0))
+    ax.text(-0.36, H / 2, "H", fontsize=CUERPO + 2, fontweight="bold",
+            color=ESTRUCTURA, ha="center", va="center")
+
+    # Cota ≈ 3H entre calles.
+    y_cota = H + 0.36
+    for x in (1.5, 4.5):
+        ax.plot([x, x], [H + 0.22, y_cota + 0.06], color=ESTRUCTURA, lw=0.9,
+                zorder=3)
+    ax.annotate("", xy=(4.5, y_cota), xytext=(1.5, y_cota),
+                arrowprops=dict(arrowstyle="<|-|>,head_length=0.45,head_width=0.22",
+                                color=ESTRUCTURA, lw=1.2, shrinkA=0, shrinkB=0))
+    ax.text(3.0, y_cota, t("≈ 3H entre calles", "≈ 3H between streets"),
+            fontsize=CUERPO, fontweight="bold", color=ESTRUCTURA,
+            ha="center", va="center",
+            bbox=dict(boxstyle="round,pad=0.22", fc=FONDO, ec="none"),
+            zorder=6)
+
+    # Viento entrando en el plano del dibujo (cola de flecha: ⊗).
+    # Se dibuja con marcadores, en puntos de pantalla, para que el círculo no
+    # se deforme con la escala distinta de los dos ejes.
+    vx, vy = -0.08, y_cota
+    ax.plot([vx], [vy], "o", ms=15, mfc=FONDO, mec=ESTRUCTURA, mew=1.4,
+            zorder=6)
+    ax.plot([vx], [vy], "x", ms=9, mec=ESTRUCTURA, mew=1.4, zorder=7)
+    ax.text(vx + 0.21, vy, t("Viento a lo largo\nde las calles",
+                             "Wind along\nthe streets"),
+            fontsize=MENOR, color=TEXTO, ha="left", va="center", zorder=6)
+
+    ax.set_xlim(x_min, x_max)
+    ax.set_ylim(y_min, y_max)
+
+    return guardar(fig, destino("03-cap02-calles-nubes.png"))
+
+
+# --------------------------------------------------------------------------
 # cap03 — Cálculo gráfico de la base de los cúmulos (DALR, Td, NCA)
 # --------------------------------------------------------------------------
 def base_cumulos_dalr_nca():
@@ -390,7 +518,11 @@ def base_cumulos_dalr_nca():
       * Burbuja (DALR −3 °C/1.000 ft): (26 °C, 0 ft) → (14 °C, 4.000 ft).
       * Punto de rocío (−0,5 °C/1.000 ft): (16 °C, 0 ft) → (14 °C, 4.000 ft).
       * Burbuja saturada (SALR −1,5 °C/1.000 ft): (14 °C, 4.000 ft) → (9,5 °C, 7.000 ft).
-      * Ambiente ilustrativo (más frío que la burbuja): (24 °C, 0) → (10 °C, 4.000) → (2 °C, 7.000).
+      * Ambiente ilustrativo: parte de la temperatura en tierra (26 °C, la del METAR) y se
+        enfría más deprisa que la burbuja en los primeros cientos de pies, como sobre el
+        suelo recalentado de un día de térmicas: (26 °C, 0) → (22 °C, 600) → (10 °C, 4.000)
+        → (2 °C, 7.000). Corregido el 13-12-2026 (auditoría dic. 2026, PED-04): antes
+        partía de 24 °C, 2 °C por debajo de la T del ejemplo, sin explicarlo.
     """
     fig, ax = lienzo(0.72)
     ax.set_axis_on()
@@ -404,7 +536,7 @@ def base_cumulos_dalr_nca():
                    relleno=NUBE_CLARA, borde=ESTRUCTURA, lw=1.2, zorder=3)
 
     # Curvas exactas.
-    ax.plot([24.0, 10.0, 2.0], [0, 4000, 7000],
+    ax.plot([26.0, 22.0, 10.0, 2.0], [0, 600, 4000, 7000],
             color=AMBIENTE, lw=1.9, ls="-.", zorder=3)
     ax.plot([16.0, 14.0], [0, 4000],
             color=SEGURA, lw=2.3, ls=(0, (5, 2.5)), zorder=4)
@@ -699,8 +831,12 @@ def familias_nubes_perfil():
             fontsize=MENOR, color=TEXTO, ha="center", va="top", zorder=6)
 
     # Nimboestratos: rotulado en el piso medio (debajo de 5 km), base baja con lluvia.
-    dibujar_cumulo(ax, cx=5.65, base_y=1.45, ancho=1.65, alto=2.15,
-                   relleno=NUBE_OSCURA, borde=ESTRUCTURA, lw=1.1, zorder=4)
+    # Capa gruesa, gris y difusa, de techo casi plano: es estratiforme, no
+    # cumuliforme (auditoría dic. 2026, COH-05: antes tenía silueta de cúmulo).
+    ax.add_patch(mpatches.FancyBboxPatch(
+        (4.80, 1.45), 1.70, 2.08,
+        boxstyle="round,pad=0,rounding_size=0.32",
+        facecolor=NUBE_OSCURA, edgecolor=ESTRUCTURA, lw=1.1, zorder=4))
     _dibujar_lluvia(ax, 5.05, 6.25, 1.42, 0.12, n=6, color=SUSTENTACION)
     ax.text(5.65, 3.80, t("Nimboestratos\n(Ns)", "Nimbostratus\n(Ns)"),
             fontsize=MENOR, color=TEXTO, fontweight="bold",
@@ -828,13 +964,13 @@ def sigwx_anotado():
         ("B",
          t("Festón azul — zona de nubosidad (no es un frente):",
            "Blue scalloped line — cloud area (not a front):"),
-         t("cima/base en hectopiés AMSL (030 = 3.000 ft, 080 = 8.000 ft); OVC = 8 octas.",
-           "top/base in hundreds of ft AMSL (030 = 3,000 ft, 080 = 8,000 ft); OVC = 8 oktas.")),
+         t("hectopiés AMSL: 030–080 = cimas de 3.000 a 8.000 ft; 005–040 = bases de 500 a 4.000 ft.",
+           "hundreds of ft AMSL: 030–080 = tops 3,000–8,000 ft; 005–040 = bases 500–4,000 ft.")),
         ("C",
          t("Visibilidad reducida y niebla (LCA = local; 09/12 = horas UTC):",
            "Reduced visibility and fog (LCA = local; 09/12 = UTC window):"),
-         t("V1 < 1.000 m; V5 = 1.000–5.000 m; «=» bruma, «≡» niebla y FZFG niebla engelante.",
-           "V1 < 1,000 m; V5 = 1,000–5,000 m; “=” mist, “≡” fog and FZFG freezing fog.")),
+         t("V1 < 1.000 m; V5 = 1.000 a < 5.000 m; «=» neblina, «≡» niebla; FZFG niebla engelante.",
+           "V1 < 1,000 m; V5 = 1,000 to < 5,000 m; “=” mist, “≡” fog; FZFG freezing fog.")),
         ("D",
          t("Isoterma de 0 °C (en centenas de pies AMSL):",
            "0 °C isotherm (in hundreds of feet AMSL):"),
@@ -873,6 +1009,7 @@ def sigwx_anotado():
 FIGURAS = {
     "atmosfera-isa": atmosfera_isa,
     "gradiente-isobaras": gradiente_isobaras,
+    "calles-nubes": calles_nubes,
     "base-cumulos": base_cumulos_dalr_nca,
     "familias-nubes": familias_nubes_perfil,
     "sigwx": sigwx_anotado,

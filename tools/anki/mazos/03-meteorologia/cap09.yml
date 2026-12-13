@@ -42,8 +42,10 @@ tarjetas:
     tipo: basica
     anverso: Al primer síntoma de **engelamiento**, ¿qué se hace?
     reverso: |
-      1. **Gira 180°** y sal de la nubosidad.
-      2. **Desciende** hacia niveles con temperatura positiva.
+      1. **Gira 180°** y sal de la nube o de la precipitación.
+      2. En nube, **desciende** hacia niveles con temperatura positiva. En
+         **lluvia engelante** (FZRA) el aire cálido suele estar encima y bajar
+         puede no servir: sal de la lluvia o aterriza cuanto antes.
       3. **No esperes**: se acelera según se cubre más superficie.
 
       Un planeador con hielo estructural entra en pérdida muy por encima de la
@@ -66,6 +68,29 @@ tarjetas:
 
       La cizalladura es un cambio brusco de viento en final; la caída de
       velocidad de cara puede tirarte al suelo.
+
+  - id: defensa-ante-cizalladura-en-final
+    tipo: basica
+    anverso: ¿Cómo te defiendes de la **cizalladura** y de una **microrráfaga** en final?
+    reverso: |
+      1. **Velocidad de aproximación con margen** por viento y racha (AFM y
+         corrección del circuito).
+      2. **No aproximes** bajo virga, un chubasco o un frente de racha.
+      3. **No regales la energía** del repunte inicial con viento de cara: no
+         bajes el morro ni abras más aerofrenos; después llega el hundimiento.
+    etiquetas: [Seguridad]
+
+  - id: escarcha-en-tierra
+    tipo: basica
+    anverso: Amanece con **escarcha** sobre las alas. ¿Puedes despegar?
+    reverso: |
+      No. Hay que limpiar por completo escarcha, hielo o nieve antes del
+      despegue, salvo que el manual de vuelo lo permita: una capa fina y
+      rugosa basta para degradar el perfil.
+    extra: |
+      Tras un vuelo de onda, la cúpula fría puede escarcharse o empañarse al
+      bajar a aire húmedo, justo en la aproximación.
+    etiquetas: [Seguridad]
 
 
 # ==========================================================================

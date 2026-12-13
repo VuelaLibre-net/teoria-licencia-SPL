@@ -9,6 +9,29 @@ libro: 03-meteorologia
 capitulo: 5
 titulo: "Precipitación"
 tarjetas:
+  - id: como-se-forma-la-precipitacion
+    tipo: basica
+    anverso: ¿Por qué dos caminos crecen las gotículas de una nube hasta precipitar?
+    reverso: |
+      **Proceso de Bergeron**: en nubes que superan el nivel de congelación,
+      los cristales de hielo crecen a costa de las gotículas superenfriadas.
+      **Coalescencia**: en nubes cálidas, las gotas crecen chocando y
+      uniéndose.
+
+  - id: nube-y-tipo-de-precipitacion
+    tipo: basica
+    anverso: ¿Qué tipo de precipitación da cada tipo de nube?
+    reverso: |
+      **Estratiformes (Ns, As): continua. Convectivas (Cu de gran desarrollo,
+      Cb): chubascos. Estratos bajos: llovizna.**
+
+  - id: granulos-de-hielo
+    tipo: basica
+    anverso: ¿Qué indican los **gránulos de hielo** que llegan al suelo?
+    reverso: |
+      **Que por encima hay lluvia engelante.**
+    etiquetas: [Seguridad]
+
   - id: lluvia-y-rendimiento
     tipo: basica
     anverso: ¿Qué le hace la **lluvia** a un planeador?
@@ -40,8 +63,9 @@ tarjetas:
       **Gotas superenfriadas que se congelan al impactar: el hielo se acumula en
       segundos, pesa y deforma el perfil.**
 
-      Es una emergencia grave. Sal de la zona de inmediato, normalmente
-      cambiando de altitud.
+      Es una emergencia grave. Sal de la zona de inmediato **girando 180° hacia
+      donde no llueve**: el aire cálido suele estar encima, y descender puede no
+      sacarte de la capa bajo cero. Si no puedes salir, aterriza cuanto antes.
 
   - id: virga
     tipo: basica

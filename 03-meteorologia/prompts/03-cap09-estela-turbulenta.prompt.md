@@ -30,7 +30,7 @@ master_editable: ""
 
 Descargada el 11-12-2026 desde el archivo oficial NASA Image eXchange en Internet Archive (`https://archive.org/download/NIX-EL-1996-00130/EL-1996-00130.jpg`, identificador NASA `L90-5919` / `EL-1996-00130`, dominio público). Se recorta únicamente la banda blanca inferior de catálogo de 86 px que llevaba texto en inglés y el logotipo de la NASA, conservando íntegra la fotografía original (1.536×1.249 px, JPEG sRGB sin EXIF) para ambas ediciones. Crédito incluido en ambos pies.
 
-## Qué falla en la figura actual
+## Qué fallaba en la figura anterior
 
 * El pie la atribuía a un «Estudio de la NASA», pero la imagen (un biplano y dos anillos de humo naranja sobre una pista de hierba con manga) no es la foto de la NASA y parece una recreación. No se sabe de dónde salió.
 

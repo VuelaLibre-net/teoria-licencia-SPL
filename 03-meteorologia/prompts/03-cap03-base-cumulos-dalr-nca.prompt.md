@@ -25,13 +25,13 @@ master_editable: "tools/figuras/03_meteorologia.py"
 
 **Qué enseña.** Cómo se calcula la base de los cúmulos con el DALR y el punto de rocío, y por qué sale la regla (T − T~rocío~) × 400. Texto en `cap03-termodinamica.qmd`, «Gradientes adiabáticos y la base de las nubes».
 
-**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75) por la versión generada por código en `tools/figuras/03_meteorologia.py` (pasa de `.jpg` a `.png`, con `width="100%"`); se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (TEC-01, hallazgo alto). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
+**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75) por la versión generada por código en `tools/figuras/03_meteorologia.py` (pasa de `.jpg` a `.png`, con `width="100%"`); se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (TEC-01, hallazgo alto). El 13 de diciembre de 2026 (auditoría dic. 2026, PED-04) la curva del ambiente pasa a partir de 26 °C, la temperatura en tierra del ejemplo, en lugar de 24 °C. Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
 
 ## Procedencia
 
-Dibujada por código con `tools/figuras/03_meteorologia.py` (`base-cumulos`) y `tools/figuras/estilo.py` (Libertinus Sans, 330 ppp, ancho fijo 15 cm). Curvas exactas: burbuja seca DALR de (26 °C, 0 ft) a (14 °C, 4.000 ft), tramo saturado SALR a (9,5 °C, 7.000 ft), punto de rocío de (16 °C, 0 ft) a (14 °C, 4.000 ft) y curva de ambiente más fría (24 → 10 → 2 °C). Se añade la cota «14 °C» en el cruce NCA para facilitar la lectura. Sin desviaciones respecto al encargo.
+Dibujada por código con `tools/figuras/03_meteorologia.py` (`base-cumulos`) y `tools/figuras/estilo.py` (Libertinus Sans, 330 ppp, ancho fijo 15 cm). Curvas exactas: burbuja seca DALR de (26 °C, 0 ft) a (14 °C, 4.000 ft), tramo saturado SALR a (9,5 °C, 7.000 ft), punto de rocío de (16 °C, 0 ft) a (14 °C, 4.000 ft) y curva de ambiente que parte de la temperatura en tierra y se enfría más deprisa que la burbuja junto al suelo (26 → 22 °C a 600 ft → 10 → 2 °C). Se añade la cota «14 °C» en el cruce NCA para facilitar la lectura. Sin desviaciones respecto al encargo.
 
-## Qué falla en la figura actual
+## Qué fallaba en la figura anterior
 
 * La línea «Temperatura ambiente (T)» sale de 13 °C en el suelo, no de 26 °C como dice el recuadro.
 * La burbuja llega al NCA a 0 °C; con el DALR debería estar a 26 − 3 × 4 = 14 °C. Así queda más fría que el ambiente (0 °C frente a 7 °C): una atmósfera estable, sin cúmulo.
@@ -50,7 +50,7 @@ Genera una ilustración didáctica para un manual teórico de piloto de planeado
 
 Tipo de figura: gráfico de líneas temperatura-altura.
 Objetivo didáctico: la burbuja se enfría 3 °C/1.000 ft y su punto de rocío 0,5 °C/1.000 ft; se juntan a 2,5 °C/1.000 ft y donde coinciden está la base del cúmulo.
-Composición: eje horizontal «Temperatura (°C)» de 0 a 30; eje vertical «Altura sobre el aeródromo (ft)» de 0 a 7.000. Recta roja continua de la burbuja: de (26 °C, 0 ft) a (14 °C, 4.000 ft), y por encima, más tendida, hasta (9,5 °C, 7.000 ft). Recta verde discontinua del punto de rocío: de (16 °C, 0 ft) a (14 °C, 4.000 ft). Línea gris de la curva de estado del ambiente: de (24 °C, 0 ft) a (10 °C, 4.000 ft) y (2 °C, 7.000 ft), siempre más fría que la burbuja por encima de 4.000 ft. Línea horizontal discontinua navy a 4.000 ft rotulada «Base del cúmulo (NCA)». Un cúmulo pequeño dibujado encima de esa línea. Recuadro: «T = 26 °C, Td = 16 °C. (26 − 16) × 400 = 4.000 ft».
+Composición: eje horizontal «Temperatura (°C)» de 0 a 30; eje vertical «Altura sobre el aeródromo (ft)» de 0 a 7.000. Recta roja continua de la burbuja: de (26 °C, 0 ft) a (14 °C, 4.000 ft), y por encima, más tendida, hasta (9,5 °C, 7.000 ft). Recta verde discontinua del punto de rocío: de (16 °C, 0 ft) a (14 °C, 4.000 ft). Línea gris de la curva de estado del ambiente: de (26 °C, 0 ft) a (22 °C, 600 ft), (10 °C, 4.000 ft) y (2 °C, 7.000 ft), siempre más fría que la burbuja por encima del suelo. Línea horizontal discontinua navy a 4.000 ft rotulada «Base del cúmulo (NCA)». Un cúmulo pequeño dibujado encima de esa línea. Recuadro: «T = 26 °C, Td = 16 °C. (26 − 16) × 400 = 4.000 ft».
 Etiquetas visibles exactas: «Burbuja: −3 °C por cada 1.000 ft (DALR)», «Burbuja saturada: unos −1,5 °C por cada 1.000 ft (SALR)», «Punto de rocío: −0,5 °C por cada 1.000 ft», «Ambiente», «Base del cúmulo (NCA)», «Se acercan 2,5 °C por cada 1.000 ft», «Temperatura (°C)», «Altura sobre el aeródromo (ft)».
 Datos técnicos verificados: DALR 3 °C/1.000 ft; punto de rocío 0,5 °C/1.000 ft; SALR de 1,2 a 3 °C/1.000 ft, unos 1,5 cerca de la superficie en aire templado (FAA AC 00-6B, §11.2-11.3). La curva del ambiente es ilustrativa: sólo tiene que quedar por debajo de la burbuja.
 

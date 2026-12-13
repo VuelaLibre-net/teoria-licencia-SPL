@@ -171,6 +171,100 @@ rompe la compilación.
   2026, `QGQE70LEMM`), cuya nota al pie autoriza su uso y reproducción citando a AEMET; sin la
   marca ni la nota del pie. Con esta entrega se retira el filtro `figura-corregir.lua` de
   `_quarto.yml` al no quedar ninguna figura marcada en el libro 03. Hallazgo TEC-05; issue #75.
+* **cap02, calles de nubes** — la figura tenía rotas las flechas de los cuatro rodillos: cada arco
+  llevaba dos puntas enfrentadas y ninguno giraba. Se rehace por código (`03-cap02-calles-nubes.png`)
+  con los rodillos girando en sentidos alternos, ascendencia bajo cada hilera de cúmulos y
+  descendencia en el claro, y el texto explica qué son la altura *H* de la capa convectiva, la
+  inversión que la limita y la separación de unas *3H* entre calles. Hallazgo TEC-02 de la auditoría
+  de diciembre de 2026.
+* **cap03 y Glosario, CAPE** — decía que 0 J/kg es «estabilidad absoluta», y no lo es: puede haber
+  buenas térmicas secas. Ahora el CAPE es el área **positiva** entre el nivel de convección libre
+  (LFC) y el nivel de equilibrio (EL), y la escala tiene las cinco bandas del NWS sin huecos. Hallazgo
+  TEC-03 de la auditoría de diciembre de 2026.
+* **cap05, cap09, Glosario y Anki, engelamiento y lluvia engelante** — el resumen del cap05 y su
+  tarjeta mandaban salir de la lluvia engelante «cambiando de altitud», y el cap09, su resumen, su
+  tarjeta y el Glosario daban como remedio general descender a aire cálido. Todos dicen ya lo mismo
+  que el cuerpo del cap05: girar 180° para salir de la nube o de la lluvia; en la lluvia engelante el
+  aire cálido suele estar encima y descender puede no servir, así que si no se puede salir hay que
+  aterrizar cuanto antes. Hallazgo COH-01 de la auditoría de diciembre de 2026.
+* **cap06, frente cálido** — el apartado se titulaba «Frentes cálidos y subsidencia pre-frontal»,
+  justo lo contrario de lo que ocurre: delante del frente el aire cálido asciende. Pasa a «Frentes
+  cálidos y nubosidad estratiforme». Hallazgo TEC-04 de la auditoría de diciembre de 2026.
+* **cap06 y Anki, IMC y vuelo en nube** — hablaba de «habilitación de vuelo instrumental», que no
+  existe para el planeador. Ahora dice que entrar en IMC volando en VFR incumple SERA y que volar en
+  nube exige la habilitación de vuelo en nube de la Part-SFCL (SFCL.215), con el motor parado y la
+  instrumentación de la Part-SAO, y que en España no se concede; también en el Glosario. Las citas
+  pasan a notas al pie. Hallazgo NOR-01 de la auditoría de
+  diciembre de 2026.
+* **cap10, sondeo: techo térmico y LCL** — medía la calidad del día por cuánto sobresale el techo
+  seco por encima del LCL, y daba un LCL de 3.000 m con techo a 4.000 como día de calles. La capa
+  aprovechable va del terreno al más bajo de los dos niveles; por encima del LCL la parcela sigue la
+  adiabática saturada dentro de la nube. El ejemplo se apoya ahora en la figura del propio capítulo.
+  Hallazgo TEC-05 de la auditoría de diciembre de 2026.
+* **cap01, caída de la presión con la altura** — la regla de 1 hPa cada 27–30 ft se daba como
+  válida a cualquier altura. Ahora se ve que no es lineal (27, 30, 37 y 48 ft por hPa a 0, 5.000,
+  10.000 y 18.000 ft) y que la regla vale hasta unos 5.000–6.000 ft. También en el resumen y en
+  Anki. Hallazgo PED-03 de la auditoría de diciembre de 2026.
+* **cap02, Buys Ballot y efecto Foehn** — la ley no se cumple «siempre»: vale para el viento
+  sinóptico, lejos del suelo y de las brisas. El ejemplo del Foehn pasa a unidades métricas, con el
+  balance 15 → 10 → 2,5 → 22,5 °C y remisión al capítulo 3; la figura del Foehn lleva la marca «EN
+  REVISIÓN» y «a barlovento» sustituye a «al norte». Hallazgos PED-04 y COH-02 de la auditoría de
+  diciembre de 2026.
+* **cap03, base de los cúmulos y figuras** — la curva del ambiente de la figura de la base de los
+  cúmulos, redibujada por código, ya no corta la de la parcela antes de la base; el pie explica qué
+  representa. El ejemplo dice que los 4.000 ft son sobre el aeródromo (AGL), el SALR varía con la
+  temperatura, el TT de tormentas aisladas va de 44 a 47 y la hora de aterrizaje es orientativa, en
+  hora local y antes del disparo convectivo. La figura de la estabilidad lleva la marca «EN
+  REVISIÓN» (escribe «3,000 ft»). Hallazgos PED-04, PED-05, TEC-06 y ED-01c de la auditoría de
+  diciembre de 2026.
+* **cap04, figuras de nubes y onda** — el nimboestrato de la figura de las familias de nubes,
+  redibujada por código, era un cúmulo: pasa a una capa gruesa estratiforme. El pie de la figura
+  dice diez géneros en tres pisos; la figura de la onda tiene guía de lectura y marca «EN REVISIÓN»
+  (rotula «CCLS» por «CCSL» y una leyenda de temperatura espuria); y el recuadro de seguridad avisa
+  del rotor invisible bajo la onda azul. Hallazgo COH-05 de la auditoría de diciembre de 2026.
+* **cap05, cap06, cap07 y cap08, matices técnicos** — la frase de la lluvia y el perfil se precisa;
+  la tabla de masas de aire incluye la polar marítima y su modificación continental; la vaguada
+  sobresale desde la baja hacia presiones más altas; el aviso del anticiclón distingue verano e
+  invierno; y la onda pirenaica se sitúa en Santa Cilia y Jaca, la Cerdaña y Lumbier, con las
+  convergencias junto a las térmicas y el rotor en la ladera de sotavento. Hallazgos TEC-06, TEC-07
+  y PED-05 de la auditoría de diciembre de 2026.
+* **cap09, nube estante, pie del flujo sobre crestas y escarcha en tierra** — la nube del borde del
+  Cb es la nube estante (*shelf cloud*), y sólo a veces una *roll cloud* desprendida; el pie explica
+  los paneles A, B y C; y se añade que no se despega con escarcha, hielo o nieve sobre el planeador
+  salvo que el AFM lo permita (SAO.OP.140, en nota), con la escarcha de cúpula tras un vuelo de onda.
+  Resumen y tarjeta nueva. Hallazgos TEC-07, COH-05 y NOR-03 de la auditoría de diciembre de 2026.
+* **cap10, TAF, CAVOK y obligación del briefing** — con un 50 % de probabilidad el cambio se cifra
+  con `BECMG`, `TEMPO` o `FM`; CAVOK exige también la ausencia de fenómenos significativos y no dice
+  nada del viento ni de la turbulencia; el METAR de ejemplo es *no-go* para el vuelo térmico o de
+  distancia, no para cualquier vuelo; se añade el `TAF AMD`; y las obligaciones se citan bien, en
+  nota: estudiar los pronósticos lejos del aeródromo (SERA.2010(b)), asegurarse de que la
+  meteorología permite completar el vuelo (SAO.OP.120(b)) y no iniciarlo ni seguirlo sin un lugar
+  seguro donde aterrizar (SAO.OP.135). También en Anki. Hallazgos TEC-08, PED-05, NOR-03 y COH-03 de
+  la auditoría de diciembre de 2026.
+* **cap10, figuras SWL y del sondeo** — las leyendas B y C del mapa SWL, por código, distinguen
+  cimas (030–080) y bases (005–040), y dan V5 de 1.000 a menos de 5.000 m y «=» como neblina; el pie
+  avisa de que esa jornada no tenía frentes. La captura del sondeo lleva la marca «EN REVISIÓN»
+  (tiene rótulos deformados) y el pie aclara que las alturas son AMSL. Hallazgo COH-05 de la
+  auditoría de diciembre de 2026.
+* **Glosario, nueve entradas** — la distancia a un Cb severo (20 NM, orientativa); el frente cálido
+  con posibles Cb embebidos y sin «cirros descendentes»; el granizo que daña desde algo más de 1 cm;
+  la brisa anabática en las laderas soleadas; el LCL y el NCA como altura sobre el terreno; la
+  turbulencia y el fin de las térmicas en la línea de convergencia; el SALR variable; «Estabilidad
+  condicional» pasa a «Inestabilidad condicional»; y la errata «e engelamiento» del SIGWX. Hallazgo
+  COH-04 de la auditoría de diciembre de 2026.
+* **Apéndice de fuentes y bibliografía** — la fuente oficial (AMA de AEMET) encabeza el apéndice;
+  el enlace de los sondeos de Wyoming apunta a su página vigente; y la bibliografía cita el
+  *Aviation Weather Handbook* (FAA-H-8083-28A, 2024), que reúne las circulares AC 00-6B y AC 00-24C.
+  Hallazgo TEC-09 de la auditoría de diciembre de 2026.
+* **cap03 a cap10 y Glosario, matices técnicos breves** — se añaden la estabilidad neutra, el
+  papel del nivel de convección libre (LFC) en la inestabilidad condicional, las inversiones de
+  radiación y de subsidencia y cifras orientativas del LI (cap03); la calima frente a `DU` y `FU`, y
+  el viento flojo que necesita la niebla de radiación (cap04); las gotas grandes superenfriadas
+  (SLD) de la lluvia engelante frente a las gotículas de nube (cap05); la notación internacional
+  `cT`, `mT`, `cP`, `mP` y `cA` (cap06); «fuerte estabilidad, con inversión junto al suelo» en lugar
+  de «estabilidad absoluta» (cap07); la Península y Baleares en la celda de Ferrel y Canarias en la
+  de Hadley (cap08); `VVnnn` en centenas de pies y `A2992` en inHg (cap10); y la expansión de GAMET,
+  que no es oficial (cap10 y Glosario). Hallazgo ED-01e de la auditoría de diciembre de 2026.
 
 ### Añadido
 
@@ -190,6 +284,35 @@ rompe la compilación.
   añade un bloque propio del libro 03 (Parte MET del Reglamento 2017/373, AIP GEN 3.5, Atlas de
   Nubes de la OMM, circulares de la FAA, manual AWS/TR-79/006 y Atlas Nacional de España). Hallazgo
   COH-07 de la auditoría del libro 03.
+* **cap06 y Anki, mínimos VMC en clase G por encima de 3.000 ft** — 5 km por debajo de FL100 y 8 km
+  a partir de FL100, con 1.500 m y 1.000 ft de separación con las nubes; el umbral bajo se expresa
+  con su frontera inclusiva («a 3.000 ft AMSL o por debajo»). Tarjeta nueva. Hallazgo NOR-02 de la
+  auditoría de diciembre de 2026.
+* **cap09 y Anki, defensa ante la cizalladura en final** — un recuadro de *Seguridad* con tres
+  pautas: velocidad de aproximación con margen por viento y racha (Libro 6, cap. 4), no aproximar
+  bajo virga o un frente de racha, y no regalar la energía del repunte inicial de una microrráfaga.
+  Resumen y tarjeta nueva. Hallazgo PED-01 de la auditoría de diciembre de 2026.
+* **cap10, ejemplos de TAF y de AIRMET y briefing prevuelo** — un TAF de 24 horas decodificado grupo
+  a grupo (`BECMG`, `TEMPO`, `PROB30 TEMPO`) con su decisión de vuelo, un AIRMET del FIR de Madrid
+  decodificado y un briefing prevuelo en cinco pasos. Hallazgo PED-02 de la auditoría de diciembre
+  de 2026.
+* **cap01 a cap10, resúmenes y Anki** — los post-it recogen lo que el cuerpo ya explicaba y no
+  resumían: composición, tropopausa y altitudes de presión y densidad (cap01); dirección y racha,
+  *veering* y *backing*, variación diurna, brisa terrestre, calles de nubes y convergencias
+  (cap02); diez géneros en tres pisos, `FG`/`BR`/`HZ` y el rotor invisible (cap04); formación y
+  tipos de precipitación y gránulos de hielo (cap05); oclusión fría y cálida, frente estacionario y
+  clasificación de masas (cap06); el invierno (cap08, que además dice «tormentas de evolución»); y
+  radar, satélite, mapas y el carácter «más allá del examen» de los sondeos (cap10). Tarjetas nuevas
+  sin renombrar ningún `id`, y las de índices de sondeo llevan la etiqueta de «más allá del
+  examen». Hallazgos COH-03 y SYL-01 a SYL-03 de la auditoría de diciembre de 2026.
+* **cap02, dirección, unidades y racha del viento** — cómo se da la dirección (de dónde viene), las
+  unidades, la racha, el *veering* y el *backing*, la variación diurna y la brisa terrestre.
+  Hallazgo SYL-01 de la auditoría de diciembre de 2026.
+* **cap03, proceso adiabático** — un párrafo explica qué es antes de clasificar la estabilidad.
+  Hallazgo PED-04 de la auditoría de diciembre de 2026.
+* **Glosario, nueve entradas** — Calima, Coriolis, IMC, QFE, Restitución, Subsidencia, SWL, TAS y
+  VFR, que los capítulos usaban sin definir. QFE, TAS y VFR copian la definición de los libros 01 y
+  09. Hallazgo ED-01f de la auditoría de diciembre de 2026.
 
 ### Cambiado
 
@@ -223,6 +346,35 @@ rompe la compilación.
   totalmente estable»; el ciclo de la tormenta (cap09), con cuatro fases; y la estela (cap09), que no es la foto de la NASA
   que decía su pie. Al sustituir cada figura se quitan la marca y la nota. Hallazgos TEC-01, TEC-04,
   TEC-05, TEC-06, PED-01, TEC-16, TEC-19, COH-04 y COH-05 de la auditoría del libro 03.
+* **cap02, figura del ciclo anabático y catabático: marca «EN REVISIÓN»** — el panel diurno dibuja la
+  térmica subiendo por el centro frío del valle, donde de día hay subsidencia, y llama «lift» a las
+  térmicas. Lleva la marca y la nota *(CORREGIR: …)* hasta que se rehaga, y vuelve a activarse el
+  filtro `figura-corregir.lua` en `_quarto.yml`. Hallazgo TEC-01 de la auditoría de diciembre de
+  2026; issue #90.
+* **cap06, identificador del frente ocluido** — la figura del frente ocluido se identificaba como
+  `tipos-frentes`; pasa a `#fig-03-cap06-frente-ocluido`. Hallazgo ED-01f de la auditoría de
+  diciembre de 2026.
+* **cap07, lista de las estaciones (maqueta)** — faltaba la línea en blanco antes de la lista, que
+  salía como un párrafo corrido en el PDF. Hallazgo MAQ-01 de la auditoría de diciembre de 2026.
+* **Erratas, léxico y tuteo** — «inicie» pasa a «inicia» (única fuga al trato de usted);
+  «anabático», «en las cuencas del Duero», «Vientos flojos y variables», «prevuelo», «Lluvia y
+  rendimiento», «relación de planeo», «dos direcciones», «los METAR, los TAF», «Nimboestratos»,
+  «antihielo», «condensación convectiva», «postfrontal» y «prefrontal», y las grafías SkySight,
+  Top Meteo y Meteo-Parapente; se retira «lift» como sinónimo de térmica. También en Anki, sin tocar
+  ningún `id`. Hallazgos ED-01a y ED-01b de la auditoría de diciembre de 2026.
+* **Ortotipografía** — espacio antes de `%` y `°C`, signo menos en las temperaturas negativas,
+  semirraya en los intervalos, punto de millar en las presiones (`1.013 hPa`), subíndices en las
+  fórmulas del glosario, comillas angulares en lugar de rectas y simples, sin sangrías espurias al
+  principio de párrafo y sin espacios interiores en las rayas. La lista de lectura del sondeo
+  (cap10) se homogeneiza. Hallazgos ED-01c y ED-01d de la auditoría de diciembre de 2026.
+* **Siglas, tablas y títulos** — las siglas OMM, FAA, AEMET, AMA, RASP, TCU, NM, FIR, FL, ATIS, AMSL
+  e IMC se despliegan en su primera aparición, y el LCL se enlaza con el NCA; las seis tablas sin
+  identificador lo tienen ya y se citan en el texto; el apartado de la virga se titula «…y la
+  microrráfaga», que es de lo que trata; y el apéndice del syllabus homogeneiza su título y el
+  término inglés. Hallazgo ED-01f de la auditoría de diciembre de 2026.
+* **cap09, figura de la cizalladura: marca «EN REVISIÓN»** — el título de la figura escribe «Micro
+  ráfaga» en dos palabras. Lleva la marca y la nota *(CORREGIR: …)* hasta que se corrija. Hallazgo
+  ED-01f de la auditoría de diciembre de 2026.
 
 ## [1.0-rc.19] — 21 de noviembre de 2026
 

@@ -30,7 +30,7 @@ master_editable: "tools/figuras/03_meteorologia.py"
 
 Dibujada por código con `tools/figuras/03_meteorologia.py` (`atmosfera-isa`) y `tools/figuras/estilo.py` (Libertinus Sans, 330 ppp, ancho fijo 15 cm). Parte de (15 °C, 0 m) hasta (−56,5 °C, 11.000 m) a −6,5 °C/1.000 m y continúa vertical hasta 20.000 m, con eje vertical «Altitud (m)» / «Altitude (m)». Sin desviaciones respecto al encargo.
 
-## Qué falla en la figura actual
+## Qué fallaba en la figura anterior
 
 * El punto «Nivel del mar: 15,0 °C» está sobre la marca de 10 °C y la recta corta el eje hacia 6–7 °C.
 * El codo de la tropopausa queda hacia −58 °C en lugar de −56,5 °C: la pendiente sale de unos 5,8 °C/km, no 6,5.

@@ -18,9 +18,40 @@ tarjetas:
     tipo: cloze
     texto: |
       Gradientes estándar ISA: la temperatura cae {{c1::2 °C}} por cada 1.000 ft;
-      la presión cae {{c2::1 hPa}} por cada {{c3::30 ft (o 9 m)}}.
+      la presión cae {{c2::1 hPa}} por cada {{c3::30 ft (o 9 m)}} en capas bajas.
     extra: |
       Si subes 90 m, la presión cae 10 hPa; si subes 3.000 ft, cae 100 hPa.
+      Vale hasta unos 5.000–6.000 ft: la caída no es lineal, y más arriba hace
+      falta subir más para perder 1 hPa (unos 48 ft a 18.000 ft).
+
+  - id: composicion-del-aire
+    tipo: basica
+    anverso: ¿Qué proporción de gases tiene el **aire seco**?
+    reverso: |
+      **78 % de nitrógeno, 21 % de oxígeno y 1 % de argón y otros gases.**
+
+      El vapor de agua se suma aparte y varía de casi nada a un 4 %.
+
+  - id: tropopausa
+    tipo: basica
+    anverso: ¿Dónde está la **tropopausa** en la ISA y qué separa?
+    reverso: |
+      **A 11.000 m (36.090 ft), con −56,5 °C.**
+
+      Es el techo de la troposfera, donde vive casi todo el tiempo
+      meteorológico; por encima, en la estratosfera, la temperatura deja de
+      bajar. En la realidad es más alta sobre el ecuador y más baja sobre los
+      polos.
+
+  - id: altitud-de-presion-y-de-densidad
+    tipo: basica
+    anverso: ¿Qué diferencia hay entre **altitud de presión** y **altitud de densidad**?
+    reverso: |
+      **La de presión es la que marca el altímetro calado a 1013,25 hPa; la de
+      densidad es la de presión corregida por la temperatura no estándar.**
+
+      Un día caluroso en un campo alto tiene una altitud de densidad miles de
+      pies por encima de su elevación.
 
   - id: altitud-de-densidad
     tipo: basica

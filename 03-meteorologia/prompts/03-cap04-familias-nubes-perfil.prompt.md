@@ -26,13 +26,13 @@ master_editable: "tools/figuras/03_meteorologia.py"
 
 **Qué enseña.** Los diez géneros de nubes repartidos por pisos. Texto y tabla en `cap04-nubes-y-niebla.qmd`, «Interpretación de la nubosidad».
 
-**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75) por la versión generada por código en `tools/figuras/03_meteorologia.py` (con `width="100%"`, bajando además su peso de 2,39 MB a ~206 KB); se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (TEC-16). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
+**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75) por la versión generada por código en `tools/figuras/03_meteorologia.py` (con `width="100%"`, bajando además su peso de 2,39 MB a ~206 KB); se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (TEC-16). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva. El 13 de diciembre de 2026 (auditoría dic. 2026, COH-05) el nimboestrato pasa a dibujarse como una capa gruesa estratiforme en lugar de con silueta de cúmulo, y el pie del capítulo habla de los diez géneros en tres pisos de altura.
 
 ## Procedencia
 
 Dibujada por código con `tools/figuras/03_meteorologia.py` (`familias-nubes`) y `tools/figuras/estilo.py` (Libertinus Sans, 330 ppp, ancho fijo 15 cm). Eje vertical «Altura (km)» / «Height (km)» de 0 a 13 km con los tres pisos OMM en latitudes medias (bajo 0–2 km, medio 2–7 km, alto 5–13 km, solape 5–7 km sombreado), nimboestratos rotulado en el piso medio con base baja y lluvia, y columna aparte de desarrollo vertical (Cu con base a 1 km y Cb con base a 1 km y yunque hacia 12 km). Sin desviaciones respecto al encargo.
 
-## Qué falla en la figura actual
+## Qué fallaba en la figura anterior
 
 * Dibuja el nimboestrato en el piso bajo; la OMM y el texto lo ponen en el medio.
 * Las alturas de los pisos no coinciden con la tabla del texto, la raya de 20.000 ft está rotulada 16.000 ft y el «0 ft» está mal colocado.
