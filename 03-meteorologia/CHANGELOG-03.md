@@ -376,6 +376,13 @@ rompe la compilación.
   ráfaga» en dos palabras. Lleva la marca y la nota *(CORREGIR: …)* hasta que se corrija. Hallazgo
   ED-01f de la auditoría de diciembre de 2026.
 
+### Maqueta y producción
+
+* **cap06, notas al pie del recuadro de normativa (PDF)** — cuando el recuadro no cabía al final de
+  la página y saltaba a la siguiente, sus cinco notas se quedaban al pie de la anterior, lejos de sus
+  llamadas, y esa página quedaba medio en blanco. Lo causaba el bloque con que Quarto envuelve cada
+  recuadro; la extensión lo retira. Issue #98.
+
 ## [1.0-rc.19] — 21 de noviembre de 2026
 
 **Qué releer:** nada. El contenido no cambia respecto a la `1.0-rc.18`: sólo el índice alfabético
