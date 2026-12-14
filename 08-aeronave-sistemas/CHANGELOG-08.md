@@ -186,7 +186,8 @@ rompe la compilación.
   título del apéndice lleva raya y mayúscula. Hallazgo ED-01.
 * **Redacción del libro** — repaso de la prosa capítulo a capítulo, sin cambiar contenido. Las
   referencias de artículo pasan a notas al pie. Capítulo 1: la cita de CS-22 de la suelta
-  automática, a nota; extranjerismos en cursiva y no en negrita.
+  automática, a nota; extranjerismos en cursiva y no en negrita. Capítulo 2: el recuadro de
+  normativa sin códigos en el texto, la entrada sin paréntesis anidados y comillas españolas.
 
 ## [1.0-rc.2] — 21 de noviembre de 2026
 

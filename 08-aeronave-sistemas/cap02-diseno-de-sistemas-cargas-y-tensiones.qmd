@@ -6,14 +6,14 @@
 > En este capítulo aprenderás:
 >
 >
-> * **El factor de carga (n)**: qué significa "tirar de g" y cómo lo provocan los virajes y las recogidas.
+> * **El factor de carga (n)**: qué significa «tirar de g» y cómo lo provocan los virajes y las recogidas.
 > * **Las categorías de diseño** Utilitaria y Acrobática según CS-22 y sus límites en g.
 > * **Los cinco esfuerzos** que soporta la estructura: tracción, compresión, flexión, torsión y cortadura.
 > * **Carga límite y carga última**: qué protege el factor de seguridad de 1,5 y qué no.
 > * **La fatiga estructural** de los composites y sus inspecciones de vida útil.
-> * **El flameo (flutter)**: la vibración que puede desintegrar un planeador en segundos.
+> * **El flameo (*flutter*)**: la vibración que puede desintegrar un planeador en segundos.
 
-Un planeador no solo tiene que ser aerodinámicamente eficiente; también tiene que aguantar las fuerzas de la atmósfera y las maniobras del piloto. Ese diseño estructural se rige por normas estrictas (como la CS-22 de EASA (European Union Aviation Safety Agency)), que fijan cuánta carga debe soportar la aeronave antes de sufrir daños.
+Un planeador tiene que ser aerodinámicamente eficiente y, además, aguantar las fuerzas de la atmósfera y las maniobras del piloto. Su diseño estructural se rige por normas estrictas, como las especificaciones de certificación CS-22 de EASA, la Agencia de la Unión Europea para la Seguridad Aérea, que fijan cuánta carga debe soportar la aeronave antes de sufrir daños.
 
 ## Los cinco esfuerzos
 
@@ -29,7 +29,7 @@ El larguero (capítulo 1) concentra la flexión; el revestimiento, la torsión. 
 
 ## El factor de carga (n)
 
-El **factor de carga** (en "g") es la relación entre la sustentación total que generan las alas y el peso del planeador. En vuelo recto y nivelado vale 1 g: las alas sostienen exactamente el peso del planeador. En un viraje escarpado, o al tirar de la palanca para salir de un picado, ese valor sube y la estructura trabaja mucho más.
+El **factor de carga**, que se mide en g, es la relación entre la sustentación total que generan las alas y el peso del planeador. En vuelo recto y nivelado vale 1 g: las alas sostienen exactamente el peso del planeador. En un viraje escarpado, o al tirar de la palanca para salir de un picado, ese valor sube y la estructura trabaja mucho más.
 
 En el viraje, el factor de carga crece con la inclinación, porque las alas tienen que generar más sustentación para sostener el peso mientras curvan la trayectoria. La relación no es lineal:
 
@@ -38,7 +38,7 @@ En el viraje, el factor de carga crece con la inclinación, porque las alas tien
 | Factor de carga | 1 g | 1,15 g | 1,41 g | 2 g |
 : Factor de carga en función de la inclinación en viraje
 
-A 60° de alabeo el planeador "pesa" el doble: un velero de 500 kg somete sus alas a 1.000 kg. Por eso un viraje muy escarpado, sobre todo a baja velocidad, acerca peligrosamente a la pérdida.
+A 60° de alabeo el planeador «pesa» el doble: un velero de 500 kg somete sus alas a 1.000 kg. Por eso un viraje muy escarpado, sobre todo a baja velocidad, acerca peligrosamente a la pérdida.
 
 ## Categorías de diseño
 
@@ -54,7 +54,7 @@ La @fig-08-cap02-diagrama-vn junta esos límites en un solo gráfico. Además de
 Con los **aerofrenos fuera**, el margen se estrecha: la estructura sólo se calcula para soportar entre +3,5 g y −1,5 g, a cualquier velocidad hasta la V~D~^[CS 22.345(a).]. Sacarlos mientras tiras con fuerza de la palanca, por ejemplo en una recogida tras un picado, te acerca a ese límite reducido.
 
 ::: {.callout-important title="Normativa"}
-**CS 22.337 (factores de carga límite de maniobra)**: la categoría Utilitaria debe soportar +5,3 / -2,65 (a la velocidad de maniobra) y la Acrobática, +7,0 / -5,0. **CS 22.303 (factor de seguridad)**: salvo indicación en contra, se aplica un factor de seguridad de 1,5 sobre las cargas límite para obtener las cargas últimas.
+Los factores de carga límite de maniobra son de +5,3 g / −2,65 g en la categoría Utilitaria, a la velocidad de maniobra, y de +7,0 g / −5,0 g en la Acrobática^[CS 22.337.]. Sobre esas cargas límite se aplica, salvo indicación en contra, un factor de seguridad de 1,5 para obtener las cargas últimas, como verás en la sección siguiente.
 
 Los límites concretos de tu aeronave están en su Manual de Vuelo. Consúltalos antes de volar un modelo nuevo.
 :::
@@ -67,7 +67,7 @@ En la certificación se manejan dos conceptos clave:
 2. **Carga última** (*ultimate load*): la carga límite multiplicada por el factor de seguridad de 1,5^[CS 22.303.]. La estructura tiene que aguantarla al menos tres segundos sin romperse, aunque quede deformada para siempre^[CS 22.305.]. La rotura llega al superarla, no al alcanzarla. Con una carga límite de +5,3 g, la carga última es 5,3 × 1,5 = +7,95 g, unos +8 g.
 
 ::: {.callout-warning title="Seguridad"}
-No uses nunca el factor de seguridad como "margen de maniobra". Ese 1,5 está para cubrir imperfecciones del material o condiciones atmosféricas imprevistas, no para que el piloto vuele fuera de límites.
+No uses nunca el factor de seguridad como «margen de maniobra». Ese 1,5 está para cubrir imperfecciones del material o condiciones atmosféricas imprevistas, no para que el piloto vuele fuera de límites.
 :::
 
 ## Fatiga y vida útil
@@ -76,7 +76,7 @@ La fibra de vidrio y la de carbono resisten muy bien, pero no son eternas. Con l
 
 Por eso los fabricantes establecen programas de inspección de vida útil. Es habitual que las aeronaves de fibra pasen revisiones estructurales profundas a las 3.000, 6.000 y 9.000 horas de vuelo para confirmar que la estructura sigue siendo segura.
 
-## Flameo (flutter): la vibración mortal
+## Flameo (*flutter*): la vibración mortal
 
 El **flameo** o *flutter* es una vibración autoexcitada que aparece cuando las fuerzas aerodinámicas interactúan de forma descontrolada con la elasticidad del ala o de los timones. Es un fenómeno violentísimo, capaz de desintegrar una aeronave en segundos.
 
@@ -86,10 +86,10 @@ Tiene que ver directamente con la velocidad. La V~NE~ (Velocidad Nunca Exceder) 
 **Resumen del capítulo: cargas y diseño**
 
 * **Esfuerzos**: tracción, compresión, flexión, torsión y cortadura. El larguero lleva la flexión; el revestimiento, la torsión.
-* **Factor de carga (n)**: los planeadores son fuertes, no invencibles. Crece con la inclinación del viraje (a 60° de alabeo, 2 g). Categoría Utilitaria: +5,3 g / −2,65 g. Categoría Acrobática: +7 g / −5 g (CS 22.337).
+* **Factor de carga (n)**: los planeadores son fuertes, no invencibles. Crece con la inclinación del viraje (a 60° de alabeo, 2 g). Categoría Utilitaria: +5,3 g / −2,65 g. Categoría Acrobática: +7 g / −5 g.
 * **Ráfagas y aerofrenos**: la estructura se calcula para ráfagas de 15 m/s hasta la V~B~ y de 7,5 m/s hasta la V~D~. Con aerofrenos fuera, sólo +3,5 g / −1,5 g: nada de recogidas bruscas con ellos abiertos.
 * **Fatiga**: la fibra de vidrio dura muchísimo, pero se revisa periódicamente (3.000 h, 6.000 h…) en busca de microfisuras o delaminación.
 * **Carga límite y última**: la límite es la máxima sin deformación permanente; la última, 1,5 veces la límite, es la que la estructura aguanta al menos 3 segundos sin romperse, aunque quede deformada. Por encima llega la rotura. No te acerques a esos valores.
-* **Flameo (flutter)**: vibración autoexcitada mortal. La V~NE~ se fija con margen frente al flutter, pero las holguras o los desequilibrios en los mandos pueden provocarlo incluso por debajo. Respetar la V~NE~ es respetar tu vida.
+* **Flameo (*flutter*)**: vibración autoexcitada mortal. La V~NE~ se fija con margen frente al *flutter*, pero las holguras o los desequilibrios en los mandos pueden provocarlo incluso por debajo. Respetar la V~NE~ es respetar tu vida.
 :::
 
