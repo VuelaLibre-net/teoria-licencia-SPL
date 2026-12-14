@@ -113,19 +113,21 @@ tarjetas:
 #
 # POST-IT (6 viñetas)
 #  [1]
-#     **CG atrasado**: es la condición más peligrosa. El planeador se vuelve inestable (quiere subir
-#     el morro solo) y la recuperación de una pérdida o barrena puede ser imposible. Si eres
+#     **CG atrasado**: es la condición más peligrosa. El planeador se vuelve inestable (quiere
+#     subir el morro solo) y la recuperación de una pérdida o barrena puede ser imposible. Si eres
 #     ligero, usa lastre fijado mecánicamente, nunca improvisado.
 #  [2]
-#     **CG adelantado**: el planeador es muy estable (pesado de morro), pero menos eficiente por la
-#     resistencia del timón de profundidad deflectado, y con una velocidad de pérdida más alta.
+#     **CG adelantado**: el planeador es muy estable (pesado de morro), pero menos eficiente por
+#     la resistencia del timón de profundidad deflectado, y con una velocidad de pérdida más alta.
 #  [3]
 #     **Cálculo del CG**: CG = Σ Momentos / Σ Pesos. Cada peso se multiplica por su brazo
 #     (distancia al *datum*) y la suma de momentos se divide entre la masa total. Los datos de
 #     partida salen de la ficha de pesaje oficial.
 #  [4]
 #     **Peso máximo (MTOW)**: un planeador sobrecargado necesita más pista para despegar, tiene
-#     una velocidad de pérdida mayor y sufre más fatiga estructural con menos Gs.
+#     una velocidad de pérdida mayor y llega a su límite estructural con menos g. Respeta también
+#     la masa máxima de las partes no sustentadoras: el peso de la cabina carga la raíz del ala, y
+#     el agua de las alas apenas.
 #  [5]
 #     **Lastre de agua**: permite volar más rápido con el mismo ángulo de planeo (ideal para días
 #     fuertes), pero empeora el régimen de ascenso en térmica. Y recuerda: el agua se tira antes
