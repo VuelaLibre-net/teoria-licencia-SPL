@@ -132,7 +132,8 @@ rompe la compilación.
 
 * **Redacción del libro** — frases más directas sin cambiar datos, cifras ni criterios: menos
   fórmulas infladas y gerundios encadenados, y los códigos de artículo pasan a notas al pie
-  (cap01 a cap08).
+  (cap01 a cap08, introducción y glosario). Los términos ingleses van en cursiva, no en negrita,
+  como en el resto de la colección.
 * **Figuras en revisión** — las láminas del circuito de tráfico, los fusibles Tost, el PIO, el
   viento cruzado, la secuencia de salto y el aterrizaje con paracaídas salen marcadas «EN REVISIÓN»
   hasta que se rehagan. Cada una, como las del resbale y el lastre, tiene ficha en
