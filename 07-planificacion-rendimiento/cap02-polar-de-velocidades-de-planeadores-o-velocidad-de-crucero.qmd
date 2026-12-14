@@ -1,6 +1,6 @@
 # Polar de velocidades (*speed polar*) de planeadores o velocidad de crucero
 
-> Entender la polar de tu planeador es como conocer de memoria el mapa de potencia de un motor. En el vuelo sin motor, la gravedad es nuestro combustible y la aerodinámica nuestro acelerador. La polar te dice exactamente cuánto pagas en altura por cada kilómetro por hora de velocidad que ganas.
+> En el vuelo sin motor, la altura es el combustible. La polar de tu planeador te dice exactamente cuánto gastas: cuántos metros pagas por cada kilómetro por hora de velocidad que ganas.
 >
 >
 > En este capítulo aprenderás:
@@ -40,7 +40,7 @@ Aprende de memoria estos dos valores para tu modelo de planeador. En aire en cal
 
 * **El planeo máximo (L/D) no cambia**: la tangente desde el origen toca la nueva curva con la misma pendiente. Un planeador de fineza 40 sigue teniendo fineza 40 cargado de agua.
 * **Ese planeo se alcanza a más velocidad**: si en vacío tu máximo planeo era a 95 km/h, con lastre puede ser a 110 km/h. Recorres los mismos kilómetros por metro de altura, pero más deprisa. Por eso el agua gana carreras en días fuertes.
-* **El mínimo descenso empeora**: la parte alta de la curva baja. En térmicas débiles, el planeador cargado sube peor o no sube. Es la otra cara de la moneda: el lastre es un préstamo que pagas en cada térmica floja.
+* **El mínimo descenso empeora**: la parte alta de la curva baja. En térmicas débiles, el planeador cargado sube peor o no sube. El lastre es un préstamo que pagas en cada térmica floja.
 
 La polar del manual, además, es la de un planeador limpio y seco. Los insectos aplastados en el borde de ataque y las gotas de lluvia rompen el flujo laminar del perfil: la tasa de descenso sube a todas las velocidades, y la velocidad de pérdida puede subir también. Vuela con margen cuando el ala está sucia o mojada, y límpiala entre vuelos. En los planeadores con flaps, cada posición tiene su propia polar: flap negativo para correr, positivo para virar despacio en térmica. El manual de vuelo indica qué posición corresponde a cada rango de velocidad.
 
@@ -48,7 +48,7 @@ La polar del manual, además, es la de un planeador limpio y seco. Los insectos 
 
 ## Teoría MacCready: ajustar la velocidad al día
 
-Paul MacCready revolucionó el vuelo a vela con una idea simple: la velocidad entre térmicas debe depender de lo fuerte que esperes que sea la siguiente.
+La idea de Paul MacCready es sencilla: la velocidad entre térmicas debe depender de lo fuerte que esperes que sea la siguiente.
 
 * **Día fuerte, vuela rápido**: si esperas subir a 3 m/s, no te importa perder altura deprisa para llegar antes a la siguiente nube. El tiempo ganado compensa la altura perdida.
 * **Día flojo, vuela despacio**: si la siguiente térmica es débil, conserva tu altura. Si subes poco, corre poco.
@@ -63,10 +63,10 @@ Entre térmicas, el anillo no se corrige por el viento horizontal. El viento te 
 La polar del manual de vuelo está trazada para aire en calma. En el mundo real, la masa de aire se mueve, y la velocidad óptima se mueve con ella (@fig-07-cap02-polar-viento). Lo que sigue vale cuando buscas el máximo alcance, como en un planeo final o en un tramo sin térmicas:
 
 * **Viento de cara**: tu cono de alcance se encoge y necesitas penetrar. Vuela más rápido que la velocidad de máximo planeo; una regla práctica es sumarle la mitad de la velocidad del viento.
-* **Viento de cola**: un regalo de la naturaleza. Vuela algo más despacio que la velocidad de máximo planeo, sin bajar de la de mínimo descenso: pasas más tiempo en el aire y el viento te empuja durante más rato.
+* **Viento de cola**: vuela algo más despacio que la velocidad de máximo planeo, sin bajar de la de mínimo descenso: pasas más tiempo en el aire y el viento te empuja durante más rato.
 * **Aire descendente (hundimiento)**: acelera. Cuanto antes salgas de la zona que te hunde, menos altura total pierdes.
 
-![Efecto del viento sobre la velocidad óptima: la tangente se desplaza](imagenes/07-cap02-polar-viento.png){#fig-07-cap02-polar-viento fig-alt="Curva polar con la velocidad indicada de 40 a 240 km/h y la tasa de descenso hasta 6,5 m/s. Sobre el eje de velocidades, una franja amarilla de 0 a 40 representa 40 km/h de viento de cara; la tangente parte de ese punto y toca la polar hacia 107 km/h, rotulada como mejor velocidad de planeo."}
+![Efecto del viento de cara sobre la velocidad óptima: la tangente sale 40 km/h a la derecha del origen y toca la polar a más velocidad](imagenes/07-cap02-polar-viento.png){#fig-07-cap02-polar-viento fig-alt="Curva polar con la velocidad indicada de 40 a 240 km/h y la tasa de descenso hasta 6,5 m/s. Sobre el eje de velocidades, una franja amarilla de 0 a 40 representa 40 km/h de viento de cara; la tangente parte de ese punto y toca la polar hacia 107 km/h, rotulada como mejor velocidad de planeo."}
 
 ## IAS y TAS: cuando el anemómetro te «miente»
 
@@ -76,7 +76,7 @@ La polar del manual de vuelo está trazada en velocidad indicada (**IAS**, *Indi
 
 * **Las velocidades de la polar se vuelan en IAS**: el máximo planeo y el mínimo descenso ocurren a la misma IAS de siempre; no tienes que corregir nada en el anemómetro para planear bien.
 * **Pero recorres más terreno por minuto del que crees**: a 3.000 m, una IAS de 100 km/h son unos 120 km/h de TAS. Tu planeo final cubre más kilómetros por minuto, y también pierdes más metros por minuto, en la misma proporción: en aire en calma, el alcance no cambia con la altitud. Lo que sí crece es el radio de giro en la térmica. Y con el mismo viento cruzado, la deriva es algo menor, porque vuelas más deprisa respecto al aire (otra cosa es que en altura el viento suele soplar más fuerte).
-* **En la aproximación a un aeródromo alto, la sensación engaña**: con la IAS de aproximación correcta, el suelo pasa más deprisa de lo habitual y la carrera de aterrizaje será más larga. No «frenes» el avión por debajo de la velocidad indicada del manual: la pérdida ocurre a la misma IAS de siempre.
+* **En la aproximación a un aeródromo alto, la sensación engaña**: con la IAS de aproximación correcta, el suelo pasa más deprisa de lo habitual y la carrera de aterrizaje será más larga. No «frenes» el planeador por debajo de la velocidad indicada del manual: la pérdida ocurre a la misma IAS de siempre.
 
 La @fig-07-cap02-ias-tas-altitud pone cifras a esa separación: despegando de un aeródromo de la meseta ya vuelas un 7 % más deprisa de lo que marca el instrumento, y en el techo de una onda, un 27 %.
 
@@ -85,7 +85,7 @@ La @fig-07-cap02-ias-tas-altitud pone cifras a esa separación: despegando de un
 ::: {.callout-important title="Normativa"}
 Las limitaciones de velocidad de tu planeador figuran en el **manual de vuelo aprobado (AFM)** y derivan de la certificación europea **CS-22**: la V~NE~ (velocidad que nunca se debe exceder), la V~A~ (velocidad de maniobra) y la V~RA~ (velocidad máxima en aire turbulento, donde termina el arco verde del anemómetro)^[Especificaciones de certificación CS-22 de EASA, CS 22.1505, CS 22.1507 y CS 22.1517.]. La V~A~ y la V~RA~ son velocidades distintas, aunque en muchos modelos coincidan en la cifra.
 
-Atención al volar alto: el **flutter** depende de la TAS, así que la V~NE~ **indicada** suele reducirse con la altitud. Cuando es así, la norma exige un medio que le diga al piloto el límite en todo el rango de altitudes: una placa junto al anemómetro o marcas en su esfera^[CS 22.1545(a) y AMC 22.1545(a).]. Por ejemplo, un planeador con V~NE~ de 250 km/h a nivel del mar puede quedar limitado a unos 185-200 km/h indicados a 6.000 m, según la altitud a partir de la cual su AFM empiece a reducirla. Consulta esa tabla antes de cualquier vuelo de onda.
+Atención al volar alto: el *flutter* depende de la TAS, así que la V~NE~ **indicada** suele reducirse con la altitud. Cuando es así, la norma exige un medio que le diga al piloto el límite en todo el rango de altitudes: una placa junto al anemómetro o marcas en su esfera^[CS 22.1545(a) y AMC 22.1545(a).]. Por ejemplo, un planeador con V~NE~ de 250 km/h a nivel del mar puede quedar limitado a unos 185-200 km/h indicados a 6.000 m, según la altitud a partir de la cual su AFM empiece a reducirla. Consulta esa tabla antes de cualquier vuelo de onda.
 :::
 
 ## Planeo final y seguridad
