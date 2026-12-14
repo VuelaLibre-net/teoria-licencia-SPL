@@ -130,6 +130,9 @@ rompe la compilación.
 
 ### Maqueta y producción
 
+* **Redacción del libro** — frases más directas sin cambiar datos, cifras ni criterios: menos
+  fórmulas infladas y gerundios encadenados, y los códigos de artículo pasan a notas al pie
+  (cap01 y cap02).
 * **Figuras en revisión** — las láminas del circuito de tráfico, los fusibles Tost, el PIO, el
   viento cruzado, la secuencia de salto y el aterrizaje con paracaídas salen marcadas «EN REVISIÓN»
   hasta que se rehagan. Cada una, como las del resbale y el lastre, tiene ficha en
