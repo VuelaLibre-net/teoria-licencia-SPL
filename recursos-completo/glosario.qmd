@@ -53,6 +53,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **AIS (Servicio de Información Aeronáutica / Aeronautical Information Service)**
 : Servicio encargado de facilitar la información aeronáutica necesaria para la seguridad, regularidad y eficiencia de la navegación aérea.
 
+**Alargamiento (*aspect ratio*)**
+: Relación entre la envergadura y la cuerda media del ala (envergadura al cuadrado dividida entre la superficie alar). También se llama relación o razón de aspecto. Un planeador de regata pasa de 30; un avión ligero de aviación general ronda 7 u 8. Cuanto mayor es, más débiles son los torbellinos de punta y menor la resistencia inducida.
+
 **ALERFA (Fase de alerta / Alert Phase)**
 : Fase declarada cuando existe preocupación por la seguridad de una aeronave y sus ocupantes.
 
@@ -168,7 +171,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Procedimiento de emergencia que consiste en el salto en paracaídas desde una aeronave en vuelo cuando esta ya no es controlable o segura.
 
 **Barrena (autorrotación / *spin*)**
-: Condición de vuelo resultado de una pérdida de sustentación asimétrica. Un ala entra en pérdida más profundamente que la otra, cae bruscamente y su mayor ángulo de ataque la ancla en la pérdida, mientras la otra ala continúa volando parcialmente. El desequilibrio genera un acoplamiento intenso de guiñada y alabeo: rotación rápida y descenso de hasta 100 m por vuelta, completando cada giro en unos 4 segundos. Recuperación (en orden inamovible): pedal contrario a la rotación a fondo, palanca al centro y adelante, centrar pedales al cesar la rotación y recuperar suavemente del picado.
+: Condición de vuelo resultado de una pérdida de sustentación asimétrica. Un ala entra en pérdida más profundamente que la otra, cae bruscamente y su mayor ángulo de ataque la ancla en la pérdida, mientras la otra ala continúa volando parcialmente. El desequilibrio genera un acoplamiento intenso de guiñada y alabeo: rotación rápida y descenso de hasta 100 m por vuelta, completando cada giro en unos 4 segundos. Recuperación estándar, salvo que el AFM diga otra cosa: alerones al centro, pedal contrario a la rotación a fondo, palanca adelante hasta que cese la rotación, centrar pedales y recuperar suavemente del picado con las alas niveladas.
 
 **Base (Tramo de base / Base leg)**
 : Tramo del circuito de tráfico perpendicular a la prolongación del eje de la pista que conecta el tramo de viento en cola con el tramo final.
@@ -936,7 +939,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Publicación que recoge cambios temporales de larga duración (tres meses o más) de la información del AIP, o información temporal con textos extensos o gráficos.
 
 **Sustentación (*lift*)**
-: Fuerza aerodinámica perpendicular a la dirección del viento relativo que se opone al peso y mantiene al planeador en vuelo. Se genera por la diferencia de presión entre extradós (baja presión, flujo acelerado) e intradós (alta presión, flujo más lento), según el teorema de Bernoulli, combinada con la deflexión del flujo hacia abajo en el borde de salida (tercera ley de Newton). Depende de la densidad del aire, la velocidad al cuadrado, la superficie alar y el coeficiente de sustentación.
+: Fuerza aerodinámica perpendicular a la dirección del viento relativo que se opone al peso y mantiene al planeador en vuelo. Se puede describir como la diferencia de presión entre extradós (baja presión, flujo acelerado) e intradós (alta presión, flujo más lento), según el teorema de Bernoulli, o como la deflexión del flujo hacia abajo en el borde de salida (tercera ley de Newton): son dos descripciones equivalentes del mismo fenómeno, no dos fuerzas que se sumen. Depende de la densidad del aire, la velocidad al cuadrado, la superficie alar y el coeficiente de sustentación: L = ½ ρ V² S C~L~.
 
 **Sustentador (Turbo)**
 : Motor auxiliar de baja potencia, generalmente de dos tiempos y escamoteable, incapaz de despegar por sí solo pero suficiente para mantener el vuelo y regresar a la base si fallan las térmicas.
