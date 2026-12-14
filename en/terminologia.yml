@@ -268,7 +268,7 @@
   en: "Depression (Low, L)"
   origen: revisado
   libros: ["03"]
-- es: "Brazo de palanca (Arm)"
+- es: "Brazo de palanca (*arm*)"
   en: "Arm"
   origen: glosario
   libros: ["07"]
@@ -500,7 +500,7 @@
   origen: revisado
   libros: ["03"]
   nota: "DANA es término español; en inglés «cut-off low»"
-- es: "Datum (Línea de referencia)"
+- es: "*Datum* (línea de referencia)"
   en: "Datum"
   origen: glosario
   libros: ["07"]
@@ -958,6 +958,21 @@
   en: "Fin ballast (tail ballast)"
   origen: glosario
   libros: ["07", "08"]
+- es: "Lastre desechable"
+  en: "Expendable ballast"
+  origen: propuesta
+  libros: ["07"]
+  nota: "CS 22.31(b): se tira en vuelo (agua de las alas)."
+- es: "Lastre desmontable"
+  en: "Removable ballast"
+  origen: propuesta
+  libros: ["07"]
+  nota: "CS 22.31(c): completa el peso de un piloto ligero; se ajusta antes del vuelo."
+- es: "Lastre fijo"
+  en: "Fixed ballast"
+  origen: propuesta
+  libros: ["07"]
+  nota: "CS 22.31(a)."
 - es: "Latitud"
   en: "Latitude"
   origen: revisado
@@ -1016,6 +1031,11 @@
   en: "Air mass"
   origen: revisado
   libros: ["03"]
+- es: "Masa máxima de las partes no sustentadoras"
+  en: "Maximum mass of the non-lifting parts"
+  origen: propuesta
+  libros: ["07"]
+  nota: "CS 22.1519(b), CS 22.1583(b)(1); la placa de CS-22 dice «maximum mass of all non-lifting parts»."
 - es: "MAYDAY"
   en: "MAYDAY"
   origen: revisado
@@ -1029,6 +1049,19 @@
   en: "AltMoC (Alternative Means of Compliance)"
   origen: revisado
   libros: ["01"]
+- es: "Mensaje de cambio (CHG)"
+  en: "Modification message (CHG)"
+  origen: propuesta
+  libros: ["07"]
+  nota: "Doc 4444 lo llama «modification message»; el AIP España habla de cambios."
+- es: "Mensaje de cancelación (CNL)"
+  en: "Cancellation message (CNL)"
+  origen: propuesta
+  libros: ["07"]
+- es: "Mensaje de demora (DLA)"
+  en: "Delay message (DLA)"
+  origen: propuesta
+  libros: ["07"]
 - es: "METAR (Meteorological Aerodrome Report)"
   en: "METAR (Meteorological Aerodrome Report)"
   origen: glosario
@@ -1054,7 +1087,7 @@
   en: "Column / plume model"
   origen: glosario
   libros: ["03"]
-- es: "Momento"
+- es: "Momento (*moment*)"
   en: "Moment"
   origen: revisado
   libros: ["07"]
@@ -1249,7 +1282,7 @@
 - es: "Punto neutro"
   en: "Neutral point"
   origen: propuesta
-  libros: ["05"]
+  libros: ["05", "07"]
 - es: "QDM"
   en: "QDM"
   origen: revisado
@@ -1437,7 +1470,7 @@
   en: "Spiral instability"
   origen: revisado
   libros: ["05"]
-- es: "Teoría MacCready (Anillo MacCready)"
+- es: "Teoría MacCready (anillo MacCready)"
   en: "MacCready theory (MacCready ring)"
   origen: glosario
   libros: ["07"]
@@ -1642,6 +1675,11 @@
   origen: revisado
   libros: ["01"]
   nota: "Reglamento (CE) 300/2008, art. 3."
+- es: "Zona de presentación obligatoria de plan de vuelo (FPMZ)"
+  en: "Flight plan mandatory zone (FPMZ)"
+  origen: propuesta
+  libros: ["07"]
+  nota: "AIP España, ENR 1.10."
 - es: "Zona peligrosa (D de Danger)"
   en: "Danger area (D)"
   origen: revisado

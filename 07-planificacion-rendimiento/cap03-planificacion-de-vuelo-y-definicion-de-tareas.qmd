@@ -1,6 +1,6 @@
 # Planificación de vuelo y definición de tareas
 
-> Volar distancia no es solo una cuestión de habilidad en la palanca; es un juego de estrategia donde la gestión del tiempo y la meteorología son tus principales recursos. Una tarea bien planificada es la mitad del éxito de un vuelo de campo.
+> Un vuelo de distancia se decide tanto en la mesa como en la palanca. El tiempo y la meteorología del día son tus recursos, y una tarea bien planificada es la mitad del vuelo de campo.
 >
 >
 > En este capítulo aprenderás:
@@ -17,7 +17,7 @@
 En el vuelo a vela, la velocidad media determina cuántos kilómetros puedes recorrer antes de que el sol baje y la convección muera. Y la forma de subirla es menos intuitiva de lo que parece.
 
 * **No pares en térmicas flojas**: la velocidad media no sube por volar más deprisa entre nubes, sino por no pararte a virar en ascendencias que están por debajo de la media del día.
-* **Consistencia**: mantener un flujo constante y aprovechar las calles de nubes para avanzar sin virar es lo que de verdad dispara la media.
+* **Consistencia**: avanzar sin pararte, aprovechando las calles de nubes para recorrer kilómetros sin virar, es lo que más sube la media.
 * **La ventana del día**: si el día ofrece 6 horas de convección y tu media es de 50 km/h, tu radio de acción real da para una tarea de unos 300 km. Intentar más es comprar papeletas para un aterrizaje fuera de campo.
 
 ::: {.mas-alla}
@@ -34,15 +34,15 @@ Según el tipo de tarea, tu estrategia mental cambia por completo.
 
 Ninguno de estos recorridos es una convención de club: están definidos con sus cifras en el reglamento deportivo de la FAI. Si vas a declarar una tarea, mira el original antes que cualquier resumen, éste incluido.
 
-* **Los recorridos** —ida y vuelta, triángulo, distancia libre— se definen en el *Sporting Code Section 3*, apartado **1.4.2**, que es el que gobierna insignias y récords. Ahí se ve que el **ida y vuelta** es un circuito cerrado con **un solo** punto de viraje declarado, y el **triángulo**, uno con dos o tres, volados en el orden declarado.
+* **Los recorridos** —ida y vuelta, triángulo, distancia libre— se definen en el *Sporting Code Section 3*, apartado **1.4.2**, que es el que gobierna insignias y récords. Ahí se ve que el **ida y vuelta** es un circuito cerrado con **un solo** punto de viraje declarado, y el **triángulo**, uno con dos o tres, volados en el orden declarado: dos si la salida y la llegada están en uno de los vértices, y tres si están en un lado o fuera del triángulo.
 
-  [https://www.fai.org/sites/default/files/sc3_2024.pdf](https://www.fai.org/sites/default/files/sc3_2024.pdf)
+  [https://www.fai.org/sites/default/files/document/file/sc3_2025.pdf](https://www.fai.org/sites/default/files/document/file/sc3_2025.pdf)
 
 * **Las tareas de competición** —la de recorrido fijo (*Racing Task*) y la de área asignada (*Assigned Area Task*)— están en la **Parte 6** del Anexo A del mismo código, con la geometría de los sectores y cómo se puntúa cada una.
 
   [https://www.fai.org/sites/default/files/sc3a_2025.pdf](https://www.fai.org/sites/default/files/sc3a_2025.pdf)
 
-* **Para verlos volados**, el Online Contest publica las trazas reales de cada temporada, con sus puntos de viraje y su tipo de tarea. Sus reglas explican además el criterio que convierte un triángulo cualquiera en un **triángulo FAI**: el lado más corto no puede bajar del **28 %** de la distancia total, ni del **25 %** a partir de 500 km.
+* **Para verlos volados**, el Online Contest publica las trazas reales de cada temporada, con sus puntos de viraje y su tipo de tarea. Sus reglas explican además el criterio que convierte un triángulo cualquiera en un **triángulo FAI**: el lado más corto no puede bajar del **28 %** de la distancia total, ni del **25 %** a partir de 500 km. Esa cifra es la del Online Contest. Para insignias y récords manda el código de la FAI, que cambia el 28 % por una horquilla a partir de **750 km**: ningún lado por debajo del 25 % ni por encima del 45 %.
 
   [https://www.onlinecontest.org/olc-3.0/segelflugszene/cms.html?url=rules_overview%2Fb2_en](https://www.onlinecontest.org/olc-3.0/segelflugszene/cms.html?url=rules_overview%2Fb2_en)
 
@@ -54,28 +54,39 @@ Ese 28 % es la razón de que un triángulo FAI no se pueda «estirar» hacia el 
 
 Antes de despegar debes conocer el ciclo de vida del cielo de ese día.
 
-* **La ventana de convección**: identifica la hora de disparo de las primeras térmicas (el **trigger**) y la hora a la que muere la convección. Planifica el paso por las zonas difíciles (sombras, montañas) durante las horas de máxima insolación.
+* **La ventana de convección**: identifica la hora de disparo de las primeras térmicas (el *trigger*) y la hora a la que muere la convección. Planifica el paso por las zonas difíciles (sombras, montañas) durante las horas de máxima insolación.
 * **Sondeo y base de nube**: la altura de la inversión y la base de nube definen tu espacio de trabajo. Cuanto mayor sea el margen entre la base y el suelo, más segura será tu progresión.
 
 ::: {.callout-warning title="Seguridad"}
 Recuerda siempre verificar los NOTAM y los espacios aéreos controlados en tu ruta. Una tarea que cruce un TMA sin autorización es una tarea fallida, independientemente de la distancia recorrida.
 :::
 
+## Lo que la norma pide antes de despegar
+
+Antes de iniciar un vuelo, el piloto al mando debe comprobar que las instalaciones son adecuadas para la operación, que la meteorología permitirá completar el vuelo con seguridad y, en un planeador con motor que piense usarlo, que lleva combustible o energía suficiente para terminarlo^[Reglamento de Ejecución (UE) 2018/1976, anexo II (Part-SAO), SAO.OP.120.]. Además, solo puede volar si el rendimiento del planeador le permite cumplir las reglas del aire y las restricciones del espacio aéreo y de los aeródromos que vaya a usar, y sus cartas tienen que ser de la última edición^[SAO.POL.105.].
+
+En la mesa de planificación, eso se traduce en una lista corta:
+
+* **Cartas al día**: la carta aeronáutica vigente, en papel o en el ordenador de vuelo, con los espacios aéreos actualizados.
+* **NOTAM**: los de la ruta y los aeródromos, que publica ENAIRE en ICARO. Un área restringida activada o una exhibición aérea pueden cerrarte un tramo.
+* **Activación del espacio aéreo**: muchas zonas militares y restringidas se activan día a día. Su estado sale en el plan de uso del espacio aéreo del día (AUP, y en Europa el EAUP); consúltalo en la preparación del vuelo.
+* **Motoveleros y autolanzables**: combustible o batería suficientes para completar el vuelo con el motor, con reserva, y la distancia de despegue que da el manual para el campo, la temperatura y el peso del día.
+
 ## Planificar sobre la orografía española
 
-En España, la mayoría de las tareas de distancia se juegan sobre terreno montañoso o en su área de influencia. La orografía no es solo un obstáculo: es a la vez tu fuente de energía y tu principal riesgo de planificación.
+En España, la mayoría de las tareas de distancia se juegan sobre terreno montañoso o en su área de influencia. La orografía es a la vez tu fuente de energía y tu principal riesgo de planificación.
 
 * **Valles ciegos**: un valle que se estrecha y asciende sin campos aterrizables ni salida volable es una trampa clásica de montaña. Al trazar la ruta sobre la carta, identifica estos embudos y planifica el cruce de las sierras por collados con escapatoria a ambos lados. Regla práctica: nunca te comprometas con un valle sin tener resuelto cómo salir de él con la altura que tendrás en ese punto, no con la que te gustaría tener.
 * **Puntos de escape**: marca en la planificación los aeródromos y zonas de campos aterrizables que flanquean cada tramo de la ruta. Cada segmento de la tarea debe responder a la pregunta: «si la térmica muere aquí, ¿hacia dónde planeo?». Si un tramo no tiene respuesta, replantea la ruta o fija una altura mínima de cruce más exigente.
-* **Sistemas organizados de sustentación**: las mesetas generan **líneas de convergencia** y las grandes cadenas (el Sistema Central es el ejemplo clásico) disparan **ondas de montaña** a sotavento. Planificar la tarea a lo largo de estas estructuras —en lugar de cruzarlas perpendicularmente— multiplica la velocidad media. Los fenómenos en sí (convergencias, onda, efecto Foehn) los estudiaste en el **Libro 3 — Meteorología**, capítulos 2, 4 y 8; aquí la lección es estratégica: la ruta más corta sobre el mapa rara vez es la más rápida sobre el terreno.
+* **Sistemas organizados de sustentación**: las mesetas generan **líneas de convergencia** y las grandes cadenas (el Sistema Central es el ejemplo clásico) disparan **ondas de montaña** a sotavento. Planificar la tarea a lo largo de estas estructuras, en lugar de cruzarlas perpendicularmente, sube mucho la velocidad media. Los fenómenos en sí (convergencias, onda, efecto Foehn) los estudiaste en el **Libro 3 — Meteorología**, capítulos 2, 4 y 8; aquí la lección es estratégica: la ruta más corta sobre el mapa rara vez es la más rápida sobre el terreno.
 * **Zonas de sombra**: las caras norte y los valles profundos entran en sombra horas antes que las mesetas. Planifica el paso por las zonas comprometidas durante las horas centrales del día.
 
 ## Equipo de supervivencia: cuando la ruta complica el rescate
 
-Una tarea sobre sierras despobladas o grandes masas forestales exige preguntarse: si aterrizo fuera (o salto en paracaídas), ¿cuánto tardarán en encontrarme y qué necesito hasta entonces? La respuesta no es solo de sentido común: es un requisito normativo.
+Una tarea sobre sierras despobladas o grandes masas forestales exige preguntarse: si aterrizo fuera (o salto en paracaídas), ¿cuánto tardarán en encontrarme y qué necesito hasta entonces? Además de sentido común, es un requisito normativo.
 
 ::: {.callout-important title="Normativa"}
-El Reglamento (UE) 2018/1976 (**Part-SAO**), que regula las operaciones de planeadores en Europa, establece en **SAO.IDE.125** que los planeadores que operen sobre zonas donde la búsqueda y el salvamento serían especialmente difíciles deben llevar el equipo de salvamento y señalización adecuado al área sobrevolada. Su AMC1 concreta el mínimo: un **ELT**, una **baliza personal de localización (PLB)** o localizador equivalente registrado, equipo para hacer señales de socorro y el equipo de supervivencia apropiado a la ruta. Para vuelos sobre agua aplica además **SAO.IDE.120**: el piloto al mando debe valorar antes del vuelo los riesgos de supervivencia en caso de amerizaje.
+El **Part-SAO**, que regula las operaciones de planeadores en Europa, exige que los planeadores que vuelen sobre zonas donde la búsqueda y el salvamento serían especialmente difíciles lleven el equipo de salvamento y señalización adecuado al área sobrevolada^[SAO.IDE.125.]. Su medio aceptable de cumplimiento concreta un mínimo: un **ELT**, una **baliza personal de localización (PLB)** o un localizador equivalente registrado, equipo para hacer señales de socorro y el equipo de supervivencia apropiado a la ruta^[AMC1 SAO.IDE.125.]. Es una forma de cumplir, no la única. Para vuelos sobre agua, el piloto al mando debe valorar además antes del vuelo los riesgos de supervivencia en caso de amerizaje^[SAO.IDE.120.].
 :::
 
 En la práctica, para una travesía sobre el monte español: agua, ropa de abrigo (a 2.500 m hace frío incluso en julio), un PLB o ELT registrado, teléfono móvil cargado y un espejo de señales o chaleco reflectante pesan menos de dos kilos y caben detrás del respaldo. Inclúyelos en la lista de equipo de la tarea, no en la categoría de «ya si eso».
@@ -88,15 +99,16 @@ Un buen piloto sabe cuándo dejar de ser competidor para convertirse en superviv
 * **Altura de decisión**: fija un punto en el que dejas de buscar la siguiente térmica y te concentras solo en elegir un campo para aterrizar. No esperes a estar a 100 metros para mirar dónde. Los criterios para elegir y evaluar el campo desde el aire —la regla de las **7 S**— los tienes desarrollados en el **Libro 6 — Procedimientos operativos**, capítulo 5; repásalos antes de cada travesía.
 
 ::: {.callout-note title="Airmanship"}
-Tus mínimos deben ser más conservadores si vuelas en zonas desconocidas o con planeadores de bajo rendimiento. La seguridad nunca es negociable.
+Tus mínimos deben ser más conservadores si vuelas en zonas desconocidas o con planeadores de bajo rendimiento.
 :::
 
 ::: {.postit}
 **Resumen del capítulo: planificación de tareas**
 
 * **Velocidad media**: no gana el que corre más, sino el que para menos. Evita virar térmicas flojas; la clave está en la consistencia y en elegir la ruta bajo las calles de nubes.
+* **Antes de despegar**: la norma pide comprobar instalaciones, meteorología y, si llevas motor, combustible o energía; y volar con cartas de la última edición. Revisa NOTAM y activación del espacio aéreo.
 * **Meteorología**: estudia el sondeo antes de despegar. ¿A qué hora empieza la convección? ¿Cuándo muere? Planifica la ventana de vuelo para cruzar lo difícil en las horas centrales.
 * **Orografía**: la ruta más corta sobre el mapa rara vez es la más rápida sobre el terreno. Evita los valles ciegos, marca puntos de escape en cada tramo y traza la tarea a lo largo de convergencias y ondas, no perpendicular a ellas.
-* **Equipo de supervivencia**: sobre zonas donde el rescate sería difícil, el Part-SAO (SAO.IDE.125) exige ELT o PLB, equipo de señales y supervivencia adecuados a la ruta. Agua, abrigo y baliza: menos de dos kilos que pueden salvarte la vida.
+* **Equipo de supervivencia**: sobre zonas donde el rescate sería difícil, el Part-SAO exige el equipo de salvamento y señalización adecuado a la zona, y su medio aceptable lo concreta en ELT o PLB, equipo de señales y supervivencia adecuados a la ruta. Agua, abrigo y baliza: menos de dos kilos que pueden salvarte la vida.
 * **Mínimos personales**: fíjalos antes de salir. ¿Altura mínima para seguir en ruta? ¿Térmica mínima aceptable? Si bajas de ahí, cambia el chip de competición a supervivencia.
 :::

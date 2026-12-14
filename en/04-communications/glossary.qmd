@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/glosario.qmd
-origen-commit: ad0ea7b
+origen-commit: 32bef79
 ---
 
 # Glossary of terms
@@ -44,7 +44,7 @@ Acronyms and technical terms of aeronautical communications for the SPL licence,
 : Service provided to give advice and information useful for the safe and efficient conduct of flights.
 
 **FPL (Flight Plan)**
-: Information about the intended flight that the pilot submits to the air traffic services. **SERA.4001(b)** requires it, among other cases, for any flight provided with an air traffic control service —for VFR, in practice classes B, C and D, and controlled aerodromes—, for any flight crossing an international border, and for flights within areas or along routes designated by the competent authority to facilitate flight information, alerting and search and rescue. In class E, VFR traffic receives no control service, so it needs no flight plan, no radio and no clearance. It includes the aircraft type, callsign, departure and destination aerodromes, intended route, cruising level and estimated time.
+: Information about the intended flight that the pilot submits to the air traffic services. SERA requires it (SERA.4001(b)), among other cases, for any flight provided with an air traffic control service —for VFR, classes C and D, since class B is not used in Spain, and controlled aerodromes—, for any flight crossing an international border, and for flights within areas or along routes designated by the competent authority to facilitate flight information, alerting and search and rescue, such as Spain's flight plan mandatory zones (FPMZ). In class E, VFR traffic receives no control service, so the class on its own requires no flight plan, no radio and no clearance, although an FPMZ will require a flight plan, an RMZ a radio and a TMZ a transponder. It includes the aircraft type, callsign, departure and destination aerodromes, intended route, cruising level and estimated time.
 
 **ICAO (International Civil Aviation Organization)**
 : Specialised agency of the United Nations that sets standards and recommended practices for international civil aviation.

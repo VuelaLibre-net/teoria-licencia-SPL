@@ -36,7 +36,34 @@ tarjetas:
     anverso: What happens to a glider that exceeds its **MTOM**?
     reverso: |
       **It needs more runway to take off, its stall speed is higher and it
-      suffers more structural fatigue at lower g.**
+      reaches its structural limit at lower g.**
+
+      Wings and fittings carry the weight multiplied by the load factor: with
+      more weight, the design load comes sooner.
+
+  - id: masa-partes-no-sustentadoras
+    tipo: basica
+    anverso: What is the **maximum mass of the non-lifting parts**, and why does it exist?
+    reverso: |
+      **The mass limit for the fuselage, the tail and everything in the cockpit.**
+
+      That weight hangs from the wing root and bends the wing at the
+      attachment; the water in the wings, spread along the span, barely loads
+      it. That is why the AFM also gives the maximum mass with and without water
+      ballast (CS 22.1519(b), CS 22.1583(b)(1)).
+    etiquetas: [Regulation]
+
+  - id: tres-clases-de-lastre
+    tipo: basica
+    anverso: Which three kinds of **ballast** does sailplane certification distinguish?
+    reverso: |
+      * **Fixed**: permanently corrects the balance.
+      * **Expendable**: the water, dumped in flight; it raises mass and speed.
+      * **Removable**: makes up the mass of a pilot under 70 kg with
+        parachute; set before the flight, never during it.
+
+      *Basis: CS 22.31.*
+    etiquetas: [Regulation]
 
   - id: lastre-de-cabina-fijado
     tipo: basica

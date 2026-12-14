@@ -2,8 +2,8 @@
 schema: 1
 figura: 07-cap02-ias-tas-altitud.png
 tipo: gráfico cuantitativo
-estado: revision-tecnica
-fecha:
+estado: borrador
+fecha: "2026-12-14"
 herramienta:
   nombre: matplotlib
   version: "3.10.9"
@@ -22,6 +22,8 @@ master_editable: tools/figuras/07_planificacion.py
 **Qué enseña.** Separación entre IAS y TAS con la altitud, aplicando la regla del 2 % por cada 300 m que enuncia el capítulo, con la meseta española y el techo de onda marcados.
 
 **Por qué existe.** El capítulo explicaba la regla en prosa y citaba dos casos; la relación es lineal y se lee mejor dibujada.
+
+**Estado.** Regenerada el 14 de diciembre de 2026 (auditoría dic. 2026, TEC-01): fuera la nota incrustada que decía que el alcance cambia con la altitud; se añade la curva de la atmósfera estándar, que muestra que la regla del 2 % por cada 300 m se pasa un poco. Vuelve a `borrador` hasta su revisión técnica.
 
 ## Cómo se genera
 

@@ -13,7 +13,11 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
-**What to reread:** nothing of substance; one cross-reference in cap03 and another in cap05, the bibliography and the acknowledgements.
+**What to reread:** **the whole of cap01, cap02 and cap04**, which were reworked after the
+December 2026 audit of the Spanish book; in cap03, the new section on what the rules require
+before take-off; in cap05, the glide cone with wind and the new re-planning points; the syllabus
+appendix (exam format); and the Anki cards listed below. Also one cross-reference in cap03 and
+another in cap05, the bibliography and the acknowledgements.
 
 ### Fixed
 
@@ -25,6 +29,102 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 * **cap03** — the cross-reference to Book 3 covers chapters 2, 4 and 8.
 * **Bibliography** — Annex 3 joins the ICAO annexes most relevant to the glider pilot; the editions of the Glider Flying Handbook (2024), the Easy Access Rules for Sailplanes (September 2020 revision) and Reichmann's Spanish edition (Paraninfo, 1992) are given. Ported from the Spanish edition.
 * **Acknowledgements** — the ✓ legend now says that the review is an instructor's judgement and does not certify every technical or regulatory statement; the sentence on the classic manuals no longer runs into the list of names.
+* **Glossary, FPL** — air traffic control service for VFR is given in classes C and D, since
+  class B is not used in Spain; class E on its own requires no flight plan, radio or clearance,
+  but an FPMZ requires a flight plan, an RMZ a radio and a TMZ a transponder. Common to Books 04,
+  07 and 09. Finding NOR-04 of the December 2026 book 07 audit.
+* **cap02, IAS and TAS at altitude, and Anki** — it said that drift with wind grows at altitude,
+  and the figure added that range changes. It is the other way round: with the same crosswind,
+  more TAS gives less drift, and in still air range does not change with altitude, because you
+  also lose more height per minute. The text warns that the 2 % per 300 m rule overstates the
+  standard atmosphere (22 %, not 27 %, at 4,000 m) and the figure shows it; the V~NE~ example at
+  6,000 m becomes 185-200 km/h depending on the AFM. Finding TEC-01 of the December 2026 book 07
+  audit.
+* **cap01 and cap02, figures that did not show what they claimed** — the polar and weight figure
+  was a table with no curves: it now draws both polars, dry and ballasted, on the same tangent.
+  The *datum* figure is a table in pounds and inches: an honest caption and an IN REVIEW mark
+  until it is replaced. The “effect of CG on stability” figure is a two-seater loading diagram:
+  it moves, with its caption, to a new section on balance in a two-seater. Finding TEC-02.
+* **cap04, flight plan items, and Anki** — Item 9 with the wake turbulence category (`GLID/L`),
+  Item 15 with the `VFR` level and a route in coordinates (no dashes or invented names), `DEST/`
+  with coordinates, and Item 19 is completed by **crossing out what you do not carry**. The form
+  figure carries an IN REVIEW mark until it is redrawn. Finding TEC-03.
+* **cap02, speed limitations, and Anki** — the variation of V~NE~ with altitude is governed not by
+  CS 22.1505 but by CS 22.1545(a), which allows a placard or markings on the airspeed indicator.
+  V~A~ (manoeuvring) is told apart from V~RA~ (rough air). Finding NOR-01.
+* **cap04, flight plan deadlines, and Anki** — the “30 minutes” from a non-H24 controlled
+  aerodrome and the “12 miles from the coast”, which the AIP España does not contain, are gone.
+  The 60 minutes also apply to crossing a border; an AFIL must reach ATS at least 10 minutes
+  before entering controlled airspace. Flight plan mandatory zones (FPMZ) are added. Finding
+  NOR-02.
+* **cap04, closing the plan, and Anki** — there are no “30 minutes” of grace: the arrival report
+  is made as soon as possible, and 30 minutes without news ATS declares the uncertainty phase.
+  The five items of the arrival report are added. Finding NOR-03.
+* **cap01 and cap02, exercises** — the final glide exercise moves to the end of chapter 2, where
+  glide ratio and wind are explained, and its conclusion is corrected: with a 40 km/h headwind
+  you arrive 100 m **below** the safety height, not with “two thirds of the margin” used up.
+  Chapter 1 gains a cockpit ballast exercise for a 60 kg pilot. Finding PED-01.
+* **cap01, overloading, and Anki** — the structural load is the weight times the load factor:
+  with more weight, the limit comes at a lower g. The maximum mass of the non-lifting parts is
+  added, with why the water in the wings barely loads the root; the centre of pressure is
+  qualified with the neutral point. Finding TEC-04.
+* **cap02 and cap05, wind and the glide cone, and Anki** — the cone runs down from the glider,
+  and with wind its base is a shifted circle (or an oval, if you adapt your speed). The MacCready
+  setting between thermals does not depend on the wind; the wind correction is for maximum
+  range, and with a tailwind you fly **slower** than best glide speed, never below minimum sink
+  speed. Finding TEC-05.
+* **cap03 and cap04, regulatory and sporting details, and Anki** — correct link to the FAI
+  Sporting Code (SC3, 2025); the 25–45 % rule of the FAI triangle applies from 750 km, not from
+  the OLC's 500; a triangle may have two or three turn points. Class E on its own does not
+  require a flight plan: an FPMZ, an RMZ (radio) or a TMZ (transponder) do; and air traffic
+  control service for VFR is given in classes C and D, since class B is not used in Spain. South
+  of 39° N flight information is provided by Sevilla Information. A TMG is filed with its Doc 8643
+  designator (`SF25/L`). Finding NOR-04.
+* **Consistency** — the arrival margin is 300 m throughout the book (body, summary and Anki); the
+  TMG follows the rules of a “general aviation light aeroplane”; speeds in the deck carry
+  subscripts, and the human factor points to Book 2: chapter 2 for dehydration and fatigue,
+  chapter 4 for hypoxia. Finding COH-01.
+* **Figures drawn in code** — the loading envelope separates the labels that overlapped and no
+  longer draws an MTOM ceiling the chapter does not give; the three-point method matches the leg
+  (20 km) with the 0.5 m/s sink of the text and frees the X axis. None repeats the caption text
+  inside any more. The annotated polar, which is not drawn in code, carries an IN REVIEW mark.
+  Finding PED-02.
+
+### Added
+
+* **cap01, syllabus content, and Anki** — the three kinds of ballast and the minimum pilot mass
+  without ballast, the Part-SAO weighing record, the seat from which a two-seater is flown solo,
+  and the cross-reference to lateral balance in Book 6. Finding SYL-01.
+* **cap02, syllabus content, and Anki** — how to read the glide ratio off the polar, the graphical
+  MacCready construction, and the effect of insects, rain and flaps. Finding SYL-01.
+* **cap03, what the rules require before take-off, and Anki** — Part-SAO flight preparation
+  (weather and aerodrome information, NOTAMs, airspace activation, fuel in powered sailplanes),
+  and survival equipment as one way of complying, not the only one. Finding SYL-01.
+* **cap04, flight plan items and messages, and Anki** — Items 7, 10, 13 and 16, and the delay,
+  modification and cancellation messages (DLA, CHG, CNL). Finding SYL-01.
+* **cap05, re-planning, and Anki** — continue only with a landing option, airspace that becomes
+  active, and endurance in powered sailplanes. Finding SYL-01.
+* **Syllabus appendix** — format of the theoretical exam: 10 questions in 20 minutes, alone or
+  together with three other subjects. Finding SYL-01.
+* **Terminology** — fixed, expendable and removable ballast; maximum mass of the non-lifting
+  parts; DLA, CHG and CNL messages; flight plan mandatory zone (FPMZ).
+
+### Layout and production
+
+* **Alternative text for figures** — all ten carry `fig-alt` for the EPUB and the web; on those
+  with an IN REVIEW mark it describes what the image shows today, including its Spanish labels.
+  Finding ED-01.
+* **Typography** — the centre of gravity formula becomes a display equation, and the cap05 deck
+  uses the degree sign. Finding ED-01.
+* **IN REVIEW marks** — the book loads the shared `figura-corregir.lua` filter, so figures under
+  review show the mark and their *(FIX: …)* note.
+* **Wording** — the prose pass of the Spanish book is ported chapter by chapter, with no change
+  of content: more direct sentences and “glider” where the Spanish said “aeroplane”. Chapter 1
+  defines the CG as the mean of the arms weighted by the weights; the wind figure caption in
+  chapter 2 explains where the tangent comes from; chapter 4 moves SERA.4001 out of the prose into
+  a single footnote. The introduction drops the “farmer's field” and outlines the five chapters.
+* **Glossary, entries of this book** — arm, *datum*, moment and MacCready theory are rewritten in
+  plainer sentences. Entries shared with other books do not change.
 
 ## [0.8.3] — 21 November 2026
 
@@ -92,8 +192,8 @@ layout.
 
 ### Pending
 
-* **Figures** — the three charts drawn in code (cap01 loading envelope, cap02 IAS/TAS, cap05
-  three-point method) are in English. The other seven still carry Spanish text: cap01 datum and
-  moment table and CG limits chart; cap02 annotated polar, polar with weight and polar with wind;
+* **Figures** — the four charts drawn in code (cap01 loading envelope, cap02 IAS/TAS and polar
+  with weight, cap05 three-point method) are in English. The other six still carry Spanish text:
+  cap01 datum and moment table and CG limits chart; cap02 annotated polar and polar with wind;
   cap04 flight plan form; cap05 glide cone illustration.
 * **Covers** — front and back covers are still the Spanish ones.

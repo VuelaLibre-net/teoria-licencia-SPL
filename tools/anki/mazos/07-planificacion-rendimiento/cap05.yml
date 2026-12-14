@@ -17,6 +17,26 @@ tarjetas:
 
       Lo que queda fuera es inalcanzable.
 
+  - id: cono-con-viento
+    tipo: basica
+    anverso: ¿Cómo deforma el **viento** la base del cono de alcance?
+    reverso: |
+      **A velocidad constante, la desplaza a favor del viento: sigue siendo un
+      círculo.**
+
+      Si adaptas la velocidad (más deprisa contra el viento, más despacio con
+      él), se convierte en un óvalo, corto hacia el viento y largo a favor.
+
+  - id: continuar-con-opcion-de-aterrizaje
+    tipo: basica
+    anverso: Según el Part-SAO, ¿cuándo puedes **iniciar o continuar** un vuelo en cuanto a la meteorología?
+    reverso: |
+      **Solo si, según la última información meteorológica disponible, sigues
+      teniendo dónde aterrizar con seguridad.**
+
+      *Fundamento: SAO.OP.135.*
+    etiquetas: [Normativa]
+
   - id: regla-mental-de-alcance
     tipo: basica
     anverso: Regla mental de alcance por kilómetro de altura.
@@ -29,9 +49,9 @@ tarjetas:
     tipo: basica
     anverso: A 100 km/h, ¿cuánta corrección pide cada 10 km/h de **viento cruzado**?
     reverso: |
-      **Unos 6º hacia el viento.**
+      **Unos 6° hacia el viento.**
 
-      Con 20 km/h cruzados, apunta unos 12º al lado del viento y comprueba
+      Con 20 km/h cruzados, apunta unos 12° al lado del viento y comprueba
       contra una referencia lejana que el rumbo sobre el suelo se mantiene.
     etiquetas: [Regla de oro]
 
@@ -98,11 +118,12 @@ tarjetas:
 # POST-IT (6 viñetas)
 #  [1]
 #     **Cono de alcance**: visualiza el cono bajo el planeador; lo que queda fuera es
-#     inalcanzable. Ten siempre una opción de aterrizaje segura dentro del cono.
+#     inalcanzable. Con viento, su base se desplaza a favor del viento. Ten siempre una opción de
+#     aterrizaje segura dentro del cono.
 #  [2]
-#     **Cálculo mental**: 1 km de altura da 20-30 km de alcance, según el viento y el avión; con
-#     viento de cara fuerte, divide por dos. Para la deriva: a 100 km/h, cada 10 km/h de viento
-#     cruzado pide unos 6° de corrección.
+#     **Cálculo mental**: 1 km de altura da 20-30 km de alcance, según el viento y el planeador;
+#     con viento de cara fuerte, divide por dos. Para la deriva: a 100 km/h, cada 10 km/h de
+#     viento cruzado pide unos 6° de corrección.
 #  [3]
 #     **Planeo final en 3 puntos**: verifica el margen de llegada al inicio, en el punto medio y a
 #     5 km del destino. La tendencia entre lecturas delata a tiempo la descendencia continua o el
@@ -113,8 +134,8 @@ tarjetas:
 #  [5]
 #     **Factor humano**: hipoxia, deshidratación y fatiga degradan el cálculo mental y retrasan la
 #     decisión de aterrizar fuera. Bebe de forma programada, usa oxígeno en vuelos altos y añade
-#     margen cuando lleves horas de tarea (detalles en el **Libro 2 — Factores humanos**, capítulo
-#     4).
+#     margen cuando lleves horas de tarea (detalles en el **Libro 2 — Factores humanos**,
+#     capítulos 2 y 4).
 #  [6]
 #     **Altura de seguridad (*safety height*)**: fija un margen intocable para llegar al campo
 #     (300 m, por ejemplo). Esa altura es para el circuito, no para planear. Si el calculador dice
@@ -129,7 +150,7 @@ tarjetas:
 #     cruzados, apunta unos 12° al lado del viento y comprueba contra una referencia lejana del
 #     terreno que tu rumbo sobre el suelo se mantiene.
 #  [Airmanship 2]
-#     Cantar en voz alta (o para ti mismo) "He cruzado el PNR" te ayuda mentalmente a dejar de
+#     Cantar en voz alta (o para ti mismo) «He cruzado el PNR» te ayuda mentalmente a dejar de
 #     mirar el GPS de la tarea y empezar a mirar seriamente el suelo.
 #  [Seguridad 3]
 #     Si tu ordenador de vuelo indica que llegas con 0 metros, **no llegas**. Ese cálculo es

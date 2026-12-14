@@ -2,8 +2,8 @@
 schema: 1
 figura: 07-cap05-metodo-tres-puntos.png
 tipo: gráfico cuantitativo
-estado: revision-tecnica
-fecha:
+estado: borrador
+fecha: "2026-12-14"
 herramienta:
   nombre: matplotlib
   version: "3.10.9"
@@ -22,6 +22,8 @@ master_editable: tools/figuras/07_planificacion.py
 **Qué enseña.** Margen de llegada frente a distancia recorrida en el planeo final, con la traza que aguanta y la que se degrada, y los tres puntos de comprobación.
 
 **Por qué existe.** El método de los tres puntos es literalmente una comparación de tendencias y se explicaba sin ninguna.
+
+**Estado.** Regenerada el 14 de diciembre de 2026 (auditoría dic. 2026, PED-02): el tramo (20 km) cuadra con la descendencia de 0,5 m/s del texto, el eje X ya no se pisa con los rótulos 1, 2 y 3 y no repite dentro el texto del pie. Vuelve a `borrador` hasta su revisión técnica.
 
 ## Cómo se genera
 

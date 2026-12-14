@@ -2,8 +2,8 @@
 schema: 1
 figura: 07-cap01-envolvente-centrado.png
 tipo: gráfico cuantitativo
-estado: revision-tecnica
-fecha:
+estado: borrador
+fecha: "2026-12-14"
 herramienta:
   nombre: matplotlib
   version: "3.10.9"
@@ -22,6 +22,8 @@ master_editable: tools/figuras/07_planificacion.py
 **Qué enseña.** Masa contra posición del CG, con el rango permitido y los cuatro casos de centrado que el propio capítulo calcula.
 
 **Por qué existe.** El cap01 daba cuatro resultados numéricos sueltos y ninguna forma de ver el margen que queda ni hacia dónde se mueve el CG en cada caso.
+
+**Estado.** Regenerada el 14 de diciembre de 2026 (auditoría dic. 2026, PED-02): rótulos que se pisaban separados, sin el techo de MTOW que el capítulo no cifra y sin repetir dentro el texto del pie. Vuelve a `borrador` hasta su revisión técnica.
 
 ## Cómo se genera
 

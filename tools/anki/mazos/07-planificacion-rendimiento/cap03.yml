@@ -35,6 +35,21 @@ tarjetas:
       Evita valles ciegos, marca puntos de escape en cada tramo y traza la tarea
       **a lo largo** de convergencias y ondas, no perpendicular a ellas.
 
+  - id: preparacion-del-vuelo-part-sao
+    tipo: basica
+    anverso: ¿Qué debe comprobar el piloto al mando **antes de iniciar un vuelo**, según el Part-SAO?
+    reverso: |
+      * Que las **instalaciones** son adecuadas para la operación.
+      * Que la **meteorología** permitirá completar el vuelo con seguridad.
+      * Con motor que piense usar: **combustible o energía** suficientes.
+
+      Además, el rendimiento del planeador tiene que permitirle cumplir las
+      reglas del aire y las restricciones del vuelo, y las **cartas** tienen que
+      ser de la última edición.
+
+      *Fundamento: SAO.OP.120 y SAO.POL.105.*
+    etiquetas: [Normativa]
+
   - id: sao-ide-125-supervivencia
     tipo: basica
     anverso: ¿Qué equipo hay que llevar al volar sobre **zonas donde el rescate sería difícil**?
@@ -80,22 +95,27 @@ tarjetas:
 # MATERIAL DE ORIGEN — no lo lee ninguna herramienta, es para redactar.
 # ==========================================================================
 #
-# POST-IT (5 viñetas)
+# POST-IT (6 viñetas)
 #  [1]
 #     **Velocidad media**: no gana el que corre más, sino el que para menos. Evita virar térmicas
 #     flojas; la clave está en la consistencia y en elegir la ruta bajo las calles de nubes.
 #  [2]
+#     **Antes de despegar**: la norma pide comprobar instalaciones, meteorología y, si llevas
+#     motor, combustible o energía; y volar con cartas de la última edición. Revisa NOTAM y
+#     activación del espacio aéreo.
+#  [3]
 #     **Meteorología**: estudia el sondeo antes de despegar. ¿A qué hora empieza la convección?
 #     ¿Cuándo muere? Planifica la ventana de vuelo para cruzar lo difícil en las horas centrales.
-#  [3]
+#  [4]
 #     **Orografía**: la ruta más corta sobre el mapa rara vez es la más rápida sobre el terreno.
 #     Evita los valles ciegos, marca puntos de escape en cada tramo y traza la tarea a lo largo de
 #     convergencias y ondas, no perpendicular a ellas.
-#  [4]
-#     **Equipo de supervivencia**: sobre zonas donde el rescate sería difícil, el Part-SAO
-#     (SAO.IDE.125) exige ELT o PLB, equipo de señales y supervivencia adecuados a la ruta. Agua,
-#     abrigo y baliza: menos de dos kilos que pueden salvarte la vida.
 #  [5]
+#     **Equipo de supervivencia**: sobre zonas donde el rescate sería difícil, el Part-SAO exige
+#     el equipo de salvamento y señalización adecuado a la zona, y su medio aceptable lo concreta
+#     en ELT o PLB, equipo de señales y supervivencia adecuados a la ruta. Agua, abrigo y baliza:
+#     menos de dos kilos que pueden salvarte la vida.
+#  [6]
 #     **Mínimos personales**: fíjalos antes de salir. ¿Altura mínima para seguir en ruta? ¿Térmica
 #     mínima aceptable? Si bajas de ahí, cambia el chip de competición a supervivencia.
 #
@@ -105,14 +125,15 @@ tarjetas:
 #     que cruce un TMA sin autorización es una tarea fallida, independientemente de la distancia
 #     recorrida.
 #  [Normativa 2]
-#     El Reglamento (UE) 2018/1976 (**Part-SAO**), que regula las operaciones de planeadores en
-#     Europa, establece en **SAO.IDE.125** que los planeadores que operen sobre zonas donde la
-#     búsqueda y el salvamento serían especialmente difíciles deben llevar el equipo de salvamento
-#     y señalización adecuado al área sobrevolada. Su AMC1 concreta el mínimo: un **ELT**, una
-#     **baliza personal de localización (PLB)** o localizador equivalente registrado, equipo para
-#     hacer señales de socorro y el equipo de supervivencia apropiado a la ruta. Para vuelos sobre
-#     agua aplica además **SAO.IDE.120**: el piloto al mando debe valorar antes del vuelo los
-#     riesgos de supervivencia en caso de amerizaje.
+#     El **Part-SAO**, que regula las operaciones de planeadores en Europa, exige que los
+#     planeadores que vuelen sobre zonas donde la búsqueda y el salvamento serían especialmente
+#     difíciles lleven el equipo de salvamento y señalización adecuado al área
+#     sobrevolada^[SAO.IDE.125.]. Su medio aceptable de cumplimiento concreta un mínimo: un
+#     **ELT**, una **baliza personal de localización (PLB)** o un localizador equivalente
+#     registrado, equipo para hacer señales de socorro y el equipo de supervivencia apropiado a la
+#     ruta^[AMC1 SAO.IDE.125.]. Es una forma de cumplir, no la única. Para vuelos sobre agua, el
+#     piloto al mando debe valorar además antes del vuelo los riesgos de supervivencia en caso de
+#     amerizaje^[SAO.IDE.120.].
 #  [Airmanship 3]
 #     Tus mínimos deben ser más conservadores si vuelas en zonas desconocidas o con planeadores de
-#     bajo rendimiento. La seguridad nunca es negociable.
+#     bajo rendimiento.

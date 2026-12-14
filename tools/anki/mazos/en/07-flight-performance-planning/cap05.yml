@@ -15,6 +15,25 @@ tarjetas:
 
       Whatever lies outside it is out of reach.
 
+  - id: cono-con-viento
+    tipo: basica
+    anverso: How does the **wind** distort the base of the glide cone?
+    reverso: |
+      **At constant speed, it shifts it downwind: it is still a circle.**
+
+      If you adapt your speed (faster into wind, slower downwind), it becomes
+      an oval, short into wind and long downwind.
+
+  - id: continuar-con-opcion-de-aterrizaje
+    tipo: basica
+    anverso: Under Part-SAO, when may you **commence or continue** a flight as far as the weather is concerned?
+    reverso: |
+      **Only if, according to the latest available weather information, you
+      still have somewhere to land safely.**
+
+      *Basis: SAO.OP.135.*
+    etiquetas: [Regulation]
+
   - id: regla-mental-de-alcance
     tipo: basica
     anverso: Mental rule for range per kilometre of height.
