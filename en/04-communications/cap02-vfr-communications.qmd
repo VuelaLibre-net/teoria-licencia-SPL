@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap02-comunicaciones-vfr.qmd
-origen-commit: b07a2f3
+origen-commit: 83d34ca
 ---
 
 # VFR communications
@@ -278,7 +278,7 @@ Codes 7600 (radio failure) and 7700 (emergency) trigger immediate alerts at ever
 
 ### Radio mandatory zones (RMZ)
 
-Some sectors of class E, F or G airspace carry an extra requirement: they are **Radio Mandatory Zones (RMZ)**. Inside an RMZ the radio is not optional even though the airspace is uncontrolled; it is a requirement published in the AIP.
+Some sectors of class E or G airspace carry an extra requirement: they are **Radio Mandatory Zones (RMZ)**. Inside an RMZ the radio is not optional even though the airspace class does not require it; it is a requirement published in the AIP.
 
 Before entering and while you are inside you must:
 

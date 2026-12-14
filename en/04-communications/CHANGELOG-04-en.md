@@ -19,6 +19,10 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
   D, since class B is not used in Spain. Two cases were missing: night VFR beyond the vicinity of
   the aerodrome and the flight plan mandatory zones (FPMZ). Class E on its own requires no flight
   plan, radio or clearance, but an FPMZ, an RMZ or a TMZ does. Ported from the Spanish edition.
+* **cap02, radio mandatory zones (RMZ)** — RMZs were placed in class E, F or G sectors; class F
+  is not used in Spain, so they are E or G. And since class E is controlled, the RMZ radio
+  requirement is explained as one the airspace class does not impose, not as radio in uncontrolled
+  airspace. Ported from the Spanish edition.
 * **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
   “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
   audit.
