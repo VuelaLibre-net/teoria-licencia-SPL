@@ -17,6 +17,26 @@ tarjetas:
 
       Lo que queda fuera es inalcanzable.
 
+  - id: cono-con-viento
+    tipo: basica
+    anverso: ¿Cómo deforma el **viento** la base del cono de alcance?
+    reverso: |
+      **A velocidad constante, la desplaza a favor del viento: sigue siendo un
+      círculo.**
+
+      Si adaptas la velocidad (más deprisa contra el viento, más despacio con
+      él), se convierte en un óvalo, corto hacia el viento y largo a favor.
+
+  - id: continuar-con-opcion-de-aterrizaje
+    tipo: basica
+    anverso: Según el Part-SAO, ¿cuándo puedes **iniciar o continuar** un vuelo en cuanto a la meteorología?
+    reverso: |
+      **Solo si, según la última información meteorológica disponible, sigues
+      teniendo dónde aterrizar con seguridad.**
+
+      *Fundamento: SAO.OP.135.*
+    etiquetas: [Normativa]
+
   - id: regla-mental-de-alcance
     tipo: basica
     anverso: Regla mental de alcance por kilómetro de altura.
@@ -29,9 +49,9 @@ tarjetas:
     tipo: basica
     anverso: A 100 km/h, ¿cuánta corrección pide cada 10 km/h de **viento cruzado**?
     reverso: |
-      **Unos 6º hacia el viento.**
+      **Unos 6° hacia el viento.**
 
-      Con 20 km/h cruzados, apunta unos 12º al lado del viento y comprueba
+      Con 20 km/h cruzados, apunta unos 12° al lado del viento y comprueba
       contra una referencia lejana que el rumbo sobre el suelo se mantiene.
     etiquetas: [Regla de oro]
 

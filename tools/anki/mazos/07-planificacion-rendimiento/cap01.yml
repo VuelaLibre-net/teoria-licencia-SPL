@@ -39,7 +39,34 @@ tarjetas:
     anverso: ¿Qué le pasa a un planeador que supera el **MTOW**?
     reverso: |
       **Necesita más pista para despegar, su velocidad de pérdida es mayor y
-      sufre más fatiga estructural con menos G.**
+      llega a su límite estructural con menos g.**
+
+      Alas y herrajes soportan el peso multiplicado por el factor de carga: con
+      más peso, la carga de diseño llega antes.
+
+  - id: masa-partes-no-sustentadoras
+    tipo: basica
+    anverso: ¿Qué es la **masa máxima de las partes no sustentadoras** y por qué existe?
+    reverso: |
+      **El límite de peso del fuselaje, la cola y todo lo que va en la cabina.**
+
+      Ese peso cuelga de la raíz del ala y la dobla en el encastre; el agua de
+      las alas, repartida por la envergadura, apenas la carga. Por eso el AFM da
+      además el peso máximo con y sin lastre de agua (CS 22.1519(b),
+      CS 22.1583(b)(1)).
+    etiquetas: [Normativa]
+
+  - id: tres-clases-de-lastre
+    tipo: basica
+    anverso: ¿Qué tres clases de **lastre** distingue la certificación de planeadores?
+    reverso: |
+      * **Fijo**: corrige de forma permanente el centrado.
+      * **Desechable**: el agua, que se tira en vuelo; aumenta peso y velocidad.
+      * **Desmontable**: completa el peso de un piloto de menos de 70 kg con
+        paracaídas; se ajusta antes del vuelo, nunca durante.
+
+      *Fundamento: CS 22.31.*
+    etiquetas: [Normativa]
 
   - id: lastre-de-cabina-fijado
     tipo: basica

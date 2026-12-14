@@ -7,7 +7,7 @@
 >
 >
 > * **Cuándo es obligatorio el FPL** según SERA.4001 y su aplicación en España.
-> * **Las casillas clave del formulario ICAO** para un planeador, incluida la información suplementaria (casilla 19).
+> * **Las casillas clave del formulario de la OACI** (*ICAO*) para un planeador, incluida la información suplementaria (casilla 19).
 > * **Cómo abrir un plan de vuelo en el aire (AFIL)** con los centros de información de vuelo españoles.
 > * **Las particularidades de los motoveleros (TMG)** y la autonomía de combustible.
 > * **El cierre del plan**: el paso que nunca, jamás, puedes olvidar.
@@ -17,37 +17,43 @@
 Según el reglamento **SERA.4001** (SERA (Standardised European Rules of the Air)) y su aplicación en España, un planeador necesita plan de vuelo en estos casos:
 
 * **Vuelos transfronterizos**: siempre que cruces una frontera internacional.
-* **Servicio de control**: el plan de vuelo es obligatorio para todo vuelo al que se preste servicio de control de tránsito aéreo —en la práctica, **clases B, C y D**— y cuando el origen o el destino sea un **aeródromo controlado**. Atención al matiz de la clase E: es espacio controlado, pero al VFR no se le presta allí servicio de control, así que no necesita plan de vuelo, ni radio, ni autorización (SERA.4001 b)).
-* **Cuando lo requiera la autoridad ATS**: en zonas o rutas designadas, para facilitar los servicios de información, alerta y SAR o la coordinación con unidades militares.
+* **Servicio de control**: el plan de vuelo es obligatorio para todo vuelo al que se preste servicio de control de tránsito aéreo —en España, **clases C y D**, porque la B no se usa— y cuando el origen o el destino sea un **aeródromo controlado**. Atención al matiz de la clase E: es espacio controlado, pero al VFR no se le presta allí servicio de control, así que la clase por sí sola no le exige plan de vuelo, radio ni autorización^[Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.4001(b).]. Otras cosas sí pueden exigírselos: una zona de radio obligatoria (RMZ) pide radio, y una de transpondedor obligatorio (TMZ), transpondedor^[SERA.6005.]; y plan de vuelo, cualquiera de los demás casos de esta lista.
+* **Cuando lo requiera la autoridad ATS**: en zonas o rutas designadas, para facilitar los servicios de información, alerta y SAR o la coordinación con unidades militares. En España son las **zonas de presentación obligatoria de plan de vuelo (FPMZ)**: entre ellas, las FIZ de Huesca, Burgos y Córdoba en horario AFIS, y los despegues y aterrizajes en Mallorca/Son Bonet. Consulta la lista vigente antes de planificar^[AIP España, ENR 1.10, «Zonas de presentación obligatoria de plan de vuelo (FPMZ)».].
 * **Vuelo VFR nocturno**: si el vuelo va a salir de las inmediaciones del aeródromo (caso excepcional en planeador).
-* **Sobre el mar**: en España, para vuelos que se alejen más de 12 millas náuticas de la costa (supuesto nacional; consulta el valor vigente en el AIP-España, ENR 1.10).
 * **Vuelo de distancia**: no es obligatorio en espacio G (no controlado), pero sí muy recomendable: es lo que activa los servicios de alerta si no apareces.
 
 ::: {.callout-important title="Normativa"}
-Los plazos de presentación (AIP-España, ENR 1.10) dependen de qué pidas y desde dónde salgas. Si solicitas **servicio de control de tránsito aéreo**, presenta el FPL al menos **60 minutos antes** de la hora estimada de fuera de calzos (EOBT); desde un aeródromo controlado que no opere H24, el mínimo se reduce a **30 minutos**. Si despegas de un **aeródromo no controlado** y solo solicitas servicio de información y alerta, basta con presentarlo **antes de la salida**. En vuelo (**AFIL**), debe transmitirse con antelación suficiente para que la dependencia ATS lo reciba antes de entrar en espacio aéreo controlado.
+Los plazos de presentación dependen de qué servicio pidas y de por dónde vayas a volar^[SERA.4001(c) y (d); AIP España, ENR 1.10, «Tiempo de presentación».]:
+
+* Si vas a recibir **servicio de control** o a **cruzar una frontera**, presenta el FPL al menos **60 minutos antes** de la salida, y no más de 120 horas antes. La norma deja que la autoridad fije un plazo más corto para los VFR domésticos, pero el AIP España vigente no recoge ninguno.
+* Si despegas de un **aeródromo no controlado** y solo quieres servicio de información y alerta, basta con presentarlo **antes de la salida**.
+* En vuelo (**AFIL**), la dependencia ATS tiene que recibirlo al menos **10 minutos antes** de que llegues al punto de entrada en el espacio aéreo controlado o al cruce con una aerovía.
 :::
 
 ## Casillas clave para planeadores
 
-Rellenar un formulario ICAO para un avión sin motor tiene sus peculiaridades (@fig-07-cap04-fpl-casillas):
+Rellenar un formulario de la OACI para un avión sin motor tiene sus peculiaridades (@fig-07-cap04-fpl-casillas):
 
+* **Casilla 7 (identificación)**: la matrícula, sin guion: `ECABC` para el EC-ABC.
 * **Casilla 8 (reglas de vuelo y tipo de vuelo)**: la casilla lleva dos datos. Primero las **reglas de vuelo**: **V** (VFR) —aunque vueles en competición, legalmente eres un vuelo visual—. Después el **tipo de vuelo**: para un planeador deportivo, **G** (aviación general). Así que en la casilla 8 va **V** y **G**.
-* **Casilla 9 (tipo de aeronave)**: pon **GLID** (**glider**).
-* **Casilla 15 (velocidad y ruta)**: la casilla pide la **velocidad verdadera (TAS)** de crucero, con **K** para km/h (ej. K0120) o **N** para nudos (ej. N0065); en un planeador se anota la media de crucero estimada de la tarea, que es la única cifra que puedes dar de antemano. Como ruta, los puntos de viraje o áreas (ej. DCT VTC-1 DCT VTC-2 DCT).
-* **Casilla 16 (destino y alternativos)**: si piensas aterrizar fuera, usa **ZZZZ** y detalla el lugar en la casilla 18.
-* **Casilla 18 (otros datos)**: aquí desarrollas los ZZZZ de las casillas anteriores con nombre y coordenadas, por ejemplo `DEP/CAMPO DE SANTOS 4035N00407W` o `DEST/AREA DE LA TAREA`. Si no hay nada que indicar, escribe `0` (cero).
-* **Casilla 19 (información suplementaria)**: no se transmite con el mensaje FPL, pero es la información que usará el SAR si no apareces: autonomía (`E/`, que el formulario define como autonomía **de combustible** en horas y minutos; el planeador puro no lo lleva, así que por convenio se anotan las horas de luz que restan hasta la puesta de sol), personas a bordo (`P/`), equipo de radio de emergencia (`R/`), equipo de supervivencia (`S/`) y si llevas **ELT** o baliza personal (PLB). Rellénala con el mismo cuidado que el resto: puede acortar tu rescate en horas.
+* **Casilla 9 (tipo de aeronave y estela turbulenta)**: pon **GLID** (*glider*) y, tras una barra, la categoría de estela turbulenta: **L** (ligera, masa máxima de despegue de 7.000 kg o menos). Queda `GLID/L`.
+* **Casilla 10 (equipo)**: antes de la barra, la radio y la navegación: **N** si no llevas nada, o las letras de lo que llevas, como **V** (radio VHF) o **Y** (VHF con separación de canales de 8,33 kHz). Tras la barra, la vigilancia: **N** sin transpondedor, **C** si es de modos A y C, **S** si es de modo S con altitud e identificación. Por ejemplo, `VY/S`.
+* **Casilla 13 (salida)**: el indicador OACI de cuatro letras del aeródromo, o `ZZZZ` si no tiene, y pegada la hora prevista de fuera de calzos en UTC: `ZZZZ1030`.
+* **Casilla 15 (velocidad y ruta)**: la casilla pide la **velocidad verdadera (TAS)** de crucero, con **K** para km/h (ej. K0120) o **N** para nudos (ej. N0065); en un planeador se anota la media de crucero estimada de la tarea, que es la única cifra que puedes dar de antemano. Pegado a la velocidad va el **nivel de crucero**: en un vuelo VFR no controlado, las letras **VFR** (`K0120VFR`). Como ruta, los puntos de viraje, escritos como el formulario los admite: designadores publicados, coordenadas o marcación y distancia desde un punto significativo. No valen nombres inventados ni guiones. Por ejemplo, `DCT 4050N00405W 4115N00340W`: entre dos puntos definidos por coordenadas no hace falta escribir `DCT`.
+* **Casilla 16 (destino y alternativos)**: el aeródromo de destino y, pegada, la duración total prevista en horas y minutos (`ZZZZ0500`). Si piensas aterrizar fuera de un aeródromo con indicador, usa **ZZZZ** y detalla el lugar en la casilla 18.
+* **Casilla 18 (otros datos)**: aquí desarrollas los ZZZZ de las casillas anteriores con nombre y coordenadas, por ejemplo `DEP/CAMPO DE SANTOS 4035N00407W` o `DEST/CAMPO DE SANTOS 4035N00407W` si piensas volver a él. Un nombre sin coordenadas no sirve: si el lugar no figura en el AIP, su posición va en latitud y longitud. Si no hay nada que indicar, escribe `0` (cero).
+* **Casilla 19 (información suplementaria)**: no se transmite con el mensaje FPL, pero es la información que usará el SAR si no apareces: autonomía (`E/`, que el formulario define como autonomía **de combustible** en horas y minutos; el planeador puro no lo lleva, así que por convenio se anotan las horas de luz que restan hasta la puesta de sol), personas a bordo (`P/`), equipo de radio de emergencia (`R/`), equipo de supervivencia (`S/`), chalecos (`J/`), botes (`D/`), color y marcas del planeador (`A/`), observaciones (`N/`) y piloto al mando (`C/`). Los equipos se declaran **tachando lo que no llevas**: en `R/`, las letras U (UHF 243,0 MHz), V (VHF 121,5 MHz) y E (ELT); en `S/`, `J/` y `D/`, todo lo que no vaya a bordo. Lo que queda sin tachar es lo que el SAR cree que llevas. Si vuelas con una baliza personal (PLB), dilo en lenguaje claro en `N/`. Rellénala con el mismo cuidado que el resto: puede acortar tu rescate en horas.
 
-![Formulario de plan de vuelo ICAO rellenado para un vuelo de distancia en planeador](imagenes/07-cap04-fpl-casillas.png){#fig-07-cap04-fpl-casillas}
+![Formulario de plan de vuelo de la OACI rellenado para un vuelo de distancia en planeador. *(CORREGIR: la casilla 19 está mal rellenada y no debe tomarse como modelo. Rehacer sobre la plantilla oficial con todas las casillas obligatorias coherentes: 7 (matrícula sin guion), 8 V G, 9 GLID/L, 10, 13 con la hora, 15 K0120VFR y ruta en coordenadas, 16 con la duración total, 18 con DOF/ y DEP/ o DEST/ con coordenadas, 19 con R/ U V E y los tachados de S/, J/ y D/ correctos, A/ y C/. Sin erratas: «R.T.» en lugar de E, «Botes nurmaticos», «PLB/SI».)*](imagenes/07-cap04-fpl-casillas.png){#fig-07-cap04-fpl-casillas fig-alt="Formulario de plan de vuelo bilingüe, inglés y español, rellenado a mano en azul: reglas V, tipo de vuelo G, tipo de aeronave GLID, velocidad K0120, ruta DCT VTC-1 DCT VTC-2 DCT, destino ZZZZ con DEST/AREA DE LA TAREA, autonomía 0430, una persona a bordo y radios de emergencia tachadas. Varias casillas obligatorias están en blanco." .corregir}
 
 ## Abrir el plan en el aire: el AFIL
 
 ¿Y si despegas de un campo sin cobertura ni acceso a la aplicación ICARO de ENAIRE? El reglamento prevé la presentación del plan de vuelo **en vuelo (AFIL, *Air-Filed Flight Plan*)**, transmitiéndolo por radio a una dependencia ATS:
 
-1. Sintoniza el **Centro de Información de Vuelo (FIC)** de tu región: en España, **Madrid Información**, **Barcelona Información** o **Canarias Información** (consulta la frecuencia del sector en el AIP de ENAIRE o en la carta de navegación; varía según la zona).
+1. Sintoniza el **Centro de Información de Vuelo (FIC)** de tu región: en España, **Madrid Información** (al sur del paralelo 39° N, **Sevilla Información**), **Barcelona Información** o **Canarias Información** (consulta la frecuencia del sector en el AIP de ENAIRE o en la carta de navegación; varía según la zona).
 2. En el primer contacto, indica: identificación, tipo de aeronave (GLID), posición y altitud, intenciones (ruta y destino) y la petición expresa de **abrir plan de vuelo en el aire**.
 3. Ten preparados los datos del formulario antes de transmitir: el operador te pedirá esencialmente las mismas casillas que en tierra (velocidad, ruta, destino, autonomía y personas a bordo).
-4. Recuerda el plazo: el AFIL debe transmitirse **con antelación suficiente** para que la dependencia lo reciba antes de que entres en espacio aéreo controlado.
+4. Recuerda el plazo: la dependencia tiene que recibir el AFIL al menos **10 minutos antes** de que entres en espacio aéreo controlado o cruces una aerovía.
 
 ::: {.callout-note title="Airmanship"}
 El FIC no es solo para abrir planes de vuelo. En travesía por zonas como el Sistema Central, mantener escucha con Madrid Información te da tráfico esencial, NOTAM de última hora y un canal ya abierto si las cosas se tuercen. Apunta las frecuencias de los sectores de tu ruta en la planificación, junto a los puntos de escape.
@@ -55,25 +61,36 @@ El FIC no es solo para abrir planes de vuelo. En travesía por zonas como el Sis
 
 ## Motoveleros (TMG)
 
-Si vuelas un motovelero de turismo (TMG) y haces la navegación a motor, las reglas cambian: a efectos del plan de vuelo eres una aeronave propulsada normal. Declara la autonomía de combustible real: capacidad de los tanques y consumo del motor, no las horas de luz que queden.
+Si vuelas un motovelero de turismo (TMG) y haces la navegación a motor, las reglas cambian: a efectos del plan de vuelo eres una aeronave propulsada normal. Declara la autonomía de combustible real: capacidad de los tanques y consumo del motor, no las horas de luz que queden. En la casilla 9, si tu modelo tiene designador propio en el Doc 8643 de la OACI, va ese designador con `/L` (por ejemplo, `SF25/L` para un Falke); `GLID` es el genérico de los planeadores.
+
+## Demoras, cambios y cancelación
+
+Un plan presentado no es inamovible, pero cada cambio se comunica a la misma dependencia en la que lo presentaste^[AIP España, ENR 1.10, «Mensaje de demora (DLA)», «Mensaje de cancelación (CNL)».]:
+
+* **Demora (DLA)**: si vas a salir más tarde de lo previsto. En un VFR no controlado, avisa si la demora pasa de 60 minutos sobre la hora de fuera de calzos; en uno controlado, de 30. Si no haces nada, pasado ese tiempo el plan se cancela solo.
+* **Cambio (CHG)**: para corregir otros datos, como la ruta o la autonomía; una autonomía o un número de personas a bordo que ya no son ciertos al salir son un cambio importante y hay que notificarlo. La identificación, los aeródromos de salida y destino y la fecha no se cambian así: se cancela el plan y se presenta otro.
+* **Cancelación (CNL)**: en cuanto sepas que no vas a volar, y antes de presentar un plan que sustituya al anterior.
 
 ## Cierre del plan de vuelo: el paso crítico
 
 Un plan de vuelo abierto y no cerrado dispara una operación SAR: helicópteros y equipos de emergencia movilizados. Si es por un olvido, además del bochorno, las multas son severas.
 
 * **Cómo cerrar**: llama a la oficina ARO (oficina de notificación ATS), avisa a la torre de control por radio antes de aterrizar o usa una aplicación oficial como ICARO de ENAIRE.
-* **Plazos**: tienes 30 minutos desde la hora estimada de llegada antes de que empiecen a preocuparse. Si aterrizas en un campo sin cobertura, intenta avisar a alguien del club o busca un teléfono cuanto antes.
+* **Cuándo**: lo antes posible después de aterrizar, y por el medio más rápido que tengas. Si sabes que en el destino no habrá forma de comunicar, transmite el aviso por radio justo antes de aterrizar^[SERA.4020.]. No hay plazo de cortesía: si 30 minutos después de tu hora estimada de llegada nadie sabe de ti, los servicios de tránsito aéreo declaran la fase de incertidumbre y avisan al centro de salvamento^[Reglamento de Ejecución (UE) 2017/373, anexo IV, ATS.TR.405(a)(1)(ii).]. Si aterrizas en un campo sin cobertura, avisa a alguien del club o busca un teléfono cuanto antes.
+* **Qué decir**: el aviso de llegada lleva cinco datos: identificación, aeródromo de salida, destino previsto (sólo si has aterrizado en otro sitio), lugar de llegada y hora de llegada. En un aeródromo con servicio ATS no hace falta si la torre te ha visto aterrizar.
 
 ::: {.callout-warning title="Seguridad"}
 Nunca te vayas a casa sin confirmar que tu plan de vuelo está cerrado. Si aterrizas fuera de campo, tu prioridad tras asegurar el avión es notificar tu estado y posición para evitar falsas alarmas SAR.
 :::
 
 ::: {.postit}
-**Resumen del capítulo: plan de vuelo ICAO**
+**Resumen del capítulo: plan de vuelo OACI**
 
-* **¿Cuándo es obligatorio?**: al cruzar fronteras, cuando se te presta servicio de control (clases B, C y D; en la E el VFR vuela sin plan, sin radio y sin autorización), desde o hacia aeródromos controlados, en VFR nocturno fuera de las inmediaciones del aeródromo y cuando lo exija la autoridad ATS. Muy recomendable en vuelos de distancia para activar los servicios de alerta (SAR).
-* **Casillas clave**: velocidad (casilla 15): la **TAS** de crucero, con **K** para km/h (K0120) o **N** para nudos (N0065); en planeador se anota tu media estimada. Destino fuera de aeródromo: ZZZZ en la casilla 16 y el detalle con coordenadas en la 18. Casilla 19: autonomía (**E/** es autonomía de combustible; el planeador puro no lo lleva y por convenio se anotan las horas hasta la puesta de sol), personas a bordo, ELT/PLB y equipo de supervivencia; es lo que usará el SAR.
-* **AFIL**: sin cobertura en tierra, puedes abrir el plan por radio con el FIC (Madrid, Barcelona o Canarias Información), con antelación suficiente antes de entrar en espacio controlado.
+* **¿Cuándo es obligatorio?**: al cruzar fronteras, cuando se te presta servicio de control (clases C y D; la clase E por sí sola no lo exige al VFR), desde o hacia aeródromos controlados, en las zonas de presentación obligatoria (FPMZ), en VFR nocturno fuera de las inmediaciones del aeródromo y cuando lo exija la autoridad ATS. Muy recomendable en vuelos de distancia para activar los servicios de alerta (SAR).
+* **Casillas clave**: velocidad (casilla 15): la **TAS** de crucero, con **K** para km/h (K0120) o **N** para nudos (N0065); en planeador se anota tu media estimada, seguida del nivel `VFR`. Tipo de aeronave (casilla 9): `GLID/L`. Destino fuera de aeródromo: ZZZZ en la casilla 16 y el detalle con coordenadas en la 18. Casilla 19: autonomía (**E/** es autonomía de combustible; el planeador puro no lo lleva y por convenio se anotan las horas hasta la puesta de sol), personas a bordo, radio de emergencia, ELT y equipo de supervivencia, **tachando lo que no llevas**; es lo que usará el SAR.
+* **Plazos**: 60 minutos antes de la salida si vas a recibir servicio de control o a cruzar una frontera; antes de la salida si sales de un aeródromo no controlado y solo quieres información y alerta.
+* **AFIL**: sin cobertura en tierra, puedes abrir el plan por radio con el FIC (Madrid, Sevilla, Barcelona o Canarias Información). La dependencia tiene que recibirlo al menos 10 minutos antes de que entres en espacio controlado.
+* **Demoras, cambios y cancelación**: DLA si sales con más de 60 minutos de retraso en VFR no controlado (30 en controlado); CHG para corregir datos; CNL en cuanto sepas que no vuelas.
 * **Motoveleros (TMG)**: si vuelas un TMG como avión de turismo, sigues las mismas reglas que un avión ligero de aviación general: declara autonomía de combustible real, no solar.
-* **Cierre del plan**: si aterrizas en un campo y te vas a cenar sin cerrar el plan, se activa una operación de búsqueda y rescate. Llama a la oficina de notificación de los servicios de tránsito aéreo (ARO) o a la torre en cuanto tengas cobertura.
+* **Cierre del plan**: avisa de la llegada lo antes posible tras aterrizar; no hay 30 minutos de cortesía. Si aterrizas en un campo y te vas a cenar sin cerrar el plan, se activa una operación de búsqueda y rescate. Llama a la oficina de notificación de los servicios de tránsito aéreo (ARO) o a la torre en cuanto tengas cobertura.
 :::

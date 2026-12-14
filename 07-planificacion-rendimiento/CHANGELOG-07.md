@@ -25,6 +25,82 @@ rompe la compilación.
   COH-03 de la auditoría del libro 02.
 * **cap03, remisión al libro 03** — la onda se estudia en el capítulo 4 del libro 03, además del 2
   y el 8, y el efecto se escribe «Foehn», como allí. Hallazgo COH-12 de la auditoría del libro 03.
+* **cap02, IAS y TAS en altura, y Anki** — decía que en altura la deriva con viento crece y la
+  figura añadía que cambia el alcance. Es al revés: con el mismo viento cruzado, más TAS da menos
+  deriva, y en aire en calma el alcance no cambia con la altitud, porque también se pierde más
+  altura por minuto. Se avisa de que la regla del 2 % por cada 300 m peca por exceso frente a la
+  atmósfera estándar (22 %, no 27 %, a 4.000 m) y la figura lo dibuja; el ejemplo de V~NE~ a
+  6.000 m pasa a 185-200 km/h según el AFM. Hallazgo TEC-01 de la auditoría del libro 07 de
+  diciembre de 2026.
+* **cap01 y cap02, figuras que no muestran lo que anuncian** — la de polar y peso era una tabla
+  sin curvas: ahora dibuja las dos polares, en seco y con lastre, sobre la misma tangente. La del
+  *datum* es una tabla en libras y pulgadas: pie honesto y marca de revisión hasta sustituirla. La de «efecto del CG en la estabilidad» es un diagrama de carga de
+  biplaza: se lleva, con su pie, a un apartado nuevo de centrado en biplaza. Hallazgo TEC-02.
+* **cap04, casillas del plan de vuelo, y Anki** — casilla 9 con la estela turbulenta (`GLID/L`),
+  casilla 15 con el nivel `VFR` y una ruta en coordenadas (no valen guiones ni nombres
+  inventados), `DEST/` con coordenadas, y la casilla 19 se rellena **tachando lo que no se
+  lleva**. La figura del formulario lleva marca de revisión hasta rehacerla. Hallazgo TEC-03.
+* **cap02, limitaciones de velocidad, y Anki** — la variación de V~NE~ con la altitud no la
+  regula CS 22.1505, sino CS 22.1545(a), que admite placa o marcas en el anemómetro. Se separa la
+  V~A~ (maniobra) de la V~RA~ (aire turbulento). Hallazgo NOR-01.
+* **cap04, plazos del plan de vuelo, y Anki** — fuera los «30 minutos» desde aeródromo
+  controlado no H24 y las «12 millas de la costa», que el AIP España no recoge. Los 60 minutos
+  valen también para cruzar fronteras; el AFIL tiene que llegar al menos 10 minutos antes de
+  entrar en espacio controlado. Se añaden las zonas de presentación obligatoria (FPMZ). Hallazgo
+  NOR-02.
+* **cap04, cierre del plan, y Anki** — no hay «30 minutos» de cortesía: el aviso de llegada se da
+  lo antes posible, y a los 30 minutos sin noticias ATS declara la fase de incertidumbre. Se
+  añaden los cinco datos del aviso de llegada. Hallazgo NOR-03.
+* **cap01 y cap02, ejercicios** — el ejercicio de planeo final pasa al final del capítulo 2,
+  donde se explican fineza y viento, y corrige su conclusión: con 40 km/h de cara se llega 100 m
+  **por debajo** de la altura de seguridad, no con «dos tercios del margen» gastados. El
+  capítulo 1 gana un ejercicio de lastre de cabina para el piloto de 60 kg. Hallazgo PED-01.
+* **cap01, sobrecarga, y Anki** — la carga estructural es el peso por el factor de carga: con
+  más peso, el límite llega con menos g, sin hablar de «Gs». Se añade la masa máxima de las partes
+  no sustentadoras y por qué el agua de las alas apenas carga la raíz; el centro de presiones se
+  matiza con el punto neutro. Hallazgo TEC-04.
+* **cap02 y cap05, viento y cono de alcance, y Anki** — el cono baja desde el planeador, y con
+  viento su base es un círculo desplazado (u óvalo, si adaptas la velocidad). El ajuste de
+  MacCready entre térmicas no depende del viento; la corrección por viento es para el máximo
+  alcance, y con viento de cola se vuela **más despacio** que la velocidad de mejor planeo, sin
+  bajar de la de mínimo descenso. Hallazgo TEC-05.
+* **cap03 y cap04, matices normativos y deportivos, y Anki** — enlace correcto al código
+  deportivo FAI (SC3, 2025); el reparto 25–45 % del triángulo FAI rige desde 750 km, no desde
+  los 500 del OLC; el triángulo puede tener dos o tres puntos de viraje. La clase E no exige por
+  sí sola plan de vuelo: lo piden la FPMZ, la RMZ (radio) o la TMZ (transpondedor); y el servicio
+  de control al VFR se da en clases C y D, porque la B no se usa en España. Al sur de
+  39° N la información de vuelo la da Sevilla Información. El TMG se declara con su designador
+  del Doc 8643 (`SF25/L`). Hallazgo NOR-04.
+* **Coherencias** — el margen de llegada es 300 m en todo el libro (cuerpo, resumen y Anki);
+  «avioneta» vuelve a «avión ligero de aviación general»; las velocidades del mazo llevan
+  subíndice, y el factor humano remite al libro 02: capítulo 2 para deshidratación y fatiga,
+  capítulo 4 para la hipoxia. Hallazgo COH-01.
+* **Figuras por código** — la envolvente de centrado separa los rótulos que se pisaban y deja de
+  dibujar un techo de MTOW que el capítulo no cifra; el método de los tres puntos cuadra el tramo
+  (20 km) con la descendencia de 0,5 m/s del texto y libera el eje X. Ninguna repite ya dentro el
+  texto del pie. La polar anotada, que no es por código, lleva marca de revisión. Hallazgo PED-02.
+* **Glosario, FPL** — el servicio de control al VFR se da en clases C y D, porque la B no se usa en
+  España; la clase E por sí sola no exige plan de vuelo, radio ni autorización, pero una FPMZ pide
+  plan de vuelo, una RMZ radio y una TMZ transpondedor. Común a los libros 04, 07 y 09. Hallazgo
+  NOR-04.
+
+### Añadido
+
+* **cap01, contenidos del programa** — las tres clases de lastre y la masa mínima de piloto sin
+  lastre, el registro de pesada de la Part-SAO, el asiento desde el que se vuela solo en un
+  biplaza y la remisión al centrado lateral del libro 06. Hallazgo SYL-01.
+* **cap02, contenidos del programa, y Anki** — cómo leer la fineza en la polar, la construcción
+  gráfica de MacCready, y el efecto de insectos, lluvia y flaps. Hallazgo SYL-01.
+* **cap03, lo que la norma pide antes de despegar, y Anki** — la preparación del vuelo de la
+  Part-SAO (información meteorológica y del aeródromo, NOTAM, activación del espacio aéreo,
+  combustible en motoveleros) y el equipo de supervivencia como forma de cumplir, no la única.
+  Hallazgo SYL-01.
+* **cap04, casillas y mensajes del plan de vuelo, y Anki** — casillas 7, 10, 13 y 16, y los
+  mensajes de demora, cambio y cancelación (DLA, CHG, CNL). Hallazgo SYL-01.
+* **cap05, replanificación, y Anki** — continuar sólo con opción de aterrizaje, espacio aéreo que
+  se activa y autonomía en motoveleros. Hallazgo SYL-01.
+* **Apéndice del programa** — formato del examen teórico: 10 preguntas en 20 minutos, solo o
+  junto a otras tres asignaturas. Hallazgo SYL-01.
 
 ### Cambiado
 
@@ -38,6 +114,15 @@ rompe la compilación.
 * **Bibliografía, anexos de la OACI** — el Anexo 3 (servicio meteorológico para la navegación
   aérea) pasa a la lista de los más relevantes para el piloto de planeador. Común a los nueve
   libros. Hallazgo PED-12 de la auditoría del libro 03.
+
+### Maqueta y producción
+
+* **Texto alternativo de las figuras** — las diez llevan `fig-alt` para el EPUB y la web; en las
+  que tienen marca de revisión describe lo que la imagen muestra hoy. Hallazgo ED-01.
+* **Ortotipografía** — la fórmula del centro de gravedad pasa a ecuación, `1.000 m` con punto de
+  millar en el pie del cono de alcance, «OACI» (*ICAO* en la primera mención) y «seguimiento» en
+  la prosa, sin tocar los títulos del programa, y signo de grado en el mazo del capítulo 5.
+  Hallazgo ED-01.
 
 ## [1.0-rc.6] — 21 de noviembre de 2026
 

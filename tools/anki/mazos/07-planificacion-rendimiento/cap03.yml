@@ -35,6 +35,21 @@ tarjetas:
       Evita valles ciegos, marca puntos de escape en cada tramo y traza la tarea
       **a lo largo** de convergencias y ondas, no perpendicular a ellas.
 
+  - id: preparacion-del-vuelo-part-sao
+    tipo: basica
+    anverso: ¿Qué debe comprobar el piloto al mando **antes de iniciar un vuelo**, según el Part-SAO?
+    reverso: |
+      * Que las **instalaciones** son adecuadas para la operación.
+      * Que la **meteorología** permitirá completar el vuelo con seguridad.
+      * Con motor que piense usar: **combustible o energía** suficientes.
+
+      Además, el rendimiento del planeador tiene que permitirle cumplir las
+      reglas del aire y las restricciones del vuelo, y las **cartas** tienen que
+      ser de la última edición.
+
+      *Fundamento: SAO.OP.120 y SAO.POL.105.*
+    etiquetas: [Normativa]
+
   - id: sao-ide-125-supervivencia
     tipo: basica
     anverso: ¿Qué equipo hay que llevar al volar sobre **zonas donde el rescate sería difícil**?

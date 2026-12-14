@@ -37,39 +37,86 @@ tarjetas:
       Día fuerte, vuela rápido (cambias altura por tiempo); día flojo, vuela
       despacio y conserva.
 
+  - id: maccready-y-viento
+    tipo: basica
+    anverso: Entre térmicas, ¿se corrige el ajuste del **anillo MacCready** por el viento horizontal?
+    reverso: |
+      **No.** El viento te arrastra igual mientras planeas que mientras viras,
+      así que no cambia qué velocidad da la mejor media.
+
+      La corrección por viento (más rápido de cara, más despacio de cola) es
+      para buscar el **máximo alcance**: planeo final o tramo sin térmicas.
+
+  - id: construccion-maccready
+    tipo: basica
+    anverso: ¿Cómo se obtiene sobre la **polar** la velocidad MacCready para una trepada esperada?
+    reverso: |
+      **Trazando la tangente a la polar desde un punto del eje vertical situado
+      por encima del origen tanto como la trepada esperada.**
+
+      Cuanto más fuerte la térmica, más a la derecha toca la curva y más rápido
+      se vuela entre térmicas.
+
   - id: velocidad-con-viento
     tipo: basica
     anverso: ¿Cómo se ajusta la velocidad de crucero al **viento**?
     reverso: |
+      Para el máximo alcance:
+
       **Con viento de cara, más rápido**: suma medio viento a la velocidad de
       máximo planeo, para penetrar mejor.
-      **Con viento de cola, a máximo planeo** y déjate empujar.
+      **Con viento de cola, algo más despacio** que la de máximo planeo, sin
+      bajar de la de mínimo descenso, y déjate empujar.
+
+  - id: fineza-desde-la-polar
+    tipo: basica
+    anverso: La polar marca 0,8 m/s de descenso a 95 km/h. ¿Qué **fineza** tienes a esa velocidad?
+    reverso: |
+      **Unos 33.**
+
+      L/D = V / (3,6 · w) = 95 / (3,6 × 0,8) ≈ 33, con V en km/h y w en m/s.
+
+  - id: insectos-y-lluvia
+    tipo: basica
+    anverso: ¿Qué hacen los **insectos y la lluvia** en el borde de ataque con la polar?
+    reverso: |
+      **La empeoran: rompen el flujo laminar y la tasa de descenso sube a todas
+      las velocidades.** La velocidad de pérdida puede subir también.
+
+      La polar del manual es la de un planeador limpio y seco: vuela con margen
+      y limpia el ala entre vuelos.
+    etiquetas: [Airmanship]
 
   - id: polar-en-ias
     tipo: basica
     anverso: ¿En qué velocidad se vuela la polar, y qué pasa en altura?
     reverso: |
       **Se vuela en IAS**, pero en altura la TAS es mayor (≈2 % por cada 300 m):
-      recorres más terreno del que crees.
+      recorres más terreno por minuto y pierdes más altura por minuto, en la
+      misma proporción. En aire en calma, el alcance no cambia.
 
   - id: vne-disminuye-con-altitud
     tipo: basica
-    anverso: ¿Por qué disminuye la **V_NE indicada** con la altitud?
+    anverso: ¿Por qué disminuye la **V<sub>NE</sub> indicada** con la altitud?
     reverso: |
       **Porque el *flutter* depende de la TAS, no de la IAS.**
 
-      La reducción la prescribe **CS 22.1505**, que obliga a llevar la tabla
-      como placa visible en cabina. Un planeador con V_NE de 250 km/h a nivel
-      del mar puede quedar en unos 200 km/h indicados a 6.000 m. Consulta el AFM
-      antes de cualquier vuelo de onda.
+      Si la V<sub>NE</sub> varía con la altitud, **CS 22.1545(a)** exige un medio
+      que se lo indique al piloto: una placa junto al anemómetro o marcas en su
+      esfera (AMC 22.1545(a)). Un planeador con V<sub>NE</sub> de 250 km/h a
+      nivel del mar puede quedar en unos 185-200 km/h indicados a 6.000 m, según
+      su AFM. Consúltalo antes de cualquier vuelo de onda.
     etiquetas: [Normativa]
 
   - id: donde-estan-las-limitaciones
     tipo: basica
-    anverso: ¿Dónde figuran la **V_NE** y la **V_A** de tu planeador, y de qué normativa derivan?
+    anverso: ¿Dónde figuran la **V<sub>NE</sub>** y la **V<sub>A</sub>** de tu planeador, y de qué normativa derivan?
     reverso: |
       **En el manual de vuelo aprobado (AFM)**, y derivan de la certificación
-      europea **CS-22**.
+      europea **CS-22** (CS 22.1505 y 22.1507).
+
+      No confundas la V<sub>A</sub> (maniobra) con la V<sub>RA</sub> (máxima en
+      aire turbulento, CS 22.1517), aunque en muchos modelos coincidan.
     etiquetas: [Normativa]
 
   - id: llegar-justo-no-es-llegar
@@ -87,8 +134,10 @@ tarjetas:
     tipo: basica
     anverso: ¿Con qué margen se calcula el **planeo final**?
     reverso: |
-      **Con el suficiente para llegar a unos 200 m sobre el campo y usar los
+      **Con el suficiente para llegar a unos 300 m sobre el campo y usar los
       frenos**, en vez de pasar a ras de los árboles rezando por una burbuja.
+
+      Esa altura es para volar el circuito, no para estirar el planeo.
 
 # ==========================================================================
 # MATERIAL DE ORIGEN — no lo lee ninguna herramienta, es para redactar.
