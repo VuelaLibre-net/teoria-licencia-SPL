@@ -32,6 +32,21 @@ tarjetas:
       Avoid blind valleys, mark escape points on every leg and lay the task
       **along** convergences and waves, not across them.
 
+  - id: preparacion-del-vuelo-part-sao
+    tipo: basica
+    anverso: What must the pilot-in-command check **before commencing a flight**, under Part-SAO?
+    reverso: |
+      * That the **facilities** are adequate for the operation.
+      * That the **weather** will allow the flight to be completed safely.
+      * With an engine you intend to use: enough **fuel or energy**.
+
+      In addition, the sailplane's performance must let it comply with the
+      rules of the air and the flight's restrictions, and the **charts** must
+      be the latest edition.
+
+      *Basis: SAO.OP.120 and SAO.POL.105.*
+    etiquetas: [Regulation]
+
   - id: sao-ide-125-supervivencia
     tipo: basica
     anverso: What equipment must you carry when flying over **areas where rescue would be difficult**?

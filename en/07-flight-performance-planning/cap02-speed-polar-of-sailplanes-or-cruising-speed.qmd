@@ -1,11 +1,11 @@
 ---
 origen: 07-planificacion-rendimiento/cap02-polar-de-velocidades-de-planeadores-o-velocidad-de-crucero.qmd
-origen-commit: 1d5d148
+origen-commit: 73f6cda
 ---
 
 # Speed polar of sailplanes or cruising speed
 
-> Understanding your glider's polar is like knowing an engine's power map by heart. In gliding, gravity is our fuel and aerodynamics our throttle. The polar tells you exactly how much height you pay for every kilometre per hour of speed you gain.
+> In gliding, height is the fuel. Your glider's polar tells you exactly how much you spend: how many metres you pay for every kilometre per hour of speed you gain.
 >
 >
 > In this chapter you will learn:
@@ -25,7 +25,15 @@ The polar curve plots rate of sink against airspeed. It is your glider's DNA: ev
 * **Minimum sink speed**: the highest point of the curve. At this speed you lose the fewest metres per second; it is the ideal speed for staying airborne while you wait for a thermal.
 * **Best glide speed (L/D)**: the point where the tangent from the origin touches the curve. At this speed you cover the greatest possible distance for every metre of height lost; it is your gliding speed in still air.
 
-![The polar curve and its three key speeds: stall; maximum endurance; best glide.](imagenes/07-cap02-polar-anotada.png){#fig-07-cap02-polar-anotada}
+![The polar curve and its three key speeds: stall, maximum endurance and best glide. *(FIX: move the vertical labels “Vi: pérdida”, “Vi: mín. desc.” and “Vi: máx. planeo” clear of the dashed lines running through them and of the 80 mark on the top axis, and translate the labels, which are in Spanish.)*](imagenes/07-cap02-polar-anotada.png){#fig-07-cap02-polar-anotada fig-alt="Polar curve with indicated airspeed from 0 to 200 km/h along the top and rate of sink from 0 to 3.4 m/s downwards. Three vertical lines mark the stall, at about 70 km/h, minimum sink, at about 85 km/h with 0.8 m/s, and best glide, at about 95 km/h, where the tangent drawn from the origin touches the curve; the angle between that tangent and the horizontal is the glide angle." .corregir}
+
+The polar can also be read in numbers. The glide ratio at any speed is the speed divided by the rate of sink, with both in the same units:
+
+$$
+L/D = \frac{V}{3.6 \cdot w}
+$$
+
+with *V* in km/h and *w* in m/s. In @fig-07-cap02-polar-anotada, at 95 km/h the curve shows about 0.8 m/s: glide ratio 95 / (3.6 × 0.8) ≈ 33. At 140 km/h you are already losing about 2 m/s, and the glide ratio drops to 140 / (3.6 × 2) ≈ 19. Flying 50 % faster costs you more than a third of your glide.
 
 ::: {.callout-note title="Airmanship"}
 Learn these two values by heart for your glider type. In still air there is no reason to fly at intermediate speeds if what you want is to go far or to stay up.
@@ -37,44 +45,52 @@ Remember the water ballast from the previous chapter? This is why it works, show
 
 * **The best glide ratio (L/D) does not change**: the tangent from the origin touches the new curve with the same slope. A glider with a glide ratio of 40 still has a glide ratio of 40 when full of water.
 * **That glide is reached at a higher speed**: if your best glide was at 95 km/h empty, with ballast it may be at 110 km/h. You cover the same kilometres per metre of height, but faster. That is why water wins races on strong days.
-* **Minimum sink gets worse**: the top of the curve drops. In weak thermals the loaded glider climbs worse, or not at all. It is the other side of the coin: ballast is a loan you repay in every weak thermal.
+* **Minimum sink gets worse**: the top of the curve drops. In weak thermals the loaded glider climbs worse, or not at all. Ballast is a loan you repay in every weak thermal.
 
-![Shift of the polar curve with weight (water ballast)](imagenes/07-cap02-polar-peso.png){#fig-07-cap02-polar-peso}
+The polar in the manual, moreover, is that of a clean, dry glider. Squashed insects on the leading edge and raindrops break up the laminar flow over the aerofoil: the rate of sink rises at every speed, and the stall speed may rise too. Fly with a margin when the wing is dirty or wet, and clean it between flights. In gliders with flaps, each setting has its own polar: negative flap for running, positive for slow turns in a thermal. The flight manual states which setting goes with each speed range.
+
+![Shift of the polar curve with weight: with water ballast, the polar slides along the same tangent from the origin. The best glide ratio is still 40, but it is reached at 110 km/h instead of 95, and minimum sink gets worse](imagenes/07-cap02-polar-peso.png){#fig-07-cap02-polar-peso fig-alt="Two polar curves, dry and with water ballast, with indicated airspeed on the horizontal axis and rate of sink downwards. The same tangent from the origin, a glide ratio of 40, touches the dry polar at 95 km/h and the ballasted one at 110 km/h; the minimum sink point moves from about 75 to about 87 km/h and drops."}
 
 ## MacCready theory: matching speed to the day
 
-Paul MacCready revolutionised gliding with a simple idea: the speed between thermals should depend on how strong you expect the next one to be.
+Paul MacCready's idea is simple: the speed between thermals should depend on how strong you expect the next one to be.
 
 * **Strong day, fly fast**: if you expect to climb at 3 m/s, you do not mind losing height quickly to reach the next cloud sooner. The time gained makes up for the height lost.
 * **Weak day, fly slowly**: if the next thermal is weak, hold on to your height. If you climb slowly, cruise slowly.
 * **The MacCready ring**: the dial around the variometer. Set the triangle to the expected climb and the ring shows you the speed that optimises your average cross-country speed.
 
+Behind the ring there is a simple construction on the polar. Instead of drawing the tangent from the origin, draw it from a point on the vertical axis as far above the origin as the climb you expect. The stronger the thermal, the higher the tangent starts, the further right it touches the curve and the faster you should fly between thermals.
+
+Between thermals, the ring is not corrected for the horizontal wind. The wind carries you just the same while you glide as while you circle, so it does not change which speed gives you the best average. The wind correction in the next section is for something else: getting as far as possible.
+
 ## The effect of wind and sinking air
 
-The polar in the flight manual is drawn for still air. In the real world the air mass moves, and the optimum speed moves with it (@fig-07-cap02-polar-viento).
+The polar in the flight manual is drawn for still air. In the real world the air mass moves, and the optimum speed moves with it (@fig-07-cap02-polar-viento). What follows applies when you are after maximum range, as on a final glide or a leg with no thermals:
 
 * **Headwind**: your glide cone shrinks and you need to penetrate. Fly faster than best glide speed; a rule of thumb is to add half the wind speed to it.
-* **Tailwind**: a gift from nature. Fly at best glide speed, or a little slower, and let the wind push you.
+* **Tailwind**: fly a little slower than best glide speed, but not below minimum sink speed: you stay airborne longer and the wind pushes you for longer.
 * **Sinking air (sink)**: speed up. The sooner you get out of the area that is pushing you down, the less total height you lose.
 
-![Effect of wind on the optimum speed: the tangent shifts](imagenes/07-cap02-polar-viento.png){#fig-07-cap02-polar-viento}
+![Effect of a headwind on the optimum speed: the tangent starts 40 km/h to the right of the origin and touches the polar at a higher speed](imagenes/07-cap02-polar-viento.png){#fig-07-cap02-polar-viento fig-alt="Polar curve with indicated airspeed from 40 to 240 km/h and rate of sink down to 6.5 m/s. On the speed axis, a yellow band from 0 to 40 stands for a 40 km/h headwind; the tangent starts from that point and touches the polar at about 107 km/h, labelled as best glide speed. The labels are in Spanish."}
 
 ## IAS and TAS: when the airspeed indicator “lies”
 
-The polar in the flight manual is drawn in indicated airspeed (**IAS**), which is what your airspeed indicator shows. But the airspeed indicator measures dynamic pressure, not real speed: as you climb and the air becomes less dense, your true airspeed (**TAS**) becomes increasingly higher than the indicated one. The rule of thumb: TAS exceeds IAS by 2 % for every 300 m of altitude.
+The polar in the flight manual is drawn in indicated airspeed (**IAS**, *Indicated Airspeed*), which is what your airspeed indicator shows. But the airspeed indicator measures dynamic pressure, not real speed: as you climb and the air becomes less dense, your true airspeed (**TAS**, *True Airspeed*) becomes increasingly higher than the indicated one. The rule of thumb: TAS exceeds IAS by 2 % for every 300 m of altitude. It is a cockpit estimate that errs on the high side: in the standard atmosphere, at 4,000 m the real difference is about 22 %, not the 27 % the rule gives.
 
 Why does this matter to you in Spain? Because many of the gliding aerodromes on the meseta sit at around 1,000 m elevation, and in thermal or wave flying you will routinely operate between 2,000 and 4,000 m:
 
 * **The polar speeds are flown in IAS**: best glide and minimum sink occur at the same IAS as always; you do not need to correct anything on the airspeed indicator to glide well.
-* **But you cover more ground than you think**: at 3,000 m, an IAS of 100 km/h is about 120 km/h TAS. Your final glide covers more kilometres per minute, and your drift in wind is also greater than the instrument suggests.
-* **On the approach to a high aerodrome, your senses deceive you**: at the correct approach IAS the ground goes by faster than usual and the landing run will be longer. Do not “slow down” the aircraft below the indicated speed in the manual: the stall occurs at the same IAS as always.
+* **But you cover more ground per minute than you think**: at 3,000 m, an IAS of 100 km/h is about 120 km/h TAS. Your final glide covers more kilometres per minute, and you also lose more metres per minute, in the same proportion: in still air, range does not change with altitude. What does grow is the turning radius in the thermal. And with the same crosswind, drift is slightly smaller, because you are flying faster relative to the air (although the wind usually blows harder at altitude).
+* **On the approach to a high aerodrome, your senses deceive you**: at the correct approach IAS the ground goes by faster than usual and the landing run will be longer. Do not “slow down” the glider below the indicated speed in the manual: the stall occurs at the same IAS as always.
 
 @fig-07-cap02-ias-tas-altitud puts figures on that gap: taking off from an aerodrome on the meseta you are already flying 7 % faster than the instrument shows, and at the top of a wave, 27 %.
 
-![What separates TAS from IAS as you climb, with the rule of 2 % for every 300 m: for an indicated 100 km/h, the real speed grows by 7 % over the meseta and by 27 % at the wave ceiling](imagenes/07-cap02-ias-tas-altitud.png){#fig-07-cap02-ias-tas-altitud width="100%"}
+![What separates TAS from IAS as you climb, with the rule of 2 % for every 300 m: for an indicated 100 km/h, the real speed grows by 7 % over the meseta and by 27 % at the wave ceiling. The dashed curve is the standard atmosphere: the rule overshoots a little](imagenes/07-cap02-ias-tas-altitud.png){#fig-07-cap02-ias-tas-altitud fig-alt="Graph of speed against altitude, from 0 to 4,000 m, for an IAS of 100 km/h, shown as a vertical dashed line. The TAS line with the 2 % rule reaches 107 km/h at 1,000 m (+7 %) and 127 km/h at 4,000 m (+27 %); the dashed standard atmosphere curve lies to its left, at about 122 km/h at 4,000 m." width="100%"}
 
 ::: {.callout-important title="Regulation"}
-Your glider's speed limitations (V~NE~ (never exceed speed), V~A~ (manoeuvring speed) in turbulent air) appear in the **approved flight manual (AFM)** and derive from the European certification specification **CS-22** for sailplanes. Take care when flying high: **flutter** depends on TAS, so the **indicated** V~NE~ decreases with altitude. This reduction is prescribed by **CS 22.1505**, which requires the table to be shown on a placard visible in the cockpit. The AFM includes a table of V~NE~ against altitude. For example, a glider with a V~NE~ of 250 km/h at sea level may be limited to about 200 km/h indicated at 6,000 m. Check it before any wave flight.
+Your glider's speed limitations appear in the **approved flight manual (AFM)** and derive from the European certification specification **CS-22**: V~NE~ (never exceed speed), V~A~ (manoeuvring speed) and V~RA~ (rough air speed, where the green arc of the airspeed indicator ends).^[EASA Certification Specifications CS-22, CS 22.1505, CS 22.1507 and CS 22.1517.] V~A~ and V~RA~ are different speeds, even though in many types they have the same value.
+
+Take care when flying high: *flutter* depends on TAS, so the **indicated** V~NE~ is usually reduced with altitude. When it is, the rules require a means of showing the pilot the limit over the whole altitude range: a placard next to the airspeed indicator or markings on its dial.^[CS 22.1545(a) and AMC 22.1545(a).] For example, a glider with a V~NE~ of 250 km/h at sea level may be limited to about 185–200 km/h indicated at 6,000 m, depending on the altitude from which its AFM starts reducing it. Check that table before any wave flight.
 :::
 
 ## Final glide and safety
@@ -83,10 +99,68 @@ The final glide is the leg from the last thermal to the aerodrome: an exercise i
 
 * **Final glide computer**: mechanical or digital, always set it with a safety margin.
 * **Safety height**: never plan to reach the aerodrome with zero metres. Set an arrival height (300 m, for example) and treat it as sacred: it is for flying the landing circuit, not for stretching the glide.
-* **The glide cone**: picture an inverted cone reaching down from your glider to the ground. Whatever lies outside that circle is out of reach. With a headwind, the circle becomes a displaced ellipse; always keep it in mind.
+* **The glide cone**: picture a cone reaching down from your glider to the ground. Whatever lies outside its base is out of reach. With wind, the base is no longer centred below you: at constant speed it is a circle displaced downwind, and if you adapt your speed (faster into wind, slower downwind) it becomes an oval, short into wind and long downwind.
 
 ::: {.callout-warning title="Safety"}
 If your final glide computer says you will “just” make it, in reality **you will not**. The computer does not know whether you will meet unexpected sink or whether the headwind will be stronger lower down. Look for an alternative before the glide cone closes.
+:::
+
+## Worked exercise
+
+Try it yourself before reading the solution.
+
+::: {.ejercicio}
+**Exercise — Final glide with wind.**
+
+You are 1,200 m above the ground, 18 km from the aerodrome. Your glider has a glide ratio of 30 in still air, but there is a 20 km/h headwind and you fly the glide at 100 km/h. Do you arrive with the 300 m safety height? To keep it simple, hold the 100 km/h and the glide ratio of 30 for the whole glide.
+
+**Solution.** With a headwind, the glide ratio over the ground drops in the same proportion as your actual forward speed.
+
+**Step 1 — ground speed.**
+
+$$
+GS = 100 - 20 = 80\ \mathrm{km/h}
+$$
+
+**Step 2 — effective glide ratio.** It is the nominal one, corrected by that proportion:
+
+$$
+(L/D)_{effective} = 30 \times \frac{80}{100} = 24
+$$
+
+**Step 3 — height the leg requires.** With a glide ratio of 24, each kilometre costs one twenty-fourth of a kilometre of height:
+
+$$
+h = \frac{18}{24} = 0.75\ \mathrm{km} = 750\ \mathrm{m}
+$$
+
+**Step 4 — margin.** You started from 1,200 m:
+
+$$
+\text{1,200} - 750 = 450\ \mathrm{m}
+$$
+
+Above the 300 m safety height: **you arrive, with 150 m to spare.**
+
+**What if the wind picks up to 40 km/h?** Rework the chain with the new ground speed:
+
+$$
+(L/D)_{effective} = 30 \times \frac{60}{100} = 18
+$$
+
+$$
+h = \frac{18}{18} = 1\ \mathrm{km} = \text{1,000}\ \mathrm{m}
+$$
+
+You would arrive with 200 m: **100 m below** the safety height. The wind has eaten the 150 m margin and another 100 m of the height you were keeping for the circuit, without you doing anything. You do not arrive as planned: climb one more thermal before committing to the final glide. With such a strong headwind, you would also do well to fly somewhat faster than those 100 km/h, as you have seen in this chapter.
+
+It is the same calculation that **Book 9 — Navigation**, chapter 5, presents as the glide cone. There it is written as reachable distance:
+
+$$
+D = h \cdot (L/D) \cdot \frac{GS}{TAS}
+$$
+
+and here as required height. They are the same formula rearranged in two ways, and it pays to handle both: this one answers “do I have height to spare?” and that one, “what is within reach?”.
 :::
 
 ::: {.postit}
@@ -94,8 +168,9 @@ If your final glide computer says you will “just” make it, in reality **you 
 
 * **The polar**: your performance curve. Know it: it gives you the speed for staying airborne longest (minimum sink) and the speed for going furthest (best glide).
 * **Effect of weight**: ballast shifts the polar to the right and down. The best glide ratio does not change, but it is flown at a higher speed; minimum sink gets worse. Water is for strong days.
-* **MacCready theory**: match your cruising speed to the thermal you expect. Strong day, fly fast (you trade height for time); weak day, fly slowly and conserve.
-* **Effect of wind**: with a headwind, fly faster (add half the wind to your best glide speed) to penetrate better. With a tailwind, fly at best glide and let yourself be pushed.
-* **IAS vs TAS**: the polar is flown in IAS, but at altitude TAS is higher (~2 % for every 300 m). You cover more ground than you think, and the indicated V~NE~ decreases with altitude (flutter): check the AFM table before flying in wave.
-* **Final glide**: plan your arrival with a margin. Better to arrive at 200 m above the field and use the airbrakes than to skim the treetops praying for a bubble.
+* **MacCready theory**: match your cruising speed to the thermal you expect. Strong day, fly fast (you trade height for time); weak day, fly slowly and conserve. Between thermals, the wind does not change the ring setting.
+* **Effect of wind**: when you are after maximum range, with a headwind fly faster (add half the wind to your best glide speed) to penetrate better. With a tailwind, a little slower than best glide, but not below minimum sink, and let yourself be pushed.
+* **The real polar**: insects and rain on the leading edge make it worse; fly with a margin and clean the wing between flights.
+* **IAS vs TAS**: the polar is flown in IAS, but at altitude TAS is higher (~2 % for every 300 m). You cover more ground per minute, but range in still air does not change, and the indicated V~NE~ decreases with altitude (flutter): check the AFM table before flying in wave.
+* **Final glide**: plan your arrival with a margin. Better to arrive at 300 m above the field and use the airbrakes than to skim the treetops praying for a bubble.
 :::

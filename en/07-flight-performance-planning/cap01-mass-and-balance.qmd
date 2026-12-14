@@ -1,28 +1,28 @@
 ---
 origen: 07-planificacion-rendimiento/cap01-masa-y-centro-de-gravedad.qmd
-origen-commit: 1d5d148
+origen-commit: 664c80c
 ---
 
 # Mass and balance
 
-> Mass and balance are the foundations of safety on every flight. The numbers you write down in the hangar have very real physical consequences: they decide whether the glider handles like a glove or turns unpredictable.
+> Mass and balance are settled in the hangar, with four numbers on a sheet, and felt in the air: they decide whether the glider handles like a glove or turns unpredictable.
 >
 >
 > In this chapter you will learn:
 >
 >
 > * **The centre of gravity and stability**: why an aft CG can make a spin unrecoverable, and what price you pay for a forward CG.
-> * **The mass and balance calculation**: the reference line (**datum**), the arm and the moment, with a numerical example worked out step by step.
+> * **The mass and balance calculation**: the reference line (*datum*), the arm and the moment, with a numerical example worked out step by step.
 > * **Managing the MTOM**: what happens to the glider when you overload it.
 > * **Water ballast and fin ballast**: when they help you and how to manage them safely.
 
 ## Centre of gravity (CG) and stability
 
-The centre of gravity is the point through which the glider's whole weight acts. Longitudinal stability depends on its position relative to the centre of pressure: where the CG lies decides how the aircraft responds to the stick.
+The centre of gravity is the point through which the glider's whole weight acts. Longitudinal stability depends on its position, that is, how the glider responds to the stick. The reference is not the centre of pressure of the wing, which moves with the angle of attack, but the **neutral point** of the wing and tail together: with the CG ahead of it, the glider is stable; behind it, unstable. You studied this in **Book 5 — Principles of Flight**, chapter 3.
 
 ### The danger of an aft CG
 
-Having the CG close to the aft limit is the most critical condition in a glider. The aircraft becomes very sensitive to the elevator and tends to raise its nose by itself, forcing you to fly with the trim set forward. The real problem, however, shows up at the stall: with an excessively aft CG the glider can enter a flat spin, or the elevator may lack the authority to lower the nose and regain speed. In the worst case, the spin cannot be recovered.
+Having the CG close to the aft limit is the most critical condition. The glider becomes very sensitive to the elevator and tends to raise its nose by itself, forcing you to fly with the trim set forward. The real problem, however, shows up at the stall: with an excessively aft CG the glider can enter a flat spin, or the elevator may lack the authority to lower the nose and regain speed. In the worst case, the spin cannot be recovered.
 
 How do you end up there? Almost always in one of three ways: flying below the minimum front-seat weight (light pilots), forgetting to remove the tail dolly, or fitting heavy equipment in the tail without compensating for it.
 
@@ -30,27 +30,31 @@ How do you end up there? Almost always in one of three ways: flying below the mi
 If you are light, use lead ballast or fixed weights. Never take off without checking that your weight falls within the permitted range for the seat you occupy.
 :::
 
+Certification distinguishes three types of ballast.^[EASA Certification Specifications CS-22, CS 22.31.] **Fixed** ballast permanently corrects the glider's balance. **Expendable** ballast, such as the water in the wings, is jettisoned in flight and serves to increase the weight and the speed. And **removable** ballast supplements the weight of a light pilot, one who weighs less than 70 kg with parachute; it is adjusted before the flight, never during it. Above that figure it is not needed: every certified glider has to accept occupants of 70 to 110 kg, parachute included, without cockpit ballast.^[CS 22.23(b).]
+
 ::: {.callout-note title="Airmanship"}
 Cockpit ballast must always be mechanically secured in the mountings the manufacturer fits in the nose (lead plates or approved weights with their fixings). Never improvise with sandbags, rucksacks or loose objects: in turbulence or during the take-off rotation they can shift, jam the rudder pedals or change the balance at the worst possible moment.
 :::
 
 ### Forward CG: stability at the cost of performance
 
-Flying nose-heavy is safer than flying tail-heavy, but it comes at a price. The glider becomes so stable that it insists on keeping its nose down, and you will have to hold the stick back to keep the flight attitude. To stop the nose dropping, the elevator flies deflected upwards, and that deflection adds drag (*trim drag*) that worsens your glide ratio. There is a third, less intuitive effect: since the tail pushes down, the wing has to produce more lift for the same weight, so the effective stall speed rises. @fig-07-cap01-limites-cg summarises these effects of the CG position on longitudinal stability.
+Flying nose-heavy is safer than flying tail-heavy, but it comes at a price. The glider becomes so stable that it insists on keeping its nose down, and you will have to hold the stick back to keep the flight attitude. To stop the nose dropping, the elevator flies deflected upwards, and that deflection adds drag (*trim drag*) that worsens your glide ratio. There is a third, less intuitive effect: since the tail pushes down, the wing has to produce more lift for the same weight, so the effective stall speed rises.
 
 ## Mass and balance calculation
 
 Knowing that an aft CG is dangerous is not enough. Before take-off you must know where the CG is, and the calculation comes down to three concepts and one formula.
 
-* **Reference line (*Datum*)**: an imaginary vertical plane that the manufacturer defines in the flight manual, usually the leading edge of the wing at the root. All distances are measured from here.
+* **Reference line (*datum*)**: an imaginary vertical plane that the manufacturer defines in the flight manual, usually the leading edge of the wing at the root. All distances are measured from here.
 * **Arm**: the horizontal distance from the *datum* to the point where each weight acts. By convention, positive aft and negative forward.
 * **Moment**: the product of each weight and its arm. It is the “turning force” that the weight exerts on the whole.
 
-The CG position is the weighted average of all the moments (@fig-07-cap01-datum-momento):
+The CG position is the average of the arms weighted by the weights, that is, the sum of the moments divided by the sum of the weights (@fig-07-cap01-datum-momento):
 
-**CG = Σ Moments / Σ Weights**
+$$
+CG = \frac{\sum \text{Moments}}{\sum \text{Weights}}
+$$
 
-![Datum, arm and moment: the balance beam of mass and balance](imagenes/07-cap01-datum-momento.png){#fig-07-cap01-datum-momento}
+![Loading sheet for a two-seater in pounds and inches, with the *datum* ahead of the nose and every arm positive: the same calculation, with the convention of US manuals. *(FIX: this is an imperial table, not the diagram the text announces. Replace it with a side view of the glider in metres and kilograms, with the* datum *at the leading edge of the wing, the pilot and nose ballast with negative arms, and the empty glider and fin ballast with positive arms. The labels are in Spanish.)*](imagenes/07-cap01-datum-momento.png){#fig-07-cap01-datum-momento fig-alt="Loading sheet for a two-seater in US units, with item, weight in pounds, arm in inches and moment. Empty weight, 669 pounds at 93.7 inches; front pilot, 180 at 43.8; rear pilot, 190 at 74.7. In total, 1,039 pounds and a moment of 84,762, with the centre of gravity at 81.58 inches." .corregir}
 
 ### Worked example of a loading sheet
 
@@ -89,21 +93,27 @@ The lesson is in which way the CG moves: **the lighter the pilot, the further af
 
 With the four cases this chapter works out plotted against the permitted range (@fig-07-cap01-envolvente-centrado), you can see at a glance what the individual figures do not show: which way the CG moves in each situation, and how much margin is left before the limit.
 
-![The four loading cases of this chapter against the permitted range: a lighter pilot moves the CG aft, and fin ballast moves it aft on purpose until it nears the limit](imagenes/07-cap01-envolvente-centrado.png){#fig-07-cap01-envolvente-centrado width="100%"}
+![The four loading cases of this chapter against the permitted range: a lighter pilot moves the CG aft, and fin ballast moves it aft on purpose until it nears the limit](imagenes/07-cap01-envolvente-centrado.png){#fig-07-cap01-envolvente-centrado fig-alt="Graph of total mass against centre of gravity position, with a green band between the forward limit, 0.25 m aft of the datum, and the aft limit, 0.38 m. One arrow goes from the 85 kg pilot, at 0.31 m and 350 kg, to the 60 kg pilot, at 0.37 m. Another goes from the glider with water in the wings, at 0.335 m and 460 kg, to the same glider with 5 L in the fin, at 0.373 m, almost at the aft limit." width="100%"}
 
-The starting weights and arms come from the glider's official **weighing record**, which is updated after every weighing or major repair. The weighing procedure and the associated documentation are covered in **Book 8 — Aircraft General Knowledge, Airframe, Systems and Emergency Equipment**, chapter 4.
+The starting weights and arms come from the glider's official **weighing record**. The glider is weighed before entering service, the effects of each modification or repair are recorded, and it is weighed again if it is not well known how its mass has changed.^[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO), SAO.POL.100.] The weighing procedure and the associated documentation are covered in **Book 8 — Aircraft General Knowledge, Airframe, Systems and Emergency Equipment**, chapter 4.
+
+### Balance in a two-seater
+
+In a two-seater the calculation is the same, with one more line: the occupant of the rear seat. Since there are two weights that can change at once, the flight manual does not usually give a single minimum pilot weight, but a loading diagram with the permitted weights in each seat (@fig-07-cap01-limites-cg). Each pair of weights, front and rear, falls inside or outside the limits. In the example, with less than 70 kg in the rear seat, the front seat needs at least 70 kg; with more in the rear, 60 is enough. For solo flight, the manual designates the seat to fly from, almost always the front one.^[CS 22.1523.]
+
+![Loading diagram of a two-seater: permitted weights in the front and rear seats. *(FIX: label the 60 on both axes, explain or remove the unlabelled dashed lines at about 96 kg front and 84 kg rear, and translate the labels, which are in Spanish.)*](imagenes/07-cap01-limites-cg.jpg){#fig-07-cap01-limites-cg fig-alt="Loading diagram of a two-seater with the front-seat weight on the horizontal axis and the rear-seat weight on the vertical one. The green area, within limits, requires at least 70 kg in front, or 60 kg if there are 70 kg or more in the rear, and does not exceed 110 kg in either seat nor 100 kg in the rear with 110 in front. Two unlabelled dashed lines mark about 96 kg in front and 84 kg in the rear." .corregir width="55%"}
 
 ## Managing mass: MTOM and overloading
 
-The maximum take-off mass (MTOM) is not a suggestion: it is a structural limit. A heavy glider needs a longer take-off run and a higher towing speed, typically 10–20 km/h more. It will fly faster in the cruise, yes, but its climb rate in thermals suffers. And above the MTOM the margins disappear: the glider suffers more in strong turbulence and the load factor limits are reached much sooner, with the resulting risk of fatigue or structural failure.
+The maximum take-off mass (MTOM) is not a suggestion: it is a structural limit. A heavy glider needs a longer take-off run and a higher towing speed, usually 10 to 20 km/h more. It will fly faster in the cruise, yes, but its climb rate in thermals suffers. And above the MTOM the margins disappear. What the wings and fittings carry is the weight multiplied by the load factor, so with more weight the load the structure was designed for is reached at fewer g than certified. A sharp pull-out or a strong gust that the glider withstands at its maximum mass can damage it when overloaded, with the resulting risk of fatigue or structural failure.
 
-![Effect of the CG position on longitudinal stability](imagenes/07-cap01-limites-cg.jpg){#fig-07-cap01-limites-cg width="70%"}
+The manual also gives a second limit that is easy to overlook: the **maximum mass of the non-lifting parts**, which are the fuselage, the tail and everything in the cockpit.^[CS 22.1519(b) and CS 22.1583(b)(1).] In flight, that weight hangs from the wing root: the greater it is, the more the wing bends at the root. The water in the wings, by contrast, is spread along the span, where the lift is produced, and hardly loads the root. That is why the manual gives the maximum mass with and without water ballast, and why a glider accepts more total weight as wing water than as load in the cockpit.
 
 ## Water ballast: performance at the cost of discipline
 
-Water lets you “cheat” the polar, but it demands flawless management. By increasing the wing loading, the glider reaches much higher cruising speeds at the same glide angle, which makes it the ideal weapon for days with strong thermals. The downside is that the climb rate gets worse: if thermals drop below 1.5 m/s, the extra weight sinks you before you can climb.
+Water lets you “cheat” the polar, but it demands flawless management. By increasing the wing loading, the glider reaches much higher cruising speeds at the same glide angle, and that is why it is carried on days with strong thermals. The downside is that the climb rate gets worse: if thermals drop below 1.5 m/s, the extra weight sinks you before you can climb.
 
-One thing you cannot get wrong: dump the water before landing. The extra weight on touchdown can seriously damage the undercarriage and the fuselage. Dumping takes between 3 and 8 minutes depending on the glider, so plan it before you join the circuit.
+One thing you cannot get wrong: dump the water before landing. The extra weight on touchdown can seriously damage the undercarriage and the fuselage. Dumping takes between 3 and 8 minutes depending on the glider, so plan it before you join the circuit. If the two wings empty unevenly, the problem becomes lateral balance, which is covered in **Book 6 — Operational Procedures**, chapter 7.
 
 ### Fin ballast: the clever counterweight
 
@@ -120,7 +130,7 @@ Never land with the water tanks full unless it is an absolute emergency. The imp
 
 ## Worked exercises
 
-Here are a mass and balance exercise and a final glide exercise, worked out step by step. Try them yourself before reading the solution.
+Here are two balance exercises, worked out step by step. Try them yourself before reading the solution.
 
 ::: {.ejercicio}
 **Exercise 1 — Balance with fin ballast.**
@@ -159,7 +169,7 @@ $$
 
 Five kilos have moved the CG from **+0.335 to +0.373 m**, very close to the aft limit, which is where trim drag is lowest.
 
-Two things to take away. First: a few litres a long way from the *datum* move the CG a lot, which is why they must be dumped with the wings: on their own they would leave the CG out of range aft. Second: check the result against the range, not against your intuition. One more litre, six instead of five, would give
+Two things to take away. First: a few litres a long way from the *datum* move the CG a lot, which is why they must be dumped with the wings: on their own, they would leave the CG out of range aft. Second: check the result against the range, not against your intuition. One more litre, six instead of five, would give
 
 $$
 CG = \frac{177.4}{466} = +0.381\ \mathrm{m}
@@ -169,66 +179,38 @@ $$
 :::
 
 ::: {.ejercicio}
-**Exercise 2 — Final glide with wind.**
+**Exercise 2 — Cockpit ballast for a light pilot.**
 
-You are 1,200 m above the ground, 18 km from the aerodrome. Your glider has a glide ratio of 30 in still air, but there is a 20 km/h headwind and you fly the glide at 100 km/h. Do you arrive with the 300 m safety height?
+Go back to the single-seater of the example and its 60 kg pilot, who left the CG at +0.37 m, one centimetre from the aft limit. The glider has a mounting in the nose for 2 kg lead plates, with an arm of −1.20 m. How many plates are needed to bring the CG to +0.35 m or further forward?
 
-**Solution.** With a headwind, the glide ratio over the ground drops in the same proportion as your actual forward speed.
-
-**Step 1 — ground speed.**
+**Solution.** Call *x* the kilograms of lead. Each kilogram adds to the mass and subtracts moment, because its arm is negative:
 
 $$
-GS = 100 - 20 = 80\ \mathrm{km/h}
+CG = \frac{118.75 - 1.20\,x}{325 + x}
 $$
 
-**Step 2 — effective glide ratio.** It is the nominal one, corrected by that proportion:
+For the CG to be at +0.35 m:
 
 $$
-(L/D)_{effective} = 30 \times \frac{80}{100} = 24
+118.75 - 1.20\,x = 0.35\,(325 + x) \quad\Rightarrow\quad 5.00 = 1.55\,x \quad\Rightarrow\quad x \approx 3.2\ \mathrm{kg}
 $$
 
-**Step 3 — height the leg requires.** With a glide ratio of 24, each kilometre costs one twenty-fourth of a kilometre of height:
+The lead comes in 2 kg plates, so one is not enough and you need **two (4 kg)**. Check it:
 
 $$
-h = \frac{18}{24} = 0.75\ \mathrm{km} = 750\ \mathrm{m}
+CG = \frac{118.75 - 4.80}{329} = \frac{113.95}{329} = +0.346\ \mathrm{m}
 $$
 
-**Step 4 — margin.** You started from 1,200 m:
-
-$$
-\text{1,200} - 750 = 450\ \mathrm{m}
-$$
-
-Above the 300 m safety height: **you arrive, with 150 m to spare.**
-
-**What if the wind picks up to 40 km/h?** Rework the chain with the new ground speed:
-
-$$
-(L/D)_{effective} = 30 \times \frac{60}{100} = 18
-$$
-
-$$
-h = \frac{18}{18} = 1\ \mathrm{km} = \text{1,000}\ \mathrm{m}
-$$
-
-You would arrive with just 200 m. Time to climb one more thermal before committing to the final glide: the margin has lost two thirds without you doing anything.
-
-It is the same calculation that **Book 9 — Navigation**, chapter 5, presents as the glide cone. There it is written as reachable distance:
-
-$$
-D = h \cdot (L/D) \cdot \frac{GS}{TAS}
-$$
-
-and here as required height. They are the same formula rearranged in two ways, and it pays to handle both: this one answers “do I have height to spare?” and that one, “what is within reach?”.
+Notice the leverage: 4 kg move the CG almost two centimetres because they sit far from the *datum*. It is the same effect as the fin ballast, in the opposite direction.
 :::
 
 ::: {.postit}
 **Chapter summary: mass and balance**
 
-* **Aft CG**: the most dangerous condition. The aircraft becomes unstable (it wants to raise its nose by itself) and recovery from a stall or spin may be impossible. If you are light, use mechanically secured ballast, never improvised ballast.
-* **Forward CG**: the aircraft is very stable (nose-heavy), but less efficient because of the drag of the deflected elevator, and with a higher stall speed.
+* **Aft CG**: the most dangerous condition. The glider becomes unstable (it wants to raise its nose by itself) and recovery from a stall or spin may be impossible. If you are light, use mechanically secured ballast, never improvised ballast.
+* **Forward CG**: the glider is very stable (nose-heavy), but less efficient because of the drag of the deflected elevator, and with a higher stall speed.
 * **CG calculation**: CG = Σ Moments / Σ Weights. Each weight is multiplied by its arm (distance from the *datum*) and the sum of the moments is divided by the total mass. The starting data come from the official weighing record.
-* **Maximum mass (MTOM)**: an overloaded glider needs more runway to take off, has a higher stall speed and suffers more structural fatigue at lower g.
+* **Maximum mass (MTOM)**: an overloaded glider needs more runway to take off, has a higher stall speed and reaches its structural limit at fewer g. Also respect the maximum mass of the non-lifting parts: the weight in the cockpit loads the wing root, and the water in the wings hardly does.
 * **Water ballast**: lets you fly faster at the same glide angle (ideal for strong days), but worsens the climb rate in thermals. And remember: the water is dumped before landing.
 * **Fin ballast**: adds no performance by itself; it repositions the CG when you fill the wings. Always dump it together with the main tanks: water only in the tail amounts to an extreme aft CG.
 :::

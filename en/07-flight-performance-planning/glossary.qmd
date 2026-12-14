@@ -1,6 +1,6 @@
 ---
 origen: 07-planificacion-rendimiento/glosario.qmd
-origen-commit: 32bef79
+origen-commit: 1cea012
 ---
 
 # Glossary of terms
@@ -8,7 +8,7 @@ origen-commit: 32bef79
 This glossary contains the most relevant definitions and acronyms of flight performance and planning applicable to the Sailplane Pilot Licence (SPL).
 
 **Arm**
-: Horizontal distance measured from the datum (reference line) to the centre of gravity of an item or weight on board the glider.
+: Horizontal distance from the *datum* to the centre of gravity of each weight on board the glider. By convention, positive aft and negative forward.
 
 **Best glide speed (V~G~)**
 : Speed at which the glider achieves its greatest distance covered per unit of height lost in still air (maximum glide ratio, corresponding to the maximum L/D determined by the tangent to the polar curve).
@@ -16,8 +16,8 @@ This glossary contains the most relevant definitions and acronyms of flight perf
 **CG (Centre of Gravity)**
 : Theoretical point at which the resultant of all the gravitational forces acting on the glider is considered to be applied. Its longitudinal position is key to the stability and control of the flight.
 
-**Datum**
-: Imaginary vertical plane from which all horizontal distances are measured to calculate the balance and the arm of the glider's components.
+***Datum***
+: Imaginary vertical plane from which the arms are measured to calculate the balance. The manufacturer defines it in the flight manual, usually at the leading edge of the wing, at the root.
 
 **Fin ballast (tail ballast)**
 : Small water tank or weight holder in the fin that compensates for the shift of the CG caused by the wing ballast or by a heavy pilot, restoring the optimum balance. Forgetting to empty it with a light pilot produces a dangerously aft CG.
@@ -29,13 +29,13 @@ This glossary contains the most relevant definitions and acronyms of flight perf
 : Ratio between the aircraft's lift and total drag, equivalent to the horizontal distance covered per unit of height lost in still air (a glider with an L/D of 40 covers 40 km for every kilometre of height given up).
 
 **MacCready theory (MacCready ring)**
-: Flight speed optimisation method that gives the optimum speed to fly between thermals for the expected strength of the next thermal.
+: Method for choosing the speed between thermals according to the climb you expect in the next one: the stronger, the faster. The MacCready ring, around the variometer, shows that speed for the value set.
 
 **Minimum sink speed**
 : Speed at which the glider loses the least possible height per unit of time (found at the top of the polar curve), optimal for centring and working weak thermals.
 
 **Moment**
-: Turning effect or rotational tendency exerted by a weight according to its arm relative to the datum. It is calculated by multiplying the mass of the object by its arm.
+: Product of a weight and its arm relative to the *datum*; it measures how much that weight tends to turn the whole. It is expressed in kg·m. The sum of the moments divided by the total mass gives the CG position.
 
 **MTOM (Maximum Take-Off Mass)**
 : Maximum authorised or certified mass with which the glider may begin the flight, determined by structural and aerodynamic performance limits.

@@ -12,26 +12,29 @@ tarjetas:
     anverso: When is filing a **flight plan** mandatory?
     reverso: |
       * When crossing borders.
-      * When you are provided with a control service (classes **B, C and D**).
+      * When you are provided with a control service: in Spain, classes **C
+        and D** (class B is not used).
       * To or from controlled aerodromes.
       * At night VFR beyond the vicinity of the aerodrome.
-      * When the ATS authority requires it.
+      * When the ATS authority requires it: in Spain, the flight plan
+        mandatory zones (**FPMZ**).
 
-      In class **E**, VFR traffic flies with no plan, no radio and no clearance.
+      Class **E** on its own does not require one for VFR; an RMZ requires
+      radio and a TMZ, a transponder.
     etiquetas: [Regulation]
 
   - id: plazos-de-presentacion-fpl
     tipo: basica
     anverso: How far in advance is the **flight plan** filed?
     reverso: |
-      * If you request a **control service**: **60 minutes** before the EOBT.
-      * From a controlled aerodrome that does not operate H24: **30 minutes**.
+      * With a **control service** or if you **cross a border**: at least
+        **60 minutes** before departure.
       * From an **uncontrolled aerodrome**, with information and alerting only:
         **before departure**.
-      * In flight (**AFIL**): in sufficient time for ATS to receive it before
-        you enter controlled airspace.
+      * In flight (**AFIL**): ATS must receive it at least **10 minutes** before
+        you enter controlled airspace or cross an airway.
 
-      *Basis: AIP-España, ENR 1.10.*
+      *Basis: SERA.4001(d); AIP España, ENR 1.10.*
     etiquetas: [Regulation]
 
   - id: casilla-15-velocidad
@@ -39,7 +42,8 @@ tarjetas:
     anverso: Which speed goes in **Item 15** of the flight plan, and in what format?
     reverso: |
       **The cruising TAS** —for a glider, your estimated average—, with **K**
-      for km/h (`K0120`) or **N** for knots (`N0065`).
+      for km/h (`K0120`) or **N** for knots (`N0065`), followed without a space
+      by the cruising level: for uncontrolled VFR, `VFR` (`K0120VFR`).
 
   - id: destino-fuera-de-aerodromo
     tipo: basica
@@ -51,25 +55,57 @@ tarjetas:
     tipo: basica
     anverso: What goes in **Item 19**, and what is it for?
     reverso: |
-      **Endurance (`E/`), persons on board, ELT/PLB and survival equipment.**
+      **Endurance (`E/`), persons on board, emergency radio and ELT (`R/`),
+      survival equipment, colour of the glider and pilot-in-command.**
 
-      It is what SAR will use. A pure glider carries no fuel: by convention the
-      hours until sunset are entered.
+      It is what SAR will use. Equipment is declared by **crossing out what you
+      do not carry**. A pure glider carries no fuel: by convention the hours
+      until sunset are entered.
 
   - id: afil
     tipo: basica
     anverso: What is an **AFIL** flight plan?
     reverso: |
       **A flight plan filed by radio from the air**, with the FIC (Madrid,
-      Barcelona or Canarias Information), when there is no coverage on the
-      ground.
+      Sevilla, Barcelona or Canarias Information), when there is no coverage on
+      the ground.
+
+      ATS must receive it at least 10 minutes before you enter controlled
+      airspace.
 
   - id: tmg-autonomia
     tipo: basica
     anverso: What changes in the flight plan if you fly a **TMG** as a touring aircraft?
     reverso: |
-      **You follow the rules for a light aeroplane: you declare your real fuel
-      endurance, not daylight.**
+      **You follow the rules for a general aviation light aeroplane: you
+      declare your real fuel endurance, not daylight.**
+
+  - id: dla-chg-cnl
+    tipo: basica
+    anverso: What are the **DLA**, **CHG** and **CNL** flight plan messages for?
+    reverso: |
+      * **DLA (delay)**: you are departing late. For uncontrolled VFR, if you
+        exceed the off-block time by more than 60 minutes (30 for controlled);
+        if you do not report it, the plan is cancelled automatically.
+      * **CHG (modification)**: you correct data such as the route or the
+        endurance.
+      * **CNL (cancellation)**: you are not going to fly, or you are filing
+        another plan to replace it.
+
+      *Basis: AIP España, ENR 1.10.*
+    etiquetas: [Regulation]
+
+  - id: aviso-de-llegada-cinco-datos
+    tipo: basica
+    anverso: What does the **arrival report** contain, and when is it made?
+    reverso: |
+      **Aircraft identification, departure aerodrome, destination aerodrome
+      (only if you landed somewhere else), arrival aerodrome and time of
+      arrival.**
+
+      It is made as soon as possible after landing, by the quickest means
+      available (SERA.4020).
+    etiquetas: [Regulation]
 
   - id: cerrar-el-plan-o-sar
     tipo: basica
@@ -77,8 +113,10 @@ tarjetas:
     reverso: |
       **A search and rescue operation is launched.**
 
-      After securing the glider, the priority is to report your status and
-      position: call the ARO or the tower as soon as you have coverage.
+      The arrival report is made as soon as possible after landing: there are
+      no 30 minutes of grace. Thirty minutes after your estimated time with no
+      news, ATS declares the uncertainty phase. After securing the glider, call
+      the ARO or the tower as soon as you have coverage.
     etiquetas: [Safety]
 
   - id: fic-en-travesia

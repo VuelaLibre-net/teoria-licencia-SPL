@@ -35,40 +35,87 @@ tarjetas:
       Strong day, fly fast (you trade height for time); weak day, fly slowly
       and conserve.
 
+  - id: maccready-y-viento
+    tipo: basica
+    anverso: Between thermals, do you correct the **MacCready ring** setting for the horizontal wind?
+    reverso: |
+      **No.** The wind carries you just the same while you glide as while you
+      circle, so it does not change which speed gives the best average.
+
+      The wind correction (faster into wind, slower downwind) is for **maximum
+      range**: final glide or a leg with no thermals.
+
+  - id: construccion-maccready
+    tipo: basica
+    anverso: How do you find on the **polar** the MacCready speed for an expected climb?
+    reverso: |
+      **By drawing the tangent to the polar from a point on the vertical axis
+      as far above the origin as the expected climb.**
+
+      The stronger the thermal, the further right it touches the curve and the
+      faster you fly between thermals.
+
   - id: velocidad-con-viento
     tipo: basica
     anverso: How do you adjust your cruising speed to the **wind**?
     reverso: |
+      For maximum range:
+
       **With a headwind, faster**: add half the wind to your best glide speed,
       to penetrate better.
 
-      **With a tailwind, at best glide speed**, and let yourself be pushed.
+      **With a tailwind, somewhat slower** than best glide speed, never below
+      minimum sink speed, and let yourself be pushed.
+
+  - id: fineza-desde-la-polar
+    tipo: basica
+    anverso: The polar shows 0.8 m/s sink at 95 km/h. What **glide ratio** do you have at that speed?
+    reverso: |
+      **About 33.**
+
+      L/D = V / (3.6 · w) = 95 / (3.6 × 0.8) ≈ 33, with V in km/h and w in m/s.
+
+  - id: insectos-y-lluvia
+    tipo: basica
+    anverso: What do **insects and rain** on the leading edge do to the polar?
+    reverso: |
+      **They make it worse: they break up the laminar flow and the sink rate
+      rises at every speed.** The stall speed may rise as well.
+
+      The manual's polar is that of a clean, dry glider: fly with a margin and
+      clean the wing between flights.
+    etiquetas: [Airmanship]
 
   - id: polar-en-ias
     tipo: basica
     anverso: In which speed is the polar flown, and what happens at altitude?
     reverso: |
       **It is flown in IAS**, but at altitude TAS is higher (≈2 % for every
-      300 m): you cover more ground than you think.
+      300 m): you cover more ground per minute and lose more height per minute,
+      in the same proportion. In still air, the range does not change.
 
   - id: vne-disminuye-con-altitud
     tipo: basica
-    anverso: Why does the **indicated V_NE** decrease with altitude?
+    anverso: Why does the **indicated V<sub>NE</sub>** decrease with altitude?
     reverso: |
       **Because *flutter* depends on TAS, not IAS.**
 
-      The reduction is prescribed by **CS 22.1505**, which requires the table
-      to be shown on a placard visible in the cockpit. A glider with a V_NE of
-      250 km/h at sea level may be limited to about 200 km/h indicated at
-      6,000 m. Check the AFM before any wave flight.
+      If V<sub>NE</sub> varies with altitude, **CS 22.1545(a)** requires a means
+      of showing it to the pilot: a placard next to the airspeed indicator or
+      markings on its dial (AMC 22.1545(a)). A glider with a V<sub>NE</sub> of
+      250 km/h at sea level may be down to about 185-200 km/h indicated at
+      6,000 m, depending on its AFM. Check it before any wave flight.
     etiquetas: [Regulation]
 
   - id: donde-estan-las-limitaciones
     tipo: basica
-    anverso: Where are your glider's **V_NE** and **V_A** given, and which regulations do they derive from?
+    anverso: Where are your glider's **V<sub>NE</sub>** and **V<sub>A</sub>** given, and which regulations do they derive from?
     reverso: |
       **In the approved flight manual (AFM)**, and they derive from the European
-      certification specification **CS-22**.
+      certification specification **CS-22** (CS 22.1505 and 22.1507).
+
+      Do not confuse V<sub>A</sub> (manoeuvring) with V<sub>RA</sub> (rough-air
+      speed, CS 22.1517), even though they coincide on many types.
     etiquetas: [Regulation]
 
   - id: llegar-justo-no-es-llegar
@@ -86,5 +133,7 @@ tarjetas:
     tipo: basica
     anverso: With what margin is the **final glide** calculated?
     reverso: |
-      **Enough to arrive at about 200 m above the field and use the
+      **Enough to arrive at about 300 m above the field and use the
       airbrakes**, rather than skimming the treetops praying for a bubble.
+
+      That height is for flying the circuit, not for stretching the glide.
