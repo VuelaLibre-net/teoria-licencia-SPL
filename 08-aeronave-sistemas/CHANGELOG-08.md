@@ -36,6 +36,10 @@ rompe la compilación.
 * **Bibliografía, anexos de la OACI** — el Anexo 3 (servicio meteorológico para la navegación
   aérea) pasa a la lista de los más relevantes para el piloto de planeador. Común a los nueve
   libros. Hallazgo PED-12 de la auditoría del libro 03.
+* **Glosario, «Compensador»** — toma la definición del libro 05: superficie de control secundaria
+  que alivia la presión sobre la palanca y se reajusta en cada cambio de régimen. La anterior
+  describía el mecanismo (muelles o pestaña, mando verde), que sigue explicado en el cap05. El
+  rótulo pasa a «Compensador (*trim*)», con el término inglés en cursiva como en el 05.
 
 ## [1.0-rc.2] — 21 de noviembre de 2026
 
