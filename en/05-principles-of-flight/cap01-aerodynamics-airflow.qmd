@@ -1,6 +1,6 @@
 ---
 origen: 05-principios-vuelo/cap01-aerodinamica-flujo-de-aire.qmd
-origen-commit: eed7a1f
+origen-commit: 3df7910
 ---
 
 # Aerodynamics (airflow)
@@ -67,7 +67,7 @@ Because the CP moves, the design places the centre of gravity (CG) ahead of the 
 
 ## Types of drag and the drag curve
 
-Everything that keeps the sailplane in the air has its price: **drag**. It has two components:
+The air also holds the sailplane back: that is **drag**, and it has two components:
 
 * **Parasite drag:** the drag produced by any solid object moving through a fluid. It grows with the square of the speed (if the speed doubles, the drag quadruples). It is made up of:
 
@@ -78,7 +78,7 @@ Everything that keeps the sailplane in the air has its price: **drag**. It has t
 
 ![Induced drag caused by the production of lift. *(FIX: in panel 3, the downward flow behind the wing must be labelled “downwash” instead of “Atmospheric pressure”; in panel 2, remove the force triangle that repeats the one in panel 4, and label the relative airflow.)*](imagenes/05-cap01-vortices-punta-ala.png){#fig-05-cap01-vortices-punta-ala .corregir fig-alt="Panels showing how the air flows round the wingtip from the lower surface to the upper surface, forms a vortex behind each tip and tilts the lift vector backwards, which is where induced drag comes from."}
 
-There are two reasons why a sailplane glides so differently from a light general aviation aeroplane. The first is the **aspect ratio**: how many times the mean chord fits into the span. Long, narrow wings form weaker tip vortices, so induced drag falls. A racing sailplane reaches an aspect ratio of 30 or more; a Cessna 172 or a Piper PA-28, between 7 and 8. That difference explains much of the performance gap; the rest comes from laminar aerofoils and the aerodynamic cleanliness of the whole aircraft. The second is the use of **winglets**: small vertical fins at the wingtips that block the air trying to flow round the tip from high to low pressure. They reduce the vortex without making the span any longer.
+Design has two ways of reducing induced drag. The first is the **aspect ratio**: how many times the mean chord fits into the span. Long, narrow wings form weaker tip vortices, so induced drag falls. A racing sailplane reaches an aspect ratio of 30 or more; a Cessna 172 or a Piper PA-28, between 7 and 8. That difference explains much of the performance gap; the rest comes from laminar aerofoils and the aerodynamic cleanliness of the whole aircraft. The second is **winglets**: small vertical fins at the wingtips that block the air trying to flow round the tip from high to low pressure. They reduce the vortex without making the span any longer.
 
 Plotted against speed, the sum of the two drags forms a U-shaped curve. The lowest point of that curve marks the speed of minimum total drag. Flying at exactly that speed, the sailplane achieves its best lift/drag ratio (L/D): the flattest glide, and so the greatest distance over the ground.
 

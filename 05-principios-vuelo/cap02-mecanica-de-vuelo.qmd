@@ -6,7 +6,7 @@
 
 Un planeador no tiene motor. Una vez suelto del remolque, su único combustible es la altura que lleva bajo las alas.
 
-El vuelo planeando es un intercambio permanente: la energía potencial (altitud) se convierte en cinética (velocidad). Para que el ala siga sustentando, el planeador baja levemente el morro frente a la masa de aire. Esa inclinación hace que una componente del peso apunte hacia adelante a lo largo de la trayectoria, actuando como tracción y equilibrando la resistencia aerodinámica (*drag*).
+El vuelo en planeo es un intercambio permanente: la energía potencial (altitud) se convierte en cinética (velocidad). Para que el ala siga sustentando, el planeador baja levemente el morro frente a la masa de aire. Esa inclinación hace que una componente del peso apunte hacia adelante a lo largo de la trayectoria. Esa componente hace de tracción y equilibra la resistencia aerodinámica (*drag*).
 
 En un planeo estabilizado, con la trayectoria inclinada un ángulo γ por debajo del horizonte, el peso W se reparte en dos componentes. La perpendicular a la trayectoria equilibra la sustentación, $L = W\cos\gamma$; la que va a lo largo de ella equilibra la resistencia, $D = W\sin\gamma$. Dividiendo una entre otra sale $\tan\gamma = D/L$: cuanto mayor es la fineza L/D, más tendido es el planeo. Como en un planeador γ es muy pequeño, la sustentación es prácticamente igual al peso.
 
@@ -18,7 +18,7 @@ La velocidad te da el mando del planeador; la altura es tu reserva de energía. 
 
 La curva polar es el DNI de rendimiento de tu planeador. Muestra la relación entre velocidad (km/h) y tasa de descenso (m/s) en aire en calma. Conocerla es obligatorio, porque de ella salen las dos velocidades clave para operar (@fig-05-cap02-curva-polar):
 
-* **Velocidad de mínimo descenso (V~z\ min~):** está en el pico superior de la curva (el punto del eje Y más próximo a cero). Volando a esta velocidad pierdes la mínima altura por unidad de tiempo, así que es la que maximiza tu permanencia en el aire. Es tu referencia al virar de forma pronunciada dentro del núcleo de una térmica o en una espera.
+* **Velocidad de mínimo descenso (V~z\ min~):** está en el pico superior de la curva (el punto del eje Y más próximo a cero). Volando a esta velocidad pierdes la mínima altura por unidad de tiempo, así que es la que más tiempo te mantiene en el aire. Es tu referencia al virar de forma pronunciada dentro del núcleo de una térmica o en una espera.
 * **Velocidad de máximo planeo (V~max\ planeo~, también llamada de mejor planeo o de fineza):** se obtiene trazando una tangente desde el origen de coordenadas (0,0) hasta tocar la curva. Da la mejor relación entre distancia avanzada y altura perdida. Es la velocidad para las transiciones limpias y para conseguir el mayor recorrido posible sobre el terreno.
 
 ![La curva polar de velocidades de un planeador: 1, pérdida; 2, máximo tiempo volando; 3, máxima distancia. *(CORREGIR: separar las etiquetas verticales «Vi: pérdida», «Vi: mín. desc.» y «Vi: máx. planeo» de las marcas 80 y 100 del eje horizontal, con las que hoy se pisan.)*](imagenes/05-cap02-curva-polar.jpg){#fig-05-cap02-curva-polar .corregir fig-alt="Curva polar de un planeador: velocidad en el eje horizontal y tasa de descenso en el vertical. Marca tres puntos: la velocidad de pérdida, la de mínimo descenso en la cima de la curva y la de máximo planeo, donde la toca la tangente trazada desde el origen."}
@@ -84,7 +84,7 @@ $$V_{S,n} = V_S\,\sqrt{n}$$
 ::: {.callout-warning title="Seguridad"}
 En un viraje de 60° soportas 2 g, y la velocidad de pérdida sube un 41 % ($\sqrt{2} \approx 1{,}41$). Si normalmente pierdes a 60 km/h, en ese viraje la pérdida llega a 85 km/h, aunque el mando responda con aparente normalidad.
 
-El patrón más letal de la estadística de accidentes en planeador es siempre el mismo: maniobra de aterrizaje, altura escasa, velocidad baja, y de repente una pisada brusca de pedales con alabeo exagerado. La pérdida llega sin avisar, y a esa altura no hay margen para recuperar (capítulo 6).
+El patrón más letal de la estadística de accidentes en planeador se repite: maniobra de aterrizaje, altura escasa, velocidad baja, y de repente una pisada brusca de pedales con alabeo exagerado. La pérdida llega sin avisar, y a esa altura no hay margen para recuperar (capítulo 6).
 :::
 
 ::: {.ejercicio}

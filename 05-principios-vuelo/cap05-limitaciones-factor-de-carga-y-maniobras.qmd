@@ -38,7 +38,7 @@ Con el planeador de la @fig-05-cap05-diagrama-vn vuelas a 200 km/h y una ráfaga
 
 La velocidad de maniobra (V~A~) es la velocidad máxima a la que puedes aplicar la deflexión completa de un mando sin causar daños estructurales.
 
-Si vuelas a la V~A~ o por debajo de ella y aplicas una deflexión brusca a los mandos, el planeador simplemente **entrará en pérdida** antes de generar suficientes g para superar su límite de carga estructural. El ala dejará de volar y descargará la fuerza, protegiendo al planeador.
+Si vuelas a la V~A~ o por debajo de ella y aplicas una deflexión brusca a los mandos, el planeador simplemente **entrará en pérdida** antes de generar suficientes g para superar su límite de carga estructural. El ala dejará de volar y descargará la fuerza: eso protege al planeador.
 Sin embargo, si vuelas más rápido que la V~A~ y haces un movimiento brusco, el planeador no entrará en pérdida a tiempo; generará un factor de carga extremo que sobrepasará los límites de la estructura y la romperá.
 
 La V~A~ sale de la velocidad de pérdida y del factor de carga límite: $V_A = V_{S1}\sqrt{n_1}$^[CS 22.335(a).]. Con una pérdida a 70 km/h y +5,3 g, da unos 161 km/h. Pero la V~A~ se calcula a la **masa máxima**. Si vuelas ligero —solo o sin lastre de agua—, tu velocidad de pérdida baja, y con ella tu V~A~ real: a la V~A~ publicada, un tirón a fondo puede superar el límite de carga antes de que el ala entre en pérdida.
@@ -50,7 +50,7 @@ En turbulencia fuerte, reduce enseguida a la V~RA~ o menos: quédate en el arco 
 :::
 
 ::: {.callout-warning title="Seguridad"}
-La V~A~ **no te protege de entradas combinadas simultáneas en más de un eje**. Los requisitos de certificación cubren deflexiones completas en un único mando a la vez. Si aplicas timón de profundidad a fondo y pedal a fondo **al mismo tiempo** —aunque estés por debajo de V~A~— puedes generar una carga estructural que supere el límite de diseño. En turbulencia, mantén los mandos suaves y evita movimientos bruscos coordinados en múltiples ejes simultáneamente.
+La V~A~ **no te protege de entradas combinadas simultáneas en más de un eje**. Los requisitos de certificación cubren deflexiones completas en un único mando a la vez. Si aplicas timón de profundidad a fondo y pedal a fondo **al mismo tiempo** —aunque estés por debajo de V~A~— puedes generar una carga estructural que supere el límite de diseño. En turbulencia, mantén los mandos suaves y evita movimientos bruscos en varios ejes a la vez.
 :::
 
 ## La línea roja: velocidad de nunca exceder (V~NE~)

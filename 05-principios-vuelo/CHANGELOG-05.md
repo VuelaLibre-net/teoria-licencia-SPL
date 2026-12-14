@@ -18,6 +18,10 @@ rompe la compilación.
 
 ### Corregido
 
+* **cap01, alargamiento y *winglets*** — el párrafo anunciaba «dos razones» de que un planeador
+  planee tan distinto de una avioneta y luego atribuía parte de la diferencia a los perfiles
+  laminares. Ahora presenta el alargamiento y los *winglets* como los dos recursos del diseño
+  contra la resistencia inducida.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.
@@ -147,6 +151,9 @@ rompe la compilación.
 
 ### Maqueta y producción
 
+* **Redacción de los siete capítulos, la introducción y el glosario** — frases más directas sin
+  cambiar datos, cifras ni criterios: menos gerundios encadenados y fórmulas infladas; «frenos
+  aerodinámicos» pasa a «aerofrenos», también en Anki; en el glosario, «1 g» y «41 %» con espacio.
 * **Texto alternativo de las figuras** — todas llevan `fig-alt` para el EPUB y la web. Hallazgo
   ED-02 de la auditoría de diciembre de 2026.
 * **Figuras por código** — `tools/figuras/05_principios_vuelo.py` dibuja el perfil alar, el factor

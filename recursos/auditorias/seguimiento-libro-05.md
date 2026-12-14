@@ -134,6 +134,21 @@ además, `ED-02` pide añadir atributo `fig-alt` descriptivo a las 13 figuras de
 él (sin modificar las imágenes ya válidas como `05-cap03-estabilidad-dinamica.png`,
 `05-cap04-guinada-adversa.png` y `05-cap04-hilo-lana-estados.png`).
 
+## Pasada de prosa del libro entero (diciembre de 2026)
+
+Tras la fusión del PR #102, una segunda pasada por la redacción de cap01–07, la introducción y el
+glosario, sin cambiar datos, cifras ni criterios. Las citas normativas ya estaban en notas al pie
+desde la fase 5b; en el glosario siguen en la entrada, porque el glosario unificado las parsea.
+
+- **TEC-04 incompleto:** `cap04:39` seguía diciendo «sin derrapar», aunque el mazo, el inglés y el
+  CHANGELOG ya decían «sin resbalar». Corregido en esta pasada.
+- **cap01, alargamiento:** el párrafo de las «dos razones» se contradecía (anotado en *Corregido*).
+- «Frenos aerodinámicos» pasa a «aerofrenos» en `cap01` y en la tarjeta `efecto-suelo-en-la-toma`.
+- No se tocan: los aforismos de apertura y cierre de la introducción (patrón de las nueve), ni las
+  entradas *Compensador* (unificada con el 08) y *Flutter* (#89) del glosario.
+- **Pendiente de criterio:** `cap07:34` llama «referencias visuales exteriores (VMC)» a lo que son
+  referencias visuales; VMC son condiciones meteorológicas.
+
 ## Preguntas abiertas
 
 | Pregunta | A quién | Hallazgo | Respuesta |
