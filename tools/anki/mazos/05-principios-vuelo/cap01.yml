@@ -9,6 +9,37 @@ libro: 05-principios-vuelo
 capitulo: 1
 titulo: "Aerodinámica (flujo de aire)"
 tarjetas:
+  - id: angulo-de-ataque-y-actitud
+    tipo: basica
+    anverso: ¿Qué es el **ángulo de ataque** y en qué se diferencia de la actitud del morro?
+    reverso: |
+      **El ángulo entre la cuerda del perfil y el viento relativo.**
+
+      La actitud se mide respecto al horizonte; el ángulo de ataque, respecto
+      al aire que llega al ala. Con el morro bajo puedes tener un ángulo de
+      ataque alto si la trayectoria baja todavía más que el morro.
+
+  - id: factores-de-la-sustentacion
+    tipo: basica
+    anverso: ¿De qué depende la **sustentación** de un ala y cuáles de esos factores controla el piloto?
+    reverso: |
+      **L = ½ · ρ · V² · S · C_L**: densidad del aire, velocidad al cuadrado,
+      superficie alar y coeficiente de sustentación.
+
+      El piloto controla la **velocidad** y, con la palanca, el **ángulo de
+      ataque** (que fija el C_L). A menos velocidad, más ángulo de ataque para
+      sostener el mismo peso.
+
+  - id: curva-cl-alfa
+    tipo: basica
+    anverso: ¿Cómo varía el **coeficiente de sustentación** con el ángulo de ataque?
+    reverso: |
+      **Crece casi en línea recta hasta un máximo en el ángulo de ataque
+      crítico (≈ 15–18°); pasado éste, cae: es la pérdida.**
+
+      Un perfil curvado sustenta ya con ángulo de ataque nulo; uno simétrico,
+      sólo con ángulo de ataque positivo.
+
   - id: bernoulli-y-newton
     tipo: basica
     anverso: ¿Son Bernoulli y Newton **dos fuerzas** que se suman en la sustentación?
@@ -40,10 +71,13 @@ tarjetas:
     tipo: basica
     anverso: ¿Por qué se sitúa el **CG por delante del CP**?
     reverso: |
-      **Para dar estabilidad longitudinal positiva.**
+      **Para que el planeador sea estable en cabeceo.**
 
-      La tendencia a picar que eso produce la contrarresta el estabilizador
-      horizontal, generando una fuerza **descendente** que equilibra el cabeceo.
+      La tendencia a picar que eso produce la equilibra el estabilizador
+      horizontal con una fuerza **descendente**. Es la cola la que estabiliza:
+      si una racha levanta el morro, su fuerza descendente disminuye y el morro
+      vuelve a bajar. El CG debe quedar siempre por delante del **punto
+      neutro**.
     etiquetas: [Seguridad]
 
   - id: resistencia-parasita-e-inducida
@@ -61,8 +95,8 @@ tarjetas:
       **De los torbellinos de punta de ala, que inclinan el vector de
       sustentación.**
 
-      Se minimiza con **alta razón de aspecto** (alas largas y estrechas) y
-      **winglets**.
+      Se minimiza con un **gran alargamiento** (alas largas y estrechas) y con
+      *winglets*.
 
   - id: efecto-suelo
     tipo: basica

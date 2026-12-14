@@ -135,6 +135,8 @@ local INLINES = {
     t = t:gsub("%^{\\circ}", "°"):gsub("%^\\circ", "°")
     t = t:gsub("%^{?2}?", " al cuadrado "):gsub("%^{?3}?", " al cubo ")
     t = t:gsub("%{,%}", ",")
+    t = t:gsub("\\tfrac%s*%{1%}%s*%{2%}", " un medio de ")
+    t = t:gsub("\\[td]frac", "\\frac")
     t = t:gsub("\\frac%s*%{([^{}]+)%}%s*%{([^{}]+)%}", " %1 entre %2 ")
     -- Ordenados de más largo a más corto, para que `\\leq` gane a `\\le` y
     -- `\\left` a los dos. Se sustituyen con espacios alrededor: `\\sin\\alpha`
@@ -142,7 +144,8 @@ local INLINES = {
     local signos = {
       { "\\rightarrow", "→" }, { "\\arctan", "arco tangente de" }, { "\\arcsin", "arco seno de" }, { "\\Rightarrow", "→" }, { "\\approx", "≈" },
       { "\\qquad", "; " }, { "\\times", "×" }, { "\\Delta", "incremento de" },
-      { "\\alpha", "alfa" }, { "\\beta", "beta" }, { "\\right", "" }, { "\\left", "" },
+      { "\\varphi", "fi" }, { "\\gamma", "gamma" },
+      { "\\alpha", "alfa" }, { "\\beta", "beta" }, { "\\phi", "fi" }, { "\\right", "" }, { "\\left", "" },
       { "\\quad", " " }, { "\\cdot", "·" }, { "\\leq", "≤" }, { "\\geq", "≥" },
       { "\\div", "÷" }, { "\\rho", "ro" }, { "\\sin", "seno" }, { "\\cos", "coseno" },
       { "\\tan", "tangente" }, { "\\pm", "±" }, { "\\pi", "pi" }, { "\\le", "≤" },

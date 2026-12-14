@@ -720,7 +720,8 @@ jobs:
           # Eso es sintaxis, no contenido útil para un RAG.
           for resto in '$`' '\pm' '\alpha' '\times' '\cdot' '\cos' '\sin' '\sqrt' '\frac' '\circ' '_{' \
                        '\approx' '\div' '\le' '\ge' '\rightarrow' '\to' '\text{' '\mathrm' \
-                       '\quad' '\mathbf' '\mathit'; do
+                       '\quad' '\mathbf' '\mathit' '\tfrac' '\tan' '\rho' '\gamma' \
+                       '\varphi' '\phi' '\,'; do
             if grep -Fq -- "$resto" "$md"; then
               echo "::error file=$md::Queda TeX crudo '$resto' en el Markdown para RAG"
               errores=1
