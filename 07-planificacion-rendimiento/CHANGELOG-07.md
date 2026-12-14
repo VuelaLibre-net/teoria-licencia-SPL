@@ -128,7 +128,7 @@ rompe la compilación.
   media de los brazos ponderada por los pesos. Capítulo 2: el pie de la figura del viento explica
   de dónde sale la tangente. Capítulo 3: sin la fórmula «no es solo X, es Y» ni frases hechas.
   Capítulo 4: SERA.4001 sale de la prosa a una sola nota al pie, y el párrafo de la clase E se
-  parte en frases más cortas.
+  parte en frases más cortas. Capítulo 5: entrada más directa y sin «método profesional».
 
 ## [1.0-rc.6] — 21 de noviembre de 2026
 
