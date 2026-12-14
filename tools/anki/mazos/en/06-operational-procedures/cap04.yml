@@ -50,7 +50,13 @@ tarjetas:
     tipo: basica
     anverso: How do you work out the **approach speed**?
     reverso: |
-      **1.5 × V_S, plus half the wind and half the gust.**
+      **The one the AFM recommends; if it gives none, 1.5 times the stall
+      speed.** With a headwind, add half the wind and, if it is gusting, half
+      the **gust factor** (gust minus mean wind).
+
+      Example: stall at 60 km/h, wind 20 gusting 30 →
+      90 + 10 + 5 = 105 km/h. Adding half the wind and half the gust would
+      count the wind twice.
 
   - id: gradiente-de-viento-en-final
     tipo: basica
@@ -91,7 +97,9 @@ tarjetas:
       attitude judged by eye.**
 
       The airspeed indicator is unreliable (disturbed airflow), so pulling back
-      on the stick can lead to a stall. You exit by relaxing the stick first.
+      on the stick can lead to a stall. You exit by keeping the nose down,
+      levelling the wings and releasing the rudder at the same time; then you
+      readjust the pitch.
       Practise it at a safe height.
     etiquetas: [Safety]
 

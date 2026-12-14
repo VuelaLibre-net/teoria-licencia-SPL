@@ -13,7 +13,7 @@ file it was translated from (`origen-commit`). Terminology follows `en/terminolo
 
 ## [In progress]
 
-**What to reread:** the glossary entry *Wake turbulence* and the IMSAFE bullet in the cap01 summary.
+**What to reread:** all eight chapters, the glossary, the bibliography and the syllabus appendix. The changes are ported from the Spanish edition (December 2026 audit, issue #85).
 
 ### Fixed
 
@@ -26,6 +26,111 @@ file it was translated from (`origen-commit`). Terminology follows `en/terminolo
 * **Glossary, wake turbulence** — the dangerous roll comes from entering the vortex aligned with the generating aircraft's track; crossing it gives jolts and sudden loads. Same wording as in Book 3.
 * **Bibliography** — Annex 3 joins the ICAO annexes most relevant to the glider pilot; the editions of the Glider Flying Handbook (2024), the Easy Access Rules for Sailplanes (September 2020 revision) and Reichmann's Spanish edition (Paraninfo, 1992) are given. Ported from the Spanish edition.
 * **Acknowledgements** — the ✓ legend now says that the review is an instructor's judgement and does not certify every technical or regulatory statement; the sentence on the classic manuals no longer runs into the list of names.
+* **cap01, documents on board, and Anki** — Part-SFCL and Part-SAO are Annexes III and II of
+  Regulation 2018/1976, not separate regulations. The list adds the filed flight plan, the operator
+  declaration and the motorglider's noise certificate; it says what may be carried as a copy or in
+  electronic form (not the licence) and what a student carries on a solo flight. Finding NOR-01 of
+  the December 2026 audit.
+* **cap02, slack line** — it was put down to the sailplane dropping back; it appears when the
+  sailplane closes on the tug or gains speed on it. Finding TEC-03 of the December 2026 audit.
+* **cap02 and cap07, the “cannot release” signal, and Anki** — the sailplane moves low and to the
+  left of the tug and rocks its wings; the tug releases from its end. If it cannot either, it yaws
+  repeatedly and both land in formation. Finding COH-01 of the December 2026 audit.
+* **cap03, centring the thermal, and Anki** — the rule was reversed: you widen (flatten) the turn
+  when the climb improves and tighten it when it gets worse. The text now explains how to read the
+  lake figure. Finding TEC-01 of the December 2026 audit.
+* **cap03, the MacCready ring, and Anki** — it is for completing the task in the shortest time, not
+  for getting as far as possible; with the ring at zero you fly best glide. It needs a total energy
+  variometer. Finding TEC-14 of the December 2026 audit.
+* **cap03, water ballast, and Anki** — it is dumped before landing; if a type may land with
+  ballast, its flight manual says so. Finding TEC-14 of the December 2026 audit.
+* **cap04, sideslip figure** — it shows coordination errors in a turn, not the deliberate sideslip
+  on the approach. It is marked “IN REVIEW”, with what needs fixing in the caption, until it is
+  redrawn; the text now cites it. Finding TEC-10 of the December 2026 audit.
+* **cap04, gust factor and sideslip recovery, and Anki** — the gust increment is half the difference
+  between gust and mean wind, unless the AFM or the club says otherwise; a worked exercise shows the
+  error of adding it twice. The sideslip recovery is corrected. Finding TEC-12 of the December 2026
+  audit.
+* **cap05, fallow and how to leave the sailplane** — fallow land is a good choice only if it has not
+  been ploughed. On the ground, in a strong wind, the sailplane is left across the wind with the
+  into-wind wing on the ground. Finding TEC-14 of the December 2026 audit.
+* **cap06, see and avoid, and Anki** — the “3 seconds” of reaction were 12.5 according to the FAA
+  (AC 90-48E): about 1,000 metres at a 300 km/h closing speed. New section with the breakdown, a
+  worked exercise and a reference to Book 2, chapter 2. Finding TEC-02 of the December 2026 audit.
+* **cap06, FLARM** — distinguishes classic FLARM from PowerFLARM, which also receives ADS-B and
+  transponders, and mentions FANET+. Finding TEC-11 of the December 2026 audit.
+* **cap06, wake turbulence and crosswind, and Anki** — every aircraft produces a wake from rotation
+  (AC 90-23G); for helicopters, keep three rotor diameters away. In a crosswind the aileron is held
+  into wind, and the wing-low technique is explained. Findings TEC-14 and COH-01 of the December
+  2026 audit.
+* **cap07, cable break figure** — it covered aerotow only, in feet, and told you to land downwind
+  at 800 ft. New figure drawn by code, in metres above the ground, for winch and aerotow, with the
+  figures from the text. Finding TEC-09 of the December 2026 audit.
+* **cap07, heights in feet** — 70 m ≈ 230 ft and 150 m ≈ 490 ft, the same throughout the book.
+  Finding TEC-13 of the December 2026 audit.
+* **cap07, *flutter*, and Anki** — adds the +3.5 g limit with airbrakes extended (CS 22.345(a)) and
+  that the airbrakes are used within the flight manual limits. Finding TEC-05 of the December 2026
+  audit.
+* **cap07, pitot and static, and Anki** — a pitot blocked with the drain open (the airspeed
+  indicator falls to zero) is now told apart from one with the drain blocked too; with the static
+  blocked, the airspeed indicator over-reads as you descend and you risk a stall on final. Finding
+  TEC-04 of the December 2026 audit.
+* **cap07, asymmetric ballast figure** — it has the heavy wing up and the light wing's aileron down.
+  It is marked “IN REVIEW”, with what needs fixing in the caption, until it is redrawn. Finding
+  TEC-08 of the December 2026 audit.
+* **cap07, engine fire, and Anki** — the AFM procedure applies, fuel first, and an engine on fire
+  is never retracted. Finding TEC-14 of the December 2026 audit.
+* **cap08, bail-out heights, and Anki** — the minimum opening height (about 100–150 m) and the
+  decision height for starting to bail out (250–300 m above the ground) were confused; the sum now
+  adds up. At low height you do not count: you pull the handle as soon as you are clear. Finding
+  TEC-06 of the December 2026 audit.
+* **cap08, the canopy and the side to jump, and Anki** — the canopy is jettisoned as the flight
+  manual says; which side to jump from is something to discuss with your instructor. Finding TEC-07
+  of the December 2026 audit.
+* **Glossary, emergency parachute** — opened manually or automatically by a static line. Finding
+  ED-02 of the December 2026 audit.
+* **Glossary, IMSAFE** — the last letter is Emotion / Eating, as in Book 2.
+
+### Added
+
+* **cap01, Part-SAO pre-flight checks** — meteorology, icing and fuel (SAO.OP.135, 140 and 145).
+  Finding SYL-01 of the December 2026 audit.
+* **cap02, winch launch and aerotow** — the five winch phases with the figure, the low tow position
+  and the recent experience for each method (SFCL.155), with a reference to Book 1, chapter 4.
+  Findings SYL-01 and PED-01 of the December 2026 audit.
+* **cap03, traffic in the thermal** — everyone turns the same way as the first sailplane in it,
+  with an Anki card; overtaking between sailplanes moves to cap06 (SERA.3210(c)(3)(i)). Finding
+  SYL-01 of the December 2026 audit.
+* **cap05, survival equipment** — ELT or PLB, signals and equipment for areas where search and
+  rescue would be difficult (SAO.IDE.125). Finding SYL-01 of the December 2026 audit.
+* **cap06, aerodromes with mixed traffic and cloud flying** — two new sections; the second covers
+  the cloud flying rating (SFCL.215) and the equipment it requires (SAO.IDE.105(b)), with an Anki
+  card. Finding SYL-01 of the December 2026 audit.
+* **cap07, undercarriage failure** — promised by the introduction: fly first, try again and, if it
+  will not come down, land with the undercarriage retracted. With an Anki card. Finding SYL-01 of
+  the December 2026 audit.
+* **Worked exercises** — approach speed with gusts (cap04), usable field length past an obstacle
+  (cap05) and distance covered in 12.5 seconds (cap06). Finding PED-02 of the December 2026 audit.
+* **Bibliography** — the *Pilot's Handbook of Aeronautical Knowledge* (FAA-H-8083-25C), FAA
+  circulars AC 90-48E and AC 90-23G, and DG Flugzeugbau. Finding ED-01 of the December 2026 audit.
+* **Syllabus appendix, examination format** — 10 questions in 20 minutes, or 40 in 80 minutes
+  together with the other three subjects that can be combined (AMC1 SFCL.135(c)). Finding ED-02 of
+  the December 2026 audit.
+
+### Changed
+
+* **cap01, CB-SIFT-CBE** — says that the mnemonic is the English one used in Europe. Finding
+  PED-02 of the December 2026 audit.
+* **Anki cards** — the lists on several cards display as lists. Finding ED-01 of the December 2026
+  audit.
+
+### Layout and production
+
+* **Regulatory references** — article codes move to footnotes (cap01 to cap08), as in the Spanish
+  edition.
+* **Figures in review** — the plates of the traffic circuit, the Tost weak links, PIO, crosswind,
+  the bail-out sequence and the parachute landing are marked “IN REVIEW” until they are redrawn,
+  like the sideslip and asymmetric ballast plates. Finding PED-01 of the December 2026 audit.
 
 ## [0.8.3] — 21 November 2026
 

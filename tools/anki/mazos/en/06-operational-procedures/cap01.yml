@@ -24,11 +24,16 @@ tarjetas:
     tipo: basica
     anverso: What papers must the pilot carry?
     reverso: |
-      **A valid SPL, a valid medical certificate, an identity document and the
-      logbook data (SFCL.045).**
+      **The original, valid SPL, a valid medical certificate, an identity
+      document and the logbook data (SFCL.045(a)).** For the logbook, extracts
+      or copies are fine, on paper or electronic.
 
       A student on a solo cross-country flight: medical, identity document and
-      evidence of the instructor's authorisation (**SFCL.125**).
+      evidence of the instructor's authorisation (**SFCL.045(b)** and
+      **SFCL.125(a)**).
+
+      If the flight stays within sight of the aerodrome, the papers can stay on
+      the ground.
 
   - id: pic-ultima-autoridad
     tipo: basica
@@ -47,7 +52,8 @@ tarjetas:
 
       At the airfield, the group's enthusiasm and social pressure lead you to
       play down symptoms. Saying “no” calmly is easier than saying it with the
-      tug already waiting. A single “yes” is enough to stay on the ground.
+      tug already waiting. A single unfavourable item is enough to stay on the
+      ground.
     etiquetas: [Airmanship]
 
   - id: requisitos-para-llevar-pasajeros

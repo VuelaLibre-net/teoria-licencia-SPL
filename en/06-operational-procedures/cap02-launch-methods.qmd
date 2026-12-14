@@ -1,6 +1,6 @@
 ---
 origen: 06-procedimientos-operativos/cap02-metodos-de-lanzamiento.qmd
-origen-commit: 2e18652
+origen-commit: 47fd0a0
 ---
 
 # Launch methods
@@ -17,17 +17,25 @@ origen-commit: 2e18652
 
 ## The winch launch
 
-The **winch launch** is the quickest and cheapest way to get a sailplane into the air. A powerful engine at the far end of the runway winds in a cable at high speed, pulling the sailplane from rest to flying speed in barely three or four seconds. It feels like a catapult: the acceleration is so sudden that new pilots are often surprised by how strong it is.
+The **winch launch** is the quickest and cheapest way to get a sailplane into the air. A powerful engine at the far end of the runway winds in a cable at high speed, pulling the sailplane from rest to flying speed in barely three or four seconds. It feels like a catapult, and it surprises new pilots the first time.
 
 During the climb, the pitch angle quickly increases to more than 40–45°. This attitude, which would be alarming in any other situation, is completely normal on the winch: the cable pulling from ahead and below imposes that geometry. The sailplane climbs at 10–15 metres per second and reaches between 300 and 500 metres in less than a minute (@fig-06-cap02-torno-fases). During the climb the pull of the cable loads the wing and raises its stall speed, so you fly faster than in free flight. As a guide, fly at between 1.3 and 1.6 times the minimum speed in straight flight, never exceeding the maximum winch launch speed set in the AFM.
 
-![Phases of a winch or car launch and the attitude of the sailplane](imagenes/06-cap02-torno-fases.jpg){#fig-06-cap02-torno-fases}
+@fig-06-cap02-torno-fases divides the launch into five phases:
+
+1. **Ground run:** the sailplane accelerates along the runway with its wings level and lifts off within a few metres.
+2. **Rotation:** the transition to the steep climb is smooth and progressive, and is not complete until you are between 50 and 70 metres up. A cable break with the nose very high and close to the ground leaves no margin to regain speed.
+3. **Climb:** hold the climbing attitude of 40–45° and keep the speed within the AFM limits.
+4. **Pre-release phase:** as you approach the overhead of the winch, the cable pulls more and more downwards, the climb angle reduces to about 20–25° and the sailplane gradually levels out.
+5. **Release:** lower the nose slightly to unload the cable and pull the release; the cable falls, slowed by its small parachute.
+
+![Phases of a winch or car launch and the attitude of the sailplane](imagenes/06-cap02-torno-fases.jpg){#fig-06-cap02-torno-fases fig-alt="Profile of a winch launch, with the winch on the right and the cable stretched out to the sailplane. The dotted flight path runs through five labelled phases: ground run, rotation up to about 50–70 m, full climb at 40–45°, pre-release phase at 20–25° and release over the winch, with the cable parachute falling."}
 
 ### The five winch rules
 
 Almost everything that goes wrong on a winch launch goes wrong **low down**, in the first few seconds and with the sailplane still rolling. At that height there is no time to analyse anything, so the British school condensed prevention into five rules that are recited before hooking on. They are taught in English, and that is how they travel from club to club.
 
-::: {.callout-warning title="Safety: THE FIVE WINCH RULES"}
+::: {.callout-warning title="Safety: the five winch rules"}
 1. **Never winch launch with a tail wind.**
 2. **Never winch launch in long grass.**
 3. **Be ready to release BEFORE the wing touches the ground. HAND ON THE RELEASE.**
@@ -73,12 +81,13 @@ If the cable breaks during the climb, the first thing to do, **immediately**, is
 
 In an **aerotow**, a powered aircraft pulls the sailplane on a rope between 30 and 60 metres long. This method has a decisive advantage over the winch: it lets you choose precisely the release height and the exact geographical position (over the right ridge, the first thermal of the day or the start point of the planned task). The penalty is the cost and the time it takes.
 
-The correct tow position is essential both for safety and for the tug pilot's comfort (@fig-06-cap02-aerotow-posicion):
+The tow position matters for safety and for the tug pilot's comfort (@fig-06-cap02-aerotow-posicion):
 
 * **High tow position**: the sailplane flies just above the tug's wake, using as a visual reference the tug's wheels sitting on the horizon. From this position, the sailplane stays out of the propeller slipstream and exerts no pitching force on the tug's tail.
 * **Area to avoid**: the area immediately behind the tug and below its tailplane is extremely turbulent because of the propeller wash. Crossing it in normal flight is uncomfortable; during an emergency on the tug, it can be dangerous.
+* **Low tow position**: the sailplane flies just below the wake, with the tug slightly above the horizon. It is equally valid but less widely used; if your club uses it, the decision to fly it and how to cross the wake to reach it are agreed with the tug pilot before take-off.
 
-![Correct position of the sailplane on aerotow](imagenes/06-cap02-aerotow-posicion.jpg){#fig-06-cap02-aerotow-posicion}
+![Correct position of the sailplane on aerotow](imagenes/06-cap02-aerotow-posicion.jpg){#fig-06-cap02-aerotow-posicion fig-alt="Two side views of an aerotow with the tug's wake shaded in blue. Above, the high tow position, with the sailplane above the wake; below, the low tow position, with the sailplane below it."}
 
 ### Visual signals in flight
 
@@ -86,7 +95,8 @@ Even when the radio is used, visual signals are the international safety standar
 
 * **The tug rocks its wings:** release the cable immediately! It is a mandatory safety instruction: the tug has an emergency.
 * **The tug waggles its rudder (“fishtail”):** something is wrong with your sailplane; check it. The most common cause: the airbrakes have opened without you noticing.
-* **The sailplane moves low and to the left of the tug and rocks its wings:** the glider pilot cannot release the cable and is asking the tug to take them back to the aerodrome.
+* **The sailplane moves low and to the left of the tug and rocks its wings:** the glider pilot cannot release the cable. The tug will try to release it from its end and, if it succeeds, you will return to the aerodrome with the cable hanging.
+* **The tug waggles its rudder repeatedly after that signal:** the tug cannot release either, and you will both have to descend and land together, in formation (covered in the chapter on emergency procedures).
 
 
 ::: {.callout-tip title="Golden rule"}
@@ -95,7 +105,7 @@ On tow, always keep the tug aircraft **in view**, preferably in the “high tow 
 
 ### Boxing the wake
 
-“Boxing the wake” is an advanced aerotow training exercise that shows the pilot's coordination and ability to manoeuvre under control around the tug's turbulence (**wake turbulence**).
+“Boxing the wake” is an advanced aerotow exercise in which the pilot manoeuvres under control around the tug's turbulence (**wake turbulence**).
 
 The tug's wake has two components: the propeller slipstream (**propwash**), which causes light turbulence in the centre, and the wingtip vortices (**wingtip vortices**), which induce strong rolling moments at the edges.
 
@@ -103,7 +113,7 @@ The manoeuvre consists of flying a rectangular pattern (a box) around the tug's 
 
 It is not exam material, nor something you learn from a book: it is a flying exercise practised **with an instructor**, who will teach you the rhythm and the limits in your type of sailplane. Always start outside the circuit and above a reference safety height of **300 m AGL**.
 
-![Training manoeuvre around the wake (boxing the wake)](imagenes/06-cap02-boxing-wake.jpg){#fig-06-cap02-boxing-wake}
+![Training manoeuvre around the wake (boxing the wake)](imagenes/06-cap02-boxing-wake.jpg){#fig-06-cap02-boxing-wake fig-alt="View from behind the tug with the wake as a blue wedge pointing downwards. Six lettered sailplane positions form a rectangle round the wake: normal high tow at the top centre, low tow at the bottom centre and the four corners."}
 
 ::: {.callout-warning title="Safety"}
 Avoid flying the box too tight or cutting the corners, because the sailplane will enter the wingtip vortices uncontrollably. This can cause a violent, unexpected roll. If you lose control or the tug disappears from view, release the cable immediately.
@@ -113,7 +123,7 @@ Avoid flying the box too tight or cutting the corners, because the sailplane wil
 
 Slack in the tow rope (a **slack line**, or a bow in the rope) is common on aerotow. It is caused by gusts, thermals, turning inside the tug's radius or sudden power reductions by the tug.
 
-The danger is that, as the sailplane slows and the rope goes slack, it can tangle with the sailplane's wings or undercarriage. And when the sailplane speeds up again, the rope will tighten all at once, causing a violent jerk (**snap**) that can break the weak link or cause structural damage to the sailplane or the tug.
+The danger is that, when the sailplane closes up on the tug (because it gains speed, for example when diving to come down from too high a position, because it cuts inside a turn or because the tug reduces power) and the rope loses tension, it can tangle with the sailplane's wings or undercarriage. And when the two aircraft move apart again, the rope tightens all at once, and that violent jerk (**snap**) that can break the weak link or cause structural damage to the sailplane or the tug.
 
 To correct a slack line, use the following technique according to how severe it is:
 
@@ -123,9 +133,9 @@ To correct a slack line, use the following technique according to how severe it 
 
 ## Self-launch
 
-**Self-launch** is the method used by motorgliders or self-launching sailplanes fitted with retractable engines or folding front propellers. It gives the pilot complete independence, allowing them to take off and climb without a winch or a tug.
+**Self-launch** is the method used by motorgliders or self-launching sailplanes fitted with retractable engines or folding front propellers. It gives the pilot complete independence: they take off and climb without a winch or a tug.
 
-However, operating with an engine brings a number of specific risks that must be managed rigorously:
+In exchange, the engine brings risks of its own that must be managed rigorously:
 
 * **Pitch-up tendency:** in most sailplanes with a retractable engine, the engine deploys on a vertical pylon above the fuselage. The thrust acts well above the aircraft's longitudinal axis: applying power produces a strong nose-down moment, and reducing or cutting it in the air a sharp pitch-up. The pilot must counter this tendency actively and firmly with the elevator.
 * **Drag from the engine:** if the engine fails in flight, or is stopped and left deployed without being retracted, the glide polar deteriorates drastically (the rate of sink can double). Flying with the engine out is like flying with the airbrakes partly open.
@@ -137,14 +147,16 @@ Always set a minimum safe height for starting the engine in flight (typically **
 
 ### Secondary launch methods
 
-As well as the winch, aerotow and self-launch, there are two other methods covered by the syllabus. They are rarely used today, but they matter a great deal in the history of gliding and at certain mountain sites:
+As well as the winch, aerotow and self-launch, the syllabus covers two other methods, rarely used today:
 
 * **Car launch:** similar to the winch, but instead of a fixed engine winding in a cable, a car or lorry drives along a long runway pulling the cable attached to the sailplane. It needs precise coordination of speed between the driver and the sailplane, and extremely long runways (more than 1,500 metres).
 * **Bungee launch:** the founding method of gliding. It is used on steep slopes in strong headwinds. The sailplane is held by the tail while a team of people stretches a thick elastic rope attached to the sailplane's nose hook. When the rope is taut, the sailplane is released and is catapulted straight into the ridge lift on the slope.
 
 ## General safety rules
 
-Whatever the launch method, there are common safety rules that must be checked before every flight:
+To begin with, remember that you may only use the launch methods you have been trained on, and that each one has its own recency requirement; the requirements are covered in **Book 1 — Air Law**, chapter 4.^[Commission Implementing Regulation (EU) 2018/1976, Annex III (Part-SFCL), SFCL.155.]
+
+Whatever the method, there are common rules that are checked before every flight:
 
 1. **Approved hook:** check in the AFM and on the placards which hook goes with each method. The usual arrangement is the nose hook for aerotow and a hook close to the CG for the winch. The winch hook must have an automatic release (*back-release*).
 2. **Towing speeds (V~T~):** never exceed the maximum towing speed specified in the AFM. Towing too fast causes oscillations that can exceed the sailplane's structural limits. Towing too slowly puts the tug on the edge of a stall.
@@ -168,19 +180,19 @@ Before each flying day and at each individual pre-flight inspection, the pilot a
 * **Tow rings:** inspect the metal rings at the ends of the cable. In Europe, the standard system is the **Tost double ring**. Check the rings for cracks, dents, worn welds or oval deformation.
 * **Tow ropes and cables:** check the nylon rope or steel cable along its whole length. It must be free of knots. **A single knot in the tow rope reduces its structural strength by up to 50%** and creates a point of high friction that is prone to breaking. Check that there are no frayed strands and that the rope is not discoloured from long exposure to UV radiation.
 
-::: {.callout-warning title="Safety: INCOMPATIBLE RINGS"}
-The Tost double ring system is the only one approved for Tost hooks. Accidentally using a single American-type ring (Schweizer) on a Tost grasping-style hook can stop the hook from releasing when the knob is pulled in flight, leaving you dragged along uncontrollably. Always check that the cable is compatible before hooking on.
+::: {.callout-warning title="Safety: incompatible rings"}
+The Tost double ring system is the only one approved for Tost hooks. Accidentally using a single American-type ring (Schweizer) on a Tost hook can stop the hook from releasing when the knob is pulled in flight, leaving you dragged along uncontrollably. Always check that the cable is compatible before hooking on.
 :::
 
 ### Weak links
 
 The **weak link** is a calibrated metal fitting inserted in the tow cable, designed to break before an excessive, unexpected tension in the cable causes structural damage to the sailplane or the tug.
 
-The pilot's operational obligation is to fit **exactly the weak link specified in the AFM** of their sailplane: neither stronger nor weaker. As a design reference, the certification standard **EASA CS 22.581(b)** assumes that the ultimate nominal strength of the cable or weak link is not less than 1.3 times the maximum weight of the sailplane nor less than 500 daN. Those are the values used to size the tow hook structurally.
+The pilot's operational obligation is to fit **exactly the weak link specified in the AFM** of their sailplane: neither stronger nor weaker. As a design reference, the EASA certification specifications assume^[EASA Certification Specifications CS-22, CS 22.581(b).] that the ultimate nominal strength of the cable or weak link is not less than 1.3 times the maximum weight of the sailplane nor less than 500 daN. Those are the values used to size the tow hook structurally.
 
-European clubs use the standardised system made by Tost. The key point: **the right weak link always depends both on the weight of the sailplane and on the launch method**.
+European clubs use the standardised system made by Tost. **The right weak link depends both on the weight of the sailplane and on the launch method.** @tbl-06-cap02-fusibles-tost summarises the colours and strengths in the catalogue, and @fig-06-cap02-fusibles-tost shows what they look like.
 
-**On aerotow:** accelerations build up gradually and the loads in the cable are smaller. To protect the nose hook from overloads that endanger stability, weaker links are used.
+**On aerotow:** accelerations build up gradually and the loads in the cable are smaller. To protect the nose hook from overloads, weaker links are used.
 
 
 | Colour | Nominal strength (daN) | Typical use (per AFM) |
@@ -192,9 +204,9 @@ European clubs use the standardised system made by Tost. The key point: **the ri
 | **Red** (No. 3) | 750 daN | Winch launch of light two-seat trainers / heavy single-seaters. |
 | **Brown** (No. 2) | 850 daN | Winch launch of two-seat trainers and high-performance sailplanes. |
 | **Black** (No. 1) | 1000 daN | Winch launch of heavily loaded two-seaters or motorgliders. |
-: Colour codes and strengths of Tost weak links
+: Colour codes and strengths of Tost weak links {#tbl-06-cap02-fusibles-tost}
 
-![Tost weak link catalogue: colours, nominal strengths and part numbers](imagenes/06-cap02-fusibles-tost.png){#fig-06-cap02-fusibles-tost width="70%"}
+![Tost weak link catalogue: colours, nominal strengths and part numbers *(FIX: the table in the image duplicates the one in the text; crop it to the fan of colours.)*](imagenes/06-cap02-fusibles-tost.png){#fig-06-cap02-fusibles-tost fig-alt="Table in English from the Tost catalogue with the seven weak links for winch and aerotow: number, colour, breaking load in daN and part numbers, from the black one at 1000 daN to the green one at 300 daN. Below, a photo of the weak links fanned out." .corregir width="70%"}
 
 The colours, numbers and nominal strengths are those in the weak link catalogue of Tost Flugzeuggerätebau; the actual use is always set by the AFM of each sailplane.
 
@@ -204,13 +216,13 @@ Never fit a weak link stronger than the one specified in your sailplane's AFM, a
 
 ### The take-off emergency briefing
 
-Mental preparation is the most effective safety factor against emergencies on take-off. International practice requires that, immediately before every take-off (just before the cable is attached or tension is requested), the pilot-in-command gives (and says out loud, if flying a two-seater) the **take-off emergency briefing**.
+Mental preparation is the best defence against emergencies on take-off. So, immediately before every take-off (just before the cable is attached or tension is requested), the pilot-in-command goes over (and, if flying a two-seater, says out loud) the **take-off emergency briefing**.
 
-This briefing structures the immediate decision-making in the event of a cable break or engine failure, by three pre-set height bands:
+The briefing settles in advance what you will do if the cable breaks or the engine fails:
 
 1. **Safety speeds:** confirm the minimum speed to hold after any failure: the safe approach speed given in your sailplane's AFM.
 2. **Failure at low height:** set the height below which you will land straight ahead without turning, identifying clear areas off the runway if necessary.
-3. **Failure at critical height and turning back:** set the minimum height for attempting a safe turn back (as a guide, 150 metres AGL on a winch launch and 70 metres AGL on aerotow; see @fig-06-cap07-emergencia-altura on landing options by height and launch method) and decide in advance which way you will turn, taking into account the current wind direction and strength to counter the drift.
+3. **Failure at critical height and turning back:** set the minimum height for attempting a safe turn back (as a training guide, 150 metres AGL on a winch launch and 70 metres AGL on aerotow in favourable conditions; see @fig-06-cap07-emergencia-altura on landing options by height and launch method) and decide in advance which way you will turn, taking into account the current wind direction and strength to counter the drift.
 
 ::: {.callout-note title="Airmanship"}
 Do not start the take-off run without having said out loud or gone over in your head your **emergency briefing**. In a cable break at low height there is no time to think about what to do. The correct action (lower the nose, stabilise the speed and the flight path) must already be in your head and come out as a reflex.
@@ -221,7 +233,7 @@ Do not start the take-off run without having said out loud or gone over in your 
 
 * **Winch**: brutal acceleration from 0 to 100 km/h in 3 seconds. If the cable breaks, the first thing is to **lower the nose** to regain speed. Only then release the remaining cable and decide whether to land straight ahead, turn through 180° or fly a short circuit, depending on the height available.
 * **The five winch rules**: no tail wind, no long grass; **hand on the release** and release **before** the wing touches the ground; a trained wing runner; and care in crosswinds. All five protect against the same thing: the three seconds in which the sailplane accelerates while the wing can correct nothing.
-* **Aerotow**: keep the “high tow position” (the tug's wheel on the horizon). If the tug rocks its wings, it is an order to release at once: it has an emergency. If you cannot release, fly out to one side and rock your wings. If a **slack line** forms, correct it with a gentle sideslip or with gradual airbrake. Practise **boxing the wake** from 300 m AGL.
+* **Aerotow**: keep the “high tow position” (the tug's wheel on the horizon). If the tug rocks its wings, it is an order to release at once: it has an emergency. If you cannot release, move low and to the left of the tug and rock your wings; never climb above it. If a **slack line** forms, correct it with a gentle sideslip or with gradual airbrake. Practise **boxing the wake** from 300 m AGL.
 * **Self-launch**: gives complete independence. Watch the pitching moment of an engine on a pylon: applying power pushes the nose down and reducing or cutting it **pitches it up**. Respect the safe height of 300 m for starting the engine in flight; below it, concentrate on the outlanding.
 * **Emergency briefing**: a mental, spoken briefing before every take-off. It sets safety speeds and precise actions for failures at low, medium and high height, taking the wind into account.
 * **Checks before the launch**: hook approved by the AFM, speeds respected, controls free and a cross-check. Also check the ropes (no knots), the Tost double rings and the **weak link** that matches the sailplane.
