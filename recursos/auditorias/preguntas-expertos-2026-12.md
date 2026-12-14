@@ -1,10 +1,10 @@
 # Preguntas abiertas a expertos — Auditoría diciembre 2026
 
-Consolidación de las **74 preguntas abiertas** repartidas en los nueve ficheros `seguimiento-libro-0N.md`, agrupadas por perfil para poder consultarlas en un solo paquete por especialista (y separar las decisiones internas que no dependen de terceros).
+Consolidación de las **75 preguntas abiertas** repartidas en los nueve ficheros `seguimiento-libro-0N.md`, agrupadas por perfil para poder consultarlas en un solo paquete por especialista (y separar las decisiones internas que no dependen de terceros).
 
 | Grupo | Preguntas | Libros afectados |
 | --- | :---: | --- |
-| 1. FI(S) / FE(S) — Operativa, montaña, seguridad y técnica | 32 | 01, 02, 03, 04, 05, 06, 07, 08, 09 |
+| 1. FI(S) / FE(S) — Operativa, montaña, seguridad y técnica | 33 | 01, 02, 03, 04, 05, 06, 07, 08, 09 |
 | 2. Meteorólogo / AEMET (y vuelo térmico/onda) | 10 | 03 |
 | 3. Médico aeronáutico y Factores Humanos (AME / HPL) | 13 | 01, 02 |
 | 4. Normativa, AESA, Jurista y Seguros | 9 | 01, 02 |
@@ -34,6 +34,7 @@ Consolidación de las **74 preguntas abiertas** repartidas en los nueve ficheros
 | 04 | PED-02 | FI(S) | En autoinformación local de campos de vuelo a vela (`cap02:18`), ¿conviene mantener los metros (enunciando siempre la unidad explícitamente) y reservar los pies para todas las comunicaciones con Torre controlada y FIS? | |
 | 05 | TEC-09 | FI(S) / FE(S) | En la recuperación de pérdida (`cap06:23`), ¿conviene sustituir «Empuja la palanca hacia adelante hasta centrarla» por una formulación basada en el resultado aerodinámico («cede o empuja la palanca hacia adelante lo necesario hasta romper la pérdida y bajar el morro») para cubrir pérdidas profundas o CG atrasado? | |
 | 05 | TEC-09 | FI(S) / FE(S) | En el picado en espiral (`cap07:42`), ¿cuál es el momento y la redacción adecuados del paso de aerofrenos cuando la velocidad se acerca a $V_{NE}$ durante el alabeo/picado, conciliando frenar la aceleración con la caída del factor límite a `+3,5 g` (`CS 22.345(a)`) y el AFM de cada modelo? | |
+| 05 | TEC-09 | FI(S) / FE(S) | En la salida de barrena (`cap06:55-59`), el texto pide cerrar los aerofrenos antes de los cuatro pasos (`AMC 22.221`). ¿Lo enseña así la formación SPL, o se cierran después de parar el giro cuando el AFM no dice nada? | |
 | 05 | TEC-11 | FI(S) | Sobre el aterrizaje con lastre de agua (`cap02:45`), ¿qué redacción recomienda la formación SPL (vaciado rutinario antes de aterrizar y obligatorio fuera de campo o cuando lo prescriba el AFM, frente a los modelos certificados para aterrizar con lastre en pista larga y lisa)? | |
 | 06 | TEC-07 | FI(S) / FE(S) y especialista en paracaídas de emergencia | En una barrena irrecuperable en planeadores CS-22 modernos (`cap08:46,109`), ¿debe prescribirse salir hacia el exterior de la rotación (a favor de la fuerza centrífuga), hacia el lado más accesible/despejado según geometría y giro, o mantener algún matiz específico? | |
 | 06 | TEC-07 | FI(S) / FE(S) y especialista en paracaídas de emergencia | En el desprendimiento de cúpula en emergencia (`cap08:44`), ¿se aprueba sustituir la dirección fija de empuje («desde el borde de salida hacia adelante») por la remisión al procedimiento específico del AFM de cada planeador entrenado en tierra? | |
