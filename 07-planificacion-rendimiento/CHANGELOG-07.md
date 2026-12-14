@@ -126,7 +126,7 @@ rompe la compilación.
 * **Redacción del libro** — repaso de la prosa capítulo a capítulo, sin cambiar contenido: frases
   más directas y «planeador» donde decía «avión». Capítulo 1: además, el CG se define como la
   media de los brazos ponderada por los pesos. Capítulo 2: el pie de la figura del viento explica
-  de dónde sale la tangente.
+  de dónde sale la tangente. Capítulo 3: sin la fórmula «no es solo X, es Y» ni frases hechas.
 
 ## [1.0-rc.6] — 21 de noviembre de 2026
 
