@@ -11,12 +11,12 @@ tarjetas:
     tipo: basica
     anverso: What are the **five winch rules**?
     reverso: |
-      1. Never with a **tail wind**.
-      2. Never in **long grass**.
-      3. **Hand on the release**, and release **before** the wing touches the
-         ground.
-      4. A **trained** wing runner.
-      5. Care in **crosswinds**.
+      * Never with a **tail wind**.
+      * Never in **long grass**.
+      * **Hand on the release**, and release **before** the wing touches the
+        ground.
+      * A **trained** wing runner.
+      * Care in **crosswinds**.
 
       All five protect against the same thing: the three seconds in which the
       sailplane accelerates while the wing can correct nothing.
@@ -42,6 +42,8 @@ tarjetas:
       Only then: release the remaining cable and choose between landing
       straight ahead, turning through 180° or flying an abbreviated circuit,
       according to height.
+
+      On the winch, **never try to get back to the runway below 150 m**.
     etiquetas: [Safety]
 
   - id: posicion-alta-en-remolque
@@ -60,14 +62,18 @@ tarjetas:
     reverso: |
       **An order to release at once: the tug has an emergency.**
 
-      If you are the one who cannot release, move to one side and rock your
-      wings.
+      If you are the one who cannot release, move **low and to the left** of
+      the tug and rock your wings. Never climb above it.
 
   - id: cable-flojo
     tipo: basica
     anverso: How do you correct a **slack line**?
     reverso: |
       **With a gentle sideslip or with gradual airbrake.**
+
+      If the bow is small, just hold your position behind the tug. If it forms
+      a large loop or you lose sight of the rope or the tug, **release at
+      once**.
 
   - id: boxing-the-wake
     tipo: basica

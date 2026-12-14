@@ -1,6 +1,6 @@
 ---
 origen: 06-procedimientos-operativos/cap01-requisitos-generales.qmd
-origen-commit: 2ba636d
+origen-commit: 9b96485
 ---
 
 # General requirements
@@ -12,33 +12,39 @@ origen-commit: 2ba636d
 >
 >
 > * **The mandatory documents**: what must be in the cockpit and what can stay at the aerodrome.
-> * **The aircraft documents (SAO.GEN.155)**: what must be in order before every flight.
+> * **The aircraft documents**: what must be in order before every flight.
 > * **The responsibilities of the PIC**: from the pre-flight inspection to the final decision not to fly.
-> * **The IMSAFE check**: the self-assessment tool that can save your life.
+> * **The IMSAFE check**: the self-assessment you do before every flight.
 > * **The requirements for carrying passengers**: experience, recency and a check flight.
 
 ## Mandatory documents
 
-To operate a sailplane legally and safely, both the aircraft and the pilot must be in order before you go out to the runway. Two regulations share the task: **Part-SFCL** (SFCL.045) sets out the pilot's documents, and **Part-SAO** (SAO.GEN.155) those of the aircraft. Both allow the documents to be left at the aerodrome when the flight stays within sight of it or within an area set by the competent authority.
+Before you go out to the runway, both the sailplane and you must be in order. Two annexes of the same European regulation share the task:^[Commission Implementing Regulation (EU) 2018/1976: Part-SAO is its Annex II (aircraft documents, SAO.GEN.155) and Part-SFCL its Annex III (pilot documents, SFCL.045), inserted by Commission Implementing Regulation (EU) 2020/358.] **Part-SFCL** sets out the pilot's documents and **Part-SAO** those of the aircraft. Both allow the documents normally carried on board to be left at the aerodrome when the flight stays within sight of it or within the distance or area set by the competent authority.
 
-Do not confuse “nothing happened” with “it was all right”. Flying without the correct documents turns any minor incident into a major legal problem.
+Do not confuse “nothing happened” with “it was all right”. Flying without the correct documents turns any minor incident into a serious legal problem.
 
 ### Documents to be carried on board
 
 Unless you fly within sight of the aerodrome or in an area authorised by the authority, the following documents must go with you in the cockpit:
 
-* **Pilot's licence (SPL (Sailplane Pilot Licence)):** the original, and valid. A photocopy has no legal value.
+* **Sailplane pilot licence (SPL):** the original, and valid. A photocopy has no legal value.
 * **Medical certificate:** class 1, class 2 or LAPL as appropriate, always valid.
 * **Identification document:** national identity card (DNI), passport or official document with a photograph.
 * **Flight manual (AFM):** the manual specific to the sailplane model you are flying.
 * **Aeronautical charts:** current and suitable for the intended route.
 * **Logbook:** enough data (or the logbook itself) to show that you meet the requirements of the regulations, including recent experience.
-* **Interception signals:** a copy of the international procedures and visual signals for interception (SERA.11015; the signals and the correct response are covered in **Book 4 — Communications**, chapter 6).
+* **Interception signals:** a copy of the international procedures and visual signals for interception^[SERA.11015.] (the signals and the correct response are covered in **Book 4 — Communications**, chapter 6).
+* **Flight plan:** the information on the ATS flight plan filed, when one is required.^[SAO.GEN.155(a)(2), which refers to Section 4 of SERA.]
+* **Operator declaration:** a copy, when the commercial operation requires that declaration.^[SAO.GEN.155(b) and SAO.DEC.100.]
 
-The rest of the aircraft's papers (certificate of registration, certificate of airworthiness with its annexes, ARC, radio licence if radio equipment is fitted, insurance certificate and journey log) do not need to fly with you. SAO.GEN.155 requires them to be available at the aerodrome or operating site.
+The rest of the aircraft's papers (certificate of registration, certificate of airworthiness with its annexes, ARC, noise certificate if the motorglider has one, radio licence if radio equipment is fitted, insurance certificate and journey log) do not need to fly with you: it is enough for them to be available at the aerodrome or operating site.^[SAO.GEN.155(c).]
+
+The aircraft documents, whether on board or on the ground, may be originals or copies, and may also be in electronic form if they can be accessed and read reliably.^[SAO.GEN.155(a) and (c); AMC1 SAO.GEN.155(b).] The same goes for the logbook: extracts or copies, on paper or electronic, of the pages that show the requirements you are exercising are enough.^[AMC1 SFCL.045(a)(4).] The licence, on the other hand, must be the original.
+
+If you are a student, on solo cross-country flights you carry no licence, but you do carry your medical certificate, your identity document and evidence that your instructor has authorised you to fly solo.^[SFCL.045(b) and SFCL.125(a).]
 
 ::: {.callout-tip title="Golden rule"}
-Before every flight, check the four pillars of the aircraft. Three are documents, and **SAO.GEN.155** lists them: **airworthiness** (certificate of airworthiness + valid ARC), **registration** (certificate of registration) and **flight manual** (AFM on board). The fourth is not a paper but a check that **SAO.GEN.130(d)(4)** requires of you as pilot-in-command: **mass and balance** within the limits of the manual. If any of them fails, the sailplane does not fly.
+Before every flight, check the four pillars of the aircraft. Three are documents, and Part-SAO lists them: **airworthiness** (certificate of airworthiness + valid ARC), **registration** (certificate of registration) and **flight manual** (AFM on board). The fourth is not a paper but a check that Part-SAO requires of you as pilot-in-command:^[SAO.GEN.130(d)(4).] **mass and balance** within the limits of the manual. If any of them fails, the sailplane does not fly.
 :::
 
 ## Responsibility of the pilot-in-command (PIC)
@@ -47,16 +53,22 @@ The **pilot-in-command** (PIC) is the highest authority on board and has final r
 
 That means that even if the club's engineer has checked the sailplane, the instructor has authorised your flight and the weather forecast is good, **the final decision is always yours**. If something does not add up, the only correct answer is not to fly.
 
-Its main duties include:
+Its main duties are:
 
 1. **Pre-flight inspection:** checking that the sailplane has been inspected in accordance with the AFM and is fit to fly. Do not sign for the inspection if you have not done it yourself or if there is anything you do not understand.
 2. **Loading and balance:** making sure that the total mass and the position of the centre of gravity (CG) are within the permitted limits. A CG out of range can make the sailplane unrecoverable from a stall.
 3. **Safety briefing:** briefing passengers on the use of harnesses, parachutes (if applicable), emergency exits and behaviour in the cockpit.
 4. **Fitness to fly:** not flying if any physical or mental impairment is suspected, however slight.
 
+Part-SAO adds three specific checks:^[SAO.OP.135, SAO.OP.140 and SAO.OP.145.]
+
+* **Weather:** you only start or continue the flight if the latest available weather information indicates that you will still have a safe landing option: the departure aerodrome, another aerodrome or a field for an outlanding.
+* **Ice and contamination:** you only take off with the sailplane clear of ice, frost or any other deposit that would degrade its performance or controllability, unless the AFM allows it.
+* **Fuel, in sailplanes with an engine:** during the flight you check at regular intervals that the usable fuel or energy is enough to ensure a safe landing.
+
 ### The IMSAFE check
 
-Before you get into the cockpit, be honest with yourself. It is not a formality: it is the first, and most important, check of the day.
+Before you get into the cockpit, check yourself honestly. It is the first check of the day, and the most important.
 
 * **I** (**Illness**): Do I have any illness or symptom, however mild? A cold can stop the pressure in the middle ear from equalising, especially as you descend.
 * **M** (**Medication**): Have I taken any medicines that could affect my reflexes, vision or alertness?
@@ -75,11 +87,11 @@ Do the **IMSAFE** check out loud or in writing before you leave home. The atmosp
 
 Taking someone up in your sailplane adds a real responsibility. It is not just a matter of technique: it is the safety of someone who has put their trust in you and who probably would not know what to do if you were incapacitated.
 
-To exercise this privilege, **Part-SFCL** requires the pilot to meet strict recent-experience requirements:
+To exercise this privilege, **Part-SFCL** requires experience, recency and a check flight:
 
-* **Licence:** you must hold the SPL (Sailplane Pilot Licence) (not be a student pilot in training), with all privileges valid.
+* **Licence:** you must hold the SPL, not be a student pilot in training, with all privileges valid.
 * **Experience:** at least **10 hours of flight time or 30 launches** as PIC after the issue of the licence.
-* **Recency:** at least **3 launches as PIC in the last 90 days** before you may carry passengers.
+* **Recency:** at least **3 launches as PIC in the last 90 days**.
 * **Check flight:** a training flight in which you demonstrate to an FI(S) the competence required to carry passengers (unless you hold an FI(S) certificate).
 
 ::: {.callout-warning title="Safety"}
@@ -87,7 +99,7 @@ As PIC you have the right and the duty to refuse carriage of any passenger or ba
 :::
 
 ::: {.callout-important title="Regulation"}
-Under Regulation (EU) 2018/1976, an SPL (Sailplane Pilot Licence) holder may carry passengers only if two conditions are met. First, after the issue of the licence, they have completed at least 10 hours of flight time or 30 launches or take-offs and landings as PIC on sailplanes, plus one training flight demonstrating their competence to an FI(S) (SFCL.115(a)(2)). Second, in the preceding 90 days, they have carried out at least 3 launches as PIC in sailplanes (in TMGs, 3 take-offs and landings) (SFCL.160(e)).
+Part-SFCL sets two conditions for an SPL holder to carry passengers. First, after the issue of the licence, they have completed at least 10 hours of flight time or 30 launches or take-offs and landings as PIC on sailplanes, plus one training flight demonstrating their competence to an FI(S).^[SFCL.115(a)(2).] Second, in the preceding 90 days, they have carried out at least 3 launches as PIC in sailplanes; in TMGs, 3 take-offs and landings.^[SFCL.160(e).]
 :::
 
 ## Ground operations and preparation
@@ -104,7 +116,7 @@ Rigging and de-rigging the sailplane are routine operations at the airfield that
 
 ### Positive control check (PCC)
 
-After every rigging of the aircraft, a **positive control check** (PCC) is mandatory and vital:
+After every rigging, a **positive control check** (PCC) is mandatory:
 
 1. The pilot sits in the cockpit and holds the flying controls firmly.
 2. A helper on the ground physically holds each control surface in turn (an aileron, the elevator, the rudder and the airbrakes) and resists its movement.
@@ -136,15 +148,15 @@ Moving the sailplane on the ground needs a clear team protocol:
 
 ### Detailed pre-flight inspection (preflight walk-around check)
 
-Before the first take-off of the day, the pilot-in-command must walk 360 degrees round the aircraft, following a logical order and using the official checklist in its AFM (@fig-06-cap01-inspeccion-prevuelo):
+Before the first take-off of the day, the pilot-in-command must walk 360 degrees round the aircraft, following a logical order (@fig-06-cap01-inspeccion-prevuelo) and using the official checklist in its AFM, such as the ASK 21 one in @fig-06-cap01-checklist-prevuelo:
 
-![Example of a detailed pre-flight inspection of an ASK 21, walking round anticlockwise](imagenes/06-cap01-prevuelo.jpg){#fig-06-cap01-inspeccion-prevuelo}
+![Example of a detailed pre-flight inspection of an ASK 21, walking round anticlockwise](imagenes/06-cap01-prevuelo.jpg){#fig-06-cap01-inspeccion-prevuelo fig-alt="Plan view of an ASK 21 with the pre-flight inspection route drawn round it as a dashed line. Seven numbered points mark the stops: the nose and cockpit, the right wing, the rear fuselage, the tail, the tailplane, the fuselage again and the left wing."}
 
-![Example of the daily inspection checklist from the flight manual of an ASK 21 (and remember: use the official checklists for your own aircraft)](imagenes/checklist-prevuelo.png){#fig-06-cap01-checklist-prevuelo}
+![Example of the daily inspection checklist from the flight manual of an ASK 21 (and remember: use the official checklists for your own aircraft)](imagenes/checklist-prevuelo.png){#fig-06-cap01-checklist-prevuelo fig-alt="Page of the ASK 21 flight manual with the daily inspection checklist, in Spanish: cockpit and main pins, aileron and airbrake connections, controls, tyre pressure, tow hook, wing surfaces, fuselage, tailplane, tail skid, pitot tube and static ports."}
 
 ### Pre-take-off checklist (CB-SIFT-CBE)
 
-Immediately before the cable is attached and before take-off, the pilot must carry out, and say out loud, the cockpit checklist in the AFM, here in the **CB-SIFT-CBE** form:
+Immediately before the cable is attached and before take-off, the pilot must carry out, and say out loud, the cockpit checklist in the AFM. In Europe the English mnemonic **CB-SIFT-CBE** is used:
 
 * **C** (**Controls**): controls free and moving correctly (full travel confirmed visually).
 * **B** (**Ballast**): total mass and position of the centre of gravity within limits.
@@ -156,7 +168,7 @@ Immediately before the cable is attached and before take-off, the pilot must car
 * **B** (**Brakes**): airbrakes closed and firmly locked.
 * **E** (**Eventualities**): a review of the current wind and of the emergency briefing for take-off (actions in the event of a launch failure).
 
-::: {.callout-note title="Airmanship: THE TRADITIONAL CRISE CHECK"}
+::: {.callout-note title="Airmanship: the traditional CRISE check"}
 In most Spanish-speaking gliding clubs, especially at long-established centres such as Ocaña or Fuentemilanos, instructors have traditionally used the mnemonic **CRISE** (or **CRIS**), whose letters come from the Spanish words:
 
 * **C** (**Mandos / Controles**, controls): stick free, pedals adjusted and airbrakes closed and locked.
@@ -165,17 +177,17 @@ In most Spanish-speaking gliding clubs, especially at long-established centres s
 * **S** (**Seguridad exterior**, outside safety): canopy closed and latched, clear-view panel closed, runway clear and wind assessed.
 * **E** (**Emergencias**, emergencies): a mental briefing for a cable break and an immediate plan for a failure on take-off.
 
-Both mnemonics (the European CB-SIFT-CBE and the traditional CRISE) have the same safety aim: not to attach the cable to the sailplane on the runway until a complete physical and instrument check has been made in the cockpit.
+Both mnemonics (the European CB-SIFT-CBE and the traditional CRISE) have the same aim: not to attach the cable until a complete physical and instrument check has been made in the cockpit.
 :::
 
 ::: {.postit}
 **Chapter summary: general requirements**
 
-* **The sailplane's papers (SAO.GEN.155) and its condition (SAO.GEN.130)**: before every flight, check the four pillars of the aircraft. SAO.GEN.155 lists three of them: airworthiness (certificate + ARC), registration and flight manual (AFM). The fourth is required of you by SAO.GEN.130(d)(4) as pilot-in-command: mass and balance within the limits of the manual. If any one is missing, the sailplane does not fly.
-* **Your papers**: valid licence (SPL (Sailplane Pilot Licence)), valid medical certificate, identity document and logbook data (SFCL.045). If you are a student, on solo cross-country flights carry your medical, your identity document and evidence of your instructor's authorisation (SFCL.125).
+* **The sailplane's papers and its condition**: before every flight, check the four pillars of the aircraft. Three are papers: airworthiness (certificate + ARC), registration and flight manual (AFM). The fourth is required of you by Part-SAO as pilot-in-command: mass and balance within the limits of the manual. If any one is missing, the sailplane does not fly.
+* **Your papers**: original, valid SPL, valid medical certificate, identity document and logbook data (copies or extracts are fine). If you are a student, on solo cross-country flights carry your medical, your identity document and evidence of your instructor's authorisation.
 * **Responsibility of the PIC**: you are the final authority. If the sailplane is not airworthy, the weather is marginal or you are not at 100% (IMSAFE), the decision not to fly is yours.
 * **IMSAFE**: **Illness, Medication, Stress, Alcohol, Fatigue, Emotion/Eating**. A single unfavourable item is enough to keep you on the ground.
-* **Passengers**: SPL (Sailplane Pilot Licence) (not a student), 3 launches in the last 90 days, 10 hours or 30 launches after the licence, and a check flight with an instructor.
+* **Passengers**: SPL (not a student), 3 launches in the last 90 days, 10 hours or 30 launches after the licence, and a check flight with an instructor.
 * **Ground operations**: positive control check (PCC) after every rigging. Tie down facing into wind with the canopy closed. The long-rope rule (more than half the span) when towing with a car.
-* **Pre-flight and CB-SIFT-CBE**: a systematic 360-degree pre-flight inspection. A strict CB-SIFT-CBE cockpit checklist before the launch cable is attached.
+* **Pre-flight and CB-SIFT-CBE**: a systematic 360-degree pre-flight inspection. The CB-SIFT-CBE cockpit checklist before the cable is attached.
 :::

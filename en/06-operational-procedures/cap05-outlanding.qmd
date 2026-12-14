@@ -1,11 +1,11 @@
 ---
 origen: 06-procedimientos-operativos/cap05-aterrizaje-fuera-de-campo.qmd
-origen-commit: 02d77b9
+origen-commit: 9b96485
 ---
 
 # Outlanding
 
-> The **outlanding** is a statistical fact of cross-country flying. It is neither a failure nor an accident: it is a planned, practised procedure that goes perfectly well with a cool head and enough height. What separates an outlanding you tell stories about in the hangar from one that ends in an accident is one thing: when the pilot makes the decision.
+> The **outlanding** is part of cross-country flying, and it is a planned, practised procedure: with a cool head and enough height, it goes well. What separates an outlanding you tell stories about in the hangar from one that ends in an accident is, above all, the moment the pilot decides.
 >
 >
 > In this chapter you will learn:
@@ -21,7 +21,7 @@ origen-commit: 02d77b9
 
 The pilot's greatest enemy when a field landing looms is not the ground: it is hope. The hope that a saving thermal will turn up. That the field you saw ten minutes ago is still within reach. That going a little lower to look for lift will not matter.
 
-The statistics are clear: the number one cause of serious accidents on cross-country flights is not a lack of available fields but **delay in deciding to land**. The pilot who waits too long reaches the chosen field without enough height to inspect it properly, without room to correct a badly planned approach and without the energy to avoid an obstacle they had not seen.
+The number one cause of serious accidents on cross-country flights is **delay in deciding to land**, not a lack of fields. The pilot who waits too long reaches the chosen field without enough height to inspect it properly, without room to correct a badly planned approach and without the energy to avoid an obstacle they had not seen.
 
 The most useful tool against this cognitive bias is to set a **decision height** in advance. Better still: a three-step ladder that turns the descent into a plan in stages, rather than an ultimatum:
 
@@ -35,7 +35,7 @@ Putting off the decision to land while looking for a “rescue thermal” at low
 
 ## Selection criteria: the 7 S
 
-To judge whether a field is suitable in the few seconds you have, use the **7 S** rule. This method makes you assess the right factors in the right order, so that urgency does not lead you to overlook a critical risk (@fig-06-cap05-7s-seleccion-campo):
+To judge whether a field is suitable in the few seconds you have, use the **7 S** rule. That way you go over what matters in order, and haste does not make you overlook a critical risk (@fig-06-cap05-7s-seleccion-campo):
 
 1. **S** (**Size**): look for the largest field possible. A 400-metre field is ideal for most modern sailplanes; less than 200 metres is critical and calls for faultless technique.
 2. **S** (**Shape**): a long, narrow field is better than a short, wide one. The shape must allow a clean approach from the direction of the wind, with no obstacles.
@@ -45,13 +45,23 @@ To judge whether a field is suitable in the few seconds you have, use the **7 S*
 6. **S** (**Stock**): avoid fields with livestock. Cows, sheep or horses are unpredictable and can wander across your landing run with serious consequences for the sailplane and the pilot.
 7. **S** (**Sun**): take the position of the sun into account. Landing into a low sun can blind you completely and hide critical obstacles, especially power lines, which are invisible against the light.
 
-![The 7 S of field selection: a quick-assessment infographic](imagenes/06-cap05-7s-campo.jpg){#fig-06-cap05-7s-seleccion-campo}
+![The 7 S of field selection: a quick-assessment infographic](imagenes/06-cap05-7s-campo.jpg){#fig-06-cap05-7s-seleccion-campo fig-alt="Infographic with seven labelled icons: size, shape, slope, surface, surroundings with an obstacle and the 1:10 ramp, stock and sun in the face."}
+
+::: {.ejercicio}
+**Exercise 5.1 — How much field is left.**
+
+You have chosen a stubble field 350 metres long. At the end you will approach over there is a line of trees about 12 metres high. How much usable field do you have left?
+
+**Solution.** With the 1:10 rule, a 12-metre obstacle uses up about 12 × 10 = **120 metres** of field: you have to clear the trees and you do not touch down until well past them. That leaves 350 − 120 = **about 230 metres**: above the critical minimum of 200 metres, but well short of the ideal 400. You will have to come in just over the trees and at the right speed, without floating. If there is another field of similar size with no obstacles at the approach end, it is the better choice.
+:::
 
 ## Analysis of common surfaces
 
+@tbl-06-cap05-superficies summarises how the most common surfaces in the Spanish countryside behave.
+
 | Type of field | Suitability | Key considerations |
 | --- | --- | --- |
-| **Fallow** | Excellent | Level, firm ground. Little risk of unevenness. First choice. |
+| **Fallow** | Excellent | Level, firm ground if it has not been ploughed. Little risk of unevenness. First choice. If it has just been ploughed, treat it as “freshly ploughed”. |
 | **Stubble** | Very good | Remains of harvested cereal. Hard, safe surface. Short ground run. |
 | **Low green cereal (< 20 cm)** | Good | Takes normal landings. If the cereal is taller than 20 cm, it can catch a wing and cause a sharp swing. |
 | **Tall or ripe cereal** | Avoid | High risk of a ground loop when a wing catches. Hides unevenness in the ground. |
@@ -59,7 +69,7 @@ To judge whether a field is suitable in the few seconds you have, use the **7 S*
 | **Pasture / meadow** | Deceptive | May hide stones, ditches, hidden wire fences or livestock not visible from the air. |
 | **Vineyard** | Unacceptable | The posts and wires of the rows will certainly destroy the sailplane. |
 | **Rice field** | Unacceptable | The ground is flooded. Touching the water at landing speed will flip the sailplane over. |
-: Suitability of surfaces for an outlanding
+: Suitability of surfaces for an outlanding {#tbl-06-cap05-superficies}
 
 ## Approach and landing technique in an unfamiliar field
 
@@ -71,19 +81,19 @@ The approach to an unfamiliar field must be more conservative than usual. The ma
 4. **Speed:** fly slightly faster than usual (add 10–15 km/h to your normal speed) for better control in the mechanical turbulence from nearby trees and buildings.
 5. **Touchdown:** touch down at the lowest possible speed and keep the sailplane straight. Once on the ground, brake firmly: it is better to break the undercarriage in a furrow than to try to float over an obstacle and stall.
 
-::: {.callout-warning title="Safety: THE GROUND LOOP"}
+::: {.callout-warning title="Safety: the ground loop"}
 If a high-speed impact with an obstacle becomes inevitable during the ground run, you can deliberately ground loop the sailplane (*ground loop*) by putting a wing on the ground and applying full rudder towards the same side. The sailplane will pivot violently on the wingtip and come to an abrupt stop, sacrificing the wing structure or the undercarriage to absorb the energy and protect the occupants. This manoeuvre is a last resort when the only alternative is a head-on collision; remember that equipment can be replaced, but the occupants' lives cannot.
 :::
 
 ## Procedures after an outlanding
 
-Once the sailplane has come safely to a stop and the adrenaline starts to settle, the flight is not over. After a successful **outlanding** you still have work to do: keep the aircraft intact, arrange the retrieve, look after yourself if you are somewhere remote and stay on good terms with the landowner.
+With the sailplane at a standstill and the adrenaline subsiding, the flight is still not over. Four tasks remain: secure the sailplane, report where you are, get ready in case the rescue is slow if you are somewhere remote, and treat the landowner well.
 
 ### Securing the sailplane
 
 Immediately after getting out of the cockpit and checking that you are unhurt, your first priority is to secure the sailplane against damage from the wind or from onlookers:
 
-* **Orientation to the wind:** if there is a strong wind and the sailplane can be turned by hand without damaging the structure, turn it so that the into-wind wing is on the ground, or else turn it across the wind.
+* **Orientation to the wind:** if there is a strong wind and the sailplane can be turned without damaging the structure, leave it across the wind, with the windward wing (the one the wind blows onto) resting on the ground: that way the wind presses it against the ground instead of lifting it. At the aerodrome, with fixed tie-downs, it is left facing into wind (chapter 1); in a field, with no anchors, this position is safer.
 * **Improvised weight:** put a safe weight (such as a sack of earth or sand, or a heavy carry bag) on the tip of the wing that is resting on the ground, to stop the wind lifting the wing and overturning the aircraft. Never use sharp stones or branches that could scratch or pierce the glass fibre.
 * **Gust locks:** secure the control stick with the safety harness and fit external locks on the control surfaces (rudder, elevator and ailerons) if you have them, to stop the wind banging the surfaces against their physical stops.
 * **Protecting the cockpit and canopy:** close and lock the canopy at once. If the sun is strong, fit the canopy cover to prevent the greenhouse effect inside the cockpit (which can distort instruments or the structure's resins, or even start a fire through the magnifying-glass effect) and faster ageing from UV radiation.
@@ -100,18 +110,20 @@ Your road crew (**retrieve crew**) or your gliding club need to know exactly whe
 
 ### Survival in remote areas
 
-If you have landed in a mountainous, desert or wooded region that is hard to reach, the rescue may take several hours or even last through the night. Apply the following golden rule of aviation survival:
+If you have landed in a mountainous, desert or wooded region that is hard to reach, the rescue may take several hours, or not arrive until the next day. The golden rule is this:
 
 ::: {.callout-warning title="Safety"}
-**Always stay with the sailplane**. A white or brightly coloured aircraft with a 15-metre span is far easier for rescue teams to spot from the air than a pilot walking alone through a forest or across a mountain. Leaving the sailplane to look for help on foot multiplies the risk of getting lost, of hypothermia and of delay in being found.
+**Always stay with the sailplane**. A white or brightly coloured aircraft with a 15-metre span is much easier for rescue teams to spot from the air than a pilot walking alone through a forest or across a mountain. Leaving the sailplane to look for help on foot multiplies the risk of getting lost, of hypothermia and of delay in being found.
 :::
 
-* **The cockpit as a shelter:** the sailplane's cockpit gives excellent protection against wind, rain and cold. Use the cushions and the space inside to insulate yourself from damp ground or from the cold of the structure.
+If your cross-country route crosses areas where a search would be especially difficult, the sailplane must carry the survival and signalling equipment appropriate to the area: an ELT or a PLB, means of making distress signals and the survival equipment the route calls for for the occupants.^[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO), SAO.IDE.125 and AMC1 SAO.IDE.125.] Prepare it on the ground, before take-off.
+
+* **The cockpit as a shelter:** the sailplane's cockpit protects you well from wind, rain and cold. Use the cushions and the space inside to insulate yourself from damp ground or from the cold of the structure.
 * **The emergency parachute:** the nylon canopy of your emergency parachute is a very valuable survival tool. You can pull it out of the pack and use its large area to rig a tent-like shelter against the sailplane. You can also wrap yourself in it to keep in body heat (it makes an effective windbreak), or spread it on the ground as a high-contrast visual signal for air searches.
 
 ### Dealing with the landowner
 
-An outlanding is made under the necessity of aviation safety, but you must not forget that you are on private property:
+An outlanding is covered by necessity, but you are on private property:
 
 * **Keeping damage to a minimum:** when you de-rig the sailplane to load it into the trailer, try not to trample tall crops or damage fences or enclosures. If necessary, carry the parts on foot along the edges of the plot.
 * **Diplomacy:** when the farmer or the owner of the land turns up, be polite and grateful. Explain calmly that it was a precautionary landing because of a lack of lift (a normal, safe situation) and that you had no engine to get back. The vast majority of people are understanding if they are treated courteously and with respect for their property.

@@ -13,9 +13,20 @@ tarjetas:
     reverso: |
       **Towards the rising wing: that is where the core is.**
 
-      Once the turn is established, never reverse it: adjust it. Tighten the
-      turn when the vario rises, widen it when it falls.
+      Once the turn is established, never reverse it: adjust it. **Widen
+      (flatten) the turn when the climb improves** and **tighten it when it
+      gets worse**: that moves the circle towards the core.
     etiquetas: [Golden rule]
+
+  - id: sentido-de-giro-en-termica
+    tipo: basica
+    anverso: You reach a thermal where another sailplane is already circling. Which way do you turn?
+    reverso: |
+      **The same way as the first sailplane in it**, whether you are higher
+      or lower.
+
+      Join tangentially, without cutting across its circle, and keep it in
+      sight. If you lose sight of it, leave the thermal.
 
   - id: hilo-lateral-limitaciones
     tipo: basica
@@ -36,7 +47,10 @@ tarjetas:
       **Set it to the climb rate you expect to find** (for example 2 m/s)
       **and fly at the speed it shows.**
 
-      Speed up in sink, slow down in lift.
+      Speed up in sink, slow down in lift. The result is the **shortest time
+      on task**, not the longest glide: to get as far as possible you fly at
+      best glide speed (ring at zero). It works on a total energy
+      compensated variometer.
 
   - id: vuelo-de-ladera-preferencia
     tipo: basica
@@ -82,8 +96,9 @@ tarjetas:
     reverso: |
       **By up to 15–20 km/h.**
 
-      Adjust all your reference speeds (take-off, approach, circuit). Never
-      land with full ballast unless the dump system fails, and then be as
-      gentle as possible: the inertia can exceed the structural strength of the
-      wings.
+      Adjust all your reference speeds (take-off, approach, circuit). Dump the
+      ballast before landing, unless the AFM allows otherwise; in an
+      outlanding, always. If a dump failure forces you to land with water, be
+      as gentle as possible: the inertia can exceed the structural strength of
+      the wings.
     etiquetas: [Safety]

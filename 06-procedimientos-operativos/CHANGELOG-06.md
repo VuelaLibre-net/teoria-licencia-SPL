@@ -27,6 +27,94 @@ rompe la compilación.
 * **Glosario, turbulencia de estela** — decía que el balanceo peligroso llega al cruzar los
   vórtices; llega al entrar alineado con la trayectoria de la aeronave que los generó (FAA, AC
   90-23G). La entrada es común con el libro 03. Hallazgo TEC-28 de la auditoría del libro 03.
+* **cap01, documentos a bordo, y Anki** — Part-SFCL y Part-SAO son los anexos III y II del
+  Reglamento 2018/1976, no reglamentos distintos. La lista añade el plan de vuelo presentado, la
+  declaración del operador y el certificado de ruido del motovelero; se aclara qué puede llevarse en
+  copia o en formato electrónico (la licencia, no) y qué lleva a bordo el alumno en vuelo solo.
+  Hallazgo NOR-01 de la auditoría de diciembre de 2026.
+* **cap02, el seno del cable** — se atribuía a que el planeador se retrasa; aparece cuando se acerca
+  al remolcador o gana velocidad respecto a él. Hallazgo TEC-03 de la auditoría de diciembre de 2026.
+* **cap02 y cap07, la señal de «no puedo soltar», y Anki** — el planeador se coloca bajo y a la
+  izquierda del remolcador y alabea; el remolcador suelta desde su lado. Si tampoco puede, guiña
+  repetidamente y los dos aterrizan en formación. Hallazgo COH-01 de la auditoría de diciembre de 2026.
+* **cap03, centrado de la térmica, y Anki** — la regla estaba invertida: el viraje se abre (se
+  aplana) cuando el ascenso mejora y se cierra cuando empeora. El texto explica ahora cómo leer la
+  figura del lago. Hallazgo TEC-01 de la auditoría de diciembre de 2026.
+* **cap03, el anillo MacCready, y Anki** — sirve para completar la travesía en el menor tiempo, no
+  para llegar lo más lejos posible; con el anillo a cero se vuela el máximo planeo. Se añade que
+  necesita un variómetro de energía total. Hallazgo TEC-14 de la auditoría de diciembre de 2026.
+* **cap03, lastre de agua, y Anki** — se vacía antes de aterrizar; si un modelo admite aterrizar
+  con lastre, lo dice su manual de vuelo. Hallazgo TEC-14 de la auditoría de diciembre de 2026.
+* **cap04, figura del resbale lateral** — ilustra los errores de coordinación en viraje, no el
+  resbale intencionado en la aproximación. Sale marcada «EN REVISIÓN», con lo que hay que corregir
+  en el pie, hasta que se rehaga; el texto ya la cita. Hallazgo TEC-10 de la auditoría de diciembre de 2026.
+* **cap04, factor de racha y salida del resbale, y Anki** — el incremento por racha es la mitad de
+  la diferencia entre racha y viento medio, salvo que el AFM o el club digan otra cosa; un ejercicio
+  resuelto muestra el error de sumarlo dos veces. La salida del resbale se ha corregido. Hallazgo
+  TEC-12 de la auditoría de diciembre de 2026.
+* **cap05, barbecho y orientación del planeador** — el barbecho sólo es buena opción si no se ha
+  labrado. En tierra, con viento fuerte, el planeador se deja perpendicular al viento con el ala de
+  barlovento en el suelo. Hallazgo TEC-14 de la auditoría de diciembre de 2026.
+* **cap06, ver y evitar, y Anki** — los «3 segundos» de reacción eran 12,5 según la FAA (AC
+  90-48E): unos 1.000 metros a 300 km/h de velocidad de cierre. Sección nueva con el desglose,
+  ejercicio resuelto y remisión al Libro 2, capítulo 2. Hallazgo TEC-02 de la auditoría de diciembre de 2026.
+* **cap06, FLARM** — distingue el FLARM clásico del PowerFLARM, que también recibe ADS-B y
+  transpondedores, y menciona FANET+. Hallazgo TEC-11 de la auditoría de diciembre de 2026.
+* **cap06, estela y viento cruzado, y Anki** — la estela la genera toda aeronave desde la rotación
+  (AC 90-23G); el helicóptero, con tres diámetros de rotor. En viento cruzado, el alerón se mantiene
+  hacia el viento y se explica la técnica de ala baja. Hallazgos TEC-14 y COH-01 de la auditoría de diciembre de 2026.
+* **cap07, figura de la rotura de cable** — sólo cubría el remolque, en pies, y ordenaba aterrizar
+  con viento de cola a 800 ft. Figura nueva dibujada por código, en metros sobre el terreno, para
+  torno y remolque, con las cifras del texto. Hallazgo TEC-09 de la auditoría de diciembre de 2026.
+* **cap07, alturas en pies** — 70 m ≈ 230 ft y 150 m ≈ 490 ft, iguales en todo el libro. Hallazgo
+  TEC-13 de la auditoría de diciembre de 2026.
+* **cap07, *flutter*, y Anki** — se recoge el límite de +3,5 g con aerofrenos extendidos (CS
+  22.345(a)) y que los aerofrenos se usan dentro de los límites del manual de vuelo. Hallazgo
+  TEC-05 de la auditoría de diciembre de 2026.
+* **cap07, Pitot y estática, y Anki** — se distingue el Pitot tapado con drenaje libre (el
+  anemómetro cae a cero) del tapado con el drenaje también obstruido; con la estática bloqueada, el
+  anemómetro marca de más al descender y se arriesga la pérdida en final. Hallazgo TEC-04 de la auditoría de diciembre de 2026.
+* **cap07, figura del lastre asimétrico** — tiene el ala pesada arriba y el alerón del ala ligera
+  hacia abajo. Sale marcada «EN REVISIÓN», con lo que hay que corregir en el pie, hasta que se
+  rehaga. Hallazgo TEC-08 de la auditoría de diciembre de 2026.
+* **cap07, fuego en el motor, y Anki** — se sigue el procedimiento del AFM, primero el combustible,
+  y un motor que arde no se retrae nunca. Hallazgo TEC-14 de la auditoría de diciembre de 2026.
+* **cap08, alturas de abandono, y Anki** — se distinguían mal la altura mínima de apertura (unos
+  100-150 m) y la de decisión para empezar el abandono (250-300 m sobre el terreno); la cuenta cuadra
+  ahora. A baja altura no se cuenta: se tira de la anilla en cuanto se está libre. Hallazgo
+  TEC-06 de la auditoría de diciembre de 2026.
+* **cap08, la cúpula y el lado de salto, y Anki** — la cúpula se suelta como diga el manual de
+  vuelo; el lado por el que saltar se habla con el instructor. Hallazgo TEC-07 de la auditoría de diciembre de 2026.
+* **cap08, figura de la secuencia de salto** — tenía una errata, el piloto saltaba hacia la cola y
+  faltaba el tirón de la anilla. Lámina nueva de cinco viñetas: cúpula, arnés, caída libre con la
+  cuenta sólo si sobra altura, anilla D y paracaídas desplegado. Hallazgo PED-01 de la auditoría de
+  diciembre de 2026.
+* **Glosario, paracaídas** — de accionamiento manual o automático mediante cinta estática. Hallazgo
+  ED-02 de la auditoría de diciembre de 2026.
+
+### Añadido
+
+* **cap01, comprobaciones de Part-SAO antes del vuelo** — meteorología, hielo y combustible
+  (SAO.OP.135, 140 y 145). Hallazgo SYL-01 de la auditoría de diciembre de 2026.
+* **cap02, lanzamiento por torno y remolque** — las cinco fases del torno con la figura, la
+  posición baja de remolque y la experiencia reciente de cada método (SFCL.155), con remisión al
+  Libro 1, capítulo 4. Hallazgos SYL-01 y PED-01 de la auditoría de diciembre de 2026.
+* **cap03, tráfico en la térmica** — todos giran en el sentido del primero que la ocupó, con tarjeta
+  Anki; el adelantamiento entre planeadores pasa a cap06 (SERA.3210(c)(3)(i)). Hallazgo SYL-01 de la auditoría de diciembre de 2026.
+* **cap05, equipo de supervivencia** — ELT o PLB, señales y equipo para zonas donde una búsqueda
+  sería difícil (SAO.IDE.125). Hallazgo SYL-01 de la auditoría de diciembre de 2026.
+* **cap06, aeródromos con tráfico mixto y vuelo en nube** — dos secciones nuevas; la segunda, con
+  la habilitación de vuelo en nube (SFCL.215) y el equipo que exige (SAO.IDE.105(b)), y tarjeta
+  Anki. Hallazgo SYL-01 de la auditoría de diciembre de 2026.
+* **cap07, fallo del tren de aterrizaje** — lo prometía la introducción: primero volar, reintentar
+  y, si no baja, aterrizar con el tren retraído. Con tarjeta Anki. Hallazgo SYL-01 de la auditoría de diciembre de 2026.
+* **Ejercicios resueltos** — velocidad de aproximación con racha (cap04), campo útil con un
+  obstáculo (cap05) y distancia recorrida en 12,5 segundos (cap06). Hallazgo PED-02 de la auditoría de diciembre de 2026.
+* **Bibliografía** — el *Pilot's Handbook of Aeronautical Knowledge* (FAA-H-8083-25C), las
+  circulares AC 90-48E y AC 90-23G de la FAA y DG Flugzeugbau. Hallazgo ED-01 de la auditoría de diciembre de 2026.
+* **Apéndice del syllabus, formato del examen** — 10 preguntas en 20 minutos, o 40 en 80 minutos
+  junto con las otras tres asignaturas que pueden combinarse (AMC1 SFCL.135(c)). Hallazgo ED-02 de
+  la auditoría de diciembre de 2026.
 
 ### Cambiado
 
@@ -40,6 +128,26 @@ rompe la compilación.
 * **Bibliografía, anexos de la OACI** — el Anexo 3 (servicio meteorológico para la navegación
   aérea) pasa a la lista de los más relevantes para el piloto de planeador. Común a los nueve
   libros. Hallazgo PED-12 de la auditoría del libro 03.
+* **cap01, CB-SIFT-CBE** — se aclara que la mnemotecnia sigue las siglas en inglés. Hallazgo
+  PED-02 de la auditoría de diciembre de 2026.
+* **Tarjetas Anki** — las listas de varias tarjetas se ven como listas y los grados usan «°». Hallazgo ED-01 de la auditoría de diciembre de 2026.
+
+### Maqueta y producción
+
+* **Redacción del libro** — frases más directas sin cambiar datos, cifras ni criterios: menos
+  fórmulas infladas y gerundios encadenados, y los códigos de artículo pasan a notas al pie
+  (cap01 a cap08, introducción y glosario). Los términos ingleses van en cursiva, no en negrita,
+  como en el resto de la colección.
+* **Figuras en revisión** — las láminas del circuito de tráfico, los fusibles Tost, el PIO, el
+  viento cruzado y el aterrizaje con paracaídas salen marcadas «EN REVISIÓN»
+  hasta que se rehagan. Cada una, como las del resbale y el lastre, tiene ficha en
+  `06-procedimientos-operativos/prompts/`. Hallazgo PED-01 de la auditoría de diciembre de 2026.
+* **Tablas y figuras citadas en el texto** — las tablas de fusibles, superficies y acciones
+  inmediatas llevan número y todas las figuras se citan. Hallazgo ED-01 de la auditoría de diciembre de 2026.
+* **Texto alternativo de las figuras** — todas llevan `fig-alt` para el EPUB y la web. Hallazgo
+  ED-02 de la auditoría de diciembre de 2026.
+* **Figuras por código** — `tools/figuras/06_procedimientos.py` dibuja la de la rotura de cable en
+  español e inglés, y tiene ficha en `06-procedimientos-operativos/prompts/`.
 
 ## [1.0-rc.6] — 21 de noviembre de 2026
 

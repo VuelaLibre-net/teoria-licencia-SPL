@@ -1,11 +1,11 @@
 ---
 origen: 06-procedimientos-operativos/cap04-circuitos-y-aterrizaje.qmd
-origen-commit: c56a602
+origen-commit: 47fd0a0
 ---
 
 # Circuits and landing
 
-> The traffic circuit is where all the energy gathered during the flight becomes a precise, safe landing. Unlike a powered aircraft, a sailplane gets no second chance if the first approach goes wrong: there is no power to put it right. The circuit asks you to plan ahead, to picture the airspace in three dimensions and to decide as the ground comes up.
+> In the traffic circuit, the energy you have left at the end of the flight becomes a precise landing. Unlike a powered aircraft, a sailplane gets no second chance if the first approach goes wrong: there is no power to put it right. The circuit asks you to plan ahead, to picture the airspace in three dimensions and to decide as the ground comes up.
 >
 >
 > In this chapter you will learn:
@@ -19,7 +19,7 @@ origen-commit: c56a602
 
 ## Structure of the traffic circuit
 
-The **traffic circuit** is a standardised procedure that organises arrivals at the aerodrome in a way that is predictable and safe for everyone involved. Its rectangular shape means the pilot can always see the runway and can adjust the energy available on each leg.
+The **traffic circuit** is a standardised procedure that organises arrivals at the aerodrome so that everyone knows what to expect of the others. Its rectangular shape means the pilot can always see the runway and can adjust the energy available on each leg.
 
 The four standard legs are (@fig-06-cap04-circuito-estandar):
 
@@ -28,7 +28,7 @@ The four standard legs are (@fig-06-cap04-circuito-estandar):
 3. **Base leg** (**base leg**): the leg at right angles to the runway, begun when the touchdown point is about 45° behind the pilot's wing. The recommended height at the start of base leg is 150 metres.
 4. **Final approach** (**final leg**): the leg lined up with the runway, from which the descent and touchdown are flown. The airbrakes are managed continuously on this leg to put the sailplane down on the chosen spot.
 
-![Structure of the standard traffic circuit for a sailplane](imagenes/06-cap04-circuito-estandar.jpg){#fig-06-cap04-circuito-estandar}
+![Structure of the standard traffic circuit for a sailplane *(FIX: it shows a three-leg joining circuit flown by a powered aircraft and puts the 45° at the entry to the initial point; redraw it with a sailplane, the four legs of the text starting with crosswind and the 45° reference at the downwind-to-base turn.)*](imagenes/06-cap04-circuito-estandar.jpg){#fig-06-cap04-circuito-estandar .corregir fig-alt="Traffic circuit in two views, in plan and in perspective over an aerodrome with mountains in the background. A light aircraft arrives along an entry leg to the initial point, at 45° to the runway, and continues along downwind, base and final to the touchdown point. A box notes that the turning point onto base depends on the glide ratio, the wind and the speed."}
 
 ### The FUSTALL checklist
 
@@ -46,7 +46,7 @@ Before joining the downwind leg, open the water ballast valves (even if you are 
 Always do FUSTALL at the same point on the downwind leg (for example, when the runway threshold is level with your wing). Repetition turns the checklist into a habit and makes it almost impossible to leave out. A pilot who improvises when to do the checks ends up not doing them.
 :::
 
-::: {.callout-note title="Airmanship: THE TRADITIONAL WULF CHECK"}
+::: {.callout-note title="Airmanship: the traditional WULF check"}
 Many European clubs teach the short mnemonic **WULF** for the same downwind check: **W** (**Water ballast**): water ballast dumped; **U** (**Undercarriage**): wheel down and locked; **L** (**Loose articles / Look-out**): loose articles secured and a good look-out; **F** (**Flaps**): flaps in the landing position. Both checklists have the same aim: to reach the base leg fully configured and with your attention outside the cockpit.
 :::
 
@@ -54,10 +54,18 @@ Many European clubs teach the short mnemonic **WULF** for the same downwind chec
 
 Speed in the circuit must be steady and safe. As a general reference, use the **recommended approach speed** in the AFM or, failing that, **1.5 times the stall speed** (1.5 V~S~). The margin is larger than in a powered aircraft because the sailplane meets the wind gradient and the round-out with no power to correct.
 
-Wind changes this equation considerably:
+Wind changes that figure:
 
-* **Headwind on final:** add **half the wind speed** (and half the maximum expected gust) to your basic speed. A 20 km/h wind justifies adding 10 km/h to your normal speed.
-* **Wind gradient:** close to the ground, the wind drops off sharply. If you arrive on final too slowly, you may suffer a sudden loss of lift just when you least expect it, a few metres above the ground. Always arrive with a little extra speed and let it bleed off during the final glide.
+* **Headwind on final:** add **half the wind speed** to your basic speed. A 20 km/h wind justifies adding 10 km/h to your normal speed. If it is gusting, also add half the **gust factor**, which is the difference between the gust and the mean wind (some schools add the whole factor). If the AFM or your club sets a different rule, theirs applies.
+* **Wind gradient:** close to the ground, the wind drops off sharply. If you arrive on final too slowly, you can lose lift all at once a few metres above the ground. Always arrive with a little extra speed and let it bleed off during the final glide.
+
+::: {.ejercicio}
+**Exercise 4.1 — Approach speed with gusts.**
+
+Your sailplane stalls at 60 km/h and its AFM gives no approach speed. The windsock shows a 20 km/h headwind gusting to 30 km/h. At what speed do you fly final?
+
+**Solution.** Basic speed: 1.5 × 60 = **90 km/h**. Half the wind: +10 km/h. The gust factor is 30 − 20 = 10 km/h, and half of it is +5 km/h. Total: **105 km/h**. The typical mistake is to add half the wind and half the gust (10 + 15 = 25 km/h, giving 115 km/h on final): that counts the mean wind twice.
+:::
 
 ::: {.callout-warning title="Safety"}
 Arriving slow on final with a headwind is one of the most dangerous combinations in sailplane flying. The wind gradient near the ground can steal the last 15–20 km/h of your speed in a fraction of a second, taking you straight into a stall at a height from which recovery is impossible. The extra speed on final is not a luxury: it is life insurance.
@@ -65,16 +73,16 @@ Arriving slow on final with a headwind is one of the most dangerous combinations
 
 ## Using the airbrakes
 
-The **airbrakes** are the sailplane's glide-path control: they let you increase the rate of sink without changing attitude or speed. They turn surplus potential energy into aerodynamic braking and let you put the sailplane down precisely on the chosen spot (@fig-06-cap04-aerofrenos-angulo).
+The **airbrakes** are the sailplane's glide-path control: they let you increase the rate of sink without changing attitude or speed. They turn surplus energy into drag and let you put the sailplane down precisely on the chosen spot (@fig-06-cap04-aerofrenos-angulo).
 
-The most reliable way to use the airbrakes is this:
+The most reliable way to use them:
 
 * **Standard approach:** start final with the airbrakes **half open**. That middle position gives you room either way: if you are high, open them further; if you are low, close them.
 * **Continuous adjustment:** use the airbrakes all the way down final to keep your aiming point fixed on the canopy. If the point moves up towards you, you are low: close the airbrakes. If the point moves down, you are high: open them further.
 * **Base-to-final turn:** avoid having the airbrakes fully open during the turn. A high rate of sink combined with a steep bank increases the effective wing loading and can bring the sailplane dangerously close to the stall.
 * **Touchdown:** once the sailplane has touched down, keep the airbrakes open to stop it bouncing back into the air (**ballooning**) and to make the wheel brake more effective.
 
-![Effect of the airbrakes on the glide angle on final](imagenes/06-cap04-aerofrenos-angulo.jpg){#fig-06-cap04-aerofrenos-angulo}
+![Effect of the airbrakes on the glide angle on final](imagenes/06-cap04-aerofrenos-angulo.jpg){#fig-06-cap04-aerofrenos-angulo fig-alt="Side view of three approach paths to the same touchdown point. The high one, in red, needs full airbrake; the middle one, in black, is correct, with half airbrake; the low one, in blue, ends up with the airbrakes closed."}
 
 ::: {.callout-note title="Airmanship"}
 If in the base-to-final turn you see that you are going to overshoot the touchdown point even with the airbrakes fully open, do not close them abruptly near the ground: the sailplane will suddenly balloon. Instead, if the field allows, extend the base leg or fly a gentle S-turn on final to increase the distance flown. If nothing works, you are landing long: land and roll to the end of the runway.
@@ -82,39 +90,39 @@ If in the base-to-final turn you see that you are going to overshoot the touchdo
 
 ## The sideslip
 
-The **sideslip** is an advanced operational manoeuvre that greatly increases the sailplane's rate of sink without increasing its forward speed. It consists of slipping deliberately, exposing the side of the fuselage to the airflow, which creates a great deal of drag.
+The **sideslip** is an advanced manoeuvre that greatly increases the sailplane's rate of sink without increasing its speed. It consists of slipping on purpose to present the side of the fuselage to the airflow, which creates a great deal of drag.
 
-It is the ultimate glide-path control in the following situations:
+It is used to control the glide path in these cases:
 
 * Failure or jamming of the airbrakes on the approach.
 * Approaches that are far too high into unfamiliar fields during an outlanding.
 * Quick height adjustments on days of severe turbulence or wind shear.
 
-To sideslip safely, use the following technique:
+The safe technique is this:
 
 1. **Entry:** start a gentle turn to one side and at once apply rudder the opposite way (cross the controls: aileron one way, pedal the other). The fuselage will point obliquely to the actual flight path.
-2. **Wind direction:** always slip so that **the lower wing points into the wind** (if the wind is from the left, slip with left bank and right rudder). This helps to counter sideways drift and improves control.
+2. **Wind direction:** always slip so that **the lower wing points into the wind** (if the wind is from the left, slip with left bank and right rudder). This helps to counter sideways drift and improves control: the sailplane tracks the runway centreline with its nose turned away from the wind (@fig-06-cap04-resbale-lateral).
 3. **Speed control:** because the air strikes the fuselage from the side, the static and dynamic pressure at the sailplane's ports is disturbed and **the airspeed indicator gives wrong readings or none at all**. Control the approach speed by eye alone, keeping the nose slightly low relative to the horizon.
-4. **Exit:** to end the manoeuvre, first relax the back pressure on the stick (nose down) and then smoothly centralise the ailerons and rudder. The sailplane will return at once to coordinated flight on the desired path.
+4. **Exit:** keep the nose-low attitude, without pulling back on the stick; smoothly level the wings and, at the same time, release the rudder. Then readjust the pitch to the approach speed. The sailplane will return at once to coordinated flight on the desired path.
 
-![Errors in the turn: the skid and the slip.](imagenes/06-cap04-resbale-lateral.png){#fig-06-cap04-resbale-lateral}
+![Errors in the turn: the skid and the slip *(FIX: it shows coordination errors in a turn, not the deliberate sideslip on the approach that the text explains; redraw it with the flight path along the runway centreline, the nose turned downwind, the lower wing into the wind, the stick into the wind and opposite rudder.)*](imagenes/06-cap04-resbale-lateral.png){#fig-06-cap04-resbale-lateral .corregir fig-alt="Three sailplanes seen from above in a turn: skidding, coordinated and slipping, with the yaw string blown to one side, centred or to the other. Below each one, the slip ball, the stick and pedal positions and the correction: press the pedal on the side of the ball and move the stick towards where the string points."}
 
 ::: {.callout-warning title="Safety"}
-Because the airflow is disturbed and the airspeed indicator is unreliable during the sideslip, there is a risk of stalling if the pilot pulls back too much on the stick. Always keep a clearly nose-low attitude. Practise the manoeuvre at a safe height before trying it in the circuit.
+During the sideslip the airflow is disturbed and the airspeed indicator is unreliable: if you pull back too much on the stick, you can stall. Always keep a clearly nose-low attitude. Practise the manoeuvre at a safe height before trying it in the circuit.
 :::
 
 ### Downwind landing
 
-The golden rule of aviation is always to land into wind to shorten the ground run. Even so, there are operational situations (such as a steep upslope in an outlanding, or obstacles on the approach) that may force the pilot to land downwind.
+The rule is to land into wind, which shortens the ground run. Even so, sometimes there is no choice but to land downwind: a steep upslope in an outlanding, or obstacles on the approach.
 
-A tailwind radically changes the pilot's sensory references and the physics of the landing:
+A tailwind changes what you see and how the sailplane behaves at touchdown:
 
-* **Higher groundspeed:** if your indicated approach speed is 90 km/h and you have a 20 km/h tailwind, your actual speed over the ground will be 110 km/h. The landing run will be much longer and will need more distance and effective use of the wheel brake.
+* **Higher groundspeed:** if your indicated approach speed is 90 km/h and you have a 20 km/h tailwind, your actual speed over the ground will be 110 km/h. The ground run will be much longer and you will have to use the wheel brake well.
 * **The visual illusion of speed:** as you see the ground rushing past on final and at touchdown, your brain will wrongly conclude that you are going too fast. The instinctive and dangerous reaction is to pull back on the stick to slow the sailplane down. That will reduce the indicated airspeed below the safe speed and can cause a **stall** and a **spin** a few metres above the ground.
 * **Flat approach path:** because you are moving faster over the ground, your apparent angle of descent will be much flatter. Keep to a conservative path by using the airbrakes precisely.
 
 ::: {.callout-warning title="Safety"}
-When you fly a downwind approach, **rely solely on the airspeed indicator for speed control**, ignoring the apparent speed at which the ground passes under the cockpit. Hold the recommended approach speed and be ready for a very long ground run and firm braking.
+When you fly a downwind approach, **control your speed with the airspeed indicator alone** and ignore how fast the ground passes under the cockpit. Hold the recommended approach speed and be ready for a very long ground run and firm braking.
 :::
 
 ### Pilot-induced oscillations (PIO) in pitch
@@ -124,17 +132,19 @@ When you fly a downwind approach, **rely solely on the airspeed indicator for sp
 In the final stage of the approach and at touchdown, at low speed, the flying controls are less effective and there is a slight delay (**control lag**) between moving the stick and the aircraft's physical response. If a small gust pitches the sailplane up, a tired pilot or one with slow reflexes may push the stick forward hard; when the sailplane responds and starts to pitch down, the pilot pulls back hard. This cycle of excessive, out-of-phase corrections quickly grows:
 
 * **Consequences:** the oscillations can end in a very hard impact of the main wheel or the nose wheel with the runway, with severe structural damage to the fuselage or injury to the crew.
-* **Correction in flight:** the moment you feel a pitch oscillation starting near the runway, **freeze the stick** in a steady, neutral position. Let the sailplane settle by itself through its longitudinal static stability and, if necessary, open the airbrakes to half or keep them there to settle the aircraft gently (@fig-06-cap04-pio-cabeceo).
+* **Correction in flight:** the moment you feel a pitch oscillation starting near the runway, **freeze the stick** in a steady, neutral position. Let the sailplane settle by itself through its longitudinal static stability and, if necessary, open the airbrakes to half or keep them there to settle the aircraft gently.
 
-![Pilot-induced oscillation (PIO): out-of-phase corrections that keep growing](imagenes/06-cap04-pio-cabeceo.png){#fig-06-cap04-pio-cabeceo}
+The same cycle appears on take-off when the sailplane gets airborne too early, for example with the trim set too far back (@fig-06-cap04-pio-cabeceo). The correction is the same: freeze the stick and let the sailplane settle.
+
+![Pilot-induced oscillation (PIO): out-of-phase corrections that keep growing *(FIX: the sheet shows PIO on a premature take-off and its title is hidden; redraw it for the round-out and touchdown, which is what the chapter covers.)*](imagenes/06-cap04-pio-cabeceo.png){#fig-06-cap04-pio-cabeceo fig-alt="Sheet titled “Premature take-offs and PIO”, in Spanish, with a short text and a sequence of six sailplanes in profile above the ground climbing and descending in turn, each time with greater amplitude." .corregir}
 
 ::: {.postit}
 **Chapter summary: circuits and landing**
 
-* **Standard circuit**: four legs (crosswind, downwind, base and final) with reference heights of 250–300, 200–300 and 150 metres down to touchdown. The circuit is not a ritual; it is an energy manager.
+* **Standard circuit**: four legs (crosswind, downwind, base and final) with reference heights of 250–300, 200–300 and 150 metres down to touchdown. The circuit is how you manage your energy.
 * **FUSTALL on the downwind leg**: **Flaps**, **Undercarriage** (wheel down and locked), **Speed** (approach speed), **Trim**, **Airbrakes** (free, then closed), **Landing area** (wind and traffic), **Land**. Water ballast dumped before joining the circuit. Always do it at the same point.
-* **Approach speed**: work out your basic speed (1.5 V~S~) and **add half the wind and half the gust**. Arriving slow in wind is a recipe for a wind-shear accident.
+* **Approach speed**: work out your basic speed (1.5 V~S~) and **add half the wind** and, if it is gusting, half the gust factor (gust minus mean wind). The AFM has the final say. Arriving slow in wind is a recipe for a wind-shear accident.
 * **Airbrakes**: start final with them half out. If the touchdown point rises on the canopy, close them; if it sinks, open them. Never close them abruptly near the ground: balloon and tail strike.
-* **Sideslip**: a quick emergency descent method with crossed controls. Remember: **lower wing into the wind**, a nose-low attitude judged by eye (the airspeed indicator is unreliable in the crossflow) and exit by relaxing the stick first.
+* **Sideslip**: a quick emergency descent method with crossed controls. Remember: **lower wing into the wind**, a nose-low attitude judged by eye (the airspeed indicator is unreliable in the crossflow) and exit by levelling the wings and releasing the rudder together, without pulling back on the stick.
 * **Tailwind and PIO**: when landing downwind, ignore the visual speed of the ground (it prevents stalls) and be ready for a long ground run. If the sailplane oscillates in pitch (**PIO**) near the ground, freeze the stick and let its static stability do the work.
 :::

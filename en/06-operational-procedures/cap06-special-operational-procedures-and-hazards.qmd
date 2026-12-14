@@ -1,17 +1,17 @@
 ---
 origen: 06-procedimientos-operativos/cap06-procedimientos-operativos-especiales-y-peligros.qmd
-origen-commit: 02d77b9
+origen-commit: eed4624
 ---
 
 # Special operational procedures and hazards
 
-> You share the sky with other aircraft and with birds, the weather can change in minutes and the terrain can help you as much as it can hurt you. Knowing the procedure for each of these situations, and why it is designed that way, is what separates the pilot who reacts from the one who prevents.
+> You share the sky with other aircraft and with birds, the weather can change in minutes and the terrain can help you as much as it can hurt you. Knowing the procedure for each case, and understanding why it is the way it is, lets you anticipate instead of react.
 >
 >
 > In this chapter you will learn:
 >
 >
-> * **Look-out and collisions**: the 3-second rule and visual scanning techniques.
+> * **Look-out and collisions**: why it takes about 12.5 seconds to avoid another aircraft, and how to scan the sky.
 > * **FLARM**: how it works, what it detects and, above all, what it does not.
 > * **Bird hazards**: how to share the sky with birds without taking needless risks.
 > * **Wake turbulence and icing**: two silent threats in flight.
@@ -23,16 +23,28 @@ origen-commit: 02d77b9
 
 A **mid-air collision** is one of the gravest dangers for a sailplane, especially where aircraft are concentrated, such as strong thermals, popular ridges or the vicinity of the aerodrome at the busiest times of day.
 
-The physics is relentless: at 150 km/h, two sailplanes approaching head-on have a closing speed of 300 km/h, or 83 metres per second. That means that if they see each other at 300 metres, they have a little under **four seconds** to react. In reality, half of that time (about two seconds) goes on perceiving and deciding, before the sailplane has changed its path by even a metre.
+Do the sums: at 150 km/h, two sailplanes approaching head-on have a closing speed of 300 km/h, or 83 metres per second. If they see each other at 300 metres, they have a little under **four seconds** before they collide. And that is not even enough time to start reacting.
 
-### The 3-second rule
+### The 12.5 seconds of see and avoid
 
-To avoid a collision, a pilot needs about **3 seconds** from seeing the conflicting aircraft to the moment their sailplane has physically responded to the avoiding action:
+Between seeing a dot in the sky and the sailplane starting to move out of the way, about **12.5 seconds** go by.^[FAA, *Pilots' Role in Collision Avoidance*, AC 90-48E (2022), Table 1.] It is the figure you already know from **Book 2 — Human Performance**, chapter 2, and it comes from adding up each step:
 
-* **1.5 seconds** to see the other aircraft, recognise the danger, decide on the manoeuvre and make it.
-* **1.5 seconds** for the sailplane to respond physically and start to change its path.
+* See the object: 0.1 s.
+* Recognise that it is an aircraft: 1 s.
+* Become aware that it is on a collision course: 5 s.
+* Decide which way to turn: 4 s.
+* Move the controls: 0.4 s.
+* Aircraft response: 2 s.
 
-This rule has a direct consequence: aircraft must be seen at **much more than 250 metres** for avoidance to be possible with a margin. And that only happens if the pilot is actively looking out.
+At a closing speed of 300 km/h, more than **1,000 metres** are covered in those 12.5 seconds. To avoid another sailplane coming head-on you have to spot it more than a kilometre away, and that only happens if the pilot is actively looking out.
+
+::: {.ejercicio}
+**Exercise 6.1 — Detection distance.**
+
+Two sailplanes are flying head-on at 150 km/h each. How far apart must they see each other to start moving out of the way in time? What margin do they have if they see each other at 300 metres?
+
+**Solution.** The closing speed is 150 + 150 = 300 km/h, that is, 300 / 3.6 ≈ **83.3 m/s**. In 12.5 seconds they cover 83.3 × 12.5 ≈ **1,042 metres**: they must see each other more than a kilometre away. At 300 metres they have 300 / 83.3 ≈ **3.6 seconds** left, which is not even enough to realise they are on a collision course (5 s).
+:::
 
 ### Visual scanning techniques
 
@@ -41,26 +53,26 @@ This rule has a direct consequence: aircraft must be seen at **much more than 25
 * **Before turning:** always look towards the side of the turn, and at the opposite sector, before banking the sailplane.
 * **Blind spots:** the wings, the fuselage and the nose hide part of the sky. Move the nose slightly or bank gently from time to time to “clear” the blind spots.
 
-![Sector scanning technique across the horizon](imagenes/06-cap06-escaneo-visual.jpg){#fig-06-cap06-escaneo-visual}
+![Sector scanning technique across the horizon](imagenes/06-cap06-escaneo-visual.jpg){#fig-06-cap06-escaneo-visual fig-alt="Sailplane in the centre of a dome divided into sectors: ahead, 45° to each side, 90° and behind as far as possible, and above. The horizon band is highlighted as the priority zone. A box explains that in a turn you look along the horizon and not under the wing."}
 
 ## Electronic aids: FLARM
 
-**FLARM** is a collision warning system designed specifically for gliding and light general aviation. It works by sending the sailplane's GPS position and predicted flight path by short-range radio to all nearby FLARM units. Each unit receives these positions, works out whether the paths converge and, if it detects a risk of collision, gives an audible and visual warning showing the direction and seriousness of the threat.
+**FLARM** is a collision warning system designed specifically for gliding and light general aviation. Each unit broadcasts its GPS position and predicted flight path by short-range radio, and receives those of the units nearby. If it works out that two paths converge, it gives an audible and visual warning showing the direction and seriousness of the threat.
 
-* **What does it detect?** Aircraft fitted with FLARM or compatible devices (PowerFLARM, SoftRF, FANET), some aircraft with ADS-B Out, and fixed obstacles programmed into its database (cable-car wires, masts, power lines in competition flying areas).
-* **What does it NOT detect?** Aircraft with neither FLARM nor ADS-B (many microlights, military helicopters, paragliders, unequipped balloons), objects not in its database, and traffic beyond its radio range (usually 3–5 km horizontally).
+* **What does it detect?** It depends on the unit. **Classic FLARM**, still common in club sailplanes, only sees other FLARM or compatible units, normally at 1–3 km, and with a single antenna that the fuselage itself can mask. **PowerFLARM** adds an ADS-B Out receiver (1,090 MHz), with which it sees aircraft that transmit it, and warns of Mode S and C transponders, although for these it only estimates the distance, with no direction; its range is over 10 km. Both also warn of the fixed obstacles in their database (cable-car wires, masts, power lines in competition flying areas), which has to be kept up to date.
+* **What does it NOT detect?** Aircraft with no FLARM, no ADS-B and no transponder (many microlights, military helicopters, unequipped balloons), paragliders not carrying a compatible transmitter (a FANET+ module or a FLARM), obstacles not in its database and traffic beyond its radio range.
 
 ### Operating procedure for FLARM warnings
 
-For FLARM to do its safety job without causing fatal distractions in the cockpit, the pilot must follow this standard protocol when a warning comes up:
+For FLARM to help you without distracting you in the cockpit, follow this protocol when a warning comes up:
 
-1. **Quick read and call-out:** take in the visual warning with one quick, precise glance at the instrument and say it out loud (for example, “Traffic at one o'clock, higher”). This makes sure the crew (in a two-seater) share the situational awareness.
-2. **Proactive look-out:** immediately turn your attention outside the cockpit, focusing on the sector shown by the warning. **Never stare at the FLARM display** trying to interpret symbols or paths; the instrument tells you where to look, but a collision is only avoided by looking outside.
+1. **Quick read and call-out:** take in the visual warning with one quick, precise glance at the instrument and say it out loud (for example, “Traffic at one o'clock, higher”). That way, if you are flying a two-seater, you both know what is going on.
+2. **Visual search:** look outside at once, at the sector shown by the warning. **Never stare at the FLARM display** trying to interpret symbols or paths; the instrument tells you where to look, but a collision is only avoided by looking outside.
 3. **Visual confirmation:** hold your heading and attitude until you have the conflicting aircraft in sight.
-4. **No abrupt “blind” avoiding action:** if you cannot get the traffic in sight, **avoid violent turns or height changes** based only on what the FLARM display shows. An abrupt turn without seeing the other sailplane can put you into its avoiding path, or into a collision with a third, unequipped sailplane that the system cannot see. If in doubt, make smooth, predictable changes of attitude to make yourself more visible.
+4. **No abrupt “blind” avoiding action:** if you cannot get the traffic in sight, **avoid violent turns or height changes** based only on what the FLARM display shows. An abrupt turn without seeing the other sailplane can put you into its avoiding path, or into a collision with a third, unequipped sailplane that FLARM cannot see. If in doubt, make smooth, predictable changes of attitude to make yourself more visible.
 
 ::: {.callout-note title="Airmanship"}
-FLARM is a very useful safety tool (mandatory in official competitions, from regional contests to world championships), but it **never replaces a visual look-out**. Treat it as a supplement that warns you of the dangers it knows about, not as a system that removes every risk. When FLARM warns you, react by looking for the conflicting aircraft: the system gives you the direction, but the final manoeuvre is your responsibility.
+FLARM is very useful (it is mandatory in official competitions, from regional contests to world championships), but it **never replaces a visual look-out**. It warns you of the dangers it knows about, not of all of them. When FLARM warns you, react by looking for the conflicting aircraft: the system gives you the direction, but the final manoeuvre is your responsibility.
 :::
 
 ## Wildlife hazards: birds
@@ -71,10 +83,10 @@ Birds (especially griffon vultures, Egyptian vultures and black storks) are freq
 2. **Avoid sudden changes:** the bird will usually avoid you if you hold a predictable path. Sudden changes of direction can lead it straight towards you.
 3. **Follow them, do not join them:** birds show you the best core of the thermal, but always keep a safe distance. Sharing a turn with a flock of vultures at close range means reduced visibility and unpredictable manoeuvring.
 
-::: {.callout-note title="Airmanship: HOW VULTURES BEHAVE"}
-In the Iberian Peninsula, meeting griffon vultures in a thermal is a daily event during the flying season. Spanish instructors teach a golden safety rule for an imminent collision course with a vulture: **always avoid the bird by flying above it:**
+::: {.callout-note title="Airmanship: how vultures behave"}
+In the Iberian Peninsula, meeting griffon vultures in a thermal is a daily event during the flying season. Spanish instructors teach a rule for when you are heading for a vulture on a collision course: **always avoid it by going above**.
 
-The natural escape instinct of a frightened vulture faced with a large threat is to **fold its wings and dive downwards** to gain escape speed quickly. If the pilot tries to avoid the vulture by diving the sailplane (passing below it), there is a very high chance of crossing the bird's falling path and hitting it head-on. If in doubt, hold your coordinated path or ease back gently on the stick to pass above its level.
+A vulture frightened by something large escapes by **folding its wings and diving**. If you try to avoid it by diving the sailplane (passing below), you are very likely to cross its falling path and hit it head-on. If in doubt, hold your coordinated path or ease back gently on the stick to pass above its level.
 :::
 
 ::: {.callout-warning title="Safety"}
@@ -85,7 +97,7 @@ Power lines and telecommunications cables are invisible from the air in many lig
 
 ### Wake turbulence
 
-**Wake turbulence** (the wingtip vortices produced by heavy aircraft) is invisible, persistent and extremely dangerous for a sailplane. It forms from the moment of take-off and throughout the flight, sinking slowly and drifting sideways with the wind.
+**Wake turbulence** (the wingtip vortices that every aircraft produces as it generates lift, and heavy ones most strongly) is invisible, persistent and very dangerous for a sailplane. It appears from the moment the aircraft rotates on take-off until it lands, and sinks slowly while the wind carries it sideways.^[FAA, *Aircraft Wake Turbulence*, AC 90-23G (2014).]
 
 * Avoid flying below and behind heavy aircraft or behind the tug itself.
 * On an aerotow take-off, keep the high tow position so as not to cross the tug's wake.
@@ -93,7 +105,7 @@ Power lines and telecommunications cables are invisible from the air in many lig
 * **Special danger from helicopters:** helicopters produce extremely powerful wake turbulence because of the load on their rotor blades. In the hover or in slow taxiing (**hover**), the downward airflow (**downwash**) spreads out radially at the surface and can overturn a sailplane on the ground; always keep at least **three rotor diameters** away. In forward flight they produce very strong wake vortices because of their low operating speeds. Avoid flying below or behind them and take extreme care in mixed circuits, because ATC does not always give wake turbulence warnings for light or medium helicopters.
 
 ::: {.callout-warning title="Safety"}
-The wake turbulence produced by helicopters is out of all proportion to their weight. With their long spans and low wing loading, sailplanes are especially vulnerable. Never try to land or take off immediately behind a moving helicopter, and avoid crossing areas where a helicopter has recently been hovering.
+A helicopter's wake is out of all proportion to its weight, and a sailplane, with its long span and low wing loading, is very vulnerable to it. Never try to land or take off immediately behind a moving helicopter, and avoid crossing areas where a helicopter has recently been hovering.
 :::
 
 ### Icing
@@ -110,17 +122,19 @@ Water on the wings (from humidity, dew or light rain) has an effect similar to l
 
 ## Crosswind take-off and landing
 
-Operating in a crosswind calls for active coordination of the controls to stop the sailplane drifting off the runway or suffering structural damage to the upwind wing:
+In a crosswind you have to work the controls to keep the sailplane on the runway and avoid damaging the upwind wing.
 
 ### Crosswind take-off
 
-Hold **full aileron into wind** at the start of the ground run to stop the upwind wing lifting too early. Use opposite rudder to keep the longitudinal axis on the runway. As you gain speed and the controls become more effective, reduce the aileron deflection gradually and in proportion. Lift the sailplane off with no sideways drift, at the correct speed, and turn to head into wind once airborne.
+Hold **full aileron into wind** at the start of the ground run to stop the upwind wing lifting too early. Use opposite rudder to keep the longitudinal axis on the runway. As you gain speed and the controls become more effective, reduce the aileron deflection gradually and in proportion. Lift the sailplane off with no sideways drift, holding the runway centreline, at the correct speed, and once airborne correct the drift by pointing the nose into wind.
 
 ### Crosswind landing
 
-On final, use the **crab** technique: point the nose into wind to counter the drift and keep the track over the ground lined up with the runway. Just before touchdown, use the rudder to line the nose up with the runway and the aileron to lower the into-wind wing, making sure the main wheel touches down with no sideways drift (@fig-06-cap06-viento-cruzado). A touchdown with significant drift can break the undercarriage or cause a skid that takes the sailplane off the runway.
+On final, use the **crab** technique: point the nose into wind to counter the drift and keep the track over the ground lined up with the runway. Just before touchdown, use the rudder to line the nose up with the runway and the aileron to lower the into-wind wing, so that the main wheel touches down with no sideways drift (@fig-06-cap06-viento-cruzado). A touchdown with significant drift can break the undercarriage or cause a skid that takes the sailplane off the runway.
 
-![Crosswind landing: crabbing on final and lining up before touchdown](imagenes/06-cap06-viento-cruzado.png){#fig-06-cap06-viento-cruzado}
+There is an alternative technique, the **wing-low** method: on final you lower the upwind wing with aileron and keep the nose lined up with the runway with opposite rudder, so that the sailplane tracks the centreline with no drift. It is the sideslip from the chapter on circuits, used to correct for the wind. In a sailplane, with long wings very close to the ground, do not lower the upwind wing more than you need to: the tip can touch the runway before the wheel.
+
+![Crosswind landing: crabbing on final and lining up before touchdown *(FIX: the lining-up phase before touchdown is missing; the correction angles in the first two boxes are about 5° and 7°, not 4° and 6°; and it uses knots where the text uses km/h.)*](imagenes/06-cap06-viento-cruzado.png){#fig-06-cap06-viento-cruzado fig-alt="Two approaches seen from above towards the same target. With no wind, the heading matches the track. With a crosswind from the right, the sailplane flies with its nose corrected to the right, crabbing; three boxes give the correction angle for wind at 30°, 45° and 90°, in knots." .corregir}
 
 ## Hazards in mountain and ridge flying
 
@@ -134,9 +148,19 @@ The correction is always to look at the real horizon: the line that separates th
 
 If two sailplanes meet on the same ridge, the one with the hill on its **right** has right of way. The other must move out towards the valley to make room. The rule works like right of way at sea in coastal waters: the one that cannot manoeuvre (it is between the other and the rock) has priority; the one that can manoeuvre gives way.
 
+On a ridge, when overtaking, the rules of the air allow a sailplane to overtake another sailplane on either the right or the left,^[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.3210(c)(3)(i).] not only on the right like other aircraft. Overtake with a wide margin and without cutting off its escape to the valley: the one in front may turn outwards at any moment.
+
 ### Absolute ban on turning towards the mountain
 
 Never turn towards the slope unless you are sure you have room to complete the turn with a safety margin. A sailplane that stalls or spins while turning towards the rock, at low height, has no chance of recovering. The mountain does not give second chances.
+
+## Aerodromes with mixed traffic
+
+Many gliding sites share their airspace with aeroplanes, microlights, helicopters or parachutists. Before flying at one of them, find out at the daily briefing how the runways and circuits are divided, where and when parachutists are dropped and which frequency is used. In flight, report your position by radio and do not assume you have been seen: a slim white sailplane seen head-on is hard to make out. Remember that an aeroplane in the circuit flies faster than you and may fly a different circuit. Never cross a parachute drop zone while dropping is in progress.
+
+## Cloud flying
+
+Flying into cloud in a sailplane is not one of the basic privileges of the SPL: you need the cloud flying rating. To obtain it you need at least 30 hours as pilot-in-command after the licence and a course at an ATO or DTO, with theoretical instruction and at least two hours of dual flight flying solely by reference to instruments. In cloud, the engine must be stopped if the sailplane has one.^[Commission Implementing Regulation (EU) 2018/1976, Annex III (Part-SFCL), SFCL.215.] The sailplane must carry a variometer, an attitude indicator or a turn and slip indicator, and a magnetic compass.^[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO), SAO.IDE.105(b).] Without the rating, keep to the distances from cloud required by the visual flight rules, which are covered in **Book 1 — Air Law**.
 
 ## Ditching
 
@@ -149,8 +173,8 @@ Although the sailplane operates mainly over land, a cross-country flight can tak
 ::: {.postit}
 **Chapter summary: special procedures and hazards**
 
-* **Visual look-out**: FLARM helps, but it does not see everything. Look outside 95% of the time. Scan the horizon in sectors. Before turning, always look towards the side of the turn.
-* **Crosswind**: aileron into wind on take-off so that the wing does not lift, opposite rudder to stay on the runway. On landing, crab all the way down final and line up with the rudder before touching down.
+* **Visual look-out**: between seeing another aircraft and starting to move out of the way, about 12.5 s go by; head-on, more than a kilometre. FLARM helps, but it does not see everything. Look outside 95% of the time. Scan the horizon in sectors. Before turning, always look towards the side of the turn.
+* **Crosswind**: aileron into wind on take-off so that the wing does not lift, opposite rudder to stay on the runway. On landing, crab all the way down final; before touching down, line the nose up with the rudder and lower the upwind wing with aileron, without letting the tip touch the ground.
 * **Mountain flying**: the false horizon. The peaks deceive you; if you use them as a reference, you will fly with the nose too high and stall. Your real horizon is the foot of the mountain or the valley.
 * **Icing and rain**: any contamination of the leading edge raises the stall speed. Add speed in the circuit and on the approach. If ice builds up, descend at once.
 * **Ditching**: if there is no other option, **wheel down** (the wheel slows the sailplane on contact and stops the cockpit diving), parallel to the waves and at minimum speed. As soon as the sailplane stops, get out: it sinks in seconds.

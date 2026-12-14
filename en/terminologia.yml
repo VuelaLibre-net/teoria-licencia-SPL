@@ -1775,5 +1775,47 @@
 - es: "habilitación de vuelo en nube"
   en: "cloud flying rating"
   origen: propuesta
-  libros: ["02", "03"]
+  libros: ["02", "03", "06"]
   nota: "SFCL.215; no es una habilitación instrumental. En España no se concede."
+- es: "declaración del operador"
+  en: "operator declaration"
+  origen: propuesta
+  libros: ["06"]
+  nota: "SAO.DEC.100."
+- es: "certificado de ruido"
+  en: "noise certificate"
+  origen: propuesta
+  libros: ["06"]
+- es: "remolque bajo"
+  en: "low tow"
+  origen: propuesta
+  libros: ["06"]
+- es: "nube rodillo"
+  en: "roll cloud"
+  origen: propuesta
+  libros: ["06"]
+- es: "factor de racha"
+  en: "gust factor"
+  origen: propuesta
+  libros: ["06"]
+  nota: "Racha menos viento medio; se suma la mitad a la velocidad de aproximación."
+- es: "ala baja (técnica de viento cruzado)"
+  en: "wing-low method"
+  origen: propuesta
+  libros: ["06"]
+- es: "ver y evitar"
+  en: "see and avoid"
+  origen: propuesta
+  libros: ["06"]
+- es: "tráfico mixto"
+  en: "mixed traffic"
+  origen: propuesta
+  libros: ["06"]
+- es: "cinta estática"
+  en: "static line"
+  origen: propuesta
+  libros: ["06"]
+- es: "rendijas direccionales (paracaídas)"
+  en: "steering slots"
+  origen: propuesta
+  libros: ["06"]

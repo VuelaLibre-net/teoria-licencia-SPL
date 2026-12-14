@@ -18,6 +18,18 @@ tarjetas:
       Look outside 95% of the time and scan the horizon in sectors.
     etiquetas: [Airmanship]
 
+  - id: ver-y-evitar-12-5-segundos
+    tipo: basica
+    anverso: How long does a pilot take to start moving out of the way after seeing another aircraft, and what distance is that head-on?
+    reverso: |
+      **About 12.5 seconds** (FAA AC 90-48E): recognising the aircraft,
+      realising it is on a collision course, deciding, moving the controls and
+      waiting for the sailplane to respond.
+
+      Two sailplanes head-on at 150 km/h close at 300 km/h (83 m/s): in
+      12.5 s they cover **more than 1 km**. Seen at 300 m, there is no margin.
+    etiquetas: [Safety]
+
   - id: esquivar-buitres
     tipo: basica
     anverso: On an imminent collision course with a **vulture**, over or under?
@@ -47,7 +59,8 @@ tarjetas:
       sailplane has a long span and low wing loading.**
 
       Never take off or land just behind a moving helicopter, and avoid areas
-      where one has recently been hovering.
+      where one has recently been hovering. On the ground, keep at least
+      **three rotor diameters** away.
     etiquetas: [Safety]
 
   - id: viento-cruzado-despegue-y-toma
@@ -56,8 +69,9 @@ tarjetas:
     reverso: |
       **Take-off**: aileron into wind so that the wing does not lift, opposite
       rudder to stay on the runway.
-      **Landing**: crab all the way down final and line up with the rudder
-      before touching down.
+      **Landing**: crab all the way down final; before touching down, line the
+      nose up with the rudder and lower the into-wind wing with aileron,
+      without letting the tip touch the ground.
 
   - id: horizonte-falso-en-montana
     tipo: basica
@@ -78,6 +92,18 @@ tarjetas:
       adding speed in the circuit and on the approach. If ice builds up,
       descend at once.
     etiquetas: [Safety]
+
+  - id: vuelo-en-nube-spl
+    tipo: basica
+    anverso: Can an SPL holder fly into a cloud?
+    reverso: |
+      **Only with the cloud flying rating** (SFCL.215): at least 30 hours as
+      PIC after the licence and a course at an ATO or DTO with at least 2 hours
+      of dual instrument instruction. In cloud, the engine must be stopped.
+
+      The sailplane must carry a variometer, an attitude or turn-and-slip
+      indicator, and a compass (SAO.IDE.105(b)).
+    etiquetas: [Regulation]
 
   - id: amerizaje
     tipo: basica
