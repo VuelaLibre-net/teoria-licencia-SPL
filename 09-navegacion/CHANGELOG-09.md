@@ -21,6 +21,10 @@ rompe la compilación.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.
+* **Glosario, FPL** — el servicio de control al VFR se da en clases C y D, porque la B no se usa en
+  España; la clase E por sí sola no exige plan de vuelo, radio ni autorización, pero una FPMZ pide
+  plan de vuelo, una RMZ radio y una TMZ transpondedor. Común a los libros 04, 07 y 09. Hallazgo
+  NOR-04 de la auditoría del libro 07 de diciembre de 2026.
 
 ### Cambiado
 
