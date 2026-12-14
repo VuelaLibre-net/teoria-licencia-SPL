@@ -1,12 +1,12 @@
 # Plan de vuelo ICAO (*ATS flight plan*)
 
-> El plan de vuelo (FPL) es mucho más que un trámite administrativo: es tu seguro de vida en los vuelos de distancia. En vuelo local no suele hacer falta, pero en cuanto decides alejarte del cono de seguridad de tu aeródromo se convierte en la única forma de que los servicios de búsqueda y rescate (SAR) sepan dónde buscarte si no regresas.
+> En los vuelos de distancia, el plan de vuelo (FPL) es tu seguro de vida. En vuelo local no suele hacer falta, pero en cuanto te alejas del cono de seguridad de tu aeródromo se convierte en la única forma de que los servicios de búsqueda y rescate (SAR) sepan dónde buscarte si no regresas.
 >
 >
 > En este capítulo aprenderás:
 >
 >
-> * **Cuándo es obligatorio el FPL** según SERA.4001 y su aplicación en España.
+> * **Cuándo es obligatorio el FPL** según las reglas del aire europeas (SERA) y su aplicación en España.
 > * **Las casillas clave del formulario de la OACI** (*ICAO*) para un planeador, incluida la información suplementaria (casilla 19).
 > * **Cómo abrir un plan de vuelo en el aire (AFIL)** con los centros de información de vuelo españoles.
 > * **Las particularidades de los motoveleros (TMG)** y la autonomía de combustible.
@@ -14,10 +14,10 @@
 
 ## ¿Cuándo es obligatorio?
 
-Según el reglamento **SERA.4001** (SERA (Standardised European Rules of the Air)) y su aplicación en España, un planeador necesita plan de vuelo en estos casos:
+Según las reglas del aire europeas (SERA, *Standardised European Rules of the Air*)^[Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.4001(b).] y su aplicación en España, un planeador necesita plan de vuelo en estos casos:
 
 * **Vuelos transfronterizos**: siempre que cruces una frontera internacional.
-* **Servicio de control**: el plan de vuelo es obligatorio para todo vuelo al que se preste servicio de control de tránsito aéreo —en España, **clases C y D**, porque la B no se usa— y cuando el origen o el destino sea un **aeródromo controlado**. Atención al matiz de la clase E: es espacio controlado, pero al VFR no se le presta allí servicio de control, así que la clase por sí sola no le exige plan de vuelo, radio ni autorización^[Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.4001(b).]. Otras cosas sí pueden exigírselos: una zona de radio obligatoria (RMZ) pide radio, y una de transpondedor obligatorio (TMZ), transpondedor^[SERA.6005.]; y plan de vuelo, cualquiera de los demás casos de esta lista.
+* **Servicio de control**: el plan de vuelo es obligatorio para todo vuelo al que se preste servicio de control de tránsito aéreo —en España, **clases C y D**, porque la B no se usa— y cuando el origen o el destino sea un **aeródromo controlado**. Atención a la clase E: es espacio controlado, pero allí no se presta servicio de control al VFR, así que la clase por sí sola no le exige plan de vuelo, radio ni autorización. Otras cosas sí pueden exigírselos: una zona de radio obligatoria (RMZ) pide radio; una de transpondedor obligatorio (TMZ), transpondedor^[SERA.6005.]; y cualquiera de los demás casos de esta lista, plan de vuelo.
 * **Cuando lo requiera la autoridad ATS**: en zonas o rutas designadas, para facilitar los servicios de información, alerta y SAR o la coordinación con unidades militares. En España son las **zonas de presentación obligatoria de plan de vuelo (FPMZ)**: entre ellas, las FIZ de Huesca, Burgos y Córdoba en horario AFIS, y los despegues y aterrizajes en Mallorca/Son Bonet. Consulta la lista vigente antes de planificar^[AIP España, ENR 1.10, «Zonas de presentación obligatoria de plan de vuelo (FPMZ)».].
 * **Vuelo VFR nocturno**: si el vuelo va a salir de las inmediaciones del aeródromo (caso excepcional en planeador).
 * **Vuelo de distancia**: no es obligatorio en espacio G (no controlado), pero sí muy recomendable: es lo que activa los servicios de alerta si no apareces.
@@ -32,10 +32,10 @@ Los plazos de presentación dependen de qué servicio pidas y de por dónde vaya
 
 ## Casillas clave para planeadores
 
-Rellenar un formulario de la OACI para un avión sin motor tiene sus peculiaridades (@fig-07-cap04-fpl-casillas):
+Rellenar un formulario de la OACI para un planeador tiene sus peculiaridades (@fig-07-cap04-fpl-casillas):
 
 * **Casilla 7 (identificación)**: la matrícula, sin guion: `ECABC` para el EC-ABC.
-* **Casilla 8 (reglas de vuelo y tipo de vuelo)**: la casilla lleva dos datos. Primero las **reglas de vuelo**: **V** (VFR) —aunque vueles en competición, legalmente eres un vuelo visual—. Después el **tipo de vuelo**: para un planeador deportivo, **G** (aviación general). Así que en la casilla 8 va **V** y **G**.
+* **Casilla 8 (reglas de vuelo y tipo de vuelo)**: la casilla lleva dos datos. Primero las **reglas de vuelo**: **V** (VFR), porque aunque vueles en competición, legalmente eres un vuelo visual. Después el **tipo de vuelo**: para un planeador deportivo, **G** (aviación general). Así que en la casilla 8 va **V** y **G**.
 * **Casilla 9 (tipo de aeronave y estela turbulenta)**: pon **GLID** (*glider*) y, tras una barra, la categoría de estela turbulenta: **L** (ligera, masa máxima de despegue de 7.000 kg o menos). Queda `GLID/L`.
 * **Casilla 10 (equipo)**: antes de la barra, la radio y la navegación: **N** si no llevas nada, o las letras de lo que llevas, como **V** (radio VHF) o **Y** (VHF con separación de canales de 8,33 kHz). Tras la barra, la vigilancia: **N** sin transpondedor, **C** si es de modos A y C, **S** si es de modo S con altitud e identificación. Por ejemplo, `VY/S`.
 * **Casilla 13 (salida)**: el indicador OACI de cuatro letras del aeródromo, o `ZZZZ` si no tiene, y pegada la hora prevista de fuera de calzos en UTC: `ZZZZ1030`.
@@ -80,7 +80,7 @@ Un plan de vuelo abierto y no cerrado dispara una operación SAR: helicópteros 
 * **Qué decir**: el aviso de llegada lleva cinco datos: identificación, aeródromo de salida, destino previsto (sólo si has aterrizado en otro sitio), lugar de llegada y hora de llegada. En un aeródromo con servicio ATS no hace falta si la torre te ha visto aterrizar.
 
 ::: {.callout-warning title="Seguridad"}
-Nunca te vayas a casa sin confirmar que tu plan de vuelo está cerrado. Si aterrizas fuera de campo, tu prioridad tras asegurar el avión es notificar tu estado y posición para evitar falsas alarmas SAR.
+Nunca te vayas a casa sin confirmar que tu plan de vuelo está cerrado. Si aterrizas fuera de campo, tu prioridad tras asegurar el planeador es notificar tu estado y posición para evitar falsas alarmas SAR.
 :::
 
 ::: {.postit}

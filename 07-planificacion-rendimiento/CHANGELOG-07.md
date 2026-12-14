@@ -127,6 +127,8 @@ rompe la compilación.
   más directas y «planeador» donde decía «avión». Capítulo 1: además, el CG se define como la
   media de los brazos ponderada por los pesos. Capítulo 2: el pie de la figura del viento explica
   de dónde sale la tangente. Capítulo 3: sin la fórmula «no es solo X, es Y» ni frases hechas.
+  Capítulo 4: SERA.4001 sale de la prosa a una sola nota al pie, y el párrafo de la clase E se
+  parte en frases más cortas.
 
 ## [1.0-rc.6] — 21 de noviembre de 2026
 
