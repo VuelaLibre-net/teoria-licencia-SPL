@@ -129,6 +129,10 @@ rompe la compilación.
   de dónde sale la tangente. Capítulo 3: sin la fórmula «no es solo X, es Y» ni frases hechas.
   Capítulo 4: SERA.4001 sale de la prosa a una sola nota al pie, y el párrafo de la clase E se
   parte en frases más cortas. Capítulo 5: entrada más directa y sin «método profesional».
+  Introducción: sin el «campo de un granjero» y con el recorrido de los cinco capítulos.
+* **Glosario, entradas propias del libro** — brazo de palanca, *datum*, momento y teoría MacCready
+  se reescriben en frases más llanas, con el convenio de signos del brazo, quién fija el *datum*
+  y cómo los momentos dan el CG. Las entradas comunes con otros libros no cambian.
 
 ## [1.0-rc.6] — 21 de noviembre de 2026
 
