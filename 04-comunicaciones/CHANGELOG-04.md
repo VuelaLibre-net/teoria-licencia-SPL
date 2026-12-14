@@ -23,6 +23,9 @@ rompe la compilación.
   aeródromo y las zonas de presentación obligatoria (FPMZ). La clase E por sí sola no exige plan
   de vuelo, radio ni autorización, pero sí una FPMZ, una RMZ o una TMZ. Como el glosario del FPL,
   hallazgo NOR-04 de la auditoría del libro 07 de diciembre de 2026.
+* **cap02, zonas de radio obligatoria (RMZ)** — las RMZ se ponían en sectores de clase E, F o G;
+  la F no se usa en España, así que quedan E o G. Y como la E es controlada, la radio de la RMZ
+  se explica como obligación que la clase no impone, no como radio en espacio no controlado.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.
