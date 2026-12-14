@@ -8,9 +8,11 @@
 >
 > * **Las configuraciones motorizadas**: sustentador (**turbo**), autolanzable y motovelero de turismo (TMG).
 > * **Los tipos de motor**: dos tiempos, cuatro tiempos y eléctricos (FES).
-> * **Los sistemas del motor de combustión**: encendido por magnetos, carburación y engelamiento, y combustible.
-> * **El mástil retráctil y las hélices** plegables o posicionables, y el paso de pala.
-> * **La gestión del motor en vuelo**: secuencia de arranque, alturas de decisión e instrumentación.
+> * **Qué licencia hace falta** para volar un motovelero o despegar por tus medios.
+> * **Los sistemas del motor de combustión**: encendido por magnetos, carburación y engelamiento, combustible, refrigeración, lubricación y mezcla.
+> * **El mástil retráctil y las hélices** plegables o posicionables, el paso de pala y la puesta en bandera.
+> * **Lo que el motor le hace a la célula**: bancada, cortafuegos, centro de gravedad y par de cabeceo.
+> * **La gestión del motor en vuelo**: secuencia de arranque, altura de decisión, enfriamiento antes de parar e instrumentación.
 
 El motor ha cambiado el vuelo sin motor: ha roto la dependencia absoluta de los medios de lanzamiento externos y ha aportado una red de seguridad frente a las tomas fuera de campo. A cambio, añade complejidad mecánica y nuevas responsabilidades al piloto.
 
@@ -22,6 +24,8 @@ No todos los motores cumplen la misma función:
 * **Autolanzable** (*self-launch*): un motor potente que permite despegar solo desde la pista. Alcanzada la altura deseada, se apaga y se guarda por completo.
 * **Motovelero de turismo (TMG)**: aeronaves con motor fijo (no escamoteable), como la Super Dimona, a medio camino entre el avión ligero y el planeador.
 
+La licencia también distingue. Con la SPL puedes volar planeadores con motor retráctil, pero despegar por tus medios es un método de lanzamiento más: hace falta haberse formado en él y mantener su recencia^[Reglamento de Ejecución (UE) 2018/1976, anexo III (Part-SFCL), SFCL.155.]. Para volar un TMG hay que extender las atribuciones con formación y una prueba de pericia en ese tipo de aeronave^[SFCL.150.]. El detalle está en el **Libro 1 — Derecho Aéreo y Procedimientos de Control de Tránsito Aéreo (ATC)**, capítulo 4.
+
 ## Tipos de motor
 
 1. **Motores de 2 tiempos**: muy habituales en sistemas escamoteables por su ligereza y su potencia. Necesitan mezcla de gasolina y aceite, y son más ruidosos y vibran más que los de 4 tiempos.
@@ -30,7 +34,7 @@ No todos los motores cumplen la misma función:
 
 ## Sistemas del motor de combustión
 
-Los motoveleros (TMG) y los autolanzables con motor de combustión añaden tres sistemas que el piloto debe entender, porque sus fallos tienen procedimientos propios.
+Los motoveleros (TMG) y los autolanzables con motor de combustión añaden sistemas que el piloto debe entender, porque sus fallos tienen procedimientos propios.
 
 ### Encendido: los magnetos
 
@@ -42,32 +46,54 @@ Como el magneto genera corriente por sí mismo, para detenerlo hay que poner a m
 
 ### Carburación y engelamiento
 
-Muchos motores alimentan los cilindros con un carburador. Al expandirse el aire y vaporizarse el combustible, la mezcla se enfría, y esa caída de temperatura puede congelar la humedad del aire dentro del carburador: es el *engelamiento del carburador*. El riesgo es mayor entre −7 °C y +21 °C con humedad alta, y su primer síntoma es una caída de RPM.
+Muchos motores alimentan los cilindros con un carburador. Al expandirse el aire y vaporizarse el combustible, la mezcla se enfría, y esa caída de temperatura puede congelar la humedad del aire dentro del carburador: es el *engelamiento del carburador*. El riesgo es mayor entre −7 °C y +21 °C con humedad alta, pero con aire muy húmedo puede aparecer también fuera de ese rango. Con hélice de paso fijo, el primer síntoma es una caída de RPM; con hélice de velocidad constante el regulador mantiene las RPM, y lo que cae es la presión de admisión (MAP).
 
-Para deshacerlo se usa la *calefacción del carburador*, que mete aire caliente del colector de escape. Resta potencia, así que se usa con criterio: nunca en el despegue, lo justo en tierra, en crucero solo si hay riesgo de engelamiento, y antes de reducir potencia en la aproximación.
+Para deshacerlo se usa la *calefacción del carburador*, que mete aire caliente del colector de escape. Resta potencia, así que se usa con criterio: nunca en el despegue, lo justo en tierra, en crucero solo si hay riesgo de engelamiento, y antes de reducir potencia en la aproximación. Al aplicarla, el motor suele perder un poco más y vibrar mientras el hielo se funde y el agua pasa por los cilindros; después recupera.
 
 ### Combustible
 
-Los motoveleros usan AVGAS (gasolina de aviación, con plomo) o MOGAS (gasolina de automoción), siempre el que indique el AFM. Antes de volar se drena una muestra para descartar agua o impurezas, que pueden parar el motor: el agua, más densa, se deposita en el fondo del *tester*. En cuanto a la cantidad, la norma (SAO.OP.120) exige combustible suficiente para completar el vuelo con seguridad; la práctica prudente es no despegar nunca con menos de 30-45 minutos de reserva.
+Los motoveleros usan AVGAS (gasolina de aviación: la 100LL lleva plomo y la UL91 no) o MOGAS (gasolina de automoción), siempre el que indique el AFM. Antes de volar se drena una muestra para descartar agua o impurezas, que pueden parar el motor: el agua, más densa, se deposita en el fondo del *tester*.
+
+En cuanto a la cantidad, si piensas usar el motor tienes que comprobar antes de salir que llevas combustible, o carga de batería, suficiente para completar el vuelo con seguridad^[Reglamento de Ejecución (UE) 2018/1976, anexo II (Part-SAO), SAO.OP.120(c).], y en vuelo debes vigilarlo a intervalos regulares para que nunca baje de lo necesario para aterrizar con seguridad^[SAO.OP.145.]. Con un pasajero a bordo no se reposta ni se recargan o cambian las baterías de propulsión^[SAO.OP.125.]. Lo que es «suficiente» depende del vuelo: en un TMG que navega a motor, lo prudente es aterrizar con 30-45 minutos de reserva; un sustentador o un FES tiene en total una autonomía de ese orden, así que su margen se mide en altura: el motor tiene que dejarte sobre un campo al que llegues planeando.
+
+### Refrigeración, lubricación y mezcla
+
+Los motores pequeños de los autolanzables y sustentadores se refrigeran por aire (aletas en los cilindros) o por líquido, con un radiador. En los dos casos, un ascenso largo a plena potencia y a poca velocidad es el momento de más calor y menos aire: de ahí que el AFM fije una velocidad de ascenso y unos límites de temperatura que hay que vigilar.
+
+El motor de dos tiempos se lubrica con el aceite que lleva la gasolina, mezclado en la proporción que manda el fabricante o dosificado por una bomba, según el motor; sin aceite, se gripa en segundos. El de cuatro tiempos lleva su propio aceite en un cárter o un depósito, y su nivel se comprueba en la inspección prevuelo.
+
+Algunos motores de cuatro tiempos tienen además un mando de mezcla: al subir, el aire es menos denso y la mezcla se enriquece, así que se empobrece en altura y se vuelve a enriquecer antes de descender o de dar potencia. Otros compensan la altitud por sí solos y no lo llevan. El AFM dice cuál es tu caso.
 
 ## La hélice y el mástil (pylon)
 
-En la mayoría de los autolanzables, el motor va montado en un mástil retráctil (*pylon*) detrás del piloto.
+En la mayoría de los autolanzables, el motor va montado en un mástil retráctil (*pylon*) detrás del piloto (@fig-08-cap10-motor-retractil).
 
 * **Hélices retráctiles**: las palas se paran en una posición vertical precisa (con un sensor de posición o un tope mecánico) para poder guardarse dentro del fuselaje.
 * **Hélices plegables (FES)**: en el morro, la fuerza centrífuga las abre al girar y la presión del aire las pliega contra el fuselaje cuando el motor se detiene.
 
 Según el paso de pala, la hélice puede ser de *paso fijo* (el ángulo de pala no cambia: sencilla y robusta) o de *paso variable / velocidad constante* (un regulador ajusta el ángulo: paso corto y más RPM para el despegue, paso largo para el crucero eficiente).
 
+Muchos TMG van más lejos: con el motor parado, la hélice se pone en *bandera*, con las palas alineadas con la corriente. Una hélice parada de través frena mucho, y en bandera el motovelero recupera buena parte de su planeo.
+
+### Lo que el motor le hace a la célula
+
+Un motor no es sólo un peso más. Va sujeto a una *bancada* que reparte sus esfuerzos y sus vibraciones por la estructura, y un *mamparo cortafuegos* lo separa de la cabina y del combustible. Al sacar el mástil, el motor sube y se desplaza un poco, y con él el centro de gravedad: el AFM ya lo tiene en cuenta en los límites de centrado. Y como la hélice tira muy por encima del centro de gravedad, dar potencia baja el morro y cortarla lo levanta. Ese par de cabeceo hay que tenerlo previsto con la mano en la palanca en cada cambio de potencia, y sobre todo en el despegue.
+
 ## Gestión y operación del motor
 
 Manejar el motor de un planeador exige disciplina. La secuencia de arranque (extracción, apertura de puertas, encendido de la bomba de combustible, arranque) tiene que estar perfectamente memorizada.
+
+Sacar el motor y arrancarlo consume altura, así que el AFM fija una altura mínima sobre el terreno para intentarlo: suele estar en torno a 300 m AGL en los motores de combustión retráctiles, y algo más en algunos tipos. Los FES, que arrancan al instante, admiten menos. Por debajo de esa altura, o si el motor no arranca al primer intento, olvídate de él y vuela el aterrizaje en el campo que ya habías elegido; el procedimiento se estudia en el **Libro 6 — Procedimientos operativos**, capítulo 2.
 
 ::: {.callout-warning title="Seguridad"}
 Con el motor extraído, la relación de planeo cae en picado por la resistencia del mástil. Si el motor no arranca tras sacarlo, tienes que estar a altura suficiente para hacer la toma de emergencia con el motor fuera, o para retraerlo a tiempo. Elige siempre el campo antes de intentar el arranque: el motor es el plan B, nunca el plan A.
 :::
 
-![Planeadores con motor y motor retráctil en posición de funcionamiento.](imagenes/08-cap10-motor-retractil.jpg){#fig-08-cap10-motor-retractil}
+![Planeadores con motor y motor retráctil en posición de funcionamiento](imagenes/08-cap10-motor-retractil.jpg){#fig-08-cap10-motor-retractil fig-alt="Dos fotos: a la izquierda, un motovelero con el motor y la hélice en el morro volando sobre colinas; a la derecha, un planeador con el motor retráctil desplegado sobre un mástil detrás de la cabina."}
+
+Tras una subida a plena potencia el motor está muy caliente. Si lo cortas de golpe y lo dejas parado al viento del planeo, las culatas se enfrían mucho más deprisa que el resto, y esa contracción desigual puede agrietarlas o deformarlas: es el *enfriamiento brusco* (*shock cooling*). Se evita reduciendo la potencia poco a poco y dejando el motor unos instantes al ralentí antes de pararlo, como indique el AFM. Ya parado, muchos AFM piden esperar un poco con el mástil fuera antes de guardarlo, para no encerrar el calor en el fuselaje de composite.
+
+Antes de retraerlo, la hélice tiene que estar frenada y en su posición de guardado, vertical. El espejo retrovisor permite comprobarlo: una pala mal colocada puede golpear las puertas del alojamiento o el fuselaje.
 
 ## Instrumentación y combustible
 
@@ -77,10 +103,12 @@ La unidad de control electrónica (como el ILEC) gestiona las RPM y las temperat
 ::: {.postit}
 **Resumen del capítulo: motoveleros y sistemas retráctiles**
 
-* **Complejidad**: un motor añade peso, complejidad y modos de fallo. El arranque en vuelo consume altura; por eso la cota mínima para intentarlo son 300 m (ver **Libro 6 — Procedimientos operativos**, capítulo 2).
+* **Complejidad**: un motor añade peso, complejidad y modos de fallo. Para despegar por tus medios hay que haberse formado en el autolanzamiento; para volar un TMG, extender las atribuciones de la licencia (ver **Libro 1**, capítulo 4).
+* **Altura de arranque**: el arranque en vuelo consume altura, así que el AFM fija una altura mínima sobre el terreno, en torno a 300 m AGL en los retráctiles de combustión (ver **Libro 6 — Procedimientos operativos**, capítulo 2).
 * **Fallo de arranque**: ten siempre un campo elegido antes de intentar arrancar. Si el motor no sale o no prende, te queda un planeador con un "freno de aire" gigante (el pilón): el planeo se reduce a la mitad.
-* **Shock cooling**: no pares el motor de golpe tras una subida a plena potencia. Déjalo enfriar al ralentí, o planeando con el motor fuera unos minutos, para evitar grietas en la culata.
-* **Hélice**: asegúrate de que está frenada y vertical antes de retraer. El espejo es tu amigo. Paso fijo o paso variable (velocidad constante), según el modelo.
-* **Motor de combustión**: el encendido por magnetos es independiente de la batería (para pararlo, se pone a masa el primario). Vigila el engelamiento del carburador (−7 a +21 °C con humedad; primer síntoma, caída de RPM) y drena el combustible antes de volar.
+* **Enfriamiento brusco (*shock cooling*)**: tras una subida a plena potencia, reduce poco a poco y deja el motor al ralentí antes de pararlo. Ya parado, espera lo que diga el AFM antes de guardarlo.
+* **Hélice**: asegúrate de que está frenada y vertical antes de retraer. El espejo es tu amigo. Paso fijo o paso variable (velocidad constante), según el modelo; en muchos TMG, en bandera para planear.
+* **Célula**: la hélice tira por encima del centro de gravedad: dar potencia baja el morro y cortarla lo levanta.
+* **Motor de combustión**: el encendido por magnetos es independiente de la batería (para pararlo, se pone a masa el primario). Vigila el engelamiento del carburador (sobre todo entre −7 y +21 °C con humedad; primer síntoma, caída de RPM, o de MAP con hélice de velocidad constante), drena una muestra de combustible antes de volar y comprueba que llevas combustible o batería suficientes.
 :::
 

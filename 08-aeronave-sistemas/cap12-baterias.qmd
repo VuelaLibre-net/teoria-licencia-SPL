@@ -6,7 +6,8 @@
 > En este capítulo aprenderás:
 >
 >
-> * **Los tipos de batería**: plomo-ácido (gel/AGM) y litio (LiFePO4), con sus ventajas y sus precauciones.
+> * **Los tipos de batería**: plomo-ácido (gel/AGM) y litio (LiFePO4), con sus voltajes, sus ventajas y sus trampas.
+> * **Las baterías de propulsión** de los motores eléctricos, y lo que exige la norma con ellas.
 > * **La fijación de la batería**: por qué la certificación exige soportes a prueba de impacto.
 > * **La gestión de la energía en vuelo**: amperios-hora, consumos y el efecto del frío.
 > * **La protección del sistema**: fusibles y disyuntores.
@@ -18,7 +19,21 @@ El planeador vuela sin motor, pero no sin electricidad. La radio, el transponded
 En la aviación de recreo predominan dos tecnologías:
 
 * **Plomo-ácido (gel/AGM)**: las más comunes por su bajo coste y su fiabilidad. Van selladas y no necesitan mantenimiento, pero pesan lo suyo (entre 2,5 y 4 kg por unidad).
-* **Litio (LiFePO4)**: mucho más ligeras y con una descarga más plana (mantienen el voltaje casi hasta el final). A cambio, piden cargadores específicos y un manejo cuidadoso para evitar incendios por cortocircuito.
+* **Litio-ferrofosfato (LiFePO4)**: mucho más ligeras y con una descarga más plana. Es la química de litio más estable, la que menos riesgo de incendio tiene, pero exige su propio cargador.
+
+Las dos se gestionan de forma distinta (@tbl-08-cap12-baterias). La de plomo avisa: su voltaje baja poco a poco a medida que se descarga, y el voltímetro de cabina te dice cuánto te queda. La LiFePO4 no avisa: mantiene casi el mismo voltaje desde llena hasta casi vacía, y cuando se agota su electrónica de protección (BMS) la desconecta de golpe. Toda la aviónica se apaga a la vez, sin aviso previo. Con una LiFePO4, la cuenta de lo que te queda la llevas tú, por horas de uso y consumo.
+
+| | Plomo-ácido (gel/AGM) | LiFePO4 |
+|---|---|---|
+| Voltaje llena | 12,6–12,8 V | unos 13,3 V, nominal 12,8 V |
+| Voltaje descargada | 11,8–12,0 V | cae de golpe al final, y el BMS corta |
+| El voltímetro dice lo que queda | Sí | No: la curva es plana |
+| Lo que la estropea | Guardarla descargada o descargarla a fondo: se sulfata, y eso no tiene arreglo | Cargarla por debajo de 0 °C, o con un cargador de plomo con modo de desulfatación |
+| Peso típico | 2,5–4 kg | menos de la mitad |
+
+: Plomo-ácido frente a LiFePO4, para una batería de 12 V. Los valores exactos son los del fabricante de cada batería {#tbl-08-cap12-baterias}
+
+Con cualquiera de las dos, un cortocircuito sin fusible puede quemar el cableado: las dos dan mucha corriente de golpe.
 
 ## Ubicación y seguridad estructural
 
@@ -27,37 +42,47 @@ La batería suele ir en la sección central del fuselaje, detrás del piloto, o 
 Por su densidad de peso, su fijación es un punto crítico de inspección. Una batería mal sujeta se convierte en un proyectil mortal en un aterrizaje brusco o un accidente.
 
 ::: {.callout-important title="Normativa"}
-**CS 22.561(d)** exige que la estructura de soporte retenga cualquier masa que pueda lesionar a un ocupante si se suelta en un aterrizaje de emergencia, soportando las fuerzas de inercia últimas de **CS 22.561(b)(1)**: 15g hacia delante, 9g hacia abajo, 7,5g hacia arriba y 6g lateral. No sujetes nunca la batería con gomas elásticas ni montajes improvisados: usa los soportes o cinchas aprobados por el fabricante y comprueba su firmeza en cada inspección prevuelo.
+**CS 22.561(d)** exige que la estructura de soporte retenga cualquier masa que pueda lesionar a un ocupante si se suelta en un aterrizaje de emergencia, soportando las fuerzas de inercia últimas de **CS 22.561(b)(1)**: 15 g hacia delante, 9 g hacia abajo, 7,5 g hacia arriba y 6 g lateral. No sujetes nunca la batería con gomas elásticas ni montajes improvisados: usa los soportes o cinchas aprobados por el fabricante y comprueba su firmeza en cada inspección prevuelo.
 :::
 
 ## Gestión de la energía en vuelo
 
 La capacidad se mide en amperios-hora (Ah). Una batería de 12 Ah puede alimentar, en teoría, un equipo que consuma 1 amperio durante 12 horas.
 
-Pero el rendimiento cae mucho con el frío: a 0 °C te queda en torno al 80 % de la capacidad nominal. Si planeas un vuelo largo en altura, despega con las baterías al 100 %.
+Haz la cuenta con tu cabina. Un variómetro electrónico, el FLARM, la radio en escucha y el transpondedor pueden consumir juntos en torno a 1,5 A: una batería de 12 Ah daría unas 8 horas en teoría, y bastante menos en la práctica, con una batería que ya tiene unos años y cada vez que transmites.
 
-Y si vas a volar en nubes (con la habilitación correspondiente), no despegues sin las baterías prácticamente llenas: sin referencias visuales, tus instrumentos son lo único que te mantiene con las alas niveladas, y quedarte sin energía dentro de una nube es una emergencia mayor. La norma no fija un porcentaje concreto; la gestión de la energía disponible es responsabilidad tuya (SAO.OP.145 en los motorizados).
+Y el rendimiento cae mucho con el frío: a 0 °C te queda en torno al 80 % de la capacidad nominal, y a −20 °C, en una onda alta, bastante menos. Si planeas un vuelo largo en altura, despega con las baterías al 100 %.
+
+Y si vas a volar en nubes (con la habilitación correspondiente), no despegues sin las baterías prácticamente llenas: sin referencias visuales, tus instrumentos son lo único que te mantiene con las alas niveladas, y quedarte sin energía dentro de una nube es una emergencia mayor. La norma no fija un porcentaje concreto: la gestión de la energía disponible es responsabilidad tuya.
+
+### Baterías de propulsión
+
+Los motores eléctricos (FES y autolanzables eléctricos) llevan además un paquete de baterías de propulsión, mucho mayor, casi siempre de litio-ion o de polímero de litio. Esas químicas sí arden con facilidad si se dañan, se cargan mal o se calientan, y por eso tienen sus propias instrucciones de carga, de almacenamiento y de inspección en el AFM.
+
+Para la norma, la carga de esas baterías es como el combustible. Si piensas usar el motor, tienes que comprobar antes de salir que basta para completar el vuelo con seguridad^[Reglamento de Ejecución (UE) 2018/1976, anexo II (Part-SAO), SAO.OP.120(c).], y en vuelo debes vigilar a intervalos regulares que no baja de lo necesario para aterrizar con seguridad^[SAO.OP.145.]. Con un pasajero a bordo, no se recargan ni se cambian^[SAO.OP.125(b).].
 
 ## Protección del sistema: fusibles
 
-Todo el sistema eléctrico tiene que ir protegido para evitar incendios.
+Todo el sistema eléctrico tiene que ir protegido para evitar incendios (@fig-08-cap12-sistema-electrico).
 
-* **Fusibles**: se instalan lo más cerca posible del terminal positivo de la batería. Un valor típico en planeadores es de 5 amperios, aunque el correcto es siempre el que indique el esquema eléctrico de tu aeronave.
-* **Disyuntores (breakers)**: en planeadores con motor, por el alto consumo del arranque, se usan disyuntores que pueden rearmarse en vuelo.
+* **Fusible principal**: lo más cerca posible del terminal positivo de la batería. El tramo de cable sin proteger, entre la batería y el primer fusible o el interruptor general, se limita normalmente a medio metro como mucho^[Especificaciones de certificación CS-22 de EASA, AMC 22.1365(c).]. Un valor típico en planeadores es de 5 amperios, aunque el correcto es siempre el que indique el esquema eléctrico de tu aeronave.
+* **Un fusible por equipo**: cada equipo lleva su propia protección, y ninguna puede proteger más de un circuito esencial para la seguridad del vuelo^[CS 22.1365(b).]. Así, un cortocircuito en la radio no te deja sin variómetro.
+* **Disyuntores (breakers)**: hacen lo mismo que los fusibles, pero se rearman con un botón, sin recambio. Son habituales en los motorizados y en los planeadores con mucha aviónica.
 
 ::: {.callout-tip title="Regla de oro"}
-Lleva siempre fusibles de repuesto en el bolsillo de la cabina. Si uno se funde en vuelo, cámbialo una vez. Si vuelve a fundirse, desconecta el equipo afectado: tienes un cortocircuito serio que puede acabar en fuego eléctrico.
+Lleva siempre fusibles de repuesto en el bolsillo de la cabina. Si uno se funde en vuelo, apaga el equipo y cámbialo una vez, por otro del mismo amperaje, nunca mayor. Si vuelve a fundirse, desconecta el equipo afectado: tienes un cortocircuito serio que puede acabar en fuego eléctrico.
 :::
 
-![Diagrama del sistema eléctrico básico y ubicación de la batería](imagenes/08-cap12-sistema-electrico.jpg){#fig-08-cap12-sistema-electrico}
+![Sistema eléctrico básico y ubicación de la batería *(CORREGIR: el bus positivo va directo a masa junto a cada instrumento, un cortocircuito; cada equipo debe ir entre su fusible y masa. La radio marca frecuencias fuera de la banda aeronáutica, como 170.00 y 152.00, y las flechas del mazo van al revés)*](imagenes/08-cap12-sistema-electrico.jpg){#fig-08-cap12-sistema-electrico fig-alt="Esquema eléctrico: batería, fusible principal e interruptor maestro alimentan un bus de distribución con un fusible por equipo hacia el variómetro, el GPS y la radio. Abajo, un planeador en corte con la batería detrás del asiento y el mazo de cables hacia el tablero." .corregir}
 
 ::: {.postit}
 **Resumen del capítulo: baterías y sistema eléctrico**
 
-* **Tipos**: plomo-ácido/gel (pesadas, robustas, baratas) frente a LiFePO4 (ligeras, voltaje constante, cargador específico).
-* **Fusibles**: imprescindibles. Lo más cerca posible del borne de la batería. Un cortocircuito en vuelo sin fusible es fuego en cabina en segundos.
-* **Efecto del frío**: las baterías pierden capacidad de golpe con el frío. Una que parece llena en tierra puede morirse rápido en onda a -20 ºC.
+* **Tipos**: plomo-ácido/gel (pesadas, robustas, baratas; el voltímetro dice lo que queda) frente a LiFePO4 (ligeras, voltaje constante y corte súbito al agotarse; nunca se cargan bajo 0 °C).
+* **Propulsión**: las baterías de los motores eléctricos son como el combustible: suficientes para el vuelo, vigiladas en vuelo y sin recargarlas ni cambiarlas con un pasajero a bordo.
+* **Fusibles**: imprescindibles. El principal, lo más cerca posible del borne de la batería, y uno por equipo. Un cortocircuito en vuelo sin fusible es fuego en cabina en segundos. Para cambiarlo, equipo apagado y el mismo amperaje.
+* **Efecto del frío**: las baterías pierden capacidad de golpe con el frío. Una que parece llena en tierra puede morirse rápido en onda a −20 °C.
 * **Vuelo en nubes**: despega con las baterías prácticamente llenas. Sin referencias visuales, los instrumentos son tu vida, y ninguna norma te salvará de una batería vacía dentro de una nube.
-* **Fijación**: la batería es un proyectil de varios kilos. Su soporte debe aguantar 15g hacia delante (CS 22.561). Comprueba que su "cinturón de seguridad" está apretado y bloqueado antes de cada vuelo.
+* **Fijación**: la batería es un proyectil de varios kilos. Su soporte debe aguantar 15 g hacia delante (CS 22.561). Comprueba que su "cinturón de seguridad" está apretado y bloqueado antes de cada vuelo.
 :::
 

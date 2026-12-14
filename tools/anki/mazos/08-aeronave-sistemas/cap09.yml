@@ -13,18 +13,27 @@ tarjetas:
     tipo: basica
     anverso: ¿De quién es la **inspección diaria** y qué incluye?
     reverso: |
-      **Del piloto.**
+      **Del piloto al mando.** La hace él u otra persona cualificada, sin
+      taller ni certificado.
 
       Presión de ruedas, estado del gancho de remolque, bisagras de mandos, y
       limpieza de pitot y estáticas.
+
+      *Fundamento: Part-ML, ML.A.201(d).*
 
   - id: cofa-vs-arc
     tipo: basica
     anverso: Diferencia entre **CofA** y **ARC**.
     reverso: |
-      **El CofA es vitalicio; el ARC dura un año.**
+      **El CofA certifica que ese planeador concreto se ajusta a su diseño
+      aprobado, y se expide por un período ilimitado. El ARC es la revisión
+      periódica y dura un año.**
 
-      Sin ARC en vigor, el avión no vuela.
+      El CofA sigue valiendo mientras el planeador siga aeronavegable y
+      conserve su matrícula. Sin ARC en vigor, no se vuela. El que aprueba el
+      modelo es el certificado de tipo.
+
+      *Fundamento: Part-21, 21.A.181(a).*
 
   - id: prorrogas-del-arc
     tipo: basica
@@ -34,7 +43,8 @@ tarjetas:
       gestionado la aeronavegabilidad sin interrupción** desde que se expidió el
       ARC y el mantenimiento lo han hecho organizaciones aprobadas.
 
-      Tras esas dos prórrogas, revisión de aeronavegabilidad completa.
+      Las tareas del piloto-propietario no rompen esa cadena. Tras esas dos
+      prórrogas, revisión de aeronavegabilidad completa.
 
       *Fundamento: Part-ML, ML.A.902.*
     etiquetas: [Normativa]
@@ -43,24 +53,50 @@ tarjetas:
     tipo: basica
     anverso: ¿Cuál es el mínimo de inspección si el AMP se basa en el Programa Mínimo de Part-ML?
     reverso: |
-      **Una inspección anual** (**ML.A.302**). El límite de 100 h, lo que
-      antes se cumpla, sólo se añade en el motovelero de turismo (TMG).
+      **Una inspección anual**, con un mes de tolerancia. El límite de 100 h,
+      lo que antes se cumpla, sólo se añade en el motovelero de turismo (TMG),
+      con un mes o 10 h de tolerancia.
 
       La frecuencia concreta la fija el AMP según el fabricante, pero nunca
       puede ser menos restrictiva que ese suelo.
+
+      *Fundamento: Part-ML, ML.A.302(d).*
     etiquetas: [Normativa]
+
+  - id: quien-firma-el-crs
+    tipo: basica
+    anverso: ¿Quién puede firmar el **certificado de aptitud para el servicio** (CRS) tras un mantenimiento?
+    reverso: |
+      **Una organización de mantenimiento aprobada, personal certificador
+      independiente o, en sus tareas, el piloto-propietario.**
+
+      El personal certificador lleva una licencia Part-66 de categoría L.
+
+      *Fundamento: Part-ML, ML.A.801.*
+    etiquetas: [Normativa]
+
+  - id: cuando-obliga-un-sb
+    tipo: basica
+    anverso: ¿Cuándo pasa a ser obligatorio un **boletín de servicio** (SB)?
+    reverso: |
+      **Cuando una AD lo impone o cuando se incorpora al AMP.**
+
+      Por sí solo, es una recomendación del fabricante.
 
   - id: mantenimiento-piloto-propietario
     tipo: basica
     anverso: ¿Quién puede firmar las tareas de **mantenimiento de piloto-propietario**?
     reverso: |
-      **El propietario o copropietario legal con licencia de piloto válida**, y
-      sólo las tareas sencillas que la norma enumera.
+      **El propietario o copropietario con licencia válida para la clase o el
+      tipo, o el socio designado de un aeroclub sin ánimo de lucro que figure
+      como propietario u operador.** No vale en operaciones comerciales
+      declaradas (DEC).
 
-      Todas quedan registradas y firmadas en el Diario de la Aeronave, con el
-      número de licencia.
+      Sólo tareas sencillas que no caigan en las exclusiones del apéndice II. Se
+      cierran con un CRS (datos de mantenimiento, fecha, identidad, firma y
+      licencia), y se avisa a la CAMO o CAO contratada en 30 días como máximo.
 
-      *Fundamento: Part-ML, ML.A.803 y su Apéndice II.*
+      *Fundamento: Part-ML, ML.A.803 y su apéndice II.*
     etiquetas: [Normativa]
 
   - id: reporte-de-defectos
@@ -69,6 +105,11 @@ tarjetas:
     reverso: |
       **Porque el siguiente piloto puede no verlo y matarse** — un cable de
       timón deshilachado, por ejemplo.
+
+      Lo que pone seriamente en peligro la seguridad se repara antes de volar;
+      lo demás puede aplazarse, pero queda anotado en los registros.
+
+      *Fundamento: Part-ML, ML.A.403.*
 
 
 # ==========================================================================

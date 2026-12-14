@@ -15,8 +15,9 @@ tarjetas:
     reverso: |
       **Elegir el campo.**
 
-      El motor es el plan B, nunca el plan A. La cota mínima para intentarlo son
-      **300 m**.
+      El motor es el plan B, nunca el plan A. La altura mínima para intentarlo
+      la fija el AFM sobre el terreno: en torno a **300 m AGL** en los
+      retráctiles de combustión.
     etiquetas: [Seguridad]
 
   - id: pilon-como-freno-de-aire
@@ -30,12 +31,13 @@ tarjetas:
 
   - id: shock-cooling
     tipo: basica
-    anverso: ¿Qué es el **shock cooling** y cómo se evita?
+    anverso: ¿Qué es el **enfriamiento brusco** (*shock cooling*) y cómo se evita?
     reverso: |
-      **El agrietamiento de la culata por parar el motor de golpe tras una
-      subida a plena potencia.**
+      **Un enfriamiento tan rápido de las culatas que su contracción desigual
+      puede agrietarlas.** Pasa al cortar de golpe un motor muy caliente.
 
-      Déjalo enfriar al ralentí, o planeando con el motor fuera unos minutos.
+      Reduce la potencia poco a poco y déjalo unos instantes al ralentí antes de
+      pararlo. Ya parado, espera lo que diga el AFM antes de guardarlo.
 
   - id: helice-antes-de-retraer
     tipo: basica
@@ -56,15 +58,79 @@ tarjetas:
 
   - id: engelamiento-de-carburador
     tipo: basica
-    anverso: ¿En qué rango aparece el **engelamiento de carburador** y cuál es el primer síntoma?
+    anverso: ¿Cuándo es mayor el riesgo de **engelamiento de carburador** y cuál es el primer síntoma?
     reverso: |
-      **Entre −7 y +21 ºC con humedad**, y el primer síntoma es la **caída de
-      RPM**.
+      **Entre −7 y +21 °C con humedad alta**, aunque con aire muy húmedo puede
+      aparecer fuera de ese rango.
+
+      Con hélice de paso fijo, **caída de RPM**; con hélice de velocidad
+      constante, **caída de la presión de admisión (MAP)**.
 
   - id: drenar-combustible
     tipo: basica
     anverso: ¿Qué se hace con el combustible antes de volar un motorizado?
-    reverso: "**Drenarlo**, para eliminar agua y sedimentos."
+    reverso: |
+      **Drenar una muestra** para descartar agua e impurezas.
+
+      El agua, más densa, se va al fondo del *tester*.
+
+  - id: combustible-suficiente-sao-op
+    tipo: basica
+    anverso: Si piensas usar el motor, ¿qué tienes que comprobar con el combustible o la batería, antes y durante el vuelo?
+    reverso: |
+      **Antes, que basta para completar el vuelo con seguridad; en vuelo, a
+      intervalos regulares, que nunca baja de lo necesario para aterrizar con
+      seguridad.**
+
+      Con un pasajero a bordo no se reposta ni se recargan o cambian las
+      baterías de propulsión.
+
+      *Fundamento: Part-SAO, SAO.OP.120(c), SAO.OP.125 y SAO.OP.145.*
+    etiquetas: [Normativa]
+
+  - id: reserva-tmg-y-sustentador
+    tipo: basica
+    anverso: ¿Tiene sentido exigir 30-45 minutos de reserva de combustible a un sustentador o a un FES?
+    reverso: |
+      **No: es la reserva prudente de un TMG que navega a motor.**
+
+      Un sustentador o un FES tiene una autonomía total de ese orden; su margen
+      se mide en altura, sobre un campo alcanzable en planeo.
+
+  - id: par-de-cabeceo-del-mastil
+    tipo: basica
+    anverso: En un autolanzable con el motor en el mástil, ¿qué hace el morro al dar potencia y al cortarla?
+    reverso: |
+      **Al dar potencia baja; al cortarla, sube.**
+
+      La hélice tira muy por encima del centro de gravedad.
+
+  - id: helice-en-bandera
+    tipo: basica
+    anverso: ¿Para qué se pone la hélice de un TMG **en bandera**?
+    reverso: |
+      **Para planear con el motor parado: las palas, alineadas con la corriente,
+      apenas frenan.**
+
+  - id: mando-de-mezcla
+    tipo: basica
+    anverso: Con un mando de mezcla, ¿qué se hace al subir y por qué?
+    reverso: |
+      **Empobrecerla**, porque el aire es menos denso y la mezcla se enriquece.
+      Se vuelve a enriquecer antes de descender o de dar potencia.
+
+  - id: licencia-tmg-y-autolanzamiento
+    tipo: basica
+    anverso: Con la SPL, ¿puedes volar un TMG y despegar por tus medios en un autolanzable?
+    reverso: |
+      **El TMG exige extender las atribuciones** con formación y prueba de
+      pericia en TMG.
+
+      **El autolanzamiento es un método de lanzamiento más**: hace falta haberse
+      formado en él y mantener su recencia.
+
+      *Fundamento: Part-SFCL, SFCL.150 y SFCL.155.*
+    etiquetas: [Normativa]
 
 
 # ==========================================================================

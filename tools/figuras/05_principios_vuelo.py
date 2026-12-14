@@ -9,7 +9,11 @@ gráficos que «se construyen desde datos verificables».
 * `05-cap02-factor-de-carga-alabeo`: n = 1/cos φ (TEC-02). La figura anterior
   ponía los 2 g en 54° y llegaba a 100°.
 * `05-cap05-diagrama-vn`: envolvente CS-22, categoría U (TEC-05). La anterior
-  era la Fig. 5-17 del FAA Glider Flying Handbook, en mph y con erratas.
+  era la Fig. 5-17 del FAA Glider Flying Handbook, en mph y con erratas. El
+  libro 08 la usa también, en su cap02 (TEC-02 de su auditoría de diciembre de
+  2026, que tenía la misma lámina de la FAA): el script deja una copia con el
+  nombre `08-cap02-diagrama-vn.png` (ver `COPIAS`), para que las dos no se
+  separen nunca.
 
 ⚠️ **De dónde sale cada cifra.**
 * Factores de carga del V-n: CS 22.337 (mínimos de certificación, categoría U):
@@ -34,6 +38,7 @@ Uso:
     python3 tools/figuras/05_principios_vuelo.py [--lang en] [nombre ...]
 """
 
+import shutil
 import sys
 from pathlib import Path
 
@@ -53,6 +58,14 @@ DESTINOS = {
     "en": RAIZ / "en" / "05-principles-of-flight" / "imagenes",
 }
 IDIOMA = "es"
+
+# Figuras que otro libro usa tal cual. Se copian al guardarlas: editar sólo aquí.
+COPIAS = {
+    "05-cap05-diagrama-vn.png": {
+        "es": RAIZ / "08-aeronave-sistemas" / "imagenes" / "08-cap02-diagrama-vn.png",
+        "en": RAIZ / "en" / "08-aircraft-general-knowledge" / "imagenes" / "08-cap02-diagrama-vn.png",
+    },
+}
 
 
 def t(es, en):
@@ -361,6 +374,10 @@ def main(argv):
             raise SystemExit(f"No conozco «{nombre}». Disponibles: {', '.join(FIGURAS)}")
         ruta = FIGURAS[nombre]()
         print(f"✓ {ruta.name} ({ruta.stat().st_size / 1024:.0f} KB)")
+        copia = COPIAS.get(ruta.name, {}).get(IDIOMA)
+        if copia:
+            shutil.copyfile(ruta, copia)
+            print(f"  ↳ copia en {copia.relative_to(RAIZ)}")
 
 
 if __name__ == "__main__":

@@ -1,17 +1,32 @@
 # Equipo de evacuación de emergencia (*emergency bail-out aid*)
 
 
-> Si el vuelo termina mal y lejos de casa, tu supervivencia depende de lo que llevabas puesto y de lo que cargaste en el fuselaje antes de despegar.
+> Si el vuelo termina mal, salir de la cabina a tiempo depende de cómo está hecha y de que sepas usarla; y si termina lejos de casa, tu supervivencia depende de lo que llevabas puesto y de lo que cargaste en el fuselaje antes de despegar.
 >
 >
 > En este capítulo aprenderás:
 >
 >
+> * **Las ayudas a la evacuación**: la cúpula que se desprende limpia, el gancho Röger, los asideros, el NOAH y la salida con el planeador volcado.
 > * **Las balizas de localización**: ELT fijo y PLB portátil, y por qué deben emitir en 406 MHz.
 > * **Los sistemas de oxígeno**: flujo continuo y EDS, y cuándo exige la norma usarlos.
 > * **El kit de supervivencia esencial** para vuelos de montaña o sobre zonas despobladas.
 
 En una situación extrema, el equipo de emergencia y tu capacidad de supervivencia deciden si el rescate sale bien. Ir preparado para lo peor es lo que te permite volar tranquilo.
+
+## Ayudas a la evacuación de emergencia
+
+Saltar de un planeador fuera de control es más difícil de lo que parece en el papel: la cúpula tiene que salir sin golpearte, y con 3 o 4 g encima cuesta incluso levantarse del asiento. Por eso CS-22 exige a la cabina varias ayudas, y algunos fabricantes van más allá.
+
+* **Una cúpula que sale limpia.** La cabina tiene que permitir una salida rápida y sin estorbos con el paracaídas puesto, en vuelo y también en tierra^[Especificaciones de certificación CS-22 de EASA, CS 22.807(a).]. La cúpula tiene que poder abrirse o desprenderse a cualquier velocidad hasta la V~DF~, la máxima demostrada en los ensayos en vuelo, con uno o dos mandos como mucho y un esfuerzo de entre 5 y 15 daN^[CS 22.807(b) a (d).]. Muchos planeadores llevan además un *gancho Röger* en el extremo trasero de la cúpula: al desprenderla, le hace un instante de bisagra, de modo que el aire levanta primero la parte delantera y la cúpula sale girando hacia arriba, lejos de la cabina.
+* **Asideros.** Piezas de la cabina o asideros colocados para que puedas impulsarte fuera del asiento aunque el planeador esté acelerando, capaces de aguantar al menos 200 daN^[CS 22.807(e).]. Búscalos en tierra, antes de necesitarlos.
+* **NOAH** (*Notausstiegshilfe*, «ayuda a la salida de emergencia»). Un cojín bajo el piloto que una botella de gas infla en un instante. Sólo funciona con la cúpula ya desprendida: al tirar de su mando se sueltan los cinturones y el cojín te sube hasta el borde de la cabina, desde donde te dejas caer de lado. Lo llevan algunos planeadores modernos; su mando, con franjas amarillas y negras, va en el marco de la cabina. Con NOAH, los pasos de la secuencia de abandono los marca el AFM.
+* **Salida con el planeador volcado.** Tras un capotaje, el planeador puede quedar boca abajo con la cúpula contra el suelo. Si el diseño lo hace posible, hay que prever cómo salir: zonas de rotura en la cúpula o el fuselaje, o una herramienta homologada para romperla, como un hacha de cabina. En ese caso es más rápido soltarse el paracaídas antes de salir^[AMC 22.807(a).].
+* **Paracaídas de toda la aeronave.** Unos pocos planeadores pueden llevar un paracaídas que baja la aeronave entera con sus ocupantes. Su ventaja es que no hay que salir de la cabina, y eso ahorra tiempo y altura.
+
+Nada de esto ayuda si no sabes dónde está. Localiza en tierra los mandos de la cúpula, los asideros y, si lo hay, el mando del NOAH, y ensaya la salida con tu instructor. La secuencia de abandono está en el capítulo 13 y, completa, en el **Libro 6 — Procedimientos operativos**, capítulo 8.
+
+El resto del equipo de emergencia sirve para después: para que te encuentren y para aguantar hasta que lleguen.
 
 ## Balizas de localización: ELT y PLB
 
@@ -20,10 +35,12 @@ Si tienes un accidente o una toma forzosa en una zona remota, necesitas que los 
 * **ELT (Emergency Locator Transmitter)**: va instalada de forma fija en el planeador. Se activa sola por el impacto (G) o a mano.
 * **PLB (Personal Locator Beacon)**: baliza portátil que el piloto lleva en el bolsillo o en el paracaídas. Se activa a mano.
 
-![Comunicador bidireccional vía satélite](imagenes/08-cap14-1-11-2-equipos-de-emergencia-a-bordo.png){#fig-08-cap14-1-11-2-equipos-de-emergencia-a-bordo width="45%"}
+No confundas estas balizas con los mensajeros satelitales comerciales (@fig-08-cap14-1-11-2-equipos-de-emergencia-a-bordo). Mandan mensajes y posiciones por redes privadas que dependen de una suscripción, y no forman parte del sistema internacional de búsqueda y salvamento por satélite de 406 MHz (Cospas-Sarsat). Son un buen complemento, pero no sustituyen a la PLB ni a la ELT.
+
+![Mensajero satelital comercial, que no es una baliza de 406 MHz *(CORREGIR: sustituir por una PLB de 406 MHz, con su antena y su etiqueta de registro, sin marcas comerciales)*](imagenes/08-cap14-1-11-2-equipos-de-emergencia-a-bordo.png){#fig-08-cap14-1-11-2-equipos-de-emergencia-a-bordo width="45%" fig-alt="Comunicador satelital de mano, naranja y negro, con antena, pantalla, teclado completo y una tecla S.O.S., junto a un teléfono móvil con su aplicación de mensajes, seguimiento y S.O.S." .corregir}
 
 ::: {.callout-important title="Normativa"}
-Asegúrate de que tu baliza emite en 406 MHz. Las antiguas señales de 121.5 MHz ya no se vigilan por satélite; solo sirven para el rastreo cercano (*homing*) de los equipos de rescate. Y la baliza debe estar registrada oficialmente.
+Asegúrate de que tu baliza emite en 406 MHz. Las antiguas señales de 121,5 MHz ya no se vigilan por satélite; solo sirven para el rastreo cercano (*homing*) de los equipos de rescate. Y la baliza debe estar registrada oficialmente.
 :::
 
 ## Sistemas de oxígeno e hipoxia
@@ -41,25 +58,26 @@ Como buena práctica fisiológica, que no como requisito normativo, muchos pilot
 ## Equipos de oxígeno
 
 1. **Flujo continuo**: el oxígeno sale sin parar de un depósito a través de una cánula o una máscara. Es sencillo, pero poco eficiente: gasta mucho gas. La cánula sólo sirve hasta unos 18.000 ft (FL180); por encima hace falta mascarilla (Libro 2, capítulo 4).
-2. **Sistemas EDS (Electronic Delivery System)**: dispositivos que detectan tu inspiración y sueltan un pulso de oxígeno justo cuando lo necesitas. Multiplican por tres o cuatro la duración de la botella.
+2. **Sistemas EDS (Electronic Delivery System)**: dispositivos que detectan tu inspiración y sueltan un pulso de oxígeno justo cuando lo necesitas (@fig-08-cap14-sistema-de-demanda-de-pulso-electronico). Multiplican por tres o cuatro la duración de la botella.
 
-![Sistema de Demanda de Pulso Electrónico (EDS)](imagenes/08-cap14-sistema-de-demanda-de-pulso-electronico.png){#fig-08-cap14-sistema-de-demanda-de-pulso-electronico width="45%"}
+![Sistema de oxígeno con regulador electrónico a demanda (EDS) *(CORREGIR: rehacer sin rótulos corruptos y con la manguera bien conectada, de la botella al regulador y del regulador a la cánula)*](imagenes/08-cap14-sistema-de-demanda-de-pulso-electronico.png){#fig-08-cap14-sistema-de-demanda-de-pulso-electronico width="45%" fig-alt="Botella verde de oxígeno con su manorreductor, unida por una manguera a una caja electrónica de suministro a demanda; dos maniquíes muestran las dos salidas, una mascarilla y una cánula nasal, y delante hay una funda de tela." .corregir}
 
 ## Kit de supervivencia esencial
 
-No despegues sin un kit básico de supervivencia, sobre todo si vuelas sobre montaña o zonas despobladas. Debería llevar:
+No despegues sin un kit básico de supervivencia, sobre todo si vuelas sobre montaña o zonas despobladas (@fig-08-cap14-equipo-supervivencia). Debería llevar:
 
 * **Agua**: al menos 1 o 2 litros. La deshidratación nubla el juicio.
 * **Señalización**: un espejo de señales y un silbato.
 * **Protección térmica**: una manta de supervivencia (foil) para no entrar en hipotermia si te toca pasar la noche fuera.
 * **Energía**: un teléfono móvil con la batería cargada y, a poder ser, una batería externa (powerbank).
 
-![Componentes esenciales del kit de supervivencia y baliza PLB](imagenes/08-cap14-equipo-supervivencia.jpg){#fig-08-cap14-equipo-supervivencia width="45%"}
+![Componentes esenciales del kit de supervivencia y baliza PLB *(CORREGIR: la PLB parece una emisora VHF portátil; añadir el silbato, el móvil y la batería externa del texto, y quitar el botiquín o mencionarlo en el texto)*](imagenes/08-cap14-equipo-supervivencia.jpg){#fig-08-cap14-equipo-supervivencia width="45%" fig-alt="Ilustración del equipo de supervivencia del piloto alrededor de una bolsa naranja: baliza de localización, botella de agua, espejo de señales, manta térmica y botiquín." .corregir}
 
 ::: {.postit}
 **Resumen del capítulo: equipo de emergencia**
 
-* **ELT / PLB**: tu baliza de salvación. Las de 406 MHz con GPS mandan tu posición exacta al satélite en minutos. Las antiguas de 121.5 MHz ya no se vigilan por satélite.
+* **Ayudas a la evacuación**: la cúpula se desprende con uno o dos mandos, y el gancho Röger la hace salir hacia arriba, lejos de ti; los asideros aguantan 200 daN para que te impulses fuera; el NOAH te sube con un cojín de gas, con la cúpula ya fuera. Localízalo todo en tierra.
+* **ELT / PLB**: tu baliza de salvación. Las de 406 MHz con GPS mandan tu posición exacta al satélite en minutos. Las antiguas de 121,5 MHz ya no se vigilan por satélite. Un mensajero satelital comercial no las sustituye.
 * **Oxígeno**: la regla es SAO.OP.150: el piloto valora el riesgo de hipoxia; si no puede valorarlo, oxígeno siempre por encima de 10.000 ft (AMC1). Los sistemas EDS (a demanda) ahorran mucho oxígeno. La fisiología se estudia en el **Libro 2 — Factores humanos**, capítulo 4.
 * **Kit de supervivencia**: agua, abrigo, espejo de señales, móvil cargado. Si aterrizas en una ladera remota, pueden tardar horas o días en sacarte. Vístete para la temperatura de fuera, no para la de cabina.
 :::

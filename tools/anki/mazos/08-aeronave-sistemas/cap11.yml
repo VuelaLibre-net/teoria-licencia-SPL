@@ -13,8 +13,8 @@ tarjetas:
     tipo: basica
     anverso: ¿Para qué sirve el **lastre de agua** y cuándo compensa?
     reverso: |
-      **Aumenta la carga alar y desplaza la polar a la derecha: corres más con
-      el mismo ángulo de planeo.**
+      **Aumenta la carga alar y desplaza la polar a la derecha y hacia abajo:
+      corres más con el mismo planeo máximo.**
 
       Sólo merece la pena con térmicas fuertes.
 
@@ -25,26 +25,47 @@ tarjetas:
       **Porque el agua se expande al congelarse y puede reventar la estructura
       interna del ala.**
 
+      Por eso llevan termómetro de aire exterior: vigílalo.
+
   - id: vaciado-asimetrico-08
     tipo: basica
     anverso: Si falla una válvula y queda agua en un solo ala, ¿qué tienes?
     reverso: |
       **Una emergencia grave de control lateral.**
 
-      Aterriza con velocidad extra y cuidado: el planeador querrá alabear hacia
+      Cierra las válvulas para que no crezca. Aterriza con velocidad extra y cuidado: el planeador querrá alabear hacia
       el ala pesada.
 
   - id: por-que-no-aterrizar-con-agua
     tipo: basica
-    anverso: ¿Por qué es una limitación del AFM vaciar el agua antes de aterrizar?
+    anverso: ¿Por qué se vacía el agua antes de aterrizar, si el planeador está certificado a su masa máxima?
     reverso: |
-      **Porque el planeador no está diseñado para encajar las cargas de impacto
-      con los tanques llenos.**
+      **Porque la toma es más rápida y la energía a disipar crece con el
+      cuadrado de la masa.**
 
-      Además alarga mucho la carrera de frenado y aumenta el riesgo de daño
-      estructural contra un obstáculo.
+      La carrera se alarga, el tren sufre y un obstáculo hace mucho más daño.
+      Fuera de campo, siempre; en pista, según el AFM.
     etiquetas: [Seguridad]
 
+
+  - id: llenado-a-baja-presion
+    tipo: basica
+    anverso: ¿Por qué no se llenan los tanques de lastre con una manguera de la red de agua?
+    reverso: |
+      **Porque los tanques sólo tienen que aguantar 0,20 bar, y la red da 2-4
+      bar: puede reventarlos o despegar el laminado.**
+
+      Llena desde un depósito o como indique el AFM.
+
+  - id: vaciar-la-cola-con-las-alas
+    tipo: basica
+    anverso: Has vaciado el agua de las alas. ¿Qué más tienes que vaciar, y por qué?
+    reverso: |
+      **El lastre de cola.**
+
+      Si el agua se queda en la deriva, el CG se va atrás y puede salirse de
+      límites.
+    etiquetas: [Seguridad]
 
 # ==========================================================================
 # MATERIAL DE ORIGEN — no lo lee ninguna herramienta, es para redactar.

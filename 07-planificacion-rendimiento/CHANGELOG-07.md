@@ -83,6 +83,9 @@ rompe la compilación.
   España; la clase E por sí sola no exige plan de vuelo, radio ni autorización, pero una FPMZ pide
   plan de vuelo, una RMZ radio y una TMZ transpondedor. Común a los libros 04, 07 y 09. Hallazgo
   NOR-04.
+* **Glosario, «Lastre de cola»** — olvidar vaciarlo retrasa peligrosamente el CG con cualquier
+  piloto, no sólo con uno ligero; el término inglés va en cursiva. Toma la definición del libro
+  08. Hallazgo PED-02 de la auditoría del libro 08 de diciembre de 2026.
 
 ### Añadido
 

@@ -10,7 +10,7 @@
 >
 > * **Los mandos primarios**: alerones, profundidad y dirección, y cómo se transmiten (varillas y cables).
 > * **Los aerofrenos**: el mando azul y su efecto sobre la senda de planeo.
-> * **Los flaps**: posiciones positivas y negativas en veleros de rendimiento.
+> * **Los flaps**: posiciones positivas y negativas, sobre todo en veleros de rendimiento.
 > * **El compensador (trim)**: de muelles o de pestaña, y por qué es tu mejor aliado.
 > * **La comprobación de libertad y sentido de mandos** antes de cada despegue.
 
@@ -26,36 +26,38 @@ Controlan el planeador en sus tres ejes:
 
 La mayoría de los planeadores modernos usan varillas rígidas (*push-rods*) para la profundidad y el alabeo, por su precisión y su falta de holguras, mientras que el timón de dirección suele ir con cables de acero de alta resistencia.
 
+En la inspección prevuelo, mira lo que se deja ver de ese recorrido. En las varillas y sus rótulas, que no haya holguras: mueve la superficie con la mano y la palanca debe seguirla sin juego. En los cables, que tengan tensión y no estén deshilachados, sobre todo donde pasan por poleas y guías. Y comprueba siempre que cada superficie va en el sentido correcto.
+
 ## Aerofrenos (airbrakes)
 
-El mando azul de la cabina acciona los aerofrenos. Su función es destruir parte de la sustentación y aumentar la resistencia, lo que te permite variar la pendiente de planeo sin tener que cambiar mucho la velocidad.
+El mando azul de la cabina acciona los aerofrenos. Su función es destruir parte de la sustentación y aumentar la resistencia, lo que te permite variar la pendiente de planeo sin tener que cambiar mucho la velocidad (@fig-08-cap05-8-5-3-1-el-aerofreno).
 
-![Aerofrenos extendidos](imagenes/08-cap05-8-5-3-1-el-aerofreno.png){#fig-08-cap05-8-5-3-1-el-aerofreno}
+![Aerofrenos extendidos](imagenes/08-cap05-8-5-3-1-el-aerofreno.png){#fig-08-cap05-8-5-3-1-el-aerofreno fig-alt="Ala blanca de un planeador vista de cerca, con la placa naranja del aerofreno levantada sobre el extradós."}
 
 ::: {.callout-note title="Airmanship"}
-Al sacar los aerofrenos, la mayoría de los planeadores bajan un poco el morro o vibran ligeramente. Anticípate y compensa ese cambio de actitud con el elevador para no perder la velocidad de aproximación.
+Al sacar los aerofrenos, la mayoría de los planeadores bajan un poco el morro o vibran ligeramente. Anticípate y compensa ese cambio de actitud con el elevador para no perder la velocidad de aproximación. Ten en cuenta, además, que con los aerofrenos fuera la velocidad de pérdida sube un poco: no apures la velocidad en la aproximación final.
 :::
 
 ## Los flaps
 
-En los veleros de competición y en los biplazas de rendimiento, los flaps modifican la curvatura del ala:
+En los veleros de competición y en los biplazas de rendimiento, los flaps modifican la curvatura del ala. Algunos de escuela, como el L-13 Blaník, y muchos motoveleros llevan también flaps, sólo de aterrizaje. Ocupan la parte interior del borde de salida, entre el fuselaje y los alerones (@fig-08-cap05-8-5-3-2-flaps):
 
 * **Posiciones positivas**: aumentan la sustentación; van bien para girar en térmicas lentas y para el aterrizaje.
 * **Posiciones negativas**: reducen la curvatura y la resistencia; permiten correr entre térmicas con una pérdida de altura mínima.
 
-![Flaps](imagenes/08-cap05-8-5-3-2-flaps.png){#fig-08-cap05-8-5-3-2-flaps}
+![Vista en planta de un velero con flaps: los flaps ocupan la parte interior del borde de salida y los alerones, la exterior; en la cola, el timón de profundidad con sus compensadores. *(CORREGIR: una de las dos flechas de «ALERÓN» apunta al extremo exterior del flap; deben señalar sólo los alerones. Los aerofrenos dibujados en el extradós no llevan rótulo.)*](imagenes/08-cap05-8-5-3-2-flaps.png){#fig-08-cap05-8-5-3-2-flaps fig-alt="Dibujo en planta de un velero visto desde arriba. En el borde de salida de cada ala, una franja azul oscura junto al fuselaje rotulada flaps y, hacia la punta, el alerón, señalado con dos flechas. Sobre cada ala se ve un rectángulo sin rotular, el aerofreno. En la cola, el timón de profundidad con dos pequeños compensadores." .corregir}
 
 ## El compensador (trim)
 
-El mando verde, o el pulsador eléctrico que libera la carga de la palanca, es tu mejor aliado. El compensador no "vuela" el avión: alivia la presión que tendrías que hacer sobre el elevador para mantener una velocidad dada.
+El mando verde, o el pulsador eléctrico que libera la carga de la palanca, es tu mejor aliado. El compensador no "vuela" el planeador: alivia la presión que tendrías que hacer sobre el elevador para mantener una velocidad dada.
 
 * **Trim de muelles**: el más común; unos resortes "sujetan" la palanca en la posición deseada.
-* **Trim de pestaña**: una pequeña superficie en el borde de salida del elevador que se mueve en sentido contrario.
+* **Trim de pestaña**: una pequeña superficie en el borde de salida del elevador que se mueve en sentido contrario (@fig-08-cap05-8-5-3-2-el-compensador-trim-tab-en-ingle).
 
-![El compensador](imagenes/08-cap05-8-5-3-2-el-compensador-trim-tab-en-ingle.png){#fig-08-cap05-8-5-3-2-el-compensador-trim-tab-en-ingle width="50%"}
+![El compensador](imagenes/08-cap05-8-5-3-2-el-compensador-trim-tab-en-ingle.png){#fig-08-cap05-8-5-3-2-el-compensador-trim-tab-en-ingle width="50%" fig-alt="Extremo del estabilizador horizontal de un Grob, con la pequeña pestaña del compensador en el borde de salida del timón de profundidad y, debajo, la deriva pintada a franjas rojas y blancas."}
 
 ::: {.callout-note title="Airmanship"}
-Los mandos de cabina siguen un código de colores que **no es una costumbre, sino un requisito de certificación**: lo fija CS 22.780, y CS 22.1555 obliga a marcarlos conforme a él. **Azul** para los aerofrenos, **verde** para el compensador, **amarillo** para la suelta del cable de remolque y **rojo** para la suelta de cúpula —el blanco queda para su apertura normal, y si una sola palanca hace las dos cosas, manda el rojo—. La norma **reserva** además esos dos colores: ningún otro mando de la cabina puede ser amarillo ni rojo, y por eso el ojo puede fiarse de ellos. Localízalos en cada planeador antes de volar.
+Los mandos de cabina siguen un código de colores que **no es una costumbre, sino un requisito de certificación**^[Especificaciones de certificación CS-22 de EASA, CS 22.780; la obligación de marcarlos, CS 22.1555.]. **Azul** para los aerofrenos, **verde** para el compensador, **amarillo** para la suelta del cable de remolque y **rojo** para la suelta de cúpula. El blanco queda para su apertura normal, y si una sola palanca hace las dos cosas, manda el rojo. Cuando la cúpula se desprende con dos mandos y uno de ellos es también el de apertura normal, ése es blanco con un anillo o una banda roja^[AMC 22.780.]. La norma **reserva** además el amarillo y el rojo: ningún otro mando de la cabina puede llevarlos, y por eso el ojo puede fiarse de ellos. También fija la mano: la suelta y los aerofrenos se manejan con la izquierda (en los biplaza, los aerofrenos pueden ir entre los dos puestos), y el compensador, preferiblemente también. Localízalos en cada planeador antes de volar.
 :::
 
 ::: {.callout-warning title="Seguridad"}
@@ -67,9 +69,9 @@ Antes de cada despegue, comprueba siempre la libertad y el sentido de los mandos
 
 * **Mandos primarios**: alerones (alabeo), profundidad (cabeceo) y dirección (guiñada). Varillas rígidas para alabeo y profundidad; cables para la dirección. Revisa holguras, tensión y deshilachados en la inspección.
 * **Código de colores (CS 22.780)**: azul (aerofrenos), verde (compensador), amarillo (suelta de remolque), rojo (suelta de cúpula). No es una costumbre: lo exige la certificación, que además reserva el amarillo y el rojo para esos mandos y se los prohíbe a todos los demás. Reconócelo al instante.
-* **Aerofrenos**: mando azul. Destruyen sustentación y aumentan resistencia para controlar la senda. Al sacarlos, el morro tiende a bajar: compensa con profundidad.
-* **Flaps**: positivos para térmica y aterrizaje; negativos para transiciones rápidas. Solo en veleros de rendimiento.
-* **Compensador (trim)**: mando verde. No vuela el avión: alivia la presión de palanca para una velocidad dada. Ajústalo en cada fase del vuelo.
+* **Aerofrenos**: mando azul. Destruyen sustentación y aumentan resistencia para controlar la senda. Al sacarlos, el morro tiende a bajar (compensa con profundidad) y la velocidad de pérdida sube un poco.
+* **Flaps**: positivos para térmica y aterrizaje; negativos para transiciones rápidas. Sobre todo en veleros de rendimiento; algunos de escuela y motoveleros los llevan sólo para aterrizar.
+* **Compensador (trim)**: mando verde. No vuela el planeador: alivia la presión de palanca para una velocidad dada. Ajústalo en cada fase del vuelo.
 * **Libertad y sentido**: comprobación completa de mandos antes de cada despegue. Un mando invertido tras un mantenimiento es mortal.
 :::
 

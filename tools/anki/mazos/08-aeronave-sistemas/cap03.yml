@@ -26,7 +26,7 @@ tarjetas:
     reverso: |
       **El de elemento fusible: rompe él antes que el fuselaje.**
 
-      En muchos planeadores, la única suspensión son el neumático y el cojín.
+      En muchos planeadores, la única suspensión es el neumático.
 
   - id: frenos-de-rueda
     tipo: basica
@@ -34,8 +34,8 @@ tarjetas:
     reverso: |
       **Al final del recorrido de los aerofrenos, o con una maneta aparte.**
 
-      De disco (eficaces, pero se calientan) o de tambor. Comprueba que frenan
-      antes de despegar.
+      De disco (más eficaces y mejores con el calor) o de tambor. Comprueba que
+      frenan antes de despegar.
 
   - id: frenar-con-brusquedad
     tipo: basica
@@ -49,9 +49,47 @@ tarjetas:
     tipo: basica
     anverso: Si el tren **no sale**, ¿qué se hace?
     reverso: |
-      **Un tirón suave; si no sale, toma sobre hierba con el tren dentro.**
+      **Lo que diga el AFM: pestillo, obstrucciones y V<sub>LO</sub>; una
+      carga g suave sólo si el AFM no lo prohíbe.**
 
-      Daños menores, piloto a salvo.
+      Si no bloca abajo, recógelo del todo y toma sobre hierba con el tren
+      dentro, arneses ceñidos y sin freno de rueda.
+
+  - id: tren-sobrecentrado-y-vlo
+    tipo: basica
+    anverso: ¿Qué significa que el tren retráctil esté **abajo y bloqueado**, y hasta qué velocidad se maneja?
+    reverso: |
+      **La articulación ha pasado el punto muerto (sobrecentrada) y la palanca
+      está en su muesca:** el peso empuja la pata contra su tope en vez de
+      plegarla.
+
+      Se saca o se recoge por debajo de la **V<sub>LO</sub>**, que figura en la
+      placa o en el anemómetro.
+
+      *Fundamento: CS 22.729(b) y CS 22.1563(d).*
+
+  - id: marca-de-deslizamiento
+    tipo: basica
+    anverso: ¿Qué indica la **marca de deslizamiento** de la rueda, y por qué importa?
+    reverso: |
+      **Si la raya pintada sobre cubierta y llanta ya no coincide, el neumático
+      ha girado sobre la llanta.**
+
+      Arrastra la cámara y puede arrancar la válvula: la rueda se deshincha de
+      golpe. Suele deberse a poca presión o a frenadas fuertes.
+    etiquetas: [Seguridad]
+
+  - id: presion-del-neumatico
+    tipo: basica
+    anverso: ¿Dónde consta la **presión del neumático** y qué pasa si es baja?
+    reverso: |
+      **Marcada en el propio planeador, junto a la rueda o en cabina.** Se
+      comprueba con manómetro.
+
+      Con poca presión aumenta la resistencia al rodaje y el neumático puede
+      salirse de la llanta con viento cruzado.
+
+      *Fundamento: CS 22.1557(e).*
 
   - id: patin-de-cola
     tipo: basica

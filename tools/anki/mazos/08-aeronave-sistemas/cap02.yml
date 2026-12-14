@@ -25,8 +25,48 @@ tarjetas:
     tipo: basica
     anverso: Diferencia entre **carga límite** y **carga última**.
     reverso: |
-      **La límite es la máxima sin deformación permanente; la última es la que
-      parte la estructura: 1,5 veces la límite (CS 22.303).**
+      **La límite es la máxima sin deformación permanente. La última es 1,5
+      veces la límite: la estructura debe aguantarla al menos 3 segundos sin
+      romperse, aunque quede deformada.**
+
+      La rotura llega al superarla. Con +5,3 g de límite, la última es
+      +7,95 g (unos +8 g).
+
+      *Fundamento: CS 22.303 (factor 1,5) y CS 22.305 (los 3 segundos).*
+
+  - id: cinco-esfuerzos-estructurales
+    tipo: cloze
+    texto: |
+      Los cinco esfuerzos básicos de la estructura son {{c1::tracción}},
+      {{c1::compresión}}, {{c2::flexión}}, {{c2::torsión}} y
+      {{c3::cortadura}}.
+    extra: |
+      El larguero lleva sobre todo la flexión; el revestimiento, la torsión.
+      Los bulones de unión de las alas trabajan a cortadura.
+
+  - id: rafagas-de-calculo-cs22
+    tipo: cloze
+    texto: |
+      La estructura se certifica para ráfagas verticales de
+      {{c1::15 m/s}} a la V<sub>B</sub> y de {{c2::7,5 m/s}} a la
+      V<sub>D</sub>.
+    extra: |
+      De ahí sale la V<sub>RA</sub>, el final del arco verde: por encima, el
+      aire turbulento puede pedir más de lo calculado.
+
+      *Fundamento: CS 22.333(c).*
+
+  - id: aerofrenos-factor-de-carga-08
+    tipo: basica
+    anverso: ¿Qué factor de carga soporta la estructura con los **aerofrenos fuera**?
+    reverso: |
+      **Sólo entre +3,5 g y −1,5 g**, a cualquier velocidad hasta la
+      V<sub>D</sub>.
+
+      Nada de recogidas bruscas con los aerofrenos abiertos.
+
+      *Fundamento: CS 22.345(a).*
+    etiquetas: [Seguridad]
 
   - id: el-15-no-es-margen-de-maniobra
     tipo: basica
@@ -45,9 +85,9 @@ tarjetas:
 
   - id: flutter-y-vne-08
     tipo: basica
-    anverso: ¿Garantiza la V_NE que no habrá **flutter**?
+    anverso: ¿Garantiza la V<sub>NE</sub> que no habrá **flutter**?
     reverso: |
-      **No del todo.** La V_NE se fija con margen frente al flutter, pero las
+      **No del todo.** La V<sub>NE</sub> se fija con margen frente al flutter, pero las
       holguras o los desequilibrios en los mandos pueden provocarlo incluso por
       debajo.
 

@@ -13,8 +13,33 @@ tarjetas:
     tipo: basica
     anverso: Compara baterías de **plomo-ácido/gel** y **LiFePO4**.
     reverso: |
-      **Plomo/gel**: pesadas, robustas, baratas.
-      **LiFePO4**: ligeras, voltaje constante, cargador específico.
+      **Plomo/gel**: pesadas, robustas, baratas; el voltaje baja al
+      descargarse. Se estropean si se guardan descargadas (sulfatación).
+
+      **LiFePO4**: ligeras, voltaje constante, cargador específico; nunca se
+      cargan por debajo de 0 °C.
+
+  - id: lifepo4-corte-del-bms
+    tipo: basica
+    anverso: ¿Por qué el voltímetro no te avisa de que una batería **LiFePO4** se está agotando?
+    reverso: |
+      **Porque su curva de descarga es plana: el voltaje apenas cambia hasta el
+      final, y entonces el BMS la desconecta de golpe.**
+
+      Toda la aviónica se apaga a la vez. Lleva la cuenta por horas y consumo.
+    etiquetas: [Seguridad]
+
+  - id: baterias-de-propulsion
+    tipo: basica
+    anverso: Con un pasajero a bordo de un planeador eléctrico, ¿se pueden recargar o cambiar las baterías de propulsión?
+    reverso: |
+      **No.**
+
+      Y si piensas usar el motor, su carga se trata como el combustible:
+      suficiente para el vuelo y vigilada en vuelo.
+
+      *Fundamento: Part-SAO, SAO.OP.125(b), SAO.OP.120(c) y SAO.OP.145.*
+    etiquetas: [Normativa]
 
   - id: fusible-junto-al-borne
     tipo: basica
@@ -28,7 +53,8 @@ tarjetas:
     tipo: basica
     anverso: Si un fusible se funde en vuelo, ¿cuántas veces lo cambias?
     reverso: |
-      **Una.** Si vuelve a fundirse, desconecta el equipo afectado: tienes un
+      **Una, con el equipo apagado y por otro del mismo amperaje, nunca
+      mayor.** Si vuelve a fundirse, desconecta el equipo afectado: tienes un
       cortocircuito serio que puede acabar en fuego eléctrico.
 
       Lleva repuestos en el bolsillo de la cabina.
@@ -40,7 +66,7 @@ tarjetas:
     reverso: |
       **Le hace perder capacidad de golpe.**
 
-      Una que parece llena en tierra puede morirse rápido en onda a −20 ºC.
+      Una que parece llena en tierra puede morirse rápido en onda a −20 °C.
 
   - id: bateria-para-vuelo-en-nubes
     tipo: basica
