@@ -1,21 +1,19 @@
 ---
 schema: 1
-figura: 06-cap02-fusibles-tost.png
-tipo: diagrama-conceptual
-estado: borrador
+figura: 06-cap02-fusibles-tost.jpg
+tipo: fotografia
+estado: sustituida
 fecha: "2026-12-14"
 herramienta:
-  nombre: ""
+  nombre: "Imagen proporcionada por Ramón; herramienta de creación no comunicada"
   version: ""
 fuentes:
+  - referencia: "Fotografía de fusibles Tost en abanico, elegida por Ramón (tost-weak-links.jpg, 1000×1000 px)"
   - referencia: "texto de cap02-metodos-de-lanzamiento.qmd, tabla de fusibles Tost"
     licencia: "texto propio"
-  - referencia: "Tost GmbH, catálogo de fusibles para torno y remolque"
-    licencia: "catálogo del fabricante; no reproducir"
 restricciones:
   - sin tabla: la tabla ya está en el texto
-  - siete fusibles con su número, color y carga nominal en daN
-  - texto en español
+  - sin texto en la imagen, para que sirva a las dos ediciones
 revision:
   persona: ""
   fecha: ""
@@ -26,18 +24,21 @@ master_editable: ""
 
 **Qué enseña.** Cómo son los fusibles Tost y cómo se reconocen por su color. Texto en `cap02-metodos-de-lanzamiento.qmd`, «Fusibles de seguridad (weak links)».
 
-**Estado.** Marcada con `.corregir` el 14 de diciembre de 2026 (auditoría dic. 2026, PED-01, hallazgo medio). Pendiente de rehacer en el lote de ilustraciones.
+**Estado.** Sustituida en las ediciones española e inglesa el 14 de diciembre de 2026 por una fotografía del abanico de fusibles sin la tabla en inglés; se quitan la clase `.corregir` y la nota del pie. Estuvo marcada desde el 14 de diciembre de 2026 (auditoría dic. 2026, PED-01). La tabla del capítulo se mantiene.
 
 ## Procedencia
 
-La figura actual entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada.
+La figura anterior (`06-cap02-fusibles-tost.png`) entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada: tabla del catálogo Tost en inglés y, debajo, la foto del abanico. La nueva la aporta Ramón. Sólo lleva los números grabados en las piezas, así que es la misma en las dos ediciones.
 
-## Qué falla en la figura actual
+## Qué fallaba en la figura anterior
 
-* La tabla de la imagen está en inglés y repite la del texto.
-* El abanico de fusibles es una foto de catálogo.
+* La tabla de la imagen estaba en inglés y repetía la del texto.
 
-## Cómo rehacerla
+## Observaciones sobre la figura nueva
+
+* El abanico tiene más colores que los siete de la tabla (naranja, turquesa, gris, lila y un segundo verde), y los números grabados de algunas piezas no coinciden con la numeración 1–7 de la tabla. El pie no relaciona foto y tabla pieza a pieza.
+
+## Alternativa vectorial (no usada)
 
 Dibujar sólo el abanico, en vectorial, con cada fusible rotulado con su número, color y carga.
 

@@ -89,6 +89,9 @@ rompe la compilación.
   faltaba el tirón de la anilla. Lámina nueva de cinco viñetas: cúpula, arnés, caída libre con la
   cuenta sólo si sobra altura, anilla D y paracaídas desplegado. Hallazgo PED-01 de la auditoría de
   diciembre de 2026.
+* **cap02, figura de los fusibles Tost** — la imagen repetía en inglés la tabla del texto. Ahora
+  es sólo la foto del abanico de fusibles, sin texto, igual en las dos ediciones; la tabla del
+  capítulo se mantiene. Hallazgo PED-01 de la auditoría de diciembre de 2026.
 * **Glosario, paracaídas** — de accionamiento manual o automático mediante cinta estática. Hallazgo
   ED-02 de la auditoría de diciembre de 2026.
 
