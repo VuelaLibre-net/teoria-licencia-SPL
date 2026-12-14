@@ -184,6 +184,9 @@ rompe la compilación.
 * **cap02, cap12 y cap14, cifras** — `1 g`, `+5,3 g`, `15 g`, `3.000 h`, `121,5 MHz` y `−20 °C`,
   con su espacio, su coma decimal y su signo menos; «el planeador» donde decía «el avión». El
   título del apéndice lleva raya y mayúscula. Hallazgo ED-01.
+* **Redacción del libro** — repaso de la prosa capítulo a capítulo, sin cambiar contenido. Las
+  referencias de artículo pasan a notas al pie. Capítulo 1: la cita de CS-22 de la suelta
+  automática, a nota; extranjerismos en cursiva y no en negrita.
 
 ## [1.0-rc.2] — 21 de noviembre de 2026
 
