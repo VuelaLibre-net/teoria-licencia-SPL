@@ -1,6 +1,6 @@
 ---
 schema: 1
-figura: 06-cap08-secuencia-salto.jpg
+figura: 06-cap08-secuencia-salto.png
 tipo: diagrama-conceptual
 estado: borrador
 fecha: "2026-12-14"
@@ -24,13 +24,15 @@ master_editable: ""
 
 **Qué enseña.** Los cinco pasos para abandonar el planeador. Texto en `cap08-uso-y-aterrizaje-con-paracaidas-de-emergencia.qmd`, «La decisión de abandono», lista de los cinco pasos.
 
-**Estado.** Marcada con `.corregir` el 14 de diciembre de 2026 (auditoría dic. 2026, PED-01, hallazgo medio). Pendiente de rehacer en el lote de ilustraciones.
+**Estado.** Sustituida el 14 de diciembre de 2026 (auditoría dic. 2026, PED-01) en ES y EN, sin marca `.corregir`. Sigue en `borrador`: falta la revisión técnica humana final.
 
 ## Procedencia
 
-La figura actual entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada.
+La figura anterior (`06-cap08-secuencia-salto.jpg`) entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada.
 
-## Qué falla en la figura actual
+La actual es una lámina de Ramón de seis viñetas, de la que se retiró la tercera («salto lateral»), porque el piloto saltaba hacia la cola; las viñetas siguientes se renumeraron con los dígitos de la propia lámina. Quedan cinco: cúpula, arnés, caída libre con la cuenta de tres segundos «si la altura y el procedimiento del equipo lo permiten», tirón de la anilla D y paracaídas desplegado. Matices que no se corrigen: el rótulo «Acción de cúpula», los ejes sin rótulo y «Tirón hacia la rodilla», que el texto no recoge (la dirección del tirón la da el manual del paracaídas).
+
+## Qué fallaba en la figura anterior
 
 * Errata «liberació de arnés» en el panel 2.
 * En el panel 3 el piloto salta hacia atrás junto a la cola, justo lo que el texto prohíbe.

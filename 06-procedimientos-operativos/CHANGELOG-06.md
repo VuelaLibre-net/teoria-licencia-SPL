@@ -85,6 +85,10 @@ rompe la compilación.
   TEC-06 de la auditoría de diciembre de 2026.
 * **cap08, la cúpula y el lado de salto, y Anki** — la cúpula se suelta como diga el manual de
   vuelo; el lado por el que saltar se habla con el instructor. Hallazgo TEC-07 de la auditoría de diciembre de 2026.
+* **cap08, figura de la secuencia de salto** — tenía una errata, el piloto saltaba hacia la cola y
+  faltaba el tirón de la anilla. Lámina nueva de cinco viñetas: cúpula, arnés, caída libre con la
+  cuenta sólo si sobra altura, anilla D y paracaídas desplegado. Hallazgo PED-01 de la auditoría de
+  diciembre de 2026.
 * **Glosario, paracaídas** — de accionamiento manual o automático mediante cinta estática. Hallazgo
   ED-02 de la auditoría de diciembre de 2026.
 
@@ -135,7 +139,7 @@ rompe la compilación.
   (cap01 a cap08, introducción y glosario). Los términos ingleses van en cursiva, no en negrita,
   como en el resto de la colección.
 * **Figuras en revisión** — las láminas del circuito de tráfico, los fusibles Tost, el PIO, el
-  viento cruzado, la secuencia de salto y el aterrizaje con paracaídas salen marcadas «EN REVISIÓN»
+  viento cruzado y el aterrizaje con paracaídas salen marcadas «EN REVISIÓN»
   hasta que se rehagan. Cada una, como las del resbale y el lastre, tiene ficha en
   `06-procedimientos-operativos/prompts/`. Hallazgo PED-01 de la auditoría de diciembre de 2026.
 * **Tablas y figuras citadas en el texto** — las tablas de fusibles, superficies y acciones
