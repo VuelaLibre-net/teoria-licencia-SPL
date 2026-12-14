@@ -53,7 +53,13 @@ tarjetas:
     tipo: basica
     anverso: ¿Cómo se calcula la **velocidad de aproximación**?
     reverso: |
-      **1,5 × V_S, más la mitad del viento y de la racha.**
+      **La que recomienda el AFM; si no la da, 1,5 veces la velocidad de
+      pérdida.** Con viento de cara, súmale la mitad del viento y, si hay
+      rachas, la mitad del **factor de racha** (racha menos viento medio).
+
+      Ejemplo: pérdida a 60 km/h, viento de 20 con rachas de 30 →
+      90 + 10 + 5 = 105 km/h. Sumar la mitad del viento y la mitad de la racha
+      contaría el viento dos veces.
 
   - id: gradiente-de-viento-en-final
     tipo: basica
@@ -93,7 +99,8 @@ tarjetas:
       netamente bajo.**
 
       El anemómetro no es fiable —flujo desprendido—, así que tirar de palanca
-      puede llevarte a la pérdida. Se sale relajando primero la palanca.
+      puede llevarte a la pérdida. Se sale manteniendo el morro bajo, nivelando
+      las alas y soltando el pedal a la vez; después se reajusta el cabeceo.
       Practícalo a altura de seguridad.
     etiquetas: [Seguridad]
 

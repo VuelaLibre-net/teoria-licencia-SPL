@@ -26,11 +26,15 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué papeles debe llevar el piloto?
     reverso: |
-      **Licencia SPL en vigor, certificado médico vigente, DNI y los datos del
-      libro de vuelo (SFCL.045).**
+      **Licencia SPL original y en vigor, certificado médico vigente, DNI y los
+      datos del libro de vuelo (SFCL.045(a)).** Del libro de vuelo valen
+      extractos o copias, en papel o electrónicas.
 
       El alumno, en travesía en solitario: médico, DNI y prueba de la
-      autorización de su instructor (**SFCL.125**).
+      autorización de su instructor (**SFCL.045(b)** y **SFCL.125(a)**).
+
+      Si el vuelo no sale de la vista del aeródromo, los papeles pueden quedarse
+      en tierra.
 
   - id: pic-ultima-autoridad
     tipo: basica
@@ -49,18 +53,16 @@ tarjetas:
 
       En el aeródromo, el entusiasmo del grupo y la presión social hacen
       minimizar síntomas. Decir «no» en frío es más fácil que hacerlo con el
-      remolcador ya preparado. Un solo «sí» basta para quedarse en tierra.
+      remolcador ya preparado. Un solo punto desfavorable basta para quedarse en
+      tierra.
     etiquetas: [Airmanship]
 
   - id: requisitos-para-llevar-pasajeros
     tipo: basica
     anverso: ¿Qué exige llevar **pasajeros** con una SPL?
     reverso: |
-      * **10 horas o 30 lanzamientos** como PIC tras la emisión de la licencia,
-        más un vuelo de entrenamiento demostrando competencia a un **FI(S)**
-        (SFCL.115(a)(2)).
-      * **3 lanzamientos como PIC en los 90 días anteriores** —en TMG, 3
-        despegues y aterrizajes— (**SFCL.160(e)**).
+      * **10 horas o 30 lanzamientos** como PIC tras la emisión de la licencia, más un vuelo de entrenamiento demostrando competencia a un **FI(S)** (SFCL.115(a)(2)).
+      * **3 lanzamientos como PIC en los 90 días anteriores**; en TMG, 3 despegues y aterrizajes (**SFCL.160(e)**).
 
       Y no ser alumno.
     etiquetas: [Normativa]

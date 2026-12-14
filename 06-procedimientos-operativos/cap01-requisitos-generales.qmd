@@ -14,7 +14,7 @@
 
 ## Documentación obligatoria
 
-Para operar un planeador de forma legal y segura, es imprescindible que tanto la aeronave como el piloto estén en regla antes de salir a pista. Dos reglamentos se reparten la tarea: **Part-SFCL** (SFCL.045) fija los documentos del piloto, y **Part-SAO** (SAO.GEN.155) los de la aeronave. Ambos permiten dejar los documentos en el aeródromo cuando el vuelo se mantiene a la vista del campo o dentro de una zona determinada por la autoridad competente.
+Para operar un planeador de forma legal y segura, es imprescindible que tanto la aeronave como el piloto estén en regla antes de salir a pista. Se reparten la tarea dos anexos del mismo reglamento europeo^[Reglamento de Ejecución (UE) 2018/1976: Part-SAO es su anexo II (documentos de la aeronave, SAO.GEN.155) y Part-SFCL su anexo III (documentos del piloto, SFCL.045), incorporado por el Reglamento de Ejecución (UE) 2020/358.]: **Part-SFCL** fija los documentos del piloto y **Part-SAO** los de la aeronave. Los dos permiten dejar en el aeródromo los documentos de a bordo cuando el vuelo se mantiene a la vista del campo o dentro de la distancia o la zona que fije la autoridad competente.
 
 No confundas «que no pase nada» con «que esté bien». Volar sin la documentación correcta convierte cualquier incidente menor en un problema legal de primera magnitud.
 
@@ -28,9 +28,15 @@ Salvo que vueles a la vista del aeródromo o en una zona autorizada por la autor
 * **Manual de vuelo (AFM):** el manual específico del modelo de planeador que operas.
 * **Cartas aeronáuticas:** actualizadas y adecuadas para la ruta prevista.
 * **Libro de vuelo (logbook):** datos suficientes —o el propio libro— para demostrar que cumples los requisitos de la normativa, la experiencia reciente incluida.
-* **Señales de interceptación:** una copia de los procedimientos y señales visuales internacionales de interceptación (SERA.11015; las señales y la respuesta correcta se estudian en el **Libro 4 — Comunicaciones**, capítulo 6).
+* **Señales de interceptación:** una copia de los procedimientos y señales visuales internacionales de interceptación^[SERA.11015.] (las señales y la respuesta correcta se estudian en el **Libro 4 — Comunicaciones**, capítulo 6).
+* **Plan de vuelo:** los datos del plan de vuelo ATS presentado, cuando sea obligatorio presentarlo^[SAO.GEN.155(a)(2), que remite a la sección 4 de SERA.].
+* **Declaración del operador:** una copia, cuando la operación comercial exija esa declaración^[SAO.GEN.155(b) y SAO.DEC.100.].
 
-El resto de los papeles de la aeronave —certificado de matrícula, certificado de aeronavegabilidad con sus anexos, ARC, licencia de radio si lleva equipo, certificado del seguro y diario de a bordo— no necesitan volar contigo: SAO.GEN.155 exige que estén disponibles en el aeródromo o lugar de operación.
+El resto de los papeles de la aeronave —certificado de matrícula, certificado de aeronavegabilidad con sus anexos, ARC, certificado de ruido si el motovelero lo tiene, licencia de radio si lleva equipo, certificado del seguro y diario de a bordo— no necesitan volar contigo: basta con que estén disponibles en el aeródromo o lugar de operación^[SAO.GEN.155(c).].
+
+Los documentos de la aeronave, a bordo o en tierra, valen en original o en copia, y también en soporte electrónico si se puede acceder a ellos y leerlos con fiabilidad^[SAO.GEN.155(a) y (c); AMC1 SAO.GEN.155(b).]. Con el libro de vuelo pasa lo mismo: basta llevar extractos o copias, en papel o electrónicas, de las páginas que acreditan los requisitos que estás ejerciendo^[AMC1 SFCL.045(a)(4).]. La licencia, en cambio, ha de ser la original.
+
+Si eres alumno, en las travesías en solitario no llevas licencia, pero sí el certificado médico, el documento de identidad y la prueba de que tu instructor te ha autorizado a volar solo^[SFCL.045(b) y SFCL.125(a).].
 
 ::: {.callout-tip title="Regla de oro"}
 Antes de cada vuelo, verifica los cuatro pilares de la aeronave. Tres son documentales y los enumera **SAO.GEN.155**: **aeronavegabilidad** (certificado de aeronavegabilidad + ARC en vigor), **matrícula** (certificado de matrícula) y **manual de vuelo** (AFM a bordo). El cuarto no es un papel, sino una comprobación que te impone **SAO.GEN.130(d)(4)** como piloto al mando: la **pesada y el centrado** dentro de los límites del manual. Si alguno falla, el planeador no vuela.
@@ -48,6 +54,12 @@ Sus funciones principales incluyen:
 2. **Carga y centrado:** asegurarse de que la masa total y la posición del centro de gravedad (CG) están dentro de los límites permitidos. Un CG fuera de rango puede hacer el planeador irrecuperable en pérdida.
 3. **Briefing de seguridad:** informar a los pasajeros sobre el uso de cinturones, paracaídas (si procede), salidas de emergencia y comportamiento en cabina.
 4. **Aptitud psicofísica:** no volar si se sospecha cualquier incapacidad física o mental, por mínima que sea.
+
+Part-SAO añade tres comprobaciones concretas^[SAO.OP.135, SAO.OP.140 y SAO.OP.145.]:
+
+* **Meteorología:** sólo empiezas o continúas el vuelo si la última información meteorológica disponible indica que seguirás teniendo una opción de aterrizaje segura: el aeródromo de salida, otro aeródromo o un campo donde aterrizar fuera.
+* **Hielo y contaminantes:** sólo despegas con el planeador libre de hielo, escarcha o cualquier depósito que empeore sus actuaciones o su control, salvo que el AFM lo permita.
+* **Combustible, en planeadores con motor:** durante el vuelo compruebas a intervalos regulares que el combustible o la energía utilizables bastan para asegurar un aterrizaje seguro.
 
 ### El chequeo IMSAFE
 
@@ -82,7 +94,7 @@ Como PIC tienes el derecho y el deber de denegar el transporte a cualquier pasaj
 :::
 
 ::: {.callout-important title="Normativa"}
-Según el Reglamento (UE) 2018/1976, el titular de una SPL (Sailplane Pilot Licence) solo transportará pasajeros si cumple dos condiciones: haber completado, tras la emisión de la licencia, al menos 10 horas de vuelo o 30 lanzamientos o despegues y aterrizajes como PIC en planeadores, además de un vuelo de entrenamiento demostrando la competencia a un FI(S) (SFCL.115(a)(2)); y haber realizado, en los 90 días anteriores, al menos 3 lanzamientos como PIC en planeador —en TMG, 3 despegues y aterrizajes— (SFCL.160(e)).
+Part-SFCL pone dos condiciones al titular de una SPL para transportar pasajeros. La primera: haber completado, tras la emisión de la licencia, al menos 10 horas de vuelo o 30 lanzamientos o despegues y aterrizajes como PIC en planeadores, además de un vuelo de entrenamiento demostrando la competencia a un FI(S)^[SFCL.115(a)(2).]. La segunda: haber realizado, en los 90 días anteriores, al menos 3 lanzamientos como PIC en planeador; en TMG, 3 despegues y aterrizajes^[SFCL.160(e).].
 :::
 
 ## Operaciones en tierra y preparación
@@ -131,15 +143,15 @@ El movimiento del planeador sobre el terreno requiere de un protocolo de equipo 
 
 ### Inspección prevuelo detallada (**preflight walk-around check**)
 
-Antes del primer despegue del día, el piloto al mando debe realizar una inspección de 360 grados alrededor de la aeronave siguiendo un orden lógico y utilizando la lista de comprobación oficial de su AFM (@fig-06-cap01-inspeccion-prevuelo):
+Antes del primer despegue del día, el piloto al mando debe realizar una inspección de 360 grados alrededor de la aeronave siguiendo un orden lógico (@fig-06-cap01-inspeccion-prevuelo) y utilizando la lista de comprobación oficial de su AFM, como la del ASK 21 de @fig-06-cap01-checklist-prevuelo:
 
-![Ejemplo de una inspección prevuelo detallada en sentido anti-horario de un ASK-21](imagenes/06-cap01-prevuelo.jpg){#fig-06-cap01-inspeccion-prevuelo}
+![Ejemplo de una inspección prevuelo detallada en sentido antihorario de un ASK 21](imagenes/06-cap01-prevuelo.jpg){#fig-06-cap01-inspeccion-prevuelo fig-alt="Vista en planta de un ASK 21 con la ruta de la inspección prevuelo dibujada a su alrededor en línea de trazos. Siete puntos numerados marcan las paradas: el morro y la cabina, el ala derecha, el fuselaje trasero, la cola, el estabilizador, de nuevo el fuselaje y el ala izquierda."}
 
-![Ejemplo de checklist de inspecciones diarias del manual de vuelo de un ASK-21 (Y recuerda: Usa las listas oficiales de tu propio avión)](imagenes/checklist-prevuelo.png){#fig-06-cap01-checklist-prevuelo}
+![Ejemplo de lista de inspecciones diarias del manual de vuelo de un ASK 21 (y recuerda: usa las listas oficiales de tu propio planeador)](imagenes/checklist-prevuelo.png){#fig-06-cap01-checklist-prevuelo fig-alt="Página del manual de vuelo del ASK 21 con la lista de inspecciones diarias, en español: cabina y bulones, conexiones de alerones y aerofrenos, mandos, presión de neumáticos, gancho de remolque, superficies del ala, fuselaje, estabilizador, patín de cola, tubo Pitot y tomas estáticas."}
 
 ### Lista de comprobación antes del despegue (CB-SIFT-CBE)
 
-Inmediatamente antes del enganche del cable y del despegue, el piloto debe realizar y verbalizar la lista de comprobación de cabina según su AFM, adaptada al español **CB-SIFT-CBE**:
+Inmediatamente antes del enganche del cable y del despegue, el piloto debe realizar y verbalizar la lista de comprobación de cabina según su AFM. En Europa se usa la mnemotecnia **CB-SIFT-CBE** (por sus siglas en inglés):
 
 * **C** (**Controls**): mandos libres y con movimientos correctos (recorrido completo confirmado visualmente).
 * **B** (**Ballast**): masa total y posición del centro de gravedad dentro de límites.
@@ -167,7 +179,7 @@ Ambas mnemotécnicas (la europea CB-SIFT-CBE y la tradicional CRISE) persiguen e
 **Resumen del capítulo: requisitos generales**
 
 * **Los papeles del planeador (SAO.GEN.155) y su estado (SAO.GEN.130)**: antes de cada vuelo verifica los cuatro pilares de la aeronave. Tres los enumera SAO.GEN.155: aeronavegabilidad (certificado + ARC), matrícula y manual de vuelo (AFM). El cuarto te lo exige SAO.GEN.130(d)(4) como piloto al mando: la pesada y el centrado dentro de los límites del manual. Si falta alguno, el planeador no vuela.
-* **Tus papeles**: licencia (SPL (Sailplane Pilot Licence)) en vigor, certificado médico vigente, DNI y datos del libro de vuelo (SFCL.045). Si eres alumno, en las travesías en solitario lleva el médico, el DNI y la prueba de la autorización de tu instructor (SFCL.125).
+* **Tus papeles**: licencia SPL original y en vigor, certificado médico vigente, DNI y datos del libro de vuelo (valen copias o extractos). Si eres alumno, en las travesías en solitario lleva el médico, el DNI y la prueba de la autorización de tu instructor.
 * **Responsabilidad del PIC**: tú eres la última autoridad. Si el velero no está en condiciones, la meteo es marginal o tú no estás al 100 % (IMSAFE), la decisión de no volar es tuya.
 * **IMSAFE**: **Illness, Medication, Stress, Alcohol, Fatigue, Emotion/Eating**. Un solo punto desfavorable es suficiente para quedarte en tierra.
 * **Pasajeros**: licencia SPL (Sailplane Pilot Licence) (no alumno), 3 lanzamientos en los últimos 90 días, 10 horas o 30 lanzamientos tras la licencia, y un vuelo de verificación con instructor.

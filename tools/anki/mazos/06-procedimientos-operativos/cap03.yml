@@ -15,9 +15,20 @@ tarjetas:
     reverso: |
       **Hacia el ala que sube: ahí está el núcleo.**
 
-      Una vez establecido el giro, no inviertas nunca el sentido: ajusta. Cierra
-      el viraje cuando el vario sube, ábrelo cuando baja.
+      Una vez establecido el giro, no inviertas nunca el sentido: ajusta.
+      **Abre (aplana) el viraje cuando el ascenso mejora** y **ciérralo cuando
+      empeora**: así el círculo se desplaza hacia el núcleo.
     etiquetas: [Regla de oro]
+
+  - id: sentido-de-giro-en-termica
+    tipo: basica
+    anverso: Llegas a una térmica en la que ya gira otro planeador. ¿En qué sentido giras?
+    reverso: |
+      **En el mismo sentido que el primero que la ocupó**, aunque vayas más alto
+      o más bajo.
+
+      Entra de forma tangencial, sin cortarle el círculo, y no lo pierdas de
+      vista. Si lo pierdes, sal de la térmica.
 
   - id: hilo-lateral-limitaciones
     tipo: basica
@@ -38,7 +49,10 @@ tarjetas:
       **Se pone en el valor de ascenso que esperas encontrar** (por ejemplo
       2 m/s) **y se vuela a la velocidad que marque.**
 
-      Acelera en descendencias, aminora en ascendencias.
+      Acelera en descendencias, aminora en ascendencias. El resultado es el
+      **menor tiempo de travesía**, no el mayor planeo: para llegar lo más lejos
+      posible se vuela a la velocidad de máximo planeo (anillo a cero). Funciona
+      sobre un variómetro compensado por energía total.
 
   - id: vuelo-de-ladera-preferencia
     tipo: basica
@@ -86,9 +100,10 @@ tarjetas:
       **Hasta 15-20 km/h.**
 
       Ajusta todas las velocidades de referencia —despegue, aproximación,
-      circuito—. Nunca aterrices con lastre completo salvo avería del vaciado, y
-      entonces extrema la suavidad: la inercia puede superar la resistencia
-      estructural de las alas.
+      circuito—. Vacía el lastre antes de aterrizar, salvo que el AFM permita
+      otra cosa; fuera de campo, siempre. Si una avería del vaciado te obliga a
+      tomar con agua, extrema la suavidad: la inercia puede superar la
+      resistencia estructural de las alas.
     etiquetas: [Seguridad]
 
 

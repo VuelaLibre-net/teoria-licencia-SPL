@@ -13,12 +13,11 @@ tarjetas:
     tipo: basica
     anverso: ¿Cuáles son las **cinco reglas del torno**?
     reverso: |
-      1. Nunca con **viento en cola**.
-      2. Nunca con **hierba alta**.
-      3. **La mano en la bola de suelta**, y soltar **antes** de que el ala
-         toque el suelo.
-      4. Quien lleva el ala, **formado**.
-      5. Cuidado con el **viento cruzado**.
+      * Nunca con **viento en cola**.
+      * Nunca con **hierba alta**.
+      * **La mano en la bola de suelta**, y soltar **antes** de que el ala toque el suelo.
+      * Quien lleva el ala, **formado**.
+      * Cuidado con el **viento cruzado**.
 
       Las cinco protegen de lo mismo: los tres segundos en que el planeador
       acelera sin que el ala pueda corregir nada.
@@ -42,7 +41,9 @@ tarjetas:
       la pérdida.
 
       Sólo después: suelta el cable remanente y decide entre aterrizar recto,
-      girar 180º o hacer circuito abreviado, según la altura.
+      girar 180° o hacer circuito abreviado, según la altura.
+
+      En torno, **nunca intentes volver a la pista por debajo de 150 m**.
     etiquetas: [Seguridad]
 
   - id: posicion-alta-en-remolque
@@ -62,13 +63,18 @@ tarjetas:
     reverso: |
       **Orden de suelta inmediata: tiene una emergencia.**
 
-      Si eres tú quien no puede soltar, ponte a un lado y alabea.
+      Si eres tú quien no puede soltar, ponte **bajo y a la izquierda** del
+      remolcador y alabea. Nunca subas por encima de él.
 
   - id: cable-flojo
     tipo: basica
     anverso: ¿Cómo se corrige un **cable flojo** (*slack line*)?
     reverso: |
       **Con un resbale suave o con aerofrenos graduales.**
+
+      Si el seno es pequeño, basta mantener la trayectoria detrás del
+      remolcador. Si forma un bucle grande o pierdes de vista el cable o el
+      avión, **suelta de inmediato**.
 
   - id: boxing-the-wake
     tipo: basica

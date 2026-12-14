@@ -16,7 +16,15 @@ El **lanzamiento por torno** es el método más rápido y económico para poner 
 
 Durante el ascenso, el ángulo de cabeceo aumenta rápidamente hasta superar los 40-45°. Esta actitud, que en cualquier otra situación sería alarmante, es completamente normal en el torno: el cable tirando desde adelante y abajo impone esa geometría. El planeador sube a razón de 10-15 metros por segundo y alcanza entre 300 y 500 metros en menos de un minuto (@fig-06-cap02-torno-fases). Durante la trepada, la tracción del cable carga el ala y eleva su velocidad de pérdida, así que se vuela más deprisa que en vuelo libre: como referencia, entre 1,3 y 1,6 veces la velocidad mínima de vuelo recto, sin superar nunca la velocidad máxima de torno que fija el AFM.
 
-![Fases del lanzamiento por torno o vehiculo y actitud del planeador](imagenes/06-cap02-torno-fases.jpg){#fig-06-cap02-torno-fases}
+La @fig-06-cap02-torno-fases divide el lanzamiento en cinco fases:
+
+1. **Rodadura:** el planeador acelera sobre la pista con las alas niveladas y despega en pocos metros.
+2. **Rotación:** la transición a la trepada empinada se hace de forma suave y progresiva, y no se completa hasta tener entre 50 y 70 metros de altura. Una rotura de cable con el morro muy alto y cerca del suelo no deja margen para recuperar velocidad.
+3. **Ascenso:** se mantiene la actitud de trepada de 40-45° y la velocidad dentro de los límites del AFM.
+4. **Fase previa a la suelta:** al acercarte a la vertical del torno, el cable tira cada vez más hacia abajo, el ángulo de trepada se reduce a unos 20-25° y el planeador va nivelando.
+5. **Suelta:** bajas ligeramente el morro para descargar el cable y tiras de la anilla; el cable cae frenado por su pequeño paracaídas.
+
+![Fases del lanzamiento por torno o vehículo y actitud del planeador](imagenes/06-cap02-torno-fases.jpg){#fig-06-cap02-torno-fases fig-alt="Perfil del lanzamiento por torno, con el torno a la derecha y el cable tendido hasta el planeador. La trayectoria punteada recorre cinco fases rotuladas: rodadura, rotación hasta unos 50-70 m, ascenso pleno a 40-45°, fase previa a la suelta a 20-25° y suelta sobre el torno, con el paracaídas del cable cayendo."}
 
 ### Las cinco reglas del torno
 
@@ -71,9 +79,10 @@ En el **remolque por avión**, una aeronave motorizada tira del planeador median
 La posición correcta de remolque es fundamental tanto para la seguridad como para la comodidad del piloto del remolcador (@fig-06-cap02-aerotow-posicion):
 
 * **Posición alta**: el planeador vuela justo por encima de la estela del remolcador, usando como referencia visual las ruedas del remolcador apoyadas en el horizonte. Desde esta posición, el planeador queda fuera del rebufo de la hélice y no ejerce fuerza de cabeceo sobre la cola del remolcador.
+* **Posición baja** (*low tow*): el planeador vuela justo por debajo de la estela, con el remolcador algo por encima del horizonte. Es igual de válida, pero se usa menos; si tu club la emplea, la decisión de usarla y el modo de cruzar la estela para llegar a ella se acuerdan con el piloto remolcador antes del despegue.
 * **Zona a evitar**: la zona inmediatamente detrás del remolcador y debajo de su estabilizador es extremadamente turbulenta por la estela de hélice. Atravesarla durante un vuelo normal es incómodo; durante una emergencia del remolcador, puede ser peligroso.
 
-![Posición correcta del planeador en remolque por avión](imagenes/06-cap02-aerotow-posicion.jpg){#fig-06-cap02-aerotow-posicion}
+![Posición correcta del planeador en remolque por avión](imagenes/06-cap02-aerotow-posicion.jpg){#fig-06-cap02-aerotow-posicion fig-alt="Dos vistas laterales del remolque por avión con la estela del remolcador sombreada en azul. Arriba, la posición de remolque alta, con el planeador por encima de la estela; abajo, la posición baja, con el planeador por debajo de ella."}
 
 ### Señales visuales en vuelo
 
@@ -81,7 +90,8 @@ Aunque se use la radio, las señales visuales son el estándar internacional de 
 
 * **Balanceo de alas del remolcador:** ¡Suelta el cable inmediatamente! Es una orden de seguridad de obligado cumplimiento: el remolcador tiene una emergencia.
 * **Movimiento de timón del remolcador («fishtail»):** algo va mal en tu planeador — revísalo. Lo más habitual: los aerofrenos se han desplegado sin que te des cuenta.
-* **El planeador se sitúa bajo y al lado izquierdo del remolcador y alabea:** el piloto del planeador no puede soltar el cable y solicita que el remolcador le lleve de vuelta al aeródromo.
+* **El planeador se sitúa bajo y al lado izquierdo del remolcador y alabea:** el piloto del planeador no puede soltar el cable. El remolcador intentará soltarlo desde su lado y, si lo consigue, volverás al aeródromo con el cable colgando.
+* **El remolcador guiña de forma repetida tras esa señal:** tampoco el remolcador puede soltar, y tendréis que descender y aterrizar juntos, en formación (se explica en el capítulo de procedimientos de emergencia).
 
 
 ::: {.callout-tip title="Regla de oro"}
@@ -98,7 +108,7 @@ La maniobra consiste en volar un patrón rectangular —un cuadro— alrededor d
 
 No es materia de examen ni algo que se aprenda de un libro: es un ejercicio de vuelo que se practica **con instructor**, que te enseñará el ritmo y los límites en tu tipo de planeador. Empieza siempre fuera del circuito y por encima de una altura de seguridad de referencia de **300 m AGL**.
 
-![Maniobra de entrenamiento para rodear la estela (Boxing the Wake)](imagenes/06-cap02-boxing-wake.jpg){#fig-06-cap02-boxing-wake}
+![Maniobra de entrenamiento para rodear la estela (Boxing the Wake)](imagenes/06-cap02-boxing-wake.jpg){#fig-06-cap02-boxing-wake fig-alt="Vista desde detrás del remolcador con la estela en forma de cuña azul hacia abajo. Seis posiciones del planeador, con letras, forman un rectángulo alrededor de la estela: remolque normal alto arriba en el centro, remolque bajo abajo en el centro y las cuatro esquinas."}
 
 ::: {.callout-warning title="Seguridad"}
 Evita realizar un cuadro demasiado estrecho o recortar las esquinas, ya que el planeador penetrará en los vórtices de punta de ala de forma descontrolada. Esto puede provocar un alabeo violento e imprevisto. Si pierdes el control o el remolcador desaparece de tu vista, suelta el cable inmediatamente.
@@ -108,7 +118,7 @@ Evita realizar un cuadro demasiado estrecho o recortar las esquinas, ya que el p
 
 El aflojamiento del cable de remolque (**cable flojo** o **slack line** o seno en el cable) es un fenómeno común durante el remolque por avión, provocado por ráfagas de viento, térmicas, virajes cerrados por el interior del radio del remolcador o reducciones bruscas de potencia del avión tractor.
 
-El peligro reside en que, cuando el planeador desacelera y el cable se afloja, la cuerda puede enredarse en las alas o en el tren del planeador. Además, al acelerar de nuevo, el cable se tensará de golpe, provocando un tirón violento (**snap**) que puede romper el fusible de seguridad o causar daños estructurales en el planeador o en el remolcador.
+El peligro reside en que, cuando el planeador se acerca al remolcador (porque gana velocidad, por ejemplo al picar para bajar desde una posición demasiado alta, porque recorta un viraje o porque el avión reduce potencia) y el cable pierde tensión, la cuerda puede enredarse en las alas o en el tren del planeador. Además, cuando ambas aeronaves vuelven a separarse, el cable se tensará de golpe, provocando un tirón violento (**snap**) que puede romper el fusible de seguridad o causar daños estructurales en el planeador o en el remolcador.
 
 Para corregir un cable flojo, aplica la siguiente técnica según su severidad:
 
@@ -138,6 +148,8 @@ Además del torno, el remolque por avión y el autolanzamiento, existen otros do
 * **Lanzamiento por goma (bungee launch):** es el método fundacional del vuelo sin motor. Se utiliza en laderas empinadas y con vientos fuertes de cara. El planeador se sujeta por la cola, mientras un equipo de personas estira una goma elástica gruesa unida al gancho de morro del planeador. Cuando la goma está tensa, se libera el planeador y este sale catapultado directamente hacia la ascendencia dinámica de la ladera.
 
 ## Reglas generales de seguridad
+
+Recuerda, para empezar, que sólo puedes usar los métodos de lanzamiento en los que te has formado, y que cada uno tiene su propia recencia; los requisitos se estudian en el **Libro 1 — Derecho aéreo**, capítulo 4^[Reglamento de Ejecución (UE) 2018/1976, anexo III (Part-SFCL), SFCL.155.].
 
 Independientemente del método de lanzamiento, existen reglas de seguridad comunes que deben verificarse antes de cada vuelo:
 
@@ -173,7 +185,7 @@ El **fusible de seguridad** (**weak link** o eslabón débil) es un dispositivo 
 
 La obligación operativa del piloto es montar **exactamente el fusible de seguridad especificado en el AFM** de su planeador: ni más resistente, ni más débil. Como referencia de diseño, la norma de certificación **EASA CS 22.581(b)** asume que la resistencia nominal última del cable o fusible no es inferior a 1,3 veces el peso máximo del planeador ni a 500 daN, valores con los que se dimensiona estructuralmente el gancho de remolque.
 
-En los clubes europeos se utiliza el sistema estandarizado de la firma Tost. Es fundamental entender que **la selección del fusible correcto depende obligatoriamente tanto del peso del planeador como del método de lanzamiento**.
+En los clubes europeos se utiliza el sistema estandarizado de la firma Tost. Es fundamental entender que **la selección del fusible correcto depende obligatoriamente tanto del peso del planeador como del método de lanzamiento**. La @tbl-06-cap02-fusibles-tost resume los colores y resistencias del catálogo, y la @fig-06-cap02-fusibles-tost muestra cómo son.
 
 **En remolque por avión (aerotow):** las aceleraciones son progresivas y las tensiones del cable son de menor magnitud. Para proteger el gancho de morro de sobretensiones peligrosas para la estabilidad, se emplean fusibles de menor resistencia.
 
@@ -187,9 +199,9 @@ En los clubes europeos se utiliza el sistema estandarizado de la firma Tost. Es 
 | **Rojo** (No. 3) | 750 daN | Lanzamiento por torno de biplazas de escuela ligeros / monoplazas pesados. |
 | **Marrón** (No. 2) | 850 daN | Lanzamiento por torno de biplazas de escuela y veleros de alto rendimiento. |
 | **Negro** (No. 1) | 1000 daN | Lanzamiento por torno de biplazas pesados cargados o motoveleros. |
-: Códigos de colores y resistencias de fusibles de seguridad Tost
+: Códigos de colores y resistencias de fusibles de seguridad Tost {#tbl-06-cap02-fusibles-tost}
 
-![Catálogo de fusibles de seguridad Tost: colores, resistencias nominales y referencias](imagenes/06-cap02-fusibles-tost.png){#fig-06-cap02-fusibles-tost width="70%"}
+![Catálogo de fusibles de seguridad Tost: colores, resistencias nominales y referencias *(CORREGIR: la tabla de la imagen está en inglés y duplica la del texto; recortar al abanico de colores o traducirla.)*](imagenes/06-cap02-fusibles-tost.png){#fig-06-cap02-fusibles-tost fig-alt="Tabla en inglés del catálogo de Tost con los siete fusibles para torno y remolque: número, color, carga de rotura en daN y referencias, desde el negro de 1000 daN hasta el verde de 300 daN. Debajo, una foto de los fusibles abiertos en abanico." .corregir width="70%"}
 
 Los colores, numeración y resistencias nominales corresponden al catálogo de fusibles de seguridad de Tost Flugzeuggerätebau; la aplicación concreta la fija siempre el AFM de cada planeador.
 
@@ -205,7 +217,7 @@ Este briefing estructura la toma de decisiones inmediata en caso de una rotura d
 
 1. **Velocidades de seguridad:** confirmar la velocidad mínima a mantener ante cualquier fallo: la velocidad de aproximación segura que indica el AFM de tu planeador.
 2. **Fallo a baja altura:** definir la altura límite por debajo de la cual el aterrizaje se realizará recto y sin virar, identificando zonas libres de obstáculos fuera de la pista si es necesario.
-3. **Fallo a altura crítica y retorno:** definir la altura mínima para intentar un viraje de retorno seguro —como referencia, 150 metros AGL en lanzamiento por torno y 70 metros AGL en remolque por avión (ver @fig-06-cap07-emergencia-altura, sobre opciones de aterrizaje según altura y método de lanzamiento)— y decidir previamente hacia qué lado se virará, considerando la dirección y fuerza del viento actual para contrarrestar la deriva.
+3. **Fallo a altura crítica y retorno:** definir la altura mínima para intentar un viraje de retorno seguro —como referencia formativa, 150 metros AGL en lanzamiento por torno y 70 metros AGL en remolque por avión en condiciones favorables (ver @fig-06-cap07-emergencia-altura, sobre opciones de aterrizaje según altura y método de lanzamiento)— y decidir previamente hacia qué lado se virará, considerando la dirección y fuerza del viento actual para contrarrestar la deriva.
 
 ::: {.callout-note title="Airmanship"}
 No comiences la carrera de despegue sin haber verbalizado o repasado mentalmente tu **emergency briefing**. En caso de rotura de cable a baja altura, no hay tiempo para pensar qué hacer; la acción correcta (bajar el morro, estabilizar la velocidad y la trayectoria) debe estar precargada en la mente y ejecutarse como una respuesta refleja.
@@ -216,7 +228,7 @@ No comiences la carrera de despegue sin haber verbalizado o repasado mentalmente
 
 * **Torno (winch)**: aceleración brutal de 0 a 100 en 3 segundos. Si se rompe el cable, lo primero es **bajar el morro** para recuperar velocidad. Solo entonces suelta el cable remanente y decide si aterrizar recto, hacer 180° o un circuito corto, según la altura disponible.
 * **Las cinco reglas del torno**: ni viento en cola, ni hierba alta; **la mano en la bola de suelta** y soltar **antes** de que el ala toque el suelo; quien lleva el ala, formado; y cuidado con el viento cruzado. Las cinco protegen de lo mismo: los tres segundos en que el planeador acelera sin que el ala pueda corregir nada.
-* **Remolque (aerotow)**: mantén la «posición alta» (rueda del remolcador en el horizonte). Si el remolcador alabea sus alas, es una orden de suelta inmediata: tiene una emergencia. Si no puedes soltar, vuela a un lado y alabea. Si se forma un **cable flojo (slack line)**, corrígelo con un resbale suave o con aerofrenos graduales. Entrena la maniobra **«Boxing the Wake»** a partir de 300 m AGL.
+* **Remolque (aerotow)**: mantén la «posición alta» (rueda del remolcador en el horizonte). Si el remolcador alabea sus alas, es una orden de suelta inmediata: tiene una emergencia. Si no puedes soltar, colócate bajo y a la izquierda del remolcador y alabea; nunca subas por encima de él. Si se forma un **cable flojo (slack line)**, corrígelo con un resbale suave o con aerofrenos graduales. Entrena la maniobra **«Boxing the Wake»** a partir de 300 m AGL.
 * **Autolanzamiento (self-launch)**: ofrece total independencia. Cuidado con el par de cabeceo del motor sobre mástil: aplicar potencia pica el morro y reducirla o cortarla lo **encabrita**. Respeta la altura de seguridad de 300 m para arrancar el motor en vuelo; por debajo, concéntrate en el aterrizaje fuera de campo.
 * **Emergency briefing**: briefing mental y verbalizado antes de cada despegue. Define velocidades de seguridad y acciones precisas ante fallos a baja, media y alta altura según el viento.
 * **Comprobaciones previas**: gancho autorizado por el AFM, velocidades respetadas, mandos libres y comprobación cruzada. Revisa también las cuerdas (sin nudos), las anillas dobles Tost y el fusible de seguridad (**weak link**) que corresponda al planeador.

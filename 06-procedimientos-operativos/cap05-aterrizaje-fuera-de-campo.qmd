@@ -40,13 +40,23 @@ Para evaluar si un campo es apto en los pocos segundos que tienes disponibles, u
 6. **S** (**Stock / Animales**): evita campos con ganado. Las vacas, ovejas o caballos son impredecibles y pueden cruzarse en la trayectoria de rodaje con consecuencias graves para el planeador y el piloto.
 7. **S** (**Sun / Sol**): ten en cuenta la posición del sol. Aterrizar de cara al sol bajo puede cegarte por completo y ocultar obstáculos críticos —especialmente los cables de alta tensión, que son invisibles en contraluz.
 
-![Las 7 S de selección de campo: infografía de evaluación rápida](imagenes/06-cap05-7s-campo.jpg){#fig-06-cap05-7s-seleccion-campo}
+![Las 7 S de selección de campo: infografía de evaluación rápida](imagenes/06-cap05-7s-campo.jpg){#fig-06-cap05-7s-seleccion-campo fig-alt="Infografía con siete iconos rotulados: tamaño, forma, pendiente, superficie, alrededores con un obstáculo y la rampa 1:10, animales y sol en la cara."}
+
+::: {.ejercicio}
+**Ejercicio 5.1 — Cuánto campo queda.**
+
+Has elegido un rastrojo de 350 metros de largo. En la cabecera por la que vas a entrar hay una hilera de árboles de unos 12 metros de altura. ¿Cuánto campo útil te queda?
+
+**Solución.** Con la regla 1:10, un obstáculo de 12 metros consume unos 12 × 10 = **120 metros** de campo: tienes que pasar por encima de los árboles y no tocas tierra hasta mucho después. Te quedan 350 − 120 = **unos 230 metros**: por encima del mínimo crítico de 200 metros, pero lejos de los 400 ideales. Toca entrar justo por encima de los árboles y a la velocidad correcta, sin flotar. Si hay otro campo de tamaño parecido sin obstáculos en la cabecera, es mejor opción.
+:::
 
 ## Análisis de superficies comunes
 
+La @tbl-06-cap05-superficies resume cómo se comportan las superficies más frecuentes en el campo español.
+
 | Tipo de campo | Idoneidad | Consideraciones clave |
 | --- | --- | --- |
-| **Barbecho** | Excelente | Terreno nivelado y compacto. Poco riesgo de irregularidades. Primera opción. |
+| **Barbecho** | Excelente | Terreno nivelado y compacto si no se ha labrado. Poco riesgo de irregularidades. Primera opción. Si está recién arado, trátalo como «arado reciente». |
 | **Rastrojo** | Muy bueno | Restos de cereal ya segado. Superficie dura y segura. Rodaje corto. |
 | **Cereal verde bajo (< 20 cm)** | Bueno | Acepta tomas normales. Si el cereal supera los 20 cm, puede enganchar un ala y provocar una guiñada brusca. |
 | **Cereal alto o maduro** | Evitar | Alto riesgo de «caballito» al enganchar el ala. Oculta irregularidades del terreno. |
@@ -54,7 +64,7 @@ Para evaluar si un campo es apto en los pocos segundos que tienes disponibles, u
 | **Pasto / Pradera** | Engañoso | Puede ocultar piedras, zanjas, cercas de alambre ocultas o ganado no visible desde el aire. |
 | **Viñedo** | Inaceptable | Los postes y alambres de las hileras destruirán el planeador con certeza. |
 | **Arrozal** | Inaceptable | El terreno está inundado. El contacto con el agua a velocidad de aterrizaje provocará el vuelco. |
-: Idoneidad de superficies para aterrizaje fuera de campo
+: Idoneidad de superficies para aterrizaje fuera de campo {#tbl-06-cap05-superficies}
 
 ## Técnica de aproximación y toma en campo desconocido
 
@@ -78,7 +88,7 @@ Una vez que el planeador se ha detenido de forma segura y el flujo de adrenalina
 
 Inmediatamente después de salir de la cabina y verificar que te encuentras ileso, tu primera prioridad es asegurar el planeador para evitar daños causados por el viento o por curiosos:
 
-* **Orientación respecto al viento:** si hay viento fuerte y es posible pivotar el planeador físicamente sin dañar la estructura, oriéntalo con el ala que tiene el viento de cara en el suelo, o bien perpendicular al viento.
+* **Orientación respecto al viento:** si hay viento fuerte y es posible pivotar el planeador sin dañar la estructura, déjalo perpendicular al viento, con el ala de barlovento (la que recibe el viento) apoyada en el suelo: así el viento la aprieta contra el terreno en lugar de levantarla. En el aeródromo, con amarres fijos, se deja de cara al viento (capítulo 1); en el campo, sin anclajes, esta posición es más segura.
 * **Lastre improvisado:** coloca un peso seguro (como un saco de tierra o de arena, o una bolsa de transporte pesada) sobre el extremo del plano apoyado en el suelo para evitar que el viento levante el ala y vuelque la aeronave. Nunca uses piedras angulosas o ramas que puedan arañar o perforar la fibra de vidrio.
 * **Bloqueadores de mandos (gust locks):** asegura la palanca de mandos con el cinturón de seguridad y coloca bloqueadores externos en las superficies de control (timón, profundidad y alerones) si dispones de ellos, para evitar que el viento golpee las superficies contra sus topes físicos.
 * **Protección de la cabina y cúpula:** cierra y bloquea la cúpula inmediatamente. Si el sol es intenso, coloca la funda protectora de la cúpula para evitar el efecto invernadero en el interior de la cabina (que puede deformar instrumentos o resinas de la estructura o, incluso, provocar un incendio por efecto lupa) y el envejecimiento acelerado por la radiación UV.
@@ -100,6 +110,8 @@ Si has tomado tierra en una región montañosa, desértica o boscosa de difícil
 ::: {.callout-warning title="Seguridad"}
 **Permanece siempre junto al planeador**. Una aeronave de color blanco o brillante de 15 metros de envergadura es infinitamente más fácil de avistar desde el aire por los equipos de rescate que un piloto caminando solo por el bosque o la montaña. Abandonar el velero para buscar ayuda a pie multiplica el riesgo de desorientación, hipotermia y retraso en la localización.
 :::
+
+Si tu travesía cruza zonas donde una búsqueda sería especialmente difícil, el planeador tiene que llevar el equipo de supervivencia y de señales adecuado a la zona: una ELT o una PLB, medios para hacer señales de socorro y el equipo de supervivencia que pida la ruta para los ocupantes^[Reglamento de Ejecución (UE) 2018/1976, anexo II (Part-SAO), SAO.IDE.125 y AMC1 SAO.IDE.125.]. Prepáralo en tierra, antes de despegar.
 
 * **Uso del cockpit como refugio:** el habitáculo del planeador proporciona una excelente protección contra el viento, la lluvia y el frío. Utiliza los cojines y el espacio interior para aislarte del suelo húmedo o del frío de la estructura.
 * **El paracaídas de emergencia:** la tela de nailon de tu paracaídas de emergencia es una herramienta de supervivencia valiosísima. Puedes extraerla del arnés y usar su gran superficie para montar un refugio tipo tienda contra el velero, envolverte en ella para conservar el calor corporal (actúa como un cortavientos eficaz) o extenderla en el suelo como señal visual de alto contraste para las búsquedas aéreas.

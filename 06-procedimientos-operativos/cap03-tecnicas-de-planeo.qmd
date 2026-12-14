@@ -1,7 +1,7 @@
 # Técnicas de planeo
 
 
-> El vuelo de planeador es, en esencia, una conversación permanente con la atmósfera. El piloto que aprende a escuchar el aire —las variaciones del variómetro, el comportamiento del planeador en distintas masas de aire, los indicios sutiles que anuncian una térmica— desarrolla una capacidad que trasciende la técnica y se convierte en instinto. Esta sección recorre las tres grandes familias de sustentación dinámica: térmica, ladera y onda, junto con la gestión del lastre de agua para condiciones específicas.
+> El vuelo de planeador es, en esencia, una conversación permanente con la atmósfera. El piloto que aprende a escuchar el aire —las variaciones del variómetro, el comportamiento del planeador en distintas masas de aire, los indicios sutiles que anuncian una térmica— desarrolla una capacidad que trasciende la técnica y se convierte en instinto. Esta sección recorre las tres grandes familias de ascendencia —la térmica, la de ladera y la onda—, junto con la gestión del lastre de agua para condiciones específicas.
 >
 >
 > En este capítulo aprenderás:
@@ -27,17 +27,23 @@ Detectar una térmica es solo el primer paso. Lo realmente difícil —y lo que 
 2. Inicia un viraje coordinado con un alabeo de entre **30° y 45°**. El planeador tardará entre 15 y 25 segundos en completar cada vuelta.
 3. Observa el vario durante el giro: si el ascenso es mayor en un sector del círculo, el núcleo está desplazado hacia ese lado. Ensancha el viraje durante 2-3 segundos en esa dirección —reduciendo el alabeo momentáneamente— y vuelve a cerrarlo. Estarás «transportando» el centro del giro hacia el núcleo.
 
+En la @fig-06-cap03-centrado-termica, el ascenso es máximo cada vez que el ala alta apunta hacia el lago. Ahí está el núcleo: al pasar por ese punto del círculo, aplana el viraje unos segundos para avanzar hacia el lago y vuelve a cerrarlo después. El círculo entero se desplaza hacia la zona buena.
+
 ¿Y si entraste girando hacia el lado equivocado y el vario se hunde nada más establecer el viraje? Ahí entra la **técnica de los 270 grados**: recuerda en qué punto del giro tuviste el ascenso máximo, completa 270° de viraje, vuela recto durante 2-4 segundos hacia ese punto y vuelve a virar en el mismo sentido. Es más eficaz que invertir el giro, que consume tiempo, cubre más distancia y suele alejarte del núcleo.
 
-![Técnica de centrado de la térmica: desplazamiento del viraje hacia el núcleo](imagenes/06-cap03-centrado-termica.jpg){#fig-06-cap03-centrado-termica}
+![Técnica de centrado de la térmica: desplazamiento del viraje hacia el núcleo](imagenes/06-cap03-centrado-termica.jpg){#fig-06-cap03-centrado-termica fig-alt="Mapa de relieve visto desde arriba con un lago al nordeste. Un círculo de viraje continuo sobre la ladera y otro de trazos desplazado hacia el lago, con el rótulo «Mover el círculo hacia el lago». Otro rótulo indica que la sustentación es máxima cuando el ala alta apunta hacia el lago."}
 
 ::: {.callout-tip title="Regla de oro"}
-Si al atravesar una térmica un ala sube, el núcleo está de ese lado: **vira hacia el ala que sube**. Una vez establecido el giro, no inviertas nunca el sentido: ajusta. Cierra el viraje cuando el vario sube, ábrelo cuando baja. Con el tiempo, este ajuste se vuelve automático y no necesitas calcularlo conscientemente.
+Si al atravesar una térmica un ala sube, el núcleo está de ese lado: **vira hacia el ala que sube**. Una vez establecido el giro, no inviertas nunca el sentido: ajusta. **Abre (aplana) el viraje cuando el ascenso mejora**, para desplazarte hacia el núcleo, y **ciérralo cuando empeora**, para volver hacia la zona buena. Con el tiempo, este ajuste se vuelve automático y no necesitas calcularlo conscientemente.
 :::
+
+### Tráfico en la térmica
+
+Una térmica buena reúne pronto a varios planeadores, y todos tienen que girar en el **mismo sentido**: el que marca el primero que la ocupó. Si llegas a una térmica ocupada, gira como gira él, aunque vayas más alto o más bajo. Entra de forma tangencial, sin cortarle el círculo, y no lo pierdas de vista mientras compartáis el ascenso: si dejas de verlo, sal de la térmica y vuelve cuando lo tengas localizado.
 
 ### La velocidad entre térmicas: el anillo MacCready
 
-El anillo MacCready es el selector de velocidades óptimas entre térmicas. Responde a la pregunta: «¿A qué velocidad debo volar para llegar lo más lejos posible antes de la próxima térmica?»
+El anillo MacCready es el selector de velocidades óptimas entre térmicas. Responde a la pregunta: «¿A qué velocidad debo volar entre térmicas para completar la travesía en el menor tiempo posible?». Llegar lo más lejos posible es otra cosa: eso se consigue a la velocidad de máximo planeo, que es la que marca el anillo puesto a cero.
 
 La lógica es la siguiente: si esperas encontrar térmicas de 2 m/s en el tramo siguiente, no tiene sentido volar a la velocidad de planeo óptimo (V~G~ (Velocidad de Planeo Óptimo)). Es más eficiente aumentar la velocidad —sacrificando algo de planeo— para llegar antes al núcleo de la próxima térmica. El anillo traduce esa lógica en una instrucción directa de velocidad.
 
@@ -45,7 +51,9 @@ La lógica es la siguiente: si esperas encontrar térmicas de 2 m/s en el tramo 
 * **Vuela a la velocidad que marque el anillo** en el vario. En masas de aire descendente, volarás más rápido; en ascendente, más despacio.
 * El resultado es el **menor tiempo posible** para completar la travesía —no el mayor planeo instantáneo.
 
-![El anillo MacCready](imagenes/06-cap03-el-anillo-maccready.png){#fig-06-cap03-el-anillo-maccready}
+El anillo sólo funciona bien sobre un variómetro compensado por **energía total**, que no confunde con ascendencia la subida que produce tirar de la palanca. El de la @fig-06-cap03-el-anillo-maccready está graduado en nudos, como muchos instrumentos; comprueba siempre las unidades del tuyo.
+
+![El anillo MacCready](imagenes/06-cap03-el-anillo-maccready.png){#fig-06-cap03-el-anillo-maccready fig-alt="Dos variómetros con anillo MacCready. La escala del variómetro va en nudos, de 0 a 10 arriba y abajo; el anillo exterior, giratorio, lleva un índice triangular y una escala de velocidades de 50 a 100. A la derecha, el anillo se ve separado del instrumento."}
 
 ### El hilo de lana lateral como medidor del ángulo de ataque (técnica complementaria)
 
@@ -71,7 +79,7 @@ En el vuelo rápido (**high-speed flight**), el hilo de lana lateral pierde toda
 El **vuelo de ladera** (**ridge soaring**) aprovecha la deflexión ascendente que el viento genera al chocar contra una montaña o colina. Mientras el viento sopla de frente a la ladera con suficiente velocidad, el aire es forzado a ascender y genera una banda de ascenso que el planeador puede explotar de forma continua.
 
 * **Técnica:** vuela paralelo a la cresta, siempre por el lado de barlovento (el lado de donde viene el viento), a una distancia de seguridad que permita virar hacia el valle en cualquier momento.
-* **Tráfico:** si dos planeadores se cruzan en la misma ladera, el que tiene la montaña a su **derecha** tiene preferencia. El otro debe separarse hacia el valle. Los giros se hacen siempre **hacia fuera de la montaña** (hacia el valle).
+* **Tráfico:** si dos planeadores se cruzan en la misma ladera, el que tiene la montaña a su **derecha** tiene preferencia, y los giros se hacen siempre **hacia fuera de la montaña** (hacia el valle). Las reglas de tráfico en ladera se explican en el capítulo de procedimientos especiales y peligros.
 
 ::: {.callout-warning title="Seguridad"}
 Nunca vires hacia la ladera si no tienes espacio garantizado para completar el viraje con margen. A sotavento de la montaña —detrás de la cresta— el aire puede descender con violencia incluso en condiciones de vuelo aparentemente buenas en barlovento. Una entrada accidental en la zona de rotor a baja altura sobre el terreno puede ser irrecuperable.
@@ -83,9 +91,9 @@ El **vuelo de onda** (**wave soaring**) ocurre cuando, con viento fuerte y condi
 
 * **Identificación:** la señal visual más característica son las **nubes lenticulares** (**lenticular clouds**): nubes con forma de lenteja o sombrero que permanecen estáticas sobre el terreno mientras el viento las atraviesa continuamente.
 * **Características:** el ascenso en la cresta de la onda es suave, constante y de gran amplitud. Es la vía hacia altitudes que ninguna térmica puede alcanzar.
-* **Zona de rotor:** inmediatamente debajo de las nubes de rotor —las nubes fragmentadas y agitadas visibles bajo el nivel de la onda— el aire es violentamente turbulento. Esta zona puede dañar estructuralmente el planeador y es obligatorio evitarla.
+* **Zona de rotor:** bajo el nivel de la onda se forman las nubes de rotor, fragmentadas y agitadas (la «nube rodillo» de la @fig-06-cap03-onda-esquema). Inmediatamente debajo de ellas, el aire es violentamente turbulento. Esta zona puede dañar estructuralmente el planeador y es obligatorio evitarla.
 
-![Esquema de la onda orográfica y sus zonas de vuelo](imagenes/06-cap03-onda-esquema.png){#fig-06-cap03-onda-esquema}
+![Esquema de la onda orográfica y sus zonas de vuelo](imagenes/06-cap03-onda-esquema.png){#fig-06-cap03-onda-esquema fig-alt="Corte vertical de una onda de montaña con el viento de izquierda a derecha. A la izquierda, perfiles de temperatura y de viento con una capa estable marcada. A sotavento de la cumbre, con nube de casquete, las líneas de corriente ondulan; hay nubes lenticulares en las crestas, nubes rodillo con rotores bajo ellas y una zona turbulenta inferior."}
 
 ::: {.callout-note title="Airmanship"}
 El vuelo de onda a gran altitud requiere equipamiento específico: oxígeno cuando el piloto al mando determine que su falta puede mermar las facultades de los ocupantes (SAO.OP.150) y, si no puede valorarlo, por encima de 10.000 ft, unos 3.000 m (AMC1 SAO.OP.150), ropa de abrigo adecuada y un altímetro calibrado. Antes de un vuelo de onda planificado, consulta el espacio aéreo: es frecuente que las altitudes de onda coincidan con zonas restringidas o reservadas para el tráfico controlado, que requieren autorización previa.
@@ -102,13 +110,13 @@ La analogía más útil es la del ciclista: en un descenso largo, ir cargado per
 * **Hielo:** si vuelas a gran altitud con lastre, añade anticongelante al agua para evitar que se congele y dañe los depósitos o los sistemas de vaciado.
 
 ::: {.callout-warning title="Seguridad"}
-Un planeador con lastre de agua tiene una **velocidad de pérdida significativamente mayor** —hasta 15-20 km/h más que sin lastre—. Ajusta todas tus velocidades de referencia (despegue, aproximación, circuito) en consecuencia. **Nunca aterrices con lastre completo**, salvo que una avería del vaciado te obligue — y entonces, extrema la suavidad de la toma: la inercia adicional puede superar la resistencia estructural de las alas y provocar un fallo catastrófico.
+Un planeador con lastre de agua tiene una **velocidad de pérdida significativamente mayor** —hasta 15-20 km/h más que sin lastre—. Ajusta todas tus velocidades de referencia (despegue, aproximación, circuito) en consecuencia. **Vacía el lastre antes de aterrizar**: es la práctica habitual, e imprescindible en una toma fuera de campo. Algún modelo admite aterrizar con agua según su AFM, y es ese manual el que decide. Si una avería del vaciado te obliga a tomar con lastre, extrema la suavidad de la toma: la inercia adicional puede superar la resistencia estructural de las alas y provocar un fallo catastrófico.
 :::
 
 ::: {.postit}
 **Resumen del capítulo: técnicas de planeo**
 
-* **Centrado de térmica**: siente el empujón en el asiento. Si el ala derecha sube, el núcleo está a la derecha: vira a la derecha. Cierra el viraje cuando el vario sube, ábrelo cuando baja. Con práctica, este ciclo se vuelve automático.
+* **Centrado de térmica**: siente el empujón en el asiento. Si el ala derecha sube, el núcleo está a la derecha: vira a la derecha. Abre (aplana) el viraje cuando el ascenso mejora y ciérralo cuando empeora. Con práctica, este ciclo se vuelve automático. En una térmica compartida, gira en el mismo sentido que el primero que llegó.
 * **Hilo de lana lateral (side string)**: técnica complementaria opcional para visualizar de forma didáctica el ángulo de ataque en vuelo lento; no sustituye al hilo central ni al anemómetro.
 * **Anillo MacCready**: tu selector de velocidad óptima. Pon el anillo en el valor de ascenso que esperas encontrar (p. ej., 2 m/s) y vuela a la velocidad que te marque. Acelera en corrientes descendentes, aminora en corrientes ascendentes.
 * **Ladera**: mantente pegado a barlovento con vía de escape hacia el valle siempre disponible. Si tienes la ladera a tu derecha, tienes preferencia. Nunca vires hacia el monte.

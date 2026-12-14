@@ -9,7 +9,7 @@
 > * **Emergencias en el lanzamiento**: cómo actuar ante una rotura de cable, un fallo de remolque o una suelta atascada (**towhook jam**).
 > * **Fuego a bordo**: procedimiento en planeadores motorizados y gestión de la evacuación de humos.
 > * **Fallos estructurales y de mandos**: qué hacer cuando un mando no responde, ante vibraciones anormales o desequilibrios de lastre.
-> * **Fallo de instrumentos y sistemas**: cómo responder a la obstrucción de tomas de presión y a la apertura accidental de la cúpula en vuelo.
+> * **Fallo de instrumentos y sistemas**: cómo responder a la obstrucción de tomas de presión, a la apertura accidental de la cúpula en vuelo y a un tren de aterrizaje que no baja.
 
 ## Emergencias en el lanzamiento
 
@@ -34,15 +34,15 @@ Ante un **fallo de lanzamiento** —rotura del cable de torno o fallo del motor 
 La toma de decisiones táctica depende directamente de la altura AGL alcanzada en el momento del fallo y del método de lanzamiento utilizado, ya que la velocidad de ascenso y la distancia horizontal a la pista difieren drásticamente entre el torno y el avión tractor (@fig-06-cap07-emergencia-altura):
 
 * **En lanzamiento por torno (winch):** la trayectoria de trepada es muy empinada y el planeador gana altura muy cerca del inicio de la pista. Las franjas de decisión de seguridad son:
-* **Baja altura (menos de 150 m AGL):** mantén el planeador recto por derecho, estabiliza la velocidad de planeo de seguridad y aterriza en la pista restante o en los campos de parada libre al frente. **Está terminantemente prohibido intentar virar de vuelta a pista por debajo de esta cota** debido a la alta actitud de morro y el peligro inminente de barrena.
-* **Altura crítica (entre 150 m y 200 m AGL):** si no queda suficiente pista por delante, vuela a velocidad segura y realiza un circuito abreviado y muy recortado. Vira inicialmente con un alabeo coordinado medio (máximo 30°), adaptándolo al viento reinante para asegurar el tramo final de cara al viento.
-* **Altura de seguridad (más de 200 m AGL):** estabiliza la velocidad de planeo y realiza un circuito de tráfico abreviado estándar.
+  * **Baja altura (menos de 150 m AGL):** mantén el planeador recto por derecho, estabiliza la velocidad de planeo de seguridad y aterriza en la pista restante o en los campos de parada libre al frente. **Está terminantemente prohibido intentar virar de vuelta a pista por debajo de esta cota** debido a la alta actitud de morro y el peligro inminente de barrena.
+  * **Altura crítica (entre 150 m y 200 m AGL):** si no queda suficiente pista por delante, vuela a velocidad segura y realiza un circuito abreviado y muy recortado. Vira inicialmente con un alabeo coordinado medio (máximo 30°), adaptándolo al viento reinante para asegurar el tramo final de cara al viento.
+  * **Altura de seguridad (más de 200 m AGL):** estabiliza la velocidad de planeo y realiza un circuito de tráfico abreviado estándar.
 * **En remolque por avión (aerotow):** el despegue es más tendido y el planeador se desplaza horizontalmente lejos de la pista de salida. Las franjas de decisión son:
-* **Baja altura (menos de 70 m, ≈230 ft AGL):** aterriza recto por delante en la pista restante o en campos libres al frente, esquivando obstáculos con pequeños cambios de rumbo (máximo 30°).
-* **Altura crítica (entre 70 m ≈230 ft y 150 m ≈490 ft AGL):** evalúa la longitud de pista y el viento. Si es necesario retornar, inicia el viraje **hacia la componente de viento cruzado**, coordinado y con un alabeo franco de unos 45°: el viento te devuelve hacia la prolongación de la pista durante el giro, mientras que virar a favor del viento alarga el recorrido y la altura perdida. Si el retorno no sale a cuenta, realiza una aproximación recortada al campo alternativo más seguro.
-* **Altura de seguridad (más de 150 m ≈ 500 ft AGL):** realiza un circuito recortado o normal de aproximación.
+  * **Baja altura (menos de 70 m ≈ 230 ft AGL):** aterriza recto por delante en la pista restante o en campos libres al frente, esquivando obstáculos con pequeños cambios de rumbo (máximo 30°).
+  * **Altura crítica (entre 70 m ≈ 230 ft y 150 m ≈ 490 ft AGL):** evalúa la longitud de pista y el viento. Si es necesario retornar, inicia el viraje **hacia la componente de viento cruzado**, coordinado y con un alabeo franco de unos 45°: el viento te devuelve hacia la prolongación de la pista durante el giro, mientras que virar a favor del viento alarga el recorrido y la altura perdida. Si el retorno no sale a cuenta, realiza una aproximación recortada al campo alternativo más seguro.
+  * **Altura de seguridad (más de 150 m ≈ 490 ft AGL):** realiza un circuito recortado o normal de aproximación.
 
-![Opciones de aterrizaje según la altura y el método de lanzamiento en caso de rotura de cable](imagenes/06-cap07-emergencia-altura.jpg){#fig-06-cap07-emergencia-altura}
+![Opciones de aterrizaje según la altura y el método de lanzamiento en caso de rotura de cable: franjas de referencia en torno y en remolque por avión.](imagenes/06-cap07-emergencia-altura.png){#fig-06-cap07-emergencia-altura fig-alt="Dos columnas de franjas de altura sobre el terreno. Torno: por debajo de 150 m, recto por delante; de 150 a 200 m, circuito muy recortado con alabeo de 30° como máximo; por encima de 200 m, circuito abreviado. Remolque: por debajo de 70 m, recto por delante; de 70 a 150 m, retorno con viraje o campo alternativo; por encima de 150 m, circuito de cara al viento."}
 
 ::: {.callout-note title="Airmanship: LA DECISIÓN DE ATERRIZAR FUERA"}
 Ante un fallo de lanzamiento a altura crítica, **un aterrizaje fuera de los límites del aeródromo (aterrizaje forzoso recto por delante) es siempre preferible a intentar un viraje de retorno forzado a baja altura**. Forzar el viraje para "salvar" el planeador y volver a la pista es la causa principal de pérdidas y barrenas fatales.
@@ -74,7 +74,7 @@ En planeadores motorizados (**Motorsegler**) o autolanzables, el incendio es una
 
 La prioridad es triple y simultánea: **eliminar el combustible**, **limpiar la cabina de humo** y **aterrizar de inmediato**.
 
-1. **Motor:** corta el encendido, cierra las válvulas de combustible y desconecta el sistema eléctrico para eliminar posibles arcos que realimenten el fuego.
+1. **Motor:** sigue el procedimiento del AFM. Lo habitual es cerrar primero la válvula de combustible y dejar el motor en marcha unos segundos, para que consuma el que queda en las líneas; después, corta el encendido y desconecta el sistema eléctrico para eliminar posibles arcos que realimenten el fuego. **Nunca retraigas un motor que arde o echa humo**: dentro del fuselaje, el fuego destruiría la estructura y llenaría la cabina de humo tóxico.
 2. **Ventilación:** si el humo no es denso, abre las tomas de aire de cabina para dirigir el flujo de humo hacia fuera. Si el humo es denso e irrespirable, considera desmontar la cúpula en vuelo para crear ventilación forzada.
 3. **Aterrizaje:** aterriza de inmediato en el campo más cercano. No intentes llegar al aeródromo si eso retrasa la toma en varios minutos. Un planeador con fuego activo no es un planeador seguro.
 
@@ -99,7 +99,7 @@ El **flutter** es una vibración aeroelástica autosustentada que se produce a a
 Las causas más frecuentes son el exceso de velocidad —superar la V~NE~ (Velocidad Nunca Exceder) o aproximarse a ella en vuelo descendente—, el daño estructural previo o el mal equilibrado de una superficie de control tras una reparación.
 
 ::: {.callout-warning title="Seguridad: FLUTTER"}
-Si experimentas una vibración fuerte y descontrolada, **reduce la velocidad de inmediato**: sube el morro suavemente y abre los aerofrenos para frenar aerodinámicamente. El *flutter* solo ocurre a altas velocidades y puede destruir el planeador en segundos. Nunca intentes aumentar la velocidad para «salir» de una vibración: es la acción exactamente contraria a lo que necesitas. Tras cualquier episodio de vibración anormal, el planeador debe ser inspeccionado por un técnico antes de volar de nuevo.
+Si experimentas una vibración fuerte y descontrolada, **reduce la velocidad de inmediato**: sube el morro con suavidad, sin cargar el planeador en $g$. Los aerofrenos ayudan a frenar, pero sólo dentro de los límites del AFM: muchos planeadores tienen una velocidad máxima para abrirlos y, con ellos fuera, la estructura sólo está calculada para +3,5 g^[Especificaciones de certificación CS-22 de EASA, CS 22.345(a).]. No los saques mientras tiras con fuerza de la palanca. El *flutter* solo ocurre a altas velocidades y puede destruir el planeador en segundos. Nunca intentes aumentar la velocidad para «salir» de una vibración: es la acción exactamente contraria a lo que necesitas. Tras cualquier episodio de vibración anormal, el planeador debe ser inspeccionado por un técnico antes de volar de nuevo.
 :::
 
 ### Fallo de instrumentos de vuelo (Pitot o estática)
@@ -107,14 +107,14 @@ Si experimentas una vibración fuerte y descontrolada, **reduce la velocidad de 
 El bloqueo de las tomas de presión de tu planeador (normalmente debido a agua de lluvia condensada, insectos o por haber olvidado retirar las fundas prevuelo) altera por completo las indicaciones del panel de instrumentos. Debes saber identificar qué toma está obstruida y cómo volar de forma segura sin referencias instrumentales fiables.
 
 * **Fallo del tubo de Pitot (presión total):**
-* **Síntoma:** el anemómetro cae a cero en vuelo nivelado, o bien se comporta de forma invertida, actuando como un altímetro (la velocidad indicada aumenta al subir y disminuye al descender).
-* **Técnica de vuelo:** vuela de forma puramente visual controlando la **actitud de cabeceo** respecto al horizonte. Sintoniza el **sonido del viento** alrededor de la cabina (abre ligeramente la ventanilla lateral de tormenta o las ventilaciones para familiarizarte con el tono correspondiente a la velocidad de planeo óptimo). Presta atención al **tacto y resistencia de los mandos** (a menor velocidad, la palanca se siente más blanda y con menos respuesta).
+  * **Síntoma:** depende de qué se tapa. Si se obstruye la entrada del Pitot pero su orificio de drenaje queda libre, la presión del tubo se iguala con la estática y el anemómetro **cae a cero**. Si se obstruyen la entrada y el drenaje, la presión queda atrapada y el anemómetro **actúa como un altímetro**: la velocidad indicada aumenta al subir y disminuye al descender.
+  * **Técnica de vuelo:** vuela de forma puramente visual controlando la **actitud de cabeceo** respecto al horizonte. Sintoniza el **sonido del viento** alrededor de la cabina (abre ligeramente la ventanilla lateral de tormenta o las ventilaciones para familiarizarte con el tono correspondiente a la velocidad de planeo óptimo). Presta atención al **tacto y resistencia de los mandos** (a menor velocidad, la palanca se siente más blanda y con menos respuesta).
 * **Fallo de las tomas de presión estática:**
-* **Síntoma:** el altímetro se congela en un valor fijo y el variómetro se queda a cero, sin responder a los ascensos o descensos. El anemómetro también dará indicaciones erróneas debido a la presión estática atrapada en las tuberías instrumentales.
-* **Técnica de vuelo:** si tu planeador dispone de una toma de **presión estática alterna** en cabina, conéctala mediante la válvula correspondiente.
+  * **Síntoma:** el altímetro se congela en un valor fijo y el variómetro se queda a cero, sin responder a los ascensos o descensos. El anemómetro también se equivoca, por la presión estática atrapada en las tuberías: marca **menos velocidad de la real al subir y más velocidad de la real al bajar**. Es el fallo más peligroso en la aproximación, porque el anemómetro te muestra un margen que no tienes y puede llevarte a frenar el planeador hasta la pérdida cerca del suelo.
+  * **Técnica de vuelo:** si tu planeador dispone de una toma de **presión estática alterna** en cabina, conéctala mediante la válvula correspondiente.
 
 ::: {.callout-note title="Airmanship"}
-En caso de fallo instrumental completo en circuito de tráfico, confía plenamente en tu estimación visual del ángulo de planeo respecto al punto de toma. Mantén una actitud de morro conservadora, previene el pérdida asegurando una buena corriente de aire (sonido del viento consistente en cabina) y no intentes corregir visualmente basándote en un anemómetro que sabes bloqueado.
+En caso de fallo instrumental completo en circuito de tráfico, confía plenamente en tu estimación visual del ángulo de planeo respecto al punto de toma. Mantén una actitud de morro conservadora, previene la pérdida asegurando una buena corriente de aire (sonido del viento consistente en cabina) y no intentes corregir visualmente basándote en un anemómetro que sabes bloqueado.
 :::
 
 ### Apertura involuntaria de la cúpula en vuelo
@@ -143,29 +143,40 @@ El piloto debe gestionar esta asimetría aplicando la siguiente técnica:
 * **Planificación del circuito:** evita virajes pronunciados (alabeo máximo de 15° a 20°). Realiza giros suaves y coordinados hacia el circuito de tráfico. Siempre que sea posible, planifica los virajes hacia el lado del ala ligera: virar hacia el lado del ala pesada dificulta la recuperación del alabeo.
 * **Aterrizaje con alas niveladas:** durante la recogida y la toma de tierra, tu objetivo prioritario es mantener las alas perfectamente niveladas en el momento del contacto. Toca primero con el tren principal y, una vez en el suelo, haz todo lo posible para evitar que el ala cargada de agua caiga y toque el terreno mientras el velero aún se desplaza a gran velocidad: provocaría un caballito (**ground loop**) violento (@fig-06-cap07-lastre-asimetrico).
 
-![Vaciado asimétrico del lastre: el ala cargada cae y exige mando cruzado sostenido](imagenes/06-cap07-lastre-asimetrico.png){#fig-06-cap07-lastre-asimetrico}
+![Vaciado asimétrico del lastre: el ala cargada cae y exige mando cruzado sostenido *(CORREGIR: el ala con agua aparece levantada y el alerón del ala ligera, bajado; rehacerla con el ala cargada caída, su alerón deflectado hacia abajo y el del ala ligera hacia arriba, con palanca y pedal hacia el ala ligera.)*](imagenes/06-cap07-lastre-asimetrico.png){#fig-06-cap07-lastre-asimetrico .corregir fig-alt="Planeador con las alas inclinadas y el rótulo «Vaciado asimétrico del lastre de agua». Una flecha roja señala el ala con agua retenida, más pesada, que cae; otra indica el alerón y el pedal sostenidos hacia el ala ligera. Debajo: aproximación con 15-20 km/h más, virajes suaves hacia el ala ligera y alas niveladas en la toma."}
 
 ::: {.callout-warning title="Seguridad"}
 Un ala cargada con decenas de litros de agua tiene una velocidad de pérdida muy superior al ala vacía. En caso de vaciado asimétrico, si permites que la velocidad caiga demasiado en el tramo final o en el viraje de base, el ala pesada entrará en pérdida de forma asimétrica y repentina, provocando una barrena (**spin**) instantánea e irrecuperable a baja altura. Mantener la velocidad recomendada en circuito es tu defensa absoluta.
 :::
 
+### Fallo del tren de aterrizaje
+
+En los planeadores con tren retráctil, el fallo más frecuente no es mecánico: es olvidar sacarlo. Por eso la lista FUSTALL del viento en cola empieza por el tren. Si al comprobarlo ves que no sale o que no queda blocado:
+
+1. **Vuela primero:** tienes altura y tiempo. Mantén la velocidad, sal del circuito si lo necesitas y no dejes de vigilar fuera.
+2. **Inténtalo de nuevo:** recoge el tren y vuelve a sacarlo con un movimiento firme y completo de la palanca, sin forzarla más de lo que permita el AFM, y comprueba el indicador.
+3. **Si no baja o no se bloca:** prepara un aterrizaje con el tren retraído. Avisa por radio, aprieta bien los arneses y vuela una aproximación normal, a la velocidad habitual. Toca con las alas niveladas y en la actitud normal de aterrizaje, y mantenlas así el mayor tiempo posible: sin rueda, las puntas quedan más cerca del suelo. Un tren sin blocar puede plegarse en la toma, así que trátalo como si estuviera retraído.
+
+Un aterrizaje sobre el fuselaje en una pista o un campo liso suele acabar con daños en la parte inferior y sin lesiones. Lo peligroso es distraerse con el tren en la base o en el final: si llegas ahí sin haberlo resuelto, olvídalo y aterriza.
+
 ::: {.callout-important title="Normativa"}
 Las alturas de decisión que aparecen en este capítulo (150 y 200 m en torno; 70 y 150 m en remolque) y la escalera de decisión del aterrizaje fuera de campo son **valores formativos de referencia**, no cifras normativas: la cota crítica real de cada planeador la fijan su AFM y las instrucciones locales del campo (longitud de pista, obstáculos, viento habitual). Apréndelas como orden de magnitud y ajústalas a tu aeronave y a tu aeródromo con tu instructor.
 :::
 
-Como ficha de repaso rápido, esta tabla resume la respuesta inmediata a cada emergencia del capítulo (el detalle está en cada apartado):
+Como ficha de repaso rápido, la @tbl-06-cap07-acciones-inmediatas resume la respuesta inmediata a cada emergencia del capítulo (el detalle está en cada apartado):
 
 | Situación | Acción inmediata |
 | --- | --- |
 | Rotura de cable (cualquier método) | Baja el morro para recuperar velocidad; luego suelta y decide según la altura. |
 | Fallo de suelta / gancho atascado | Sitúate bajo y a la izquierda del remolcador y alabea; nunca por encima (**kiting**). |
 | Fuego a bordo | Corta el circuito eléctrico o el combustible según el origen; aterriza cuanto antes. |
-| Bloqueo de mandos | Sustituye el mando perdido (diedro con alabeo, cabeceo con trim + aerofrenos). |
-| Flutter | Sube el morro y abre aerofrenos para frenar de inmediato; nunca aceleres. |
-| Fallo de pitot / estática | Vuela por actitud visual y sonido del aire; ignora el instrumento afectado. |
+| Bloqueo de mandos | Sustituye el mando perdido (alabeo con timón por efecto diedro, cabeceo con trim + aerofrenos). |
+| Flutter | Reduce la velocidad de inmediato subiendo el morro con suavidad; aerofrenos sólo dentro de los límites del AFM (+3,5 g); nunca aceleres. |
+| Fallo de pitot / estática | Vuela por actitud visual y sonido del aire; ignora el instrumento afectado. Con la estática tapada, al bajar el anemómetro marca de más. |
 | Apertura de cúpula en vuelo | Vuela primero el planeador; baja el morro; no intentes cerrarla si estás bajo. |
 | Vaciado asimétrico del lastre | +15-20 km/h en circuito, virajes suaves hacia el ala ligera, alas niveladas al tocar. |
-: Síntoma → acción inmediata en las emergencias del capítulo
+| Tren que no baja o no se bloca | Vuela primero; reintenta una vez; si no, aterriza con el tren retraído y las alas niveladas. |
+: Síntoma → acción inmediata en las emergencias del capítulo {#tbl-06-cap07-acciones-inmediatas}
 
 ::: {.postit}
 **Resumen del capítulo: procedimientos de emergencia**
@@ -183,8 +194,9 @@ Como ficha de repaso rápido, esta tabla resume la respuesta inmediata a cada em
     * **> 150 m**: circuito abreviado o normal.
 * **«La maniobra imposible»**: intentar volver a pista a baja altura es letal. Si estás por debajo de la cota crítica (150 m en torno / 70 m en avión) y no hay pista, aterriza de frente.
 * **Fallo de gancho (aerotow)**: si no puedes soltar, sitúate **bajo y a la izquierda** del remolcador y alabea para avisarle; nunca por encima, que le levantarías la cola (**kiting**). Él soltará. Aterriza con el cable colgando planeando una final alta para librar vallas y obstáculos.
-* **Flutter**: ante una vibración destructiva, **sube el morro y abre los aerofrenos** para reducir la velocidad de inmediato. Nunca aceleres. Inspección obligatoria en tierra.
-* **Fallos de instrumentos**: con el pitot bloqueado, vuela por actitud visual de cabeceo y por el sonido del viento en cabina.
+* **Flutter**: ante una vibración destructiva, **reduce la velocidad de inmediato** subiendo el morro con suavidad, sin cargar en $g$. Los aerofrenos, sólo dentro de los límites del AFM: con ellos fuera, el límite estructural baja a +3,5 g. Nunca aceleres. Inspección obligatoria en tierra.
+* **Fallos de instrumentos**: con el pitot bloqueado, el anemómetro cae a cero o actúa como un altímetro; vuela por actitud visual de cabeceo y por el sonido del viento en cabina. Con la estática bloqueada, al descender el anemómetro **marca más velocidad de la real**: riesgo de pérdida en final.
 * **Apertura de cúpula**: vuela el planeador primero (**Aviate**). No intentes cerrarla si estás bajo. Baja el morro para contrarrestar el aumento de resistencia.
 * **Lastre asimétrico**: vuela 15-20 km/h más rápido en circuito para mantener la efectividad de los alerones y mantén las alas niveladas al tocar el suelo.
+* **Tren que no baja**: vuela primero y reinténtalo una vez. Si no sale o no se bloca, aterriza con el tren retraído, en aproximación normal y con las alas niveladas.
 :::

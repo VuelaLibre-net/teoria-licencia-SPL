@@ -22,24 +22,29 @@ tarjetas:
     tipo: basica
     anverso: ¿Cuál es la **altura mínima** para saltar?
     reverso: |
-      **150 m AGL.** Por debajo, el paracaídas puede no tener tiempo de abrirse
-      del todo.
+      **Decide el abandono con unos 250-300 m AGL como mínimo.**
+
+      Salir de la cabina cuesta unos 100 m en un planeador fuera de control, y
+      la campana necesita 50-90 m para abrirse. Ya fuera del planeador, por
+      debajo de 100-150 m no llega a abrirse del todo.
 
   - id: secuencia-de-salto
     tipo: basica
     anverso: Secuencia de **salto** en emergencia.
     reverso: |
-      1. Desprender la **cúpula**.
-      2. Soltar los **arneses**.
-      3. **Saltar** alejándote de la cola, por el interior del giro.
-      4. Contar «mil uno, mil dos, mil tres».
-      5. **Tirar de la anilla** (en paracaídas manuales).
+      * Desprender la **cúpula**, según el AFM de tu planeador.
+      * Soltar los **arneses**.
+      * **Saltar** por el lado más despejado, alejándote de la cola.
+      * Si sobra altura, contar «mil uno, mil dos, mil tres».
+      * **Tirar de la anilla** (en paracaídas manuales).
+
+      A baja altura, tira de la anilla en cuanto estés libre, sin contar.
 
   - id: saltar-con-g-elevadas
     tipo: basica
-    anverso: En barrena o espiral, ¿cómo se sale con 3-4 G encima?
+    anverso: En barrena o espiral, ¿cómo se sale de la cabina con 3-4 g encima?
     reverso: |
-      **Aprovechando el instante de menor G al inicio de cada rotación para
+      **Aprovechando el instante de menor carga al inicio de cada rotación para
       empujar la cúpula y saltar.**
 
       Actúa con decisión: cada segundo de demora es altura perdida.
@@ -57,8 +62,8 @@ tarjetas:
     tipo: basica
     anverso: ¿Cómo se toma tierra en paracaídas?
     reverso: |
-      **Girando la campana con las bandas de las hombreras para caer cara al
-      viento**, en posición **PLF** (pies y rodillas juntos y flexionados), y
+      **Cara al viento** (si la campana es direccional, se gira tirando de las
+      bandas de las hombreras), en posición **PLF** (pies y rodillas juntos y flexionados), y
       rodando al tocar.
 
       Con viento, tira de los cordones inferiores para colapsar la campana.

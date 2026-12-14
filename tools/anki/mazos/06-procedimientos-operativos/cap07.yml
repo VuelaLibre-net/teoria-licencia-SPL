@@ -32,13 +32,13 @@ tarjetas:
       por encima de {{c2::150 m}}, circuito abreviado o normal.
     extra: |
       El viraje de retorno se inicia hacia el viento cruzado, con alabeo franco
-      de unos 45º.
+      de unos 45°.
 
   - id: la-maniobra-imposible
     tipo: basica
     anverso: ¿Qué es **«la maniobra imposible»** y por qué lo es?
     reverso: |
-      **Intentar volver a pista virando 180º a baja altura.**
+      **Intentar volver a pista virando 180° a baja altura.**
 
       La geometría del planeo no lo permite: el viraje consume una energía y una
       altura que no existen. Por debajo de la cota crítica y sin pista delante,
@@ -62,7 +62,9 @@ tarjetas:
     reverso: |
       **Bajo y a la izquierda del remolcador, y alabeas para avisarle.**
 
-      Nunca por encima: le levantarías la cola (*kiting*). Él soltará.
+      Nunca por encima: le levantarías la cola (*kiting*). Él intentará soltar
+      desde su lado; si tampoco puede, guiñará de forma repetida y tendréis que
+      aterrizar juntos, en formación.
 
   - id: aterrizar-con-cable-colgando
     tipo: basica
@@ -78,9 +80,12 @@ tarjetas:
     tipo: basica
     anverso: Ante una vibración destructiva (**flutter**), ¿qué se hace?
     reverso: |
-      **Subir el morro suavemente y abrir los aerofrenos: frenar de inmediato.**
+      **Reducir la velocidad de inmediato, subiendo el morro con suavidad y sin
+      cargar en g.**
 
-      Nunca acelerar: es exactamente lo contrario de lo que necesitas. Tras
+      Los aerofrenos, sólo dentro de los límites del AFM: con ellos fuera, la
+      estructura sólo está calculada para +3,5 g. No los saques mientras tiras
+      fuerte de la palanca. Nunca acelerar: es exactamente lo contrario de lo que necesitas. Tras
       cualquier vibración anormal, inspección por técnico antes de volver a
       volar.
     etiquetas: [Seguridad]
@@ -91,8 +96,21 @@ tarjetas:
     reverso: |
       **Por actitud visual de cabeceo y por el sonido del viento en cabina.**
 
-      No intentes corregir con un anemómetro que sabes bloqueado; mantén actitud
+      Si sólo se tapa la entrada y el drenaje queda libre, el anemómetro cae a
+      cero; si se tapan los dos, actúa como un altímetro (sube al subir, baja al
+      bajar). No intentes corregir con un anemómetro que sabes bloqueado; mantén actitud
       conservadora y sonido de viento consistente.
+
+  - id: estatica-bloqueada-en-descenso
+    tipo: basica
+    anverso: Con la **toma estática bloqueada**, ¿qué marca el anemómetro al descender hacia la pista?
+    reverso: |
+      **Más velocidad de la real** (y menos de la real al subir).
+
+      Es la trampa de la aproximación: el anemómetro muestra un margen que no
+      tienes y puedes frenar el planeador hasta la pérdida cerca del suelo.
+      Altímetro congelado y variómetro a cero delatan el fallo.
+    etiquetas: [Seguridad]
 
   - id: apertura-de-cupula
     tipo: basica
@@ -114,6 +132,28 @@ tarjetas:
 
       Si dejas caer la velocidad en base o final, el ala pesada entra en pérdida
       asimétrica y da una barrena instantánea e irrecuperable a baja altura.
+    etiquetas: [Seguridad]
+
+  - id: tren-que-no-baja
+    tipo: basica
+    anverso: El tren de aterrizaje no sale o no se bloca. ¿Qué haces?
+    reverso: |
+      **Vuela primero y reinténtalo una vez.** Si sigue sin salir o sin
+      blocarse, aterriza con el tren retraído.
+
+      Aproximación normal, arneses apretados, alas niveladas el mayor tiempo
+      posible. Si llegas a base o final sin resolverlo, olvídalo y aterriza.
+
+  - id: motor-en-llamas-no-se-retrae
+    tipo: basica
+    anverso: En un planeador con motor retráctil, ¿se recoge un motor que arde?
+    reverso: |
+      **Nunca.** Dentro del fuselaje, el fuego destruiría la estructura y
+      llenaría la cabina de humo tóxico.
+
+      Lo habitual (manda el AFM): cerrar el combustible, dejar que el motor
+      consuma lo que queda en las líneas, cortar encendido y sistema eléctrico,
+      y aterrizar cuanto antes.
     etiquetas: [Seguridad]
 
   - id: valvulas-y-extintor

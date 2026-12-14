@@ -20,6 +20,18 @@ tarjetas:
       tiempo, mira fuera y barre el horizonte por sectores.
     etiquetas: [Airmanship]
 
+  - id: ver-y-evitar-12-5-segundos
+    tipo: basica
+    anverso: ¿Cuánto tarda un piloto en empezar a apartarse desde que ve a otra aeronave, y qué distancia supone de frente?
+    reverso: |
+      **Unos 12,5 segundos** (FAA AC 90-48E): reconocer la aeronave, darse
+      cuenta del rumbo de colisión, decidir, mover los mandos y que el planeador
+      responda.
+
+      Dos planeadores de frente a 150 km/h se acercan a 300 km/h (83 m/s): en
+      12,5 s recorren **más de 1 km**. Visto a 300 m, no hay margen.
+    etiquetas: [Seguridad]
+
   - id: esquivar-buitres
     tipo: basica
     anverso: Ante colisión inminente con un **buitre**, ¿por arriba o por abajo?
@@ -49,7 +61,8 @@ tarjetas:
       envergadura y poca carga alar.**
 
       Nunca despegues ni aterrices justo detrás de un helicóptero en movimiento,
-      y evita zonas de estacionario reciente.
+      y evita zonas de estacionario reciente. En tierra, separación mínima de
+      **tres diámetros de rotor**.
     etiquetas: [Seguridad]
 
   - id: viento-cruzado-despegue-y-toma
@@ -58,8 +71,9 @@ tarjetas:
     reverso: |
       **Despegue**: alerón al viento para que no levante el plano, pie contrario
       para no salirte de la pista.
-      **Aterrizaje**: «cangrejo» hasta el final y alinear con el pie antes de
-      tocar.
+      **Aterrizaje**: «cangrejo» hasta el final; antes de tocar, alinear el morro
+      con el pie y bajar con el alerón el ala de barlovento, sin que la punta
+      toque el suelo.
 
   - id: horizonte-falso-en-montana
     tipo: basica
@@ -80,6 +94,18 @@ tarjetas:
       suave— obliga a añadir velocidad al circuito y a la aproximación. Si se
       acumula hielo, desciende de inmediato.
     etiquetas: [Seguridad]
+
+  - id: vuelo-en-nube-spl
+    tipo: basica
+    anverso: ¿Puede un piloto con SPL meterse en una nube?
+    reverso: |
+      **Sólo con la habilitación de vuelo en nube** (SFCL.215): al menos 30 h
+      como PIC tras la licencia y un curso en ATO o DTO con al menos 2 h de
+      doble mando por instrumentos. En nube, el motor parado.
+
+      El planeador debe llevar variómetro, indicador de actitud o de viraje y
+      resbale, y brújula (SAO.IDE.105(b)).
+    etiquetas: [Normativa]
 
   - id: amerizaje
     tipo: basica
