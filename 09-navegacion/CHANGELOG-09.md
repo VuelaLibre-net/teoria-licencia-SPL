@@ -18,6 +18,13 @@ rompe la compilación.
 
 ### Corregido
 
+* **cap07, recuadro de normativa del plan de vuelo, y Anki** — el servicio de control al VFR se da
+  en clases C y D, porque la B no se usa en España; la clase E por sí sola no exige plan de vuelo,
+  radio ni autorización, pero sí una FPMZ, una RMZ o una TMZ. Como el glosario del FPL, hallazgo
+  NOR-04 de la auditoría del libro 07 de diciembre de 2026.
+* **cap07, resumen de servicios al VFR por clase, y Anki** — decía que en «F y G» sólo hay
+  servicio de información de vuelo; la F, como la B, no se usa en España, así que queda la G.
+  La tabla del capítulo ya listaba sólo A, C, D, E y G.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.
