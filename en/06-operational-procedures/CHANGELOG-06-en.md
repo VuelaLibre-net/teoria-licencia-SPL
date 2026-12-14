@@ -91,6 +91,9 @@ file it was translated from (`origen-commit`). Terminology follows `en/terminolo
   pull on the ripcord was missing. New five-panel plate: canopy, harness, free fall with the count
   only if there is height to spare, D-ring and open parachute (labels still in Spanish). Finding
   PED-01 of the December 2026 audit.
+* **cap02, Tost weak links figure** — the image repeated the table in the text, in English. It is
+  now only the photo of the fanned-out weak links, with no text, the same in both editions; the
+  table in the chapter stays. Finding PED-01 of the December 2026 audit.
 * **Glossary, emergency parachute** — opened manually or automatically by a static line. Finding
   ED-02 of the December 2026 audit.
 * **Glossary, IMSAFE** — the last letter is Emotion / Eating, as in Book 2.
