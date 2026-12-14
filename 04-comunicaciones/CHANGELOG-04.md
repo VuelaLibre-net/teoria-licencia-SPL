@@ -18,6 +18,11 @@ rompe la compilación.
 
 ### Corregido
 
+* **cap02, el plan de vuelo (FPL)** — el servicio de control al VFR se da en clases C y D, porque la
+  B no se usa en España. Faltaban dos supuestos: el VFR nocturno fuera de las inmediaciones del
+  aeródromo y las zonas de presentación obligatoria (FPMZ). La clase E por sí sola no exige plan
+  de vuelo, radio ni autorización, pero sí una FPMZ, una RMZ o una TMZ. Como el glosario del FPL,
+  hallazgo NOR-04 de la auditoría del libro 07 de diciembre de 2026.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.
