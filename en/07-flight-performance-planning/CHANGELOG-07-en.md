@@ -25,6 +25,10 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 * **cap03** — the cross-reference to Book 3 covers chapters 2, 4 and 8.
 * **Bibliography** — Annex 3 joins the ICAO annexes most relevant to the glider pilot; the editions of the Glider Flying Handbook (2024), the Easy Access Rules for Sailplanes (September 2020 revision) and Reichmann's Spanish edition (Paraninfo, 1992) are given. Ported from the Spanish edition.
 * **Acknowledgements** — the ✓ legend now says that the review is an instructor's judgement and does not certify every technical or regulatory statement; the sentence on the classic manuals no longer runs into the list of names.
+* **Glossary, FPL** — air traffic control service for VFR is given in classes C and D, since
+  class B is not used in Spain; class E on its own requires no flight plan, radio or clearance,
+  but an FPMZ requires a flight plan, an RMZ a radio and a TMZ a transponder. Common to Books 04,
+  07 and 09. Finding NOR-04 of the December 2026 book 07 audit.
 
 ## [0.8.3] — 21 November 2026
 

@@ -18,6 +18,10 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 * **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
   “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
   audit.
+* **Glossary, FPL** — air traffic control service for VFR is given in classes C and D, since
+  class B is not used in Spain; class E on its own requires no flight plan, radio or clearance,
+  but an FPMZ requires a flight plan, an RMZ a radio and a TMZ a transponder. Common to Books 04,
+  07 and 09. Finding NOR-04 of the December 2026 book 07 audit.
 
 ## [0.8.4] — 13 December 2026
 
