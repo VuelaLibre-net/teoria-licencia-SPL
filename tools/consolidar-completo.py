@@ -94,6 +94,12 @@ def version_to_tuple(v_str):
         # Versión final ordena después
         return (major, minor, patch, 1, 0)
 
+# Rótulo de una entrada de glosario: «**Término**», que puede llevar tramos en
+# cursiva dentro, como «**Alargamiento (*aspect ratio*)**». Con `[^*]+` esas
+# entradas se perdían sin aviso. Se admiten pares `*…*` sueltos, pero no un
+# `**` interior: «**Foo** y **bar**» no es un rótulo.
+ROTULO_GLOSARIO = re.compile(r'^\*\*((?:[^*]|\*[^*]+\*)+)\*\*$')
+
 def parse_glossary(content):
     """Extrae términos y definiciones de un archivo glosario.qmd."""
     entries = {}
@@ -101,8 +107,8 @@ def parse_glossary(content):
     i = 0
     while i < len(lines):
         line = lines[i].strip()
-        # Coincide con términos tipo **Término**
-        match_term = re.match(r'^\*\*([^*]+)\*\*$', line)
+        # Coincide con términos tipo **Término** o **Término (*en cursiva*)**
+        match_term = ROTULO_GLOSARIO.match(line)
         if match_term:
             current_term = match_term.group(1).strip()
             i += 1

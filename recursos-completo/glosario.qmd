@@ -53,6 +53,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **AIS (Servicio de Información Aeronáutica / Aeronautical Information Service)**
 : Servicio encargado de facilitar la información aeronáutica necesaria para la seguridad, regularidad y eficiencia de la navegación aérea.
 
+**Alargamiento (*aspect ratio*)**
+: Relación entre la envergadura y la cuerda media del ala (envergadura al cuadrado dividida entre la superficie alar). También se llama relación o razón de aspecto. Un planeador de regata pasa de 30; un avión ligero de aviación general ronda 7 u 8. Cuanto mayor es, más débiles son los torbellinos de punta y menor la resistencia inducida.
+
 **ALERFA (Fase de alerta / Alert Phase)**
 : Fase declarada cuando existe preocupación por la seguridad de una aeronave y sus ocupantes.
 
@@ -97,6 +100,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 
 **ANDS (Error de aceleración de la brújula)**
 : Regla mnemotécnica inglesa *Accelerate North, Decelerate South*: en rumbos Este u Oeste, al acelerar la brújula tiende a marcar viraje al Norte y al decelerar, al Sur.
+
+**Ángulo de ataque (AoA / *Angle of Attack*)**
+: Ángulo que forma la cuerda aerodinámica del ala con la dirección del viento relativo. Es el parámetro aerodinámico más importante: de él dependen directamente el coeficiente de sustentación y el coeficiente de resistencia. Aumenta al tirar de la palanca; disminuye al empujarla. No confundirlo con la actitud del morro: un planeador puede tener el morro bajo y un ángulo de ataque peligrosamente alto si la trayectoria de descenso es más pronunciada que la actitud. La referencia es siempre el viento relativo, no el horizonte.
 
 **Ángulo de ataque crítico**
 : Ángulo de ataque máximo que el ala puede soportar antes de que el flujo de aire se desprenda del extradós y la sustentación se destruya. Para la mayoría de los perfiles de planeador se sitúa entre 15° y 18°. Su superación, sea cual sea la velocidad, el peso o la altitud, provoca siempre la pérdida (*stall*).
@@ -155,11 +161,17 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Autoridad de investigación de accidentes**
 : Organismo español que investiga los accidentes e incidentes graves de aviación civil con finalidad preventiva, no sancionadora. Desde el 15 de julio de 2026 es la Autoridad Administrativa Independiente para la Investigación Técnica de Accidentes e Incidentes ferroviarios, marítimos y de aviación civil (Ley 2/2024), que sustituyó a la CIAIAC.
 
+**Autorrotación (*spin*)**
+: Ver Barrena. Movimiento autosostenido de rotación y descenso producido por una pérdida asimétrica entre las dos alas: la guiñada y el alabeo se realimentan entre sí sin intervención del piloto.
+
 **AWY (Aerovía / Airway)**
 : Área de control o parte de ella dispuesta en forma de corredor.
 
 **Bail-out (Abandono del planeador)**
 : Procedimiento de emergencia que consiste en el salto en paracaídas desde una aeronave en vuelo cuando esta ya no es controlable o segura.
+
+**Barrena (autorrotación / *spin*)**
+: Condición de vuelo resultado de una pérdida de sustentación asimétrica. Un ala entra en pérdida más profundamente que la otra, cae bruscamente y su mayor ángulo de ataque la ancla en la pérdida, mientras la otra ala continúa volando parcialmente. El desequilibrio genera un acoplamiento intenso de guiñada y alabeo: rotación rápida y descenso de hasta 100 m por vuelta, completando cada giro en unos 4 segundos. Recuperación estándar, salvo que el AFM diga otra cosa: alerones al centro, pedal contrario a la rotación a fondo, palanca adelante hasta que cese la rotación, centrar pedales y recuperar suavemente del picado con las alas niveladas.
 
 **Base (Tramo de base / Base leg)**
 : Tramo del circuito de tráfico perpendicular a la prolongación del eje de la pista que conecta el tramo de viento en cola con el tramo final.
@@ -269,8 +281,8 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Collado barométrico (pantano barométrico)**
 : Región de transición entre dos anticiclones y dos borrascas opuestas en la que el gradiente de presión es prácticamente nulo. Genera vientos flojos y variables, visibilidad reducida por niebla o bruma en invierno, y riesgo de tormentas locales aisladas en verano.
 
-**Compensador (Trim)**
-: Dispositivo (de muelles o de pestaña aerodinámica) que alivia la presión que el piloto debe mantener sobre la palanca para conservar una velocidad determinada. Se acciona con el mando verde o un pulsador eléctrico.
+**Compensador (*trim*)**
+: Superficie de control secundaria —o mecanismo de ajuste sobre la superficie principal— que permite aliviar la presión sobre la palanca una vez establecida la actitud deseada. No es un accesorio de comodidad: es un mando aerodinámico fundamental que permite mantener una velocidad constante sin esfuerzo sostenido. Debe ajustarse cada vez que se cambia el régimen de vuelo.
 
 **Complacencia**
 : Estado mental limitante originado por la rutina y la familiaridad con el entorno, que genera una falsa sensación de seguridad e induce a omitir procedimientos básicos como las listas de comprobación.
@@ -392,6 +404,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Efecto Foehn (Foehn effect)**
 : Fenómeno por el que el aire que asciende en barlovento de una cordillera precipita y cede calor latente (siguiendo el SALR en la zona de nube), pero desciende en sotavento completamente seco, calentándose al DALR completo durante todo el descenso. Con este mecanismo, el aire llega a sotavento del orden de 5–10 °C más caliente. La pared de Foehn (**Foehn wall**) es la acumulación de nubes estacionaria sobre la cresta en barlovento.
 
+**Efecto suelo (*ground effect*)**
+: Mejora transitoria de la eficiencia aerodinámica que experimenta el planeador cuando vuela por debajo de una envergadura de ala sobre el terreno. El suelo actúa como barrera que comprime los torbellinos de punta de ala, reduce el *downwash* y disminuye la resistencia inducida. Como resultado, el planeador «flota» más de lo esperado y se resiste a posarse: una entrada larga o con exceso de velocidad alarga la toma y puede dejarte sin pista por delante.
+
 **Efecto veleta**
 : Tendencia del planeador a alinearse automáticamente con la dirección del viento relativo gracias a la deriva. La distancia entre el CG y la deriva actúa como brazo de palanca que amplifica la fuerza correctora. Es el mecanismo que proporciona la estabilidad direccional del planeador.
 
@@ -421,6 +436,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 
 **Espacio aéreo controlado**
 : Volumen de espacio aéreo (clases A a E) en el que se presta servicio de control. En **clase A** sólo se admite IFR: el VFR no puede entrar. En **clases B, C y D** el VFR necesita autorización ATC y comunicación bilateral; la clase B no se emplea en España. La **clase E** también es espacio controlado, pero al VFR no se le presta allí servicio de control y no necesita ni autorización ni radio.
+
+**Espiral del cementerio (*graveyard spiral*)**
+: Ver Picado en espiral. Nombre popular del picado en espiral, que alude a la tendencia mortal de tirar de la palanca sin nivelar previamente las alas, apretando la espiral hasta el fallo estructural.
 
 **Estabilidad atmosférica**
 : Propiedad de la atmósfera que describe la tendencia de una parcela de aire desplazada verticalmente a regresar a su posición original (estable) o a continuar alejándose (inestable). El vuelo a vela vive de la inestabilidad. Una atmósfera estable impide el desarrollo de térmicas; una inestable las fomenta.
@@ -559,6 +577,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 
 **GS (Velocidad suelo / Ground Speed)**
 : Velocidad real sobre el terreno, resultado de combinar la TAS con el viento. Es la que determina cuánto tardas en recorrer un tramo.
+
+**Guiñada adversa (*adverse yaw*)**
+: Efecto secundario indeseable al accionar los alerones para iniciar un viraje. El alerón que baja (ala exterior) genera más sustentación y también más resistencia inducida, frenando ese lado y tirando del morro en dirección contraria al giro. Es especialmente pronunciado en planeadores de gran envergadura. Se corrige con coordinación pie-mano: aplicar palanca y pedal en la misma dirección simultáneamente.
 
 **Handrail (Pasamanos)**
 : Referencia lineal grande y bien definida (una costa, una cordillera, una autopista) que se sigue para reorientarse cuando hay incertidumbre de posición.
@@ -779,11 +800,17 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **PCC (Comprobación de mandos positiva / Positive Control Check)**
 : Verificación obligatoria tras el montaje del planeador en la que un asistente sujeta físicamente cada superficie de mando en el exterior mientras el piloto acciona los controles en cabina para verificar la integridad y correcto sentido del movimiento.
 
+**Pérdida de sustentación (*stall*)**
+: Condición aerodinámica que se produce cuando el ángulo de ataque supera el valor crítico (≈ 15°–18°) y el flujo de aire se desprende de forma turbulenta del extradós del ala. La sustentación cae drásticamente y la resistencia se dispara. Síntomas previos: morro alto, velocidad baja, mandos blandos y bataneo estructural. Recuperación: palanca adelante para reducir el ángulo de ataque. Nunca usar los alerones para levantar un ala caída durante la pérdida.
+
 **PIB (Boletín de información previa al vuelo / Pre-flight Information Bulletin)**
 : Recopilación de los NOTAM en vigor y de otra información de importancia operacional para una ruta o unos aeródromos concretos, preparada antes del vuelo.
 
 **PIC (Piloto al mando / Pilot in Command)**
 : Piloto designado para el mando y encargado de la realización segura del vuelo.
+
+**Picado en espiral (*spiral dive*)**
+: Condición de vuelo en la que el planeador, inclinado lateralmente, describe una trayectoria curva descendente con velocidad y factor de carga crecientes. El planeador *vuela* —no está en pérdida—. Diagnóstico clave: velocidad alta o creciendo = espiral; velocidad baja y constante = barrena. El tratamiento es el opuesto en cada caso, por lo que confundirlos es letal. Recuperación de la espiral: nivelar las alas primero, recuperar suavemente del picado y, si la velocidad se acerca a la V~NE~, extender los aerofrenos con suavidad.
 
 **PLB (Baliza Localizadora Personal / Personal Locator Beacon)**
 : Baliza de emergencia portátil, registrada a nombre del usuario, que emite en 406 MHz para detección satelital Cospas-Sarsat y en 121,5 MHz para localización final.
@@ -911,6 +938,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **SUP (Suplemento al AIP / AIP Supplement)**
 : Publicación que recoge cambios temporales de larga duración (tres meses o más) de la información del AIP, o información temporal con textos extensos o gráficos.
 
+**Sustentación (*lift*)**
+: Fuerza aerodinámica perpendicular a la dirección del viento relativo que se opone al peso y mantiene al planeador en vuelo. Se puede describir como la diferencia de presión entre extradós (baja presión, flujo acelerado) e intradós (alta presión, flujo más lento), según el teorema de Bernoulli, o como la deflexión del flujo hacia abajo en el borde de salida (tercera ley de Newton): son dos descripciones equivalentes del mismo fenómeno, no dos fuerzas que se sumen. Depende de la densidad del aire, la velocidad al cuadrado, la superficie alar y el coeficiente de sustentación: L = ½ ρ V² S C~L~.
+
 **Sustentador (Turbo)**
 : Motor auxiliar de baja potencia, generalmente de dos tiempos y escamoteable, incapaz de despegar por sí solo pero suficiente para mantener el vuelo y regresar a la base si fallan las térmicas.
 
@@ -961,6 +991,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 
 **TMZ (Zona de transpondedor obligatorio / Transponder Mandatory Zone)**
 : Espacio aéreo en el que es obligatorio llevar y operar un transpondedor con las capacidades exigidas; no impone por sí solo comunicación o escucha radio, salvo que también sea RMZ o así se publique.
+
+**Torbellinos de punta de ala (*wingtip vortices*)**
+: Vórtices helicoidales que se generan en cada punta de ala por la diferencia de presión entre extradós e intradós: el aire fluye alrededor de la punta desde la zona de alta presión (intradós) hacia la de baja (extradós). Al desprenderse hacia atrás inclinan el vector de sustentación, generando la resistencia inducida. A escala mayor, los torbellinos de punta de aeronaves pesadas constituyen la turbulencia de estela, cuya peligrosidad en entornos de aeródromo mixto no debe subestimarse.
 
 **Torno (Lanzamiento por torno / Winch)**
 : Método de lanzamiento en el que un planeador es acelerado a alta velocidad sobre la pista mediante el enrollado rápido de un cable por un motor potente estacionario en el extremo de la pista, elevándolo hasta la altura de suelta en un ascenso muy inclinado.
@@ -1051,6 +1084,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 
 **Viento geostrófico**
 : Viento que sopla paralelo a las isobaras en niveles superiores a 1.000 m sobre el suelo, resultado del equilibrio entre la fuerza del gradiente de presión y la fuerza de Coriolis. En superficie, la fricción rompe este equilibrio y el viento cruza las isobaras hacia la baja presión con un ángulo de unos 30°.
+
+**Viento relativo (*relative wind*)**
+: Dirección y velocidad del flujo de aire que incide sobre el ala, opuesta a la trayectoria de vuelo real del planeador. El ángulo de ataque se mide siempre respecto al viento relativo, nunca respecto al horizonte ni a la actitud del morro. Un planeador puede tener el morro arriba y aun así tener el viento relativo proveniente de arriba si la trayectoria real es ascendente; a la inversa, puede tener el morro bajo y un ángulo de ataque peligrosamente alto si la trayectoria de descenso es más pronunciada que la actitud.
 
 **Virga**
 : Precipitación que cae desde la base de una nube pero se evapora antes de alcanzar el suelo. La evaporación absorbe calor de la columna de aire, que se vuelve densa y desciende violentamente generando un reventón o una microrráfaga (**downburst**, **microburst**). La virga es un aviso visual de turbulencia severa y cizalladura debajo de ella, incluso en cielos aparentemente despejados.
