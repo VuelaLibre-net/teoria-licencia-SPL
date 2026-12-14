@@ -1,6 +1,6 @@
 ---
 origen: 05-principios-vuelo/cap02-mecanica-de-vuelo.qmd
-origen-commit: eed7a1f
+origen-commit: 3df7910
 ---
 
 # Flight mechanics
@@ -89,7 +89,7 @@ $$V_{S,n} = V_S\,\sqrt{n}$$
 ::: {.callout-warning title="Safety"}
 In a 60° turn you bear 2 g, and the stall speed rises by 41% ($\sqrt{2} \approx 1.41$). If you normally stall at 60 km/h, in that turn the stall comes at 85 km/h, even though the controls seem to respond normally.
 
-The deadliest pattern in sailplane accident statistics is always the same: manoeuvring to land, little height, low speed, and then a sudden stab of rudder with too much bank. The stall comes without warning, and at that height there is no room to recover (chapter 6).
+The deadliest pattern in sailplane accident statistics keeps recurring: manoeuvring to land, little height, low speed, and then a sudden stab of rudder with too much bank. The stall comes without warning, and at that height there is no room to recover (chapter 6).
 :::
 
 ::: {.ejercicio}

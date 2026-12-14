@@ -17,6 +17,9 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ### Fixed
 
+* **cap01, aspect ratio and winglets** — the paragraph announced “two reasons” why a sailplane
+  glides so differently from a light aeroplane, then credited part of the gap to laminar aerofoils.
+  It now presents aspect ratio and winglets as the two design measures against induced drag.
 * **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
   “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
   audit.
@@ -123,6 +126,8 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ### Layout and production
 
+* **Wording in cap01 and cap02** — the introduction to drag and the accident-pattern warning
+  follow the clearer Spanish wording; no data change.
 * **Alternative text for figures** — every figure has `fig-alt` for the EPUB and the web. Finding
   ED-02 of the December 2026 audit.
 * **Figures drawn by code** — `tools/figuras/05_principios_vuelo.py --lang en` draws the aerofoil,
