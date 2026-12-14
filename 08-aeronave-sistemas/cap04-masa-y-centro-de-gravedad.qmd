@@ -8,14 +8,14 @@
 >
 > * **La masa máxima al despegue (MTOW)** y la masa máxima de las partes no sustentadoras.
 > * **Los límites del centro de gravedad**: qué ocurre con un CG demasiado adelantado o, peor, demasiado retrasado.
-> * **La gestión del lastre (ballast)**: lastre fijo, lastre desmontable de centrado, depósito de cola y los límites del maletero.
+> * **La gestión del lastre**: lastre fijo, lastre desmontable de centrado, depósito de cola y los límites del maletero.
 > * **El pesaje de la aeronave**: cuándo se repite y dónde se documenta.
 
-Volar dentro de los límites de peso y equilibrio no es opcional: es un requisito legal y de seguridad. En un coche, la carga solo afecta al consumo. En un planeador decide si la aeronave es estable y controlable o si se convierte en una trampa el día que entres en pérdida.
+Volar dentro de los límites de masa y centrado es un requisito legal y de seguridad. En un coche, la carga solo afecta al consumo. En un planeador decide si la aeronave es estable y controlable o si se convierte en una trampa el día que entres en pérdida.
 
-## Masa y peso máximo
+## Masa máxima
 
-Cada planeador tiene definida una **masa máxima al despegue** (*MTOW, Maximum Take-Off Weight*). Superarla somete a la estructura a esfuerzos para los que no se diseñó, recorta el margen de seguridad en maniobra y empeora el ascenso.
+Cada planeador tiene definida una **masa máxima al despegue** (MTOW, *Maximum Take-Off Weight*). Superarla somete a la estructura a esfuerzos para los que no se diseñó, recorta el margen de seguridad en maniobra y empeora el ascenso.
 
 El AFM fija además la **masa máxima de las partes no sustentadoras** (*maximum weight of non-lifting parts*): todo lo que no es ala, es decir, fuselaje, cola, ocupantes, paracaídas, equipaje y lastre de cabina o de cola. Ese peso cuelga del encastre y las alas tienen que sostenerlo: es el límite de la unión del ala con el fuselaje. El peso de las propias alas, y el del agua que llevan dentro, no cuenta, porque está repartido a lo largo de la envergadura, donde se genera la sustentación, y alivia la flexión en la raíz en vez de cargarla. Por eso un velero puede despegar con más masa total si la diferencia va en agua en las alas, pero no si va en la cabina.
 
@@ -25,8 +25,8 @@ No confundas este límite con la masa del planeador sin agua: esa incluye las al
 
 El **centro de gravedad** es el punto donde se concentra, en teoría, todo el peso de la aeronave. Para que el planeador sea estable, ese punto tiene que caer dentro de un rango muy estrecho fijado por el fabricante.
 
-* **Límite delantero**: con el CG muy adelantado (piloto pesado o mucho lastre en el morro), el planeador es muy estable pero "pesado" de mandos. En la toma puede faltarte profundidad para hacer la recogida y acabas golpeando con la rueda de morro.
-* **Límite trasero**: es el peligroso. Un CG retrasado (piloto ligero sin lastre) vuelve inestable al planeador. Si entras en pérdida, el morro tiende a subir solo y puede meterte en una barrena (**spin**) irrecuperable.
+* **Límite delantero**: con el CG muy adelantado (piloto pesado o mucho lastre en el morro), el planeador es muy estable pero «pesado» de mandos. En la toma puede faltarte profundidad para hacer la recogida y acabas golpeando con la rueda de morro.
+* **Límite trasero**: es el peligroso. Un CG retrasado (piloto ligero sin lastre) vuelve inestable al planeador. Si entras en pérdida, el morro tiende a subir solo y puede meterte en una barrena (*spin*) irrecuperable.
 
 ::: {.callout-important title="Normativa"}
 La certificación CS-22 exige una placa de limitaciones bien visible en cabina con la masa máxima y las cargas mínima y máxima de cabina^[Especificaciones de certificación CS-22 de EASA, CS 22.1557(h).]. Comprueba siempre el peso mínimo en cabina: si el tuyo (con paracaídas y ropa) queda por debajo de ese mínimo, es obligatorio instalar lastre antes de despegar, según indique el Manual de Vuelo. Antes de cada vuelo, el piloto al mando tiene que cerciorarse de que la masa y el centro de gravedad quedan dentro de los límites del AFM^[Reglamento de Ejecución (UE) 2018/1976, anexo II (Part-SAO), SAO.GEN.130(d)(4).].
@@ -42,11 +42,17 @@ La certificación distingue tres clases de lastre^[CS 22.31.]:
 
 Algunos veleros de competición llevan además un pequeño depósito de agua o unas pesas en la deriva (**lastre de cola**) para compensar el agua de las alas o un piloto pesado y mantener el CG en su punto óptimo. Cuando ya no hace falta, hay que vaciarlo o retirarlo: si se queda, el CG se va atrás, y no sólo con un piloto ligero, porque basta con haber vaciado las alas para sacarlo de límites. Lo mismo vale para el carro de cola (*tail dolly*) que se usa para mover el planeador en tierra: un error clásico de la lista de prevuelo es despegar con él puesto.
 
-El maletero, normalmente detrás del piloto, tiene límites de carga muy estrictos (a menudo menos de 10-15 kg). Cualquier objeto pesado ahí tiene un brazo de palanca grande y retrasa bastante el CG.
+El maletero, normalmente detrás del piloto, tiene límites de carga muy estrictos (a menudo no más de 10 o 15 kg). Cualquier objeto pesado ahí tiene un brazo de palanca grande y retrasa bastante el CG.
 
 ## Pesaje y documentación
 
-Con el tiempo, las reparaciones, la pintura o los cambios de instrumentos alteran el peso en vacío del planeador. Por eso la masa en vacío y su CG se determinan pesándolo, con el lastre fijo y el equipo mínimo y sin ocupantes ni paracaídas^[CS 22.29(a).]. Part-SAO lo convierte en una obligación del operador: el planeador se pesa de verdad antes de su primera entrada en servicio, los efectos de cada modificación o reparación sobre la masa se van anotando, el piloto al mando tiene esos datos a su disposición y **hay que volver a pesarlo** cuando esos efectos no se conocen con precisión^[SAO.POL.100.]. El manual de mantenimiento del fabricante o el programa de mantenimiento pueden pedir, además, un repesaje periódico o tras ciertas reparaciones.
+Con el tiempo, las reparaciones, la pintura o los cambios de instrumentos alteran el peso en vacío del planeador. Por eso la masa en vacío y su CG se determinan pesándolo, con el lastre fijo y el equipo mínimo y sin ocupantes ni paracaídas^[CS 22.29(a).]. Part-SAO lo convierte en una obligación del operador^[SAO.POL.100.]:
+
+* el planeador se pesa de verdad antes de su primera entrada en servicio;
+* los efectos de cada modificación o reparación sobre la masa se van anotando, y el piloto al mando tiene esos datos a su disposición;
+* **hay que volver a pesarlo** cuando esos efectos no se conocen con precisión.
+
+El manual de mantenimiento del fabricante o el programa de mantenimiento pueden pedir, además, un repesaje periódico o tras ciertas reparaciones.
 
 El pesaje es una tarea de mantenimiento: lo hace personal certificador, que lo firma con un certificado de aptitud para el servicio (CRS)^[GM1 SAO.POL.100(b).], no el piloto. El resultado queda en el **informe de masa y centrado** (la ficha o certificado de pesaje, como se le llama en los clubes), dentro de la documentación de la aeronave. La @tbl-08-cap04-centrado muestra el cálculo con los datos de un pesaje y dos ocupantes.
 
@@ -59,7 +65,7 @@ El pesaje es una tarea de mantenimiento: lo hace personal certificador, que lo f
 : Cálculo de masa y centrado de un biplaza de ejemplo. El *datum* está por delante del morro, así que todos los brazos son positivos; el brazo del total es el CG, la suma de momentos dividida entre la masa total. Con una MTOW de 500 kg y un CG admisible, en este ejemplo, entre 195 y 215 cm del *datum*, el vuelo está dentro de límites. Las cifras de tu planeador están en su AFM y en su informe de masa y centrado. {#tbl-08-cap04-centrado}
 
 ::: {.callout-note title="Airmanship"}
-El cálculo numérico de masa y centrado (datum, brazos y momentos) se desarrolla con un ejemplo completo en el **Libro 7 — Planificación y Rendimiento de Vuelo**, capítulo 1. Aquí nos interesa la parte física: dónde está cada lastre y qué sistemas lo gestionan.
+El cálculo numérico de masa y centrado (*datum*, brazos y momentos) se desarrolla con un ejemplo completo en el **Libro 7 — Planificación y Rendimiento de Vuelo**, capítulo 1. Aquí nos interesa la parte física: dónde está cada lastre y qué sistemas lo gestionan.
 :::
 
 ::: {.postit}
