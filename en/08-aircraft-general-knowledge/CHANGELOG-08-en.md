@@ -13,7 +13,7 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
-**What to reread:** nothing of substance; only the bibliography and the acknowledgements.
+**What to reread:** nothing of substance; only the bibliography, the acknowledgements and the glossary entry “Trim”.
 
 ### Fixed
 
@@ -22,6 +22,7 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
   audit.
 * **Bibliography** — Annex 3 joins the ICAO annexes most relevant to the glider pilot; the editions of the Glider Flying Handbook (2024), the Easy Access Rules for Sailplanes (September 2020 revision) and Reichmann's Spanish edition (Paraninfo, 1992) are given. Ported from the Spanish edition.
 * **Acknowledgements** — the ✓ legend now says that the review is an instructor's judgement and does not certify every technical or regulatory statement; the sentence on the classic manuals no longer runs into the list of names.
+* **Glossary, “Trim”** — takes the definition from book 05: a secondary control surface that relieves the pressure on the stick and is reset at every change of flight regime. The previous one described the mechanism (spring or tab, green lever), which chapter 5 still explains. Ported from the Spanish edition.
 
 ## [0.8.3] — 21 November 2026
 

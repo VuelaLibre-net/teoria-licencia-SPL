@@ -1,6 +1,6 @@
 ---
 origen: 08-aeronave-sistemas/glosario.qmd
-origen-commit: 11e59c6
+origen-commit: 932b302
 ---
 
 # Glossary of terms
@@ -128,7 +128,7 @@ This glossary contains the most relevant definitions and acronyms of Aircraft Ge
 : On-board equipment that automatically answers interrogations from the secondary surveillance radar (SSR) by transmitting a **squawk** code and, depending on the mode, barometric altitude or extended identification data. It works in the UHF band (1,030/1,090 MHz), independently of the voice radio. Essential for being visible to other traffic's TCAS.
 
 **Trim**
-: A device (spring or aerodynamic tab) that relieves the pressure the pilot has to hold on the stick to keep a given speed. It is operated with the green lever or an electric button.
+: A secondary control surface (or an adjusting mechanism on the main surface) that relieves the pressure on the stick once the desired attitude has been set. It is not a comfort accessory: it is an essential aerodynamic control that lets you hold a constant speed without sustained effort. It must be adjusted every time the flight regime changes.
 
 **Ultimate load**
 : The load at which the structure fails catastrophically. It is obtained by multiplying the limit load by the factor of safety of 1.5 laid down in CS 22.303.
