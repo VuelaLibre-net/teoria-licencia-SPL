@@ -29,10 +29,22 @@ tarjetas:
 
   - id: que-es-la-fineza
     tipo: basica
-    anverso: What does a glide ratio (**L/D**) of 35:1 mean?
+    anverso: What does a glide ratio (**L/D**) of 34:1 mean?
     reverso: |
-      **That the sailplane travels 35 km for every kilometre of height, in
+      **That the sailplane travels 34 km for every kilometre of height, in
       still air.**
+
+      That is the ASK 21's figure, according to its manufacturer.
+
+  - id: fuerzas-en-el-planeo
+    tipo: basica
+    anverso: In a steady glide, how are the glide angle and the **glide ratio** related?
+    reverso: |
+      **tan γ = D / L**: the higher the glide ratio L/D, the flatter the
+      glide.
+
+      The weight splits into a component that balances lift (W · cos γ) and
+      another, along the flight path, that balances drag (W · sin γ).
 
   - id: recortar-el-ld-publicado
     tipo: basica
@@ -56,17 +68,37 @@ tarjetas:
     tipo: basica
     anverso: What does **water ballast** do to the polar?
     reverso: |
-      **It shifts it to the right: the best glide speed and the minimum sink
-      speed both increase.**
+      **It shifts it to the right and downwards: the best glide speed and the
+      minimum sink speed both increase, but the maximum L/D does not change.**
 
-      An advantage in strong conditions and on long glides; a penalty in weak
-      thermals. It is dumped before landing.
+      The same glide ratio, at a higher speed. An advantage in strong
+      conditions and on long glides; a penalty in weak thermals. It is dumped
+      before landing, unless the AFM allows otherwise.
+
+  - id: factor-de-carga-en-viraje
+    tipo: basica
+    anverso: What is the **load factor** in a steady coordinated turn?
+    reverso: |
+      **n = 1 / cos φ**, where φ is the bank angle.
+
+      30° → 1.15 g; 45° → 1.41 g; 60° → 2 g; 75° → almost 4 g. Banking without
+      pulling back on the stick does not produce them: the nose drops and the
+      sailplane speeds up.
+
+  - id: radio-de-viraje
+    tipo: basica
+    anverso: How does the **turn radius** change with bank angle and with speed?
+    reverso: |
+      **It tightens with bank and widens with the square of the speed:
+      r = V² / (g · tan φ).**
+
+      At 90 km/h, about 110 m at 30° of bank and about 64 m at 45°.
 
   - id: factor-de-carga-y-perdida-05
     tipo: basica
     anverso: How does the stall speed grow with **load factor**?
     reverso: |
-      **With the square root of n.** In a 60° turn you bear **2 g** and the
+      **With the square root of n: V_S,n = V_S · √n.** In a 60° turn you bear **2 g** and the
       stall speed rises by **41 %**.
 
       If you normally stall at 60 km/h, in that turn you stall at 85 km/h,

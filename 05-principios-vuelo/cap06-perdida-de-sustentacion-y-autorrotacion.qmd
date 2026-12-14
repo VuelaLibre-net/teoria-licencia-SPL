@@ -2,9 +2,9 @@
 
 > La pérdida de sustentación y la barrena son las situaciones más temidas por el piloto novel y las más practicadas en formación. En este capítulo aprenderás a reconocer los síntomas que avisan antes de que llegue la pérdida, a ejecutar la recuperación de forma correcta —aunque vaya contra el instinto— y a distinguir una pérdida limpia de una autorrotación para aplicar la técnica adecuada en cada caso.
 
-## La pérdida de sustentación (stall)
+## La pérdida de sustentación (*stall*)
 
-La pérdida de sustentación ocurre cuando el ala del planeador supera su **Ángulo de Ataque Crítico** (aproximadamente entre 15º y 18º). Al alcanzar este punto crítico de inclinación respecto al viento relativo, el flujo de aire es incapaz de seguir la curvatura superior del ala (extradós) y se desprende de forma turbulenta, provocando una caída masiva de sustentación y un gran aumento de resistencia.
+La pérdida de sustentación ocurre cuando el ala del planeador supera su **ángulo de ataque crítico** (aproximadamente entre 15° y 18°). Al alcanzar este punto crítico de inclinación respecto al viento relativo, el flujo de aire es incapaz de seguir la curvatura superior del ala (extradós) y se desprende de forma turbulenta, provocando una caída masiva de sustentación y un gran aumento de resistencia.
 
 Aprende a leer estos síntomas: el planeador avisa antes de que llegue la pérdida.
 
@@ -14,7 +14,19 @@ Aprende a leer estos síntomas: el planeador avisa antes de que llegue la pérdi
 * Ausencia del ruido normal del aire fluyendo por la cabina.
 * Vibraciones estructurales conocidas como «bataneo», causadas por el aire turbulento golpeando el fuselaje y la cola.
 
+Cuando la pérdida llega, el ala cede y el morro cae, a menudo con un ala por delante de la otra.
+
 La pérdida no llega de golpe en toda la envergadura: empieza en el **encastre** —la raíz donde el ala se une al fuselaje— y avanza hacia las puntas. Es un diseño deliberado: el perfil tiene más ángulo de incidencia en la raíz que en las puntas, así que la raíz entra en pérdida primero. Los alerones, que están en las puntas, conservan algo de autoridad durante los primeros instantes: es un margen de diseño que te permite mantener las alas niveladas mientras la pérdida avisa. Pero si un ala llega a caer, no intentes levantarla con el alerón — se sostiene con el pedal, como verás más abajo.
+
+### Qué mueve la velocidad de pérdida
+
+El ángulo de ataque crítico no cambia, pero la velocidad a la que lo alcanzas sí:
+
+* **Masa:** más peso exige más sustentación, y la velocidad de pérdida sube con la raíz cuadrada de la masa. Con lastre de agua o con dos a bordo pierdes antes que volando solo.
+* **Factor de carga:** al virar o al recoger, sube con la raíz cuadrada de n (lo verás más abajo).
+* **Flaps:** en posición positiva aumentan el $C_{L\,max}$ y la bajan.
+* **Aerofrenos:** destruyen sustentación y la suben. Una aproximación lenta con los aerofrenos fuera tiene menos margen sobre la pérdida de lo que parece.
+* **Contaminación del ala:** lluvia, insectos aplastados, hielo o escarcha en el borde de ataque estropean el perfil, reducen el $C_{L\,max}$ y suben la velocidad de pérdida. El ala puede entrar en pérdida antes de lo que esperas.
 
 ## Recuperación de la pérdida
 
@@ -28,7 +40,7 @@ Durante la recuperación de una pérdida, la palanca debe mantenerse siempre rig
 
 ## La pérdida acelerada: el peligro del viraje
 
-La velocidad de pérdida que indica el Manual de Vuelo es para vuelo recto y nivelado a 1g. Cada vez que el factor de carga sube, esa velocidad sube con él —en proporción a su raíz cuadrada. En un viraje de 60° (2g), la velocidad de pérdida crece un 41%. Un planeador que en línea recta pierde sustentación a 70 km/h lo hará a casi 100 km/h en ese viraje. A 100 km/h nadie espera entrar en pérdida.
+La velocidad de pérdida que indica el Manual de Vuelo es para vuelo recto a 1 g. Como viste en el capítulo 2, sube con la raíz cuadrada del factor de carga: en un viraje de 60° (2 g), un planeador que en línea recta pierde a 70 km/h lo hace a casi 100 km/h. Y a 100 km/h nadie espera entrar en pérdida.
 
 Esta **pérdida acelerada** es traicionera porque el morro no tiene que estar especialmente alto. Con una actitud de morro aparentemente normal, tirar de palanca en un viraje cerrado puede superar el ángulo de ataque crítico sin que el piloto lo note hasta que el ala cede.
 
@@ -40,7 +52,7 @@ El escenario estadísticamente más letal: el viraje del tramo **base a final** 
 
 La barrena (también llamada autorrotación) es una condición de vuelo extrema que resulta de una **pérdida de sustentación asimétrica**: un ala entra en pérdida más profundamente que la otra.
 
-Generalmente se desencadena en vuelo turbulento o cuando el piloto vuela descoordinado (con exceso de pedal o cruzando mandos) cerca de la velocidad de mínima sustentación. El ala interior al giro, que ya viaja más lenta, entra en pérdida del todo y cae bruscamente. Al caer, su ángulo de ataque aumenta aún más y la ancla en la pérdida, mientras el ala exterior sigue volando parcialmente. Ese desequilibrio acopla guiñada y alabeo en una rotación muy rápida y un descenso vertiginoso: hasta 100 metros perdidos por cada vuelta de unos 4 segundos.
+Generalmente se desencadena en vuelo turbulento o cuando el piloto vuela descoordinado (con exceso de pedal o cruzando mandos) cerca de la velocidad de pérdida. El ala interior al giro, que ya viaja más lenta, entra en pérdida del todo y cae bruscamente. Al caer, su ángulo de ataque aumenta aún más y la ancla en la pérdida, mientras el ala exterior sigue volando parcialmente. Ese desequilibrio acopla guiñada y alabeo en una rotación muy rápida y un descenso vertiginoso: hasta 100 metros perdidos por cada vuelta de unos 4 segundos.
 
 ### Las tres fases de la barrena
 
@@ -48,24 +60,26 @@ Hay que conocer las tres fases porque actuar en la primera cuesta mucho menos al
 
 * **Fase incipiente:** la barrena está arrancando. Las fuerzas aún no se han estabilizado y el giro todavía no es constante. Recuperar aquí —antes del primer giro completo— cuesta mucha menos altura.
 * **Fase desarrollada:** el giro se asienta: velocidad angular, velocidad aerodinámica y tasa de descenso se estabilizan. El movimiento se vuelve regular. A partir de aquí, salir puede costar uno o más giros adicionales.
-* **Fase de recuperación:** desde que pisas el pedal hasta que el giro para. Puede durar desde un cuarto de vuelta hasta varios giros, según el planeador. Cada vuelta son entre 50 y 100 metros menos.
+* **Fase de recuperación:** desde que aplicas los mandos de salida hasta que el giro para. Un planeador certificado según CS-22 debe salir en no más de una vuelta adicional si está autorizado para barrenas intencionadas, y en no más de vuelta y media si no lo está^[Especificaciones de certificación CS-22 de EASA, CS 22.221(c) y (d).]. Si tarda más, sospecha de la técnica o de un centrado fuera de límites. Cada vuelta son entre 50 y 100 metros menos.
 
 ## Recuperación de la barrena
 
-La salida de una barrena exige una técnica metódica, contraintuitiva y aprendida de memoria. Consulta siempre el Manual de Vuelo (AFM) de tu planeador concreto; la secuencia clásica universal es:
+La salida de una barrena exige una técnica metódica, contraintuitiva y aprendida de memoria (@fig-05-cap06-recuperacion-barrena). Consulta siempre el Manual de Vuelo (AFM) de tu planeador concreto; la secuencia estándar es la siguiente^[AMC 22.221(c), (d), (e) y (f), *Spinning*; FAA, *Glider Flying Handbook* (FAA-H-8083-13B), 2024, cap. 8.]. Antes de nada, en un motovelero, motor al ralentí; cierra los aerofrenos si los llevabas fuera y, si llevas flaps de aterrizaje, recógelos en cuanto puedas. Después:
 
-1. **Pedal contrario a fondo:** identifica la dirección de la rotación y pisa con decisión el pedal opuesto hasta el tope (si giras hacia la derecha, pedal izquierdo a fondo). Esto frena la guiñada que alimenta el giro.
-2. **Palanca al centro y adelante:** centra los alerones (neutro lateral) y empuja la palanca hacia adelante para reducir el ángulo de ataque y romper la pérdida profunda en ambas alas por igual.
-3. **Recuperación del picado:** en cuanto cese la rotación, **neutraliza el pedal** antes de tirar de la palanca. Si mantienes el pedal contrario aplicado mientras recuperas del picado, la guiñada resultante puede iniciar una rotación en sentido opuesto. Una vez centrados los pedales, tira **gradualmente** de la palanca para salir del picado con suavidad progresiva: una recuperación brusca puede sobrecargar la estructura o provocar una segunda pérdida.
+1. **Alerones al centro:** palanca en neutro lateral. Un alerón hacia el giro puede acelerar la rotación, y uno en contra puede hundir más el ala en pérdida.
+2. **Pedal contrario a fondo:** identifica la dirección de la rotación y pisa con decisión el pedal opuesto hasta el tope (si giras hacia la derecha, pedal izquierdo a fondo). Esto frena la guiñada que alimenta el giro.
+3. **Palanca adelante:** llévala adelante hasta que cese la rotación, para reducir el ángulo de ataque y romper la pérdida en ambas alas por igual.
+4. **Recuperación del picado:** en cuanto cese la rotación, **neutraliza el pedal** antes de tirar de la palanca. Si mantienes el pedal contrario aplicado mientras recuperas del picado, la guiñada resultante puede iniciar una rotación en sentido opuesto. Con los pedales centrados y las alas niveladas, tira **gradualmente** de la palanca para salir del picado con suavidad progresiva: una recuperación brusca puede sobrecargar la estructura o provocar una segunda pérdida.
 
-![Método estándar de recuperación de una barrena (método universal, pero ¡Consulta el manual de TU planeador!)](imagenes/05-cap06-recuperacion-barrena.png){#fig-05-cap06-recuperacion-barrena}
+![Método estándar de recuperación de una barrena (método universal, pero ¡consulta el manual de TU planeador!). *(CORREGIR: la secuencia omite llevar la palanca adelante hasta que pare el giro y neutralizar el pedal al cesar la rotación, y la última viñeta recoge el picado con unos 45° de alabeo. Rehacer con: alerones al centro → pedal contrario a fondo → palanca adelante hasta que cese el giro → pedal al centro y alas niveladas → recogida suave. Escribir «50–100 m», sin punto tras «m».)*](imagenes/05-cap06-recuperacion-barrena.png){#fig-05-cap06-recuperacion-barrena .corregir fig-alt="Secuencia de viñetas vista desde la cabina: el planeador entra en barrena, el piloto aplica pedal contrario y centra la palanca, cesa el giro y recupera el picado."}
 
 ::: {.postit}
 **Resumen del capítulo: pérdida y autorrotación**
 
-* **Pérdida (stall)**: el ala se «rinde» al superar el ángulo de ataque crítico (≈ 15-18°). La pérdida comienza en el encastre y progresa hacia las puntas: por eso los alerones conservan algo de autoridad al inicio. Avisos: morro alto, mandos blandos y bataneo; al ceder el ala, cae el morro.
-* **Pérdida acelerada**: en un viraje cerrado (60° → 2g), la velocidad de pérdida sube un 41%. El ala puede entrar en pérdida con el morro en actitud aparentemente normal. El viraje **base-final** en el circuito es el escenario más letal.
+* **Pérdida (*stall*)**: el ala se «rinde» al superar el ángulo de ataque crítico (≈ 15–18°). La pérdida comienza en el encastre y progresa hacia las puntas: por eso los alerones conservan algo de autoridad al inicio. Avisos: morro alto, mandos blandos y bataneo; al ceder el ala, cae el morro.
+* **Qué sube la velocidad de pérdida**: más masa, más factor de carga, aerofrenos fuera y un ala sucia o con hielo. Los flaps positivos la bajan.
+* **Pérdida acelerada**: en un viraje cerrado (60° → 2 g), la velocidad de pérdida sube un 41 %. El ala puede entrar en pérdida con el morro en actitud aparentemente normal. El viraje **base-final** en el circuito es el escenario más letal.
 * **Recuperación de la pérdida**: palanca adelante (bajar el morro) es la única cura. No uses los alerones para levantar un ala caída: profundizan la pérdida e inician la barrena.
-* **Barrena (autorrotación)**: pérdida agravada y asimétrica con tres fases: **incipiente** (recuperable antes de un giro), **desarrollada** (movimiento constante) y **recuperación** (cesa la rotación). Cada vuelta cuesta 50-100 m de altura.
-* **Salida de barrena**: consulta siempre el AFM de tu planeador. La secuencia estándar: 1. pie contrario a la rotación (a fondo); 2. palanca al centro y adelante; 3. cuando pare el giro, **neutraliza el pedal** y entonces recupera suavemente del picado.
+* **Barrena (autorrotación)**: pérdida agravada y asimétrica con tres fases: **incipiente** (recuperable antes de un giro), **desarrollada** (movimiento constante) y **recuperación** (cesa la rotación). Un planeador certificado sale en no más de una vuelta adicional, o vuelta y media si no está autorizado para barrenas. Cada vuelta cuesta 50–100 m de altura.
+* **Salida de barrena**: consulta siempre el AFM de tu planeador. La secuencia estándar, con aerofrenos cerrados (y motor al ralentí en un motovelero): 1. alerones al centro; 2. pie contrario a la rotación, a fondo; 3. palanca adelante hasta que pare el giro; 4. **neutraliza el pedal** y recupera suavemente del picado con las alas niveladas.
 :::

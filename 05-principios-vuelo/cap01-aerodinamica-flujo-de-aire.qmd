@@ -1,6 +1,28 @@
 # Aerodinámica (flujo de aire)
 
-> La aerodinámica es el fundamento invisible de todo lo que hace un planeador en el aire. En este capítulo aprenderás cómo la diferencia de presión entre extradós e intradós genera sustentación, qué es la capa límite y por qué unos cuantos mosquitos aplastados en el borde de ataque pueden degradar el rendimiento de un perfil laminar, y cómo las dos grandes familias de resistencia aerodinámica determinan la velocidad óptima de planeo.
+> La aerodinámica es el fundamento invisible de todo lo que hace un planeador en el aire. En este capítulo aprenderás las partes del perfil alar y qué es el ángulo de ataque, cómo la diferencia de presión entre extradós e intradós genera sustentación, qué es la capa límite y por qué unos cuantos mosquitos aplastados en el borde de ataque pueden degradar el rendimiento de un perfil laminar, y cómo las dos grandes familias de resistencia aerodinámica determinan la velocidad óptima de planeo.
+
+## El perfil alar y el ángulo de ataque
+
+Si cortas un ala de delante atrás, la sección que ves es el **perfil alar** (@fig-05-cap01-perfil-alar). Antes de explicar cómo sustenta, conviene ponerle nombre a sus partes:
+
+* **Borde de ataque**: el borde delantero, redondeado, que encuentra primero el aire.
+* **Borde de salida**: el borde trasero, afilado.
+* **Cuerda**: la recta que une el borde de ataque con el de salida. Es la referencia para medir los ángulos del perfil.
+* **Extradós e intradós**: la cara superior y la inferior del ala.
+* **Curvatura**: lo que se separa de la cuerda la línea media del perfil, la que va a medio camino entre extradós e intradós. Los perfiles de planeador son curvados.
+* **Viento relativo**: el aire que le llega al ala, paralelo a la trayectoria y en sentido contrario al movimiento. Si el planeador desciende, el viento relativo le llega un poco desde abajo.
+* **Ángulo de ataque (α)**: el ángulo entre la cuerda y el viento relativo. No es la actitud del morro respecto al horizonte: un planeador con el morro bajo puede volar con un ángulo de ataque alto si su trayectoria baja todavía más que el morro.
+
+![Partes del perfil alar y ángulo de ataque (arriba); coeficiente de sustentación frente al ángulo de ataque (abajo). La curva es cualitativa.](imagenes/05-cap01-perfil-alar.png){#fig-05-cap01-perfil-alar fig-alt="Arriba, un perfil alar curvado e inclinado frente a un viento relativo horizontal, con rótulos en el borde de ataque, el borde de salida, la cuerda, la línea media, el extradós, el intradós y el ángulo de ataque α entre la cuerda y el viento relativo. Abajo, el coeficiente de sustentación frente al ángulo de ataque: las curvas de un perfil curvado y de uno simétrico suben en línea recta hasta un máximo entre 15 y 18 grados y luego caen."}
+
+La sustentación de un ala se resume en una fórmula:
+
+$$L = \tfrac{1}{2}\,\rho\,V^2\,S\,C_L$$
+
+ρ es la densidad del aire; V, la velocidad respecto al aire; S, la superficie alar; y $C_L$, el **coeficiente de sustentación**, que depende de la forma del perfil y, sobre todo, del ángulo de ataque. La densidad y la superficie no las eliges en vuelo. Lo que mueves tú es la velocidad y, con la palanca, el ángulo de ataque. Para sostener el mismo peso, cuanto más despacio vuelas más ángulo de ataque necesitas, y al revés. Como la velocidad va al cuadrado, perderla se nota mucho: a la mitad de velocidad, el ala necesitaría cuatro veces más $C_L$.
+
+La gráfica inferior de la @fig-05-cap01-perfil-alar muestra cómo responde el $C_L$ al ángulo de ataque. Crece casi en línea recta hasta un máximo, el $C_{L\,max}$, que se alcanza en el **ángulo de ataque crítico**: unos 15–18° en los perfiles de planeador. Pasado ese punto, el aire se despega del extradós y el $C_L$ cae. Es la pérdida, que estudiarás en el capítulo 6. Un perfil curvado sustenta ya con ángulo de ataque nulo; uno simétrico, sólo con ángulo de ataque positivo. De esta curva sale también la velocidad de pérdida: la mínima a la que el ala, trabajando en su $C_{L\,max}$, todavía sostiene el peso.
 
 ## Principio de Bernoulli y sustentación
 
@@ -19,9 +41,9 @@ La capa límite es la fina lámina de aire en contacto directo con la piel del a
 * **Laminar:** el flujo se desliza en láminas paralelas y ordenadas. Genera la mínima fricción posible y es el objetivo principal del diseño de los planeadores modernos.
 * **Turbulenta:** el flujo se desordena en pequeños remolinos. El rozamiento aumenta mucho respecto al régimen laminar, la capa se engrosa y el planeo se resiente. Tiene, eso sí, una virtud: al llevar más energía, se aferra mejor al perfil y tarda más en desprenderse. Por eso muchos planeadores montan turbuladores (esa cinta en zigzag que habrás visto en algún Discus): fuerzan la transición a turbulenta justo donde conviene evitar que el flujo se separe.
 
-El punto de la cuerda donde el flujo laminar pasa a ser turbulento se llama **punto de transición** (@fig-05-cap01-capa-limite). Para mantener la capa límite laminar sobre la mayor superficie posible, las alas deben estar completamente limpias; un simple mosquito aplastado en el borde de ataque basta para provocar una transición prematura a capa turbulenta. Si el ángulo de ataque aumenta en exceso, el flujo entra en fase de **separación**: se desprende del ala y provoca una caída masiva de sustentación con un gran aumento de resistencia (**stall** o pérdida).
+El punto de la cuerda donde el flujo laminar pasa a ser turbulento se llama **punto de transición** (@fig-05-cap01-capa-limite). Para mantener la capa límite laminar sobre la mayor superficie posible, las alas deben estar completamente limpias; un simple mosquito aplastado en el borde de ataque basta para provocar una transición prematura a capa turbulenta. Si el ángulo de ataque aumenta en exceso, el flujo entra en fase de **separación**: se desprende del ala y provoca una caída masiva de sustentación con un gran aumento de resistencia: la pérdida (*stall*).
 
-![Capa límite laminar y turbulenta sobre un perfil alar.](imagenes/05-cap01-capa-limite.jpg){#fig-05-cap01-capa-limite}
+![Capa límite laminar y turbulenta sobre un perfil alar. *(CORREGIR: en el panel izquierdo, que cada lupa apunte a su zona —la laminar a la superficie limpia, la de suciedad al mosquito—; en el panel de pérdida, dibujar el flujo incidente con un ángulo de ataque claramente elevado.)*](imagenes/05-cap01-capa-limite.jpg){#fig-05-cap01-capa-limite .corregir fig-alt="Dos perfiles alares. En el primero, la capa límite es laminar sobre la parte delantera limpia y pasa a turbulenta detrás de un insecto aplastado en el borde de ataque. En el segundo, con mucho ángulo de ataque, el flujo se separa del extradós."}
 
 ## Centro de presiones (CP)
 
@@ -35,12 +57,12 @@ La regla:
 Ese vaivén continuo afecta directamente al equilibrio en cabeceo.
 
 ::: {.callout-warning title="Seguridad"}
-Debido a la movilidad del CP, el diseño de la aeronave obliga a situar el centro de gravedad (CG) por delante del centro de presiones en las condiciones normales de vuelo. Esa configuración proporciona **estabilidad longitudinal positiva**. Para contrarrestar la tendencia a picar (hundir el morro) que produce el CG adelantado, el estabilizador horizontal genera una fuerza descendente que mantiene el equilibrio en cabeceo.
+Por la movilidad del CP, el diseño sitúa el centro de gravedad (CG) por delante del centro de presiones del ala en las condiciones normales de vuelo. La tendencia a picar que eso produce la equilibra el estabilizador horizontal con una fuerza descendente. Y es esa cola, no el ala, la que da la **estabilidad longitudinal positiva**: el ala sola es inestable en cabeceo, porque al subir el ángulo de ataque su CP avanza y el morro tiende a subir más. Si una racha levanta el morro, el estabilizador también gana ángulo de ataque, su fuerza descendente disminuye y el morro vuelve a bajar. Mientras el CG esté por delante del **punto neutro** del conjunto ala y cola, el planeador es estable (capítulo 3).
 :::
 
 ## Tipos de resistencia y curva de resistencias
 
-Todo lo que mantiene al planeador en el aire tiene su precio: la resistencia al avance (**drag**). Se divide en dos componentes:
+Todo lo que mantiene al planeador en el aire tiene su precio: la resistencia al avance (*drag*). Se divide en dos componentes:
 
 * **Resistencia parásita:** la que produce cualquier objeto sólido al moverse a través de un fluido. Crece con el cuadrado de la velocidad (si la velocidad se duplica, la resistencia se cuadruplica). Se compone de:
   
@@ -49,22 +71,22 @@ Todo lo que mantiene al planeador en el aire tiene su precio: la resistencia al 
   * Resistencia de interferencia (donde dos superficies ortogonales se unen, como el encastre del plano con el fuselaje).
 * **Resistencia inducida:** el subproducto directo de generar sustentación. La diferencia de presión entre extradós e intradós hace que el aire fluya en sentido contrario alrededor de las puntas del ala, desde la zona de alta presión (intradós) hacia la de baja presión (extradós). Ese rodeo genera **torbellinos helicoidales** que se desprenden de cada punta y que, al inclinar levemente hacia atrás el vector de sustentación resultante, crean una fuerza opositora al avance: la resistencia inducida (@fig-05-cap01-vortices-punta-ala). Al contrario que la parásita, es máxima a velocidades bajas (y altos ángulos de ataque) y disminuye a medida que el planeador acelera.
 
-![Resistencia inducida por la producción de sustentación](imagenes/05-cap01-vortices-punta-ala.png){#fig-05-cap01-vortices-punta-ala}
+![Resistencia inducida por la producción de sustentación. *(CORREGIR: en el panel 3, el flujo descendente tras el ala debe rotularse «*downwash* (flujo descendente)» en lugar de «Presión atmosférica»; en el panel 2, quitar el triángulo de fuerzas que repite el del panel 4 y rotular el viento relativo.)*](imagenes/05-cap01-vortices-punta-ala.png){#fig-05-cap01-vortices-punta-ala .corregir fig-alt="Paneles que muestran cómo el aire rodea la punta del ala desde el intradós hacia el extradós, forma un torbellino detrás de cada punta e inclina hacia atrás el vector de sustentación, de donde nace la resistencia inducida."}
 
-Hay dos razones por las que un planeador planea tan distinto a un avión de turismo. La primera es la **razón de aspecto** (**aspect ratio**): cuántas veces cabe la cuerda en la envergadura. Alas largas y estrechas forman vórtices de punta más débiles, así que la resistencia inducida cae. Un planeador de regata alcanza una razón de aspecto de 30:1 o más; un avión ligero de aviación general, como un Cessna 172 o una Piper PA-28, entre 7 y 8. Esa diferencia explica buena parte de la brecha de rendimiento; el resto lo ponen los perfiles laminares y la limpieza aerodinámica del conjunto. La segunda es el uso de **winglets**: las pequeñas aletas verticales en las puntas del ala que cortan el paso al aire que intenta rodear la punta de alta a baja presión. Reducen el vórtice sin estirar más la envergadura.
+Hay dos razones por las que un planeador planea tan distinto a un avión ligero de aviación general. La primera es el **alargamiento** (también llamado relación de aspecto, *aspect ratio*): cuántas veces cabe la cuerda media en la envergadura. Alas largas y estrechas forman vórtices de punta más débiles, así que la resistencia inducida cae. Un planeador de regata alcanza un alargamiento de 30 o más; un Cessna 172 o una Piper PA-28, entre 7 y 8. Esa diferencia explica buena parte de la brecha de rendimiento; el resto lo ponen los perfiles laminares y la limpieza aerodinámica del conjunto. La segunda es el uso de *winglets*: las pequeñas aletas verticales en las puntas del ala que cortan el paso al aire que intenta rodear la punta de alta a baja presión. Reducen el vórtice sin estirar más la envergadura.
 
 La suma de ambas resistencias en función de la velocidad forma una curva en «U». El punto más bajo de esa curva es la velocidad donde la resistencia aerodinámica total es mínima. Volando exactamente a esa velocidad, el planeador alcanza la mejor relación sustentación/resistencia (L/D): el ángulo de planeo óptimo para maximizar el alcance horizontal.
 
 ## El efecto suelo
 
-Cuando el planeador vuela a muy baja altura sobre la pista —generalmente por debajo de una envergadura de ala sobre el terreno—, entra en una zona de influencia aerodinámica denominada **efecto suelo**. El terreno actúa como una barrera física que interrumpe la formación normal de los torbellinos de punta de ala y reduce la intensidad del flujo descendente que los alimenta (**downwash**).
+Cuando el planeador vuela a muy baja altura sobre la pista —generalmente por debajo de una envergadura de ala sobre el terreno—, entra en una zona de influencia aerodinámica denominada **efecto suelo**. El terreno actúa como una barrera física que interrumpe la formación normal de los torbellinos de punta de ala y reduce la intensidad del flujo descendente que los alimenta (*downwash*).
 
 El resultado es una reducción significativa de la resistencia inducida que mejora transitoriamente la relación L/D del planeador (@fig-05-cap01-efecto-suelo):
 
 * Durante el aterrizaje, el planeador «flota» más de lo esperado: al caer la resistencia inducida, apenas decelera y el ala sigue sustentando a velocidades algo inferiores a las que necesitaría en vuelo libre. Un piloto que entra largo o demasiado rápido puede consumir cientos de metros de pista sin posarse.
-* Durante el despegue en aeroplano remolcado, el planeador puede despegar a velocidades ligeramente más bajas de las normales. Una vez que abandona el efecto suelo, la resistencia inducida recupera su valor normal y puede producirse una ligera pérdida de ascenso si la velocidad no es suficiente.
+* Durante el despegue en remolque aéreo, el planeador puede despegar a velocidades ligeramente más bajas de las normales. Una vez que abandona el efecto suelo, la resistencia inducida recupera su valor normal y puede producirse una ligera pérdida de ascenso si la velocidad no es suficiente.
 
-![El efecto suelo: reducción de torbellinos y mejora transitoria del planeo en proximidad al terreno.](imagenes/05-cap01-efecto-suelo.jpg){#fig-05-cap01-efecto-suelo}
+![El efecto suelo: reducción de torbellinos y mejora transitoria del planeo en proximidad al terreno. *(CORREGIR: todas las líneas de corriente deben ir de delante hacia atrás, contra el sentido de vuelo; y las alturas deben medirse con la envergadura b en los dos paneles: fuera del efecto suelo, h > b; dentro, h < b, más intenso por debajo de b/2. La cuerda c no es la escala del efecto suelo.)*](imagenes/05-cap01-efecto-suelo.jpg){#fig-05-cap01-efecto-suelo .corregir fig-alt="Dos paneles con un planeador de perfil. Arriba, volando alto, con torbellinos de punta completos detrás del ala. Abajo, a menos de una envergadura del suelo, con los torbellinos aplastados contra el terreno y menos flujo descendente."}
 
 ::: {.callout-note title="Airmanship"}
 El efecto suelo puede sorprender al piloto inexperto: el planeador parece no querer posarse durante la toma. Si estás entrando en la zona de contacto con exceso de velocidad o inercia, resiste la tentación de picar el morro para forzar el aterrizaje. Usa los frenos aerodinámicos para controlar el planeo y déjalo posarse solo cuando esté listo, asegurándote antes de tener pista suficiente.
@@ -73,9 +95,10 @@ El efecto suelo puede sorprender al piloto inexperto: el planeador parece no que
 ::: {.postit}
 **Resumen del capítulo: aerodinámica y flujo de aire**
 
+* **Perfil y ángulo de ataque**: el ángulo de ataque (α) es el que forma la cuerda del perfil con el viento relativo, no el morro con el horizonte. La sustentación vale $L = \tfrac{1}{2}\rho V^2 S C_L$: a menos velocidad, más ángulo de ataque para sostener el mismo peso. El $C_L$ crece con α hasta el ángulo crítico (≈ 15–18°); pasado éste, llega la pérdida.
 * **Principio de Bernoulli**: la base del vuelo. El aire se acelera sobre la superficie curva del ala (extradós) y su presión disminuye, generando una fuerza neta hacia arriba. Es la misma sustentación que describe la deflexión del aire hacia abajo (Newton): dos miradas de un único fenómeno, no dos fuerzas que se sumen.
 * **Capa límite**: esa fina capa de aire pegada al ala. Si es **laminar** (ordenada), la resistencia es mínima: el santo grial de los veleros modernos. Si se vuelve **turbulenta**, la resistencia sube, pero el ala sigue sustentando. Solo cuando el flujo se **separa** del perfil la sustentación se desploma: eso es la pérdida.
 * **Centro de presiones (CP)**: el punto donde se aplica la fuerza de sustentación. Cuidado: se mueve con el ángulo de ataque (adelante con altos ángulos, atrás con bajos), lo que afecta a la estabilidad.
-* **Tipos de resistencia**: **parásita** (roce con el aire, sube con la velocidad) e **inducida** (precio por generar sustentación, baja con la velocidad). La inducida viene de los torbellinos de punta de ala que inclinan el vector de sustentación. Los planeadores la minimizan con alta razón de aspecto (alas largas y estrechas) y winglets en las puntas.
+* **Tipos de resistencia**: **parásita** (roce con el aire, sube con la velocidad) e **inducida** (precio por generar sustentación, baja con la velocidad). La inducida viene de los torbellinos de punta de ala que inclinan el vector de sustentación. Los planeadores la minimizan con un gran alargamiento (alas largas y estrechas) y *winglets* en las puntas.
 * **Efecto suelo**: por debajo de una envergadura de altura sobre el terreno, los vórtices de punta se comprimen, la resistencia inducida cae y el planeador «flota» con más eficiencia de la normal. Útil conocerlo: explica por qué en el aterrizaje el planeador no se posa si entras rápido o largo.
 :::

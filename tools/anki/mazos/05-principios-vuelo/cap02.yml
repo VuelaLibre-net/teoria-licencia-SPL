@@ -31,9 +31,22 @@ tarjetas:
 
   - id: que-es-la-fineza
     tipo: basica
-    anverso: ¿Qué significa una fineza (**L/D**) de 35:1?
+    anverso: ¿Qué significa una fineza (**L/D**) de 34:1?
     reverso: |
-      **Que avanza 35 km por cada kilómetro de altura, en aire en calma.**
+      **Que avanza 34 km por cada kilómetro de altura, en aire en calma.**
+
+      Es la del ASK 21, según su fabricante.
+
+  - id: fuerzas-en-el-planeo
+    tipo: basica
+    anverso: En un planeo estabilizado, ¿cómo se relacionan el ángulo de planeo y la **fineza**?
+    reverso: |
+      **tan γ = D / L**: cuanto mayor es la fineza L/D, más tendido es el
+      planeo.
+
+      El peso se reparte en una componente que equilibra la sustentación
+      (W · cos γ) y otra, a lo largo de la trayectoria, que equilibra la
+      resistencia (W · sen γ).
 
   - id: recortar-el-ld-publicado
     tipo: basica
@@ -57,18 +70,37 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué le hace el **lastre de agua** a la polar?
     reverso: |
-      **La desplaza a la derecha: suben la velocidad de máximo planeo y la de
-      mínimo descenso.**
+      **La desplaza a la derecha y hacia abajo: suben la velocidad de máximo
+      planeo y la de mínimo descenso, pero el L/D máximo no cambia.**
 
-      Ventajoso en condiciones fuertes y transiciones largas; penaliza en
-      térmicas débiles. Se larga antes de aterrizar.
+      La misma fineza, a más velocidad. Ventajoso en condiciones fuertes y
+      transiciones largas; penaliza en térmicas débiles. Se vacía antes de
+      aterrizar, salvo que el AFM permita otra cosa.
+
+  - id: factor-de-carga-en-viraje
+    tipo: basica
+    anverso: ¿Cuánto vale el **factor de carga** en un viraje coordinado y estabilizado?
+    reverso: |
+      **n = 1 / cos φ**, siendo φ el ángulo de alabeo.
+
+      30° → 1,15 g; 45° → 1,41 g; 60° → 2 g; 75° → casi 4 g. Alabear sin tirar
+      de la palanca no los produce: el morro cae y el planeador acelera.
+
+  - id: radio-de-viraje
+    tipo: basica
+    anverso: ¿Cómo cambia el **radio de viraje** con el alabeo y con la velocidad?
+    reverso: |
+      **Se cierra con el alabeo y se abre con el cuadrado de la velocidad:
+      r = V² / (g · tan φ).**
+
+      A 90 km/h, unos 110 m con 30° de alabeo y unos 64 m con 45°.
 
   - id: factor-de-carga-y-perdida-05
     tipo: basica
     anverso: ¿Cómo crece la velocidad de pérdida con el **factor de carga**?
     reverso: |
-      **Con la raíz cuadrada de n.** En un viraje de 60º soportas **2 g** y la
-      velocidad de pérdida sube un **41 %**.
+      **Con la raíz cuadrada de n: V_S,n = V_S · √n.** En un viraje de 60°
+      soportas **2 g** y la velocidad de pérdida sube un **41 %**.
 
       Si normalmente pierdes a 60 km/h, en ese viraje pierdes a 85 km/h, con el
       mando respondiendo con aparente normalidad.

@@ -1,12 +1,14 @@
 # Mecánica de vuelo
 
-> Sin motor, la gravedad es tu único combustible. En este capítulo aprenderás a interpretar la curva polar de tu planeador para extraer el máximo rendimiento, a ajustar la velocidad según el viento y las descendencias, y a entender el factor de carga para volar en viraje sin comprometer la estructura ni acercarte a la pérdida sin darte cuenta.
+> Sin motor, la gravedad es tu único combustible. En este capítulo aprenderás a interpretar la curva polar de tu planeador para extraer el máximo rendimiento, a ajustar la velocidad según el viento y las descendencias, y a calcular el factor de carga y la velocidad de pérdida en viraje para no comprometer la estructura ni acercarte a la pérdida sin darte cuenta.
 
 ## El motor es la gravedad
 
 Un planeador no tiene motor. Una vez suelto del remolque, su único combustible es la altura que lleva bajo las alas.
 
-El vuelo planeando es un intercambio permanente: la energía potencial (altitud) se convierte en cinética (velocidad). Para que el ala siga sustentando, el planeador baja levemente el morro frente a la masa de aire. Esa inclinación hace que una componente del peso apunte hacia adelante a lo largo de la trayectoria, actuando como tracción y equilibrando la resistencia aerodinámica (**drag**).
+El vuelo planeando es un intercambio permanente: la energía potencial (altitud) se convierte en cinética (velocidad). Para que el ala siga sustentando, el planeador baja levemente el morro frente a la masa de aire. Esa inclinación hace que una componente del peso apunte hacia adelante a lo largo de la trayectoria, actuando como tracción y equilibrando la resistencia aerodinámica (*drag*).
+
+En un planeo estabilizado, con la trayectoria inclinada un ángulo γ por debajo del horizonte, el peso W se reparte en dos componentes. La perpendicular a la trayectoria equilibra la sustentación, $L = W\cos\gamma$; la que va a lo largo de ella equilibra la resistencia, $D = W\sin\gamma$. Dividiendo una entre otra sale $\tan\gamma = D/L$: cuanto mayor es la fineza L/D, más tendido es el planeo. Como en un planeador γ es muy pequeño, la sustentación es prácticamente igual al peso.
 
 ::: {.callout-tip title="Regla de oro"}
 La velocidad te da el mando del planeador; la altura es tu reserva de energía. Cediendo altura ganas velocidad (palanca adelante) y, gastando el exceso de velocidad, puedes recuperar algo de trayectoria ascendente (palanca atrás). Pero ese intercambio dura poco: la reserva solo se rellena subiendo en una ascendencia.
@@ -19,17 +21,17 @@ La curva polar es el DNI de rendimiento de tu planeador. Muestra la relación en
 * **Velocidad de mínimo descenso (V~z\ min~):** está en el pico superior de la curva (el punto del eje Y más próximo a cero). Volando a esta velocidad pierdes la mínima altura por unidad de tiempo, así que es la que maximiza tu permanencia en el aire. Es tu referencia al virar de forma pronunciada dentro del núcleo de una térmica o en una espera.
 * **Velocidad de máximo planeo (V~max\ planeo~, también llamada de mejor planeo o de fineza):** se obtiene trazando una tangente desde el origen de coordenadas (0,0) hasta tocar la curva. Da la mejor relación entre distancia avanzada y altura perdida. Es la velocidad para las transiciones limpias y para conseguir el mayor recorrido posible sobre el terreno.
 
-![La curva polar de velocidades de un planeador: 1, pérdida; 2, máximo tiempo volando; 3, máxima distancia.](imagenes/05-cap02-curva-polar.jpg){#fig-05-cap02-curva-polar fig-alt="Las diferentes velocidades mostradas en una polar de un planeador."}
+![La curva polar de velocidades de un planeador: 1, pérdida; 2, máximo tiempo volando; 3, máxima distancia. *(CORREGIR: separar las etiquetas verticales «Vi: pérdida», «Vi: mín. desc.» y «Vi: máx. planeo» de las marcas 80 y 100 del eje horizontal, con las que hoy se pisan.)*](imagenes/05-cap02-curva-polar.jpg){#fig-05-cap02-curva-polar .corregir fig-alt="Curva polar de un planeador: velocidad en el eje horizontal y tasa de descenso en el vertical. Marca tres puntos: la velocidad de pérdida, la de mínimo descenso en la cima de la curva y la de máximo planeo, donde la toca la tangente trazada desde el origen."}
 
 ## Eficiencia y el coeficiente de planeo (L/D)
 
-El coeficiente de planeo (L/D) expresa cuántos metros avanza el planeador por cada metro de altura perdida en aire en calma. Un planeador de escuela como el ASK 21 ronda 35:1 (recorre 35 km por cada kilómetro vertical cedido). Los de regata de clase abierta superan 60:1 gracias a su gran envergadura y perfil laminar.
+El coeficiente de planeo (L/D) expresa cuántos metros avanza el planeador por cada metro de altura perdida en aire en calma. Un planeador de escuela como el ASK 21 tiene una fineza máxima de 34:1, según su fabricante (recorre 34 km por cada kilómetro vertical cedido). Los de regata de clase abierta superan 60:1 gracias a su gran envergadura y perfil laminar.
 
 En el aire real, las cifras del manual se quedan en teoría: el viento y las masas de aire en movimiento obligan a ajustar las velocidades.
 
-* **Viento de cara:** con viento en contra, el avance sobre el terreno disminuye aunque mantengas la misma velocidad aerodinámica. Vuela más rápido que la V~max\ planeo~: como regla práctica, suma un 50% de la componente frontal del viento a tu velocidad de transición (@fig-05-cap02-curva-polar-viento-de-cara).
+* **Viento de cara:** con viento en contra, el avance sobre el terreno disminuye aunque mantengas la misma velocidad aerodinámica. Vuela más rápido que la V~max\ planeo~: como regla práctica, suma un 50 % de la componente frontal del viento a tu velocidad de transición (@fig-05-cap02-curva-polar-viento-de-cara).
 
-![La curva polar de velocidades de un planeador con viento de cara](imagenes/05-cap02-curva-polar-viento-de-cara.png){#fig-05-cap02-curva-polar-viento-de-cara}
+![La curva polar de velocidades de un planeador con viento de cara. *(CORREGIR: cambiar el rótulo de la llave superior, «Cambio de viento de cara», por «Viento de cara (40 km/h)».)*](imagenes/05-cap02-curva-polar-viento-de-cara.png){#fig-05-cap02-curva-polar-viento-de-cara .corregir fig-alt="Curva polar con el origen de la tangente desplazado hacia la derecha tantos kilómetros por hora como mide el viento de cara. La nueva tangente toca la curva a una velocidad mayor que en aire en calma."}
 
 * **Viento de cola:** con viento a favor, el terreno avanza más deprisa de lo que la polar indica. Puedes volar algo más despacio que la V~max\ planeo~ en calma, pero nunca por debajo de la V~z\ min~. No es un ajuste grande; el margen sobre la pérdida siempre tiene prioridad.
 * **Aire descendente:** cuando atraviesas una masa de aire que baja, tu tasa de descenso real aumenta en esa misma cantidad. La velocidad óptima de cruce sube por encima de la V~max\ planeo~: vuela más rápido para salir cuanto antes de esa zona y limitar la altura perdida en ella.
@@ -40,33 +42,65 @@ Acostúmbrate a planificar los tramos finales y las tomas fuera de aeródromo co
 
 ### El lastre de agua y la curva polar
 
-Algunos planeadores llevan depósitos de agua en las alas. El lastre no cambia la forma del ala: simplemente pesa más, y eso empuja la curva polar hacia la derecha. La V~max\ planeo~ y la V~z\ min~ suben, y la tasa de descenso mínima también sube un poco.
+Algunos planeadores llevan depósitos de agua en las alas. El lastre no cambia la forma del ala: simplemente pesa más, y eso desplaza la curva polar hacia la derecha y hacia abajo. La V~max\ planeo~ y la V~z\ min~ suben, y la tasa de descenso mínima también sube un poco.
 
-¿Para qué sirve? En un día de térmicas fuertes con largas etapas entre ellas, el planeador lastrado cruza más rápido manteniendo el mismo planeo; en regata eso se traduce en minutos ganados. El precio: en térmicas débiles sube peor, porque necesita más velocidad y el círculo se come más altura. Antes de aterrizar, el lastre se larga.
+¿Para qué sirve? En un día de térmicas fuertes con largas etapas entre ellas, el planeador lastrado cruza más rápido manteniendo el mismo planeo; en regata eso se traduce en minutos ganados. El precio: en térmicas débiles sube peor, porque necesita más velocidad y el círculo se come más altura. Antes de aterrizar, el lastre se vacía. Es la práctica habitual, e imprescindible en una toma fuera de campo; algún modelo admite aterrizar con agua según su Manual de Vuelo (AFM), y es ese manual el que decide.
 
-El punto clave: **el lastre no cambia el L/D máximo**. La fineza máxima es la misma con y sin agua; lo único que cambia es la velocidad a la que se obtiene, que sube con el peso. Por eso el planeador lastrado vuela más rápido «por el mismo planeo». El cálculo de masa y centrado que hace posible cargar ese lastre se desarrolla en el **Libro 7 — Planificación y Rendimiento de Vuelo**, capítulo 2.
+El punto clave: **el lastre no cambia el L/D máximo**. La fineza máxima es la misma con y sin agua; lo único que cambia es la velocidad a la que se obtiene, que sube con el peso. Por eso el planeador lastrado vuela más rápido «por el mismo planeo». El cálculo de masa y centrado que hace posible cargar ese lastre se desarrolla en el **Libro 7 — Planificación y Rendimiento de Vuelo**, capítulo 1.
 
 ### Aerofrenos y flaps: modificar la polar a voluntad
 
 Dos dispositivos permiten al piloto cambiar la forma de la curva polar cuando le conviene:
 
-* **Aerofrenos (airbrakes o spoilers)**: al extenderse, destruyen sustentación y añaden mucha resistencia. La polar entera se desploma: para una misma velocidad, la tasa de descenso se dispara. Son la herramienta de control de senda en la aproximación —permiten bajar sin acelerar— y su efecto operativo en el circuito se detalla en el **Libro 6 — Procedimientos operativos**.
+* **Aerofrenos** (*airbrakes* o *spoilers*): al extenderse, destruyen sustentación y añaden mucha resistencia. La polar entera se desploma: para una misma velocidad, la tasa de descenso se dispara. Son la herramienta de control de senda en la aproximación —permiten bajar sin acelerar— y su efecto operativo en el circuito se detalla en el **Libro 6 — Procedimientos operativos**.
 * **Flaps**: modifican la curvatura del perfil. En posición positiva aumentan la sustentación y desplazan la polar hacia velocidades bajas (útil en térmica); en posición negativa la reducen y la desplazan hacia velocidades altas (útil en transición rápida). No todos los veleros los llevan.
 
 La descripción constructiva de estos dispositivos —cómo son y cómo se accionan— corresponde al **Libro 8 — Conocimientos Generales de la Aeronave, Estructura, Sistemas y Equipo de Emergencia**, capítulo 5; aquí interesa su efecto aerodinámico sobre la polar y la pérdida.
 
 ## El factor de carga (n)
 
-El **factor de carga** (n) indica cuántas veces el peso del planeador está cargando sobre la estructura en cada momento. Se expresa en unidades **g**.
+El **factor de carga** (n) es la sustentación dividida entre el peso: cuántas veces el peso del planeador está cargando sobre la estructura en cada momento. Se expresa en unidades g.
 
-En vuelo recto y nivelado la sustentación iguala exactamente al peso: **n = 1g**. En cuanto el planeador se inclina en un viraje, la fuerza centrífuga se suma a la gravedad y el factor de carga sube. En un viraje de 60° de inclinación, la estructura —y el piloto— soportan **2g**: el planeador pesa estructuralmente el doble, y el ala debe generar el doble de sustentación. A 75° la carga llega casi a 4g (@fig-05-cap02-factor-de-carga-alabeo).
+En vuelo recto la sustentación iguala al peso: n = 1 g. Para virar hay que inclinar el ala, y entonces sólo la componente vertical de la sustentación sostiene el peso; la horizontal es la que curva la trayectoria. Para que el morro no caiga, la sustentación total tiene que crecer hasta que su parte vertical vuelva a igualar al peso. En un **viraje coordinado y estabilizado** con un ángulo de alabeo φ:
 
-![El factor de carga en función del ángulo de alabeo](imagenes/05-cap02-factor-de-carga-alabeo.png){#fig-05-cap02-factor-de-carga-alabeo}
+$$n = \frac{1}{\cos\varphi}$$
+
+A 60° de alabeo, la estructura —y el piloto— soportan 2 g: el ala tiene que generar el doble de sustentación. A 75°, la carga llega casi a 4 g (@fig-05-cap02-factor-de-carga-alabeo). La fórmula vale para el viraje estabilizado: si alabeas a 60° sin tirar de la palanca, no llegas a 2 g, porque el morro cae y el planeador acelera; y un tirón brusco con menos alabeo puede superarlos.
+
+![El factor de carga en función del ángulo de alabeo en un viraje coordinado y estabilizado, con el aumento de la velocidad de pérdida en cada punto.](imagenes/05-cap02-factor-de-carga-alabeo.png){#fig-05-cap02-factor-de-carga-alabeo fig-alt="Gráfica del factor de carga frente al ángulo de alabeo. La curva parte de 1 g a 0 grados, pasa por 1,15 g a 30, 1,41 g a 45, 2 g a 60 y 3,86 g a 75, y se dispara hacia una asíntota vertical en 90 grados. Cada punto indica cuánto sube la velocidad de pérdida: 7, 19, 41 y 97 por ciento."}
+
+La componente horizontal de la sustentación decide también el **radio del viraje**:
+
+$$r = \frac{V^2}{g\,\tan\varphi}$$
+
+A igual velocidad, más alabeo cierra el círculo; a igual alabeo, más velocidad lo abre, y con el cuadrado de la velocidad. A 90 km/h, un viraje de 30° tiene unos 110 m de radio, y uno de 45°, unos 64 m. Por eso para centrar una térmica estrecha se vira despacio y con bastante alabeo.
+
+### La velocidad de pérdida en viraje
+
+Cuando el factor de carga sube, la velocidad de pérdida sube con él, en proporción a su raíz cuadrada. Si V~S~ es la velocidad de pérdida en vuelo recto a 1 g:
+
+$$V_{S,n} = V_S\,\sqrt{n}$$
 
 ::: {.callout-warning title="Seguridad"}
-Cuando el factor de carga sube, la velocidad de pérdida (**stall**) también sube —y lo hace más rápido de lo que parece. La relación es con la raíz cuadrada del factor **n**: en un viraje de 60° donde soportamos **2g**, nuestra velocidad de pérdida aumenta un **41%**. Si normalmente perdemos a 60 km/h, en ese viraje la pérdida llega a 85 km/h, aunque el mando responda con aparente normalidad.
+En un viraje de 60° soportas 2 g, y la velocidad de pérdida sube un 41 % ($\sqrt{2} \approx 1{,}41$). Si normalmente pierdes a 60 km/h, en ese viraje la pérdida llega a 85 km/h, aunque el mando responda con aparente normalidad.
 
-El patrón más letal de la estadística de accidentes en planeador es siempre el mismo: maniobra de aterrizaje, altura escasa, velocidad baja, y de repente una pisada brusca de pedales con alabeo exagerado. La pérdida llega sin avisar, y a esa altura no hay margen para recuperar.
+El patrón más letal de la estadística de accidentes en planeador es siempre el mismo: maniobra de aterrizaje, altura escasa, velocidad baja, y de repente una pisada brusca de pedales con alabeo exagerado. La pérdida llega sin avisar, y a esa altura no hay margen para recuperar (capítulo 6).
+:::
+
+::: {.ejercicio}
+**Ejercicio 2.1 — Leer la polar.**
+
+En la polar de la @fig-05-cap02-curva-polar, la tangente trazada desde el origen toca la curva a unos 95 km/h con una tasa de descenso de unos 0,84 m/s. ¿Cuál es la fineza máxima de ese planeador? ¿A qué velocidad volarías una transición con 20 km/h de viento de cara?
+
+**Solución.** Pasa la velocidad a metros por segundo: 95 km/h son 26,4 m/s. La fineza es el avance dividido entre la caída: 26,4 / 0,84 ≈ **31:1**. Con viento de cara, suma la mitad de la componente frontal a la velocidad de máximo planeo: 95 + 10 = **unos 105 km/h**.
+:::
+
+::: {.ejercicio}
+**Ejercicio 2.2 — Pérdida en viraje.**
+
+Tu planeador entra en pérdida a 65 km/h en vuelo recto. ¿Qué factor de carga soportas y a qué velocidad entra en pérdida en un viraje coordinado de 45°? ¿Y de 60°?
+
+**Solución.** A 45°: n = 1 / cos 45° = **1,41 g**, y V~S~ = 65 × √1,41 = 65 × 1,19 ≈ **77 km/h**. A 60°: n = 1 / cos 60° = **2 g**, y V~S~ = 65 × √2 = 65 × 1,41 ≈ **92 km/h**. Si termicas a 80 km/h con 45° de alabeo, te quedan sólo 3 km/h de margen sobre la pérdida.
 :::
 
 ::: {.postit}
@@ -74,7 +108,7 @@ El patrón más letal de la estadística de accidentes en planeador es siempre e
 
 * **El motor es la gravedad**: el planeador siempre cae a través de la masa de aire. Convertimos altura (energía potencial) en velocidad (cinética) bajando el morro. La componente del peso hacia adelante actúa como «tracción».
 * **La curva polar**: es el DNI del planeador. Relaciona velocidad horizontal con tasa de caída. Te dice a qué velocidad volar para llegar más lejos (máximo planeo) o para mantenerte más tiempo (mínimo descenso).
-* **Eficiencia (L/D)**: la fineza. Un planeador 35:1 avanza 35 km por cada kilómetro de altura en aire calmo. Pero ojo: el viento de cara y las descendencias destruyen ese número en la práctica. Ajusta la velocidad de transición según el viento (más rápido con viento de cara y en aire descendente; algo más despacio con viento de cola) y descuenta siempre un margen de seguridad del L/D publicado.
-* **Lastre de agua**: desplaza la polar a la derecha: suben la V~max\ planeo~ y la V~z\ min~. Ventajoso en condiciones fuertes y largas transiciones; penaliza en térmicas débiles. Se larga antes del aterrizaje.
-* **Factor de carga (n)**: en giros o maniobras bruscas, el peso aparente aumenta (n > 1g) y con él la velocidad de pérdida. Recuerda: en un viraje de 60° pesas el doble (2g) y tu velocidad de pérdida sube un 41%.
+* **Eficiencia (L/D)**: la fineza. Un planeador 34:1 avanza 34 km por cada kilómetro de altura en aire calmo. Pero ojo: el viento de cara y las descendencias destruyen ese número en la práctica. Ajusta la velocidad de transición según el viento (más rápido con viento de cara y en aire descendente; algo más despacio con viento de cola) y descuenta siempre un margen de seguridad del L/D publicado.
+* **Lastre de agua**: desplaza la polar a la derecha y hacia abajo: suben la V~max\ planeo~ y la V~z\ min~, pero el **L/D máximo no cambia**, sólo se alcanza a más velocidad. Ventajoso en condiciones fuertes y largas transiciones; penaliza en térmicas débiles. Se vacía antes de aterrizar, salvo que el AFM permita otra cosa.
+* **Factor de carga (n)**: en un viraje coordinado, n = 1 / cos φ. A 60° pesas el doble (2 g) y tu velocidad de pérdida, que crece con √n, sube un 41 %. El radio de viraje se cierra con el alabeo y se abre con el cuadrado de la velocidad.
 :::

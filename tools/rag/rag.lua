@@ -227,6 +227,10 @@ local function Math(m)
   t = t:gsub("%^{\\circ}", "°")
   t = t:gsub("%^\\circ", "°")
   t = t:gsub("%{,%}", ",")
+  -- El libro 5 escribe la sustentación con `\tfrac{1}{2}`; el medio se deja en
+  -- su signo y las demás variantes de fracción se tratan como `\frac`.
+  t = t:gsub("\\tfrac%s*%{1%}%s*%{2%}", "½")
+  t = t:gsub("\\[td]frac", "\\frac")
   t = t:gsub("\\frac%s*%{([^{}]+)%}%s*%{([^{}]+)%}", "(%1) / %2")
   t = t:gsub("\\times", "×")
   t = t:gsub("\\cdot", "·")
@@ -244,15 +248,24 @@ local function Math(m)
   t = t:gsub("\\to%f[%A]", "→")
   t = t:gsub("\\%%", "%%")
   t = t:gsub("\\alpha", "α")
+  t = t:gsub("\\gamma", "γ")
+  t = t:gsub("\\varphi", "φ")
+  t = t:gsub("\\phi", "φ")
+  t = t:gsub("\\rho", "ρ")
   -- \qquad antes que \quad: si no, el primero se quedaría a medio traducir.
   t = t:gsub("\\qquad", ";")
   t = t:gsub("\\quad", " ")
-  t = t:gsub("\\sin", "sin")
-  t = t:gsub("\\cos", "cos")
+  -- Las funciones llevan espacio a los lados: `W\cos\gamma` debe quedar
+  -- «W cos γ», no «Wcos\gamma».
+  t = t:gsub("\\sin", " sin ")
+  t = t:gsub("\\cos", " cos ")
+  t = t:gsub("\\tan", " tan ")
   t = t:gsub("sinα", "sin α")
   t = t:gsub("cosα", "cos α")
   t = t:gsub("\\ ", " ")
+  t = t:gsub("\\,", " ")
   t = t:gsub("%s+", " ")
+  t = t:gsub("^ ", ""):gsub(" $", "")
   return pandoc.Str(t)
 end
 

@@ -9,6 +9,24 @@ libro: 05-principios-vuelo
 capitulo: 4
 titulo: "Control"
 tarjetas:
+  - id: tres-ejes-y-mandos
+    tipo: cloze
+    texto: |
+      Los **alerones** giran el planeador alrededor del eje {{c1::longitudinal
+      (alabeo)}}; el **timón de profundidad**, alrededor del eje
+      {{c2::transversal (cabeceo)}}; y el **timón de dirección**, alrededor del
+      eje {{c3::vertical (guiñada)}}.
+    extra: Los tres ejes pasan por el centro de gravedad.
+
+  - id: efecto-secundario-del-timon
+    tipo: basica
+    anverso: Además de guiñar, ¿qué efecto secundario tiene pisar un **pedal**?
+    reverso: |
+      **Alabeo hacia el mismo lado.**
+
+      Al guiñar, el ala exterior avanza más deprisa que la interior, sustenta
+      más y sube.
+
   - id: guinada-adversa
     tipo: basica
     anverso: ¿Qué es la **guiñada adversa** y por qué aparece?
@@ -26,7 +44,7 @@ tarjetas:
       tiempo.**
 
       El timón de dirección contrarresta el freno del ala exterior y el morro
-      sigue la curva sin derrapar.
+      sigue la curva sin resbalar: vuelo coordinado.
     etiquetas: [Regla de oro]
 
   - id: mando-diferencial

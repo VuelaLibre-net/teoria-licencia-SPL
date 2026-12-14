@@ -25,7 +25,8 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué pasa si tiras de la palanca en una espiral **sin nivelar las alas**?
     reverso: |
-      **Cierras más la espiral y aumentas las G hasta el fallo estructural.**
+      **Cierras más la espiral y aumentas el factor de carga hasta el fallo
+      estructural.**
 
       Nunca tires para frenar un picado con las alas inclinadas.
     etiquetas: [Seguridad]
@@ -38,13 +39,14 @@ tarjetas:
          viraje). Es lo primero: el alabeo sostiene la espiral.
       2. **Recupera suave** del picado.
       3. Si la velocidad se acerca a la V_NE, **frena con aerofrenos**, con
-         suavidad.
+         suavidad: con ellos fuera, el límite baja a +3,5 g.
 
   - id: causa-tipica-de-la-espiral
     tipo: basica
     anverso: ¿Cuál es la causa típica de un picado en espiral?
     reverso: |
-      **Pérdida de referencia visual (nubes, noche) y distracción.**
+      **Pérdida de referencia visual (entrada inadvertida en nube, bruma
+      densa) y distracción.**
 
       El planeador tiene tendencia espiral: si lo dejas solo con un pequeño
       alabeo, la espiral crece sola.

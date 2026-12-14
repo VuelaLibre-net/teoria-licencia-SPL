@@ -28,7 +28,8 @@ tarjetas:
     tipo: basica
     anverso: Compare the **phugoid** mode with **spiral instability**.
     reverso: |
-      **Phugoid**: a slow, harmless longitudinal oscillation.
+      **Phugoid**: a slow longitudinal oscillation, weakly damped but
+      harmless: you correct it without noticing.
       **Spiral instability**: a slow lateral divergence; if you let go of the
       controls with a little bank, the spiral **grows by itself**. This is the
       one that matters.
@@ -37,8 +38,10 @@ tarjetas:
     tipo: basica
     anverso: Why must you never fly without visual references to the horizon?
     reverso: |
-      **Because a sailplane left alone with five degrees of bank develops a
-      fatal descending spiral within minutes.**
+      **Because a sailplane left alone with five degrees of bank can develop a
+      fatal descending spiral in less than a minute.**
+
+      Often in a few tens of seconds.
 
       It lies behind most losses of control in reduced visibility.
     etiquetas: [Safety]
@@ -50,6 +53,16 @@ tarjetas:
       **CG forward**: very stable, but heavy on the controls.
       **CG aft**: very sensitive and unstable, with a risk of an
       **unrecoverable flat spin**.
+
+  - id: punto-neutro
+    tipo: basica
+    anverso: What is the **neutral point**, and where must the CG be in relation to it?
+    reverso: |
+      **The CG position at which the wing and tail together stop being stable
+      in pitch.**
+
+      The CG must always stay ahead of it: the AFM's aft CG limit is set
+      ahead of the neutral point, with a margin.
 
   - id: diedro
     tipo: basica

@@ -29,7 +29,8 @@ tarjetas:
     tipo: basica
     anverso: Compara el modo **fugoide** con la **tendencia espiral**.
     reverso: |
-      **Fugoide**: oscilación longitudinal lenta e inocua.
+      **Fugoide**: oscilación longitudinal lenta, de amortiguamiento débil pero
+      inocua: la corriges sin darte cuenta.
       **Tendencia espiral**: divergencia lateral lenta; si sueltas los mandos
       con un pequeño alabeo, la espiral **crece sola**. Es la importante.
 
@@ -37,8 +38,10 @@ tarjetas:
     tipo: basica
     anverso: ¿Por qué no se vuela nunca sin referencias visuales del horizonte?
     reverso: |
-      **Porque un planeador abandonado con cinco grados de alabeo desarrolla en
-      minutos una espiral descendente fatal.**
+      **Porque un planeador abandonado con cinco grados de alabeo puede
+      desarrollar una espiral descendente fatal en menos de un minuto.**
+
+      A menudo, en unas decenas de segundos.
 
       Es el origen de la mayoría de las pérdidas de control con visibilidad
       reducida.
@@ -51,6 +54,16 @@ tarjetas:
       **CG adelantado**: muy estable, pero pesado de mando.
       **CG atrasado**: muy sensible e inestable, con riesgo de **barrena plana
       irrecuperable**.
+
+  - id: punto-neutro
+    tipo: basica
+    anverso: ¿Qué es el **punto neutro** y dónde debe estar el CG respecto a él?
+    reverso: |
+      **La posición del CG en la que el conjunto de ala y cola deja de ser
+      estable en cabeceo.**
+
+      El CG debe quedar siempre por delante: el límite trasero de centrado del
+      AFM se fija por delante del punto neutro, con margen.
 
   - id: diedro
     tipo: basica

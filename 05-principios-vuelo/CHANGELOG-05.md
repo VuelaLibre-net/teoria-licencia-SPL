@@ -23,6 +23,91 @@ rompe la compilación.
   de la auditoría del libro 02.
 * **Glosario, presentación** — decía que las entradas van «organizadas según el programa de
   formación»; van en orden alfabético. Hallazgo PED-11 de la auditoría del libro 03.
+* **cap04, coordinación de pie y mano, y Anki** — decía que el pedal corrige la guiñada adversa
+  «sin derrapar». La guiñada adversa sin pedal suficiente produce un resbale, no un derrape: ahora
+  dice «sin resbalar: en vuelo coordinado». Hallazgo TEC-04 de la auditoría de diciembre de 2026.
+* **cap05 y Glosario, un tercio del recorrido de los mandos cerca de la V~NE~, y Anki** — se citaba
+  CS 22.1585(o)(2), que no existe con ese contenido. Ahora el recuadro es de Normativa: no superar
+  las limitaciones del Manual de Vuelo (SAO.GEN.130(d)(6)); la estructura se calcula para un tercio
+  de la deflexión a la V~D~ (AMC 22.423, CS 22.441(b) y 22.455(b)), y el modelo de AFM de EASA lo
+  escribe junto a la V~NE~ (CS 22.1583(a)(1) y AMC 22.1581). Hallazgo NOR-01 de la auditoría de diciembre de 2026.
+* **cap05 y Glosario, diagrama V-n y factores de carga, y Anki** — los factores de CS 22.337 se
+  daban como límites del planeador; son mínimos de certificación con aerofrenos cerrados. Se añaden
+  el límite con aerofrenos extendidos (+3,5 g, CS 22.345(a)) y con flaps de aterrizaje (+4,0 g), la
+  carga última (1,5 veces la límite, CS 22.303 y 22.305) y las ráfagas de cálculo (15 m/s a V~B~ y
+  7,5 m/s a V~D~). La V~A~ se calcula a masa máxima y baja con el planeador ligero; frente a la
+  turbulencia, la referencia es la V~RA~. Hallazgo NOR-02 de la auditoría de diciembre de 2026.
+* **cap02, figura del factor de carga** — la curva no era n = 1/cos φ: daba 2 g a unos 54° y 4 g a
+  70°. Figura nueva dibujada por código, con los puntos de 30°, 45°, 60° y 75° y el aumento de la
+  velocidad de pérdida. El texto da la fórmula y su condición: viraje coordinado y estabilizado.
+  Hallazgo TEC-02 de la auditoría de diciembre de 2026.
+* **cap05, figura del diagrama V-n** — era la del *Glider Flying Handbook*, en mph, con erratas del
+  original y una «V~G~» que chocaba con la del glosario. Figura nueva dibujada por código: planeador
+  de ejemplo de categoría utilitaria según CS-22, en km/h, con V~S1~, V~A~, V~B~ = V~RA~, V~NE~ y
+  V~D~ y las líneas de ráfaga. Pie nuevo. Hallazgo TEC-05 de la auditoría de diciembre de 2026.
+* **cap06, salida de barrena, y Glosario y Anki** — el orden empezaba por el pedal. Ahora sigue el
+  de AMC 22.221: alerones al centro, pedal contrario a fondo, palanca adelante hasta que cese la
+  rotación, pedal al centro y recogida; antes, ralentí si hay motor, aerofrenos cerrados y flaps
+  recogidos. El texto cita por fin la figura de la secuencia. Hallazgos TEC-06 y TEC-09 de la auditoría de diciembre de 2026.
+* **cap06, fase de recuperación de la barrena** — se añade el requisito de CS 22.221: salir en no
+  más de una vuelta adicional (vuelta y media si el planeador no está autorizado para barrenas).
+  Hallazgo TEC-09 de la auditoría de diciembre de 2026.
+* **cap07, pie de la figura de espiral y barrena** — atribuía el diagnóstico al altímetro, que baja
+  igual en las dos; es el anemómetro. Hallazgo TEC-07 de la auditoría de diciembre de 2026.
+* **cap07, salida del picado en espiral** — el aviso de no sacar los aerofrenos de golpe se apoya en
+  su límite: +3,5 g con aerofrenos extendidos (CS 22.345(a)). Hallazgo TEC-09 de la auditoría de diciembre de 2026.
+* **cap07, resumen y Anki** — decía que la espiral se pierde «de noche»; el planeador no vuela de
+  noche. Quedan las nubes y la bruma densa. Hallazgo COH-02 de la auditoría de diciembre de 2026.
+* **cap02, remisión al Libro 7** — remitía a su capítulo 2; la velocidad de crucero está en el
+  capítulo 1. Hallazgo COH-02 de la auditoría de diciembre de 2026.
+* **cap02, lastre de agua, y Anki** — decía que el lastre mejora la fineza máxima; la desplaza a más
+  velocidad sin cambiarla (la polar se mueve a la derecha y hacia abajo). El vaciado antes de
+  aterrizar, según el AFM. Hallazgos COH-02 y TEC-11 de la auditoría de diciembre de 2026.
+* **cap06, caída del morro en la pérdida** — se explica: al ceder el ala, el centro de presiones
+  queda detrás del CG y el morro baja. Hallazgo COH-02 de la auditoría de diciembre de 2026.
+* **cap02, fineza del ASK 21** — daba un valor de planeador de competición; el ASK 21 ronda 34:1.
+  Hallazgo TEC-11 de la auditoría de diciembre de 2026.
+* **cap03, fugoide y tendencia espiral, y Glosario y Anki** — el glosario decía «bien amortiguado» y
+  el capítulo, «débil»: el fugoide se amortigua poco, menos cuanto más fino es el planeador, pero
+  es tan lento que se corrige sin esfuerzo. La tendencia espiral se desarrolla «en menos de un
+  minuto, a menudo en unas decenas de segundos». Hallazgos COH-01 y TEC-11 de la auditoría de diciembre de 2026.
+* **Glosario, Bernoulli y Sustentación** — sumaban Bernoulli y Newton como dos fuerzas. Son dos
+  descripciones del mismo fenómeno, como dice el capítulo 1. Hallazgo COH-01 de la auditoría de diciembre de 2026.
+* **cap01, cap03 y Glosario, centro de presiones y estabilidad longitudinal** — daba a entender que
+  el CG delante del CP basta para la estabilidad. El ala sola es inestable en cabeceo; estabiliza
+  el estabilizador horizontal, y el CG debe ir por delante del punto neutro (límite trasero del
+  AFM). Hallazgo TEC-08 de la auditoría de diciembre de 2026.
+
+### Añadido
+
+* **cap01, el perfil alar y el ángulo de ataque** — apartado nuevo con figura dibujada por código:
+  borde de ataque y de salida, cuerda, línea media, extradós, intradós, viento relativo y ángulo de
+  ataque; la fórmula de la sustentación (L = ½ ρ V² S C~L~) y la curva C~L~–α hasta el ángulo
+  crítico, con tarjetas Anki. Hallazgos PED-01 y SYL-01 de la auditoría de diciembre de 2026.
+* **cap04, los tres ejes y los tres mandos** — apartado nuevo con una tabla de efectos primarios y
+  secundarios de cada mando y remisión al Libro 8, capítulo 5, con tarjetas Anki. Hallazgo PED-01
+  de la auditoría de diciembre de 2026.
+* **cap02, fuerzas en el planeo, radio de viraje y velocidad de pérdida en viraje** — la
+  descomposición del peso en el planeo (tan γ = D/L), el radio de viraje (r = V²/(g tan φ)) y
+  V~S,n~ = V~S~ √n, con tarjetas Anki. Hallazgos PED-02 y SYL-01 de la auditoría de diciembre de 2026.
+* **Ejercicios resueltos** — leer la polar (cap02), la pérdida en viraje (cap02), leer el diagrama
+  V-n (cap05) y distinguir barrena y espiral por el anemómetro (cap07). Hallazgo PED-02 de la
+  auditoría de diciembre de 2026.
+* **cap03, corto periodo, ala alta o media y punto neutro** — los tres modos dinámicos, el efecto
+  de la posición del ala en la estabilidad lateral y el punto neutro. Hallazgos SYL-01 y TEC-08 de
+  la auditoría de diciembre de 2026.
+* **cap05, marcas del anemómetro y turbulencia** — remisión al Libro 8, capítulo 6, para las marcas;
+  V~NE~ no mayor que el 90 % de V~DF~; la placa de V~NE~ con la altitud (CS 22.1545); y una regla de
+  oro: en turbulencia fuerte, no pasar de la V~RA~. Hallazgos NOR-02 y SYL-01 de la auditoría de diciembre de 2026.
+* **cap06, qué mueve la velocidad de pérdida** — masa, factor de carga, flaps, aerofrenos y
+  suciedad o hielo en el borde de ataque, con tarjeta Anki. Hallazgo SYL-01 de la auditoría de diciembre de 2026.
+* **Glosario, entradas nuevas** — Alargamiento, Coeficiente de sustentación y Punto neutro.
+  Hallazgos PED-01 y TEC-08 de la auditoría de diciembre de 2026.
+* **Bibliografía, CS-22** — la entrada de CS-22 Amendment 3, que el libro cita a menudo. Hallazgo
+  ED-01 de la auditoría de diciembre de 2026.
+* **Apéndice del syllabus, formato del examen** — 10 preguntas en 20 minutos, o 40 en 80 minutos
+  junto con las otras tres asignaturas que pueden combinarse (AMC1 SFCL.135(c)). Hallazgo ED-02 de
+  la auditoría de diciembre de 2026.
 
 ### Cambiado
 
@@ -36,6 +121,39 @@ rompe la compilación.
 * **Bibliografía, anexos de la OACI** — el Anexo 3 (servicio meteorológico para la navegación
   aérea) pasa a la lista de los más relevantes para el piloto de planeador. Común a los nueve
   libros. Hallazgo PED-12 de la auditoría del libro 03.
+* **Figuras por rehacer: marca «EN REVISIÓN» y nota en el pie** — ocho figuras con errores llevan
+  la marca y su pie termina con *(CORREGIR: …)*: el efecto suelo (cap01), con el flujo hacia delante
+  y la altura medida con la cuerda; la capa límite (cap01) y los torbellinos de punta de ala (cap01),
+  con rótulos que apuntan a otro sitio; las dos polares (cap02), con rótulos montados o calcados del
+  inglés; el efecto veleta (cap03), que dibuja un despegue con viento cruzado; la salida de barrena
+  (cap06), sin la palanca adelante ni el pedal al centro; y la comparación de espiral y barrena
+  (cap07), que no compara. Se activa el filtro `figura-corregir.lua`. El pie del diedro (cap03) se
+  ajusta para no prometer lo que la figura no muestra. Hallazgos TEC-01, TEC-03, TEC-06, TEC-07 y
+  TEC-10 de la auditoría de diciembre de 2026; issue #90.
+* **cap05, reorganizado** — carga límite y última, mínimos de CS-22 en lista, aerofrenos y flaps,
+  ráfagas, V~A~ y masa, y un apartado propio para la trampa del factor de carga y la pérdida, con
+  remisión al capítulo 2 en lugar de repetir el bloque de 60° y 2 g. Hallazgo PED-02 de la auditoría de diciembre de 2026.
+* **cap06, pérdida acelerada** — se abrevia y remite al capítulo 2. Hallazgo PED-02 de la auditoría de diciembre de 2026.
+* **Resúmenes (post-it) de los siete capítulos** — recogen las fórmulas, los límites y los órdenes
+  nuevos. Hallazgos varios de la auditoría de diciembre de 2026.
+* **Léxico y grafía** — «planeador» por «avión» donde se hablaba del planeador; «avión ligero de
+  aviación general» por «avión de turismo»; «velocidad de pérdida» por «velocidad de mínima
+  sustentación»; «factor de carga» por «fuerzas G»; «centro de gravedad» en minúscula; Reglamento
+  de Ejecución (UE) 2018/1976 con su nombre completo; grados con «°», espacio antes de «%» y
+  cursiva en los términos ingleses (*stall*, *drag*, *winglets*, *downwash*, *trim*). Hallazgos
+  ED-02 y PED-03 de la auditoría de diciembre de 2026.
+* **Apéndice del syllabus** — título «Syllabus oficial EASA — Principios de Vuelo» y términos
+  ingleses en cursiva. Hallazgo ED-02 de la auditoría de diciembre de 2026.
+
+### Maqueta y producción
+
+* **Texto alternativo de las figuras** — todas llevan `fig-alt` para el EPUB y la web. Hallazgo
+  ED-02 de la auditoría de diciembre de 2026.
+* **Figuras por código** — `tools/figuras/05_principios_vuelo.py` dibuja el perfil alar, el factor
+  de carga y el diagrama V-n en español e inglés, y cada figura que se rehace tiene ficha en
+  `05-principios-vuelo/prompts/`.
+* **Fórmulas en el Markdown para RAG y en el audio** — las fórmulas nuevas (½, ρ, γ, φ, tan) salen
+  como texto legible y no como TeX, y el CI vigila esas macros.
 
 ## [1.0-rc.11] — 21 de noviembre de 2026
 

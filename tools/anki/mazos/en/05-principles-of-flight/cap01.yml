@@ -7,6 +7,37 @@ libro: en/05-principles-of-flight
 capitulo: 1
 titulo: "Aerodynamics (airflow)"
 tarjetas:
+  - id: angulo-de-ataque-y-actitud
+    tipo: basica
+    anverso: What is the **angle of attack**, and how does it differ from the nose attitude?
+    reverso: |
+      **The angle between the aerofoil's chord and the relative airflow.**
+
+      Attitude is measured against the horizon; angle of attack, against the
+      air reaching the wing. With the nose low you can have a high angle of
+      attack if the flight path is pointing down even more steeply than the nose.
+
+  - id: factores-de-la-sustentacion
+    tipo: basica
+    anverso: What does a wing's **lift** depend on, and which of those factors does the pilot control?
+    reverso: |
+      **L = ½ · ρ · V² · S · C_L**: air density, speed squared, wing area and
+      lift coefficient.
+
+      The pilot controls the **speed** and, with the stick, the **angle of
+      attack** (which sets C_L). The slower you fly, the more angle of attack
+      you need to support the same weight.
+
+  - id: curva-cl-alfa
+    tipo: basica
+    anverso: How does the **lift coefficient** vary with the angle of attack?
+    reverso: |
+      **It rises almost in a straight line up to a maximum at the critical
+      angle of attack (≈ 15–18°); beyond it, it falls: that is the stall.**
+
+      A cambered aerofoil already produces lift at zero angle of attack; a
+      symmetrical one only at a positive angle of attack.
+
   - id: bernoulli-y-newton
     tipo: basica
     anverso: Are Bernoulli and Newton **two forces** that add up to lift?
@@ -38,11 +69,12 @@ tarjetas:
     tipo: basica
     anverso: Why is the **CG placed ahead of the CP**?
     reverso: |
-      **To give positive longitudinal stability.**
+      **So that the sailplane is stable in pitch.**
 
-      The nose-down tendency this produces is countered by the horizontal
-      stabiliser, which generates a **downward** force that balances the
-      aircraft in pitch.
+      The horizontal stabiliser balances the resulting nose-down tendency
+      with a **downward** force. It is the tail that provides stability: if a
+      gust lifts the nose, its downward force decreases and the nose drops
+      back. The CG must always stay ahead of the **neutral point**.
     etiquetas: [Safety]
 
   - id: resistencia-parasita-e-inducida
@@ -59,7 +91,7 @@ tarjetas:
       **From the wingtip vortices, which tilt the lift vector.**
 
       It is kept low with a **high aspect ratio** (long, narrow wings) and
-      **winglets**.
+      with *winglets*.
 
   - id: efecto-suelo
     tipo: basica
