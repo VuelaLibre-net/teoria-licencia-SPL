@@ -378,7 +378,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Representación gráfica de los límites estructurales del planeador que relaciona la velocidad (V) con el factor de carga (n). Define la «caja» de operaciones seguras: dentro de la envolvente la estructura aguanta; fuera, se producen deformaciones permanentes o roturas. CS-22 fija unos mínimos de certificación, con aerofrenos cerrados: la categoría U (utilitaria) debe soportar de +5,3 g a −2,65 g a la velocidad V~A~, límites que se estrechan a +4,0 g y −1,5 g a V~D~; la categoría A (acrobática), de +7,0 g a −5,0 g. Con aerofrenos extendidos, el límite positivo baja a +3,5 g. Los límites de cada modelo están en su AFM, y sólo son válidos respetando también los límites de velocidad. El diagrama incluye además las ráfagas de cálculo: 15 m/s a V~B~ y 7,5 m/s a V~D~.
 
 **Diedro (ángulo diedro)**
-: Ángulo hacia arriba que forman las alas respecto al plano horizontal, dando al planeador una forma de «V» abierta vista de frente. Proporciona estabilidad lateral: cuando un ala baja por una perturbación, recibe el flujo de aire con mayor ángulo de ataque efectivo, genera más sustentación y vuelve a la posición nivelada sin intervención del piloto.
+: Ángulo hacia arriba que forman las alas respecto al plano horizontal: vistas de frente, dibujan una «V» abierta. Proporciona estabilidad lateral: cuando un ala baja por una perturbación, recibe el flujo de aire con mayor ángulo de ataque efectivo, genera más sustentación y vuelve a la posición nivelada sin intervención del piloto.
 
 **Disbarismos (Barotraumas)**
 : Trastornos causados por los cambios de presión atmosférica. Incluyen los barotraumas, por la expansión y contracción del gas atrapado en el cuerpo (senos paranasales, oído medio, intestinos) según la ley de Boyle, y la enfermedad descompresiva, por el gas disuelto en la sangre que forma burbujas al bajar la presión, más probable tras bucear.
@@ -411,7 +411,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Tendencia del planeador a alinearse automáticamente con la dirección del viento relativo gracias a la deriva. La distancia entre el CG y la deriva actúa como brazo de palanca que amplifica la fuerza correctora. Es el mecanismo que proporciona la estabilidad direccional del planeador.
 
 **Eficacia de mando**
-: Grado de respuesta de las superficies de control en función de la velocidad de vuelo. A alta velocidad, la presión dinámica es mayor y los mandos están duros y muy reactivos. A baja velocidad, disminuye y los mandos se vuelven blandos o «chiclosos». Esta pérdida de eficacia próxima a la velocidad de pérdida es una advertencia física directa: el ala se acerca al ángulo de ataque crítico.
+: Grado de respuesta de las superficies de control en función de la velocidad de vuelo. A alta velocidad, la presión dinámica es mayor y los mandos están duros y muy reactivos. A baja velocidad, disminuye y los mandos se vuelven blandos o «chiclosos». Esta pérdida de eficacia cerca de la velocidad de pérdida es un aviso: el ala se acerca al ángulo de ataque crítico.
 
 **ELT (Transmisor Localizador de Emergencia / Emergency Locator Transmitter)**
 : Baliza de aeronave destinada a transmitir una señal de emergencia y facilitar su localización. Emite en 406 MHz, la frecuencia que detectan los satélites Cospas-Sarsat, y en 121,5 MHz, que sirve para la localización final con radiogoniómetro.
@@ -447,7 +447,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Comportamiento de la aeronave en el tiempo tras una perturbación. Si las oscilaciones se amortiguan progresivamente, la estabilidad dinámica es **positiva**; si se mantienen, es **neutra**; si crecen, es **negativa** o divergente. Modos relevantes para el planeador: el fugoide (oscilación longitudinal lenta e inocua) y la tendencia espiral (divergencia lateral que puede derivar en picado en espiral si no se supervisa).
 
 **Estabilidad estática**
-: Tendencia inicial de la aeronave a responder a una perturbación. Si tiende a volver a su posición de equilibrio, la estabilidad estática es **positiva**; si se queda en la nueva posición, es **neutra**; si se aleja aún más del equilibrio, es **negativa**. La estabilidad estática positiva es la condición de diseño fundamental de todos los planeadores civiles de entrenamiento.
+: Tendencia inicial de la aeronave a responder a una perturbación. Si tiende a volver a su posición de equilibrio, la estabilidad estática es **positiva**; si se queda en la nueva posición, es **neutra**; si se aleja aún más del equilibrio, es **negativa**. Todos los planeadores civiles de entrenamiento se diseñan con estabilidad estática positiva.
 
 **Estructura sándwich**
 : Técnica constructiva con dos capas finas y rígidas de fibra separadas por un núcleo ligero de espuma o nido de abeja. Logra gran rigidez con peso mínimo, pero es vulnerable a impactos puntuales que pueden causar delaminación interna invisible desde el exterior.
@@ -465,7 +465,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Autoridad de aviación civil de Estados Unidos. Sus manuales y circulares se citan en este libro como material formativo, no como norma aplicable en Europa.
 
 **Factor de carga (n)**
-: Relación entre la sustentación aerodinámica total y el peso del planeador, expresada en unidades *g*. En vuelo recto y nivelado: n = 1g. En un viraje de 60° de inclinación: n = 2g. El factor de carga eleva la velocidad de pérdida en proporción a su raíz cuadrada: a 2g, sube un 41%. Deflexiones bruscas y maniobras mal coordinadas en turbulencia pueden superar los límites del diagrama V-n.
+: Relación entre la sustentación aerodinámica total y el peso del planeador, expresada en unidades *g*. En vuelo recto y nivelado: n = 1 g. En un viraje de 60° de inclinación: n = 2 g. El factor de carga eleva la velocidad de pérdida en proporción a su raíz cuadrada: a 2 g, sube un 41 %. Deflexiones bruscas y maniobras mal coordinadas en turbulencia pueden superar los límites del diagrama V-n.
 
 **FAI (Federación Aeronáutica Internacional / Fédération Aéronautique Internationale)**
 : Organización que rige el deporte aéreo, incluidas las competiciones y los récords de vuelo a vela. En sus competiciones aplica el Código Mundial Antidopaje.
@@ -579,7 +579,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Velocidad real sobre el terreno, resultado de combinar la TAS con el viento. Es la que determina cuánto tardas en recorrer un tramo.
 
 **Guiñada adversa (*adverse yaw*)**
-: Efecto secundario indeseable al accionar los alerones para iniciar un viraje. El alerón que baja (ala exterior) genera más sustentación y también más resistencia inducida, frenando ese lado y tirando del morro en dirección contraria al giro. Es especialmente pronunciado en planeadores de gran envergadura. Se corrige con coordinación pie-mano: aplicar palanca y pedal en la misma dirección simultáneamente.
+: Efecto secundario indeseable al accionar los alerones para iniciar un viraje. El alerón que baja (ala exterior) genera más sustentación y también más resistencia inducida, que frena ese lado y tira del morro en dirección contraria al giro. Es especialmente pronunciado en planeadores de gran envergadura. Se corrige con coordinación pie-mano: aplicar palanca y pedal en la misma dirección simultáneamente.
 
 **Handrail (Pasamanos)**
 : Referencia lineal grande y bien definida (una costa, una cordillera, una autopista) que se sigue para reorientarse cuando hay incertidumbre de posición.
@@ -810,7 +810,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Piloto designado para el mando y encargado de la realización segura del vuelo.
 
 **Picado en espiral (*spiral dive*)**
-: Condición de vuelo en la que el planeador, inclinado lateralmente, describe una trayectoria curva descendente con velocidad y factor de carga crecientes. El planeador *vuela* —no está en pérdida—. Diagnóstico clave: velocidad alta o creciendo = espiral; velocidad baja y constante = barrena. El tratamiento es el opuesto en cada caso, por lo que confundirlos es letal. Recuperación de la espiral: nivelar las alas primero, recuperar suavemente del picado y, si la velocidad se acerca a la V~NE~, extender los aerofrenos con suavidad.
+: Condición de vuelo en la que el planeador, inclinado lateralmente, describe una trayectoria curva descendente con velocidad y factor de carga crecientes. El planeador *vuela*: no está en pérdida. Diagnóstico clave: velocidad alta o creciendo = espiral; velocidad baja y constante = barrena. El tratamiento es el opuesto en cada caso, por lo que confundirlos es letal. Recuperación de la espiral: nivelar las alas primero, recuperar suavemente del picado y, si la velocidad se acerca a la V~NE~, extender los aerofrenos con suavidad.
 
 **PLB (Baliza Localizadora Personal / Personal Locator Beacon)**
 : Baliza de emergencia portátil, registrada a nombre del usuario, que emite en 406 MHz para detección satelital Cospas-Sarsat y en 121,5 MHz para localización final.
@@ -855,7 +855,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Maniobra deliberadamente descoordinada, con los mandos cruzados (alerón a un lado, pedal al opuesto), por la cual se presenta el fuselaje de lado a la corriente libre, generando un incremento drástico de la resistencia aerodinámica que incrementa la tasa de descenso sin aumentar la velocidad.
 
 **Resistencia inducida**
-: Componente de la resistencia aerodinámica que es subproducto directo de generar sustentación. Las diferencias de presión entre extradós e intradós hacen que el aire fluya alrededor de las puntas del ala formando torbellinos helicoidales que inclinan el vector de sustentación hacia atrás, creando una fuerza opuesta al avance. Es máxima a velocidades bajas; disminuye al aumentar la velocidad. Las alas largas y estrechas (gran alargamiento) la reducen notablemente.
+: Componente de la resistencia aerodinámica que es subproducto directo de generar sustentación. Las diferencias de presión entre extradós e intradós hacen que el aire rodee las puntas del ala y forme torbellinos helicoidales. Los torbellinos inclinan hacia atrás el vector de sustentación, y esa inclinación crea una fuerza opuesta al avance. Es máxima a velocidades bajas; disminuye al aumentar la velocidad. Las alas largas y estrechas (gran alargamiento) la reducen notablemente.
 
 **Resistencia parásita**
 : Componente de la resistencia aerodinámica debida al movimiento del planeador a través del aire, independientemente de la sustentación generada. Incluye la fricción superficial, la resistencia de forma y la resistencia de interferencia entre superficies. Aumenta con el cuadrado de la velocidad: si la velocidad se dobla, la resistencia parásita se cuadruplica. A alta velocidad domina sobre la resistencia inducida.
@@ -969,7 +969,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Cúmulo de gran desarrollo vertical (cúmulo congestus) que todavía no es un cumulonimbo. Se notifica en el METAR y el TAF, y su presencia, a cualquier nivel, impide el CAVOK.
 
 **Tendencia espiral**
-: Característica de estabilidad dinámica lateral presente en la mayoría de los planeadores: si se les abandona con un pequeño ángulo de inclinación, el alabeo crece lentamente hasta desarrollar un picado en espiral. El planeador es estáticamente estable en alabeo pero dinámicamente divergente en espiral cuando se deja sin supervisión. Es la causa fundamental de los accidentes por pérdida de control en condiciones de visibilidad reducida.
+: Característica de estabilidad dinámica lateral presente en la mayoría de los planeadores: si se les abandona con un pequeño ángulo de inclinación, el alabeo crece lentamente hasta desarrollar un picado en espiral. El planeador es estáticamente estable en alabeo pero dinámicamente divergente en espiral cuando se deja sin supervisión. Es la causa principal de los accidentes por pérdida de control en condiciones de visibilidad reducida.
 
 **Teoría MacCready (Anillo MacCready)**
 : Método de optimización de velocidad de vuelo que indica la velocidad óptima a volar entre térmicas dada la intensidad esperada de la siguiente corriente térmica ascendente.
@@ -993,7 +993,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Espacio aéreo en el que es obligatorio llevar y operar un transpondedor con las capacidades exigidas; no impone por sí solo comunicación o escucha radio, salvo que también sea RMZ o así se publique.
 
 **Torbellinos de punta de ala (*wingtip vortices*)**
-: Vórtices helicoidales que se generan en cada punta de ala por la diferencia de presión entre extradós e intradós: el aire fluye alrededor de la punta desde la zona de alta presión (intradós) hacia la de baja (extradós). Al desprenderse hacia atrás inclinan el vector de sustentación, generando la resistencia inducida. A escala mayor, los torbellinos de punta de aeronaves pesadas constituyen la turbulencia de estela, cuya peligrosidad en entornos de aeródromo mixto no debe subestimarse.
+: Vórtices helicoidales que se generan en cada punta de ala por la diferencia de presión entre extradós e intradós: el aire fluye alrededor de la punta desde la zona de alta presión (intradós) hacia la de baja (extradós). Al desprenderse hacia atrás inclinan el vector de sustentación, y de ahí sale la resistencia inducida. En aeronaves pesadas, los torbellinos de punta forman la turbulencia de estela, peligrosa en aeródromos con tráfico mixto.
 
 **Torno (Lanzamiento por torno / Winch)**
 : Método de lanzamiento en el que un planeador es acelerado a alta velocidad sobre la pista mediante el enrollado rápido de un cable por un motor potente estacionario en el extremo de la pista, elevándolo hasta la altura de suelta en un ascenso muy inclinado.
