@@ -24,7 +24,8 @@ tarjetas:
     tipo: basica
     anverso: What happens if you pull back on the stick in a spiral dive **without levelling the wings**?
     reverso: |
-      **You tighten the spiral and increase the g until the structure fails.**
+      **You tighten the spiral and increase the load factor until the
+      structure fails.**
 
       Never pull back to stop a dive with the wings banked.
     etiquetas: [Safety]
@@ -37,13 +38,14 @@ tarjetas:
          turn). This comes first: the bank sustains the spiral.
       2. **Ease out** of the dive smoothly.
       3. If the speed is approaching V_NE, **slow down with the airbrakes**,
-         smoothly.
+         smoothly: with them out, the limit drops to +3.5 g.
 
   - id: causa-tipica-de-la-espiral
     tipo: basica
     anverso: What is the typical cause of a spiral dive?
     reverso: |
-      **Loss of visual reference (cloud, night) and distraction.**
+      **Loss of visual reference (inadvertent entry into cloud, thick haze)
+      and distraction.**
 
       The sailplane has spiral instability: if you leave it alone with a
       little bank, the spiral grows by itself.

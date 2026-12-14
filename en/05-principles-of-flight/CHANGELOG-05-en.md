@@ -13,7 +13,7 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
-**What to reread:** nothing of substance; only the glossary introduction, the bibliography and the acknowledgements.
+**What to reread:** all seven chapters, the glossary and the syllabus appendix. The changes are ported from the Spanish edition (December 2026 audit, issue #84).
 
 ### Fixed
 
@@ -23,6 +23,112 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 * **Glossary** — the introduction says the entries are in alphabetical order, not organised by the syllabus.
 * **Bibliography** — Annex 3 joins the ICAO annexes most relevant to the glider pilot; the editions of the Glider Flying Handbook (2024), the Easy Access Rules for Sailplanes (September 2020 revision) and Reichmann's Spanish edition (Paraninfo, 1992) are given. Ported from the Spanish edition.
 * **Acknowledgements** — the ✓ legend now says that the review is an instructor's judgement and does not certify every technical or regulatory statement; the sentence on the classic manuals no longer runs into the list of names.
+* **cap04, hand and foot coordination, and Anki** — said that the rudder counters adverse yaw
+  “without skidding”. Adverse yaw without enough rudder produces a slip, not a skid: it now says
+  “without slipping: in coordinated flight”. Finding TEC-04 of the December 2026 audit.
+* **cap05 and Glossary, one third of control travel near V~NE~, and Anki** — cited CS 22.1585(o)(2),
+  which does not contain that requirement. The box is now a Regulation box: flight manual
+  limitations must be observed (SAO.GEN.130(d)(6)); the structure is designed for one third of the
+  deflection at V~D~ (AMC 22.423, CS 22.441(b) and 22.455(b)), and EASA's model AFM states it next to
+  V~NE~ (CS 22.1583(a)(1) and AMC 22.1581). Finding NOR-01 of the December 2026 audit.
+* **cap05 and Glossary, V-n diagram and load factors, and Anki** — the CS 22.337 load factors were
+  given as the sailplane's limits; they are certification minimums with the airbrakes closed. Added:
+  the limit with airbrakes extended (+3.5 g, CS 22.345(a)) and with landing flap (+4.0 g), the
+  ultimate load (1.5 times the limit load, CS 22.303 and 22.305) and the design gusts (15 m/s at
+  V~B~, 7.5 m/s at V~D~). V~A~ is calculated at maximum mass and is lower when flying light; in
+  turbulence the reference is V~RA~. Finding NOR-02 of the December 2026 audit.
+* **cap02, load factor figure** — the curve was not n = 1/cos φ: it gave 2 g at about 54° and 4 g at
+  70°. New figure drawn by code, in English, with the points at 30°, 45°, 60° and 75° and the rise in
+  stall speed. The text gives the formula and its condition: a steady coordinated turn. Finding
+  TEC-02 of the December 2026 audit.
+* **cap05, V-n diagram figure** — it was the Glider Flying Handbook figure, in mph, with errors from
+  the original and a “V~G~” that clashed with the glossary. New figure drawn by code: an example
+  utility category sailplane under CS-22, in km/h, with V~S1~, V~A~, V~B~ = V~RA~, V~NE~ and V~D~
+  and the gust lines. New caption. Finding TEC-05 of the December 2026 audit.
+* **cap06, spin recovery, and Glossary and Anki** — the sequence started with the rudder. It now
+  follows AMC 22.221: ailerons neutral, full opposite rudder, stick forward until the rotation stops,
+  rudder central and pull-out; before that, throttle closed if there is an engine, airbrakes closed
+  and flap retracted. The text now refers to the figure. Findings TEC-06 and TEC-09 of the December 2026 audit.
+* **cap06, spin recovery phase** — adds the CS 22.221 requirement: recovery within one additional
+  turn (one and a half if the sailplane is not approved for spinning). Finding TEC-09 of the December 2026 audit.
+* **cap07, caption of the spiral and spin figure** — credited the diagnosis to the altimeter, which
+  unwinds just the same in both; it is the airspeed indicator. Finding TEC-07 of the December 2026 audit.
+* **cap07, spiral dive recovery** — the warning against opening the airbrakes abruptly now rests on
+  their limit: +3.5 g with airbrakes extended (CS 22.345(a)). Finding TEC-09 of the December 2026 audit.
+* **cap07, summary and Anki** — said the spiral is lost “at night”; sailplanes do not fly at night.
+  Cloud and thick haze remain. Finding COH-02 of the December 2026 audit.
+* **cap02, reference to Book 7** — pointed to its chapter 2; mass and balance is in chapter 1.
+  Finding COH-02 of the December 2026 audit.
+* **cap02, water ballast, and Anki** — the summary did not say that ballast leaves the maximum L/D
+  unchanged; it moves it to a higher speed (the polar shifts to the right and downwards). Dumping
+  before landing follows the AFM. Findings COH-02 and TEC-11 of the December 2026 audit.
+* **cap02, ASK 21 glide ratio** — now 34:1, the manufacturer's figure. Finding TEC-11 of the December 2026 audit.
+* **cap03, phugoid and spiral instability, and Glossary and Anki** — the glossary said “well
+  damped” and the chapter “weak”: the phugoid is lightly damped, less so the higher the glide ratio,
+  but so slow that it is corrected without effort. Spiral instability develops “in less than a
+  minute, often in a few tens of seconds”. Findings COH-01 and TEC-11 of the December 2026 audit.
+* **Glossary, Bernoulli and Lift** — added Bernoulli and Newton together as two forces. They are
+  two descriptions of the same phenomenon, as chapter 1 says. Finding COH-01 of the December 2026 audit.
+* **cap01, cap03 and Glossary, centre of pressure and longitudinal stability** — implied that a CG
+  ahead of the CP is enough for stability. The wing on its own is unstable in pitch; the horizontal
+  stabiliser provides stability, and the CG must be ahead of the neutral point (the aft limit in the
+  AFM). Finding TEC-08 of the December 2026 audit.
+
+### Added
+
+* **cap01, the aerofoil and the angle of attack** — new section with a figure drawn by code: leading
+  and trailing edges, chord, mean camber line, upper and lower surfaces, relative airflow and angle
+  of attack; the lift formula (L = ½ ρ V² S C~L~) and the C~L~–α curve up to the critical angle,
+  with Anki cards. Findings PED-01 and SYL-01 of the December 2026 audit.
+* **cap04, the three axes and the three controls** — new section with a table of the primary and
+  secondary effects of each control and a reference to Book 8, chapter 5, with Anki cards. Finding
+  PED-01 of the December 2026 audit.
+* **cap02, forces in the glide, turn radius and stall speed in a turn** — the split of the weight in
+  the glide (tan γ = D/L), the turn radius (r = V²/(g tan φ)) and V~S,n~ = V~S~ √n, with Anki cards.
+  Findings PED-02 and SYL-01 of the December 2026 audit.
+* **Worked exercises** — reading the polar (cap02), stalling in a turn (cap02), reading the V-n
+  diagram (cap05) and telling spin from spiral by the airspeed indicator (cap07). Finding PED-02 of
+  the December 2026 audit.
+* **cap03, short period, high or mid wing and neutral point** — the three dynamic modes, the effect
+  of wing position on lateral stability and the neutral point. Findings SYL-01 and TEC-08 of the
+  December 2026 audit.
+* **cap05, airspeed indicator markings and turbulence** — reference to Book 8, chapter 6, for the
+  markings; V~NE~ no more than 90% of V~DF~; the V~NE~ placard with altitude (CS 22.1545); and a
+  golden rule: in strong turbulence, stay at or below V~RA~. Findings NOR-02 and SYL-01 of the December 2026 audit.
+* **cap06, what moves the stall speed** — mass, load factor, flaps, airbrakes and dirt or ice on the
+  leading edge, with an Anki card. Finding SYL-01 of the December 2026 audit.
+* **Glossary, new entries** — Aspect ratio, Lift coefficient and Neutral point. Findings PED-01 and
+  TEC-08 of the December 2026 audit.
+* **Bibliography, CS-22** — the CS-22 Amendment 3 entry, which the book cites often. Finding ED-01 of
+  the December 2026 audit.
+* **Syllabus appendix, examination format** — 10 questions in 20 minutes, or 40 in 80 minutes
+  together with the other three subjects that may be combined (AMC1 SFCL.135(c)). Finding ED-02 of
+  the December 2026 audit.
+
+### Changed
+
+* **Figures to be redrawn: “IN REVIEW” mark and note in the caption** — eight figures with errors
+  carry the mark and their caption ends with *(FIX: …)*: ground effect (cap01), boundary layer
+  (cap01), wingtip vortices (cap01), the two polars (cap02), weathercock stability (cap03), spin
+  recovery (cap06) and the spiral and spin comparison (cap07). The `figura-corregir.lua` filter is
+  enabled. The dihedral caption (cap03) no longer promises what the figure does not show. Findings
+  TEC-01, TEC-03, TEC-06, TEC-07 and TEC-10 of the December 2026 audit; issue #90.
+* **cap05, reorganised** — limit and ultimate load, CS-22 minimums in a list, airbrakes and flaps,
+  gusts, V~A~ and mass, and the load factor trap with a reference to chapter 2 instead of repeating
+  the 60° and 2 g block. Finding PED-02 of the December 2026 audit.
+* **cap06, accelerated stall** — shortened, with a reference to chapter 2. Finding PED-02 of the December 2026 audit.
+* **Chapter summaries** — they include the new formulas, limits and sequences.
+* **Wording** — “g-forces” becomes “load factor”; “minimum flying speed” becomes “stall speed”;
+  syllabus appendix title “Official EASA syllabus — Principles of Flight”. Finding ED-02 of the December 2026 audit.
+
+### Layout and production
+
+* **Alternative text for figures** — every figure has `fig-alt` for the EPUB and the web. Finding
+  ED-02 of the December 2026 audit.
+* **Figures drawn by code** — `tools/figuras/05_principios_vuelo.py --lang en` draws the aerofoil,
+  load factor and V-n figures in English.
+* **Formulas in the RAG Markdown** — the new formulas (½, ρ, γ, φ, tan) come out as readable text,
+  not TeX, and the CI watches those macros.
 
 ## [0.8.3] — 21 November 2026
 

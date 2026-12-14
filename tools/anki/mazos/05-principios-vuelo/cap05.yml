@@ -24,7 +24,43 @@ tarjetas:
       **Categoría U**: +5,3 g / −2,65 g en V_A, que se estrechan a +4,0 g /
       −1,5 g en V_D.
       **Categoría A**: +7,0 g / −5,0 g.
+
+      Son mínimos de certificación, con aerofrenos cerrados; los de cada modelo
+      están en su AFM.
+
+      *Fundamento: CS 22.337.*
     etiquetas: [Normativa]
+
+  - id: aerofrenos-y-factor-de-carga
+    tipo: basica
+    anverso: ¿Qué le pasa al factor de carga que aguanta la estructura al sacar los **aerofrenos**?
+    reverso: |
+      **Baja a +3,5 g (y −1,5 g), a cualquier velocidad hasta la V_D.**
+
+      Sacarlos mientras tiras con fuerza de la palanca te acerca a ese límite
+      reducido.
+
+      *Fundamento: CS 22.345(a).*
+    etiquetas: [Seguridad]
+
+  - id: carga-limite-y-ultima
+    tipo: basica
+    anverso: ¿Qué diferencia hay entre **carga límite** y **carga última**?
+    reverso: |
+      **Hasta la carga límite, la estructura no queda deformada. La última es
+      1,5 veces la límite y la estructura debe aguantarla sin romperse.**
+
+      Entre una y otra, el planeador puede quedar dañado: el margen no se usa.
+
+  - id: rafagas-de-calculo
+    tipo: basica
+    anverso: ¿Qué **ráfagas** debe aguantar la estructura de un planeador?
+    reverso: |
+      **Ráfagas verticales de 15 m/s a la V_B y de 7,5 m/s a la V_D.**
+
+      Cuanto más rápido vuelas, más factor de carga produce la misma ráfaga.
+
+      *Fundamento: CS 22.333(c).*
 
   - id: velocidad-de-maniobra
     tipo: basica
@@ -34,6 +70,16 @@ tarjetas:
       ante una deflexión brusca de un mando.
 
       Por encima, esa misma deflexión puede dañar la estructura.
+
+  - id: va-y-masa
+    tipo: basica
+    anverso: ¿Por qué la **V_A** publicada protege menos cuando vuelas ligero?
+    reverso: |
+      **Porque se calcula a masa máxima: V_A = V_S1 · √n1.**
+
+      Ligero, tu velocidad de pérdida baja y tu V_A real también. A la V_A
+      publicada, un tirón a fondo puede superar el límite antes de la pérdida.
+    etiquetas: [Seguridad]
 
   - id: va-no-protege-de-entradas-combinadas
     tipo: basica
@@ -91,18 +137,23 @@ tarjetas:
     tipo: basica
     anverso: ¿Cuánto mando se puede mover cerca de la **V_NE**?
     reverso: |
-      **Un tercio del recorrido, aproximadamente.**
+      **Nunca más de un tercio del recorrido.**
 
-      La presión dinámica es tan alta que una deflexión completa puede superar
-      la envolvente estructural incluso sin turbulencia. La V_NE no es una
-      velocidad de crucero.
-    etiquetas: [Airmanship]
+      Es una limitación del Manual de Vuelo: la estructura sólo se calcula para
+      un tercio de la deflexión a la V_D. La V_NE no es una velocidad de
+      crucero.
+
+      *Fundamento: CS 22.441(b), CS 22.455(b) y AMC 22.1581.*
+    etiquetas: [Normativa]
 
   - id: que-hacer-en-turbulencia-fuerte
     tipo: basica
     anverso: ¿Qué se hace al entrar en **turbulencia fuerte**?
     reverso: |
-      **Reducir enseguida por debajo de la V_A y quedarse en el arco verde.**
+      **Reducir enseguida a la V_RA o menos: quedarse en el arco verde.**
+
+      Si la V_A de tu planeador es más baja que la V_RA, quédate también por
+      debajo de la V_A.
     etiquetas: [Regla de oro]
 
 

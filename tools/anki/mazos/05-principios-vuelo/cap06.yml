@@ -12,7 +12,7 @@ tarjetas:
   - id: angulo-de-ataque-critico
     tipo: basica
     anverso: ¿A qué **ángulo de ataque** entra en pérdida un ala?
-    reverso: "**Al superar el crítico, en torno a 15-18º.**"
+    reverso: "**Al superar el crítico, en torno a 15–18°.**"
 
   - id: progresion-de-la-perdida
     tipo: basica
@@ -27,11 +27,22 @@ tarjetas:
     reverso: |
       **Morro alto, mandos blandos y bataneo.** Al ceder el ala, cae el morro.
 
+  - id: que-mueve-la-velocidad-de-perdida
+    tipo: basica
+    anverso: ¿Qué hace **subir** la velocidad de pérdida, y qué la baja?
+    reverso: |
+      **La suben** más masa, más factor de carga, los aerofrenos fuera y un ala
+      sucia, mojada o con hielo.
+      **La bajan** los flaps en posición positiva.
+
+      El ángulo de ataque crítico no cambia: cambia la velocidad a la que lo
+      alcanzas.
+
   - id: perdida-acelerada
     tipo: basica
     anverso: ¿Qué es una **pérdida acelerada** y dónde es más letal?
     reverso: |
-      **La que ocurre con factor de carga alto**: en un viraje de 60º (2 g), la
+      **La que ocurre con factor de carga alto**: en un viraje de 60° (2 g), la
       velocidad de pérdida sube un 41 % y el ala puede rendirse con el morro en
       actitud aparentemente normal.
 
@@ -59,16 +70,22 @@ tarjetas:
       Fases de la barrena: {{c1::incipiente}} (recuperable antes de un giro),
       {{c2::desarrollada}} (movimiento constante) y {{c3::recuperación}} (cesa
       la rotación).
-    extra: Cada vuelta cuesta 50-100 m de altura.
+    extra: |
+      Cada vuelta cuesta 50–100 m de altura. Un planeador certificado sale en
+      no más de una vuelta adicional, o vuelta y media si no está autorizado
+      para barrenas intencionadas.
 
   - id: salida-de-barrena
     tipo: basica
     anverso: Secuencia estándar de **salida de barrena**.
     reverso: |
-      1. **Pie contrario** a la rotación, a fondo.
-      2. **Palanca al centro y adelante.**
-      3. Cuando pare el giro, **neutraliza el pedal** y recupera suavemente del
-         picado.
+      Con aerofrenos cerrados (y motor al ralentí en un motovelero):
+
+      1. **Alerones al centro.**
+      2. **Pie contrario** a la rotación, a fondo.
+      3. **Palanca adelante** hasta que pare el giro.
+      4. **Neutraliza el pedal** y recupera suavemente del picado con las alas
+         niveladas.
 
       Consulta siempre el AFM de tu planeador.
 

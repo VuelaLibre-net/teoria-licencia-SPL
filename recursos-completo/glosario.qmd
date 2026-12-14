@@ -99,7 +99,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Regla mnemotécnica inglesa *Accelerate North, Decelerate South*: en rumbos Este u Oeste, al acelerar la brújula tiende a marcar viraje al Norte y al decelerar, al Sur.
 
 **Ángulo de ataque crítico**
-: Ángulo de ataque máximo que el ala puede soportar antes de que el flujo de aire se desprenda del extradós y la sustentación se destruya. Para la mayoría de los perfiles de planeador se sitúa entre 15° y 18°. Su superación, sea cual sea la velocidad, el peso o la altitud, provoca siempre la pérdida (**stall**).
+: Ángulo de ataque máximo que el ala puede soportar antes de que el flujo de aire se desprenda del extradós y la sustentación se destruya. Para la mayoría de los perfiles de planeador se sitúa entre 15° y 18°. Su superación, sea cual sea la velocidad, el peso o la altitud, provoca siempre la pérdida (*stall*).
 
 **Anticiclón (H)**
 : Sistema de alta presión caracterizado por subsidencia (descenso suave y divergente del aire). Al descender, el aire se comprime y calienta, inhibiendo el desarrollo de nubes convectivas. En verano favorece las térmicas aunque limita su techo; en invierno puede atrapar nieblas y crear inversiones persistentes.
@@ -168,7 +168,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Vibración de la estructura provocada por el aire desprendido del ala que golpea el fuselaje y la cola al acercarse al ángulo de ataque crítico. Es el aviso previo a la pérdida más perceptible, junto al morro alto y los mandos blandos. Importa en meteorología porque el hielo estructural puede reducirlo o anularlo: con el perfil contaminado, el planeador puede entrar en pérdida muy por encima de su velocidad habitual y sin ningún aviso.
 
 **Bernoulli, teorema de**
-: Principio de la física de fluidos que establece que, en un fluido en movimiento, un aumento de la velocidad del flujo se corresponde con una disminución de la presión estática. En aerodinámica explica parte de la sustentación: el aire que acelera sobre el extradós genera una zona de baja presión que aspira el ala hacia arriba. Se complementa con el efecto acción-reacción de Newton (deflexión del flujo hacia abajo en el borde de salida).
+: Principio de la física de fluidos que establece que, en un fluido en movimiento, un aumento de la velocidad del flujo se corresponde con una disminución de la presión estática. En aerodinámica describe la sustentación por la diferencia de presión: el aire que acelera sobre el extradós genera una zona de baja presión que aspira el ala hacia arriba. La deflexión del flujo hacia abajo en el borde de salida (acción-reacción, tercera ley de Newton) es otra descripción del mismo fenómeno, no una segunda fuerza que se sume.
 
 **Borrasca (Depresión / L)**
 : Sistema de baja presión atmosférica caracterizado por convergencia de aire en superficie que fuerza el ascenso, el enfriamiento y la formación de nubes, frentes y precipitación. Los vientos en superficie circulan en sentido antihorario en el hemisferio norte. La zona postfrontal es a menudo la más favorable para el vuelo a vela.
@@ -234,7 +234,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Organización nacional antidopaje de España. Realiza controles en las competiciones nacionales y tramita las autorizaciones de uso terapéutico (AUT) de los deportistas de ese nivel.
 
 **Centro de Presiones (CP)**
-: Punto de la cuerda aerodinámica donde se considera aplicado el vector resultante de la sustentación total del ala. No es fijo: se desplaza hacia adelante al aumentar el ángulo de ataque y hacia atrás al disminuirlo. Su movilidad obliga a situar el CG delante de su rango de movimiento para mantener la estabilidad longitudinal.
+: Punto de la cuerda aerodinámica donde se considera aplicado el vector resultante de la sustentación total del ala. No es fijo: se desplaza hacia adelante al aumentar el ángulo de ataque y hacia atrás al disminuirlo. Su movilidad obliga a situar el CG delante de su rango de movimiento. El ala sola es inestable en cabeceo, porque su CP avanza al subir el ángulo de ataque; el momento que devuelve el morro a su sitio lo da el estabilizador horizontal. Ver Punto neutro.
 
 **CG (Centro de gravedad / Center of Gravity)**
 : Punto teórico donde se considera aplicada la resultante de todas las fuerzas de gravedad que actúan sobre el planeador. Su ubicación longitudinal es clave para la estabilidad y el control del vuelo.
@@ -256,6 +256,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 
 **Coeficiente de planeo (fineza, L/D)**
 : Relación entre la sustentación (*Lift*) y la resistencia total (*Drag*) de la aeronave, equivalente a la distancia horizontal recorrida por unidad de altura perdida en aire en calma (un planeador con L/D de 40 recorre 40 km por cada kilómetro de altura cedida).
+
+**Coeficiente de sustentación (C~L~)**
+: Número sin dimensiones que resume cuánta sustentación da un perfil según su forma y, sobre todo, su ángulo de ataque: L = ½ ρ V² S C~L~. Crece casi en línea recta con el ángulo de ataque hasta un máximo (C~L\ max~) en el ángulo de ataque crítico; pasado éste, cae y llega la pérdida. Los flaps positivos aumentan el C~L\ max~; los aerofrenos y la suciedad o el hielo en el borde de ataque lo reducen.
 
 **CofA (Certificado de Aeronavegabilidad / Certificate of Airworthiness)**
 : Documento que certifica que una aeronave se ajusta al diseño aprobado y se considera apta para el vuelo mientras se mantenga aeronavegable y cumpla los requisitos aplicables.
@@ -360,7 +363,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Órgano directivo encargado de formular la política del sector aéreo y ejercer las funciones que le atribuye la normativa española.
 
 **Diagrama V-n (envolvente de vuelo)**
-: Representación gráfica de los límites estructurales del planeador que relaciona la velocidad (V) con el factor de carga en Gs (n). Define la «caja» de operaciones seguras: dentro de la envolvente la estructura aguanta; fuera, se producen deformaciones permanentes o roturas. Según CS-22: categoría U (*Utility*) soporta de +5,3g a −2,65g a la velocidad V~A~, límites que se estrechan a +4,0g y −1,5g a V~D~; categoría A (*Acrobática*) de +7,0g a −5,0g. Estos límites solo son válidos respetando también los límites de velocidad.
+: Representación gráfica de los límites estructurales del planeador que relaciona la velocidad (V) con el factor de carga (n). Define la «caja» de operaciones seguras: dentro de la envolvente la estructura aguanta; fuera, se producen deformaciones permanentes o roturas. CS-22 fija unos mínimos de certificación, con aerofrenos cerrados: la categoría U (utilitaria) debe soportar de +5,3 g a −2,65 g a la velocidad V~A~, límites que se estrechan a +4,0 g y −1,5 g a V~D~; la categoría A (acrobática), de +7,0 g a −5,0 g. Con aerofrenos extendidos, el límite positivo baja a +3,5 g. Los límites de cada modelo están en su AFM, y sólo son válidos respetando también los límites de velocidad. El diagrama incluye además las ráfagas de cálculo: 15 m/s a V~B~ y 7,5 m/s a V~D~.
 
 **Diedro (ángulo diedro)**
 : Ángulo hacia arriba que forman las alas respecto al plano horizontal, dando al planeador una forma de «V» abierta vista de frente. Proporciona estabilidad lateral: cuando un ala baja por una perturbación, recibe el flujo de aire con mayor ángulo de ataque efectivo, genera más sustentación y vuelve a la posición nivelada sin intervención del piloto.
@@ -516,7 +519,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Concepto por el que el espacio aéreo se gestiona como un recurso común y se asigna dinámicamente según las necesidades.
 
 **Fugoide (modo fugoide)**
-: Modo de oscilación longitudinal lento y de largo período (de unos 10 a 15 segundos a las velocidades habituales de un planeador) en el que el planeador intercambia altitud y velocidad en ciclos suaves. Generalmente bien amortiguado y apenas perceptible si el piloto mantiene los mandos sujetos. No es peligroso por sí mismo, pero puede desconcertar al piloto inexperto que intenta corregirlo con entradas bruscas.
+: Modo de oscilación longitudinal lento y de largo período (de unos 10 a 15 segundos a las velocidades habituales de un planeador) en el que el planeador intercambia altitud y velocidad en ciclos suaves. Su amortiguamiento es débil (cuanto mayor es la fineza, menor), pero su lentitud hace que el piloto lo corrija sin esfuerzo y apenas se perciba si mantiene los mandos sujetos. No es peligroso por sí mismo, pero puede desconcertar al piloto inexperto que intenta corregirlo con entradas bruscas.
 
 **Fusible de seguridad (Weak link)**
 : Eslabón o fusible metálico calibrado intercalado en el cable de remolque o torno, diseñado para romperse ante una sobretensión que supere los límites estructurales calculados antes de dañar al planeador o a la aeronave remolcadora.
@@ -800,6 +803,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Punto de rocío (dew point)**
 : Temperatura a la que hay que enfriar el aire, sin cambiar su presión ni su contenido de vapor, para que se sature. Cuanto más se acerca a la temperatura, más húmedo está el aire. En el METAR va después de la temperatura (en `16/09`, 9 °C).
 
+**Punto neutro**
+: Posición del centro de gravedad en la que el conjunto de ala y cola deja de ser estable en cabeceo. Con el CG por delante del punto neutro, el planeador es estable; justo en él, neutro; por detrás, inestable. El límite trasero de centrado del AFM se fija por delante de él, con margen.
+
 **QDM**
 : Código Q con el rumbo magnético que debe seguir la aeronave para llegar a la estación de radiogoniometría (VDF). Si estás desorientado, pide un QDM al FIS y te darán el rumbo para llegar a la estación.
 
@@ -822,7 +828,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Maniobra deliberadamente descoordinada, con los mandos cruzados (alerón a un lado, pedal al opuesto), por la cual se presenta el fuselaje de lado a la corriente libre, generando un incremento drástico de la resistencia aerodinámica que incrementa la tasa de descenso sin aumentar la velocidad.
 
 **Resistencia inducida**
-: Componente de la resistencia aerodinámica que es subproducto directo de generar sustentación. Las diferencias de presión entre extradós e intradós hacen que el aire fluya alrededor de las puntas del ala formando torbellinos helicoidales que inclinan el vector de sustentación hacia atrás, creando una fuerza opuesta al avance. Es máxima a velocidades bajas; disminuye al aumentar la velocidad. Las alas de gran envergadura (alta relación de aspecto) la reducen notablemente.
+: Componente de la resistencia aerodinámica que es subproducto directo de generar sustentación. Las diferencias de presión entre extradós e intradós hacen que el aire fluya alrededor de las puntas del ala formando torbellinos helicoidales que inclinan el vector de sustentación hacia atrás, creando una fuerza opuesta al avance. Es máxima a velocidades bajas; disminuye al aumentar la velocidad. Las alas largas y estrechas (gran alargamiento) la reducen notablemente.
 
 **Resistencia parásita**
 : Componente de la resistencia aerodinámica debida al movimiento del planeador a través del aire, independientemente de la sustentación generada. Incluye la fricción superficial, la resistencia de forma y la resistencia de interferencia entre superficies. Aumenta con el cuadrado de la velocidad: si la velocidad se dobla, la resistencia parásita se cuadruplica. A alta velocidad domina sobre la resistencia inducida.
@@ -1011,7 +1017,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Referencia horaria única de la aviación, correspondiente a la hora del meridiano de Greenwich. Evita las confusiones por husos horarios y cambios estacionales; en España la hora local es UTC+1 en invierno y UTC+2 en verano.
 
 **V~A~ (Velocidad de maniobra / Maneuvering Speed)**
-: Velocidad máxima a la que pueden aplicarse deflexiones totales en un solo mando sin causar daños estructurales. Por debajo de V~A~, ante una deflexión brusca completa, el planeador entra en pérdida antes de generar suficientes Gs para superar su límite de carga. Por encima de V~A~, esa protección desaparece. Importante: la V~A~ no cubre entradas simultáneas en más de un eje de control; incluso por debajo de V~A~, combinar timón y palanca a fondo puede superar los límites estructurales.
+: Velocidad máxima a la que pueden aplicarse deflexiones totales en un solo mando sin causar daños estructurales. Por debajo de V~A~, ante una deflexión brusca completa, el planeador entra en pérdida antes de generar factor de carga suficiente para superar su límite. Se calcula a masa máxima (V~A~ = V~S1~ · √n~1~), así que baja cuando el planeador vuela ligero. No es la referencia frente a la turbulencia: para eso está la V~RA~. Por encima de V~A~, esa protección desaparece. Importante: la V~A~ no cubre entradas simultáneas en más de un eje de control; incluso por debajo de V~A~, combinar timón y palanca a fondo puede superar los límites estructurales.
 
 **VAC (Carta de Aproximación Visual / Visual Approach Chart)**
 : Carta de un aeródromo concreto con los puntos de notificación visual del CTR, frecuencias de la Torre, rutas preferentes de acceso y salida VFR y obstáculos del entorno. Publicada en el AIP España para cada aeródromo.
@@ -1053,7 +1059,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Condiciones de visibilidad y distancia a nubes iguales o superiores a los mínimos aplicables.
 
 **V~NE~ (Velocidad de nunca exceder / Never Exceed Speed)**
-: Límite absoluto de velocidad del planeador, indicado por la línea roja en el anemómetro. Superarla expone el planeador al riesgo de flutter aeroelástico, que puede desintegrar la estructura en segundos, sin previo aviso. La V~NE~ disminuye con la altitud porque la TAS crece respecto a la IAS en aire menos denso. Cerca de la V~NE~, las deflexiones de mando deben limitarse a un tercio de su recorrido total. La velocidad la regula CS 22.1505 y su línea roja, CS 22.1545(a); el límite de un tercio del recorrido es una advertencia que CS 22.1585(o)(2) obliga a incluir en el Manual de Vuelo.
+: Límite absoluto de velocidad del planeador, indicado por la línea roja en el anemómetro. Superarla expone el planeador al riesgo de flutter aeroelástico, que puede desintegrar la estructura en segundos, sin previo aviso. La V~NE~ disminuye con la altitud porque la TAS crece respecto a la IAS en aire menos denso. Cerca de la V~NE~, las deflexiones de mando no deben pasar de un tercio de su recorrido total. Es una limitación del Manual de Vuelo: la estructura sólo se calcula para un tercio de la deflexión a la V~D~. Normativa: CS 22.1505 (la velocidad), CS 22.1545(a) (la línea roja), AMC 22.423, CS 22.441(b) y CS 22.455(b) (el tercio de deflexión), y CS 22.1583(a)(1) y AMC 22.1581 (su anotación en el AFM).
 
 **VOLMET**
 : Emisión meteorológica continua para aeronaves en vuelo. Retransmite en bucle los informes meteorológicos de varios aeropuertos de una región: en España, el METAR con su QNH y su TREND; en otros países puede incluir también TAF y SIGMET. A diferencia del ATIS, que cubre un solo aeródromo, el VOLMET permite evaluar condiciones en múltiples alternos sin saturar la frecuencia de control.

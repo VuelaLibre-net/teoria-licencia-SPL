@@ -2,31 +2,51 @@
 
 > Todo planeador tiene límites estructurales que no deben franquearse: hacerlo puede
 > destruir la aeronave en segundos. En este capítulo aprenderás a interpretar el diagrama
-> V-n, a entender por qué la Velocidad de Maniobra protege la estructura en turbulencia,
-> qué significa la línea roja del anemómetro y por qué el factor de carga eleva la
-> velocidad de pérdida en los virajes.
+> V-n, a entender qué te protege la velocidad de maniobra y qué no, qué significan los
+> arcos y la línea roja del anemómetro, por qué los aerofrenos reducen la carga que
+> aguanta la estructura y por qué el factor de carga eleva la velocidad de pérdida en los
+> virajes.
 
 ## El diagrama V-n: el mapa de tu supervivencia
 
-El diagrama V-n, también conocido como envolvente de vuelo, es la representación gráfica de los límites estructurales de tu planeador. Relaciona la velocidad a la que vuelas (V) con el factor de carga en Gs (n) que la estructura está soportando (@fig-05-cap05-diagrama-vn).
+El diagrama V-n, también conocido como envolvente de vuelo, es la representación gráfica de los límites estructurales de tu planeador. Relaciona la velocidad a la que vuelas (V) con el factor de carga (n), en g, que la estructura está soportando (@fig-05-cap05-diagrama-vn).
 
-Este diagrama delimita el espacio de operaciones seguras. Mientras te mantengas dentro de sus límites, la estructura aguantará. Si lo superas —por exceso de G o de velocidad— el planeador sufrirá deformaciones permanentes o rotura estructural.
+Este diagrama delimita el espacio de operaciones seguras. Dentro de él, la estructura aguanta. Fuera, hay dos umbrales que conviene distinguir. La **carga límite** es la máxima que se espera en servicio: hasta ella, la estructura no queda deformada. La **carga última** es la carga límite multiplicada por un factor de seguridad de 1,5, y la estructura tiene que soportarla al menos tres segundos sin romperse^[Especificaciones de certificación CS-22 de EASA, CS 22.303 y CS 22.305.]. Ese margen no está para usarlo: entre una carga y otra, el planeador puede quedar dañado aunque no se rompa. El **Libro 8 — Conocimientos Generales de la Aeronave, Estructura, Sistemas y Equipo de Emergencia**, capítulo 2, desarrolla las cargas y la estructura.
 
-Bajo la normativa CS-22, los planeadores de categoría Utility (U) están diseñados para soportar de +5,3g a −2,65g a la velocidad de maniobra (V~A~); ambos límites se estrechan a medida que aumenta la velocidad, hasta +4,0g y −1,5g a la velocidad de picado (V~D~). Los de categoría Acrobática (A) soportan de +7,0g a −5,0g. Estos factores de carga solo son válidos si se respetan las limitaciones de velocidad.
+La norma CS-22 fija los factores de carga límite **mínimos** que debe soportar un planeador, con los aerofrenos cerrados y los flaps en posición de crucero^[CS 22.333(b) y CS 22.337.]:
 
-![El diagrama V-n o envolvente de vuelo: límites estructurales del planeador. Las líneas curvas amarillas representan la sustentación máxima que el planeador puede generar a diferentes velocidades del aire en Gs. (Fuente: FAA Glider Flying Handbook)](imagenes/05-cap05-diagrama-vn.png){#fig-05-cap05-diagrama-vn}
+* **Categoría utilitaria (U):** +5,3 g y −2,65 g a la velocidad de maniobra (V~A~). Los límites se estrechan al acelerar, hasta +4,0 g y −1,5 g a la velocidad de cálculo en picado (V~D~).
+* **Categoría acrobática (A):** +7,0 g y −5,0 g en toda la envolvente.
+
+Son mínimos de certificación: cada modelo puede estar certificado para más, y sus límites reales están en su Manual de Vuelo (AFM). Y sólo valen si respetas también los límites de velocidad.
+
+Con los **aerofrenos extendidos**, la estructura sólo tiene que soportar entre +3,5 g y −1,5 g, a cualquier velocidad hasta la V~D~^[CS 22.345(a).]. Con los flaps en posición de aterrizaje, el límite positivo es +4,0 g^[CS 22.345(b).]. Sacar los aerofrenos mientras tiras con fuerza de la palanca te acerca a ese límite reducido.
+
+El diagrama recoge también las **ráfagas**. La estructura debe aguantar ráfagas verticales de 15 m/s a la velocidad de ráfaga de cálculo (V~B~) y de 7,5 m/s a la V~D~^[CS 22.333(c).]. Una ráfaga cambia de golpe el ángulo de ataque del ala y, con él, el factor de carga, tanto más cuanto más rápido vuelas: por eso, en la figura, las rectas de ráfaga se abren desde 1 g a medida que aumenta la velocidad.
+
+![Diagrama V-n de un planeador de categoría utilitaria según CS-22, con las velocidades de un planeador de ejemplo que entra en pérdida a 70 km/h. Las curvas azules son la pérdida positiva y negativa; la línea gruesa, los límites estructurales de maniobra; las rectas discontinuas, el factor de carga de las ráfagas de cálculo, con una pendiente esquemática. Las cifras de tu planeador están en su AFM.](imagenes/05-cap05-diagrama-vn.png){#fig-05-cap05-diagrama-vn fig-alt="Diagrama V-n con la velocidad en kilómetros por hora en el eje horizontal y el factor de carga en el vertical. Dos parábolas de pérdida salen del origen hacia arriba y hacia abajo. La positiva alcanza +5,3 g en la velocidad de maniobra, unos 161 km/h; desde ahí el límite baja en línea recta hasta +4,0 g en la velocidad de picado, 270 km/h. Por debajo, el límite negativo va de −2,65 g a −1,5 g. Se marcan también la velocidad en aire turbulento, 180 km/h, y la de nunca exceder, 240 km/h, y cuatro rectas de ráfaga que parten de 1 g."}
+
+::: {.ejercicio}
+**Ejercicio 5.1 — Leer el diagrama V-n.**
+
+Con el planeador de la @fig-05-cap05-diagrama-vn vuelas a 200 km/h y una ráfaga fuerte te obliga a recoger. ¿Cuántos g positivos puede soportar la estructura a esa velocidad? ¿Y si llevas los aerofrenos fuera?
+
+**Solución.** El límite positivo baja en línea recta de +5,3 g a 161 km/h hasta +4,0 g a 270 km/h: 1,3 g repartidos en 109 km/h. A 200 km/h has recorrido 39 de esos 109 km/h, así que el límite ha bajado unos 0,47 g: **unos +4,8 g**. Con los aerofrenos fuera, el límite es **+3,5 g** a cualquier velocidad. Y 200 km/h está por encima de la V~RA~ (180 km/h): en aire turbulento no deberías ir tan rápido.
+:::
 
 ## Velocidad de maniobra (V~A~)
 
-La velocidad de maniobra (V~A~) es la velocidad máxima a la que puedes aplicar deflexiones totales en los mandos sin causar daños estructurales.
+La velocidad de maniobra (V~A~) es la velocidad máxima a la que puedes aplicar la deflexión completa de un mando sin causar daños estructurales.
 
-Si vuelas a la V~A~ o por debajo de ella y aplicas una deflexión brusca a los mandos, el planeador simplemente **entrará en pérdida** antes de generar suficientes Gs para superar su límite de carga estructural. El ala dejará de volar y descargará la fuerza, protegiendo al planeador.
-Sin embargo, si vuelas más rápido que la V~A~ y haces un movimiento brusco, el planeador no entrará en pérdida a tiempo; generará una fuerza G extrema que sobrepasará los límites de la estructura y la romperá.
+Si vuelas a la V~A~ o por debajo de ella y aplicas una deflexión brusca a los mandos, el planeador simplemente **entrará en pérdida** antes de generar suficientes g para superar su límite de carga estructural. El ala dejará de volar y descargará la fuerza, protegiendo al planeador.
+Sin embargo, si vuelas más rápido que la V~A~ y haces un movimiento brusco, el planeador no entrará en pérdida a tiempo; generará un factor de carga extremo que sobrepasará los límites de la estructura y la romperá.
 
-La V~A~ es un límite estructural, no una marca del anemómetro. La marca que ves en la esfera es la **V~RA~**, la velocidad máxima en aire turbulento (**rough air speed**): en ella termina el arco verde y empieza el amarillo, según CS 22.1545. En muchos veleros la V~A~ y la V~RA~ casi coinciden, pero la certificación las distingue, y conviene que tú también: la V~A~ te protege frente a la deflexión completa de un mando; la V~RA~, frente a las ráfagas del aire turbulento; y la V~NE~ es el límite absoluto donde acaba el arco amarillo con su línea roja.
+La V~A~ sale de la velocidad de pérdida y del factor de carga límite: $V_A = V_{S1}\sqrt{n_1}$^[CS 22.335(a).]. Con una pérdida a 70 km/h y +5,3 g, da unos 161 km/h. Pero la V~A~ se calcula a la **masa máxima**. Si vuelas ligero —solo o sin lastre de agua—, tu velocidad de pérdida baja, y con ella tu V~A~ real: a la V~A~ publicada, un tirón a fondo puede superar el límite de carga antes de que el ala entre en pérdida.
+
+La V~A~ es un límite estructural, no una marca del anemómetro. La marca que ves en la esfera es la **V~RA~**, la velocidad máxima en aire turbulento (*rough air speed*): en ella termina el arco verde y empieza el amarillo^[CS 22.1545.]. En muchos veleros la V~A~ y la V~RA~ casi coinciden, pero la certificación las distingue, y conviene que tú también. La V~A~ te protege frente a la deflexión completa de un mando; la V~RA~, frente a las ráfagas del aire turbulento. La V~NE~ es el límite absoluto: la línea roja donde acaba el arco amarillo. El resto de las marcas del anemómetro —el arco blanco de los flaps y el triángulo amarillo de la velocidad de aproximación— se explican en el **Libro 8**, capítulo 6.
 
 ::: {.callout-tip title="Regla de oro"}
-En turbulencia fuerte, reduce enseguida la velocidad por debajo de la V~A~ para proteger la estructura. Tu referencia visual está en el anemómetro: quédate en el arco verde, que termina en la V~RA~ (velocidad máxima en aire turbulento). El arco amarillo, de la V~RA~ a la V~NE~, es solo para aire en calma.
+En turbulencia fuerte, reduce enseguida a la V~RA~ o menos: quédate en el arco verde del anemómetro, que termina en ella. Si la V~A~ de tu planeador es más baja que la V~RA~, quédate también por debajo de la V~A~, y recuerda que baja cuando vuelas ligero. El arco amarillo, de la V~RA~ a la V~NE~, es sólo para aire en calma.
 :::
 
 ::: {.callout-warning title="Seguridad"}
@@ -35,32 +55,31 @@ La V~A~ **no te protege de entradas combinadas simultáneas en más de un eje**.
 
 ## La línea roja: velocidad de nunca exceder (V~NE~)
 
-La línea roja en el anemómetro indica la V~NE~ (velocidad de nunca exceder). Es un límite absoluto que no se cruza nunca, principalmente por el riesgo de **flutter** (flameo).
+La línea roja en el anemómetro indica la V~NE~ (velocidad de nunca exceder). Es un límite absoluto que no se cruza nunca, principalmente por el riesgo de *flutter* (flameo). No coincide con la V~D~ del diagrama: la V~NE~ es como mucho el 90 % de la velocidad máxima demostrada en los ensayos en vuelo, que a su vez no puede pasar de la V~D~^[CS 22.1505.].
 
-El flutter es una vibración aeroelástica en las alas o superficies de control que, si ocurre, puede desintegrar el planeador en cuestión de segundos.
+El *flutter* es una vibración aeroelástica en las alas o superficies de control que, si ocurre, puede desintegrar el planeador en cuestión de segundos.
 
 ::: {.callout-warning title="Seguridad"}
-La V~NE~ disminuye con la altitud: en aire menos denso, la velocidad aerodinámica verdadera (TAS) —de la que depende el flutter— aumenta respecto a la indicada (IAS) que lees en el anemómetro. Presta atención a la tabla de correcciones de V~NE~ por altitud en la cabina. Este efecto es crítico en el vuelo de onda, donde se alcanzan grandes altitudes; su relación con la meteorología de onda se trata en el **Libro 3 — Meteorología**.
+La V~NE~ disminuye con la altitud: en aire menos denso, la velocidad aerodinámica verdadera (TAS) —de la que depende el *flutter*— aumenta respecto a la indicada (IAS) que lees en el anemómetro. Presta atención a la tabla de correcciones de V~NE~ por altitud en la cabina^[CS 22.1545(a) y AMC 22.1545(a).]. Este efecto es crítico en el vuelo de onda, donde se alcanzan grandes altitudes; su relación con la meteorología de onda se trata en el **Libro 3 — Meteorología**.
 :::
 
-::: {.callout-note title="Airmanship"}
-Cerca de la V~NE~, mantén las deflexiones de mando limitadas a aproximadamente **un tercio** de su recorrido total. A esa velocidad, la presión dinámica es tan elevada que una deflexión completa genera cargas que pueden superar la envolvente estructural incluso sin turbulencia. No uses la V~NE~ como velocidad de crucero: es un límite absoluto de emergencia, no un régimen habitual.
+::: {.callout-important title="Normativa"}
+Cerca de la V~NE~, no muevas ningún mando más de **un tercio** de su recorrido. Es una limitación del Manual de Vuelo, y tienes obligación de respetarla^[Reglamento de Ejecución (UE) 2018/1976 (Part-SAO), SAO.GEN.130(d)(6).]. A esa velocidad, la presión dinámica es tan alta que una deflexión completa generaría cargas por encima de las de cálculo: la estructura sólo se calcula para un tercio de la deflexión a la V~D~^[AMC 22.423, CS 22.441(b) y CS 22.455(b).]. Por eso el modelo de Manual de Vuelo de EASA lo escribe junto a la V~NE~: no superarla en ninguna operación ni usar más de un tercio de la deflexión de los mandos^[CS 22.1583(a)(1) y AMC 22.1581, apartado 2.2 del modelo de Manual de Vuelo.]. La V~NE~ tampoco es una velocidad de crucero: es un límite absoluto.
 :::
 
 ## La trampa del factor de carga y la pérdida
 
-En vuelo recto y nivelado, el factor de carga es 1 G. Al inclinarte en un viraje, la fuerza centrífuga se suma a la gravedad y el factor de carga sube. En un viraje cerrado de 60°, el planeador experimenta 2 G: la estructura soporta el doble del peso normal.
-
-::: {.callout-warning title="Seguridad"}
-La velocidad de pérdida aumenta con el factor de carga. En un viraje de 60º (2 Gs), la velocidad de pérdida **sube un 41%**. Un planeador que entra en pérdida a 70 km/h en vuelo nivelado lo hará a casi 100 km/h en ese viraje cerrado. Un uso brusco de los mandos en esta situación puede llevar a una pérdida crítica.
-:::
+El factor de carga también eleva la velocidad de pérdida. Como viste en el capítulo 2, en un viraje coordinado de 60° soportas 2 g y la velocidad de pérdida sube un 41 %: un planeador que entra en pérdida a 70 km/h en vuelo recto lo hace a casi 100 km/h en ese viraje. Lo que este capítulo añade es el otro lado del diagrama: tirar de la palanca por encima de la V~A~ ya no acaba en una pérdida que descarga el ala, sino en un factor de carga que la estructura puede no aguantar. El capítulo 6 trata la pérdida en viraje cerca del suelo.
 
 ::: {.postit}
 **Resumen del capítulo: limitaciones y maniobras**
 
-* **Diagrama V-n**: el mapa de seguridad de tu estructura. Muestra los Gs que aguantas a cada velocidad. Salirte de la «caja» significa romper el planeador. Límites CS-22: cat. U +5,3g / −2,65g en V~A~, que se estrechan a +4,0g / −1,5g en V~D~; cat. A +7,0g / −5,0g.
-* **Velocidad de maniobra (V~A~)**: la velocidad «segura» para turbulencia o mandazos individuales. Si vas más lento de V~A~, el planeador entrará en pérdida antes de romperse. Si vas más rápido, una deflexión brusca puede dañar la estructura. Pero cuidado: la V~A~ no protege de entradas combinadas simultáneas en más de un eje. En turbulencia fuerte, quédate en el arco verde del anemómetro.
-* **Marcas del anemómetro (CS 22.1545)**: el arco verde termina en la **V~RA~** (velocidad máxima en aire turbulento), donde empieza el arco amarillo, que acaba en la línea roja de la V~NE~. La V~A~ es un límite estructural y **no** es una marca del anemómetro, aunque en muchos veleros su valor sea parecido al de la V~RA~.
-* **V~NE~ (velocidad de nunca exceder)**: el límite absoluto de velocidad (CS 22.1505), marcado con la **línea roja** del anemómetro. No es una recomendación, es un límite físico. Pasarla invita al **flutter** (vibración aeroelástica), que puede desintegrar el planeador en segundos. Cerca de la V~NE~, limita las deflexiones de mando a un tercio de su recorrido.
-* **Factor de carga y pérdida**: las Gs «engordan» al planeador. En un viraje de 60° (2 Gs), la velocidad de pérdida sube un 41%.
+* **Diagrama V-n**: el mapa de seguridad de tu estructura. Muestra los g que aguantas a cada velocidad. Límites mínimos CS-22, con aerofrenos cerrados: cat. U +5,3 g / −2,65 g en V~A~, que se estrechan a +4,0 g / −1,5 g en V~D~; cat. A +7,0 g / −5,0 g. Los de tu planeador están en su AFM.
+* **Carga límite y carga última**: hasta la límite, la estructura no se deforma; la última, 1,5 veces la límite, es la que debe aguantar sin romperse. Ese margen no se usa.
+* **Aerofrenos fuera**: el límite positivo baja a +3,5 g. Las ráfagas de cálculo son de 15 m/s en V~B~ y de 7,5 m/s en V~D~.
+* **Velocidad de maniobra (V~A~)**: si vas más lento, una deflexión completa de un solo mando te lleva a la pérdida antes que a romper. Si vas más rápido, puede dañar la estructura. Se calcula a masa máxima y **baja cuando vuelas ligero**. No protege de entradas combinadas en más de un eje.
+* **Turbulencia fuerte**: quédate en el arco verde, por debajo de la **V~RA~** (y de la V~A~, si es menor).
+* **Marcas del anemómetro**: el arco verde termina en la **V~RA~**, donde empieza el arco amarillo, que acaba en la línea roja de la V~NE~. La V~A~ **no** es una marca del anemómetro.
+* **V~NE~ (velocidad de nunca exceder)**: el límite absoluto de velocidad, marcado con la **línea roja**. Pasarla invita al *flutter*, que puede desintegrar el planeador en segundos. Baja con la altitud. Cerca de ella, nunca más de **un tercio** del recorrido de los mandos: es una limitación del AFM.
+* **Factor de carga y pérdida**: en un viraje de 60° (2 g), la velocidad de pérdida sube un 41 %.
 :::
