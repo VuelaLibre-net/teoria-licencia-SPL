@@ -26,6 +26,17 @@ tarjetas:
       **High nose, soft controls and buffet.** When the wing lets go, the nose
       drops.
 
+  - id: que-mueve-la-velocidad-de-perdida
+    tipo: basica
+    anverso: What **raises** the stall speed, and what lowers it?
+    reverso: |
+      **It is raised by** more mass, more load factor, the airbrakes out and a
+      dirty, wet or iced wing.
+      **It is lowered by** flap in a positive setting.
+
+      The critical angle of attack does not change: what changes is the speed
+      at which you reach it.
+
   - id: perdida-acelerada
     tipo: basica
     anverso: What is an **accelerated stall**, and where is it deadliest?
@@ -58,16 +69,23 @@ tarjetas:
       Phases of the spin: {{c1::incipient}} (recoverable within one turn),
       {{c2::developed}} (steady motion) and {{c3::recovery}} (the rotation
       stops).
-    extra: Each turn costs 50–100 m of height.
+    extra: |
+      Each turn costs 50–100 m of height. A certified sailplane recovers in no
+      more than one additional turn, or one and a half if it is not approved
+      for intentional spinning.
 
   - id: salida-de-barrena
     tipo: basica
     anverso: The standard **spin recovery** sequence.
     reverso: |
-      1. **Full rudder** against the rotation.
-      2. **Stick central and forward.**
-      3. When the rotation stops, **centralise the rudder** and ease out of the
-         dive smoothly.
+      With the airbrakes closed (and the engine at idle in a powered
+      sailplane):
+
+      1. **Ailerons neutral.**
+      2. **Full rudder** against the rotation.
+      3. **Stick forward** until the rotation stops.
+      4. **Centralise the rudder** and ease out of the dive smoothly with the
+         wings level.
 
       Always check your sailplane's AFM.
 

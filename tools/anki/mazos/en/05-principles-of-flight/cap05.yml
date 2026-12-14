@@ -22,7 +22,45 @@ tarjetas:
       **Category U**: +5.3 g / −2.65 g at V_A, narrowing to +4.0 g / −1.5 g at
       V_D.
       **Category A**: +7.0 g / −5.0 g.
+
+      These are certification minimums, with the airbrakes closed; each type's
+      own limits are in its AFM.
+
+      *Basis: CS 22.337.*
     etiquetas: [Regulation]
+
+  - id: aerofrenos-y-factor-de-carga
+    tipo: basica
+    anverso: What happens to the load factor the structure can take when you open the **airbrakes**?
+    reverso: |
+      **It drops to +3.5 g (and −1.5 g), at any speed up to V_D.**
+
+      Opening them while pulling hard on the stick brings you close to that
+      reduced limit.
+
+      *Basis: CS 22.345(a).*
+    etiquetas: [Safety]
+
+  - id: carga-limite-y-ultima
+    tipo: basica
+    anverso: What is the difference between **limit load** and **ultimate load**?
+    reverso: |
+      **Up to the limit load, the structure is not left deformed. The ultimate
+      load is 1.5 times the limit load, and the structure must withstand it
+      without breaking.**
+
+      Between the two, the sailplane may be damaged: that margin is not for
+      using.
+
+  - id: rafagas-de-calculo
+    tipo: basica
+    anverso: What **gusts** must a sailplane's structure withstand?
+    reverso: |
+      **Vertical gusts of 15 m/s at V_B and of 7.5 m/s at V_D.**
+
+      The faster you fly, the more load factor the same gust produces.
+
+      *Basis: CS 22.333(c).*
 
   - id: velocidad-de-maniobra
     tipo: basica
@@ -32,6 +70,17 @@ tarjetas:
       control abruptly.
 
       Above it, the same deflection can damage the structure.
+
+  - id: va-y-masa
+    tipo: basica
+    anverso: Why does the published **V_A** protect you less when you fly light?
+    reverso: |
+      **Because it is calculated at maximum mass: V_A = V_S1 · √n1.**
+
+      When light, your stall speed drops and so does your real V_A. At the
+      published V_A, a full pull on the stick can exceed the limit before the
+      stall.
+    etiquetas: [Safety]
 
   - id: va-no-protege-de-entradas-combinadas
     tipo: basica
@@ -89,16 +138,19 @@ tarjetas:
     tipo: basica
     anverso: How much can you move the controls close to **V_NE**?
     reverso: |
-      **About one third of their travel.**
+      **Never more than one third of their travel.**
 
-      The dynamic pressure is so high that a full deflection can exceed the
-      structural envelope even without turbulence. V_NE is not a cruising
-      speed.
-    etiquetas: [Airmanship]
+      It is a Flight Manual limitation: the structure is only designed for one
+      third of the deflection at V_D. V_NE is not a cruising speed.
+
+      *Basis: CS 22.441(b), CS 22.455(b) and AMC 22.1581.*
+    etiquetas: [Regulation]
 
   - id: que-hacer-en-turbulencia-fuerte
     tipo: basica
     anverso: What do you do when you meet **strong turbulence**?
     reverso: |
-      **Slow down below V_A straight away and stay in the green arc.**
+      **Slow down to V_RA or below straight away: stay in the green arc.**
+
+      If your sailplane's V_A is lower than V_RA, stay below V_A as well.
     etiquetas: [Golden rule]

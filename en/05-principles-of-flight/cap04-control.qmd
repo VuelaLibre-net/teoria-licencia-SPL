@@ -1,15 +1,36 @@
 ---
 origen: 05-principios-vuelo/cap04-control.qmd
-origen-commit: a374a39
+origen-commit: eed7a1f
 ---
 
 # Control
 
 > A sailplane's controls are much more than a stick and pedals: they are how pilot
-> and aircraft talk to each other. In this chapter you will learn what adverse yaw is
-> and how to counter it by coordinating hand and foot. You will see why the trim is an
+> and aircraft talk to each other. In this chapter you will learn about which axes
+> the sailplane rotates and what each control does, what adverse yaw is and how to
+> counter it by coordinating hand and foot. You will see why the trim is an
 > essential flying tool and not just a rest for your arm, and what the controls tell
 > you through how firm or soft they feel.
+
+## The three axes and the three controls
+
+Every movement of the sailplane in the air is a rotation about its centre of gravity (CG). To describe it we use three mutually perpendicular axes passing through the CG, and each one has its own control:
+
+* **Longitudinal axis**, from nose to tail. Rotation about it is **roll**, controlled by the **ailerons**: stick to one side.
+* **Lateral axis**, from wingtip to wingtip. Rotation about it is **pitch**, controlled by the **elevator**: stick forward or back.
+* **Normal axis**, perpendicular to the other two. Rotation about it is **yaw**, controlled by the **rudder**: the pedals.
+
+All three controls work the same way. Deflecting the surface changes the camber of that part of the wing or tail, and with it the lift there. That force acts a long way from the CG, so it rotates the sailplane. That is why a control's effectiveness depends on speed: with little air flowing past, the same deflection gives little force (you will see this at the end of the chapter). The mechanical side (stick, pedals, pushrods, cables and cockpit knobs) is covered in **Book 8 — Aircraft General Knowledge, Airframe, Systems and Emergency Equipment**, chapter 5.
+
+No control produces only one effect (@tbl-05-cap04-efectos-mandos). The primary effect, the one you want, comes with a secondary one that you need to know so you can anticipate it.
+
+| Control | Primary effect | Secondary effect |
+|---|---|---|
+| Ailerons (stick to one side) | Roll towards the side of the stick | Adverse yaw: the nose swings the other way |
+| Rudder (pedal) | Yaw towards the side of the pedal | Roll towards that same side: the outer wing moves faster, produces more lift and rises |
+| Elevator (stick forward or back) | Pitch | Change of speed: nose up, the sailplane slows down; nose down, it speeds up |
+
+: Primary and secondary effects of the controls. {#tbl-05-cap04-efectos-mandos}
 
 ## Adverse yaw: the price of roll
 
@@ -17,10 +38,10 @@ Because of their long span, sailplanes suffer badly from adverse yaw, an aerodyn
 
 When you move the stick sideways to start a turn, the aileron on the outer wing goes down to increase lift and raise that side. The problem is that, in creating more lift, it also generates a large amount of **induced drag**. That drag holds back the rising wing and pulls it backwards, yawing the sailplane's nose away from the intended turn (@fig-05-cap04-guinada-adversa).
 
-![Adverse yaw: the nose yaws away from the turn](imagenes/05-cap04-guinada-adversa.png){#fig-05-cap04-guinada-adversa}
+![Adverse yaw: the nose yaws away from the turn](imagenes/05-cap04-guinada-adversa.png){#fig-05-cap04-guinada-adversa fig-alt="Sailplane seen from above rolling to the left: the right aileron goes down, that wing produces more drag and the nose yaws to the right, away from the turn."}
 
 ::: {.callout-tip title="Golden rule"}
-The answer to adverse yaw is **hand and foot coordination**. Apply stick and rudder pedal to the same side at the same time. The rudder counters the sudden braking of the outer wing and makes the nose follow the turn smoothly without skidding.
+The answer to adverse yaw is **hand and foot coordination**. Apply stick and rudder pedal to the same side at the same time. The rudder counters the sudden braking of the outer wing and makes the nose follow the turn smoothly, without slipping: in coordinated flight.
 :::
 
 ## Differential aileron
@@ -37,7 +58,7 @@ String straight: coordinated flight. When it moves off centre, the string swings
 
 The skid is the one to avoid: the inner wing is flying more slowly and can reach the critical angle of attack without warning, starting an asymmetric stall. The slip looks more dramatic (the fuselage causes more drag and the turn is inefficient), but it is rarely dangerous in itself. @fig-05-cap04-hilo-lana-estados sums up the three states of the string and how to read them.
 
-![The three states of the yaw string in a left turn, from left to right: slip, coordinated and skid.](imagenes/05-cap04-hilo-lana-estados.png){#fig-05-cap04-hilo-lana-estados}
+![The three states of the yaw string in a left turn, from left to right: slip, coordinated and skid.](imagenes/05-cap04-hilo-lana-estados.png){#fig-05-cap04-hilo-lana-estados fig-alt="Three canopies in a left turn: with the string blown towards the outside of the turn, a slip; with the string straight, coordinated flight; with the string towards the inside, a skid."}
 
 ::: {.callout-tip title="Golden rule"}
 Fly with the string straight. If it moves, correct it with the pedal. And if the string is off centre and the controls feel soft at the same time, act: you are about to stall.
@@ -62,6 +83,7 @@ However, as you slow down towards the stall, the airflow weakens. The controls l
 ::: {.postit}
 **Chapter summary: control**
 
+* **Axes and controls**: the sailplane rotates about three axes passing through the CG. Ailerons → roll (longitudinal axis); elevator → pitch (lateral axis); rudder → yaw (normal axis). Each control has a secondary effect: the ailerons produce adverse yaw and the rudder produces roll towards its own side.
 * **Adverse yaw**: the most annoying side effect in long-span sailplanes. When you roll to turn, the rising wing has more drag and holds that side back, swinging the nose the **wrong way**. **Antidote**: hand and foot together (coordination).
 * **Yaw string**: coordination indicator on the canopy. Straight = coordinated flight. String towards the inside of the turn = **skid**; towards the outside = **slip**. The skid is the dangerous one: the inner wing can enter an asymmetric stall. Correct it by pressing the pedal on the side opposite the string.
 * **Trim**: not just for resting your arm. It is essential for holding a constant speed without effort. Retrim every time you change flight regime (from thermalling to a fast glide).

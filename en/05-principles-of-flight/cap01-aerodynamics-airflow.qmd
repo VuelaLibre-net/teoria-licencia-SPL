@@ -1,11 +1,33 @@
 ---
 origen: 05-principios-vuelo/cap01-aerodinamica-flujo-de-aire.qmd
-origen-commit: a374a39
+origen-commit: eed7a1f
 ---
 
 # Aerodynamics (airflow)
 
-> Everything a sailplane does in the air rests on aerodynamics, even though you cannot see it. In this chapter you will learn how the pressure difference between the upper and lower surfaces of the wing generates lift, and what the boundary layer is. You will see why a few squashed insects on the leading edge can spoil a laminar aerofoil, and how the two kinds of aerodynamic drag set the best gliding speed.
+> Everything a sailplane does in the air rests on aerodynamics, even though you cannot see it. In this chapter you will learn the parts of an aerofoil and what the angle of attack is, how the pressure difference between the upper and lower surfaces of the wing generates lift, and what the boundary layer is. You will see why a few squashed insects on the leading edge can spoil a laminar aerofoil, and how the two kinds of aerodynamic drag set the best gliding speed.
+
+## The aerofoil and the angle of attack
+
+If you cut through a wing from front to back, the cross-section you see is the **aerofoil** (@fig-05-cap01-perfil-alar). Before explaining how it produces lift, it helps to name its parts:
+
+* **Leading edge**: the rounded front edge, which meets the air first.
+* **Trailing edge**: the sharp rear edge.
+* **Chord**: the straight line joining the leading edge to the trailing edge. It is the reference for measuring the aerofoil's angles.
+* **Upper and lower surfaces**: the top and the bottom of the wing.
+* **Camber**: how far the mean camber line, the line halfway between the upper and lower surfaces, departs from the chord. Sailplane aerofoils are cambered.
+* **Relative airflow**: the air reaching the wing, parallel to the flight path and opposite to the direction of motion. When the sailplane is descending, the relative airflow meets it slightly from below.
+* **Angle of attack (α)**: the angle between the chord and the relative airflow. It is not the attitude of the nose relative to the horizon: a sailplane with its nose low can be flying at a high angle of attack if its flight path is pointing down even more steeply than the nose.
+
+![Parts of the aerofoil and the angle of attack (top); lift coefficient against angle of attack (bottom). The curve is qualitative.](imagenes/05-cap01-perfil-alar.png){#fig-05-cap01-perfil-alar fig-alt="Top: a cambered aerofoil tilted against a horizontal relative airflow, labelled with the leading edge, trailing edge, chord, mean camber line, upper surface, lower surface and the angle of attack α between the chord and the relative airflow. Bottom: lift coefficient against angle of attack; the curves for a cambered and a symmetrical aerofoil rise in a straight line to a maximum between 15 and 18 degrees and then fall."}
+
+The lift of a wing can be summed up in one formula:
+
+$$L = \tfrac{1}{2}\,\rho\,V^2\,S\,C_L$$
+
+ρ is the air density; V, the speed through the air; S, the wing area; and $C_L$, the **lift coefficient**, which depends on the shape of the aerofoil and, above all, on the angle of attack. You do not choose the density or the wing area in flight. What you control is the speed and, with the stick, the angle of attack. To support the same weight, the slower you fly the more angle of attack you need, and the other way round. Because speed is squared, losing it has a big effect: at half the speed, the wing would need four times the $C_L$.
+
+The lower graph in @fig-05-cap01-perfil-alar shows how $C_L$ responds to the angle of attack. It rises almost in a straight line up to a maximum, $C_{L\,max}$, which is reached at the **critical angle of attack**: about 15–18° on sailplane aerofoils. Beyond that point the air breaks away from the upper surface and $C_L$ falls. That is the stall, which you will study in chapter 6. A cambered aerofoil already produces lift at zero angle of attack; a symmetrical one only at a positive angle of attack. The stall speed also comes from this curve: it is the lowest speed at which the wing, working at its $C_{L\,max}$, can still support the weight.
 
 ## Bernoulli's principle and lift
 
@@ -26,7 +48,7 @@ The boundary layer is the thin layer of air in direct contact with the skin of t
 
 The point on the chord where laminar flow becomes turbulent is called the **transition point** (@fig-05-cap01-capa-limite). To keep the boundary layer laminar over as much of the surface as possible, the wings must be perfectly clean. A single squashed insect on the leading edge is enough to trip the layer into turbulence too early. If the angle of attack increases too far, the flow reaches **separation**: it breaks away from the wing and causes a massive loss of lift together with a large increase in drag (the **stall**).
 
-![Laminar and turbulent boundary layer over an aerofoil.](imagenes/05-cap01-capa-limite.jpg){#fig-05-cap01-capa-limite}
+![Laminar and turbulent boundary layer over an aerofoil. *(FIX: in the left-hand panel, each magnifier must point to its own area —the laminar one to the clean surface, the dirt one to the insect—; in the stall panel, draw the oncoming flow at a clearly high angle of attack.)*](imagenes/05-cap01-capa-limite.jpg){#fig-05-cap01-capa-limite .corregir fig-alt="Two aerofoils. On the first, the boundary layer is laminar over the clean front part and becomes turbulent behind an insect squashed on the leading edge. On the second, at a high angle of attack, the flow separates from the upper surface."}
 
 ## Centre of pressure (CP)
 
@@ -40,7 +62,7 @@ The rule:
 This constant shifting has a direct effect on balance in pitch.
 
 ::: {.callout-warning title="Safety"}
-Because the CP moves, the aircraft has to be designed with the centre of gravity (CG) ahead of the centre of pressure in normal flight conditions. That arrangement gives **positive longitudinal stability**. To counter the nose-down tendency caused by the forward CG, the horizontal stabiliser produces a downward force that keeps the aircraft balanced in pitch.
+Because the CP moves, the design places the centre of gravity (CG) ahead of the wing's centre of pressure in normal flight conditions. The horizontal stabiliser balances the resulting nose-down tendency with a downward force. And it is the tail, not the wing, that provides **positive longitudinal stability**: the wing on its own is unstable in pitch, because as the angle of attack increases its CP moves forward and the nose tends to rise further. If a gust lifts the nose, the stabiliser also gains angle of attack, its downward force decreases and the nose drops back. As long as the CG is ahead of the **neutral point** of the wing and tail together, the sailplane is stable (chapter 3).
 :::
 
 ## Types of drag and the drag curve
@@ -48,15 +70,15 @@ Because the CP moves, the aircraft has to be designed with the centre of gravity
 Everything that keeps the sailplane in the air has its price: **drag**. It has two components:
 
 * **Parasite drag:** the drag produced by any solid object moving through a fluid. It grows with the square of the speed (if the speed doubles, the drag quadruples). It is made up of:
-  
+
   * Skin friction on the wings and fuselage.
   * Form drag (the shape of each part).
   * Interference drag (where two surfaces meet at right angles, such as the wing root joining the fuselage).
 * **Induced drag:** the direct by-product of generating lift. The pressure difference between the upper and lower surfaces makes the air flow round the wingtips, from the high-pressure area (lower surface) to the low-pressure area (upper surface). That detour creates **helical vortices** that trail from each tip. They tilt the resulting lift vector slightly backwards, producing a force that opposes forward motion: induced drag (@fig-05-cap01-vortices-punta-ala). Unlike parasite drag, it is greatest at low speeds (and high angles of attack) and decreases as the sailplane speeds up.
 
-![Induced drag caused by the production of lift](imagenes/05-cap01-vortices-punta-ala.png){#fig-05-cap01-vortices-punta-ala}
+![Induced drag caused by the production of lift. *(FIX: in panel 3, the downward flow behind the wing must be labelled “downwash” instead of “Atmospheric pressure”; in panel 2, remove the force triangle that repeats the one in panel 4, and label the relative airflow.)*](imagenes/05-cap01-vortices-punta-ala.png){#fig-05-cap01-vortices-punta-ala .corregir fig-alt="Panels showing how the air flows round the wingtip from the lower surface to the upper surface, forms a vortex behind each tip and tilts the lift vector backwards, which is where induced drag comes from."}
 
-There are two reasons why a sailplane glides so differently from a light aeroplane. The first is the **aspect ratio**: how many times the chord fits into the span. Long, narrow wings form weaker tip vortices, so induced drag falls. A racing sailplane reaches an aspect ratio of 30:1 or more; a light general aviation aeroplane, such as a Cessna 172 or a Piper PA-28, between 7 and 8. That difference explains much of the performance gap; the rest comes from laminar aerofoils and the aerodynamic cleanliness of the whole aircraft. The second is the use of **winglets**: small vertical fins at the wingtips that block the air trying to flow round the tip from high to low pressure. They reduce the vortex without making the span any longer.
+There are two reasons why a sailplane glides so differently from a light general aviation aeroplane. The first is the **aspect ratio**: how many times the mean chord fits into the span. Long, narrow wings form weaker tip vortices, so induced drag falls. A racing sailplane reaches an aspect ratio of 30 or more; a Cessna 172 or a Piper PA-28, between 7 and 8. That difference explains much of the performance gap; the rest comes from laminar aerofoils and the aerodynamic cleanliness of the whole aircraft. The second is the use of **winglets**: small vertical fins at the wingtips that block the air trying to flow round the tip from high to low pressure. They reduce the vortex without making the span any longer.
 
 Plotted against speed, the sum of the two drags forms a U-shaped curve. The lowest point of that curve marks the speed of minimum total drag. Flying at exactly that speed, the sailplane achieves its best lift/drag ratio (L/D): the flattest glide, and so the greatest distance over the ground.
 
@@ -69,7 +91,7 @@ The result is a significant reduction in induced drag, which temporarily improve
 * On landing, the sailplane “floats” further than expected: with less induced drag it hardly slows down, and the wing keeps supporting it at speeds somewhat lower than it would need in free air. A pilot who arrives long or too fast can use up hundreds of metres of runway without touching down.
 * On an aerotow take-off, the sailplane can lift off at slightly lower speeds than normal. Once it leaves ground effect, induced drag returns to its normal value and the climb may suffer slightly if the speed is too low.
 
-![Ground effect: weaker vortices and a temporary improvement in the glide close to the ground.](imagenes/05-cap01-efecto-suelo.jpg){#fig-05-cap01-efecto-suelo}
+![Ground effect: weaker vortices and a temporary improvement in the glide close to the ground. *(FIX: all the streamlines must run from front to back, against the direction of flight; and the heights must be measured against the wingspan b in both panels: out of ground effect, h > b; in it, h < b, stronger below b/2. The chord c is not the scale of ground effect.)*](imagenes/05-cap01-efecto-suelo.jpg){#fig-05-cap01-efecto-suelo .corregir fig-alt="Two panels showing a sailplane side on. Top: flying high, with full tip vortices behind the wing. Bottom: less than one wingspan above the ground, with the vortices squashed against the ground and less downwash."}
 
 ::: {.callout-note title="Airmanship"}
 Ground effect can catch out an inexperienced pilot: the sailplane seems unwilling to touch down during the landing. If you arrive over the touchdown zone with too much speed or momentum, resist the temptation to push the nose down to force the landing. Use the airbrakes to control the glide and let the sailplane settle only when it is ready, having first made sure you have enough runway.
@@ -78,6 +100,7 @@ Ground effect can catch out an inexperienced pilot: the sailplane seems unwillin
 ::: {.postit}
 **Chapter summary: aerodynamics and airflow**
 
+* **Aerofoil and angle of attack**: the angle of attack (α) is the angle between the aerofoil's chord and the relative airflow, not between the nose and the horizon. Lift is $L = \tfrac{1}{2}\rho V^2 S C_L$: the slower you fly, the more angle of attack you need to support the same weight. $C_L$ rises with α up to the critical angle (≈ 15–18°); beyond it comes the stall.
 * **Bernoulli's principle**: the basis of flight. The air speeds up over the curved upper surface of the wing and its pressure falls, producing a net upward force. The downward deflection of the air (Newton) describes the same lift: two views of one phenomenon, not two forces to be added together.
 * **Boundary layer**: the thin layer of air stuck to the wing. If it is **laminar** (orderly), drag is at its minimum: the holy grail of modern sailplanes. If it becomes **turbulent**, drag rises, but the wing keeps producing lift. Only when the flow **separates** from the aerofoil does lift collapse: that is the stall.
 * **Centre of pressure (CP)**: the point where the lift force acts. Careful: it moves with the angle of attack (forward at high angles, back at low ones), which affects stability.

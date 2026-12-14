@@ -7,6 +7,23 @@ libro: en/05-principles-of-flight
 capitulo: 4
 titulo: "Control"
 tarjetas:
+  - id: tres-ejes-y-mandos
+    tipo: cloze
+    texto: |
+      The **ailerons** rotate the sailplane about the {{c1::longitudinal (roll)}}
+      axis; the **elevator**, about the {{c2::lateral (pitch)}} axis; and the
+      **rudder**, about the {{c3::vertical (yaw)}} axis.
+    extra: All three axes pass through the centre of gravity.
+
+  - id: efecto-secundario-del-timon
+    tipo: basica
+    anverso: Besides yawing, what secondary effect does pressing a **rudder pedal** have?
+    reverso: |
+      **Roll towards the same side.**
+
+      As the sailplane yaws, the outer wing moves faster than the inner one,
+      produces more lift and rises.
+
   - id: guinada-adversa
     tipo: basica
     anverso: What is **adverse yaw**, and why does it happen?
@@ -24,7 +41,7 @@ tarjetas:
       same time.**
 
       The rudder counters the braking of the outer wing and the nose follows
-      the turn without skidding.
+      the turn without slipping: coordinated flight.
     etiquetas: [Golden rule]
 
   - id: mando-diferencial
