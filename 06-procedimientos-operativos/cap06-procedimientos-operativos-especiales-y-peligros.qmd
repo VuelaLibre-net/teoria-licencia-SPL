@@ -1,6 +1,6 @@
 # Procedimientos operativos especiales y peligros
 
-> El vuelo de planeador se desarrolla en un entorno compartido con otras aeronaves, con fauna aérea, con fenómenos meteorológicos que pueden aparecer en minutos y con una orografía que puede ser tan aliada como adversaria. Conocer los procedimientos específicos para cada uno de estos escenarios —y entender por qué están diseñados así— es lo que separa al piloto reactivo del piloto preventivo.
+> El planeador comparte el cielo con otras aeronaves y con las aves, con fenómenos meteorológicos que aparecen en minutos y con un relieve que tanto puede ayudar como amenazar. Conocer el procedimiento para cada caso, y entender por qué es así, te permite anticiparte en lugar de reaccionar.
 >
 >
 > En este capítulo aprenderás:
@@ -18,7 +18,7 @@
 
 La colisión en el aire (**mid-air collision**) es uno de los peligros más graves para el planeador, especialmente en zonas de alta concentración de aeronaves como térmicas fuertes, laderas populares o las proximidades del aeródromo en las horas punta del día.
 
-El problema físico es implacable: a 150 km/h, dos planeadores que se acercan de frente tienen una velocidad relativa de cierre de 300 km/h —83 metros por segundo—. Esto significa que si se detectan mutuamente a 300 metros de distancia, tienen algo menos de **cuatro segundos** antes del choque. Y ese tiempo no alcanza ni para empezar a reaccionar.
+Haz la cuenta: a 150 km/h, dos planeadores que se acercan de frente tienen una velocidad relativa de cierre de 300 km/h —83 metros por segundo—. Si se detectan mutuamente a 300 metros de distancia, tienen algo menos de **cuatro segundos** antes del choque. Y ese tiempo no alcanza ni para empezar a reaccionar.
 
 ### Los 12,5 segundos de ver y evitar
 
@@ -52,22 +52,22 @@ Dos planeadores vuelan de frente a 150 km/h cada uno. ¿A qué distancia tienen 
 
 ## Ayudas electrónicas: FLARM
 
-El **FLARM** es un sistema de alerta de colisión diseñado específicamente para el vuelo sin motor y la aviación general ligera. Opera enviando la posición GPS del planeador y su vector de movimiento predicho mediante una señal de radio corta a todos los equipos FLARM cercanos. Cada equipo recibe estas posiciones, calcula si las trayectorias convergen y, si detecta riesgo de colisión, emite una alerta sonora y visual con la dirección e intensidad del peligro.
+El **FLARM** es un sistema de alerta de colisión diseñado específicamente para el vuelo sin motor y la aviación general ligera. Cada equipo emite por radio, a corto alcance, su posición GPS y su trayectoria prevista, y recibe las de los equipos cercanos. Si calcula que dos trayectorias convergen, da una alerta sonora y visual con la dirección e intensidad del peligro.
 
 * **¿Qué detecta?** Depende del equipo. El **FLARM clásico**, aún frecuente en planeadores de club, sólo ve a otros equipos FLARM o compatibles, normalmente a 1-3 km, y con una sola antena que el propio fuselaje puede tapar. El **PowerFLARM** añade un receptor de ADS-B Out (1.090 MHz), con el que ve a los aviones que lo emiten, y avisa de los transpondedores en Modo S y C, aunque de éstos sólo estima la distancia, sin dirección; su alcance supera los 10 km. Los dos avisan además de los obstáculos fijos de su base de datos (cables de teleférico, antenas, tendidos eléctricos en zonas de vuelo de competición), que hay que mantener actualizada.
 * **¿Qué NO detecta?** Aeronaves sin FLARM, sin ADS-B y sin transpondedor (muchos ultraligeros, helicópteros militares, globos sin equipar), parapentes que no lleven un emisor compatible (un módulo FANET+ o un FLARM), obstáculos que no estén en su base de datos y tráfico fuera de su alcance de radio.
 
 ### Procedimiento operativo ante alertas FLARM
 
-Para que el FLARM cumpla con su función de seguridad sin generar distracciones fatales en cabina, el piloto debe seguir el siguiente protocolo de comportamiento estandarizado ante una alerta:
+Para que el FLARM te ayude sin distraerte en cabina, sigue este protocolo ante una alerta:
 
-1. **Lectura rápida y anuncio:** capta la advertencia visual con una mirada rápida y precisa al instrumento y verbalízala en voz alta (p. ej., «Tráfico a la una en punto, más alto»). Esto asegura que la tripulación (si vuela en biplaza) comparte la conciencia situacional.
-2. **Búsqueda visual exterior proactiva:** dirige de inmediato la atención hacia el exterior de la cabina, enfocando la mirada en el sector indicado por la alerta. **Nunca te quedes mirando fijamente la pantalla del FLARM** intentando interpretar símbolos o trayectorias; el instrumento te dice dónde buscar, pero la colisión solo se evita mirando afuera.
+1. **Lectura rápida y anuncio:** capta la advertencia visual con una mirada rápida y precisa al instrumento y verbalízala en voz alta (p. ej., «Tráfico a la una en punto, más alto»). Así, si vuelas en biplaza, los dos sabéis lo que pasa.
+2. **Búsqueda visual:** mira de inmediato fuera, al sector que indica la alerta. **Nunca te quedes mirando fijamente la pantalla del FLARM** intentando interpretar símbolos o trayectorias; el instrumento te dice dónde buscar, pero la colisión solo se evita mirando afuera.
 3. **Confirmación visual:** mantén el rumbo y la actitud hasta confirmar el contacto visual con la aeronave conflictiva.
-4. **Nada de maniobras evasivas bruscas «a ciegas»:** si no logras establecer contacto visual con el tráfico, **evita los virajes o cambios de altitud violentos** basados únicamente en la indicación de la pantalla del FLARM. Un viraje brusco sin ver al otro planeador puede llevarte a interceptar su trayectoria de evasión o a colisionar con un tercer planeador no equipado que se encuentre fuera del radar. Ante la duda, realiza cambios suaves y predecibles de actitud para aumentar tu visibilidad.
+4. **Nada de maniobras evasivas bruscas «a ciegas»:** si no logras establecer contacto visual con el tráfico, **evita los virajes o cambios de altitud violentos** basados únicamente en la indicación de la pantalla del FLARM. Un viraje brusco sin ver al otro planeador puede llevarte a interceptar su trayectoria de evasión o a colisionar con un tercer planeador sin equipo que el FLARM no ve. Ante la duda, realiza cambios suaves y predecibles de actitud para aumentar tu visibilidad.
 
 ::: {.callout-note title="Airmanship"}
-El FLARM es una herramienta de seguridad extraordinariamente útil, (obligatoria para competición oficial desde un regional hasta los mundiales) pero **nunca sustituye a la vigilancia visual**. Considéralo como un complemento que te avisa de los peligros que ya conoce, no como un sistema que elimina todos los riesgos. Ante una alerta FLARM, reacciona buscando visualmente la aeronave conflictiva: el sistema te indica la dirección, pero la maniobra final es responsabilidad tuya.
+El FLARM es muy útil (es obligatorio en las competiciones oficiales, de los campeonatos regionales a los mundiales), pero **nunca sustituye a la vigilancia visual**. Te avisa de los peligros que conoce, no de todos. Ante una alerta FLARM, reacciona buscando visualmente la aeronave conflictiva: el sistema te indica la dirección, pero la maniobra final es responsabilidad tuya.
 :::
 
 ## Peligros de la fauna: aves
@@ -78,10 +78,10 @@ Las aves —especialmente los buitres, alimoches y cigüeñas negras— son comp
 2. **Evita cambios bruscos:** el ave suele esquivarte si mantienes una trayectoria predecible. Los cambios repentinos de dirección pueden llevarla directamente hacia ti.
 3. **Síguelas, no te juntes:** las aves indican el mejor núcleo de la térmica, pero mantén siempre una distancia de seguridad. Compartir el viraje con una bandada de buitres a corta distancia crea un entorno de visibilidad reducida y maniobra imprevisible.
 
-::: {.callout-note title="Airmanship: EL COMPORTAMIENTO DE LOS BUITRES"}
-En la península ibérica, el encuentro con buitres leonados en térmica es diario durante la temporada de vuelo. Los instructores de la escuela española enseñan una regla de oro de seguridad ante una trayectoria de colisión inminente con un buitre: **esquiva siempre al ave volando por encima de ella:**
+::: {.callout-note title="Airmanship: el comportamiento de los buitres"}
+En la península ibérica, el encuentro con buitres leonados en térmica es diario durante la temporada de vuelo. Los instructores españoles enseñan una regla para cuando vas hacia un buitre en rumbo de colisión: **esquívalo siempre por encima**.
 
-El instinto de escape natural de un buitre asustado ante una amenaza de gran tamaño es **plegar sus alas y arrojarse en picado hacia abajo** para ganar velocidad de escape rápida. Si el piloto intenta esquivar al buitre picando el planeador (por debajo), existe una altísima probabilidad de interceptar la trayectoria de caída del ave y chocar frontalmente. Ante la duda, mantén tu trayectoria coordinada o tira suavemente de la palanca para pasar por encima de su cota.
+Un buitre asustado por algo grande escapa **plegando las alas y tirándose en picado**. Si intentas esquivarlo picando el planeador (por debajo), es muy probable que cruces su trayectoria de caída y choques de frente. Ante la duda, mantén tu trayectoria coordinada o tira suavemente de la palanca para pasar por encima de su cota.
 :::
 
 ::: {.callout-warning title="Seguridad"}
@@ -92,7 +92,7 @@ Los tendidos eléctricos y los cables de telecomunicaciones son invisibles desde
 
 ### Estelas turbulentas (*wake turbulence*)
 
-Las **estelas turbulentas** —los vórtices de punta de ala que genera toda aeronave al sustentarse, y con más fuerza las pesadas— son invisibles, persistentes y extraordinariamente peligrosas para un planeador. Aparecen desde que el avión rota en el despegue hasta que toma tierra, y descienden lentamente mientras el viento las desplaza^[FAA, *Wake Turbulence*, AC 90-23G (2014).].
+Las **estelas turbulentas** —los vórtices de punta de ala que genera toda aeronave al sustentarse, y con más fuerza las pesadas— son invisibles, persistentes y muy peligrosas para un planeador. Aparecen desde que el avión rota en el despegue hasta que toma tierra, y descienden lentamente mientras el viento las desplaza^[FAA, *Wake Turbulence*, AC 90-23G (2014).].
 
 * Evita volar por debajo y detrás de aeronaves pesadas o del propio avión remolcador.
 * En el despegue por aerotow, mantén la posición alta para no cruzar la estela del remolcador.
@@ -100,7 +100,7 @@ Las **estelas turbulentas** —los vórtices de punta de ala que genera toda aer
 * **Peligro especial de helicópteros:** Los helicópteros generan estelas turbulentas extremadamente potentes debido a la carga de sus palas de rotor. En vuelo estacionario o en rodaje lento (**hover**), el flujo de aire descendente (**downwash**) se expande radialmente en superficie y puede volcar un planeador a ras de suelo; mantén siempre una separación mínima de **tres diámetros de rotor**. En vuelo de avance, generan vórtices de estela muy intensos debido a sus bajas velocidades operativas; evita volar por debajo o detrás de ellos y extrema la precaución en circuitos mixtos, ya que el ATC no siempre emite avisos de estela para helicópteros de tonelaje ligero o medio.
 
 ::: {.callout-warning title="Seguridad"}
-La turbulencia de estela generada por helicópteros es desproporcionada en comparación con su peso. Dado que los planeadores tienen gran envergadura y poca carga alar, son extremadamente vulnerables. Nunca intentes aterrizar o despegar inmediatamente detrás de un helicóptero en movimiento y evita cruzar zonas donde se haya realizado vuelo estacionario reciente.
+La estela de un helicóptero es desproporcionada para su peso, y el planeador, con su gran envergadura y su poca carga alar, es muy vulnerable a ella. Nunca intentes aterrizar o despegar inmediatamente detrás de un helicóptero en movimiento y evita cruzar zonas donde se haya realizado vuelo estacionario reciente.
 :::
 
 ### Engelamiento (*icing*)
@@ -117,7 +117,7 @@ El agua en las alas —por humedad, rocío o lluvia suave— tiene un efecto sim
 
 ## Despegue y aterrizaje con viento cruzado
 
-Operar con viento cruzado exige una coordinación técnica activa de mandos para evitar que el planeador se desvíe de la pista o sufra daños estructurales en el ala de barlovento:
+Con viento cruzado hay que trabajar los mandos para que el planeador no se salga de la pista ni dañe el ala de barlovento.
 
 ### Despegue con viento cruzado
 
@@ -125,7 +125,7 @@ Mantén el **alerón completamente hacia el lado del viento** al inicio de la ca
 
 ### Aterrizaje con viento cruzado
 
-En final, utiliza la técnica del **«cangrejo»**: apunta el morro hacia el viento para compensar la deriva y mantener la trayectoria sobre tierra alineada con la pista. Justo antes de tocar tierra, usa el pedal para alinear el morro con la pista y el alerón para bajar el ala que recibe el viento, asegurando que la rueda principal toca sin deriva lateral (@fig-06-cap06-viento-cruzado). Una toma con deriva lateral significativa puede romper el tren de aterrizaje o provocar un derrape que lleve el planeador fuera de la pista.
+En final, utiliza la técnica del **«cangrejo»**: apunta el morro hacia el viento para compensar la deriva y mantener la trayectoria sobre tierra alineada con la pista. Justo antes de tocar tierra, usa el pedal para alinear el morro con la pista y el alerón para bajar el ala que recibe el viento, de modo que la rueda principal toque sin deriva lateral (@fig-06-cap06-viento-cruzado). Una toma con deriva lateral significativa puede romper el tren de aterrizaje o provocar un derrape que lleve el planeador fuera de la pista.
 
 Hay una técnica alternativa, la de **ala baja** (*wing-low*): en final bajas el ala de barlovento con el alerón y mantienes el morro alineado con la pista con el pedal contrario, de modo que el planeador sigue el eje sin deriva. Es el resbale lateral del capítulo de circuitos aplicado a corregir el viento. En un planeador, con alas largas y muy cerca del suelo, no bajes el ala de barlovento más de lo necesario: la punta puede tocar la pista antes que la rueda.
 
@@ -155,11 +155,11 @@ Muchos aeródromos de vuelo a vela comparten el espacio con aviones, ultraligero
 
 ## Vuelo en nube
 
-Meterse en una nube con un planeador no forma parte de las atribuciones básicas de la SPL. Hace falta la habilitación de vuelo en nube, que exige al menos 30 horas como piloto al mando tras la licencia y un curso en una ATO o DTO, con instrucción teórica y al menos dos horas de vuelo en doble mando pilotando sólo por instrumentos; en la nube, además, el motor tiene que ir parado si el planeador lo lleva^[Reglamento de Ejecución (UE) 2018/1976, anexo III (Part-SFCL), SFCL.215.]. El planeador tiene que llevar variómetro, indicador de actitud o de viraje y resbale, y brújula^[Reglamento de Ejecución (UE) 2018/1976, anexo II (Part-SAO), SAO.IDE.105(b).]. Sin habilitación, respeta las distancias a las nubes de las reglas de vuelo visual, que se estudian en el **Libro 1 — Derecho aéreo**.
+Meterse en una nube con un planeador no forma parte de las atribuciones básicas de la SPL: hace falta la habilitación de vuelo en nube. Para obtenerla necesitas al menos 30 horas como piloto al mando tras la licencia y un curso en una ATO o DTO, con instrucción teórica y al menos dos horas de vuelo en doble mando pilotando sólo por instrumentos. En la nube, el motor tiene que ir parado si el planeador lo lleva^[Reglamento de Ejecución (UE) 2018/1976, anexo III (Part-SFCL), SFCL.215.]. El planeador tiene que llevar variómetro, indicador de actitud o de viraje y resbale, y brújula^[Reglamento de Ejecución (UE) 2018/1976, anexo II (Part-SAO), SAO.IDE.105(b).]. Sin habilitación, respeta las distancias a las nubes de las reglas de vuelo visual, que se estudian en el **Libro 1 — Derecho aéreo**.
 
 ## Amerizaje (*ditching*)
 
-Aunque el planeador opera principalmente sobre tierra, el vuelo de travesía puede llevar al piloto sobre grandes masas de agua —lagos, pantanos, ríos— en caso de agotamiento de sustentación. Si el **amerizaje** es inevitable:
+Aunque el planeador opera principalmente sobre tierra, el vuelo de travesía puede llevar al piloto sobre grandes masas de agua —lagos, pantanos, ríos— si se acaba la ascendencia. Si el **amerizaje** es inevitable:
 
 1. **Tren de aterrizaje fuera:** consulta el AFM de tu aeronave por si contempla el caso, pero la doctrina moderna de planeador —confirmada por los ensayos de amerizaje y las notas de seguridad de DG Flugzeugbau— es amerizar con el **tren extendido**. La rueda frena el planeador al contacto con el agua y limita la profundidad de inmersión, sin riesgo apreciable de capotaje. Con el tren retraído ocurre lo contrario de lo que dicta la intuición: el morro bucea y la cabina puede quedar empujada bajo el agua. La vieja regla del «tren arriba» viene de los aviones con motor, no del planeador.
 2. **Configuración:** ameriza paralelo a las olas o al oleaje si es posible, con los aerofrenos desplegados para reducir la velocidad al máximo.
