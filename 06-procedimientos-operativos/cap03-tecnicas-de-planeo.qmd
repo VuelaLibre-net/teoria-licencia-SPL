@@ -1,7 +1,7 @@
 # Técnicas de planeo
 
 
-> El vuelo de planeador es, en esencia, una conversación permanente con la atmósfera. El piloto que aprende a escuchar el aire —las variaciones del variómetro, el comportamiento del planeador en distintas masas de aire, los indicios sutiles que anuncian una térmica— desarrolla una capacidad que trasciende la técnica y se convierte en instinto. Esta sección recorre las tres grandes familias de ascendencia —la térmica, la de ladera y la onda—, junto con la gestión del lastre de agua para condiciones específicas.
+> Volar en planeador es escuchar la atmósfera todo el rato. El piloto que aprende a leer el aire —las variaciones del variómetro, cómo se comporta el planeador en cada masa de aire, los indicios que anuncian una térmica— acaba haciéndolo por instinto. Este capítulo recorre las tres grandes familias de ascendencia —la térmica, la de ladera y la onda—, junto con la gestión del lastre de agua para condiciones específicas.
 >
 >
 > En este capítulo aprenderás:
@@ -17,11 +17,11 @@
 
 Las **térmicas** son columnas de aire ascendente generadas por el calentamiento diferencial del suelo. Cuando el sol calienta la superficie —especialmente sobre terrenos oscuros como campos arados, asfalto o laderas orientadas al sur—, el aire más cálido y ligero asciende en forma de burbuja o columna. Este ascenso es la fuente de energía principal del vuelo de travesía (**cross-country**).
 
-Piénsalo como una olla de agua hirviendo: el calor sube desde el fondo en corrientes irregulares e intermitentes. La térmica aerológica funciona de manera similar: no es un tubo uniforme de aire ascendente, sino una masa de geometría variable, con un núcleo de ascenso máximo rodeado de aire más tranquilo y, en los bordes externos, frecuentemente descendente.
+Piénsalo como una olla de agua hirviendo: el calor sube desde el fondo en corrientes irregulares e intermitentes. Con la térmica pasa lo mismo: no es un tubo uniforme de aire ascendente, sino una masa de geometría variable, con un núcleo de ascenso máximo rodeado de aire más tranquilo y, en los bordes externos, frecuentemente descendente.
 
 ### El centrado de la térmica
 
-Detectar una térmica es solo el primer paso. Lo realmente difícil —y lo que distingue a un buen piloto de uno extraordinario— es centrarla con eficiencia. La técnica básica es el **desplazamiento del círculo** hacia el núcleo (@fig-06-cap03-centrado-termica):
+Encontrar una térmica es lo fácil; lo difícil es centrarla bien. La técnica básica es el **desplazamiento del círculo** hacia el núcleo (@fig-06-cap03-centrado-termica):
 
 1. Cuando el vario empiece a subir con fuerza, espera **2-3 segundos** para asegurarte de que estás dentro del núcleo y no en el borde inicial.
 2. Inicia un viraje coordinado con un alabeo de entre **30° y 45°**. El planeador tardará entre 15 y 25 segundos en completar cada vuelta.
@@ -45,11 +45,11 @@ Una térmica buena reúne pronto a varios planeadores, y todos tienen que girar 
 
 El anillo MacCready es el selector de velocidades óptimas entre térmicas. Responde a la pregunta: «¿A qué velocidad debo volar entre térmicas para completar la travesía en el menor tiempo posible?». Llegar lo más lejos posible es otra cosa: eso se consigue a la velocidad de máximo planeo, que es la que marca el anillo puesto a cero.
 
-La lógica es la siguiente: si esperas encontrar térmicas de 2 m/s en el tramo siguiente, no tiene sentido volar a la velocidad de planeo óptimo (V~G~ (Velocidad de Planeo Óptimo)). Es más eficiente aumentar la velocidad —sacrificando algo de planeo— para llegar antes al núcleo de la próxima térmica. El anillo traduce esa lógica en una instrucción directa de velocidad.
+Si esperas encontrar térmicas de 2 m/s en el tramo siguiente, no tiene sentido volar a la velocidad de planeo óptimo (V~G~). Es más eficiente aumentar la velocidad —sacrificando algo de planeo— para llegar antes al núcleo de la próxima térmica. El anillo traduce esa lógica en una instrucción directa de velocidad.
 
 * **Ajusta el anillo** al valor de ascenso que esperas en la próxima térmica (p. ej., 2 m/s).
 * **Vuela a la velocidad que marque el anillo** en el vario. En masas de aire descendente, volarás más rápido; en ascendente, más despacio.
-* El resultado es el **menor tiempo posible** para completar la travesía —no el mayor planeo instantáneo.
+* El resultado es el **menor tiempo posible** para completar la travesía, no el mayor planeo instantáneo.
 
 El anillo sólo funciona bien sobre un variómetro compensado por **energía total**, que no confunde con ascendencia la subida que produce tirar de la palanca. El de la @fig-06-cap03-el-anillo-maccready está graduado en nudos, como muchos instrumentos; comprueba siempre las unidades del tuyo.
 
@@ -57,19 +57,19 @@ El anillo sólo funciona bien sobre un variómetro compensado por **energía tot
 
 ### El hilo de lana lateral como medidor del ángulo de ataque (técnica complementaria)
 
-El **hilo de lana central** pegado en el centro de la cúpula es el instrumento rey y de obligada consulta para el control de la guiñada (vuelo coordinado). Sin embargo, en algunos entornos y escuelas se enseña de manera complementaria y no estándar el uso de un **hilo de lana lateral** (**side string**) como un indicador analógico e indirecto del ángulo de ataque (α, **alfa**) de las alas.
+El **hilo de lana central**, pegado en el centro de la cúpula, es la referencia principal para controlar la guiñada (vuelo coordinado). Algunas escuelas enseñan además, fuera del estándar, a usar un **hilo de lana lateral** (**side string**) como indicador indirecto del ángulo de ataque (α, **alfa**) del ala.
 
-A diferencia del anemómetro, cuya velocidad de pérdida indicada varía según el peso total de la aeronave (como por el uso de lastre de agua) o por la carga aerodinámica en viraje (factor de carga G), **el ala entra en pérdida siempre al mismo ángulo de ataque físico**. El hilo de lana lateral busca medir la dirección del flujo de aire local sobre el lateral de la cabina, el cual varía de forma proporcional a la actitud del perfil de la aeronave respecto al viento relativo.
+A diferencia del anemómetro, cuya velocidad de pérdida indicada varía según el peso total de la aeronave (como por el uso de lastre de agua) o por la carga aerodinámica en viraje (factor de carga G), **el ala entra en pérdida siempre al mismo ángulo de ataque físico**. El hilo lateral muestra la dirección del flujo local sobre el costado de la cabina, que cambia con el ángulo entre el ala y el viento relativo.
 
-Esta técnica tiene limitaciones operativas que conviene conocer:
+Tiene sus limitaciones:
 
 * **Errores por guiñada:** si el planeador no vuela en perfecta coordinación (bola y lanita central centradas), el flujo de aire lateral se deforma drásticamente y la lectura del hilo lateral queda inservible.
-* **Calibración específica:** requiere que un instructor o piloto experimentado marque de forma empírica en el cristal las marcas físicas del **ángulo de planeo óptimo** (V~G~ (Velocidad de Planeo Óptimo)) y del **ángulo de pérdida (stall)** para cada modelo concreto de cabina.
+* **Calibración específica:** un instructor o un piloto experimentado tiene que marcar en el cristal, de forma empírica y para cada modelo de cabina, dónde queda el hilo a la **V~G~** y en la **pérdida (stall)**.
 
-Su utilidad se restringe exclusivamente al vuelo térmico lento para ayudar al alumno a visualizar la cercanía del planeador al coeficiente de sustentación máximo y prevenir pérdidas secundarias en virajes cerrados.
+Sólo sirve en el vuelo térmico lento: ayuda al alumno a ver lo cerca que está del coeficiente de sustentación máximo y a prevenir pérdidas secundarias en virajes cerrados.
 
 ::: {.callout-warning title="Seguridad"}
-En el vuelo rápido (**high-speed flight**), el hilo de lana lateral pierde toda precisión debido a que los ángulos de ataque son extremadamente pequeños. En este rango, el anemómetro y la observación del horizonte son los únicos métodos de referencia válidos para evitar exceder la V~NE~ (Velocidad Nunca Exceder). El hilo de lana lateral es una herramienta didáctica complementaria para el vuelo térmico lento, nunca un sustituto de los instrumentos primarios de vuelo ni del hilo de lana central de coordinación.
+En el vuelo rápido (**high-speed flight**), el hilo de lana lateral pierde toda precisión porque los ángulos de ataque son muy pequeños. En este rango, el anemómetro y la observación del horizonte son los únicos métodos de referencia válidos para no exceder la V~NE~. El hilo de lana lateral es una herramienta didáctica complementaria para el vuelo térmico lento, nunca un sustituto de los instrumentos primarios de vuelo ni del hilo de lana central de coordinación.
 :::
 
 ## Vuelo de ladera y de onda
@@ -91,21 +91,21 @@ El **vuelo de onda** (**wave soaring**) ocurre cuando, con viento fuerte y condi
 
 * **Identificación:** la señal visual más característica son las **nubes lenticulares** (**lenticular clouds**): nubes con forma de lenteja o sombrero que permanecen estáticas sobre el terreno mientras el viento las atraviesa continuamente.
 * **Características:** el ascenso en la cresta de la onda es suave, constante y de gran amplitud. Es la vía hacia altitudes que ninguna térmica puede alcanzar.
-* **Zona de rotor:** bajo el nivel de la onda se forman las nubes de rotor, fragmentadas y agitadas (la «nube rodillo» de la @fig-06-cap03-onda-esquema). Inmediatamente debajo de ellas, el aire es violentamente turbulento. Esta zona puede dañar estructuralmente el planeador y es obligatorio evitarla.
+* **Zona de rotor:** bajo el nivel de la onda se forman las nubes de rotor, fragmentadas y agitadas (la «nube rodillo» de la @fig-06-cap03-onda-esquema). Inmediatamente debajo de ellas, el aire es violentamente turbulento. Esta zona puede dañar la estructura del planeador: hay que evitarla.
 
 ![Esquema de la onda orográfica y sus zonas de vuelo](imagenes/06-cap03-onda-esquema.png){#fig-06-cap03-onda-esquema fig-alt="Corte vertical de una onda de montaña con el viento de izquierda a derecha. A la izquierda, perfiles de temperatura y de viento con una capa estable marcada. A sotavento de la cumbre, con nube de casquete, las líneas de corriente ondulan; hay nubes lenticulares en las crestas, nubes rodillo con rotores bajo ellas y una zona turbulenta inferior."}
 
 ::: {.callout-note title="Airmanship"}
-El vuelo de onda a gran altitud requiere equipamiento específico: oxígeno cuando el piloto al mando determine que su falta puede mermar las facultades de los ocupantes (SAO.OP.150) y, si no puede valorarlo, por encima de 10.000 ft, unos 3.000 m (AMC1 SAO.OP.150), ropa de abrigo adecuada y un altímetro calibrado. Antes de un vuelo de onda planificado, consulta el espacio aéreo: es frecuente que las altitudes de onda coincidan con zonas restringidas o reservadas para el tráfico controlado, que requieren autorización previa.
+El vuelo de onda a gran altitud requiere ropa de abrigo adecuada, un altímetro calibrado y oxígeno. El oxígeno se usa cuando el piloto al mando determine que su falta puede mermar las facultades de los ocupantes^[Reglamento de Ejecución (UE) 2018/1976, anexo II (Part-SAO), SAO.OP.150.] y, si no puede valorarlo, por encima de 10.000 ft, unos 3.000 m^[AMC1 SAO.OP.150.]. Antes de un vuelo de onda planificado, consulta el espacio aéreo: es frecuente que las altitudes de onda coincidan con zonas restringidas o reservadas para el tráfico controlado, que requieren autorización previa.
 :::
 
 ## Gestión del lastre de agua (*water ballast*)
 
 El **lastre de agua** consiste en depósitos situados en las alas del planeador que pueden llenarse de agua antes del vuelo. Al aumentar la masa del planeador, su curva polar se desplaza hacia velocidades más altas: el planeador vuela más rápido entre térmicas con el mismo ángulo de planeo.
 
-La analogía más útil es la del ciclista: en un descenso largo, ir cargado permite llegar más rápido al fondo sin pedalear. Con lastre, el planeador «cae» más rápido pero a igual planeo, lo que es ventajoso cuando las térmicas son fuertes y los planeos entre térmicas son largos.
+La analogía más útil es la del ciclista: en un descenso largo, ir cargado permite llegar más rápido al fondo sin pedalear. Con lastre, el planeador «cae» más rápido pero a igual planeo, y eso compensa cuando las térmicas son fuertes y los planeos entre térmicas son largos.
 
-* **Cuándo usarlo:** solo en días de térmicas fuertes (por encima de 2-3 m/s) y vuelos largos donde los planeos entre térmicas son significativos. En días débiles, el lastre penaliza más que ayuda.
+* **Cuándo usarlo:** solo en días de térmicas fuertes (por encima de 2-3 m/s) y vuelos largos, con planeos largos entre térmicas. En días débiles, el lastre penaliza más que ayuda.
 * **Vaciado:** si la meteorología empeora o antes del aterrizaje, el lastre debe vaciarse completamente. Abre las válvulas con tiempo suficiente: el vaciado completo suele tardar entre 3 y 8 minutos según el planeador.
 * **Hielo:** si vuelas a gran altitud con lastre, añade anticongelante al agua para evitar que se congele y dañe los depósitos o los sistemas de vaciado.
 
