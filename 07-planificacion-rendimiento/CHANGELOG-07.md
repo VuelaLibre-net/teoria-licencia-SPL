@@ -123,6 +123,9 @@ rompe la compilación.
   millar en el pie del cono de alcance, «OACI» (*ICAO* en la primera mención) y «seguimiento» en
   la prosa, sin tocar los títulos del programa, y signo de grado en el mazo del capítulo 5.
   Hallazgo ED-01.
+* **Redacción del libro** — repaso de la prosa capítulo a capítulo, sin cambiar contenido: frases
+  más directas y «planeador» donde decía «avión». Capítulo 1: además, el CG se define como la
+  media de los brazos ponderada por los pesos.
 
 ## [1.0-rc.6] — 21 de noviembre de 2026
 

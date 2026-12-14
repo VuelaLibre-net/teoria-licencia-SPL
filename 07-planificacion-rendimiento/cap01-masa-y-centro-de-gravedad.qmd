@@ -1,23 +1,23 @@
 # Masa y centro de gravedad
 
-> La masa y el centrado son los cimientos de la seguridad de cada vuelo. Los números que apuntas en el hangar tienen consecuencias físicas muy concretas: de ellos depende que el planeador responda como un guante o que se convierta en una máquina imprevisible.
+> La masa y el centrado se deciden en el hangar, con cuatro números en una hoja, y se notan en el aire: de ellos depende que el planeador responda como un guante o que se vuelva imprevisible.
 >
 >
 > En este capítulo aprenderás:
 >
 >
-> * **El centro de gravedad y la estabilidad**: por qué un CG atrasado puede hacer una barrena irrecuperable y qué precio pagas por un CG adelantado.
-> * **El cálculo de masa y centrado**: la línea de referencia (**datum**), el brazo de palanca y el momento, con un ejemplo numérico resuelto paso a paso.
+> * **El centro de gravedad y la estabilidad**: por qué un CG atrasado puede volver irrecuperable una barrena y qué precio pagas por un CG adelantado.
+> * **El cálculo de masa y centrado**: la línea de referencia (*datum*), el brazo de palanca y el momento, con un ejemplo numérico resuelto paso a paso.
 > * **La gestión del MTOW**: qué le ocurre al planeador cuando lo sobrecargas.
 > * **El lastre de agua y el lastre de cola**: cuándo te ayudan y cómo gestionarlos con seguridad.
 
 ## Centro de gravedad (CG) y estabilidad
 
-El centro de gravedad es el punto donde se concentra todo el peso del planeador. De su posición depende la estabilidad longitudinal: dónde esté el CG decide cómo responde el planeador a la palanca. La referencia no es el centro de presiones del ala, que se mueve con el ángulo de ataque, sino el **punto neutro** del conjunto de ala y cola: con el CG por delante, el planeador es estable; por detrás, inestable. Lo estudiaste en el **Libro 5 — Principios de vuelo**, capítulo 3.
+El centro de gravedad es el punto donde se concentra todo el peso del planeador. De su posición depende la estabilidad longitudinal, es decir, cómo responde el planeador a la palanca. La referencia no es el centro de presiones del ala, que se mueve con el ángulo de ataque, sino el **punto neutro** del conjunto de ala y cola: con el CG por delante, el planeador es estable; por detrás, inestable. Lo estudiaste en el **Libro 5 — Principios de vuelo**, capítulo 3.
 
 ### El peligro del CG atrasado
 
-Tener el CG cerca del límite posterior es la condición más crítica en un planeador. El avión se vuelve muy sensible al mando de profundidad y tiende a subir el morro por sí solo, obligándote a volar con el compensador adelantado. El verdadero problema, sin embargo, aparece en la pérdida: con un CG excesivamente atrasado, el planeador puede entrar en barrena plana, o el timón de profundidad puede quedarse sin autoridad para bajar el morro y recuperar velocidad. En el peor de los casos, la barrena no se recupera.
+Tener el CG cerca del límite posterior es la condición más crítica. El planeador se vuelve muy sensible al mando de profundidad y tiende a subir el morro por sí solo, obligándote a volar con el compensador adelantado. El verdadero problema, sin embargo, aparece en la pérdida: con un CG excesivamente atrasado, el planeador puede entrar en barrena plana, o el timón de profundidad puede quedarse sin autoridad para bajar el morro y recuperar velocidad. En el peor de los casos, la barrena no se recupera.
 
 ¿Cómo se llega a esa situación? Casi siempre por una de estas tres vías: volar por debajo del peso mínimo del asiento delantero (pilotos ligeros), olvidar puesto el soporte de cola (*dolly*) o instalar equipos pesados en la cola sin compensarlos.
 
@@ -43,7 +43,7 @@ Saber que el CG atrasado es peligroso no basta. Antes de despegar debes saber d�
 * **Brazo de palanca (*Arm*)**: la distancia horizontal desde el *datum* hasta el punto donde actúa cada peso. Por convenio, positiva hacia atrás y negativa hacia delante.
 * **Momento (*Moment*)**: el producto de cada peso por su brazo. Es la «fuerza de giro» que ese peso ejerce sobre el conjunto.
 
-La posición del CG es la media ponderada de todos los momentos (@fig-07-cap01-datum-momento):
+La posición del CG es la media de los brazos ponderada por los pesos, es decir, la suma de los momentos entre la suma de los pesos (@fig-07-cap01-datum-momento):
 
 $$
 CG = \frac{\sum \text{Momentos}}{\sum \text{Pesos}}
@@ -100,13 +100,13 @@ En un biplaza la cuenta es la misma, con un renglón más: el ocupante del asien
 
 ## Gestión de la masa: MTOW y sobrecarga
 
-El peso máximo al despegue (MTOW, *Maximum Take-Off Weight*) no es una sugerencia: es un límite estructural. Un planeador pesado necesita más carrera de despegue y una velocidad de remolque mayor, típicamente 10-20 km/h extra. Volará más deprisa en crucero, sí, pero su régimen de ascenso en térmica se resiente. Y por encima del MTOW los márgenes desaparecen. Lo que soportan las alas y los herrajes es el peso multiplicado por el factor de carga, así que, con más peso, la carga para la que se diseñó la estructura llega con menos g de los certificados. Una recogida brusca o una ráfaga fuerte que el planeador aguanta en su peso máximo pueden dañarlo sobrecargado, con el consiguiente riesgo de fatiga o de fallo estructural.
+El peso máximo al despegue (MTOW, *Maximum Take-Off Weight*) no es una sugerencia: es un límite estructural. Un planeador pesado necesita más carrera de despegue y una velocidad de remolque mayor, por lo general de 10 a 20 km/h más. Volará más deprisa en crucero, sí, pero su régimen de ascenso en térmica se resiente. Y por encima del MTOW los márgenes desaparecen. Lo que soportan las alas y los herrajes es el peso multiplicado por el factor de carga, así que, con más peso, la carga para la que se diseñó la estructura llega con menos g de los certificados. Una recogida brusca o una ráfaga fuerte que el planeador aguanta en su peso máximo pueden dañarlo sobrecargado, con el consiguiente riesgo de fatiga o de fallo estructural.
 
 El manual da además un segundo límite que conviene no pasar por alto: la **masa máxima de las partes no sustentadoras**, que son el fuselaje, la cola y todo lo que va en la cabina^[CS 22.1519(b) y CS 22.1583(b)(1).]. En vuelo, ese peso cuelga de la raíz del ala: cuanto mayor es, más se dobla el ala en el encastre. El agua de las alas, en cambio, va repartida a lo largo de la envergadura, donde nace la sustentación, y apenas carga la raíz. Por eso el manual da el peso máximo con y sin lastre de agua, y por eso un planeador admite más peso total en agua de las alas que en carga en la cabina.
 
 ## Lastre de agua: rendimiento a cambio de disciplina
 
-El agua permite «engañar» a la polar, pero exige una gestión impecable. Al aumentar la carga alar, el planeador alcanza velocidades de crucero mucho mayores con el mismo ángulo de planeo, y eso lo convierte en el arma ideal para días de térmicas potentes. La contrapartida es que el régimen de ascenso empeora: si las térmicas bajan de 1,5 m/s, el peso extra te hunde antes de que puedas subir.
+El agua permite «engañar» a la polar, pero exige una gestión impecable. Al aumentar la carga alar, el planeador alcanza velocidades de crucero mucho mayores con el mismo ángulo de planeo, y por eso se carga en los días de térmicas fuertes. La contrapartida es que el régimen de ascenso empeora: si las térmicas bajan de 1,5 m/s, el peso extra te hunde antes de que puedas subir.
 
 Y una obligación que no admite descuidos: tira el agua antes de aterrizar. El peso adicional en la toma puede dañar seriamente el tren de aterrizaje y el fuselaje. El vaciado tarda entre 3 y 8 minutos según el planeador, así que planifícalo antes de entrar en el circuito de tráfico. Si las dos alas se vacían de forma desigual, el problema pasa a ser el centrado lateral, que se estudia en el **Libro 6 — Procedimientos operativos**, capítulo 7.
 
@@ -164,7 +164,7 @@ $$
 
 Cinco kilos han movido el CG de **+0,335 a +0,373 m**, muy cerca del límite posterior, que es donde la resistencia de compensación es mínima.
 
-Dos cosas que llevarse. La primera: unos pocos litros muy alejados del *datum* mueven el CG mucho, y por eso hay que vaciarlos con las alas —solos dejarían el CG fuera de rango por detrás—. La segunda: comprueba el resultado contra el rango, no contra la intuición. Un litro más, seis en vez de cinco, daría
+Dos cosas que llevarse. La primera: unos pocos litros muy alejados del *datum* mueven el CG mucho, y por eso hay que vaciarlos con las alas: solos, dejarían el CG fuera de rango por detrás. La segunda: comprueba el resultado contra el rango, no contra la intuición. Un litro más, seis en vez de cinco, daría
 
 $$
 CG = \frac{\text{177,4}}{466} = +\text{0,381}\ \mathrm{m}
@@ -202,8 +202,8 @@ Fíjate en la palanca: 4 kg mueven el CG casi dos centímetros porque van lejos 
 ::: {.postit}
 **Resumen del capítulo: masa y centro de gravedad**
 
-* **CG atrasado**: es la condición más peligrosa. El avión se vuelve inestable (quiere subir el morro solo) y la recuperación de una pérdida o barrena puede ser imposible. Si eres ligero, usa lastre fijado mecánicamente, nunca improvisado.
-* **CG adelantado**: el avión es muy estable (pesado de morro), pero menos eficiente por la resistencia del timón de profundidad deflectado, y con una velocidad de pérdida más alta.
+* **CG atrasado**: es la condición más peligrosa. El planeador se vuelve inestable (quiere subir el morro solo) y la recuperación de una pérdida o barrena puede ser imposible. Si eres ligero, usa lastre fijado mecánicamente, nunca improvisado.
+* **CG adelantado**: el planeador es muy estable (pesado de morro), pero menos eficiente por la resistencia del timón de profundidad deflectado, y con una velocidad de pérdida más alta.
 * **Cálculo del CG**: CG = Σ Momentos / Σ Pesos. Cada peso se multiplica por su brazo (distancia al *datum*) y la suma de momentos se divide entre la masa total. Los datos de partida salen de la ficha de pesaje oficial.
 * **Peso máximo (MTOW)**: un planeador sobrecargado necesita más pista para despegar, tiene una velocidad de pérdida mayor y llega a su límite estructural con menos g. Respeta también la masa máxima de las partes no sustentadoras: el peso de la cabina carga la raíz del ala, y el agua de las alas apenas.
 * **Lastre de agua**: permite volar más rápido con el mismo ángulo de planeo (ideal para días fuertes), pero empeora el régimen de ascenso en térmica. Y recuerda: el agua se tira antes de aterrizar.
