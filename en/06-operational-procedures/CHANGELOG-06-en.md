@@ -87,6 +87,10 @@ file it was translated from (`origen-commit`). Terminology follows `en/terminolo
 * **cap08, the canopy and the side to jump, and Anki** — the canopy is jettisoned as the flight
   manual says; which side to jump from is something to discuss with your instructor. Finding TEC-07
   of the December 2026 audit.
+* **cap08, bail-out sequence figure** — it had a typo, the pilot jumped towards the tail and the
+  pull on the ripcord was missing. New five-panel plate: canopy, harness, free fall with the count
+  only if there is height to spare, D-ring and open parachute (labels still in Spanish). Finding
+  PED-01 of the December 2026 audit.
 * **Glossary, emergency parachute** — opened manually or automatically by a static line. Finding
   ED-02 of the December 2026 audit.
 * **Glossary, IMSAFE** — the last letter is Emotion / Eating, as in Book 2.
@@ -128,8 +132,8 @@ file it was translated from (`origen-commit`). Terminology follows `en/terminolo
 
 * **Regulatory references** — article codes move to footnotes (cap01 to cap08), as in the Spanish
   edition.
-* **Figures in review** — the plates of the traffic circuit, the Tost weak links, PIO, crosswind,
-  the bail-out sequence and the parachute landing are marked “IN REVIEW” until they are redrawn,
+* **Figures in review** — the plates of the traffic circuit, the Tost weak links, PIO, crosswind
+  and the parachute landing are marked “IN REVIEW” until they are redrawn,
   like the sideslip and asymmetric ballast plates. Finding PED-01 of the December 2026 audit.
 
 ## [0.8.3] — 21 November 2026
