@@ -188,6 +188,7 @@ rompe la compilación.
   referencias de artículo pasan a notas al pie. Capítulo 1: la cita de CS-22 de la suelta
   automática, a nota; extranjerismos en cursiva y no en negrita. Capítulo 2: el recuadro de
   normativa sin códigos en el texto, la entrada sin paréntesis anidados y comillas españolas.
+  Capítulo 3: comillas españolas y menos énfasis en la regla del tren y en los frenos.
 
 ## [1.0-rc.2] — 21 de noviembre de 2026
 
