@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap02-comunicaciones-vfr.qmd
-origen-commit: 3644bb0
+origen-commit: b07a2f3
 ---
 
 # VFR communications
@@ -155,13 +155,14 @@ A clearance to “line up” or “line up and wait” on the active runway **ne
 
 ### The flight plan (FPL)
 
-You must file a **flight plan (FPL)** with the relevant ATS units in three cases:^[SERA.4001(b).]
+You must file a **flight plan (FPL)** with the relevant ATS units in these cases:^[SERA.4001(b).]
 
-* When entering airspace where an air traffic control service is provided (classes B, C and D, or any controlled aerodrome).
+* When you are to be provided with an air traffic control service: in class C and D airspace —class B is not used in Spain— or at any controlled aerodrome.
 * When crossing an international border.
-* When flying within areas or along routes designated to facilitate flight information, alerting and search and rescue.
+* At night VFR, when leaving the vicinity of the aerodrome.
+* When flying within areas or along routes designated by the authority to facilitate flight information, alerting and search and rescue: in Spain, the flight plan mandatory zones (FPMZ).^[AIP España, ENR 1.10, “Zonas de presentación obligatoria de plan de vuelo (FPMZ)”.]
 
-The general minimum deadline for controlled or cross-border flights is **at least 60 minutes** before estimated off-block time (EOBT).^[AIP España, ENR 1.10.] Class E is the exception within controlled airspace: VFR flights receive no control service there, so they need no flight plan, radio or clearance.
+The general minimum deadline for controlled or cross-border flights is **at least 60 minutes** before estimated off-block time (EOBT).^[AIP España, ENR 1.10.] Class E is the exception within controlled airspace: VFR flights receive no control service there, so the class on its own requires no flight plan, radio or clearance. It is another matter if the area is also an FPMZ (flight plan), an RMZ (radio, see below) or a TMZ (transponder).
 
 A glider nearly always flies in Class G, but if you need to cross a CTR or enter airspace where you will be controlled, file the FPL in good time.
 

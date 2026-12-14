@@ -15,6 +15,10 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ### Fixed
 
+* **cap02, the flight plan (FPL)** — air traffic control service for VFR is given in classes C and
+  D, since class B is not used in Spain. Two cases were missing: night VFR beyond the vicinity of
+  the aerodrome and the flight plan mandatory zones (FPMZ). Class E on its own requires no flight
+  plan, radio or clearance, but an FPMZ, an RMZ or a TMZ does. Ported from the Spanish edition.
 * **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
   “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
   audit.
