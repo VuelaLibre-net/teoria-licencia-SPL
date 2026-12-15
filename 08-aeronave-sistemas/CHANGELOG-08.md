@@ -190,7 +190,8 @@ rompe la compilación.
   normativa sin códigos en el texto, la entrada sin paréntesis anidados y comillas españolas.
   Capítulo 3: comillas españolas y menos énfasis en la regla del tren y en los frenos.
   Capítulo 4: las obligaciones de pesaje de Part-SAO, en lista; siglas en redonda y extranjerismos
-  en cursiva.
+  en cursiva. Capítulo 5: el recuadro del código de colores, en tres párrafos y sin la cita en el
+  resumen; «compensador» en vez de *trim* en los tipos.
 
 ## [1.0-rc.2] — 21 de noviembre de 2026
 
