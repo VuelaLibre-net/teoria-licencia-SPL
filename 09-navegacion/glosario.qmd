@@ -9,7 +9,7 @@ Este glosario reúne las definiciones y acrónimos más relevantes de Navegació
 : Publicación oficial que contiene información aeronáutica duradera y esencial para la navegación aérea, organizada en Generalidades (GEN), En Ruta (ENR) y Aeródromos (AD).
 
 **Altitud geométrica (ellipsoidal height)**
-: Altitud que calcula el GNSS, medida sobre el elipsoide de referencia del WGS-84. No coincide con la altitud barométrica del altímetro —en la Península, la diferencia entre el elipsoide y el nivel medio del mar ronda los 50 m— y no debe usarse para comprobar límites de espacio aéreo ni la AMA. Aunque el receptor corrija el geoide y muestre altitud sobre el nivel del mar, seguirá sin coincidir con el altímetro, que depende del QNH y de la temperatura real frente a la ISA.
+: Altitud que calcula el GNSS, medida sobre el elipsoide de referencia del WGS-84. No coincide con la altitud barométrica del altímetro (en la Península, la diferencia entre el elipsoide y el nivel medio del mar ronda los 50 m) y no debe usarse para comprobar límites de espacio aéreo ni la AMA. Aunque el receptor corrija el geoide y muestre altitud sobre el nivel del mar, seguirá sin coincidir con el altímetro, que depende del QNH y de la temperatura real frente a la ISA.
 
 **AMA (Altitud Mínima de Área / Area Minimum Altitude)**
 : Cifra impresa en cada cuadrícula de la carta (paralelos y meridianos cada 30') que indica una altitud de seguridad sobre el obstáculo más alto del recuadro, con un margen mínimo de 1000 ft (2000 ft en alta montaña). Se lee como millares y centenares de pies.
@@ -59,8 +59,8 @@ Este glosario reúne las definiciones y acrónimos más relevantes de Navegació
 **EOBT (Hora estimada fuera de calzos / Estimated Off-Block Time)**
 : Hora prevista en la que la aeronave iniciará el movimiento asociado a la salida.
 
-**Error de viraje (regla "NO me paso / SÍ me paso")**
-: Error de la brújula al virar hacia rumbos Norte o Sur por efecto del *dip* magnético: en el Hemisferio Norte, al Norte la brújula se queda atrás (hay que sacar el viraje antes, "NO me paso") y al Sur se adelanta (hay que dejarla pasar, "SÍ me paso"). Su magnitud es del orden de la latitud del lugar y crece con el alabeo.
+**Error de viraje (regla «NO me paso / SÍ me paso»)**
+: Error de la brújula al virar hacia rumbos Norte o Sur por efecto del *dip* magnético: en el Hemisferio Norte, al Norte la brújula se queda atrás (hay que sacar el viraje antes, «NO me paso») y al Sur se adelanta (hay que dejarla pasar, «SÍ me paso»). Su magnitud es del orden de la latitud del lugar y crece con el alabeo.
 
 **Error deliberado (aiming off)**
 : Técnica para localizar un punto pequeño: se vuela a propósito hacia un lado del objetivo, apuntando a una referencia lineal que pase por él, de modo que al alcanzarla no haya duda de hacia dónde girar. Cambia una duda por un rodeo.
@@ -150,7 +150,7 @@ Este glosario reúne las definiciones y acrónimos más relevantes de Navegació
 : Trayectoria más corta entre dos puntos de la esfera terrestre. Su inconveniente es que el rumbo cambia continuamente al cruzar los meridianos, salvo cuando la ruta sigue un meridiano o el ecuador, que también son círculos máximos.
 
 **Proyección Lambert (cónica conforme)**
-: Proyección cartográfica empleada en las cartas aeronáuticas de latitudes medias. Es "conforme" (conserva ángulos y formas), su escala es prácticamente constante y una línea recta se aproxima a una ortodrómica.
+: Proyección cartográfica empleada en las cartas aeronáuticas de latitudes medias. Es «conforme» (conserva ángulos y formas), su escala es prácticamente constante y una línea recta se aproxima a una ortodrómica.
 
 **RAIM (Receiver Autonomous Integrity Monitoring)**
 : Vigilancia de la integridad que hace el propio receptor GNSS comparando las medidas de satélites sobrantes. Necesita al menos 5 satélites para detectar que uno falla y 6 para identificarlo y descartarlo.
@@ -192,7 +192,7 @@ Este glosario reúne las definiciones y acrónimos más relevantes de Navegació
 : Referencia horaria única de la aviación, correspondiente a la hora del meridiano de Greenwich. Evita las confusiones por husos horarios y cambios estacionales; en España la hora local es UTC+1 en invierno y UTC+2 en verano.
 
 **Variación magnética (Declinación)**
-: Diferencia angular entre el norte verdadero y el norte magnético en un punto dado. En la carta se representa con las líneas isógonas. Regla de cálculo: "Declinación Oeste, rumbo suma".
+: Diferencia angular entre el norte verdadero y el norte magnético en un punto dado. En la carta se representa con las líneas isógonas. Regla de cálculo: «Declinación Oeste, rumbo suma».
 
 **WCA (Ángulo de corrección de deriva / Wind Correction Angle)**
 : Ángulo que se aplica al rumbo, apuntando el morro hacia el viento, para compensar la deriva y mantener la trayectoria deseada sobre el terreno.

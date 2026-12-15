@@ -69,7 +69,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Altitud que indica el altímetro calado a 1.013,25 hPa: la altitud de la atmósfera estándar que corresponde a la presión del momento.
 
 **Altitud geométrica (ellipsoidal height)**
-: Altitud que calcula el GNSS, medida sobre el elipsoide de referencia del WGS-84. No coincide con la altitud barométrica del altímetro —en la Península, la diferencia entre el elipsoide y el nivel medio del mar ronda los 50 m— y no debe usarse para comprobar límites de espacio aéreo ni la AMA. Aunque el receptor corrija el geoide y muestre altitud sobre el nivel del mar, seguirá sin coincidir con el altímetro, que depende del QNH y de la temperatura real frente a la ISA.
+: Altitud que calcula el GNSS, medida sobre el elipsoide de referencia del WGS-84. No coincide con la altitud barométrica del altímetro (en la Península, la diferencia entre el elipsoide y el nivel medio del mar ronda los 50 m) y no debe usarse para comprobar límites de espacio aéreo ni la AMA. Aunque el receptor corrija el geoide y muestre altitud sobre el nivel del mar, seguirá sin coincidir con el altímetro, que depende del QNH y de la temperatura real frente a la ISA.
 
 **AltMoC (Medio Alternativo de Cumplimiento / Alternative Means of Compliance)**
 : Procedimiento alternativo a los AMC publicados por EASA con el que se demuestra el cumplimiento de una norma vinculante.
@@ -428,8 +428,8 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **EOBT (Hora estimada fuera de calzos / Estimated Off-Block Time)**
 : Hora prevista en la que la aeronave iniciará el movimiento asociado a la salida.
 
-**Error de viraje (regla "NO me paso / SÍ me paso")**
-: Error de la brújula al virar hacia rumbos Norte o Sur por efecto del *dip* magnético: en el Hemisferio Norte, al Norte la brújula se queda atrás (hay que sacar el viraje antes, "NO me paso") y al Sur se adelanta (hay que dejarla pasar, "SÍ me paso"). Su magnitud es del orden de la latitud del lugar y crece con el alabeo.
+**Error de viraje (regla «NO me paso / SÍ me paso»)**
+: Error de la brújula al virar hacia rumbos Norte o Sur por efecto del *dip* magnético: en el Hemisferio Norte, al Norte la brújula se queda atrás (hay que sacar el viraje antes, «NO me paso») y al Sur se adelanta (hay que dejarla pasar, «SÍ me paso»). Su magnitud es del orden de la latitud del lugar y crece con el alabeo.
 
 **Error deliberado (aiming off)**
 : Técnica para localizar un punto pequeño: se vuela a propósito hacia un lado del objetivo, apuntando a una referencia lineal que pase por él, de modo que al alcanzarla no haya duda de hacia dónde girar. Cambia una duda por un rodeo.
@@ -831,7 +831,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Sistema de pintura usado como acabado exterior en algunos veleros modernos. No se mantiene ni se repara igual que el gelcoat de poliéster, por lo que limpiadores, ceras, pulimentos y métodos de reparación deben ajustarse al manual de mantenimiento.
 
 **Proyección Lambert (cónica conforme)**
-: Proyección cartográfica empleada en las cartas aeronáuticas de latitudes medias. Es "conforme" (conserva ángulos y formas), su escala es prácticamente constante y una línea recta se aproxima a una ortodrómica.
+: Proyección cartográfica empleada en las cartas aeronáuticas de latitudes medias. Es «conforme» (conserva ángulos y formas), su escala es prácticamente constante y una línea recta se aproxima a una ortodrómica.
 
 **PTT (Pulsar para hablar / Push-to-Talk)**
 : Botón de transmisión. Al pulsarlo, la radio pasa de recepción a emisión. Al soltarlo, vuelve a escuchar. En planeadores suele estar en la palanca de mando. Si se queda atascado, provoca la situación de micrófono bloqueado.
@@ -1074,7 +1074,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Extensión de una borrasca en forma de lengua alargada hacia una zona de mayor presión. Concentra los efectos de la baja presión: inestabilidad, cúmulos convectivos, chubascos y turbulencia. Genera líneas de convergencia dinámica.
 
 **Variación magnética (Declinación)**
-: Diferencia angular entre el norte verdadero y el norte magnético en un punto dado. En la carta se representa con las líneas isógonas. Regla de cálculo: "Declinación Oeste, rumbo suma".
+: Diferencia angular entre el norte verdadero y el norte magnético en un punto dado. En la carta se representa con las líneas isógonas. Regla de cálculo: «Declinación Oeste, rumbo suma».
 
 **Variómetro**
 : Instrumento que indica la velocidad vertical del planeador. Es la herramienta esencial del vuelo sin motor para detectar y centrar ascendencias; en su variante de energía total descuenta las maniobras del piloto.

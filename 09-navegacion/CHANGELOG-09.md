@@ -134,6 +134,8 @@ rompe la compilación.
   «DEBES» y «ES OBLIGATORIO» en minúscula; «búsqueda y salvamento», como en el resto de la
   colección; una viñeta de la entrada salía fuera del recuadro por un «>» que faltaba; el apartado
   «Operando en espacios especiales» pasa a «Espacios aéreos especiales».
+  Introducción, glosario y apéndice: comillas españolas, una raya sin cerrar y *dead reckoning* en
+  cursiva. Las definiciones comunes con otros libros no se tocan.
 * **Reconocimientos (preliminares)** — se explica qué significa la marca ✓: quien la lleva ha
   revisado el libro con criterio de instructor, lo que no certifica cada afirmación técnica ni
   normativa. La frase de los autores de los manuales clásicos se separa de la lista de revisores.
