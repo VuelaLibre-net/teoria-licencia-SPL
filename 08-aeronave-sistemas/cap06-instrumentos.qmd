@@ -10,10 +10,10 @@
 > * **El sistema pitot-estática**: las tomas de presión que alimentan los instrumentos básicos y qué marcan éstos cuando una toma se tapa.
 > * **El trío básico**: anemómetro (y sus arcos de colores), altímetro y variómetro.
 > * **El equipamiento mínimo exigido**: qué instrumentos obliga a llevar la norma según el tipo de vuelo.
-> * **El variómetro de energía total**: por qué ignora los "palancazos" y solo marca el aire que sube.
+> * **El variómetro de energía total**: por qué ignora los «palancazos» y solo marca el aire que sube.
 > * **La aviónica de seguridad**: radio VHF, transpondedor y FLARM.
 
-Los instrumentos son los "sentidos" del piloto. Buena parte del vuelo sin motor se basa en la percepción (el ruido del aire, la posición del morro, la presión en el asiento), pero los instrumentos aportan la precisión que hace falta para exprimir el rendimiento y volar seguro.
+Los instrumentos son los «sentidos» del piloto. Buena parte del vuelo sin motor se basa en la percepción (el ruido del aire, la posición del morro, la presión en el asiento), pero los instrumentos aportan la precisión que hace falta para exprimir el rendimiento y volar seguro.
 
 ## Tomas de presión: pitot y estáticas
 
@@ -28,9 +28,9 @@ Las tomas de presión son un imán para los insectos. Un nido de araña en el pi
 
 ## El trío básico: anemómetro, altímetro y variómetro
 
-1. **Anemómetro (velocímetro)**: dentro de la caja hay una cápsula elástica que recibe por dentro la presión total del pitot; la caja, alrededor, recibe la estática. La cápsula sólo nota la diferencia, la presión dinámica, que crece con la velocidad. Así muestra la velocidad indicada (*IAS*). Es el instrumento más importante para la seguridad; si falla, guíate por el ruido del aire y la actitud del morro.
+1. **Anemómetro (velocímetro)**: dentro de la caja hay una cápsula elástica que recibe por dentro la presión total del pitot; la caja, alrededor, recibe la estática. La cápsula sólo nota la diferencia, la presión dinámica, que crece con la velocidad. Así muestra la velocidad indicada (IAS). Es el instrumento más importante para la seguridad; si falla, guíate por el ruido del aire y la actitud del morro.
 2. **Altímetro**: una cápsula aneroide, sellada y casi vacía, dentro de una caja conectada a la estática. Al subir, la presión baja y la cápsula se dilata; al bajar, se comprime. Funciona como un barómetro calibrado en pies o metros, y lo que indica depende de cómo lo cales: con el **QNH**, la **altitud** sobre el nivel del mar; con el **QFE**, la **altura** sobre el aeródromo; con **1013 hPa**, la **altitud de presión**, la que se usa para los niveles de vuelo.
-3. **Variómetro**: indica la velocidad vertical. No mide la presión, sino cómo cambia: un termo (la **botella de capacidad**) se comunica con el exterior a través del instrumento, y al subir o bajar el aire sale de él o entra, y el variómetro mide ese flujo. En un planeador es vital para saber si estás en aire que sube (térmica) o que baja.
+3. **Variómetro**: indica la velocidad vertical. No mide la presión, sino cómo cambia: un termo (la **botella de capacidad**) se comunica con el exterior a través del instrumento, y al subir o bajar el aire sale de él o entra, y el variómetro mide ese flujo. En un planeador te dice si estás en aire que sube (térmica) o que baja.
 
 ### Si se tapa una toma
 
@@ -62,7 +62,7 @@ La esfera del anemómetro lleva marcas de color que resumen las limitaciones de 
 :::
 
 ::: {.arco-rojo}
-**Línea roja radial**: la V~NE~ (Velocidad Nunca Exceder). Es un límite absoluto, nunca un objetivo.
+**Línea roja radial**: la V~NE~ (*Never Exceed Speed*), la velocidad que no se debe superar jamás. Es un límite absoluto, no un objetivo.
 :::
 
 El **triángulo amarillo** que llevan muchos veleros no es un arco, sino una marca suelta: la velocidad **mínima** de aproximación que recomienda el fabricante, a masa máxima sin lastre de agua. Es un suelo, no una velocidad fija: con viento, rachas, gradiente o agua en las alas, aproxima más rápido. Los planeadores motorizados llevan además una **línea radial azul**: la V~Y~, la velocidad de mejor régimen de ascenso con motor^[CS 22.1545(e) y (f).].
@@ -78,14 +78,20 @@ No todos los instrumentos del panel son obligatorios. La normativa europea fija 
 ::: {.callout-important title="Normativa"}
 Todo planeador debe llevar medios para medir y mostrar la hora (en horas y minutos), la altitud de presión y la velocidad aerodinámica indicada. Los planeadores motorizados llevan además rumbo magnético^[Reglamento de Ejecución (UE) 2018/1976, anexo II (Part-SAO), SAO.IDE.105(a).].
 
-Se añaden tres más —la velocidad vertical, la actitud o el viraje y resbale, y el rumbo magnético— en tres casos: cuando no puedes mantener la trayectoria deseada sin mirar algún instrumento adicional (por ejemplo, sin un horizonte natural a la vista), cuando vuelas en nubes y cuando vuelas de noche^[SAO.IDE.105(b).].
+Se añaden la velocidad vertical, la actitud o el viraje y resbale, y el rumbo magnético en tres casos^[SAO.IDE.105(b).]:
+
+* cuando no puedes mantener la trayectoria deseada sin mirar algún instrumento adicional (por ejemplo, sin un horizonte natural a la vista);
+* cuando vuelas en nubes;
+* cuando vuelas de noche.
 
 De noche hacen falta, además, luces anticolisión, de navegación y de aterrizaje; iluminación de los instrumentos y equipos esenciales, alimentada por el sistema eléctrico del planeador, y una linterna independiente para el piloto al mando y para cada tripulante^[SAO.IDE.110.].
 :::
 
 ## Variómetro de energía total (TE)
 
-Si tiras de la palanca, el planeador sube pero pierde velocidad. Un variómetro normal marcaría ascenso, cuando en realidad no has encontrado ninguna térmica: solo has cambiado velocidad por altura. El **variómetro de energía total** ignora esos cambios provocados por el piloto y solo marca ascenso cuando es la masa de aire la que de verdad te empuja hacia arriba. Para eso no se conecta a la toma estática, sino a una **sonda de energía total**: un tubito, normalmente en la deriva, cuya presión es la estática menos la dinámica. Si tiras de la palanca, subes, pero la velocidad cae; la presión que pierdes por subir la recuperas por ir más lento, y la aguja no se mueve (@fig-08-cap06-un-sistema-de-variometro-de-energia-tota).
+Si tiras de la palanca, el planeador sube pero pierde velocidad. Un variómetro normal marcaría ascenso, cuando en realidad no has encontrado ninguna térmica: solo has cambiado velocidad por altura. El **variómetro de energía total** ignora esos cambios provocados por el piloto y solo marca ascenso cuando es la masa de aire la que de verdad te empuja hacia arriba.
+
+Para eso no se conecta a la toma estática, sino a una **sonda de energía total**: un tubito, normalmente en la deriva, cuya presión es la estática menos la dinámica. Si tiras de la palanca, subes, pero la velocidad cae; la presión que pierdes por subir la recuperas por ir más lento, y la aguja no se mueve (@fig-08-cap06-un-sistema-de-variometro-de-energia-tota).
 
 Los variómetros electrónicos modernos añaden señales acústicas (pitidos) que te dejan centrar la térmica sin apartar la vista del cielo, lo que también mejora la vigilancia del tráfico.
 
@@ -93,24 +99,23 @@ Los variómetros electrónicos modernos añaden señales acústicas (pitidos) qu
 
 ## Aviónica: comunicación y seguridad
 
-* **Radio VHF**: fundamental para coordinarte en el aeródromo y con el control de tráfico. Cuando el planeador tiene que llevar radio, ésta debe poder sintonizar canales separados 8,33 kHz^[Reglamento de Ejecución (UE) 2023/1770, AUR.COM.3005.] y usar la frecuencia de emergencia, 121,5 MHz^[AMC1 SAO.IDE.130.]. Úsala con brevedad para ahorrar batería. La técnica y la normativa de la radio están en el **Libro 4 — Comunicaciones**, capítulos 3 y 7.
+* **Radio VHF**: sirve para coordinarte en el aeródromo y con el control de tráfico. Cuando el planeador tiene que llevar radio, ésta debe poder sintonizar canales separados 8,33 kHz^[Reglamento de Ejecución (UE) 2023/1770, AUR.COM.3005.] y usar la frecuencia de emergencia, 121,5 MHz^[AMC1 SAO.IDE.130.]. Úsala con brevedad para ahorrar batería. La técnica y la normativa de la radio están en el **Libro 4 — Comunicaciones**, capítulos 3 y 7.
 * **Transpondedor**: responde a las interrogaciones del radar secundario: las recibe en 1.030 MHz y contesta en 1.090 MHz. El de Modo S envía además la identificación de la aeronave y su altitud de presión. Hace visible al planeador para los radares de los controladores y para los sistemas anticolisión (TCAS) de los aviones comerciales. Es obligatorio en las zonas de transpondedor obligatorio (TMZ)^[SAO.IDE.135 y GM1 SAO.IDE.135.].
-* **FLARM**: el sistema estrella del vuelo sin motor. Transmite su posición y su trayectoria en la banda libre de 868 MHz y avisa de otros planeadores cercanos y de posibles rumbos de colisión con señales visuales y sonoras (@fig-08-cap06-4-2-ver-y-evitar). Pero sólo ve a quien lleva un equipo compatible: muchos aviones y helicópteros no aparecen, el control no lo recibe y una antena mal colocada, tapada por el carbono del fuselaje, lo deja ciego hacia algún lado. Es una ayuda para la vigilancia, nunca un sustituto de mirar fuera; sus límites se estudian en el **Libro 6 — Procedimientos operativos**, capítulo 6.
+* **FLARM**: el sistema anticolisión propio del vuelo sin motor. Transmite su posición y su trayectoria en la banda libre de 868 MHz y avisa de otros planeadores cercanos y de posibles rumbos de colisión con señales visuales y sonoras (@fig-08-cap06-4-2-ver-y-evitar). Pero sólo ve a quien lleva un equipo compatible: muchos aviones y helicópteros no aparecen, el control no lo recibe y una antena mal colocada, tapada por el carbono del fuselaje, lo deja ciego hacia algún lado. Es una ayuda para la vigilancia, nunca un sustituto de mirar fuera; sus límites se estudian en el **Libro 6 — Procedimientos Operativos**, capítulo 6.
 
-![FLARM detectando otro planeador abajo "a las once" *(CORREGIR: los diales de la foto de cabina, a la izquierda, tienen cifras sin sentido; el esquema del FLARM, a la derecha, está bien)*](imagenes/08-cap06-4-2-ver-y-evitar.png){#fig-08-cap06-4-2-ver-y-evitar fig-alt="Foto desde la cabina de un planeador en vuelo, con otro planeador rodeado por un círculo rojo abajo a la izquierda. Una ampliación muestra el indicador FLARM, con sus luces de estado y una rosa de ocho direcciones que señala el tráfico abajo a las once." .corregir}
+![FLARM detectando otro planeador abajo, «a las once» *(CORREGIR: los diales de la foto de cabina, a la izquierda, tienen cifras sin sentido; el esquema del FLARM, a la derecha, está bien)*](imagenes/08-cap06-4-2-ver-y-evitar.png){#fig-08-cap06-4-2-ver-y-evitar fig-alt="Foto desde la cabina de un planeador en vuelo, con otro planeador rodeado por un círculo rojo abajo a la izquierda. Una ampliación muestra el indicador FLARM, con sus luces de estado y una rosa de ocho direcciones que señala el tráfico abajo a las once." .corregir}
 
-Algunos planeadores montan además una brújula magnética (los motorizados, siempre). Una vez instalada, su desvío no puede pasar de 10° en vuelo nivelado (15° con la radio transmitiendo o el motor en marcha), y si en algún rumbo pasa de 5°, al lado tiene que haber una tablilla con los desvíos cada 30° como máximo^[CS 22.1327(b) y CS 22.1547.]. Y, como "instrumento" más barato y fiable de todos, el hilo de lana pegado a la cúpula, que canta el vuelo cruzado mejor que cualquier aguja. El magnetismo y el uso de la brújula se tratan en el **Libro 9 — Navegación**, capítulo 2; el hilo de lana, en el **Libro 5 — Principios de vuelo**, capítulo 4.
-
+Algunos planeadores montan además una brújula magnética (los motorizados, siempre). Una vez instalada, su desvío no puede pasar de 10° en vuelo nivelado (15° con la radio transmitiendo o el motor en marcha), y si en algún rumbo pasa de 5°, al lado tiene que haber una tablilla con los desvíos cada 30° como máximo^[CS 22.1327(b) y CS 22.1547.]. Y, como «instrumento» más barato y fiable de todos, el hilo de lana pegado a la cúpula, que canta el vuelo cruzado mejor que cualquier aguja. El magnetismo y el uso de la brújula se tratan en el **Libro 9 — Navegación**, capítulo 2; el hilo de lana, en el **Libro 5 — Principios de Vuelo**, capítulo 4.
 
 ::: {.postit}
 **Resumen del capítulo: instrumentos**
 
-* **Pitot y estática**: los sentidos del avión. El pitot (morro/cola) mide presión total; las estáticas (fuselaje), presión ambiente. El anemómetro mide la diferencia; el altímetro y el variómetro, la estática.
+* **Pitot y estática**: los sentidos del planeador. El pitot (morro/cola) mide presión total; las estáticas (fuselaje), presión ambiente. El anemómetro mide la diferencia; el altímetro y el variómetro, la estática.
 * **Tomas tapadas**: pitot con drenaje libre, anemómetro a cero; pitot sin drenaje, el anemómetro marca de más al subir y de menos al bajar. Estáticas tapadas: altímetro congelado y anemómetro que marca de más al bajar, la trampa de la aproximación. Si no cuadra con el ruido y la actitud, vuela por actitud.
 * **Anemómetro**: conoce tus arcos de color. Blanco (sólo con flaps): posiciones positivas, hasta la V~FE~; las negativas se usan más deprisa y su límite está en la placa, no en la esfera. Verde: normal, hasta la V~RA~ (velocidad máxima en aire turbulento). Amarillo: precaución, de la V~RA~ a la V~NE~ (solo aire calmo). Línea roja: V~NE~, peligro de muerte. Triángulo amarillo: velocidad mínima de aproximación recomendada, a masa máxima sin agua; con viento o rachas, más rápido. En los motorizados, línea azul: V~Y~.
 * **Equipamiento mínimo**: hora, altitud de presión y velocidad indicada para todo planeador (más rumbo magnético si es motorizado). Sin horizonte natural, en nubes o de noche se añaden velocidad vertical, actitud/viraje-resbale y rumbo magnético. De noche, además, luces anticolisión, de navegación y de aterrizaje, iluminación de instrumentos y una linterna.
 * **Altímetro**: recuerda calarlo. QNH para altitud sobre el nivel del mar (rutas, espacios aéreos); QFE para altura sobre el campo (circuito); 1013 hPa para la altitud de presión.
-* **Variómetro (energía total)**: la herramienta clave. Conectado a la sonda de energía total en lugar de a la estática, ignora los "palancazos" (que cambian velocidad por altura) y solo te dice si la masa de aire sube o baja.
+* **Variómetro (energía total)**: conectado a la sonda de energía total en lugar de a la estática, ignora los «palancazos» (que cambian velocidad por altura) y solo te dice si la masa de aire sube o baja.
 * **Aviónica**: radio VHF de 8,33 kHz, con 121,5 MHz de emergencia; transpondedor (1.030/1.090 MHz), obligatorio en las TMZ; FLARM, la red de seguridad anticolisión del vuelo sin motor, que sólo ve equipos compatibles y nunca sustituye a mirar fuera.
 :::
 

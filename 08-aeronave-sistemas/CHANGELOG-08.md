@@ -191,7 +191,9 @@ rompe la compilación.
   Capítulo 3: comillas españolas y menos énfasis en la regla del tren y en los frenos.
   Capítulo 4: las obligaciones de pesaje de Part-SAO, en lista; siglas en redonda y extranjerismos
   en cursiva. Capítulo 5: el recuadro del código de colores, en tres párrafos y sin la cita en el
-  resumen; «compensador» en vez de *trim* en los tipos.
+  resumen; «compensador» en vez de *trim* en los tipos. Capítulo 6: los tres casos de
+  instrumentos adicionales, en lista; comillas españolas, la VNE sin mayúsculas inglesas y los
+  títulos de los otros libros como en su portada.
 
 ## [1.0-rc.2] — 21 de noviembre de 2026
 
