@@ -118,6 +118,9 @@ rompe la compilación.
   de noche de SERA y la habilitación nocturna de TMG, a nota; minúsculas en ecuador, paralelos y
   milla náutica; millares con punto. Capítulo 2: comillas españolas, minúsculas en norte,
   variación, desvío y tablilla, y el mnemotécnico del viraje con su «SÍ» acentuado y en lista.
+  Capítulo 3: las dos listas de la proyección y de la escala salían pegadas al párrafo en el PDF
+  y el EPUB, por falta de una línea en blanco; comillas españolas, millares con punto y el
+  apartado «Entendiendo la escala» pasa a «La escala».
 * **Reconocimientos (preliminares)** — se explica qué significa la marca ✓: quien la lleva ha
   revisado el libro con criterio de instructor, lo que no certifica cada afirmación técnica ni
   normativa. La frase de los autores de los manuales clásicos se separa de la lista de revisores.
