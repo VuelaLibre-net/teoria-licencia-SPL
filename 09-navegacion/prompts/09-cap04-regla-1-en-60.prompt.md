@@ -3,7 +3,7 @@ schema: 1
 figura: 09-cap04-regla-1-en-60.png
 tipo: diagrama conceptual
 estado: revision-tecnica
-fecha:
+fecha: 2026-12-15
 herramienta:
   nombre: matplotlib
   version: "3.10.9"
@@ -19,9 +19,11 @@ master_editable: tools/figuras/09_navegacion.py
 
 # 09-cap04-regla-1-en-60
 
-**Qué enseña.** El error cometido y el ángulo de cierre como dos ángulos distintos, con las distancias recorrida y restante acotadas por separado.
+**Qué enseña.** El error cometido y el ángulo de cierre como dos ángulos distintos, con las distancias recorrida y restante acotadas por separado. El desvío va a la derecha de la ruta, como en el Ejercicio 4.5.
 
 **Por qué existe.** Figura nueva. La regla popular «dobla el error» sólo vale a mitad de tramo y esa condición no se ve sin dibujarla.
+
+**Estado.** Regenerada el 15 de diciembre de 2026 (auditoría dic. 2026, COH-02): desvío a la derecha y rótulos fuera de las líneas.
 
 ## Cómo se genera
 

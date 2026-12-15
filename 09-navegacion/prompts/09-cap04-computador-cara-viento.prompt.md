@@ -3,7 +3,7 @@ schema: 1
 figura: 09-cap04-computador-cara-viento.png
 tipo: diagrama conceptual
 estado: revision-tecnica
-fecha:
+fecha: 2026-12-15
 herramienta:
   nombre: matplotlib
   version: "3.10.9"
@@ -19,9 +19,11 @@ master_editable: tools/figuras/09_navegacion.py
 
 # 09-cap04-computador-cara-viento
 
-**Qué enseña.** Esquema de la cara del viento de un computador circular: aro de grados, índice superior, arcos de TAS, ojal central, marca del viento y desplazamiento lateral.
+**Qué enseña.** Esquema de la cara del viento de un computador circular, método de la marca arriba: regleta con arcos de velocidad y radiales de deriva, disco giratorio con 090 en el índice y marca del viento sobre el arco de 100 km/h. Mismos datos que el triángulo de velocidades: GS 78 km/h y WCA 13º a la izquierda.
 
 **Por qué existe.** Figura nueva, para el apartado del computador de vuelo que pide la GUIA_ESTILO §6.
+
+**Estado.** Rehecha el 15 de diciembre de 2026 (auditoría dic. 2026, TEC-04): la versión anterior dibujaba los arcos de TAS como círculos centrados en el ojal y no permitía leer ninguna velocidad suelo.
 
 ## Cómo se genera
 

@@ -3,7 +3,7 @@ schema: 1
 figura: 09-cap05-cono-de-alcance.png
 tipo: gráfico cuantitativo
 estado: revision-tecnica
-fecha:
+fecha: 2026-12-15
 herramienta:
   nombre: matplotlib
   version: "3.10.9"
@@ -19,9 +19,11 @@ master_editable: tools/figuras/09_navegacion.py
 
 # 09-cap05-cono-de-alcance
 
-**Qué enseña.** El cono de alcance para fineza 30 desde 1.000 m, con el círculo de aire en calma y el contorno deformado por 30 km/h de viento a 90 km/h de TAS.
+**Qué enseña.** El cono de alcance para fineza 30 desde 1.000 m: el círculo de aire en calma y el mismo círculo de 30 km desplazado 10 km a favor de un viento de 30 km/h a 90 km/h de TAS, con 20 km de cara, 40 km a favor y 28,3 km de costado.
 
-**Por qué existe.** Figura nueva. La deformación se calcula con el factor GS/TAS, no se dibuja a ojo.
+**Por qué existe.** Figura nueva. El desplazamiento se calcula, no se dibuja a ojo.
+
+**Estado.** Rehecha el 15 de diciembre de 2026 (auditoría dic. 2026, TEC-05): la versión anterior dibujaba un óvalo que de costado llegaba más lejos que en aire en calma.
 
 ## Cómo se genera
 
