@@ -1,31 +1,32 @@
 # Uso de GNSS
 
-> El Sistema Global de Navegación por Satélite (GNSS) —que agrupa redes como el GPS estadounidense o el europeo Galileo— ha cambiado por completo el vuelo a vela. Nos da posición, altitud y velocidad suelo con una precisión que hace años parecía impensable. Aun así, en el hangar lo resumimos en una frase: el GPS es un criado excelente, pero un amo pésimo.
+> El Sistema Global de Navegación por Satélite (GNSS), que agrupa redes como el GPS estadounidense o el europeo Galileo, ha cambiado por completo el vuelo a vela. Nos da posición, altitud y velocidad suelo con una precisión que hace años parecía impensable. Aun así, en el hangar lo resumimos en una frase: el GPS es un criado excelente, pero un amo pésimo.
 >
 >
 > En este capítulo aprenderás:
 >
 >
 > * **Cómo funciona el GNSS**: por qué necesitas captar cuatro satélites para una posición en tres dimensiones.
-> * **El datum WGS-84**: el "idioma" geográfico común entre el receptor y la carta de papel, y por qué su altitud no es la del altímetro.
+> * **El datum WGS-84**: el «idioma» geográfico común entre el receptor y la carta de papel, y por qué su altitud no es la del altímetro.
 > * **Los registradores IGC**: la prueba digital del vuelo para validar récords y medallas FAI.
 > * **Las limitaciones y fuentes de error**: por qué el GPS es una ayuda y nunca un sustituto de la carta.
 
 ## ¿Cómo funciona el GNSS?
 
-Para que tu dispositivo te dé una posición tridimensional (latitud, longitud y altitud), necesita "ver" al menos **4 satélites**. Con tres sólo podría situarte en el mapa dando por buena una altitud supuesta; para medir también a qué altura vuelas hace falta el cuarto.
+Para que tu dispositivo te dé una posición tridimensional (latitud, longitud y altitud), necesita «ver» al menos **4 satélites**. Con tres sólo podría situarte en el mapa dando por buena una altitud supuesta; para medir también a qué altura vuelas hace falta el cuarto.
 
 La mayoría de los receptores modernos combinan señales de varias constelaciones para mejorar la precisión:
-* **GPS**: El sistema original norteamericano.
-* **Galileo**: El sistema europeo, más reciente y con mayor precisión civil.
-* **GLONASS**: El sistema ruso.
-* **BeiDou**: El sistema chino.
+
+* **GPS**: el sistema original norteamericano.
+* **Galileo**: el sistema europeo, más reciente y con mayor precisión civil.
+* **GLONASS**: el sistema ruso.
+* **BeiDou**: el sistema chino.
 
 El principio es una medida de **distancias por tiempo de vuelo de la señal**. Cada satélite emite un mensaje diciendo quién es y en qué instante exacto lo manda; el receptor compara con su propio reloj y deduce la distancia. Con tres distancias tendría la posición, pero su reloj es barato y no está sincronizado con los relojes atómicos de los satélites: el cuarto satélite es el que resuelve esa incógnita de más. Por eso son cuatro y no tres.
 
 ### El datum WGS-84
 
-Para que el GPS y la carta de papel se entiendan, deben usar el mismo "idioma" geográfico o **Datum**. El estándar mundial que usamos es el **WGS-84**. Asegúrate siempre de que tu dispositivo está configurado en este sistema; un datum incorrecto podría desplazar tu posición real varios cientos de metros respecto a lo que ves en pantalla.
+Para que el GPS y la carta de papel se entiendan, deben usar el mismo «idioma» geográfico o **datum**. El estándar mundial que usamos es el **WGS-84**. Asegúrate siempre de que tu dispositivo está configurado en este sistema; un datum incorrecto podría desplazar tu posición real varios cientos de metros respecto a lo que ves en pantalla.
 
 ### La altitud del GNSS no es la del altímetro
 
@@ -38,11 +39,11 @@ Los límites verticales del espacio aéreo, las altitudes de la carta y la AMA e
 :::
 
 ::: {.mas-alla}
-## Los registradores IGC (loggers)
+## Los registradores IGC (*loggers*)
 
 [**↗ MÁS ALLÁ DEL EXAMEN.**]{.mas-alla-tag} Los registradores IGC y la validación de récords y medallas FAI no deberían ser materia de examen. Se incluyen como iniciación al vuelo deportivo de distancia; no los estudies con la prioridad del resto del temario.
 
-En el mundo del planeador, el GNSS no solo sirve para navegar. Usamos dispositivos certificados llamados **registradores IGC** (**Loggers**) que graban cada segundo de nuestro vuelo.
+En el mundo del planeador, el GNSS no sólo sirve para navegar. Usamos dispositivos certificados llamados **registradores IGC** (*loggers*) que graban cada segundo de nuestro vuelo.
 
 Estos archivos digitales (.igc) son la prueba de que has pasado por los puntos de viraje de una tarea y sirven para validar récords y medallas de la FAI. Al aterrizar, puedes volcar el vuelo en programas de análisis para aprender de tus decisiones y ver exactamente dónde encontraste esa térmica tan buena.
 
@@ -55,16 +56,16 @@ Los equipos modernos integran el GNSS con un **mapa móvil** que muestra ruta, e
 
 El GPS puede fallar. Y fallará en el momento más inoportuno.
 
-* **Fallo de energía**: La batería de tu PDA o tablet puede agotarse o el cable de carga puede soltarse con las turbulencias.
-* **Pérdida de señal**: En valles profundos o debido a interferencias, puedes perder la cobertura de satélites temporalmente.
-* **Base de datos desactualizada**: Si no actualizas los espacios aéreos de tu dispositivo, podrías entrar en una zona prohibida sin saberlo.
+* **Fallo de energía**: la batería del ordenador de planeo o de la tableta puede agotarse o el cable de carga puede soltarse con las turbulencias.
+* **Pérdida de señal**: en valles profundos o debido a interferencias, puedes perder la cobertura de satélites temporalmente.
+* **Base de datos desactualizada**: si no actualizas los espacios aéreos de tu dispositivo, podrías entrar en una zona prohibida sin saberlo.
 * **Interferencias intencionadas**: el *jamming* tapa la señal con ruido y el receptor pierde la posición; el *spoofing*, más traicionero, emite señales falsas y el receptor da una posición equivocada como si fuera buena. En Europa se publican por NOTAM zonas donde se están produciendo.
 
 Además, la propia señal tiene fuentes de error que degradan la precisión aunque el equipo funcione: el **retardo ionosférico y troposférico** (la señal se frena al atravesar la atmósfera), el **multitrayecto** (rebotes de la señal en el terreno o en estructuras), las pequeñas **derivas de los relojes** y la **geometría de los satélites** (si están mal repartidos en el cielo, la **dilución de la precisión** o DOP empeora). En condiciones normales la precisión ronda unos pocos metros, más que suficiente para volar, pero conviene saber que no es infalible.
 
 Hay dos maneras de vigilar esos errores. **EGNOS**, el sistema europeo de aumentación por satélite (SBAS), emite desde satélites geoestacionarios correcciones y avisos de integridad que mejoran la precisión de los receptores compatibles. **RAIM** lo hace el propio receptor: comparando satélites sobrantes comprueba que ninguno da medidas absurdas. Necesita al menos 5 satélites para detectar que uno falla y 6 para saber cuál es y descartarlo.
 
-La DOP merece un párrafo propio porque es la única de esas fuentes que cambia de minuto a minuto y que el receptor te enseña. Es un **multiplicador**: el error final es el error de medida de cada satélite multiplicado por la DOP. Cuatro satélites muy separados por todo el cielo dan una DOP cercana a 1 y el error se queda como está; cuatro satélites agrupados en un mismo rincón —lo que pasa en un valle profundo o pegado a una ladera— pueden dar una DOP de 6 o más y multiplicar el error por seis sin que nada parezca ir mal en la pantalla (@fig-09-cap06-dilucion-precision).
+La DOP merece un párrafo propio porque es la única de esas fuentes que cambia de minuto a minuto y que el receptor te enseña. Es un **multiplicador**: el error final es el error de medida de cada satélite multiplicado por la DOP. Cuatro satélites muy separados por todo el cielo dan una DOP cercana a 1 y el error se queda como está; cuatro satélites agrupados en un mismo rincón (lo que pasa en un valle profundo o pegado a una ladera) pueden dar una DOP de 6 o más y multiplicar el error por seis sin que nada parezca ir mal en la pantalla (@fig-09-cap06-dilucion-precision).
 
 ![La geometría de los satélites multiplica el error: bien repartidos por la bóveda dan una DOP baja; agrupados en un rincón del cielo, el mismo receptor da una posición varias veces peor](imagenes/09-cap06-dilucion-precision.png){#fig-09-cap06-dilucion-precision width="100%" fig-alt="Dos bóvedas celestes sobre un receptor. En la de la izquierda, cuatro satélites repartidos de horizonte a horizonte dan una DOP de 1,5 y un error de unos 4,5 m. En la de la derecha, cuatro satélites agrupados en un rincón del cielo dan una DOP de 6 y un error de unos 18 m."}
 
@@ -105,7 +106,7 @@ $$
 V_{cruzado} = GS \cdot \sin 7^\circ \approx \text{10,4} \ \mathrm{km/h}
 $$
 
-Con la regla 1 en 60 sale casi lo mismo: $7 \times 85 / 60 \approx 10$ km/h. La componente de frente es lo que la GS pierde, a lo largo del morro, respecto a la TAS:
+Con la regla del 1 en 60 sale casi lo mismo: $7 \times 85 / 60 \approx 10$ km/h. La componente de frente es lo que la GS pierde, a lo largo del morro, respecto a la TAS:
 
 $$
 V_{frente} = TAS - GS \cdot \cos 7^\circ \approx 100 - \text{84,4} \approx \text{15,6} \ \mathrm{km/h}
@@ -127,17 +128,17 @@ El GNSS no te exime de saber navegar visualmente: el vuelo VFR se apoya en refer
 :::
 
 ::: {.callout-tip title="Regla de oro"}
-Lleva siempre una **fuente de respaldo** (backup). Si confías en una tablet, ten tu teléfono con una app de navegación cargada y, por supuesto, la carta de papel doblada y lista en el bolsillo lateral de la cabina.
+Lleva siempre una **fuente de respaldo** (*backup*). Si confías en una tableta, ten tu teléfono con una app de navegación cargada y, por supuesto, la carta de papel doblada y lista en el bolsillo lateral de la cabina.
 :::
 
 ::: {.postit}
 **Resumen del capítulo: uso del GNSS (GPS)**
 
-* **Ayuda, no sustituto**: El GPS es una herramienta fabulosa para la conciencia situacional, pero nunca debe sustituir a la navegación visual y a la carta. Las baterías fallan, las señales se pierden y los dispositivos se cuelgan.
-* **Fuentes de Error**: El GPS puede fallar por falta de satélites (necesitas 4 para posición 3D), interferencias o errores en la base de datos. Verifica siempre que el destino y las coordenadas son correctos.
-* **La DOP multiplica**: el error final es el de medida por la dilución de la precisión. Con los satélites agrupados —valles, laderas— el error crece varias veces sin ninguna alarma.
+* **Ayuda, no sustituto**: el GPS es una herramienta fabulosa para la conciencia situacional, pero nunca debe sustituir a la navegación visual y a la carta. Las baterías fallan, las señales se pierden y los dispositivos se cuelgan.
+* **Fuentes de error**: el GPS puede fallar por falta de satélites (necesitas 4 para posición 3D), interferencias o errores en la base de datos. Verifica siempre que el destino y las coordenadas son correctos.
+* **La DOP multiplica**: el error final es el de medida por la dilución de la precisión. Con los satélites agrupados (en valles o junto a laderas), el error crece varias veces sin ninguna alarma.
 * **Integridad**: EGNOS (el SBAS europeo) corrige y avisa desde satélites geoestacionarios; RAIM es la vigilancia del propio receptor, con 5 satélites para detectar un fallo y 6 para descartarlo. El *jamming* te deja sin posición; el *spoofing*, con una posición falsa.
 * **Altitud GNSS ≠ altitud del altímetro**: la del GNSS es geométrica; la del altímetro, barométrica, y depende del QNH y de la temperatura. No coinciden ni aunque el receptor corrija el geoide. Los límites de espacio aéreo y la AMA se comprueban **con el altímetro**.
-* **Backup**: Lleva siempre una carta de papel y una brújula. Si el GPS muere en medio de un vuelo de distancia, debes ser capaz de volver a casa "a la vieja usanza".
-* **Configuración**: Asegúrate de que tu datum (usualmente WGS84) y las unidades (NM, kt, m) coinciden con tu planificación y con lo que esperas ver en los instrumentos.
+* **Respaldo**: lleva siempre una carta de papel y una brújula. Si el GPS muere en medio de un vuelo de distancia, debes ser capaz de volver a casa «a la vieja usanza».
+* **Configuración**: asegúrate de que tu datum (normalmente WGS-84) y las unidades (NM, kt, m) coinciden con tu planificación y con lo que esperas ver en los instrumentos.
 :::
