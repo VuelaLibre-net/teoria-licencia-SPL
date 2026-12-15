@@ -17,6 +17,10 @@ file it was translated from (`origen-commit`). Terminology follows `en/terminolo
 
 ### Fixed
 
+* **EASA syllabus appendix, examination** — gave 10 questions and 20 minutes, the figures of EASA's
+  `AMC1 SFCL.135(c)`. In Spain the rule is AESA's AltMoC FOR-EFT-DT01, applicable from 1 July 2022:
+  12 questions and 24 minutes, and the combined paper of the four subjects goes from 40 questions in
+  80 minutes to 48 in 96.
 * **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
   “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
   audit.
@@ -133,6 +137,8 @@ file it was translated from (`origen-commit`). Terminology follows `en/terminolo
 
 ### Layout and production
 
+* **Glossary** — entries are set with a hanging indent: the term starts at the margin and the rest
+  of the entry is indented.
 * **Regulatory references** — article codes move to footnotes (cap01 to cap08), as in the Spanish
   edition.
 * **Figures in review** — the plates of the traffic circuit, the Tost weak links, PIO, crosswind
