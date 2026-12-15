@@ -13,12 +13,12 @@
 
 ## La proyección conforme de Lambert
 
-Representar una superficie esférica sobre un papel plano siempre introduce deformaciones, y cada familia de proyecciones decide qué sacrificar. Las **cilíndricas** (como la Mercator/UTM) mantienen los rumbos como líneas rectas pero deforman mucho las distancias al alejarse del ecuador; las **azimutales** proyectan sobre un plano tangente; y las **cónicas**, sobre un cono. La aviación en latitudes medias eligió la cónica conforme de **Lambert**.
+Representar una superficie esférica sobre un papel plano siempre introduce deformaciones, y cada familia de proyecciones decide qué sacrificar. Las **cilíndricas** (como la Mercator clásica) mantienen los rumbos como líneas rectas pero deforman mucho las distancias al alejarse del ecuador; las **azimutales** proyectan sobre un plano tangente; y las **cónicas**, sobre un cono. La aviación en latitudes medias eligió la cónica conforme de **Lambert**.
 
 Se la llama "conforme" porque conserva con gran fidelidad los ángulos y las formas del terreno.
 
 Para nosotros, tiene dos ventajas clave:
-* **Escala constante**: Podemos usar una regla de navegación en cualquier parte de la carta y la medida será fiable.
+* **Escala casi constante**: El cono corta la Tierra a lo largo de dos paralelos, los **paralelos estándar**, donde la escala es exacta. Entre ellos apenas varía, así que en la franja que cubre una hoja puedes usar la regla de navegación en cualquier parte y la medida será fiable.
 * **Líneas rectas**: Una línea recta trazada en esta carta se aproxima mucho a un círculo máximo (ortodrómica), que es la ruta más corta sobre la Tierra.
 
 ## Entendiendo la escala
@@ -27,9 +27,9 @@ La escala estándar que manejamos es **1:500.000**. Esto significa que cualquier
 
 Para facilitar el cálculo mental en cabina, recuerda:
 * **1 cm en la carta = 5 kilómetros** en el terreno.
-* **1 cm en la carta ≈ 2.7 Millas Náuticas (NM)**.
+* **1 cm en la carta ≈ 2,7 Millas Náuticas (NM)**.
 
-Con una simple regla de navegación medimos sobre la carta y trasladamos la distancia al terreno; la barra de escala de la @fig-09-cap03-carta-enaire permite hacerlo de un vistazo.
+Con una simple regla de navegación medimos sobre la carta y trasladamos la distancia al terreno; la barra de escala impresa en el margen de cada hoja permite hacerlo de un vistazo.
 
 De dónde salen esos dos números, para no tener que creérselos: si 1 cm en el papel son 500.000 cm reales, eso son 5.000 m, o sea 5 km. Y esos 5 km en millas náuticas:
 
@@ -91,6 +91,9 @@ Puestos a filtrar, la @tbl-09-cap03-lecturas-carta recoge las lecturas que se ha
 | 7^4^ en una cuadrícula | Altitud Mínima de Área: 7.400 ft AMSL | Es una **altitud**, no una altura: no la restes del terreno |
 | Trazo fino con marcas transversales | Tendido eléctrico | Casi invisible desde el aire; condiciona la elección de campo |
 | Aspas agrupadas | Parque eólico | Los aerogeneradores modernos superan los 200 m |
+| Triángulo junto a un nombre | Punto de notificación VFR: relleno, obligatorio; hueco, a petición | Es donde te pedirán que llames al entrar o salir de una zona controlada |
+| Símbolo de aeródromo | La leyenda de la hoja distingue civil, militar, de uso restringido y de ultraligeros | Al elegir alternativo: no todos admiten un planeador ni están siempre abiertos |
+| `RMZ` o `TMZ` junto al borde de una zona | Zona de radio obligatoria o de transpondedor obligatorio | Te exige radio o transpondedor sea cual sea la clase del espacio |
 : Lecturas de carta que se hacen en cada vuelo de travesía {#tbl-09-cap03-lecturas-carta}
 
 ::: {.callout-note title="Airmanship"}
@@ -113,10 +116,10 @@ El terreno se representa mediante **tintas hipsométricas** (cambios de color: v
 
 En cada cuadrícula de la carta (formada por paralelos y meridianos cada 30 minutos), verás un número grande acompañado de uno más pequeño en superíndice (ej: 4^7^, que se lee 4.700 ft). Es la **Altitud Mínima de Área (AMA)** (@fig-09-cap03-carta-enaire).
 
-![Carta de vuelo visual de ENAIRE del Pirineo aragonés (zona de Santa Cilia de Jaca): la cuadrícula AMA sobre terreno de alta montaña](imagenes/09-cap03-carta-enaire-ama.png){#fig-09-cap03-carta-enaire}
+![La cuadrícula AMA sobre terreno de alta montaña en una carta de vuelo visual del Pirineo aragonés *(CORREGIR: no es una carta de ENAIRE sino una imagen inventada, con las cifras AMA en subíndice, sin barra de escala y con datos aeronáuticos y topónimos falsos. Debe sustituirse por un recorte real de la carta VFR 1:500.000 de ENAIRE, hoja LE2 o LE4, con la AMA en superíndice y citando la edición y el ciclo AIRAC en el pie.)*](imagenes/09-cap03-carta-enaire-ama.png){#fig-09-cap03-carta-enaire fig-alt="Imagen que imita una carta aeronáutica de montaña sobre una mesa, con relieve sombreado, cuadrículas con cifras de altitud mínima y rótulos de espacios aéreos y aeródromos. No es una carta oficial y está pendiente de sustituir." .corregir}
 
-::: {.callout-important title="Normativa"}
-La AMA garantiza una separación mínima de **1000 pies** (o 2000 pies en zonas de alta montaña) sobre el obstáculo más alto de ese cuadrante. Es tu "red de seguridad" si pierdes la visibilidad o necesitas navegar con seguridad sobre el relieve.
+::: {.callout-warning title="Seguridad"}
+La AMA garantiza una separación mínima de **1000 pies** (o 2000 pies en zonas de alta montaña) sobre el obstáculo más alto de ese cuadrante. Es tu "red de seguridad" si pierdes la visibilidad o necesitas navegar con seguridad sobre el relieve. No es un mínimo legal: las alturas mínimas del VFR son otras, 150 m (500 ft) sobre el terreno o el obstáculo más alto en general y 300 m (1.000 ft) sobre el obstáculo más alto cuando vuelas sobre una población^[Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.5005(f).]. Volar por debajo de la AMA no es ilegal, pero te quita el margen garantizado sobre los obstáculos de la cuadrícula.
 :::
 
 ::: {.ejercicio}
@@ -143,7 +146,7 @@ Estás por encima de la AMA, con unos 345 m de sobra.
 **Resumen del capítulo: cartas aeronáuticas**
 
 * **Proyección Lambert**: Es la estándar para cartas VFR (1:500.000). Es "conforme" (mantiene las formas) y una línea recta se aproxima mucho a una ortodrómica (la ruta más corta). La escala es prácticamente constante entre los dos paralelos estándar de la proyección (la zona útil de la carta).
-* **Simbología**: Debes leer una carta con fluidez. Conoce los símbolos de obstáculos (la cifra sin paréntesis es la altitud sobre el nivel del mar —AMSL—; la que va entre paréntesis es la altura sobre el terreno —AGL—), los espacios aéreos (clases A a G) y las zonas P/R/D (prohibida, restringida, peligrosa), además de los aeródromos.
+* **Simbología**: Debes leer una carta con fluidez. Conoce los símbolos de obstáculos (la cifra sin paréntesis es la altitud sobre el nivel del mar —AMSL—; la que va entre paréntesis es la altura sobre el terreno —AGL—), los espacios aéreos (clases A a G), las RMZ y TMZ, las zonas P/R/D (prohibida, restringida, peligrosa), los puntos de notificación VFR (triángulo relleno, obligatorio; hueco, a petición) y los aeródromos.
 * **Escala**: 1:500.000 significa que 1 cm en el papel son 5 km —o 2,7 NM— en la realidad. Mide con la barra de escala impresa en la propia carta.
 * **La carta se prepara en tierra**: ruta trazada, distancias acumuladas marcadas, rumbo magnético rotulado en cada tramo y espacios aéreos rodeados.
 * **Elevaciones**: Las tintas hipsométricas (colores del terreno) te dan una idea rápida del relieve. La **Altitud Mínima de Área (AMA)** —no "cota máxima"— es el número grande en cada recuadro. Proporciona separación mínima de 1000 ft sobre el obstáculo más alto de esa zona. Es una **altitud AMSL**: se compara directamente con el altímetro en QNH y no se le resta la elevación del terreno.

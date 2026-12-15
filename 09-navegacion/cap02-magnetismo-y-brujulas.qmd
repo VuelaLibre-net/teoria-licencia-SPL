@@ -22,13 +22,13 @@ La diferencia angular entre ambos se denomina **Variación Magnética** o **Decl
 
 Y todavía hay un tercer norte: el que marca **tu** brújula, desviado del magnético por el hierro de la propia aeronave. Los tres, con las dos correcciones que los separan, en la @fig-09-cap02-tres-nortes.
 
-![Los tres nortes y las dos correcciones que los separan: la variación lleva del verdadero al magnético y el desvío, del magnético al de la brújula](imagenes/09-cap02-tres-nortes.png){#fig-09-cap02-tres-nortes width="100%"}
+![Los tres nortes y las dos correcciones que los separan: la variación lleva del verdadero al magnético y el desvío, del magnético al de la brújula](imagenes/09-cap02-tres-nortes.png){#fig-09-cap02-tres-nortes width="100%" fig-alt="Tres flechas que salen del mismo punto: el norte verdadero, vertical; el norte magnético, 3º a su izquierda (variación 3º W), y el norte de la brújula, 2º más a la izquierda (desvío 2º W), con los ángulos exagerados. Un rumbo verdadero de 100º pasa a 103º magnéticos y a 105º de brújula."}
 
 ::: {.callout-tip title="Regla de oro"}
 Para los cálculos, recuerda esta rima: **"Declinación Oeste, Rumbo Suma"** (si la variación es hacia el oeste, el rumbo magnético será mayor que el verdadero).
 :::
 
-La variación no es un dato eterno: el polo magnético se mueve, así que la carta lleva impresa la **fecha y el ritmo anual** de cambio de las isogónicas. En la Península la variación es pequeña —del orden de 1º a 3º W según la zona— y cambia unos pocos minutos de arco al año. Es lo bastante pequeña como para que muchos pilotos la ignoren en vuelos cortos, y lo bastante grande como para que un tramo largo termine varios kilómetros a un lado.
+La variación no es un dato eterno: el polo magnético se mueve, así que la carta lleva impresa la **fecha y el ritmo anual** de cambio de las isogónicas. Hoy, en la Península, la variación es muy pequeña y **cambia de signo** de oeste a este: ronda 1º W en Galicia, pasa por 0º (la línea agónica) cerca del centro y llega a unos 2º E en Cataluña y Baleares. En Canarias sigue siendo Oeste, unos 3º–4º. Las isogónicas se desplazan hacia el Este unos 6'–8' de arco al año, así que el valor se lee siempre en la carta vigente. Es lo bastante pequeña como para que muchos pilotos la ignoren en vuelos cortos, y lo bastante grande como para que un tramo largo termine varios kilómetros a un lado.
 
 ::: {.callout-warning title="Seguridad"}
 Ignorar 2º de variación en un tramo de 100 km te deja **3,5 km** fuera de ruta. Da igual si buscas un aeródromo grande; no da igual si lo que buscas es un campo concreto con el que ya contabas, o si te acerca al borde de un espacio aéreo restringido.
@@ -38,11 +38,11 @@ Ignorar 2º de variación en un tramo de 100 km te deja **3,5 km** fuera de ruta
 
 El planeador no es un entorno magnéticamente puro. Los tubos de acero del fuselaje, los altavoces de la radio y los instrumentos electrónicos generan sus propios campos magnéticos que "engañan" a la brújula. Este error local se llama **Desvío**.
 
-Para compensarlo, cada aeronave debe tener una **Tablilla de Desvíos** instalada a la vista del piloto (@fig-09-cap02-tablilla-desvios).
+No todo planeador lleva brújula: la norma de operaciones sólo la exige en el motovelero y, en el planeador puro, para el vuelo en nube o nocturno^[Reglamento de Ejecución (UE) 2018/1976, anexo II (Part-SAO), SAO.IDE.105(a)(4) y (b)(3).]. Pero casi todos la montan, y la que va instalada se compensa. Lo que queda después se anota en la **Tablilla de Desvíos**, colocada junto a la brújula a la vista del piloto (@fig-09-cap02-tablilla-desvios). La certificación la exige salvo que el desvío no llegue a 5º en ningún rumbo^[Especificaciones de certificación CS-22 de EASA, CS 22.1547.], y llevarla siempre es buena costumbre.
 
-![Ejemplo de Tablilla de Desvíos de una brújula](imagenes/09-cap02-tablilla-desvios.jpg){#fig-09-cap02-tablilla-desvios}
+![Tablilla de desvíos real de un ASK 21, en inglés: *For* es el rumbo magnético que quieres volar y *Steer*, la corrección que sumas a lo que marca la brújula. Abajo, la fecha en que se levantó y la marca de la brújula](imagenes/09-cap02-tablilla-desvios.jpg){#fig-09-cap02-tablilla-desvios fig-alt="Fotografía de la tablilla de desvíos de un ASK 21: una rejilla con los rumbos de 30 en 30 grados en las filas «For» y, escritas a mano en azul en las filas «Steer», las correcciones: cero en casi todos los rumbos, +5 en 090º y 120º y +3 en 240º. Fechada el 27/03/19."}
 
-La tablilla es específica de **ese** planeador, se levanta en tierra girando la aeronave sobre una rosa de compensación y se rehace cada vez que se instala algo que pueda alterar el campo: una radio, un ordenador, un soporte metálico. Se presenta siempre igual, con dos columnas (@tbl-09-cap02-tablilla-desvios):
+La tablilla es específica de **ese** planeador, se levanta en tierra girando la aeronave sobre una rosa de compensación y se rehace cada vez que se instala algo que pueda alterar el campo: una radio, un ordenador, un soporte metálico. Unas tablillas dan sólo la corrección, como la de la figura; otras, el número que hay que poner en la brújula, en dos columnas (@tbl-09-cap02-tablilla-desvios):
 
 | Para volar (magnético) | Pon en la brújula |
 | --- | --- |
@@ -63,7 +63,7 @@ La tablilla es específica de **ese** planeador, se levanta en tierra girando la
 La columna de la izquierda es lo que **quieres**; la de la derecha, lo que **verás**. Y ahí está la trampa de signos: si para volar 090º magnéticos hay que poner 088º en la brújula, el desvío es de **2º E** y **resta**. Lo mismo que la variación: al pasar de magnético a brújula, el Este resta y el Oeste suma.
 
 ::: {.callout-note title="Airmanship"}
-Los desvíos de una tablilla sana varían **poco y suavemente** de un rumbo al siguiente: aquí van de +3º a −3º describiendo una curva, porque el campo que los produce es el mismo y sólo cambia su orientación respecto a la brújula. Un salto brusco entre dos filas contiguas, o desvíos de más de 10º, no son un dato: son un aviso de que la tablilla está mal copiada, caducada o de que alguien ha metido hierro en la cabina desde que se levantó.
+Los desvíos de una tablilla sana varían **poco y suavemente** de un rumbo al siguiente: aquí van de +3º a −3º describiendo una curva, porque el campo que los produce es el mismo y sólo cambia su orientación respecto a la brújula. Un salto brusco entre dos filas contiguas, o desvíos de más de 10º, no son un dato: son un aviso de que la tablilla está mal copiada, caducada o de que alguien ha metido hierro en la cabina desde que se levantó. Los 10º no son una cifra al azar: es lo más que se le permite a una brújula compensada en vuelo nivelado, o 15º con la radio transmitiendo o el motor en marcha^[CS 22.1327(b).].
 :::
 
 ::: {.ejercicio}
@@ -90,7 +90,7 @@ Dos observaciones prácticas. La tablilla se interpola a ojo entre filas, porque
 
 La brújula magnética solo es totalmente fiable cuando volamos en línea recta, nivelados y a velocidad constante. En cualquier otro estado, sufre errores debidos al "dip" magnético (la inclinación de las líneas de fuerza hacia el suelo).
 
-Conviene entender de dónde salen, porque así no hay que memorizar cuatro casos sueltos. El campo magnético terrestre no es horizontal salvo en el ecuador magnético: en nuestras latitudes **se hunde hacia el suelo** unos 60º. La rosa de la brújula, que flota y sólo puede girar en su plano, tiende a inclinarse siguiendo esa componente vertical. Para evitarlo, el fabricante cuelga el peso de la rosa **por debajo** del punto de suspensión. Y ese peso descolgado es justo lo que reacciona a cualquier aceleración, sea la de un viraje o la de cambiar de velocidad. Los dos errores que vienen ahora son la misma cosa vista de dos maneras.
+Conviene entender de dónde salen, porque así no hay que memorizar cuatro casos sueltos. El campo magnético terrestre no es horizontal salvo en el ecuador magnético: en nuestras latitudes **se hunde hacia el suelo** unos 60º. Todo lo que sigue vale para el **Hemisferio Norte**, que es donde volamos: en el Sur el campo apunta hacia arriba y los dos errores se invierten. La rosa de la brújula, que flota y sólo puede girar en su plano, tiende a inclinarse siguiendo esa componente vertical. Para evitarlo, el fabricante cuelga el peso de la rosa **por debajo** del punto de suspensión. Y ese peso descolgado es justo lo que reacciona a cualquier aceleración, sea la de un viraje o la de cambiar de velocidad. Los dos errores que vienen ahora son la misma cosa vista de dos maneras.
 
 ### Errores de viraje
 
@@ -105,18 +105,20 @@ Al virar hacia el **Norte**, detén el viraje antes de que la brújula llegue al
 Al virar hacia el **Sur**, deja que la brújula pase del 180 antes de nivelar (**SI** pásate).
 :::
 
-¿Cuánto es «antes» y cuánto es «pasarse»? La regla práctica clásica dice que el adelanto o el retraso es **del orden de la latitud del lugar**. Volando en la Península, a unos 40º de latitud, eso significa unos 40 grados: no es un matiz, es casi medio cuadrante. Es una aproximación, y basta: la brújula no es el instrumento con el que se afina un rumbo, es con el que se comprueba.
+¿Cuánto es «antes» y cuánto es «pasarse»? La regla práctica clásica dice que el adelanto o el retraso es **del orden de la latitud del lugar**. Volando en la Península, a unos 40º de latitud, eso significa unos 40 grados: no es un matiz, es casi medio cuadrante. El error crece con el alabeo: en un viraje suave de navegación se queda en unos 30º–35º, y en una térmica cerrada la brújula no sirve para nada. Es una aproximación, y basta: la brújula no es el instrumento con el que se afina un rumbo, es con el que se comprueba.
 
 ::: {.ejercicio}
 **Ejercicio 2.2 — Nivelar en el rumbo correcto.**
 
 Vuelas rumbo **090º** sobre la meseta castellana (**40º N** aproximadamente) y quieres virar por la izquierda hasta **360º**. (a) ¿En qué lectura de brújula empiezas a nivelar? (b) Y si desde 090º viraras por la derecha hasta **180º**, ¿en qué lectura?
 
-**Solución.** (a) Viras **hacia el Norte**, así que la brújula **se queda atrás**: cuando marque 360 ya te habrás pasado. Hay que nivelar antes, y «antes» es del orden de la latitud, unos 40º. Virando por la izquierda desde 090º, los números **bajan** (090 → 060 → 030 → 360), así que empiezas a nivelar cuando la brújula marque unos:
+**Solución.** (a) Viras **hacia el Norte**, así que la brújula **se queda atrás**: cuando marque 360 ya te habrás pasado. Hay que nivelar antes, y «antes» es del orden de la latitud, unos 40º. Virando por la izquierda desde 090º, los números **bajan** (090 → 060 → 040 → 030 → 360), así que la lectura que llega **antes** de 360 es:
 
 $$
-360 - 40 = \mathbf{320^\circ}
+000 + 40 = \mathbf{040^\circ}
 $$
+
+En la práctica, entre 035º y 040º, según el alabeo. Compruébalo con el mnemotécnico: si esperaras a ver 320º en la brújula, ya habrías pasado el Norte.
 
 (b) Viras **hacia el Sur**, y ahí la brújula **se adelanta**: marcará 180 antes de que lo estés. Hay que dejarla pasar unos 40º. Virando por la derecha desde 090º los números suben, así que nivelas cuando marque unos:
 
@@ -148,6 +150,6 @@ Los dos errores se resumen en una frase: **la brújula sólo dice la verdad cuan
 * **Norte Verdadero vs Magnético**: La brújula apunta al Norte Magnético, que no coincide con el Geográfico (Verdadero). La diferencia es la **Variación (o Declinación)**. Regla: "Declinación Oeste, Rumbo Suma".
 * **Desvío**: El propio avión tiene campos magnéticos (tubos de acero, radios) que afectan a la brújula. Este error es el **Desvío** y se corrige con la tablilla de desvíos de la cabina, que se lee «para volar X, pon Y» y es específica de esa aeronave.
 * **Errores de la Brújula**: La brújula solo dice la verdad en vuelo recto y nivelado (y no acelerado). Los dos errores dinámicos salen de lo mismo: el peso de la rosa cuelga bajo su suspensión para contrarrestar la inclinación del campo, y ese peso reacciona a cualquier aceleración.
-* **Error de Viraje**: Al virar al Norte, la brújula se queda atrás (vas corto: NO te pases); al Sur se adelanta (déjala pasar: SÍ te pasas). La magnitud es del orden de la **latitud del lugar**: unos 40º en España.
+* **Error de Viraje**: En el Hemisferio Norte, al virar al Norte la brújula se queda atrás (vas corto: NO te pases); al Sur se adelanta (déjala pasar: SÍ te pasas). La magnitud es del orden de la **latitud del lugar**, unos 40º en España, y crece con el alabeo.
 * **Error de Aceleración**: Al acelerar en rumbos E/W, marca viraje al Norte; al frenar, al Sur (regla **ANDS**: **Accelerate North, Decelerate South**).
 :::

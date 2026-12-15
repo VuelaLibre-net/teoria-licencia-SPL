@@ -18,6 +18,42 @@ rompe la compilación.
 
 ### Corregido
 
+* **cap02, Ejercicio 2.2(a)** — virando por la izquierda desde 090º hacia el Norte, mandaba
+  nivelar con la brújula en 320º, que es haberse pasado: la lectura que llega antes de 360 es
+  040º (entre 035º y 040º, según el alabeo). Hallazgo TEC-01 de la auditoría del libro 09 de
+  diciembre de 2026.
+* **cap02, variación en la Península, y figura de los tres nortes** — decía «1º a 3º W», un dato
+  de hace veinte años. Hoy va de unos 1º W en Galicia a unos 2º E en Cataluña y Baleares, con la
+  línea agónica cerca del centro; en Canarias, 3º–4º W. En la figura, el rótulo de la variación
+  ya no pisa la flecha. Hallazgo TEC-02.
+* **cap02, figura de la tablilla de desvíos** — era una tablilla en alemán que no casaba con la
+  tabla del texto y tenía un salto de +9º entre dos filas. La sustituye la fotografía de la
+  tablilla real de un ASK 21, con pie que explica cómo se lee, y el texto ya no dice que todas se
+  presentan en dos columnas. Hallazgo COH-02.
+* **cap03, figura de la carta AMA** — no es una carta de ENAIRE, sino una imagen inventada: cifras
+  AMA en subíndice, sin barra de escala y con datos y topónimos falsos. Queda marcada «EN
+  REVISIÓN» hasta que la sustituya un recorte real de la carta VFR 1:500.000, y el texto ya no
+  remite a su barra de escala, sino a la que trae cada hoja en el margen. Hallazgo TEC-03.
+* **cap04, cadena de rumbos, resumen y Anki** — la variación se aplicaba a la trayectoria
+  (`MH = TC ± VAR`), cuando se aplica al rumbo: `MH = TH + VAR_W` o `MH = TH − VAR_E`. En el
+  resumen, TC es la trayectoria verdadera, no el «rumbo verdadero». Hallazgo COH-01.
+* **cap04, cara del viento del computador** — la figura dibujaba los arcos de TAS como círculos
+  centrados en el ojal, lo que no permite leer ninguna velocidad suelo. Se rehace con la regleta,
+  sus arcos y sus radiales de deriva, y con los datos del triángulo de velocidades (GS 78 km/h,
+  WCA 13º). Los pasos fijan el método de la marca arriba. Hallazgo TEC-04.
+* **cap04, velocidad suelo y resumen** — el ángulo α se mide desde la trayectoria, no desde el
+  rumbo, y `GS ≈ TAS ± V·cos α` es una aproximación que vale con derivas pequeñas: la exacta lleva
+  `TAS·cos(WCA)`. En el Ejercicio 4.6, con 15º de deriva, la GS real es de unos 58 kt y el ETE de
+  unos 44 min. Hallazgo TEC-05.
+* **cap01, Ejercicio 1.1** — prometía un préstamo de minutos en la resta de latitudes y las
+  cifras no lo pedían. Ahora va de 41º 12' N a 39º 54' N: 1º 18', 78 NM. Hallazgo PED-01.
+* **cap02, brújula, tablilla y errores dinámicos, Glosario y Anki** — se añade cuándo es obligatoria
+  la brújula (Part-SAO), cuándo la tablilla (CS-22, salvo desvío menor de 5º) y el máximo de 10º,
+  o 15º con radio o motor, de una brújula compensada. Los errores de viraje y aceleración se dan
+  para el Hemisferio Norte, y su magnitud depende del alabeo. Hallazgo NOR-04.
+* **cap03, proyecciones y recuadro de la AMA** — la carta VFR no es UTM; la Lambert se presenta con
+  sus dos paralelos estándar. El recuadro de la AMA pasa a ser de seguridad y la distingue de los
+  mínimos VFR sobre el terreno (SERA.5005(f)). Hallazgo TEC-07.
 * **cap07, recuadro de normativa del plan de vuelo, y Anki** — el servicio de control al VFR se da
   en clases C y D, porque la B no se usa en España; la clase E por sí sola no exige plan de vuelo,
   radio ni autorización, pero sí una FPMZ, una RMZ o una TMZ. Como el glosario del FPL, hallazgo

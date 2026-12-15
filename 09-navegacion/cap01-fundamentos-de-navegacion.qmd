@@ -25,7 +25,7 @@ Esta red de paralelos y meridianos (@fig-09-cap01-coordenadas) nos permite situa
 Recuerda siempre esta equivalencia fundamental: **1 minuto de latitud equivale a 1 milla náutica**. No es una casualidad: la milla náutica se definió precisamente como la longitud del minuto de arco de meridiano, y hoy vale 1852 m exactos. Esto te permite calcular distancias directamente sobre los meridianos de una carta aeronáutica.
 :::
 
-![La red de paralelos y meridianos: los paralelos miden la latitud desde el ecuador y los meridianos la longitud desde Greenwich](imagenes/09-cap01-coordenadas.png){#fig-09-cap01-coordenadas width="100%"}
+![La red de paralelos y meridianos: los paralelos miden la latitud desde el ecuador y los meridianos la longitud desde Greenwich](imagenes/09-cap01-coordenadas.png){#fig-09-cap01-coordenadas width="100%" fig-alt="Esfera terrestre con su red de paralelos y meridianos: el ecuador resaltado en verde como latitud 0º, el meridiano de Greenwich en rojo como longitud 0º, y rótulos que indican que los paralelos miden la latitud de 0º a 90º N o S y los meridianos la longitud de 0º a 180º E o W. Ejemplo de posición: 41º 06' 30'' N, 004º 33' 45'' W."}
 
 ### Cómo se escriben y se leen
 
@@ -38,17 +38,17 @@ Pasar de uno a otro es dividir los segundos entre 60: 30" son 0,50'; 45" son 0,7
 
 La equivalencia entre el minuto de latitud y la milla náutica no es un truco de memoria: sale de la propia definición de la unidad (@fig-09-cap01-minuto-de-latitud). Y por eso mismo **no se traslada a la longitud**, cuyos meridianos convergen hacia los polos.
 
-![El minuto de arco de meridiano define la milla náutica. Sobre un paralelo la equivalencia no vale: a 41º de latitud, un minuto de longitud son 0,75 NM](imagenes/09-cap01-minuto-de-latitud.png){#fig-09-cap01-minuto-de-latitud width="100%"}
+![El minuto de arco de meridiano define la milla náutica. Sobre un paralelo la equivalencia no vale: a 41º de latitud, un minuto de longitud son 0,75 NM](imagenes/09-cap01-minuto-de-latitud.png){#fig-09-cap01-minuto-de-latitud width="100%" fig-alt="Corte de la Tierra por un meridiano: un ángulo de un minuto en el centro abarca en la superficie un arco de una milla náutica, que es un minuto de latitud. Una línea discontinua roja marca el paralelo de 41º N, más corto que el ecuador, sobre el que un minuto de longitud vale sólo 0,75 NM."}
 
 ::: {.ejercicio}
 **Ejercicio 1.1 — Distancia sobre un meridiano.**
 
-Dos puntos están sobre el **mismo meridiano**: el primero en **41º 30' N** y el segundo en **40º 12' N**. ¿Qué distancia hay entre ellos, en millas náuticas y en kilómetros?
+Dos puntos están sobre el **mismo meridiano**: el primero en **41º 12' N** y el segundo en **39º 54' N**. ¿Qué distancia hay entre ellos, en millas náuticas y en kilómetros?
 
-**Solución.** Sobre un mismo meridiano sólo cambia la latitud, así que basta restar. Como el segundo tiene menos minutos que el primero, tomamos prestado un grado (60 minutos):
+**Solución.** Sobre un mismo meridiano sólo cambia la latitud, así que basta restar. Como el segundo tiene más minutos que el primero (54 frente a 12), tomamos prestado un grado del primero, que son 60 minutos: 41º 12' se escribe 40º 72'. Ahora sí se resta columna a columna:
 
 $$
-41^\circ 30' - 40^\circ 12' = 1^\circ 18' = 60 + 18 = 78'
+40^\circ 72' - 39^\circ 54' = 1^\circ 18' = 60 + 18 = 78'
 $$
 
 Y como **un minuto de latitud es una milla náutica**, la distancia son **78 NM**. En kilómetros:
@@ -82,10 +82,10 @@ Cruzar husos horarios y arrastrar los cambios de hora estacionales sería un lí
 También lo conocemos como **Hora Zulu (Z)**. Es la hora en el meridiano 0º (Greenwich). Cuando recibes un METAR o un NOTAM, la hora siempre vendrá en formato Zulu.
 
 ::: {.callout-important title="Normativa"}
-**SAO.IDE.105** exige que todo planeador lleve un medio para medir y mostrar la hora en horas y minutos. Llévalo ajustado a UTC o ten clara la diferencia horaria del día (en España, +1h en invierno y +2h en verano respecto a UTC).
+**SAO.IDE.105** exige que todo planeador lleve un medio para medir y mostrar la hora en horas y minutos. Llévalo ajustado a UTC o ten clara la diferencia horaria del día (en la Península, Baleares, Ceuta y Melilla, +1 h en invierno y +2 h en verano respecto a UTC; en Canarias, +0 h y +1 h).
 :::
 
-La conversión no tiene misterio, pero se equivoca a diario: la hora local peninsular es **UTC + 1 en invierno y UTC + 2 en verano**, así que para pasar de local a Zulu **se resta**. Un despegue a las 12:30 hora local de julio son las 10:30 Z. En Canarias la diferencia es una hora menos.
+La conversión no tiene misterio, pero se equivoca a diario: la hora local peninsular es **UTC + 1 en invierno y UTC + 2 en verano**, así que para pasar de local a Zulu **se resta**. Un despegue a las 12:30 hora local de julio son las 10:30 Z. En Canarias la diferencia es una hora menos: UTC + 0 en invierno y UTC + 1 en verano.
 
 ::: {.callout-warning title="Seguridad"}
 El error clásico no es la suma: es aplicar el signo al revés y creerse que te queda una hora más de luz. Comprueba la conversión con un dato que ya conozcas —la hora del último parte meteorológico, por ejemplo— antes de fiarte de ella para decidir si sales.
@@ -170,5 +170,5 @@ Restando el margen de 30 minutos, debes estar en tierra a las **22:12 hora local
 * **Ortodrómica vs Loxodrómica**: La Ortodrómica es la distancia más corta (círculo máximo) pero cambia de rumbo continuamente. La Loxodrómica mantiene el rumbo constante (corta a los meridianos igual) pero es más larga. En distancias de planeador, la diferencia es despreciable.
 * **El Tiempo**: En aviación usamos UTC (Universal Time Coordinated) o "Zulu" para evitar confusiones con los husos horarios locales y cambios de hora. En la Península, local = UTC + 1 en invierno y UTC + 2 en verano; para pasar de local a Zulu, **se resta**.
 * **Orto y ocaso no son la noche**: el ocaso es el sol en el horizonte; la noche empieza al acabar el crepúsculo civil, con el sol 6º por debajo. Las horas oficiales están en el AIP-España (GEN 2.7).
-* **Unidades**: Acostúmbrate a pensar en Millas Náuticas (NM) y Nudos (kts). Son el estándar internacional y facilitan los cálculos mentales (1 grado de latitud = 60 NM). De km/h a nudos, **quita la mitad y suma un 8 %**; al revés, **dobla y quita un 8 %**. 1.000 ft son 305 m.
+* **Unidades**: Acostúmbrate a pensar en millas náuticas (NM) y nudos (kt). Son el estándar internacional y facilitan los cálculos mentales (1 grado de latitud = 60 NM). De km/h a nudos, **quita la mitad y suma un 8 %**; al revés, **dobla y quita un 8 %**. 1.000 ft son 305 m.
 :::
