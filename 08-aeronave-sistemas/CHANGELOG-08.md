@@ -197,6 +197,9 @@ rompe la compilación.
   las alas remite al AFM y el paso 3 del PCC sin «no solo… sino». Capítulo 8: el recuadro de
   normativa, con la excepción de los vuelos locales en párrafo propio; sin paréntesis anidados en
   las velocidades del AFM; «masa» en vez de «peso», y el resumen sin la cita y con «el planeador».
+  Capítulo 9: en listas las condiciones de la prórroga del ARC, las exclusiones del
+  piloto-propietario y quién decide aplazar un defecto; el emisor del ARC en dos frases; el título
+  de AD y SB ya no llama obligatorios a los boletines; el resumen sin la cita.
 
 ## [1.0-rc.2] — 21 de noviembre de 2026
 
