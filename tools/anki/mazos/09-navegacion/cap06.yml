@@ -21,7 +21,11 @@ tarjetas:
   - id: satelites-necesarios
     tipo: basica
     anverso: ¿Cuántos satélites hacen falta para una posición **3D**?
-    reverso: "**Cuatro.**"
+    reverso: |
+      **Cuatro.**
+
+      Con tres sólo puede situarte en el mapa dando por buena una altitud
+      supuesta: el cuarto resuelve el error del reloj del receptor.
 
   - id: fuentes-de-error-gnss
     tipo: basica
@@ -47,6 +51,36 @@ tarjetas:
     reverso: |
       **La del GNSS es geométrica sobre el elipsoide; la del altímetro es
       barométrica.**
+
+      Aunque el receptor corrija el geoide (unos 50 m en la Península), el
+      altímetro depende del QNH y de la temperatura real frente a la ISA: un
+      día caluroso, a 3.000 m, la diferencia puede pasar de 150 m.
+
+  - id: egnos-sbas
+    tipo: basica
+    anverso: ¿Qué es **EGNOS**?
+    reverso: |
+      **El sistema europeo de aumentación por satélite (SBAS).**
+
+      Envía desde satélites geoestacionarios correcciones y avisos de
+      integridad que mejoran la precisión de los receptores compatibles.
+
+  - id: raim-satelites
+    tipo: basica
+    anverso: ¿Qué es **RAIM** y cuántos satélites necesita?
+    reverso: |
+      **La vigilancia de integridad que hace el propio receptor: 5 satélites
+      para detectar que uno falla y 6 para identificarlo y descartarlo.**
+
+  - id: jamming-spoofing
+    tipo: basica
+    anverso: ¿Qué diferencia hay entre *jamming* y *spoofing*?
+    reverso: |
+      **El *jamming* tapa la señal con ruido y el receptor pierde la posición;
+      el *spoofing* emite señales falsas y el receptor da una posición
+      equivocada como si fuera buena.**
+
+      El segundo es el más traicionero: no hay alarma.
 
   - id: con-que-se-comprueba-el-espacio-aereo
     tipo: basica
@@ -108,7 +142,7 @@ tarjetas:
 #     **Backup**: Lleva siempre una carta de papel y una brújula. Si el GPS muere en medio de un
 #     vuelo de distancia, debes ser capaz de volver a casa "a la vieja usanza".
 #  [6]
-#     **Configuración**: Asegúrate de que tu datum (usualmente WGS84) y las unidades (NM, kts, m)
+#     **Configuración**: Asegúrate de que tu datum (usualmente WGS84) y las unidades (NM, kt, m)
 #     coinciden con tu planificación y con lo que esperas ver en los instrumentos.
 #
 # RECUADROS (3)

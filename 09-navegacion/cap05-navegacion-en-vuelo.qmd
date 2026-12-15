@@ -41,7 +41,7 @@ Elige puntos de comprobación que sean **inconfundibles y estén en tu ruta**: u
 
 Un planeador navega con una restricción que ningún avión tiene: cada kilómetro se paga con altura. Saber **hasta dónde alcanzas desde donde estás** convierte el mapa en algo distinto de lo que ve un piloto de motor. Alrededor de tu posición hay un círculo —el **cono de alcance**, o cono de planeo— y sólo lo que cae dentro es materia de decisión. Si el destino está dentro, sigues; si está fuera, la ruta se replantea: térmica, desvío o campo.
 
-Aquí lo tratamos como lo que es para la navegación, **un radio sobre la carta**. El seguimiento del planeo final, el punto de no retorno y la lectura de la polar pertenecen al rendimiento y se estudian en el **Libro 7 — Planificación y Rendimiento de Vuelo**, capítulo 5.
+Aquí lo tratamos como lo que es para la navegación, **un radio sobre la carta**. El seguimiento del planeo final, el punto de no retorno y la lectura de la polar pertenecen al rendimiento y se estudian en el **Libro 7 — Planificación y Rendimiento de Vuelo**: la polar, en el capítulo 2, y el planeo final, en el 5.
 
 El alcance en aire en calma es inmediato: la **fineza** (coeficiente de planeo, L/D) dice cuántos metros avanzas por cada metro que desciendes.
 
@@ -51,15 +51,15 @@ $$
 
 Con 1.000 m de altura sobre el campo y una fineza de 30, alcanzas 30.000 m, o sea 30 km. Ese radio, dibujado alrededor de tu posición, es el **cono de planeo**.
 
-El viento lo deforma, y mucho. La distancia recorrida sobre el suelo cambia en la misma proporción que la velocidad suelo:
+El viento lo cambia, y mucho. A TAS constante, el planeo dura lo mismo hacia cualquier lado, y durante ese tiempo la masa de aire entera se mueve con el viento. Por eso el círculo conserva su radio y **se desplaza a favor del viento**. En la línea del viento, la distancia recorrida sobre el suelo cambia en la misma proporción que la velocidad suelo:
 
 $$
 D_{real} = h \cdot (L/D) \cdot \frac{GS}{TAS}
 $$
 
-Con esos mismos 30 km de alcance teórico, volando a 90 km/h de TAS, un viento de 30 km/h en cara te deja en 20 km, y el mismo viento en cola te lleva a 40 km. El cono deja de ser un círculo y se convierte en un óvalo desplazado a favor del viento (@fig-09-cap05-cono-de-alcance).
+Con esos mismos 30 km de alcance teórico, volando a 90 km/h de TAS, el planeo dura 20 minutos, y un viento de 30 km/h se lleva el aire 10 km en ese tiempo. En cara te deja en 20 km; en cola te lleva a 40 km; y de costado te quedas en 28,3 km, porque parte de la velocidad se gasta en corregir la deriva. Sólo ganas alcance a favor del viento (@fig-09-cap05-cono-de-alcance). Si además adaptas la velocidad al viento, como se ve en el Libro 7, la figura deja de ser un círculo exacto, pero de costado sigue sin pasar de los 30 km del aire en calma.
 
-![El cono de alcance con viento: el círculo de aire en calma se encoge contra el viento y se estira a favor, en la proporción entre velocidad suelo y TAS](imagenes/09-cap05-cono-de-alcance.png){#fig-09-cap05-cono-de-alcance width="100%"}
+![El cono de alcance con viento: a TAS constante, el círculo de aire en calma conserva su radio y se desplaza a favor del viento lo que el aire recorre durante el planeo](imagenes/09-cap05-cono-de-alcance.png){#fig-09-cap05-cono-de-alcance width="100%" fig-alt="Dos círculos de 30 km de radio. El de aire en calma, discontinuo, está centrado en la posición del planeador; el de viento, verde, está desplazado 10 km a favor de un viento de 30 km/h. Desde la posición, el círculo verde queda a 20 km contra el viento, a 40 km a favor y a 28,3 km de costado."}
 
 ::: {.callout-warning title="Seguridad"}
 La fineza del manual se mide en aire en calma y en vuelo rectilíneo estabilizado. El aire real entre térmicas **desciende**, y ese descenso se suma al tuyo. Planifica siempre con una fineza degradada —muchos pilotos usan la mitad de la nominal— y **llega con altura sobrante**: 300 m sobre el campo es un mínimo razonable para tener tiempo de organizar el circuito.
@@ -146,15 +146,15 @@ El cruce de esas dos líneas de posición fija tu posición con bastante certeza
 
 Las dos líneas deben cortarse lo más **perpendicularmente** posible (@fig-09-cap05-triangulacion). Dos referencias casi paralelas se cruzan en un ángulo muy abierto y el punto de corte se vuelve impreciso: un pequeño error en cualquiera de las dos desplaza la posición varios kilómetros a lo largo de la línea.
 
-![Dos líneas de posición fijan un punto, pero la calidad del punto depende del ángulo con que se cortan: cuanto más abierto, más se estira la incertidumbre a lo largo de la línea](imagenes/09-cap05-triangulacion.png){#fig-09-cap05-triangulacion width="100%"}
+![Dos líneas de posición fijan un punto, pero la calidad del punto depende del ángulo con que se cortan: cuanto más abierto, más se estira la incertidumbre a lo largo de la línea](imagenes/09-cap05-triangulacion.png){#fig-09-cap05-triangulacion width="100%" fig-alt="Dos cruces de líneas de posición. A la izquierda, una carretera y un río que se cortan casi en ángulo recto, con una zona de incertidumbre pequeña: posición fiable. A la derecha, dos líneas que se cortan con un ángulo muy cerrado, con una zona de incertidumbre alargada a lo largo de ellas: posición imprecisa."}
 
 ## El error deliberado
 
 Buscar un punto pequeño volando exactamente hacia él tiene un problema: cuando llegas a la zona y no lo ves, no sabes si está a tu izquierda o a tu derecha. Y con la mitad de probabilidades de equivocarte, gastas altura buscando en el lado que no era.
 
-La solución clásica se llama **error deliberado** (*deliberate error* o *dog-leg*): en vez de apuntar al punto, apuntas **claramente a un lado** —diez o quince grados bastan— hacia una referencia lineal que pase por él: una carretera, un río, una vía. Al llegar a esa línea ya no hay duda de hacia dónde girar, porque sabes con certeza de qué lado estás (@fig-09-cap05-error-deliberado). Se vuela un poco más y se llega seguro.
+La solución clásica se llama **error deliberado** (en inglés, *aiming off*): en vez de apuntar al punto, apuntas **claramente a un lado** —diez o quince grados bastan— hacia una referencia lineal que pase por él: una carretera, un río, una vía. Al llegar a esa línea ya no hay duda de hacia dónde girar, porque sabes con certeza de qué lado estás (@fig-09-cap05-error-deliberado). Se vuela un poco más y se llega seguro.
 
-![El error deliberado: apuntando a propósito a un lado, al cortar la referencia lineal se sabe con certeza hacia dónde girar](imagenes/09-cap05-error-deliberado.png){#fig-09-cap05-error-deliberado width="100%"}
+![El error deliberado: apuntando a propósito a un lado, al cortar la referencia lineal se sabe con certeza hacia dónde girar](imagenes/09-cap05-error-deliberado.png){#fig-09-cap05-error-deliberado width="100%" fig-alt="Desde la salida, la ruta directa a un objetivo pequeño junto a una referencia lineal deja la duda de hacia qué lado girar al llegar. La ruta con error deliberado apunta a propósito a un lado del objetivo, corta la referencia y gira por ella hacia el objetivo sin dudar."}
 
 ::: {.callout-tip title="Regla de oro"}
 El error deliberado cambia **una duda por un rodeo**. Es un buen trato casi siempre, y sobre todo cuando el punto que buscas es un aeródromo pequeño, el terreno es monótono y te queda poca altura para exploraciones.
@@ -195,8 +195,8 @@ Decide el desvío **con altura**, no cuando ya no te quede otra. Una decisión t
 ::: {.postit}
 **Resumen del capítulo: navegación en vuelo**
 
-* **Referencias Visuales**: Usa objetos grandes, lineales y con contraste (ríos, autopistas, líneas de costa). Oriente la carta siempre en el sentido del vuelo (lo que ves a la derecha en el suelo, a la derecha en el papel). Fija la posición cada 10-15 minutos.
-* **Cono de alcance**: $D = h \cdot (L/D)$, corregido por viento con el factor $GS/TAS$. Descuenta primero el margen de llegada de la altura. Planifica con fineza degradada: el aire entre térmicas desciende y se suma a tu descenso.
+* **Referencias Visuales**: Usa objetos grandes, lineales y con contraste (ríos, autopistas, líneas de costa). Orienta la carta siempre en el sentido del vuelo (lo que ves a la derecha en el suelo, a la derecha en el papel). Fija la posición cada 10-15 minutos.
+* **Cono de alcance**: $D = h \cdot (L/D)$, corregido por viento con el factor $GS/TAS$. Con viento, el círculo se desplaza a favor: pierdes alcance de cara y de costado. Descuenta primero el margen de llegada de la altura. Planifica con fineza degradada: el aire entre térmicas desciende y se suma a tu descenso.
 * **Triangulación**: No te fíes de una sola referencia. Cruza al menos dos "líneas de posición" (ej. el cruce de una carretera y el eje de una montaña) para saber dónde estás con certeza. Cuanto más perpendiculares se corten, mejor.
 * **Error deliberado**: para encontrar un punto pequeño, apunta a propósito a un lado hacia una referencia lineal. Al llegar sabes con certeza hacia dónde girar.
 * **Incertidumbre de Posición**: Si te pierdes, NO SIGAS VOLANDO A CIEGAS. Mantén el rumbo, busca referencias grandes, confía en tu estima inicial y, si es necesario, vuela hacia un lugar conocido (un río, una costa) o aterriza con seguridad antes de quedarte sin altura.
