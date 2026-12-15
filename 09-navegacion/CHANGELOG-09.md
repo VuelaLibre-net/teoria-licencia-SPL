@@ -114,7 +114,8 @@ rompe la compilación.
 * **Redacción del libro** — repaso de la prosa capítulo a capítulo, sin cambiar contenido. Las
   referencias de artículo pasan a notas al pie. Capítulo 1: el reloj de Part-SAO, la definición
   de noche de SERA y la habilitación nocturna de TMG, a nota; minúsculas en ecuador, paralelos y
-  milla náutica; millares con punto.
+  milla náutica; millares con punto. Capítulo 2: comillas españolas, minúsculas en norte,
+  variación, desvío y tablilla, y el mnemotécnico del viraje con su «SÍ» acentuado y en lista.
 * **Reconocimientos (preliminares)** — se explica qué significa la marca ✓: quien la lleva ha
   revisado el libro con criterio de instructor, lo que no certifica cada afirmación técnica ni
   normativa. La frase de los autores de los manuales clásicos se separa de la lista de revisores.
