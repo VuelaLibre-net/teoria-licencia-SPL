@@ -18,6 +18,15 @@ rompe la compilación.
 
 ### Corregido
 
+* **cap04, cap07 y cap08, figuras** — se sustituyen tres figuras de la auditoría de diciembre de
+  2026: el PIO, ahora en la recogida y la toma en lugar del despegue; el vaciado asimétrico del
+  lastre, con el ala cargada caída, su alerón bajado y palanca y pedal hacia el ala ligera
+  (TEC-08); y el aterrizaje con paracaídas, ahora un diagrama de los cinco puntos de contacto del
+  PLF. Siguen «EN REVISIÓN», sin sustituir, el circuito estándar (cap04) y el viento cruzado
+  (cap06).
+* **cap04, figura del resbale** — se retira: mostraba los errores de coordinación en viraje, no el
+  resbale intencionado en la aproximación que explica el texto. Pasa al libro 05, cap04, donde se
+  enseña la coordinación (TEC-10).
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.

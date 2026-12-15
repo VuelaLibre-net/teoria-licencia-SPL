@@ -3,10 +3,10 @@ schema: 1
 figura: 06-cap08-paracaidas.jpeg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-14"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap08-uso-y-aterrizaje-con-paracaidas-de-emergencia.qmd, «Posición de aterrizaje estándar»"
     licencia: "texto propio"
@@ -15,8 +15,8 @@ restricciones:
   - piernas juntas, rodillas flexionadas
   - el piloto con arnés y paracaídas
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -66,3 +66,8 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 ## Edición inglesa
 
 Labels «legs together, knees bent», «1 feet», «2 calf», «3 thigh», «4 hip», «5 shoulder».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.
