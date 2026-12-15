@@ -12,7 +12,7 @@
 > * **La gestión de la energía en vuelo**: amperios-hora, consumos y el efecto del frío.
 > * **La protección del sistema**: fusibles y disyuntores.
 
-El planeador vuela sin motor, pero no sin electricidad. La radio, el transpondedor, el FLARM y los variómetros electrónicos necesitan una fuente de energía fiable. En vuelos largos, gestionar la batería es tan importante como gestionar el combustible en un avión a motor.
+La radio, el transpondedor, el FLARM y los variómetros electrónicos necesitan una fuente de energía fiable. En vuelos largos, gestionar la batería es tan importante como gestionar el combustible en un avión a motor.
 
 ## Tipos de baterías
 
@@ -39,10 +39,10 @@ Con cualquiera de las dos, un cortocircuito sin fusible puede quemar el cableado
 
 La batería suele ir en la sección central del fuselaje, detrás del piloto, o en un compartimento del morro (para ayudar al centrado).
 
-Por su densidad de peso, su fijación es un punto crítico de inspección. Una batería mal sujeta se convierte en un proyectil mortal en un aterrizaje brusco o un accidente.
+Concentra mucha masa en muy poco volumen, así que su fijación es un punto crítico de inspección. Una batería mal sujeta se convierte en un proyectil mortal en un aterrizaje brusco o un accidente.
 
 ::: {.callout-important title="Normativa"}
-**CS 22.561(d)** exige que la estructura de soporte retenga cualquier masa que pueda lesionar a un ocupante si se suelta en un aterrizaje de emergencia, soportando las fuerzas de inercia últimas de **CS 22.561(b)(1)**: 15 g hacia delante, 9 g hacia abajo, 7,5 g hacia arriba y 6 g lateral. No sujetes nunca la batería con gomas elásticas ni montajes improvisados: usa los soportes o cinchas aprobados por el fabricante y comprueba su firmeza en cada inspección prevuelo.
+La certificación exige que la estructura de soporte retenga cualquier masa que pueda lesionar a un ocupante si se suelta en un aterrizaje de emergencia^[Especificaciones de certificación CS-22 de EASA, CS 22.561(d).]. Tiene que aguantar las fuerzas de inercia últimas de ese aterrizaje: 15 g hacia delante, 9 g hacia abajo, 7,5 g hacia arriba y 6 g lateral^[CS 22.561(b)(1).]. No sujetes nunca la batería con gomas elásticas ni montajes improvisados: usa los soportes o cinchas aprobados por el fabricante y comprueba su firmeza en cada inspección prevuelo.
 :::
 
 ## Gestión de la energía en vuelo
@@ -53,7 +53,7 @@ Haz la cuenta con tu cabina. Un variómetro electrónico, el FLARM, la radio en 
 
 Y el rendimiento cae mucho con el frío: a 0 °C te queda en torno al 80 % de la capacidad nominal, y a −20 °C, en una onda alta, bastante menos. Si planeas un vuelo largo en altura, despega con las baterías al 100 %.
 
-Y si vas a volar en nubes (con la habilitación correspondiente), no despegues sin las baterías prácticamente llenas: sin referencias visuales, tus instrumentos son lo único que te mantiene con las alas niveladas, y quedarte sin energía dentro de una nube es una emergencia mayor. La norma no fija un porcentaje concreto: la gestión de la energía disponible es responsabilidad tuya.
+Si vas a volar en nubes (con la habilitación correspondiente), no despegues sin las baterías prácticamente llenas: sin referencias visuales, tus instrumentos son lo único que te mantiene con las alas niveladas, y quedarte sin energía dentro de una nube es una emergencia mayor. La norma no fija un porcentaje concreto: la gestión de la energía disponible es responsabilidad tuya.
 
 ### Baterías de propulsión
 
@@ -65,9 +65,9 @@ Para la norma, la carga de esas baterías es como el combustible. Si piensas usa
 
 Todo el sistema eléctrico tiene que ir protegido para evitar incendios (@fig-08-cap12-sistema-electrico).
 
-* **Fusible principal**: lo más cerca posible del terminal positivo de la batería. El tramo de cable sin proteger, entre la batería y el primer fusible o el interruptor general, se limita normalmente a medio metro como mucho^[Especificaciones de certificación CS-22 de EASA, AMC 22.1365(c).]. Un valor típico en planeadores es de 5 amperios, aunque el correcto es siempre el que indique el esquema eléctrico de tu aeronave.
+* **Fusible principal**: lo más cerca posible del terminal positivo de la batería. El tramo de cable sin proteger, entre la batería y el primer fusible o el interruptor general, se limita normalmente a medio metro como mucho^[AMC 22.1365(c).]. Un valor típico en planeadores es de 5 amperios, aunque el correcto es siempre el que indique el esquema eléctrico de tu aeronave.
 * **Un fusible por equipo**: cada equipo lleva su propia protección, y ninguna puede proteger más de un circuito esencial para la seguridad del vuelo^[CS 22.1365(b).]. Así, un cortocircuito en la radio no te deja sin variómetro.
-* **Disyuntores (breakers)**: hacen lo mismo que los fusibles, pero se rearman con un botón, sin recambio. Son habituales en los motorizados y en los planeadores con mucha aviónica.
+* **Disyuntores (*breakers*)**: hacen lo mismo que los fusibles, pero se rearman con un botón, sin recambio. Son habituales en los motorizados y en los planeadores con mucha aviónica.
 
 ::: {.callout-tip title="Regla de oro"}
 Lleva siempre fusibles de repuesto en el bolsillo de la cabina. Si uno se funde en vuelo, apaga el equipo y cámbialo una vez, por otro del mismo amperaje, nunca mayor. Si vuelve a fundirse, desconecta el equipo afectado: tienes un cortocircuito serio que puede acabar en fuego eléctrico.
@@ -83,6 +83,6 @@ Lleva siempre fusibles de repuesto en el bolsillo de la cabina. Si uno se funde 
 * **Fusibles**: imprescindibles. El principal, lo más cerca posible del borne de la batería, y uno por equipo. Un cortocircuito en vuelo sin fusible es fuego en cabina en segundos. Para cambiarlo, equipo apagado y el mismo amperaje.
 * **Efecto del frío**: las baterías pierden capacidad de golpe con el frío. Una que parece llena en tierra puede morirse rápido en onda a −20 °C.
 * **Vuelo en nubes**: despega con las baterías prácticamente llenas. Sin referencias visuales, los instrumentos son tu vida, y ninguna norma te salvará de una batería vacía dentro de una nube.
-* **Fijación**: la batería es un proyectil de varios kilos. Su soporte debe aguantar 15 g hacia delante (CS 22.561). Comprueba que su "cinturón de seguridad" está apretado y bloqueado antes de cada vuelo.
+* **Fijación**: la batería es un proyectil de varios kilos. Su soporte debe aguantar 15 g hacia delante. Comprueba que su «cinturón de seguridad» está apretado y bloqueado antes de cada vuelo.
 :::
 

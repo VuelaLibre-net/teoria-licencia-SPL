@@ -202,7 +202,8 @@ rompe la compilación.
   de AD y SB ya no llama obligatorios a los boletines; el resumen sin la cita. Capítulo 10: el
   combustible suficiente, en dos párrafos; «dos tiempos» y «cuatro tiempos» con letra, comillas
   españolas y «mástil» también en el resumen. Capítulo 11: comillas españolas, *water ballast* en
-  cursiva y «una sola ala».
+  cursiva y «una sola ala». Capítulo 12: el recuadro de la fijación de la batería, con CS 22.561 en
+  notas y sin códigos en el texto ni en el resumen; la entrada no repite la frase de la apertura.
 
 ## [1.0-rc.2] — 21 de noviembre de 2026
 
