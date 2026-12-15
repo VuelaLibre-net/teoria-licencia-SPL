@@ -3,10 +3,10 @@ schema: 1
 figura: 03-cap02-ciclo-anabatico-catabatico.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "FAA, Aviation Weather, AC 00-6B, 2016 (recursos/fuentes/faa/faa-ac-00-6b-aviation-weather-2016.pdf), §9.6 «Valley Breeze» y §9.8 «Mountain Breeze», pp. 9-8 y 9-9"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -16,8 +16,8 @@ restricciones:
   - sin la palabra inglesa «lift» para las térmicas
   - texto visible en español, breve; comillas angulares
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -84,3 +84,8 @@ etiquetas se lean a 9 pt al imprimirse.
 ## Edición inglesa
 
 Panel diurno «ANABATIC WINDS (VALLEY BREEZE)», «Thermals on slopes and ridges», «Warm, less dense air rises up the slopes», «Compensating subsidence over the valley»; leyenda «Sunny slopes trigger thermals», «Always look for sun-facing slopes». Panel nocturno «KATABATIC WINDS (MOUNTAIN BREEZE)», «Peaks cool quickly», «Cold, dense air pools on the valley floor».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.

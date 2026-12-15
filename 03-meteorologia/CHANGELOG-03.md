@@ -18,6 +18,13 @@ rompe la compilación.
 
 ### Corregido
 
+* **cap02, cap03, cap04 y cap09, figuras** — se sustituyen cinco figuras marcadas en la auditoría
+  de diciembre de 2026: el ciclo anabático y catabático (térmicas en las laderas soleadas y las
+  crestas, subsidencia suave sobre el valle, sin «(LIFT)»), el Foehn (de 15 °C a 22 °C, como el
+  texto, «viento descendente cálido y seco» y sin planeador en la descendente; COH-02), la
+  estabilidad («3.000 ft»), la onda de montaña («CCSL», sin la escala de temperatura) y la
+  microrráfaga, en una palabra. Estabilidad y microrráfaga vuelven a quedar «EN REVISIÓN» por un
+  rótulo ambiguo y otro erróneo. La captura del sondeo de cap10 deja de estar en revisión.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.

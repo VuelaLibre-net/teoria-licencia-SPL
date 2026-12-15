@@ -3,10 +3,10 @@ schema: 1
 figura: 03-cap02-fohn-stau.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "FAA, Aviation Weather, AC 00-6B, 2016 (recursos/fuentes/faa/faa-ac-00-6b-aviation-weather-2016.pdf), cap. 11, gradientes adiabáticos seco y saturado"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -16,8 +16,8 @@ restricciones:
   - ningún planeador en la descendente baja de sotavento
   - «Foehn» sin diéresis; espacio entre la cifra y «°C»
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -81,3 +81,8 @@ espacio suficiente para que las etiquetas se lean a 9 pt al imprimirse.
 ## Edición inglesa
 
 «Windward», «Leeward», «Orographic cloud (Stau)», «Foehn wall», «Dry ascent (DALR): 15 °C → 10 °C», «Saturated ascent (SALR): 10 °C → 2.5 °C», «Dry descent (DALR): 2.5 °C → 22.5 °C», «Warm, dry downslope wind (Foehn)», «Windward valley: 15 °C», «Leeward valley: about 22 °C», «500 m», «2,000 m».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.

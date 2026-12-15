@@ -3,18 +3,18 @@ schema: 1
 figura: 03-cap09-cizalladura.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "FAA, Aviation Weather (AC 00-6B), 2016 (recursos/fuentes/faa/faa-ac-00-6b-aviation-weather-2016.pdf), microrráfagas"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
 restricciones:
   - texto visible en español, con la ortografía de la RAE
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -45,3 +45,8 @@ Editar sólo el título: «Microrráfaga descendente y cizalladura». El resto d
 
 «Microburst and wind shear», «Downdraft», «Ground impact», «Horizontal outflow», «Downflow /
 outflow», «Internal updraft», «Circulation / roll at the edge».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.
