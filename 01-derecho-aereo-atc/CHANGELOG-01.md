@@ -24,6 +24,9 @@ marcadas «EN REVISIÓN» (`.corregir`).
 
 ### Corregido
 
+* **Apéndice del syllabus, examen** — no daba el número de preguntas ni el tiempo del examen. Ahora:
+  20 preguntas y 40 minutos, según el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de julio de
+  2022.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.
@@ -86,6 +89,11 @@ marcadas «EN REVISIÓN» (`.corregir`).
 * **Bibliografía, anexos de la OACI** — el Anexo 3 (servicio meteorológico para la navegación
   aérea) pasa a la lista de los más relevantes para el piloto de planeador. Común a los nueve
   libros. Hallazgo PED-12 de la auditoría del libro 03.
+
+### Maqueta y producción
+
+* **Glosario** — las entradas van en sangría francesa: el término arranca en el margen y el resto de
+  la entrada se sangra.
 
 ## [1.0-rc.17] — 21 de noviembre de 2026
 

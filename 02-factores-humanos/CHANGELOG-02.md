@@ -16,6 +16,17 @@ rompe la compilación.
 
 ## [En curso]
 
+### Corregido
+
+* **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del
+  `AMC1 SFCL.135(c)` de EASA. En España rige el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de
+  julio de 2022: 12 preguntas y 24 minutos.
+
+### Maqueta y producción
+
+* **Glosario** — las entradas van en sangría francesa: el término arranca en el margen y el resto de
+  la entrada se sangra.
+
 ## [1.0-rc.18] — 13 de diciembre de 2026
 
 **Qué releer:** auditoría de diciembre de 2026 del libro 02. Enteros **cap02** y **cap04**; en

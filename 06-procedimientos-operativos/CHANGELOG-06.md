@@ -18,6 +18,10 @@ rompe la compilación.
 
 ### Corregido
 
+* **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del
+  `AMC1 SFCL.135(c)` de EASA. En España rige el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de
+  julio de 2022: 12 preguntas y 24 minutos, y el ejercicio conjunto de las cuatro asignaturas pasa
+  de 40 preguntas en 80 minutos a 48 en 96.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.
@@ -144,6 +148,8 @@ rompe la compilación.
 
 ### Maqueta y producción
 
+* **Glosario** — las entradas van en sangría francesa: el término arranca en el margen y el resto de
+  la entrada se sangra.
 * **Redacción del libro** — frases más directas sin cambiar datos, cifras ni criterios: menos
   fórmulas infladas y gerundios encadenados, y los códigos de artículo pasan a notas al pie
   (cap01 a cap08, introducción y glosario). Los términos ingleses van en cursiva, no en negrita,
