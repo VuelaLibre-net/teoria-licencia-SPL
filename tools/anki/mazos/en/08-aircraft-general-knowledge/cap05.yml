@@ -24,10 +24,13 @@ tarjetas:
       {{c4::red}} for the canopy jettison.
     extra: |
       White is for normal canopy opening; if a single handle does both, red
-      takes precedence. The standard **reserves** yellow and red: no other
-      control may use them, which is why your eye can trust them.
+      takes precedence; if there are two controls and one of them also opens
+      the canopy, that one is white with a red ring. The standard **reserves**
+      yellow and red: no other control may use them, which is why your eye can
+      trust them.
 
-      *Basis: CS 22.780; the requirement to mark them, CS 22.1555.*
+      *Basis: CS 22.780 and AMC 22.780; the requirement to mark them,
+      CS 22.1555.*
 
   - id: aerofrenos-efecto
     tipo: basica
@@ -47,14 +50,15 @@ tarjetas:
       **Positive for thermalling and landing; negative for fast glides between
       thermals.**
 
-      Only on performance sailplanes.
+      Mainly on performance sailplanes; some training sailplanes and motor
+      gliders have them for landing only.
 
   - id: que-hace-el-compensador
     tipo: basica
     anverso: What does the **trim** do, and what does it not do?
     reverso: |
       **It relieves the stick pressure for a given speed. It does not fly the
-      aircraft.**
+      sailplane.**
 
       Adjust it in every phase of flight. Green lever.
 

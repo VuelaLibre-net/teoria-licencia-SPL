@@ -11,10 +11,14 @@ titulo: "Masa y centro de gravedad"
 tarjetas:
   - id: mtow-vs-masa-sin-agua
     tipo: basica
-    anverso: ¿Por qué hay dos límites de masa, con y sin agua?
+    anverso: ¿Qué es la **masa máxima de las partes no sustentadoras**, y por qué no cuenta el agua de las alas?
     reverso: |
-      **Porque el agua en las alas no castiga la raíz del ala como el peso en
-      cabina.**
+      **Todo lo que no es ala: fuselaje, cola, ocupantes, carga y lastre de
+      cabina o de cola.** Es el límite de la unión ala-fuselaje.
+
+      El agua de las alas, como el peso de las propias alas, está repartida por
+      la envergadura y alivia la raíz en vez de castigarla. Es un límite
+      distinto de la MTOW.
 
   - id: limites-de-cg-cual-es-peligroso
     tipo: basica
@@ -29,34 +33,51 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué exige la **placa de limitaciones** de cabina (CS-22)?
     reverso: |
-      **Que sean visibles las cargas mínima y máxima del asiento.**
+      **Que sean bien visibles la masa máxima y las cargas mínima y máxima de
+      cabina.**
 
       Si tu peso con paracaídas y ropa queda por debajo del mínimo, es
       obligatorio instalar lastre antes de despegar, según diga el AFM.
+
+      *Fundamento: CS 22.1557(h); comprobar masa y CG antes del vuelo es
+      obligación del piloto al mando, SAO.GEN.130(d)(4).*
     etiquetas: [Normativa]
 
   - id: lastre-fijo-de-plomo
     tipo: basica
-    anverso: ¿Qué es el **lastre fijo** y para qué se pone?
+    anverso: ¿En qué se diferencian el **lastre fijo** y el **lastre desmontable de centrado**?
     reverso: |
-      **Placas de plomo en el morro, para corregir un CG atrasado con piloto
-      ligero.**
+      **El fijo es permanente y forma parte de la masa en vacío. El desmontable
+      son las pesas de plomo que se ponen antes del vuelo para completar el
+      peso de un piloto ligero y corregir un CG atrasado.**
+
+      El desmontable va en su alojamiento, sujeto con sus anclajes, y se suma
+      como carga, igual que el piloto.
+
+      *Fundamento: CS 22.29(a)(1)(i), CS 22.31 y CS 22.1557(g).*
 
   - id: olvidar-vaciar-el-lastre-de-cola
     tipo: basica
-    anverso: ¿Qué pasa si se olvida vaciar el **lastre de cola** con un piloto ligero delante?
+    anverso: ¿Qué pasa si se olvida vaciar el **lastre de cola**?
     reverso: |
-      **Una emergencia grave: CG peligrosamente atrasado.**
+      **El CG queda peligrosamente atrasado.**
+
+      El riesgo es mayor con un piloto ligero o con las alas ya vacías de agua,
+      pero puede sacar el CG de límites con cualquier piloto.
 
   - id: cuando-se-pesa-el-planeador
     tipo: basica
-    anverso: ¿Cuándo hay que volver a pesar el planeador y dónde consta?
+    anverso: ¿Cuándo hay que pesar el planeador y dónde consta?
     reverso: |
-      **Tras reparaciones, repintado o cambios de equipo**, según el manual de
-      mantenimiento.
+      **Antes de su primera entrada en servicio, y de nuevo cuando no se conoce
+      con precisión el efecto de una modificación o reparación**; además,
+      cuando lo pida el manual de mantenimiento.
 
-      El resultado vive en el **Certificado de Pesaje**.
+      Lo firma personal certificador con un CRS. El resultado vive en el
+      **informe de masa y centrado** (ficha de pesaje).
 
+      *Fundamento: SAO.POL.100 y GM1 SAO.POL.100(b).*
+    etiquetas: [Normativa]
 
 # ==========================================================================
 # MATERIAL DE ORIGEN — no lo lee ninguna herramienta, es para redactar.

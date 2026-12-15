@@ -15,7 +15,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Centro autorizado para realizar reconocimientos médicos aeronáuticos y expedir certificados médicos. Junto con el AME, es a quien hay que consultar tras una baja, una operación o una medicación nueva (MED.A.020).
 
 **Aerofrenos (*airbrakes*)**
-: Superficies móviles situadas generalmente en el extradós alar, accionadas por el piloto, cuya función es destruir la sustentación y aumentar la resistencia aerodinámica para controlar la senda de aproximación. Se les llama coloquialmente *spoilers*, pero el spoiler propiamente dicho sólo estropea la sustentación desde el extradós; los aerofrenos de planeador, del tipo Schempp-Hirth, salen por arriba y por abajo y añaden además resistencia.
+: Superficies móviles situadas generalmente en el extradós alar, accionadas por el piloto, cuya función es destruir la sustentación y aumentar la resistencia aerodinámica para controlar la senda de aproximación. Se les llama coloquialmente *spoilers*, pero el spoiler propiamente dicho sólo estropea la sustentación desde el extradós; los aerofrenos de planeador, del tipo Schempp-Hirth, son placas que salen casi siempre sólo por el extradós (en algunos modelos, también por el intradós) y añaden además mucha resistencia.
 
 ***Aerotow* (Remolque por avión)**
 : Método de lanzamiento en el que una aeronave a motor remolca al planeador mediante un cable flexible de longitud normalizada (generalmente entre 30 y 60 metros) hasta una altitud determinada.
@@ -224,11 +224,11 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Carga alar (wing loading)**
 : Relación entre la masa total del planeador y la superficie de sus alas. Se expresa en kg/m² e influye directamente en las velocidades de crucero y de pérdida.
 
-**Carga de rotura (Ultimate load)**
-: Carga a la que la estructura falla de forma catastrófica. Se obtiene multiplicando la carga límite por el factor de seguridad de 1,5 establecido en CS 22.303.
-
-**Carga límite (Limit load)**
+**Carga límite (*limit load*)**
 : Carga máxima que la estructura puede soportar sin sufrir deformación permanente. Tras alcanzarla, la aeronave debe recuperar su forma original sin daños.
+
+**Carga última (*ultimate load*)**
+: Carga límite multiplicada por el factor de seguridad de 1,5 (CS 22.303). La estructura debe soportarla al menos tres segundos sin romperse, aunque quede con deformación permanente (CS 22.305); la rotura llega al superarla. Con una carga límite de +5,3 g, la carga última es +7,95 g.
 
 **CAVOK (Visibilidad, nubes y tiempo presente mejores que los valores o condiciones prescritos)**
 : Término de los informes meteorológicos que sustituye determinados datos de visibilidad, tiempo presente y nubes cuando se cumplen simultáneamente las condiciones establecidas: visibilidad de 10 km o más (sin que se notifique la visibilidad mínima); ninguna nube por debajo de 5.000 ft o de la altitud mínima de sector más alta, la que sea mayor, ni cumulonimbos ni torrecúmulos a ninguna altura; y ninguna condición meteorológica significativa para la aviación (Reglamento de Ejecución (UE) 2017/373). El rótulo es el de OACI; en el club se oye el retroacrónimo *Ceiling And Visibility OK*, que no es la denominación oficial.
@@ -338,7 +338,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Cumulonimbus (Cb)**
 : Nube de desarrollo vertical extremo que puede alcanzar la tropopausa. Representa el peligro meteorológico más grave para la aviación ligera: turbulencia severa, granizo, rayos, lluvia torrencial y microbursts. Como orientación, mantente al menos a 20 NM de un Cb severo.
 
-**Cúpula (Canopy)**
+**Cúpula (*canopy*)**
 : Cubierta transparente de plexiglás de la cabina. Incorpora pestillos de bloqueo y ventilación, y forma parte de la salida de emergencia. Según el diseño, el procedimiento puede exigir abrirla, desprenderla o accionar varios mandos en el orden indicado por el AFM.
 
 **Curva polar (polar de velocidades)**
@@ -510,7 +510,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Superficie de presión constante expresada en centenas de pies y referida al reglaje altimétrico estándar de 1013,25 hPa.
 
 **Flaps**
-: Superficies del borde de salida que modifican la curvatura del ala: posiciones positivas para térmica y aterrizaje, negativas para reducir resistencia en transiciones rápidas. Presentes en veleros de alta competición.
+: Superficies del borde de salida que modifican la curvatura del ala: posiciones positivas para térmica y aterrizaje, negativas para reducir resistencia en transiciones rápidas. Presentes sobre todo en veleros de rendimiento; algunos de escuela y motoveleros los llevan sólo para aterrizar.
 
 **FLARM**
 : Sistema electrónico de alerta de tráfico y prevención de colisiones de corto alcance diseñado especialmente para planeadores, que transmite la posición GPS tridimensional proyectada a otras aeronaves equipadas.
@@ -551,8 +551,11 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **GAMET (pronóstico de área para vuelos a baja altura)**
 : La OACI lo define como *area forecast for low-level flights*; la expansión *General Area Meteorological Forecast*, que se ve a menudo, no es oficial. Pronóstico meteorológico de área para vuelos de aviación general en niveles bajos (en España, hasta el FL150), emitido por los proveedores meteorológicos nacionales. Informa de peligros como engelamiento, turbulencia, nieblas y tormentas en ruta.
 
-**Gancho de remolque (Towhook)**
-: Mecanismo de enganche y suelta rápida del cable de lanzamiento, a menudo fabricado por Tost. El AFM y las placas indican qué gancho corresponde a cada método. En la configuración habitual, el de morro se destina al remolque por avión y el próximo al CG al torno; todo gancho autorizado para torno debe disponer de suelta automática (**back-release**).
+**Gancho de remolque (*towhook*)**
+: Mecanismo de enganche y suelta rápida del cable de lanzamiento, a menudo fabricado por Tost. El AFM y las placas indican qué gancho corresponde a cada método. En la configuración habitual, el de morro se destina al remolque por avión y el próximo al CG al torno; todo gancho autorizado para torno debe disponer de suelta automática (*back-release*).
+
+**Gancho Röger (*Röger hook*)**
+: Gancho en el extremo trasero de la cúpula que, al desprenderla en una emergencia, le hace un instante de bisagra: el aire levanta primero la parte delantera y la cúpula sale girando hacia arriba, lejos del piloto.
 
 **Gelcoat**
 : Capa exterior de resina de poliéster que da a muchas estructuras de fibra su acabado liso y ayuda a proteger el laminado del ambiente. La radiación UV y los cambios de temperatura favorecen con el tiempo el craqueado superficial.
@@ -635,20 +638,20 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **LAPL, certificado médico (Light Aircraft Pilot Licence)**
 : El certificado médico más sencillo de la Part-MED. Basta para la SPL en operaciones no comerciales; las comerciales exigen al menos un certificado de clase 2.
 
-**Larguero (Spar)**
+**Larguero (*spar*)**
 : Principal elemento resistente longitudinal del ala. Soporta buena parte de las cargas de flexión, mientras el revestimiento y otros elementos comparten cargas según el diseño. Un daño real o sospechado obliga a dejar el planeador fuera de servicio hasta su evaluación.
 
 **Las 7 S**
 : Regla para evaluar desde el aire, punto por punto, si un campo sirve para un aterrizaje fuera de campo: *Size* (tamaño), *Shape* (forma), *Slope* (pendiente), *Surface* (superficie), *Surroundings* (alrededores y obstáculos), *Stock* (ganado y animales) y *Sun* (posición del sol).
 
-**Lastre (ballast)**
-: Masa añadida al planeador para ajustar su peso total o su centrado. Puede ser fija, como las placas de plomo en el morro que compensan a un piloto ligero, o desechable en vuelo, como el agua de las alas o de la cola. La placa de limitaciones y el Manual de Vuelo fijan cuándo es obligatoria y cuánta se admite.
+**Lastre (*ballast*)**
+: Masa añadida al planeador para ajustar su peso total o su centrado. CS-22 distingue tres clases (CS 22.31): el lastre fijo, instalado de forma permanente para corregir el centrado, que forma parte de la masa en vacío; el lastre desmontable de centrado, las pesas de plomo que se ponen o se quitan antes del vuelo para completar el peso de un piloto ligero; y el lastre desechable, el agua que se vacía en vuelo. La placa de limitaciones y el Manual de Vuelo fijan cuándo es obligatorio y cuánto se admite.
 
 **Lastre de agua (*water ballast*)**
 : Agua cargada en tanques específicos situados en las alas para aumentar la masa del planeador y su carga alar, desplazando la curva polar de velocidades hacia valores más altos para volar más rápido con el mismo ángulo de planeo.
 
-**Lastre de cola (fin ballast)**
-: Pequeño depósito de agua o soporte de pesas en la deriva que compensa el desplazamiento del CG producido por el lastre de las alas o por un piloto pesado, restaurando el centrado óptimo. Olvidar vaciarlo con un piloto ligero genera un CG peligrosamente retrasado.
+**Lastre de cola (*fin ballast*)**
+: Pequeño depósito de agua o soporte de pesas en la deriva que compensa el desplazamiento del CG producido por el lastre de las alas o por un piloto pesado, restaurando el centrado óptimo. Olvidar vaciarlo retrasa peligrosamente el CG con cualquier piloto, y más aún con uno ligero o con las alas ya vacías.
 
 **Latitud**
 : Coordenada que mide la distancia angular al norte o al sur del Ecuador (latitud 0º), formada por los paralelos. Un minuto de latitud equivale a una milla náutica.
@@ -666,7 +669,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Diferencia entre la temperatura del ambiente y la de una parcela elevada adiabáticamente desde la superficie hasta el nivel de 500 hPa. Valores negativos indican inestabilidad: cuanto más negativo, mayor el potencial convectivo y la fuerza de las térmicas.
 
 **LiFePO4 (Batería de litio-ferrofosfato)**
-: Tecnología de batería ligera con curva de descarga plana (mantiene el voltaje hasta casi agotarse). Requiere cargadores específicos y un manejo cuidadoso para evitar incendios por cortocircuito.
+: Tecnología de batería de litio ligera y térmicamente estable, con curva de descarga plana: mantiene el voltaje hasta casi agotarse, así que el voltímetro no indica la carga restante y la electrónica de protección (BMS) la desconecta de golpe al final. Requiere su propio cargador y no se carga por debajo de 0 °C.
 
 **Línea de convergencia**
 : Franja del espacio aéreo donde dos masas de aire de distinta procedencia se encuentran y el aire se ve forzado a ascender. Puede originarse por el choque de la brisa marina con la masa continental, por vientos catabáticos de dos laderas opuestas (restitución) o por diferencias orográficas. Ofrece ascendencias continuas y regulares, ideales para el vuelo de distancia, aunque en ella puede haber turbulencia y, si la convergencia se desplaza o se disuelve, las térmicas de su entorno mueren con ella.
@@ -740,6 +743,9 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **Nivel de equilibrio (EL / Equilibrium Level)**
 : Altitud a la que una parcela que asciende libremente vuelve a tener la temperatura del entorno y deja de ser más ligera que él. Marca el techo de la convección (en una tormenta, aproximadamente la altura del yunque) y es el límite superior del área de la CAPE.
 
+**NOAH (*Notausstiegshilfe*)**
+: Ayuda a la salida de emergencia: un cojín bajo el piloto que una botella de gas infla en un instante. Funciona con la cúpula ya desprendida; al accionarlo se sueltan los cinturones y el cojín sube al piloto hasta el borde de la cabina.
+
 **NORDO (Sin radio / No Radio)**
 : Situación en que una aeronave ha perdido todas las comunicaciones bidireccionales por radio. El procedimiento: seleccionar 7600 en el transpondedor, mantenerse en VMC, aterrizar en el aeródromo adecuado más cercano y notificar por teléfono al aterrizar.
 
@@ -797,8 +803,8 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **PAVE**
 : Esquema simplificado y fundamental para ejecutar la evaluación sistemática y mitigación profiláctica de los riesgos de cualquier vuelo, dividido en: Piloto, Aeronave (**Aircraft**), Entorno (**enVironment**) y Presiones Externas.
 
-**PCC (Comprobación de mandos positiva / *Positive Control Check*)**
-: Verificación obligatoria tras el montaje del planeador en la que un asistente sujeta físicamente cada superficie de mando en el exterior mientras el piloto acciona los controles en cabina para verificar la integridad y correcto sentido del movimiento.
+**PCC (Comprobación positiva de mandos / *Positive Control Check*)**
+: Verificación tras el montaje del planeador, obligatoria si la exigen el AFM o el club y recomendada por EASA, en la que un asistente sujeta físicamente cada superficie de mando en el exterior mientras el piloto acciona los controles en cabina para verificar la integridad y correcto sentido del movimiento.
 
 **Pérdida de sustentación (*stall*)**
 : Condición aerodinámica que se produce cuando el ángulo de ataque supera el valor crítico (≈ 15°–18°) y el flujo de aire se desprende de forma turbulenta del extradós del ala. La sustentación cae drásticamente y la resistencia se dispara. Síntomas previos: morro alto, velocidad baja, mandos blandos y bataneo estructural. Recuperación: palanca adelante para reducir el ángulo de ataque. Nunca usar los alerones para levantar un ala caída durante la pérdida.
@@ -906,7 +912,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Pronóstico a escala sinóptica que muestra la distribución de sistemas frontales, zonas de turbulencia y engelamiento, y otras áreas de meteorología significativa en una región geográfica. Imprescindible para la planificación de vuelos de distancia.
 
 **Sistema pitot-estática**
-: Conjunto de tomas de presión que alimenta los instrumentos básicos: el tubo Pitot mide la presión total (estática + dinámica) y las tomas estáticas, la presión ambiental. Su bloqueo (insectos, agua, hielo) deja al piloto sin indicación de velocidad y altura.
+: Conjunto de tomas de presión que alimenta los instrumentos básicos: el tubo Pitot mide la presión total (estática + dinámica) y las tomas estáticas, la presión ambiental. Si se tapa una toma (insectos, agua, hielo), la indicación no siempre se queda a cero: con el pitot y su drenaje tapados, el anemómetro marca de más al subir y de menos al bajar; con las estáticas tapadas, el altímetro se congela y el anemómetro marca de más al bajar.
 
 **SNS (Sistema de Notificación de Sucesos)**
 : Sistema español gestionado por AESA, integrado con el portal europeo ECCAIRS 2, para recibir y analizar notificaciones de sucesos de aviación civil con fines de seguridad.

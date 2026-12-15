@@ -1,6 +1,6 @@
 ---
 origen: 08-aeronave-sistemas/cap04-masa-y-centro-de-gravedad.qmd
-origen-commit: 11e59c6
+origen-commit: 87ba6c8
 ---
 
 # Mass and balance
@@ -11,52 +11,75 @@ origen-commit: 11e59c6
 > In this chapter you will learn:
 >
 >
-> * **The maximum take-off mass (MTOM)** and how it differs from the maximum mass without water.
+> * **The maximum take-off mass (MTOM)** and the maximum mass of the non-lifting parts.
 > * **Centre of gravity limits**: what happens with a CG too far forward or, worse, too far aft.
-> * **Ballast management**: nose weights, tail tank and the limits of the baggage compartment.
+> * **Ballast management**: fixed ballast, removable trim ballast, the tail tank and the limits of the baggage compartment.
 > * **Weighing the aircraft**: when it is repeated and where it is recorded.
 
-Flying within the mass and balance limits is not optional: it is a legal and a safety requirement. In a car, the load only affects fuel consumption. In a sailplane it decides whether the aircraft is stable and controllable, or turns into a trap the day you stall.
+Flying within the mass and balance limits is a legal and a safety requirement. In a car, the load only affects fuel consumption. In a sailplane it decides whether the aircraft is stable and controllable, or turns into a trap the day you stall.
 
-## Mass and maximum weight
+## Maximum mass
 
-Every sailplane has a defined **maximum take-off mass** (*MTOM*). Exceeding it puts loads on the structure it was not designed for, cuts the safety margin in manoeuvres and worsens the climb.
+Every sailplane has a defined **maximum take-off mass** (MTOM, *Maximum Take-Off Mass*). Exceeding it puts loads on the structure it was not designed for, cuts the safety margin in manoeuvres and worsens the climb.
 
-Keep the maximum total mass apart from the maximum mass without water. The water is carried in the wings, so it does not load the joint between wing root and fuselage the way weight in the cockpit does. In the CS-22 certification documents this appears as the **maximum weight of non-lifting parts**.
+The AFM also sets the **maximum mass of the non-lifting parts** (*maximum weight of non-lifting parts*): everything that is not wing, that is, the fuselage, tail, occupants, parachutes, baggage and cockpit or tail ballast. That weight hangs from the wing root and the wings have to carry it: it is the limit of the joint between wing and fuselage. The weight of the wings themselves, and of the water inside them, does not count, because it is spread along the span, where the lift is produced, and it relieves the bending at the root instead of adding to it. That is why a sailplane can take off with more total mass if the difference is water in the wings, but not if it is in the cockpit.
+
+Do not confuse this limit with the mass of the sailplane without water: that one includes the wings; the mass of the non-lifting parts does not.
 
 ## The centre of gravity (CG)
 
 The **centre of gravity** is the point where, in theory, the whole weight of the aircraft is concentrated. For the sailplane to be stable, that point has to fall within a very narrow range set by the manufacturer.
 
 * **Forward limit**: with the CG well forward (a heavy pilot or a lot of ballast in the nose), the sailplane is very stable but “heavy” on the controls. On landing you may run out of elevator for the flare and end up hitting the nose wheel.
-* **Aft limit**: this is the dangerous one. An aft CG (a light pilot without ballast) makes the sailplane unstable. If you stall, the nose tends to rise by itself and can put you into an unrecoverable **spin**.
+* **Aft limit**: this is the dangerous one. An aft CG (a light pilot without ballast) makes the sailplane unstable. If you stall, the nose tends to rise by itself and can put you into an unrecoverable *spin*.
 
 ::: {.callout-important title="Regulation"}
-CS-22 certification requires a limitations placard, visible in the cockpit, with the minimum and maximum seat loads. Always check the minimum cockpit load: if yours (with parachute and clothing) is below that minimum, ballast must be fitted before take-off, as the Flight Manual specifies.
+CS-22 certification requires a limitations placard, clearly visible in the cockpit, with the maximum mass and the minimum and maximum cockpit loads.^[EASA Certification Specifications CS-22, CS 22.1557(h).] Always check the minimum cockpit load: if yours (with parachute and clothing) is below that minimum, ballast must be fitted before take-off, as the Flight Manual specifies. Before every flight, the pilot-in-command must be satisfied that the mass and the centre of gravity are within the AFM limits.^[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO), SAO.GEN.130(d)(4).]
 :::
 
 ## Ballast and baggage management
 
-Many modern sailplanes have compartments in the nose for lead weights. Some competition types even have water tanks in the fin (at the tail) to balance the water in the wings and keep the CG at its best position for performance.
+Certification distinguishes three kinds of ballast:^[CS 22.31.]
 
-The baggage compartment, usually behind the pilot, has very strict load limits (often less than 10–15 kg). Any heavy object there has a long lever arm and moves the CG a long way aft.
+* **Fixed ballast**: fitted by the manufacturer or the workshop to correct the balance of the sailplane permanently. It is part of the empty mass and is weighed with it.^[CS 22.29(a)(1)(i).]
+* **Removable trim ballast**: the lead weights that are put in or taken out before the flight to make up the weight of a light pilot and bring the CG within its limits. It is not part of the empty mass: it counts as load, just like the pilot. It goes in the intended housings, usually in the nose or under the seat, secured with its fixings, and a placard next to the housing says how much to fit in each case.^[CS 22.1557(g).] A loose lead weight in the cockpit is a projectile and can jam the controls.
+* **Expendable ballast**: the water in the wings, which is dumped in flight (chapter 11).
+
+Some competition sailplanes also have a small water tank or weights in the fin (**fin ballast**) to balance the water in the wings or a heavy pilot and keep the CG at its best position. When it is no longer needed, it has to be emptied or removed: if it stays, the CG moves aft, and not only with a light pilot, because dumping the wing water is enough to take it outside the limits. The same goes for the tail dolly used to move the sailplane on the ground: taking off with it still fitted is a classic pre-flight checklist error.
+
+The baggage compartment, usually behind the pilot, has very strict load limits (often no more than 10 or 15 kg). Any heavy object there has a long lever arm and moves the CG a long way aft.
 
 ## Weighing and documentation
 
-Over time, repairs, paint or changes of instruments alter the sailplane's empty weight. Establishing that empty weight and its CG by weighing is a certification requirement (CS 22.29). The procedure and the interval for reweighing come from the manufacturer's maintenance manual and the aircraft maintenance programme. There is no universal period, although many programmes require it after structural repairs, repaints or changes of equipment. The results of the last weighing go into the weighing record, which is kept with the aircraft documents.
+Over time, repairs, paint or changes of instruments alter the sailplane's empty weight. That is why the empty mass and its CG are established by weighing it, with the fixed ballast and the minimum equipment and without occupants or parachutes.^[CS 22.29(a).] Part-SAO makes it an obligation of the operator:^[SAO.POL.100.]
 
-![Example of a mass and balance calculation](imagenes/08-cap04-calculo-cg.jpg){#fig-08-cap04-calculo-cg}
+* the sailplane is actually weighed before it first enters service;
+* the effects of each modification or repair on the mass are recorded, and the pilot-in-command has that data available;
+* **it has to be weighed again** when those effects are not accurately known.
+
+The manufacturer's maintenance manual or the maintenance programme may also require periodic reweighing, or reweighing after certain repairs.
+
+Weighing is a maintenance task: it is carried out by certifying staff, who sign it off with a certificate of release to service (CRS),^[GM1 SAO.POL.100(b).] not by the pilot. The result goes into the **mass and balance report** (the weighing record or certificate, as clubs call it), in the aircraft documents. @tbl-08-cap04-centrado shows the calculation with the data from a weighing and two occupants.
+
+| Item | Mass (kg) | Arm (cm) | Moment (kg·cm) |
+| --- | --: | --: | --: |
+| Empty sailplane | 303.5 | +238.0 | +72,233.0 |
+| Pilot, front seat | 81.6 | +111.3 | +9,082.1 |
+| Pilot, rear seat | 86.2 | +189.7 | +16,352.1 |
+| **Total** | **471.3** | **+207.2** | **+97,667.2** |
+: Mass and balance calculation for an example two-seater. The *datum* is ahead of the nose, so all the arms are positive; the arm of the total is the CG, the sum of the moments divided by the total mass. With an MTOM of 500 kg and, in this example, a permitted CG between 195 and 215 cm from the *datum*, the flight is within limits. The figures for your sailplane are in its AFM and its mass and balance report. {#tbl-08-cap04-centrado}
 
 ::: {.callout-note title="Airmanship"}
-The numerical mass and balance calculation (datum, arms and moments) is worked through with a complete example in **Book 7 — Flight Performance and Planning**, chapter 1. Here we are interested in the physical side: where each piece of ballast goes and which systems handle it.
+The numerical mass and balance calculation (*datum*, arms and moments) is worked through with a complete example in **Book 7 — Flight Performance and Planning**, chapter 1. Here we are interested in the physical side: where each piece of ballast goes and which systems handle it.
 :::
 
 ::: {.postit}
 **Chapter summary: mass and balance (systems)**
 
-* **MTOM and mass without water**: two different limits. Water in the wings does not load the wing root the way weight in the cockpit does.
+* **MTOM and non-lifting parts**: two different limits. The non-lifting parts are everything except the wings (fuselage, tail, occupants, load and cockpit or tail ballast). The water in the wings does not count: it relieves the wing root instead of punishing it.
 * **CG limits**: forward, heavy controls and a short flare; aft, unstable and a potentially unrecoverable spin. The aft limit is the dangerous one.
-* **Fixed ballast**: lead plates in the nose to correct an aft CG (a light pilot). If you do not reach the minimum load on the limitations placard, ballast is compulsory.
-* **Fin ballast**: a water tank or weights in the fin to set the best CG. Take care: forgetting to empty it with a light pilot in front is a serious emergency (a dangerously aft CG).
-* **Weighing**: after repairs, repaints or changes of equipment, as the maintenance manual specifies. The result lives in the weighing record.
+* **Removable trim ballast**: lead weights in their housing, secured with their fixings, to correct an aft CG with a light pilot. If you do not reach the minimum load on the limitations placard, it is compulsory. Not to be confused with **fixed ballast**, which is permanent and part of the empty mass.
+* **Fin ballast**: a water tank or weights in the fin to set the best CG. Take care: forgetting to empty it leaves the CG dangerously far aft, above all with a light pilot or with the wings already empty. And do not take off with the tail dolly fitted.
+* **Weighing**: compulsory before first entry into service and again when the effect of a modification or repair is not accurately known; also whenever the maintenance manual requires it. It is signed off by certifying staff, not by the pilot. The result lives in the mass and balance report (weighing record).
+* **Before every flight**: the pilot-in-command checks that mass and CG are within the AFM limits.
 :::

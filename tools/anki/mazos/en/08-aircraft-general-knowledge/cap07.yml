@@ -14,8 +14,9 @@ tarjetas:
       **One person holds the surface and you try to move the stick: it must
       meet solid resistance.**
 
-      If it moves freely, it is not connected. It is compulsory after every
-      rigging.
+      If it moves freely, it is not connected. It is done after every rigging,
+      on every surface and also with automatic connections. It is mandatory if
+      the AFM or the club requires it, and EASA always recommends it.
 
   - id: bulones-principales
     tipo: basica
@@ -42,16 +43,16 @@ tarjetas:
     reverso: |
       **Start the step you were on again from the beginning.**
 
-      Distraction during *rigging* is the number one cause of forgotten
-      critical connections.
+      Distraction during rigging is the number one cause of forgotten critical
+      connections.
     etiquetas: [Golden rule]
 
   - id: cintado-de-juntas
     tipo: basica
     anverso: What is the **tape** over the wing-to-fuselage joints for?
     reverso: |
-      **It reduces noise and improves low-speed performance considerably.** It
-      is not just for looks.
+      **It reduces noise and drag across the whole speed range, above all at
+      high speed.** It is not just for looks.
 
   - id: carga-suelta-en-el-fuselaje
     tipo: basica
@@ -59,4 +60,10 @@ tarjetas:
     reverso: |
       **Leaving tools or weights loose in the fuselage.**
 
-      They can shift in flight and jam the controls.
+      They can shift in flight, jam the controls and, if they are heavy,
+      change the balance. Count the tools when you take them out and when you
+      put them away.
+
+      *Basis: the pilot-in-command checks that everything is stowed and
+      secured, SAO.GEN.130(d)(5).*
+    etiquetas: [Safety]

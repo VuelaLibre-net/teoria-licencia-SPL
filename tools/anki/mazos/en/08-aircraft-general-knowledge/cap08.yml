@@ -11,8 +11,8 @@ tarjetas:
     tipo: basica
     anverso: What does the **Flight Manual (AFM)** contain?
     reverso: |
-      **The limits (V_NE, load factors), the emergency procedures and the
-      loading tables.**
+      **The limits (V<sub>NE</sub>, load factors), the emergency procedures and
+      the loading tables.**
 
       Read it before flying a new type.
 
@@ -24,17 +24,23 @@ tarjetas:
       **At the aerodrome**: certificates of registration and airworthiness,
       ARC, insurance and radio licence.
 
-      Exception: on flights within sight of the aerodrome, all the documents
-      (AFM included) may stay on the ground. The same goes for the pilot's
-      licence and medical certificate.
+      Exception: on flights within sight of the aerodrome or operating site,
+      all the documents (AFM included) may stay there. The same goes for the
+      pilot's licence and medical certificate. Electronic format is
+      acceptable.
 
       *Basis: Part-SAO, SAO.GEN.155; licence and medical, SFCL.045.*
     etiquetas: [Regulation]
 
   - id: sin-arc-no-hay-seguro
     tipo: basica
-    anverso: What happens to the insurance if the **ARC** has expired?
-    reverso: "**It covers nothing.**"
+    anverso: What happens if you fly with an expired **ARC**?
+    reverso: |
+      **You cannot fly legally**, and the insurer may refuse to cover you or
+      claim back from you, depending on the policy.
+
+      Many policies make cover conditional on the aircraft being airworthy.
+      Read yours.
 
   - id: como-se-lee-una-checklist
     tipo: basica
@@ -48,8 +54,9 @@ tarjetas:
 
   - id: diario-tecnico
     tipo: basica
-    anverso: Why do you check the **technical log** before flying?
+    anverso: Why do you check the **journey log** and the maintenance records before flying?
     reverso: |
-      **To make sure there are no outstanding defects that affect you.**
+      **To make sure there are no outstanding defects that affect you and no
+      inspections overdue.**
 
       Afterwards, record your flight and any problem.

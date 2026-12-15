@@ -26,10 +26,11 @@ tarjetas:
       suelta de remolque y {{c4::rojo}} para la suelta de cúpula.
     extra: |
       El blanco queda para la apertura normal de cúpula; si una sola palanca
-      hace las dos cosas, manda el rojo. La norma **reserva** el amarillo y el
+      hace las dos cosas, manda el rojo; si son dos mandos y uno también abre,
+      ése es blanco con anillo rojo. La norma **reserva** el amarillo y el
       rojo: ningún otro mando puede llevarlos, y por eso el ojo puede fiarse.
 
-      *Fundamento: CS 22.780; la obligación de marcarlos, CS 22.1555.*
+      *Fundamento: CS 22.780 y AMC 22.780; la obligación de marcarlos, CS 22.1555.*
 
   - id: aerofrenos-efecto
     tipo: basica
@@ -49,14 +50,15 @@ tarjetas:
       **Positivos para térmica y aterrizaje; negativos para transiciones
       rápidas.**
 
-      Sólo en veleros de rendimiento.
+      Sobre todo en veleros de rendimiento; algunos de escuela y motoveleros
+      los llevan sólo para aterrizar.
 
   - id: que-hace-el-compensador
     tipo: basica
     anverso: ¿Qué hace —y qué no hace— el **compensador**?
     reverso: |
       **Alivia la presión de palanca para una velocidad dada. No vuela el
-      avión.**
+      planeador.**
 
       Se ajusta en cada fase del vuelo. Mando verde.
 

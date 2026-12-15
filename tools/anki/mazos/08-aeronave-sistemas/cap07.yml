@@ -16,7 +16,9 @@ tarjetas:
       **Una persona sujeta la superficie y tú intentas mover la palanca: debe
       ofrecer resistencia sólida.**
 
-      Si se mueve libre, no está conectado. Es obligatoria tras cada montaje.
+      Si se mueve libre, no está conectado. Se hace tras cada montaje, en todas
+      las superficies y también con conexiones automáticas. Es obligatoria si
+      la piden el AFM o el club, y EASA la recomienda siempre.
 
   - id: bulones-principales
     tipo: basica
@@ -51,8 +53,8 @@ tarjetas:
     tipo: basica
     anverso: ¿Para qué sirve el **cintado** de las juntas ala-fuselaje?
     reverso: |
-      **Reduce el ruido y mejora bastante el rendimiento a baja velocidad.** No
-      es sólo estética.
+      **Reduce el ruido y la resistencia en todo el rango de velocidades, sobre
+      todo a alta velocidad.** No es sólo estética.
 
   - id: carga-suelta-en-el-fuselaje
     tipo: basica
@@ -60,7 +62,12 @@ tarjetas:
     reverso: |
       **Dejar herramientas o pesos sueltos en el fuselaje.**
 
-      Pueden desplazarse en vuelo y bloquear los mandos.
+      Pueden desplazarse en vuelo, trabar los mandos y, si pesan, cambiar el
+      centrado. Cuenta las herramientas al sacarlas y al guardarlas.
+
+      *Fundamento: el piloto al mando comprueba que todo va estibado y sujeto,
+      SAO.GEN.130(d)(5).*
+    etiquetas: [Seguridad]
 
 
 # ==========================================================================

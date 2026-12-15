@@ -1,6 +1,6 @@
 ---
 origen: 08-aeronave-sistemas/cap07-montaje-de-la-aeronave-conexion-de-superficies-de-control.qmd
-origen-commit: 3da730a
+origen-commit: c8f15c3
 ---
 
 # Rigging of aircraft, connection of control surfaces
@@ -16,15 +16,16 @@ origen-commit: 3da730a
 > * **The pins and locks** of the wing-to-fuselage joint.
 > * **The Positive Control Check (PCC)**: the check with a helper that closes the rigging.
 > * **Taping**: why the tape over the joints is not there for looks.
+> * **Loose articles**: why nothing may be left loose in the fuselage.
 
-Rigging is one of the jobs that matter most to safety. A badly assembled sailplane behaves unpredictably or, at worst, suffers a catastrophic failure in flight. Your best tools are discipline and the Aircraft Flight Manual (AFM), followed to the letter.
+Rigging is one of the most safety-critical phases. A badly assembled sailplane behaves unpredictably or, at worst, suffers a catastrophic failure in flight. What protects you is discipline and following the Aircraft Flight Manual (AFM) step by step.
 
 ## The rigging process
 
 Each type has its own details, but the general order is usually this:
 
 1. **Fuselage**: it is taken out of the trailer and secured upright in its cradle or trestle.
-2. **Wings**: the spars are inserted into the fuselage in the exact order the flight manual specifies (left or right first, depending on how the spars overlap). Before fitting them, clean the spigots and main pins and grease them lightly.
+2. **Wings**: the spars are inserted into the fuselage in the order the AFM sets (left or right first, depending on how the spars overlap). Before fitting them, clean the spigots and main pins and grease them lightly.
 3. **Tailplane**: the horizontal stabiliser goes on last, making sure it is mechanically secured.
 
 ## Control connections
@@ -32,9 +33,11 @@ Each type has its own details, but the general order is usually this:
 Depending on the age of the sailplane, the aileron, airbrake and elevator connections can be of two types:
 
 * **Automatic connections**: when the wing or the tailplane is seated, the controls connect themselves through funnels or built-in ball joints. These are the safest.
-* **Manual connections (L'Hotellier)**: the pilot has to connect a ball joint by hand. They are critical connections and have caused many accidents when forgotten (see @fig-08-cap07-conectores-mandos).
+* **Manual connections (L'Hotellier)**: the pilot has to connect a ball joint by hand. They are critical connections and have caused many accidents when forgotten.
 
-![Manual L'Hotellier connector with a visible hole for fitting the safety pin.](imagenes/08-cap07-conectores-mandos.jpg){#fig-08-cap07-conectores-mandos}
+Look at @fig-08-cap07-conectores-mandos. In the properly closed connector, the ball sits fully home, the spring sleeve comes down and the inspection hole is clear: that is where the safety pin goes. In the one on the right, the ball has not gone in and the sleeve has stayed up. It looks connected, but it will come apart. Some sailplanes use other approved systems, such as Wedekind locking sleeves or Uerlings connectors; the AFM says which one yours has and how it is secured.
+
+![Manual L'Hotellier connector with a visible hole for fitting the safety pin](imagenes/08-cap07-conectores-mandos.jpg){#fig-08-cap07-conectores-mandos fig-alt="Two L'Hotellier ball-joint connectors. The one on the left, labelled “Correcto” and “Cerrado”, has the ball seated and the inspection hole clear. The one on the right, “Incorrecto”, has the ball out of its socket and the sleeve up."}
 
 ::: {.callout-warning title="Safety"}
 If your sailplane uses L'Hotellier connectors, the safety pin that locks the connector is mandatory on the types covered by the relevant airworthiness directive. Never trust the “click” of the spring: it is the pin that ensures the joint cannot come apart under the vibration of flight.
@@ -46,27 +49,32 @@ The main joint between the wings and the fuselage is made with main pins. They m
 
 ## Taping the joints
 
-After rigging, the joints between wing and fuselage, and those of the tailplane, are sealed with purpose-made adhesive tape. It is not for looks: the tape stops air leaks that create drag and noise, and it improves low-speed performance considerably. Use tape in good condition and watch that its edges do not lift; a loose tape fluttering in flight can make you think the problem is more serious than it is.
+After rigging, the joints between wing and fuselage, and those of the tailplane, are sealed with purpose-made adhesive tape. It is not for looks: the tape stops air leaks that create drag and noise, and it improves performance across the whole speed range, the more so the faster you fly. Use tape in good condition and watch that its edges do not lift; a loose tape fluttering in flight can make you think the problem is more serious than it is.
+
+## Nothing loose on board
+
+Before closing the panels and the canopy, make sure nothing has been left loose: tools, the main-pin spanner, weights, tape or rags forgotten in the fuselage, in the wheel well or behind the seat. In flight, in turbulence or under negative g, any loose object moves, can jam a control and, if it is heavy, changes the balance. That is why the pilot-in-command must make sure before take-off that all equipment and baggage are stowed and secured.^[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO), SAO.GEN.130(d)(5).] A good habit: count the tools as you take them out and as you put them away.
 
 ## Final check: the Positive Control Check (PCC)
 
-Once the aircraft is rigged, never fly without a positive control check with a helper:
+Once the sailplane is rigged, never fly without a positive control check with a helper, the PCC (*Positive Control Check*):
 
-1. The pilot sits in the cockpit and moves the controls.
+1. The pilot sits in the cockpit and moves the controls, in both directions.
 2. The helper holds the surface (the aileron, for example) firmly and tries to stop it moving.
-3. The aim is to check not only that the surface moves in the correct sense, but that the connection is firm, solid and free of play.
+3. You check that the surface moves in the correct sense and, on top of that, that the connection is firm and free of play.
+
+It is done with every surface: ailerons, elevator, rudder, airbrakes and, if fitted, flaps. And with automatic connections too: a control that has not engaged properly can look normal if you only watch it move. Neither Part-SAO nor CS-22 requires the PCC by that name; it is compulsory when the AFM or the club's procedures call for it, and EASA strongly recommends it, also in the daily inspection even if the sailplane has not been derigged.^[EASA, Safety Information Bulletin 2019-07R1, which extends SIB 2012-04.]
 
 ::: {.callout-tip title="Golden rule"}
 If someone interrupts you to talk while you are rigging, start the step you were on again from the beginning. Distraction during rigging is the number one cause of forgotten critical connections.
 :::
 
-
 ::: {.postit}
 **Chapter summary: rigging**
 
-* **Control check**: after rigging, the positive control check (PCC) is compulsory. One person holds the surface (the aileron) and you try to move the stick. It must meet solid resistance. If it moves freely, it is not connected.
+* **Control check**: after rigging, the positive control check (PCC), on every surface and with automatic connections too. One person holds the surface (the aileron) and you try to move the stick. It must meet solid resistance. If it moves freely, it is not connected. It is compulsory if the AFM or the club calls for it, and EASA always recommends it.
 * **Main pins**: they are the wings' life insurance. They must go in clean and be locked (safety pins or R-clips).
-* **L'Hotellier**: a critical manual connection. Always a safety pin; the click of the spring is not enough.
-* **Taping**: covering the wing-to-fuselage joints is not just for looks; it reduces noise and improves low-speed performance considerably.
+* **L'Hotellier**: a critical manual connection. Ball seated, inspection hole clear and always a safety pin; the click of the spring is not enough.
+* **Taping**: covering the wing-to-fuselage joints is not just for looks; it reduces noise and drag across the whole speed range, above all at high speed.
 * **Loose items**: a classic fatal error is to leave tools or weights loose in the fuselage after rigging. They can shift in flight and jam the controls.
 :::

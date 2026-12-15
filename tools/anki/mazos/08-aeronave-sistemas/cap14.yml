@@ -9,6 +9,54 @@ libro: 08-aeronave-sistemas
 capitulo: 14
 titulo: "Equipo de evacuación de emergencia (*emergency bail-out aid*)"
 tarjetas:
+  - id: gancho-roger
+    tipo: basica
+    anverso: ¿Para qué sirve el **gancho Röger** de la cúpula?
+    reverso: |
+      **Para que la cúpula desprendida salga hacia arriba, lejos de la
+      cabina.**
+
+      En el extremo trasero, le hace un instante de bisagra: el aire levanta
+      primero la parte delantera.
+
+  - id: asideros-de-evacuacion
+    tipo: basica
+    anverso: ¿Para qué hay **asideros** en la cabina, y cuánto deben aguantar?
+    reverso: |
+      **Para impulsarte fuera del asiento aunque el planeador esté acelerando.
+      Al menos 200 daN.**
+
+      Búscalos en tierra, antes de necesitarlos.
+
+      *Fundamento: CS-22, CS 22.807(e).*
+    etiquetas: [Normativa]
+
+  - id: noah-ayuda-a-la-salida
+    tipo: basica
+    anverso: ¿Qué hace el **NOAH** y cuándo funciona?
+    reverso: |
+      **Suelta los cinturones e infla un cojín bajo el piloto que lo sube hasta
+      el borde de la cabina.**
+
+      Sólo funciona con la cúpula ya desprendida.
+
+  - id: mando-de-desprendimiento-de-cupula
+    tipo: cloze
+    texto: |
+      La cúpula tiene que poder desprenderse con {{c1::uno o dos}} mandos como
+      mucho y un esfuerzo de entre {{c2::5 y 15 daN}}.
+    extra: "*Fundamento: CS-22, CS 22.807(d).*"
+    etiquetas: [Normativa]
+
+  - id: mensajero-no-es-baliza
+    tipo: basica
+    anverso: ¿Sustituye un mensajero satelital comercial a una PLB o una ELT de 406 MHz?
+    reverso: |
+      **No.** Usa redes privadas con suscripción y no forma parte del sistema
+      internacional de búsqueda y salvamento por satélite (Cospas-Sarsat).
+
+      Es un buen complemento.
+
   - id: elt-plb-406
     tipo: basica
     anverso: ¿Qué frecuencia debe emitir tu baliza, y por qué?

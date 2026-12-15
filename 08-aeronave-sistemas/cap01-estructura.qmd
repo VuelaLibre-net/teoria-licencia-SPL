@@ -10,7 +10,7 @@
 > * **Los materiales de construcción**: composite (fibra de vidrio y carbono), madera y tela, y metal, con los puntos débiles de cada uno.
 > * **El gelcoat y el poliuretano**: por qué los planeadores son blancos y por qué cada acabado exige productos y cuidados propios.
 > * **El larguero y la estructura sándwich**: dónde reside la resistencia del ala y por qué un golpe pequeño puede esconder una delaminación.
-> * **La cúpula (canopy)**: cierre, ventilación y salida de emergencia.
+> * **La cúpula (*canopy*)**: cierre, ventilación y salida de emergencia.
 > * **El gancho de remolque**: gancho de morro, gancho de CG y el mecanismo de suelta automática.
 
 El diseño de un planeador busca reducir a la vez la resistencia y la masa en vacío. Como no hay un motor que compense las pérdidas durante el planeo, el acabado de la superficie importa mucho: una reparación mal rematada, suciedad o insectos en el borde de ataque reducen las prestaciones.
@@ -19,7 +19,7 @@ El diseño de un planeador busca reducir a la vez la resistencia y la masa en va
 
 Los materiales han ido cambiando con las décadas, desde el fresno y el abeto de los pioneros hasta la fibra de carbono de los veleros de competición de hoy.
 
-### Materiales compuestos (composites)
+### Materiales compuestos (*composites*)
 
 La gran mayoría de los planeadores modernos se fabrican con materiales compuestos, sobre todo plástico reforzado con fibra de vidrio (*GRP, Glass Reinforced Plastic*) y plástico reforzado con fibra de carbono (*CRP, Carbon Reinforced Plastic*).
 
@@ -41,7 +41,7 @@ Menos comunes en los aeródromos de hoy, pero aún se ven joyas de la aviación 
 
 El **gelcoat** es una capa de resina de poliéster que cubre muchas estructuras de fibra. Le da el acabado brillante y liso tan característico y ayuda a proteger el laminado de la humedad y del ambiente.
 
-La radiación ultravioleta y los cambios bruscos de temperatura lo envejecen. Con los años puede aparecer el "craqueado", una red de microfisuras en la superficie.
+La radiación ultravioleta y los cambios bruscos de temperatura lo envejecen. Con los años puede aparecer el craqueado, una red de microfisuras en la superficie.
 
 Algunos veleros modernos usan sistemas de pintura de **poliuretano** (PU) acrílico en lugar de gelcoat de poliéster. Son acabados distintos y no se reparan ni se pulen de la misma forma. No intentes reconocerlos solo por el brillo: consulta el manual de mantenimiento antes de usar un limpiador, una cera o un pulimento.
 
@@ -53,7 +53,7 @@ Protege la superficie del sol con fundas y límpiala sin frotar en seco. Para en
 
 Si el planeador fuera un cuerpo, el **larguero** sería la columna vertebral del ala. Es su principal elemento resistente y soporta buena parte de las cargas de flexión; el revestimiento y otros elementos también trabajan, según el diseño. Ante un daño real o sospechado en el larguero, el planeador queda fuera de servicio hasta que personal competente lo evalúe y determine si admite una reparación aprobada.
 
-En muchas zonas del ala y del fuselaje se usa la **estructura tipo sándwich**: dos capas finas y rígidas de fibra (las "tapas") con un núcleo ligero de espuma rígida (*foam*) o nido de abeja entre ellas.
+En muchas zonas del ala y del fuselaje se usa la **estructura tipo sándwich**: dos capas finas y rígidas de fibra (las «tapas») con un núcleo ligero de espuma rígida (*foam*) o nido de abeja entre ellas (@fig-08-cap01-estructura-ala).
 
 Así se consiguen grandes superficies con una rigidez enorme y un peso mínimo. El precio es la fragilidad frente a los golpes puntuales: un topetazo con el borde de un hangar puede delaminar el interior sin dejar apenas marca por fuera.
 
@@ -68,27 +68,25 @@ La cúpula de plexiglás es, junto con tus ojos, tu principal defensa anticolisi
 * **Salida de emergencia**: cada modelo tiene su propio procedimiento. Según el diseño, puede exigir abrir la cúpula, desprenderla o accionar dos mandos en un orden concreto. Localiza los mandos en tierra y aprende la secuencia del AFM con tu instructor; el color o la posición no bastan para adivinarla.
 * **Cuidado del plexiglás**: usa agua abundante o un producto aprobado y un paño limpio y suave, sin frotar en seco. No apliques disolventes ni limpiadores domésticos salvo que el fabricante los autorice.
 
-La ilustración siguiente representa una configuración concreta. Los números 16 y 3 solo sirven para leer este esquema: **no son una secuencia válida para cualquier planeador**. En la aeronave que vayas a volar, manda el AFM y el marcado de sus propios mandos.
+La @fig-08-cap01-8-1-2-1-cabina-de-un-planeador representa una configuración concreta. Los números 16 y 3 solo sirven para leer este esquema: **no son una secuencia válida para cualquier planeador**. En la aeronave que vayas a volar, manda el AFM y el marcado de sus propios mandos.
 
-![Ejemplo de una cabina con dos mandos rojos para la apertura de emergencia.](imagenes/08-cap01-8-1-2-1-cabina-de-un-planeador.png){#fig-08-cap01-8-1-2-1-cabina-de-un-planeador fig-alt="Esquema de una cabina con los mandos numerados. Una advertencia destaca los mandos 16 y 3 como parte de una configuración concreta de apertura de emergencia, no como procedimiento general."}
+![Ejemplo de una cabina con dos mandos rojos para la apertura de emergencia *(CORREGIR: nombrar el anemómetro en la leyenda, pintar el compensador (1) en verde y, si uno de los dos mandos de cúpula también la abre normalmente, dibujarlo blanco con banda roja)*](imagenes/08-cap01-8-1-2-1-cabina-de-un-planeador.png){#fig-08-cap01-8-1-2-1-cabina-de-un-planeador fig-alt="Esquema de una cabina con los mandos numerados. Una advertencia destaca los mandos 16 y 3 como parte de una configuración concreta de apertura de emergencia, no como procedimiento general." .corregir}
 
 ## El gancho de remolque
 
 El gancho de suelta (*release hook*) es el punto donde el planeador se une al cable del torno o a la cuerda de remolque. Su función depende de la instalación aprobada y del AFM, no solo de dónde esté montado. En la configuración Tost más habitual se encuentran estos dos tipos:
 
-
 * **Gancho de morro** (*nose hook*): suele ser un Tost E 85 instalado en la proa y destinado al remolque por avión. No incorpora suelta automática.
-* **Gancho de CG** (*CG hook*): suele ser un Tost G 88 instalado bajo el fuselaje, cerca del centro de gravedad, y destinado al lanzamiento por torno.
+* **Gancho de CG** (*CG hook*): suele ser un Tost G 88 instalado bajo el fuselaje, cerca del centro de gravedad, y destinado al lanzamiento por torno (@fig-08-cap01-planeador).
 
-
-El gancho destinado al torno debe incorporar una suelta automática (*back-release*), como exigen CS 22.711 y CS 22.713: cuando el planeador sobrevuela el torno con carga en el cable, el mecanismo lo libera aunque el piloto no accione el mando.
+El gancho destinado al torno debe incorporar una suelta automática (*back-release*), como exige CS-22^[Especificaciones de certificación CS-22 de EASA, CS 22.711(a) y CS 22.713(b).]: cuando el planeador sobrevuela el torno con carga en el cable, el mecanismo lo libera aunque el piloto no accione el mando.
 
 Muchos planeadores de escuela montan ambos. La disposición típica es morro para avión y CG para torno, pero la regla que importa es otra: **usa el gancho que autoricen el AFM y las placas del planeador para ese método de lanzamiento**. Algunos modelos admiten el remolque por avión desde un gancho próximo al CG; en ellos hay que aplicar el procedimiento específico del manual.
 
 ![Gancho de remolque instalado bajo el fuselaje, cerca del centro de gravedad](imagenes/08-cap01-planeador.png){#fig-08-cap01-planeador width="50%" fig-alt="Vista inferior de un planeador junto a la rueda principal. Un círculo rojo señala el gancho de remolque situado bajo el fuselaje."}
 
 ::: {.callout-warning title="Seguridad"}
-En un lanzamiento por torno, usa únicamente el gancho que autorice el AFM y que disponga de suelta automática (**back-release**). Un gancho de morro Tost E 85 normal no la tiene y no sirve para torno. No intentes deducir la compatibilidad por la posición o el aspecto del gancho: comprueba el manual y las placas antes de conectar el cable.
+En un lanzamiento por torno, usa únicamente el gancho que autorice el AFM y que disponga de suelta automática (*back-release*). Un gancho de morro Tost E 85 normal no la tiene y no sirve para torno. No intentes deducir la compatibilidad por la posición o el aspecto del gancho: comprueba el manual y las placas antes de conectar el cable.
 :::
 
 ::: {.callout-warning title="Seguridad"}
@@ -96,12 +94,12 @@ El gancho de remolque se desgasta y tiene revisiones propias. Controla sus plazo
 :::
 
 ::: {.postit}
-**Resumen del capítulo: estructura (airframe)**
+**Resumen del capítulo: estructura (*airframe*)**
 
 * **Materiales**: los composites dominan en los veleros modernos. En madera y tela, busca humedad, deformaciones y daños del revestimiento; en metal, corrosión, grietas y abolladuras nuevas.
 * **Gelcoat y pintura**: protegen y alisan la superficie, pero no se cuidan igual. Usa fundas, limpia con suavidad y consulta el manual antes de encerar, pulir o reparar.
 * **Larguero**: es el principal elemento resistente del ala, aunque no trabaja solo. Si sospechas que está dañado, el planeador queda fuera de servicio hasta que lo evalúe personal competente.
 * **Estructura sándwich**: dos capas duras con un núcleo ligero (espuma o nido de abeja). Muy rígida y ligera, pero delicada ante los golpes puntuales.
 * **Cúpula**: pestillos bloqueados antes de despegar, mandos de salida localizados y procedimiento del AFM aprendido en tierra. Limpia el plexiglás con productos admitidos por el fabricante.
-* **Gancho de remolque**: usa el autorizado por el AFM y las placas para cada método. El destinado al torno debe tener suelta automática (**back-release**). Comprueba su funcionamiento en la inspección prevuelo.
+* **Gancho de remolque**: usa el autorizado por el AFM y las placas para cada método. El destinado al torno debe tener suelta automática (*back-release*). Comprueba su funcionamiento en la inspección prevuelo.
 :::

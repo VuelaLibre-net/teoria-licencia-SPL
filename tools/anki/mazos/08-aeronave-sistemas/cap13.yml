@@ -38,13 +38,32 @@ tarjetas:
 
   - id: por-que-150-m
     tipo: basica
-    anverso: ¿Por qué la altura mínima de salto son **150 m**?
+    anverso: ¿Por qué el abandono se decide con unos **250-300 m AGL**, si salir y abrir suman 150-190 m?
     reverso: |
-      **Porque la campana necesita entre 50 y 90 m para desplegarse del todo, y
-      el abandono se come los primeros 100.**
+      **Porque 150-190 m es lo que se consume sin ningún margen: unos 100 m
+      salir de la cabina y 50-90 m desplegar la campana.**
 
-      Por debajo, el margen es crítico.
+      Unos 150 m son ya el umbral crítico.
     etiquetas: [Seguridad]
+
+  - id: anclaje-linea-estatica
+    tipo: basica
+    anverso: ¿Cómo se reconoce en cabina el anclaje de la **línea estática** del paracaídas?
+    reverso: |
+      **Va marcado en rojo.**
+
+      Está diseñado para 300 daN en cualquier dirección. Si no enganchas la
+      línea antes de despegar, el paracaídas no se abre solo.
+
+  - id: paracaidas-obligatorio
+    tipo: basica
+    anverso: ¿Obliga Part-SAO a llevar paracaídas en un planeador?
+    reverso: |
+      **No, en general.**
+
+      Lo exigen el AFM de algunos tipos, muchos clubes y casi todas las
+      competiciones.
+    etiquetas: [Normativa]
 
 
 # ==========================================================================

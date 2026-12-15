@@ -23,6 +23,140 @@ rompe la compilación.
   de la auditoría del libro 02.
 * **cap14, remisión al libro 02** — «tiempo útil de conciencia», como en el libro 02. Hallazgo
   COH-03 de la auditoría del libro 02.
+* **cap02, carga última, Glosario y Anki** — decía que la carga «de rotura» es la que parte la
+  estructura. La carga última es 1,5 veces la límite, y la estructura tiene que aguantarla al
+  menos tres segundos sin romperse, aunque quede deformada: la rotura llega al superarla. Con
+  +5,3 g de límite, +7,95 g. En el glosario, el *flutter* ya no aparece sólo «al superar la
+  V~NE~»: holguras, masas de equilibrado alteradas o agua en las superficies pueden provocarlo
+  por debajo. Hallazgo TEC-01 de la auditoría del libro 08 de diciembre de 2026.
+* **cap02 a cap06, figuras** — el diagrama V-n era una lámina de la FAA en millas por hora, con
+  límites que no son los de CS-22: lo sustituye el del libro 05, dibujado según CS-22 en km/h, y
+  se lleva a «Categorías de diseño». La tabla de cálculo de centrado de cap04 tenía momentos que
+  no salían de multiplicar masa por brazo: pasa a ser una tabla del texto con la aritmética
+  exacta, el *datum* y los límites. Las figuras del tren (que no muestra ningún mecanismo), de
+  los flaps (una flecha de alerón señala el flap) y del variómetro de energía total (esfera
+  corrupta y sonda mal rotulada) llevan marca de revisión hasta rehacerlas. Hallazgo TEC-02.
+* **cap04, masa y lastre, Glosario y Anki** — la masa máxima de las partes no sustentadoras no es
+  la masa sin agua: excluye las alas y es el límite de la unión ala-fuselaje. Las pesas de plomo
+  que se ponen según el piloto son **lastre desmontable de centrado**, sujeto en sus anclajes y
+  sumado como carga; el **lastre fijo** es permanente y forma parte de la masa en vacío. El
+  lastre de cola olvidado retrasa el CG con cualquier piloto, y se añade el carro de cola.
+  Hallazgos TEC-03 y PED-02.
+* **cap04, pesaje, y Anki** — el repesaje no es costumbre de «muchos programas»: Part-SAO obliga
+  a pesar antes de la primera entrada en servicio y de nuevo cuando no se conoce con precisión el
+  efecto de una modificación o reparación. El pesaje lo firma personal certificador, y el piloto
+  al mando comprueba antes de cada vuelo que masa y CG están en límites. El documento se llama
+  informe de masa y centrado. Hallazgo NOR-01.
+* **cap06, tomas tapadas, Glosario y Anki** — fuera el «te quedas ciego»: una tabla dice qué
+  marca cada instrumento con el pitot o las estáticas tapados. Lo peligroso es la indicación
+  falsa, como el anemómetro que marca de más al descender con las estáticas tapadas. Hallazgo
+  TEC-04.
+* **cap06, anemómetro y equipamiento, y Anki** — el triángulo amarillo es la velocidad **mínima**
+  de aproximación recomendada; los arcos se definen a masa máxima, el verde con flaps neutros y
+  tren recogido, y los motorizados llevan la línea azul de V~Y~. La tarjeta de los arcos gana el
+  arco blanco. Los instrumentos adicionales se exigen también sin horizonte natural, y las luces
+  nocturnas, con la linterna independiente, son de SAO.IDE.110. Hallazgo NOR-02.
+* **cap07 a cap10, cuerpo, resúmenes y Anki** — lo que el resumen y las tarjetas enseñaban sin
+  que el capítulo lo explicara pasa al cuerpo: la carga suelta en cabina (cap07), la inspección
+  diaria y el registro de defectos (cap09), y la altura de arranque, el enfriamiento brusco y el
+  espejo (cap10). La tarjeta del ARC caducado ya no dice que el seguro «no cubre nada»: no se
+  puede volar legalmente y la aseguradora puede negarse a cubrir según la póliza. Hallazgo
+  COH-01.
+* **cap08, documentos a bordo** — la figura rotula el ARC como certificado de aeronavegabilidad
+  y mezcla lo que va a bordo con lo que se queda en el aeródromo: lleva marca de revisión hasta
+  rehacerla. Hallazgo TEC-05.
+* **cap09, CofA y mantenimiento del piloto-propietario, y Anki** — el CofA es de cada aeronave,
+  no del modelo, y no caduca mientras se mantenga la aeronavegabilidad. El apéndice II de
+  Part-ML no son ejemplos de tareas: son las exclusiones. Pueden hacer ese mantenimiento también
+  los socios designados de un club sin ánimo de lucro, con licencia y sin remuneración, y la
+  aeronave no puede ser de un operador comercial ni estar en una DEC. Hallazgo NOR-03.
+* **cap10, motor, y Anki** — la altura de arranque se da sobre el terreno (AGL) y la fija el AFM.
+  El enfriamiento brusco se explica bien: se evita reduciendo poco a poco y dejando el motor al
+  ralentí antes de pararlo, nunca planeando con él parado fuera. La reserva de 30-45 minutos es
+  de un TMG que navega a motor, no de un sustentador. Se citan las reglas de Part-SAO sobre
+  combustible y baterías (preparación, pasajeros a bordo y control en vuelo), la AVGAS UL91 sin
+  plomo y la caída de presión de admisión con hélice de velocidad constante; el rango de
+  engelamiento deja de ser excluyente y la tarjeta dice «drenar una muestra». Hallazgo TEC-06.
+* **cap11, lastre de agua, y Anki** — el lastre no hace que el planeador pierda menos altura: la
+  polar se desplaza a la derecha y hacia abajo, la fineza máxima no cambia y se alcanza más
+  deprisa, y el mínimo descenso empeora. El planeador sí está certificado para aterrizar a su
+  masa máxima; el agua se tira siempre antes de una toma fuera de campo y en pista según el AFM,
+  porque la toma es más rápida y la energía crece con el cuadrado de la masa. Hallazgo TEC-07.
+* **cap12, baterías, Glosario y Anki** — la LiFePO4 es la química de litio más estable; lo que
+  arde con facilidad son las de litio-ion y polímero de las baterías de propulsión. Una tabla
+  compara plomo y LiFePO4: voltajes, la curva plana que deja ciego al voltímetro, el corte
+  súbito del BMS, la carga prohibida bajo 0 °C y la sulfatación. La regla de Part-SAO sobre la
+  energía en vuelo es de la propulsión, no de la aviónica: se quita del vuelo en nubes y se
+  añade un apartado sobre baterías de propulsión. Hallazgo TEC-08.
+* **cap13, paracaídas, y Anki** — los 150 m no son una altura «con garantías»: salir y abrir
+  suman 150-190 m sin margen, así que el abandono se decide con 250-300 m AGL y 150 m son el
+  umbral crítico, como en el libro 06. La secuencia tiene los mismos cinco pasos que el libro
+  06, con la cúpula «según el AFM», y la figura pasa a ser la suya. Se añaden un recuadro de
+  normativa (Part-SAO no obliga en general a llevar paracaídas; ETSO-C23), la línea estática y
+  su anclaje rojo, y la inspección antes de volar. Hallazgo TEC-09.
+* **cap12 y cap14, figuras** — el esquema eléctrico dibuja un cortocircuito en cada
+  instrumento, el comunicador SPOT X no es una baliza de 406 MHz y la figura del EDS tiene
+  rótulos ilegibles: llevan marca de revisión hasta rehacerlas. El texto separa las balizas de
+  406 MHz de los mensajeros satelitales comerciales. Hallazgo TEC-05.
+* **cap05, cap07, cap08 y cap09, normativa, Glosario y Anki** — el mando de cúpula que también
+  la abre, cuando hacen falta dos para desprenderla, es blanco con banda roja, y la norma fija
+  con qué mano se manejan la suelta, los aerofrenos y el compensador. El PCC es obligatorio
+  cuando lo piden el AFM o el club, y EASA lo recomienda siempre. En los documentos: lo que
+  exigen los Estados sobrevolados, el formato electrónico, los originales en 24 horas, el
+  certificado de ruido sólo si se expidió, «en el aeródromo o lugar de operación», lo que lleva
+  un alumno en travesía solo, y el diario de a bordo separado de los registros de
+  mantenimiento. En Part-ML: quién emite el ARC, los 90 y 30 días de margen, que el
+  mantenimiento del piloto-propietario no rompe la prórroga, la tolerancia del programa mínimo,
+  quién firma el CRS (con licencia Part-66 de categoría L) y cuándo obliga un SB. Hallazgo
+  NOR-04.
+* **Glosario, cap07, cap11 y cap12, precisiones técnicas, y Anki** — los aerofrenos tipo
+  Schempp-Hirth salen casi siempre sólo por el extradós. El cintado reduce la resistencia en
+  todo el rango, más a alta velocidad. El lastre se llena a baja presión (los tanques aguantan
+  0,20 bar), con termómetro exterior y sólo con los aditivos del AFM; ante un vaciado
+  asimétrico, primero se cierran las válvulas, y al vaciar las alas se vacía también la cola.
+  Fusible principal junto a la batería y uno por equipo; los disyuntores no son por el
+  arranque; un fusible se cambia con el equipo apagado y por otro del mismo amperaje; cuenta de
+  consumo y efecto de −20 °C en el cuerpo. Hallazgo TEC-10.
+* **cap03, tren que no sale, y Anki** — antes de la carga g, el AFM, el pestillo, las
+  obstrucciones y la V~LO~; la carga g, sólo si el AFM no la prohíbe; si el tren no bloca abajo,
+  recogerlo del todo; y la toma sobre hierba con arneses ceñidos y sin freno de rueda. Queda
+  pendiente la validación de un instructor (#91). Hallazgo PED-01.
+* **cap03, cap05, cap07 y Glosario, resumen y cuerpo** — fuera «y tu cojín» y «pueden
+  calentarse» (el disco disipa mejor el calor); la prueba del freno, la inspección de varillas y
+  cables y la lectura de la figura del conector L'Hotellier, con sus alternativas, pasan al
+  cuerpo; el PCC abarca todas las superficies, también con conexiones automáticas. El lastre de
+  cola olvidado es peligroso con cualquier piloto. Hallazgo PED-02.
+* **cap01, cap06, cap09, cap11 y cap14, figuras secundarias** — la cabina numerada, el
+  anemómetro digital, la foto del FLARM, el ciclo de mantenimiento, las palancas del lastre y el
+  equipo de supervivencia llevan marca de revisión con lo que hay que corregir. Hallazgo PED-03.
+* **Todas las figuras, citas** — cada figura se cita en el párrafo que la explica; el
+  compartimentado del lastre se explica junto a su figura. Las tarjetas usan V<sub>NE</sub> y
+  °C. Hallazgo COH-02.
+
+### Añadido
+
+* **cap02, contenidos del programa, y Anki** — los cinco esfuerzos de la estructura, las ráfagas
+  de cálculo de CS-22 y el factor de carga reducido con aerofrenos fuera (+3,5 g / −1,5 g).
+  Hallazgo SYL-02 de la auditoría del libro 08 de diciembre de 2026.
+* **cap03, contenidos del programa, y Anki** — ruedas y neumáticos (presión marcada en el
+  planeador, marca de deslizamiento, inspección de cubierta y llanta), el bloqueo sobrecentrado
+  del tren retráctil, el avisador y la V~LO~. Hallazgo SYL-02.
+* **cap06, contenidos del programa, y Anki** — cómo trabaja cada instrumento de presión, la radio
+  de 8,33 kHz con 121,5 MHz, el transpondedor (1.030/1.090 MHz, Modo S, TMZ), los límites del
+  FLARM y el desvío admisible de la brújula. Hallazgo SYL-02.
+* **cap10, contenidos del programa, y Anki** — qué licencia exige un TMG o el autolanzamiento,
+  la puesta en bandera de la hélice, la bancada, el cortafuegos, el centro de gravedad y el par
+  de cabeceo del mástil, y la refrigeración, la lubricación y el mando de mezcla. Hallazgo SYL-02.
+* **cap14, ayudas a la evacuación, Glosario y Anki** — el capítulo no trataba el epígrafe 8.14
+  del programa. Sección nueva al principio: la cúpula que se desprende limpia y el gancho Röger,
+  los asideros de 200 daN, el NOAH, la salida con el planeador volcado y el paracaídas de toda
+  la aeronave. El glosario gana «Gancho Röger» y «NOAH». Hallazgo SYL-01.
+* **Apéndice, examen** — formato del examen oficial: 10 preguntas en 20 minutos, o un ejercicio
+  conjunto de 40 preguntas en 80 minutos con Principios de vuelo, Procedimientos operativos y
+  Planificación y rendimiento. Hallazgo SYL-03.
+* **cap05, flaps y aerofrenos, Glosario y Anki** — los flaps no son sólo de los veleros de
+  rendimiento: algunos de escuela, como el Blaník, y muchos motoveleros los llevan para
+  aterrizar. Con los aerofrenos fuera, la velocidad de pérdida sube un poco. Hallazgo ED-01.
 
 ### Cambiado
 
@@ -40,6 +174,42 @@ rompe la compilación.
   que alivia la presión sobre la palanca y se reajusta en cada cambio de régimen. La anterior
   describía el mecanismo (muelles o pestaña, mando verde), que sigue explicado en el cap05. El
   rótulo pasa a «Compensador (*trim*)», con el término inglés en cursiva como en el 05.
+
+### Maqueta y producción
+
+* **Todas las figuras** — todas llevan descripción para lectores de pantalla (`fig-alt`), y los
+  pies, sin punto final. Se retiran del repositorio las imágenes sin uso
+  (`08-cap05-sistema-mandos.jpg`, `08-cap06-panel-pitot.jpg`) y las sustituidas. Hallazgos ED-01
+  y COH-02.
+* **cap02, cap12 y cap14, cifras** — `1 g`, `+5,3 g`, `15 g`, `3.000 h`, `121,5 MHz` y `−20 °C`,
+  con su espacio, su coma decimal y su signo menos; «el planeador» donde decía «el avión». El
+  título del apéndice lleva raya y mayúscula. Hallazgo ED-01.
+* **Redacción del libro** — repaso de la prosa capítulo a capítulo, sin cambiar contenido. Las
+  referencias de artículo pasan a notas al pie. Capítulo 1: la cita de CS-22 de la suelta
+  automática, a nota; extranjerismos en cursiva y no en negrita. Capítulo 2: el recuadro de
+  normativa sin códigos en el texto, la entrada sin paréntesis anidados y comillas españolas.
+  Capítulo 3: comillas españolas y menos énfasis en la regla del tren y en los frenos.
+  Capítulo 4: las obligaciones de pesaje de Part-SAO, en lista; siglas en redonda y extranjerismos
+  en cursiva. Capítulo 5: el recuadro del código de colores, en tres párrafos y sin la cita en el
+  resumen; «compensador» en vez de *trim* en los tipos. Capítulo 6: los tres casos de
+  instrumentos adicionales, en lista; comillas españolas, la VNE sin mayúsculas inglesas y los
+  títulos de los otros libros como en su portada. Capítulo 7: *rigging* en cursiva, el orden de
+  las alas remite al AFM y el paso 3 del PCC sin «no solo… sino». Capítulo 8: el recuadro de
+  normativa, con la excepción de los vuelos locales en párrafo propio; sin paréntesis anidados en
+  las velocidades del AFM; «masa» en vez de «peso», y el resumen sin la cita y con «el planeador».
+  Capítulo 9: en listas las condiciones de la prórroga del ARC, las exclusiones del
+  piloto-propietario y quién decide aplazar un defecto; el emisor del ARC en dos frases; el título
+  de AD y SB ya no llama obligatorios a los boletines; el resumen sin la cita. Capítulo 10: el
+  combustible suficiente, en dos párrafos; «dos tiempos» y «cuatro tiempos» con letra, comillas
+  españolas y «mástil» también en el resumen. Capítulo 11: comillas españolas, *water ballast* en
+  cursiva y «una sola ala». Capítulo 12: el recuadro de la fijación de la batería, con CS 22.561 en
+  notas y sin códigos en el texto ni en el resumen; la entrada no repite la frase de la apertura.
+  Capítulo 13: títulos de sección sin frases hechas, *bail-out* y *rigger* en cursiva y los
+  intervalos con «a». Capítulo 14: el recuadro del oxígeno, con SAO.OP.150 y su AMC1 en notas y
+  sin códigos en el texto ni en el resumen; siglas en redonda y su desarrollo inglés en cursiva.
+  Glosario: términos ingleses en cursiva en los rótulos propios del libro y unidades con espacio
+  en el factor de carga. Apéndice: los títulos ingleses del syllabus en cursiva, como en los
+  capítulos, y la frase final más llana.
 
 ## [1.0-rc.2] — 21 de noviembre de 2026
 

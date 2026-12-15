@@ -1,6 +1,6 @@
 ---
 origen: 08-aeronave-sistemas/glosario.qmd
-origen-commit: 932b302
+origen-commit: 76fe36e
 ---
 
 # Glossary of terms
@@ -14,7 +14,7 @@ This glossary contains the most relevant definitions and acronyms of Aircraft Ge
 : Approved document containing the limitations, procedures and data needed to operate the aircraft.
 
 **Airbrakes**
-: Movable surfaces, usually on the upper surface of the wing and operated by the pilot, whose job is to destroy lift and increase drag in order to control the approach path. They are often loosely called *spoilers*, but a spoiler proper only spoils lift from the upper surface; sailplane airbrakes of the Schempp-Hirth type come out above and below the wing and add drag as well.
+: Movable surfaces, usually on the upper surface of the wing and operated by the pilot, whose job is to destroy lift and increase drag in order to control the approach path. They are often loosely called *spoilers*, but a spoiler proper only spoils lift from the upper surface; sailplane airbrakes of the Schempp-Hirth type are plates that nearly always come out of the upper surface only (on some models, of the lower surface too) and add a great deal of drag as well.
 
 **ARC (Airworthiness Review Certificate)**
 : Certificate showing that the aircraft has passed the required airworthiness review and remains valid for the applicable period.
@@ -23,7 +23,7 @@ This glossary contains the most relevant definitions and acronyms of Aircraft Ge
 : An emergency procedure consisting of a parachute jump from an aircraft in flight when it is no longer controllable or safe.
 
 **Ballast**
-: Mass added to the sailplane to adjust its total weight or its balance. It can be fixed, like the lead plates in the nose that compensate for a light pilot, or jettisonable in flight, like the water in the wings or the tail. The limitations placard and the Flight Manual state when it is compulsory and how much is allowed.
+: Mass added to the sailplane to adjust its total weight or its balance. CS-22 distinguishes three kinds (CS 22.31): fixed ballast, installed permanently to correct the balance, which is part of the empty mass; removable trim ballast, the lead weights fitted or removed before the flight to make up the mass of a light pilot; and expendable ballast, the water that is dumped in flight. The limitations placard and the Flight Manual state when it is compulsory and how much is allowed.
 
 **Canopy**
 : The transparent Perspex cover of the cockpit. It has locking catches and ventilation, and is part of the emergency exit. Depending on the design, the procedure may require opening it, jettisoning it or operating several handles in the order given in the AFM.
@@ -50,16 +50,16 @@ This glossary contains the most relevant definitions and acronyms of Aircraft Ge
 : An electric propulsion system with a folding propeller mounted in the nose and lithium batteries. It starts instantly and is very reliable; the propeller is folded against the fuselage by air pressure when the motor stops.
 
 **Fin ballast (tail ballast)**
-: Small water tank or weight holder in the fin that compensates for the shift of the CG caused by the wing ballast or by a heavy pilot, restoring the optimum balance. Forgetting to empty it with a light pilot produces a dangerously aft CG.
+: Small water tank or weight holder in the fin that compensates for the shift of the CG caused by the wing ballast or by a heavy pilot, restoring the optimum balance. Forgetting to empty it moves the CG dangerously aft with any pilot, and even more so with a light one or with the wings already empty.
 
 **Flaps**
-: Trailing-edge surfaces that change the camber of the wing: positive settings for thermalling and landing, negative settings to reduce drag on fast glides between thermals. Found on high-performance competition sailplanes.
+: Trailing-edge surfaces that change the camber of the wing: positive settings for thermalling and landing, negative settings to reduce drag on fast glides between thermals. Found mainly on performance sailplanes; some training sailplanes and motor gliders have them for landing only.
 
 **FLARM**
 : A short-range electronic traffic warning and collision avoidance system designed especially for sailplanes, which transmits the aircraft's projected three-dimensional GPS position to other equipped aircraft.
 
 **Flutter**
-: A physical phenomenon of self-excited, unstable aeroelastic oscillations that affect the sailplane's lifting or control surfaces above V~NE~. It can destroy the structure within seconds, through the interaction between high-speed airflow and the flexibility of the structure.
+: A physical phenomenon of self-excited, unstable aeroelastic oscillations that affect the sailplane's lifting or control surfaces at high speeds. It can destroy the structure within seconds, through the interaction between the airflow and the flexibility of the structure. V~NE~ is set with a margin against it, but play in the controls, mass balances altered after a repair or water trapped in the control surfaces can trigger it even below V~NE~.
 
 **Gelcoat**
 : An outer layer of polyester resin that gives many fibre structures their smooth finish and helps protect the laminate from the environment. UV radiation and changes in temperature encourage surface crazing over time.
@@ -71,25 +71,28 @@ This glossary contains the most relevant definitions and acronyms of Aircraft Ge
 : A manual ball-joint connector used in the control connections of many sailplanes. Critical for safety: it requires a safety pin in addition to the spring, and forgotten connections have caused many accidents.
 
 **LiFePO4 (lithium iron phosphate battery)**
-: A light battery technology with a flat discharge curve (it holds its voltage until it is almost flat). It needs specific chargers and careful handling to avoid fires from short circuits.
+: A light, thermally stable lithium battery technology with a flat discharge curve: it holds its voltage until it is almost flat, so the voltmeter does not show the remaining charge and the protection electronics (BMS) cut it off abruptly at the end. It needs its own charger and must not be charged below 0 °C.
 
 **Limit load**
 : The maximum load the structure can withstand without permanent deformation. Once it has been reached, the aircraft must return to its original shape without damage.
 
 **Load factor (n)**
-: The ratio between the total aerodynamic lift and the weight of the sailplane, expressed in units of *g*. In straight and level flight: n = 1g. In a turn at 60° of bank: n = 2g. Load factor raises the stall speed in proportion to its square root: at 2g, it rises by 41%. Abrupt deflections and badly coordinated manoeuvres in turbulence can exceed the limits of the V-n diagram.
+: The ratio between the total aerodynamic lift and the weight of the sailplane, expressed in units of *g*. In straight and level flight: n = 1 g. In a turn at 60° of bank: n = 2 g. Load factor raises the stall speed in proportion to its square root: at 2 g, it rises by 41%. Abrupt deflections and badly coordinated manoeuvres in turbulence can exceed the limits of the V-n diagram.
 
 **MTOM (Maximum Take-Off Mass)**
 : Maximum authorised or certified mass with which the glider may begin the flight, determined by structural and aerodynamic performance limits.
+
+**NOAH (*Notausstiegshilfe*)**
+: Emergency exit aid: a cushion under the pilot that a gas bottle inflates in an instant. It works with the canopy already jettisoned; operating it releases the harness and the cushion lifts the pilot up to the edge of the cockpit.
 
 **Part-ML (Maintenance of light aircraft)**
 : Part of the European continuing airworthiness regime applicable to light aircraft, including many sailplanes.
 
 **PCC (Positive Control Check)**
-: A mandatory check after rigging the sailplane in which a helper physically holds each control surface on the outside while the pilot moves the controls in the cockpit, to confirm that the connections are sound and move in the correct sense.
+: A check after rigging the sailplane, mandatory if the AFM or the club requires it and recommended by EASA, in which a helper physically holds each control surface on the outside while the pilot moves the controls in the cockpit, to confirm that the connections are sound and move in the correct sense.
 
 **Pitot-static system**
-: The set of pressure sources that feeds the basic instruments: the pitot tube measures total pressure (static + dynamic) and the static vents measure ambient pressure. If they are blocked (insects, water, ice), the pilot is left without speed and height indications.
+: The set of pressure sources that feeds the basic instruments: the pitot tube measures total pressure (static + dynamic) and the static vents measure ambient pressure. If a source is blocked (insects, water, ice), the reading does not always drop to zero: with the pitot and its drain blocked, the airspeed indicator over-reads in a climb and under-reads in a descent; with the static vents blocked, the altimeter freezes and the airspeed indicator over-reads in a descent.
 
 **PLB (Personal Locator Beacon)**
 : A portable, manually activated beacon that the pilot carries (in a pocket or on the parachute harness) and that transmits on 406 MHz to the satellite rescue network.
@@ -102,6 +105,9 @@ This glossary contains the most relevant definitions and acronyms of Aircraft Ge
 
 **Rigging**
 : The process of assembling the sailplane (fuselage, wings and tailplane) and connecting its control surfaces. A safety-critical stage that demands method, no distractions and a final check with the PCC.
+
+**Röger hook**
+: A hook at the rear end of the canopy which, when the canopy is jettisoned in an emergency, acts as a hinge for an instant: the air lifts the front first and the canopy flies off rotating upwards, away from the pilot.
 
 **Sandwich construction**
 : A construction technique with two thin, stiff layers of fibre separated by a light core of foam or honeycomb. It achieves great stiffness with minimum weight, but is vulnerable to point impacts that can cause internal delamination invisible from outside.
@@ -122,7 +128,7 @@ This glossary contains the most relevant definitions and acronyms of Aircraft Ge
 : A compensated variometer (using a TE probe or antenna) that discounts the changes in height caused by the pilot's own changes of speed, showing only the real movement of the air mass.
 
 **Towhook**
-: The mechanism for attaching and quickly releasing the launch cable or rope, often made by Tost. The AFM and the placards state which hook is used for each method. In the usual configuration, the nose hook is used for aerotow and the hook near the CG for the winch; every hook authorised for winch launching must have an automatic release (**back-release**).
+: The mechanism for attaching and quickly releasing the launch cable or rope, often made by Tost. The AFM and the placards state which hook is used for each method. In the usual configuration, the nose hook is used for aerotow and the hook near the CG for the winch; every hook authorised for winch launching must have an automatic release (*back-release*).
 
 **Transponder (XPDR)**
 : On-board equipment that automatically answers interrogations from the secondary surveillance radar (SSR) by transmitting a **squawk** code and, depending on the mode, barometric altitude or extended identification data. It works in the UHF band (1,030/1,090 MHz), independently of the voice radio. Essential for being visible to other traffic's TCAS.
@@ -131,7 +137,7 @@ This glossary contains the most relevant definitions and acronyms of Aircraft Ge
 : A secondary control surface (or an adjusting mechanism on the main surface) that relieves the pressure on the stick once the desired attitude has been set. It is not a comfort accessory: it is an essential aerodynamic control that lets you hold a constant speed without sustained effort. It must be adjusted every time the flight regime changes.
 
 **Ultimate load**
-: The load at which the structure fails catastrophically. It is obtained by multiplying the limit load by the factor of safety of 1.5 laid down in CS 22.303.
+: The limit load multiplied by the factor of safety of 1.5 (CS 22.303). The structure must withstand it for at least three seconds without failing, even if it is left permanently deformed (CS 22.305); failure comes when it is exceeded. With a limit load of +5.3 g, the ultimate load is +7.95 g.
 
 **Variometer**
 : An instrument that shows the sailplane's vertical speed. It is the essential tool of gliding for finding and centring lift; in its total energy version it discounts the pilot's manoeuvres.

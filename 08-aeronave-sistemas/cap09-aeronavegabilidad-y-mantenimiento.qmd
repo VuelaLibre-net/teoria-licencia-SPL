@@ -8,57 +8,92 @@
 >
 > * **El CofA y el ARC**: los dos certificados que permiten despegar legalmente, y cómo se renueva o prorroga el ARC.
 > * **Part-ML y Part-CAO**: el marco simplificado de mantenimiento de la aviación ligera europea.
+> * **La inspección prevuelo y los defectos**: qué te toca a ti y qué hacer con lo que encuentres.
 > * **El mantenimiento del piloto-propietario**: qué tareas puedes firmar tú mismo y con qué condiciones.
 > * **Las AD y los SB**: las órdenes de obligado cumplimiento y las recomendaciones del fabricante.
 
-La **aeronavegabilidad** es la condición legal y técnica que certifica que una aeronave es segura para volar. No es algo estático: mantener un planeador aeronavegable exige vigilancia constante, un programa de mantenimiento riguroso y cumplir al pie de la letra la normativa europea.
+La **aeronavegabilidad** es la condición legal y técnica que certifica que una aeronave es segura para volar. No es algo estático: mantener un planeador aeronavegable exige vigilancia constante, seguir su programa de mantenimiento y cumplir la normativa europea.
 
-## El CofA y el ARC: la "ITV" del cielo
+## El CofA y el ARC: la «ITV» del cielo
 
-Para que un planeador despegue legalmente necesita dos documentos clave:
+Para que un planeador despegue legalmente necesita dos documentos:
 
-1. **Certificado de aeronavegabilidad (CofA)**: es el "DNI" técnico de la aeronave. Describe sus características y certifica que el modelo es apto para el vuelo. Suele ser vitalicio, siempre que el avión se mantenga como debe.
-2. **Certificado de revisión de la aeronavegabilidad (ARC)**: es la validación periódica del CofA, con validez de un año. Lo emite una organización autorizada (CAMO o CAO) o personal de certificación independiente tras revisar la aeronave y sus registros.
+1. **Certificado de aeronavegabilidad (CofA)**: es el «DNI» técnico de la aeronave. Certifica que **ese planeador concreto** se ajusta a su diseño aprobado y está en condiciones de volar con seguridad; el que aprueba el modelo es otro documento, el certificado de tipo. Se expide por un período ilimitado y sigue valiendo mientras el planeador mantenga su aeronavegabilidad, conserve su matrícula, el certificado de tipo siga en vigor y nadie lo revoque ni renuncie a él^[Reglamento (UE) n.º 748/2012, anexo I (Part-21), 21.A.181(a).].
+2. **Certificado de revisión de la aeronavegabilidad (ARC)**: es la validación periódica del CofA, con validez de un año, tras revisar la aeronave y sus registros. Lo emite la autoridad competente o una CAMO o CAO con esa atribución. También puede emitirlo, mientras hace la inspección anual del programa de mantenimiento, una CAO o una organización Part-145 con atribución, o personal certificador independiente si el planeador no vuela en operaciones comerciales declaradas^[Reglamento (UE) n.º 1321/2014, anexo V ter (Part-ML), ML.A.901(c).].
 
 ::: {.callout-important title="Normativa"}
-Según **ML.A.902**, el ARC tiene validez anual, pero puede prorrogarse dos veces consecutivas (un año cada vez) sin revisión completa si se cumplen sus condiciones: que la misma CAMO o CAO haya gestionado la aeronavegabilidad sin interrupción desde que se expidió el ARC y que el mantenimiento lo hayan hecho organizaciones aprobadas. Tras esas dos prórrogas toca revisión de aeronavegabilidad completa.
+El ARC vale un año y puede prorrogarse dos veces seguidas, un año cada vez, sin revisión completa^[ML.A.902(a).]. Sólo lo prorroga la CAMO o la CAO que gestiona la aeronavegabilidad, y sólo si se cumplen tres condiciones^[ML.A.902(b).]:
+
+* la ha gestionado sin interrupción desde que se expidió el ARC;
+* el mantenimiento lo han hecho organizaciones aprobadas;
+* no tiene motivos para dudar de que el planeador sea aeronavegable.
+
+Las tareas del piloto-propietario no rompen esa cadena. Tras esas dos prórrogas toca revisión de aeronavegabilidad completa (@fig-08-cap09-ciclo-mantenimiento).
+
+Los plazos tienen margen: la revisión puede hacerse hasta 90 días antes de que caduque el ARC, y la prórroga hasta 30 días antes, sin perder la fecha de caducidad de siempre^[ML.A.901(f) y ML.A.902(a)(1).].
 :::
 
-Este capítulo es el desarrollo técnico completo del CofA y el ARC; su vertiente jurídica —qué documentos son obligatorios a bordo y la responsabilidad legal de volar con ellos en vigor— se estudia en el **Libro 1 — Derecho Aéreo y Procedimientos de Control de Tránsito Aéreo (ATC)**, capítulo 2.
+Este capítulo es el desarrollo técnico completo del CofA y el ARC; su vertiente jurídica (qué documentos son obligatorios a bordo y la responsabilidad legal de volar con ellos en vigor) se estudia en el **Libro 1 — Derecho Aéreo y Procedimientos de Control de Tránsito Aéreo (ATC)**, capítulo 2.
 
 ## Normativa EASA: Part-ML y Part-CAO
 
-La aviación ligera se rige por normas simplificadas, que recortan la carga burocrática sin bajar la guardia en seguridad:
+La aviación ligera se rige por normas simplificadas, que recortan la carga burocrática sin rebajar la seguridad:
 
-* **Part-ML**: la normativa específica para veleros y aviones ligeros. Permite que el Programa de Mantenimiento de la Aeronave (AMP) lo declare el propio propietario, que asume así más responsabilidad sobre su avión.
+* **Part-ML**: la normativa específica para veleros y aviones ligeros. Permite que el Programa de Mantenimiento de la Aeronave (AMP) lo declare el propio propietario cuando no tiene contratada una CAMO o una CAO, y asume así más responsabilidad sobre su planeador^[ML.A.302(b).].
 * **Part-CAO**: regula a las organizaciones autorizadas a hacer el mantenimiento y a gestionar la aeronavegabilidad de forma combinada.
 
-Cuando el AMP se basa en el **Programa Mínimo de Inspección (MIP)** que recoge la propia Part-ML (ML.A.302), este fija un suelo regulatorio: para un planeador o un planeador motorizado, una inspección al menos **anual**, sin límite de horas; sólo el motovelero de turismo (TMG) la tiene **anual o cada 100 horas de vuelo, lo que antes se cumpla**. El AMP puede ser más exigente —lo que diga el fabricante—, pero nunca menos que ese mínimo.
+Cuando el AMP se basa en el **Programa Mínimo de Inspección (MIP)** que recoge la propia Part-ML, este fija un suelo regulatorio: para un planeador o un planeador motorizado, una inspección al menos **anual**, sin límite de horas, con una tolerancia de un mes; sólo el motovelero de turismo (TMG) la tiene **anual o cada 100 horas de vuelo, lo que antes se cumpla**, con una tolerancia de un mes o 10 horas^[ML.A.302(d).]. El AMP puede ser más exigente, si así lo pide el fabricante, pero nunca menos que ese mínimo.
 
 ## Mantenimiento del piloto-propietario
 
-EASA te deja, como piloto y propietario, hacer ciertas tareas de mantenimiento sencillas sin pasar por un taller certificado: cambiar neumáticos, limpiar filtros, sustituir bujías (en motoveleros) o lubricar, entre otras. Las recoge el Apéndice II de Part-ML, junto con lo que diga el programa de mantenimiento de tu aeronave.
+Part-ML te deja, como piloto-propietario, hacer y certificar tareas de mantenimiento sencillas sin pasar por un taller: inspecciones visuales y operaciones simples, como cambiar un neumático, lubricar o limpiar un filtro. Esos ejemplos vienen del material guía de EASA y del programa de mantenimiento de tu aeronave. Lo que fija la norma no es una lista de tareas permitidas, sino de lo que no puedes hacer^[Part-ML, apéndice II.]. Entre otras cosas, quedan fuera:
+
+* una tarea fundamental o compleja;
+* una que obligue a desmontar piezas principales o a usar herramientas especiales calibradas o equipos de prueba;
+* la que exige una directiva de aeronavegabilidad, salvo que ella misma lo permita;
+* una inspección especial no programada, como la de un aterrizaje duro;
+* una tarea que forme parte de la revisión anual.
+
+Montar las alas o hacer la inspección prevuelo no cuenta como mantenimiento: no necesita certificado.
 
 ::: {.callout-important title="Normativa"}
-Solo puedes firmar tareas de piloto-propietario si eres el propietario (o copropietario) legal de la aeronave y tienes una licencia de piloto válida (ML.A.803). Y todas las tareas deben quedar registradas y firmadas en el Diario de la Aeronave, con tu número de licencia.
+Eres piloto-propietario si tienes una licencia de piloto válida para la clase o el tipo de la aeronave y eres su propietario, solo o con otros. Cuando el propietario u operador es un aeroclub u otra entidad recreativa sin ánimo de lucro, también lo es el socio que participa en sus decisiones y al que la entidad designa para ese mantenimiento^[ML.A.803(a).]. No vale en los planeadores que vuelan en operaciones comerciales declaradas (subparte DEC de Part-SAO)^[ML.A.803(b).].
+
+Cada tarea se cierra con un **certificado de aptitud para el servicio** (CRS) en los libros de la aeronave: qué se hizo, con qué datos de mantenimiento, la fecha, tu identidad, tu firma y tu número de licencia^[ML.A.803(c).]. Si hay una CAMO o una CAO contratada, tienes que avisarle en un plazo de 30 días como máximo^[Part-ML, apéndice II, letra c).].
 :::
 
-## AD y SB: órdenes de obligado cumplimiento
+## Inspección prevuelo y defectos
 
-La seguridad aérea es cosa de todos. Cuando se detecta un fallo de diseño o un problema en un modelo concreto, aparecen dos figuras:
+La **inspección diaria** o prevuelo es responsabilidad del piloto al mando. La hace el piloto u otra persona cualificada, sin taller ni certificado^[ML.A.201(d).], siguiendo la lista del AFM: presión de ruedas, gancho de remolque, bisagras y conexiones de mandos, tomas de pitot y estáticas, cúpula y estado general de la superficie.
 
-* **Directiva de aeronavegabilidad (AD)**: la emite EASA y es obligatoria por ley. Si un planeador tiene una AD pendiente y no se cumple en plazo, queda en tierra automáticamente (*AOG, Aircraft On Ground*).
-* **Boletín de servicio (SB)**: lo emite el fabricante. Suelen ser recomendaciones de mejora. No siempre obligan por ley, pero ignorarlos puede afectar a la seguridad y al valor de reventa del avión.
+Si encuentras un defecto que pone seriamente en peligro la seguridad, hay que repararlo antes de volar. Los demás pueden aplazarse, y quién lo decide depende del caso:
 
-![El ciclo de la aeronavegabilidad: AMP, mantenimiento y ARC](imagenes/08-cap09-ciclo-mantenimiento.jpg){#fig-08-cap09-ciclo-mantenimiento width="50%"}
+* el equipo que no es obligatorio: el piloto;
+* otros defectos, en un planeador que no vuela en operaciones comerciales declaradas: el piloto, con el acuerdo del propietario o de la CAMO o CAO;
+* en los demás casos: personal certificador.
+
+Todo defecto que no se repara antes del vuelo se anota en los registros de mantenimiento, a la vista del siguiente piloto^[ML.A.403.]. Por eso cualquier cosa rara se anota aunque parezca pequeña: el siguiente piloto puede no verla, y un cable de timón deshilachado no da segundas oportunidades.
+
+## Quién certifica el mantenimiento
+
+Fuera de las tareas del piloto-propietario, el mantenimiento lo hace y lo certifica una organización aprobada (CAO o Part-145) o personal certificador independiente con una licencia de mantenimiento Part-66 de la categoría L, la de las aeronaves ligeras. Cada trabajo se cierra con su **certificado de aptitud para el servicio** (CRS)^[ML.A.801.]. Sin él, el planeador no está apto para volar.
+
+## AD y SB: directivas y boletines
+
+Cuando se detecta un fallo de diseño o un problema en un modelo concreto, aparecen dos figuras:
+
+* **Directiva de aeronavegabilidad (AD)**: la emite EASA y es obligatoria por ley. Si un planeador tiene una AD pendiente y no se cumple en plazo, queda en tierra automáticamente (AOG, *Aircraft On Ground*).
+* **Boletín de servicio (SB)**: lo emite el fabricante. Suelen ser recomendaciones de mejora. Por sí solos no obligan por ley; pasan a ser obligatorios cuando una AD los impone o cuando se incorporan al AMP. Ignorarlos puede afectar a la seguridad y al valor de reventa del planeador.
+
+![El ciclo de la aeronavegabilidad: AMP, mantenimiento y ARC *(CORREGIR: «CoA» por «CofA», reflejar las dos prórrogas del ARC, enderezar las flechas enfrentadas del tramo inferior izquierdo y quitar el logotipo borroso)*](imagenes/08-cap09-ciclo-mantenimiento.jpg){#fig-08-cap09-ciclo-mantenimiento width="50%" fig-alt="Diagrama circular con el programa de mantenimiento (AMP) en el centro y tres etapas unidas por flechas: validez del certificado de aeronavegabilidad, tareas de mantenimiento y emisión del ARC." .corregir}
 
 ::: {.postit}
 **Resumen del capítulo: mantenimiento y aeronavegabilidad**
 
-* **Inspección diaria (DI)**: es cosa del piloto. Sigue la lista: presión de ruedas, estado del gancho de remolque, bisagras de mandos, limpieza de pitot y estática.
-* **CofA y ARC**: el CofA es vitalicio; el ARC dura un año y se prorroga dos veces si la misma CAMO o CAO lo ha gestionado sin interrupción (ML.A.902). Sin ARC en vigor, el avión no vuela.
-* **Mantenimiento programado**: la frecuencia concreta de inspecciones (por tiempo, ciclos u horas) la fija el AMP, según lo que diga el fabricante. Pero hay un suelo: si el AMP se basa en el Programa Mínimo de Inspección de Part-ML (ML.A.302), nunca puede ser menos restrictivo que **una inspección anual** (en el TMG, **anual o cada 100 h, lo que antes se cumpla**).
-* **Mantenimiento por piloto-propietario**: tareas sencillas del Apéndice II de Part-ML, solo si eres propietario con licencia válida, y siempre registradas y firmadas (ML.A.803).
-* **Reporte de defectos**: si rompes algo o ves algo raro, anótalo. El siguiente piloto puede no verlo y matarse (un cable de timón deshilachado, por ejemplo).
+* **Inspección diaria (DI)**: es cosa del piloto, no necesita certificado. Sigue la lista: presión de ruedas, estado del gancho de remolque, bisagras de mandos, limpieza de pitot y estática.
+* **CofA y ARC**: el CofA certifica ese planeador concreto y no caduca mientras siga aeronavegable; el ARC dura un año y se prorroga dos veces si la misma CAMO o CAO lo ha gestionado sin interrupción; el mantenimiento del piloto-propietario no rompe esa cadena. Sin ARC en vigor, el planeador no vuela.
+* **Mantenimiento programado**: la frecuencia concreta de inspecciones (por tiempo, ciclos u horas) la fija el AMP, según lo que diga el fabricante. Pero hay un suelo: si el AMP se basa en el Programa Mínimo de Inspección de Part-ML, nunca puede ser menos restrictivo que **una inspección anual** (en el TMG, **anual o cada 100 h, lo que antes se cumpla**).
+* **Mantenimiento por piloto-propietario**: tareas sencillas que no caigan en las exclusiones de Part-ML. Puedes ser propietario o, en un aeroclub sin ánimo de lucro, el socio designado, con licencia válida para la clase. Cada tarea se cierra con un CRS firmado y, si hay CAMO o CAO, se le avisa en 30 días.
+* **Defectos**: lo que pone seriamente en peligro la seguridad se repara antes de volar; lo demás puede aplazarse, pero queda anotado. Si rompes algo o ves algo raro, anótalo. El siguiente piloto puede no verlo y matarse (un cable de timón deshilachado, por ejemplo).
 :::
 

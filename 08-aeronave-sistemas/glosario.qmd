@@ -5,8 +5,8 @@ Este glosario contiene las definiciones y acrónimos más relevantes de Conocimi
 **AD (Directiva de Aeronavegabilidad / Airworthiness Directive; Aeródromos)**
 : Abreviatura dependiente del contexto: una directiva de aeronavegabilidad es un requisito obligatorio para corregir una condición insegura; AD también identifica la sección de aeródromos del AIP.
 
-**Aerofrenos (airbrakes)**
-: Superficies móviles situadas generalmente en el extradós alar, accionadas por el piloto, cuya función es destruir la sustentación y aumentar la resistencia aerodinámica para controlar la senda de aproximación. Se les llama coloquialmente *spoilers*, pero el spoiler propiamente dicho sólo estropea la sustentación desde el extradós; los aerofrenos de planeador, del tipo Schempp-Hirth, salen por arriba y por abajo y añaden además resistencia.
+**Aerofrenos (*airbrakes*)**
+: Superficies móviles situadas generalmente en el extradós alar, accionadas por el piloto, cuya función es destruir la sustentación y aumentar la resistencia aerodinámica para controlar la senda de aproximación. Se les llama coloquialmente *spoilers*, pero el spoiler propiamente dicho sólo estropea la sustentación desde el extradós; los aerofrenos de planeador, del tipo Schempp-Hirth, son placas que salen casi siempre sólo por el extradós (en algunos modelos, también por el intradós) y añaden además mucha resistencia.
 
 **AFM (Manual de Vuelo de la Aeronave / Aircraft Flight Manual)**
 : Documento aprobado que contiene las limitaciones, los procedimientos y los datos necesarios para operar la aeronave.
@@ -20,11 +20,11 @@ Este glosario contiene las definiciones y acrónimos más relevantes de Conocimi
 **Carga alar (wing loading)**
 : Relación entre la masa total del planeador y la superficie de sus alas. Se expresa en kg/m² e influye directamente en las velocidades de crucero y de pérdida.
 
-**Carga de rotura (Ultimate load)**
-: Carga a la que la estructura falla de forma catastrófica. Se obtiene multiplicando la carga límite por el factor de seguridad de 1,5 establecido en CS 22.303.
-
-**Carga límite (Limit load)**
+**Carga límite (*limit load*)**
 : Carga máxima que la estructura puede soportar sin sufrir deformación permanente. Tras alcanzarla, la aeronave debe recuperar su forma original sin daños.
+
+**Carga última (*ultimate load*)**
+: Carga límite multiplicada por el factor de seguridad de 1,5 (CS 22.303). La estructura debe soportarla al menos tres segundos sin romperse, aunque quede con deformación permanente (CS 22.305); la rotura llega al superarla. Con una carga límite de +5,3 g, la carga última es +7,95 g.
 
 **CG (Centro de gravedad / Center of Gravity)**
 : Punto teórico donde se considera aplicada la resultante de todas las fuerzas de gravedad que actúan sobre el planeador. Su ubicación longitudinal es clave para la estabilidad y el control del vuelo.
@@ -41,7 +41,7 @@ Este glosario contiene las definiciones y acrónimos más relevantes de Conocimi
 **CS-22 (Especificaciones de Certificación para Planeadores y Planeadores Propulsados / Certification Specifications for Sailplanes and Powered Sailplanes)**
 : Especificaciones EASA aplicables al diseño y la certificación de planeadores y planeadores propulsados.
 
-**Cúpula (Canopy)**
+**Cúpula (*canopy*)**
 : Cubierta transparente de plexiglás de la cabina. Incorpora pestillos de bloqueo y ventilación, y forma parte de la salida de emergencia. Según el diseño, el procedimiento puede exigir abrirla, desprenderla o accionar varios mandos en el orden indicado por el AFM.
 
 **EDS (Sistema de Oxígeno a Demanda / Electronic Delivery System)**
@@ -57,22 +57,25 @@ Este glosario contiene las definiciones y acrónimos más relevantes de Conocimi
 : Técnica constructiva con dos capas finas y rígidas de fibra separadas por un núcleo ligero de espuma o nido de abeja. Logra gran rigidez con peso mínimo, pero es vulnerable a impactos puntuales que pueden causar delaminación interna invisible desde el exterior.
 
 **Factor de carga (n)**
-: Relación entre la sustentación aerodinámica total y el peso del planeador, expresada en unidades *g*. En vuelo recto y nivelado: n = 1g. En un viraje de 60° de inclinación: n = 2g. El factor de carga eleva la velocidad de pérdida en proporción a su raíz cuadrada: a 2g, sube un 41%. Deflexiones bruscas y maniobras mal coordinadas en turbulencia pueden superar los límites del diagrama V-n.
+: Relación entre la sustentación aerodinámica total y el peso del planeador, expresada en unidades *g*. En vuelo recto y nivelado: n = 1 g. En un viraje de 60° de inclinación: n = 2 g. El factor de carga eleva la velocidad de pérdida en proporción a su raíz cuadrada: a 2 g, sube un 41 %. Deflexiones bruscas y maniobras mal coordinadas en turbulencia pueden superar los límites del diagrama V-n.
 
 **FES (Front Electric Sustainer)**
 : Sistema de propulsión eléctrica con hélice plegable montada en el morro y baterías de litio. De arranque instantáneo y gran fiabilidad, la hélice se pliega contra el fuselaje por la presión del aire al detenerse el motor.
 
 **Flaps**
-: Superficies del borde de salida que modifican la curvatura del ala: posiciones positivas para térmica y aterrizaje, negativas para reducir resistencia en transiciones rápidas. Presentes en veleros de alta competición.
+: Superficies del borde de salida que modifican la curvatura del ala: posiciones positivas para térmica y aterrizaje, negativas para reducir resistencia en transiciones rápidas. Presentes sobre todo en veleros de rendimiento; algunos de escuela y motoveleros los llevan sólo para aterrizar.
 
 **FLARM**
 : Sistema electrónico de alerta de tráfico y prevención de colisiones de corto alcance diseñado especialmente para planeadores, que transmite la posición GPS tridimensional proyectada a otras aeronaves equipadas.
 
 **Flutter (Flameo aeroelástico)**
-: Fenómeno físico de oscilaciones aeroelásticas autoexcitadas e inestables que afectan a las superficies sustentadoras o de control del planeador al superar la V~NE~, pudiendo destruir la estructura en segundos debido a la interacción del flujo de aire a alta velocidad con la flexibilidad estructural.
+: Fenómeno físico de oscilaciones aeroelásticas autoexcitadas e inestables que afectan a las superficies sustentadoras o de control del planeador a velocidades altas, pudiendo destruir la estructura en segundos debido a la interacción del flujo de aire con la flexibilidad estructural. La V~NE~ se fija con margen frente a él, pero las holguras en los mandos, las masas de equilibrado alteradas tras una reparación o el agua acumulada en las superficies de control pueden provocarlo incluso por debajo de la V~NE~.
 
-**Gancho de remolque (Towhook)**
-: Mecanismo de enganche y suelta rápida del cable de lanzamiento, a menudo fabricado por Tost. El AFM y las placas indican qué gancho corresponde a cada método. En la configuración habitual, el de morro se destina al remolque por avión y el próximo al CG al torno; todo gancho autorizado para torno debe disponer de suelta automática (**back-release**).
+**Gancho de remolque (*towhook*)**
+: Mecanismo de enganche y suelta rápida del cable de lanzamiento, a menudo fabricado por Tost. El AFM y las placas indican qué gancho corresponde a cada método. En la configuración habitual, el de morro se destina al remolque por avión y el próximo al CG al torno; todo gancho autorizado para torno debe disponer de suelta automática (*back-release*).
+
+**Gancho Röger (*Röger hook*)**
+: Gancho en el extremo trasero de la cúpula que, al desprenderla en una emergencia, le hace un instante de bisagra: el aire levanta primero la parte delantera y la cúpula sale girando hacia arriba, lejos del piloto.
 
 **Gelcoat**
 : Capa exterior de resina de poliéster que da a muchas estructuras de fibra su acabado liso y ayuda a proteger el laminado del ambiente. La radiación UV y los cambios de temperatura favorecen con el tiempo el craqueado superficial.
@@ -80,32 +83,35 @@ Este glosario contiene las definiciones y acrónimos más relevantes de Conocimi
 **Hipoxia**
 : Estado fisiológico de deficiencia de oxígeno en las células y tejidos del cuerpo humano, provocado al volar a gran altura por la reducción de la presión parcial de oxígeno en la atmósfera. Existen cuatro tipos: hipóxica (baja presión atmosférica, la más frecuente en planeador), hipémica (transporte mermado por monóxido de carbono o tabaquismo), estancada (circulación reducida, por ejemplo por fuerzas G elevadas en virajes cerrados) e histotóxica (alcohol, drogas o medicamentos).
 
-**Larguero (Spar)**
+**Larguero (*spar*)**
 : Principal elemento resistente longitudinal del ala. Soporta buena parte de las cargas de flexión, mientras el revestimiento y otros elementos comparten cargas según el diseño. Un daño real o sospechado obliga a dejar el planeador fuera de servicio hasta su evaluación.
 
-**Lastre (ballast)**
-: Masa añadida al planeador para ajustar su peso total o su centrado. Puede ser fija, como las placas de plomo en el morro que compensan a un piloto ligero, o desechable en vuelo, como el agua de las alas o de la cola. La placa de limitaciones y el Manual de Vuelo fijan cuándo es obligatoria y cuánta se admite.
+**Lastre (*ballast*)**
+: Masa añadida al planeador para ajustar su peso total o su centrado. CS-22 distingue tres clases (CS 22.31): el lastre fijo, instalado de forma permanente para corregir el centrado, que forma parte de la masa en vacío; el lastre desmontable de centrado, las pesas de plomo que se ponen o se quitan antes del vuelo para completar el peso de un piloto ligero; y el lastre desechable, el agua que se vacía en vuelo. La placa de limitaciones y el Manual de Vuelo fijan cuándo es obligatorio y cuánto se admite.
 
 **Lastre de agua (water ballast)**
 : Agua cargada en tanques específicos situados en las alas para aumentar la masa del planeador y su carga alar, desplazando la curva polar de velocidades hacia valores más altos para volar más rápido con el mismo ángulo de planeo.
 
-**Lastre de cola (fin ballast)**
-: Pequeño depósito de agua o soporte de pesas en la deriva que compensa el desplazamiento del CG producido por el lastre de las alas o por un piloto pesado, restaurando el centrado óptimo. Olvidar vaciarlo con un piloto ligero genera un CG peligrosamente retrasado.
+**Lastre de cola (*fin ballast*)**
+: Pequeño depósito de agua o soporte de pesas en la deriva que compensa el desplazamiento del CG producido por el lastre de las alas o por un piloto pesado, restaurando el centrado óptimo. Olvidar vaciarlo retrasa peligrosamente el CG con cualquier piloto, y más aún con uno ligero o con las alas ya vacías.
 
 **L’Hotellier (Conector)**
 : Conector manual de rótula usado en las conexiones de mandos de muchos planeadores. Crítico para la seguridad: exige pin de seguridad (imperdible) además del muelle, y ha sido causa de numerosos accidentes por olvido de conexión.
 
 **LiFePO4 (Batería de litio-ferrofosfato)**
-: Tecnología de batería ligera con curva de descarga plana (mantiene el voltaje hasta casi agotarse). Requiere cargadores específicos y un manejo cuidadoso para evitar incendios por cortocircuito.
+: Tecnología de batería de litio ligera y térmicamente estable, con curva de descarga plana: mantiene el voltaje hasta casi agotarse, así que el voltímetro no indica la carga restante y la electrónica de protección (BMS) la desconecta de golpe al final. Requiere su propio cargador y no se carga por debajo de 0 °C.
 
 **MTOW (Masa Máxima al Despegue / Maximum Take-Off Weight)**
 : Masa máxima autorizada o certificada con la que el planeador puede iniciar el vuelo, determinada por límites estructurales y de rendimiento aerodinámico.
 
+**NOAH (*Notausstiegshilfe*)**
+: Ayuda a la salida de emergencia: un cojín bajo el piloto que una botella de gas infla en un instante. Funciona con la cúpula ya desprendida; al accionarlo se sueltan los cinturones y el cojín sube al piloto hasta el borde de la cabina.
+
 **Part-ML (Parte de mantenimiento de aeronaves ligeras)**
 : Parte del régimen europeo de aeronavegabilidad continuada aplicable a aeronaves ligeras, incluidos muchos planeadores.
 
-**PCC (Comprobación de mandos positiva / Positive Control Check)**
-: Verificación obligatoria tras el montaje del planeador en la que un asistente sujeta físicamente cada superficie de mando en el exterior mientras el piloto acciona los controles en cabina para verificar la integridad y correcto sentido del movimiento.
+**PCC (Comprobación positiva de mandos / *Positive Control Check*)**
+: Verificación tras el montaje del planeador, obligatoria si la exigen el AFM o el club y recomendada por EASA, en la que un asistente sujeta físicamente cada superficie de mando en el exterior mientras el piloto acciona los controles en cabina para verificar la integridad y correcto sentido del movimiento.
 
 **PLB (Baliza de localización personal / Personal Locator Beacon)**
 : Baliza portátil de activación manual que el piloto lleva consigo (bolsillo o arnés del paracaídas) y que transmite en 406 MHz a la red satelital de rescate.
@@ -120,7 +126,7 @@ Este glosario contiene las definiciones y acrónimos más relevantes de Conocimi
 : Comunicación del fabricante con instrucciones, inspecciones o modificaciones cuya obligatoriedad depende del marco aplicable.
 
 **Sistema pitot-estática**
-: Conjunto de tomas de presión que alimenta los instrumentos básicos: el tubo Pitot mide la presión total (estática + dinámica) y las tomas estáticas, la presión ambiental. Su bloqueo (insectos, agua, hielo) deja al piloto sin indicación de velocidad y altura.
+: Conjunto de tomas de presión que alimenta los instrumentos básicos: el tubo Pitot mide la presión total (estática + dinámica) y las tomas estáticas, la presión ambiental. Si se tapa una toma (insectos, agua, hielo), la indicación no siempre se queda a cero: con el pitot y su drenaje tapados, el anemómetro marca de más al subir y de menos al bajar; con las estáticas tapadas, el altímetro se congela y el anemómetro marca de más al bajar.
 
 **Sustentador (Turbo)**
 : Motor auxiliar de baja potencia, generalmente de dos tiempos y escamoteable, incapaz de despegar por sí solo pero suficiente para mantener el vuelo y regresar a la base si fallan las térmicas.

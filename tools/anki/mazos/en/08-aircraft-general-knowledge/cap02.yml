@@ -23,9 +23,47 @@ tarjetas:
     tipo: basica
     anverso: The difference between **limit load** and **ultimate load**.
     reverso: |
-      **The limit load is the maximum without permanent deformation; the
-      ultimate load is the one that breaks the structure: 1.5 times the limit
-      load (CS 22.303).**
+      **The limit load is the maximum without permanent deformation. The
+      ultimate load is 1.5 times the limit load: the structure must withstand
+      it for at least 3 seconds without failing, even if it is left
+      deformed.**
+
+      Failure comes when it is exceeded. With +5.3 g limit, the ultimate load
+      is +7.95 g (about +8 g).
+
+      *Basis: CS 22.303 (factor 1.5) and CS 22.305 (the 3 seconds).*
+
+  - id: cinco-esfuerzos-estructurales
+    tipo: cloze
+    texto: |
+      The five basic stresses on the structure are {{c1::tension}},
+      {{c1::compression}}, {{c2::bending}}, {{c2::torsion}} and
+      {{c3::shear}}.
+    extra: |
+      The spar carries mainly bending; the skin, torsion. The wing attachment
+      pins work in shear.
+
+  - id: rafagas-de-calculo-cs22
+    tipo: cloze
+    texto: |
+      The structure is certified for vertical gusts of {{c1::15 m/s}} at
+      V<sub>B</sub> and {{c2::7.5 m/s}} at V<sub>D</sub>.
+    extra: |
+      That is where V<sub>RA</sub>, the end of the green arc, comes from:
+      above it, turbulent air may demand more than was calculated.
+
+      *Basis: CS 22.333(c).*
+
+  - id: aerofrenos-factor-de-carga-08
+    tipo: basica
+    anverso: What load factor can the structure take with the **airbrakes out**?
+    reverso: |
+      **Only between +3.5 g and −1.5 g**, at any speed up to V<sub>D</sub>.
+
+      No abrupt pull-ups with the airbrakes open.
+
+      *Basis: CS 22.345(a).*
+    etiquetas: [Safety]
 
   - id: el-15-no-es-margen-de-maniobra
     tipo: basica
@@ -44,7 +82,7 @@ tarjetas:
 
   - id: flutter-y-vne-08
     tipo: basica
-    anverso: Does V_NE guarantee that there will be no **flutter**?
+    anverso: Does V<sub>NE</sub> guarantee that there will be no **flutter**?
     reverso: |
-      **Not entirely.** V_NE is set with a margin against flutter, but play or
-      imbalance in the controls can cause it even below that speed.
+      **Not entirely.** V<sub>NE</sub> is set with a margin against flutter,
+      but play or imbalance in the controls can cause it even below that speed.

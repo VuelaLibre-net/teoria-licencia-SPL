@@ -37,10 +37,29 @@ tarjetas:
 
   - id: por-que-150-m
     tipo: basica
-    anverso: Why is the minimum bail-out height **150 m**?
+    anverso: Why is the decision to bail out taken at about **250-300 m AGL**, if getting out and opening use up 150-190 m?
     reverso: |
-      **Because the canopy needs between 50 and 90 m to deploy fully, and
-      getting out uses up the first 100.**
+      **Because 150-190 m is what is used up with no margin at all: about
+      100 m to get out of the cockpit and 50-90 m to deploy the canopy.**
 
-      Below that, the margin is critical.
+      About 150 m is already the critical threshold.
     etiquetas: [Safety]
+
+  - id: anclaje-linea-estatica
+    tipo: basica
+    anverso: How do you recognise the parachute **static line** anchorage in the cockpit?
+    reverso: |
+      **It is marked in red.**
+
+      It is designed for 300 daN in any direction. If you do not hook up the
+      line before take-off, the parachute will not open by itself.
+
+  - id: paracaidas-obligatorio
+    tipo: basica
+    anverso: Does Part-SAO require a parachute to be worn in a sailplane?
+    reverso: |
+      **Not in general.**
+
+      The AFM of some types, many clubs and nearly all competitions require
+      it.
+    etiquetas: [Regulation]

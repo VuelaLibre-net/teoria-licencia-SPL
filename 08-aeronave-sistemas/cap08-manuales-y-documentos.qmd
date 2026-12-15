@@ -7,24 +7,24 @@
 >
 >
 > * **El Manual de Vuelo (AFM)**: qué contiene y por qué es el documento maestro.
-> * **La documentación a bordo y en el aeródromo** según SAO.GEN.155, y la excepción para vuelos locales.
+> * **La documentación a bordo y en el aeródromo**, y la excepción para vuelos locales.
 > * **Las listas de chequeo**: CB-SIFT-CBE y la disciplina de leer, comprobar y confirmar.
-> * **El diario de la aeronave**: la historia clínica del planeador.
+> * **El diario de a bordo y los registros de mantenimiento**: la historia clínica del planeador.
 
-Volar no es solo pilotar: también es gestionar la parte legal y la información técnica de la aeronave. El piloto que no conoce las limitaciones de su máquina, o que vuela sin los papeles en regla, se expone a riesgos operativos y a sanciones.
+Volar también es gestionar la parte legal y la información técnica de la aeronave. El piloto que no conoce las limitaciones de su máquina, o que vuela sin los papeles en regla, se expone a riesgos operativos y a sanciones.
 
-## El manual de vuelo (AFM / SFM)
+## El Manual de Vuelo (AFM o SFM)
 
-El **Manual de Vuelo** (*AFM, Aircraft Flight Manual*, también *SFM, Sailplane Flight Manual*, en los veleros) es el documento maestro. No es un manual de usuario genérico, sino un documento legalmente ligado a la matrícula de tu planeador. En él encontrarás:
+El **Manual de Vuelo** (AFM, *Aircraft Flight Manual*; en los veleros, también SFM, *Sailplane Flight Manual*) es el documento maestro. No es un manual de usuario genérico, sino un documento legalmente ligado a la matrícula de tu planeador. En él encontrarás:
 
-* **Limitaciones**: velocidades (V~NE~ (Velocidad Nunca Exceder), V~A~ (Velocidad de Maniobra)), factores de carga, pesos máximos.
+* **Limitaciones**: velocidades (la V~NE~ y la V~A~, de maniobra), factores de carga y masas máximas.
 * **Procedimientos de emergencia**: qué hacer ante un fuego, una rotura de cable o un fallo de mandos.
 * **Rendimiento**: tablas de planeo, distancias de despegue y aterrizaje.
-* **Peso y centrado**: límites del centro de gravedad.
+* **Masa y centrado**: límites del centro de gravedad.
 
 ## Documentación a bordo y en el aeródromo
 
-La normativa europea de operaciones con veleros distingue entre lo que debe ir en el planeador y lo que puede quedarse en el aeródromo:
+La normativa europea de operaciones con veleros distingue entre lo que debe ir en el planeador y lo que puede quedarse en el aeródromo (@fig-08-cap08-documentos-bordo):
 
 **A bordo en cada vuelo (originales o copias):**
 
@@ -32,46 +32,54 @@ La normativa europea de operaciones con veleros distingue entre lo que debe ir e
 * Cartas aeronáuticas actualizadas y adecuadas para la zona del vuelo.
 * Información sobre procedimientos y señales visuales de interceptación.
 * Detalles del plan de vuelo ATS presentado, si procede.
-* Licencia de piloto, certificado médico, documento de identidad con fotografía y datos suficientes del libro de vuelo (los exige la normativa de licencias, SFCL.045).
+* Cualquier otra documentación que exijan los Estados que vayas a sobrevolar.
+* Si haces operaciones comerciales que exigen declaración, una copia de ella.
+* Licencia de piloto, certificado médico, documento de identidad con fotografía y datos suficientes del libro de vuelo, que exige la normativa de licencias^[Reglamento de Ejecución (UE) 2018/1976, anexo III (Part-SFCL), SFCL.045(a).]. Un alumno en una travesía solo lleva el certificado médico, el documento de identidad y la autorización de su instructor^[SFCL.045(b).].
 
 **En el aeródromo o lugar de operación (disponibles):**
 
 * Certificado de matrícula (CoR).
 * Certificado de aeronavegabilidad (CofA) con sus anexos y el certificado de revisión (ARC).
-* Certificado de niveles de ruido (si es un motovelero).
+* Certificado de niveles de ruido, si se ha expedido para un planeador motorizado.
 * Licencia de estación de radio de la aeronave (si lleva equipo de radio).
 * Seguro de responsabilidad civil en vigor.
-* Libro de a bordo o registro equivalente.
+* Diario de a bordo o registro equivalente.
 
 ::: {.callout-important title="Normativa"}
-**SAO.GEN.155** exige llevar a bordo en cada vuelo el AFM, las cartas actualizadas y la información de señales de interceptación; los certificados (matrícula, aeronavegabilidad, ARC, seguro, licencia de radio) pueden quedarse en el aeródromo. Hay una excepción: en los vuelos que se mantengan a la vista del aeródromo, o dentro de la distancia que fije la autoridad competente, toda la documentación (incluido el AFM) puede quedarse en tierra. Lo mismo vale para la licencia y el certificado médico del piloto (SFCL.045).
+Part-SAO exige llevar a bordo en cada vuelo el AFM, las cartas actualizadas y la información de señales de interceptación; los certificados (matrícula, aeronavegabilidad, ARC, seguro, licencia de radio) pueden quedarse en el aeródromo o lugar de operación^[Reglamento de Ejecución (UE) 2018/1976, anexo II (Part-SAO), SAO.GEN.155(a) y (c).].
+
+Hay una excepción: en los vuelos que se mantengan a la vista del aeródromo o lugar de operación, o dentro de la distancia o la zona que fije la autoridad competente, toda la documentación de a bordo, AFM incluido, puede quedarse allí^[SAO.GEN.155(d).]. Lo mismo vale para la licencia y el certificado médico del piloto^[SFCL.045(d).].
+
+Los documentos pueden llevarse en formato electrónico, si se pueden consultar con fiabilidad^[AMC1 SAO.GEN.155, letra b).]. Y si la autoridad pide los originales, hay que ponérselos a disposición en el plazo que fije, que no puede ser menor de 24 horas^[SAO.GEN.155(e).].
 :::
 
-## Listas de chequeo (checklists)
+## Listas de chequeo (*checklists*)
 
-La memoria humana falla, sobre todo bajo estrés o con distracciones. Usar listas de chequeo de forma sistemática es lo que separa a un piloto serio de un aficionado.
+La memoria humana falla, sobre todo bajo estrés o con distracciones. Por eso las listas de chequeo se usan siempre, en cada vuelo, y no sólo cuando uno se acuerda.
 
 Hay varios tipos de chequeo:
 
 1. **Inspección prevuelo**: recorrido visual, exterior e interior, según el AFM.
-2. **Chequeo de cabina**: justo antes de despegar. La mnemotecnia europea estándar es **CB-SIFT-CBE**; en muchos clubes españoles se usa también la tradicional **CRISE**. Ambas se desarrollan en el **Libro 6 — Procedimientos operativos**, capítulo 1.
-3. **Chequeo de viento en cola**: antes de la toma (mnemotecnias FUSTALL o WULF, detalladas en el **Libro 6 — Procedimientos operativos**, capítulo 4).
+2. **Chequeo de cabina**: justo antes de despegar. La mnemotecnia europea estándar es **CB-SIFT-CBE**; en muchos clubes españoles se usa también la tradicional **CRISE**. Ambas se desarrollan en el **Libro 6 — Procedimientos Operativos**, capítulo 1.
+3. **Chequeo de viento en cola**: antes de la toma (mnemotecnias FUSTALL o WULF, detalladas en el **Libro 6 — Procedimientos Operativos**, capítulo 4).
 
 ::: {.callout-tip title="Regla de oro"}
 No recites la lista de memoria. Lee cada punto, comprueba físicamente el mando o el instrumento y confirma en voz alta su estado. Si te saltas un paso, empieza la lista de nuevo.
 :::
 
-## Diario de la aeronave y mantenimiento
+## Diario de a bordo y registros de mantenimiento
 
-Cada hora de vuelo y cada aterrizaje quedan registrados en el **Diario de la Aeronave**. Es lo que permite seguir las inspecciones del programa de mantenimiento, y es la historia clínica del planeador. No despegues si la aeronave tiene una avería abierta que afecte a la seguridad o si ya han vencido las horas o el plazo de la próxima inspección programada.
+Cada vuelo, o cada serie de vuelos, queda anotado en el **diario de a bordo**: el planeador, quién lo voló y el viaje^[SAO.GEN.160.]. Es un documento de operación. Aparte están los **registros de mantenimiento**: el libro de vuelo de la aeronave, con su tiempo total de vuelo y sus aterrizajes, y el estado de las directivas, las modificaciones, las reparaciones, el programa de mantenimiento, el informe de masa y centrado y los defectos aplazados^[Reglamento (UE) n.º 1321/2014, anexo V ter (Part-ML), ML.A.305.]. Son la historia clínica del planeador. En muchos clubes, un mismo cuaderno hace de diario de a bordo y de libro de vuelo de la aeronave.
 
-![Documentación obligatoria del planeador y carpeta de a bordo](imagenes/08-cap08-documentos-bordo.jpg){#fig-08-cap08-documentos-bordo}
+No despegues si la aeronave tiene una avería abierta que afecte a la seguridad o si ya han vencido las horas o el plazo de la próxima inspección programada.
+
+![Carpeta de documentos del planeador junto a una lista de chequeo prevuelo. *(CORREGIR: rotula el ARC como «certificado de aeronavegabilidad», que es el CofA, y mete en la misma carpeta de a bordo el ARC, la matrícula y el seguro, que pueden quedarse en el aeródromo. Rehacer en dos columnas, «A bordo» y «En el aeródromo», con el CofA y el ARC por separado; quitar «Frenos de aire», «Emergencia briefing», las casillas duplicadas y el pie «Edición técnica 2024».)*](imagenes/08-cap08-documentos-bordo.jpg){#fig-08-cap08-documentos-bordo fig-alt="Ilustración de una funda azul abierta con cuatro tarjetas apiladas: ARC, certificado de matrícula, seguro y manual de vuelo. A la derecha, una tablilla con una lista de chequeo en tres bloques: prevuelo interior, prevuelo exterior y antes del despegue." .corregir}
 
 ::: {.postit}
-**Resumen del capítulo: documentación del avión**
+**Resumen del capítulo: documentación del planeador**
 
 * **Manual de Vuelo (AFM)**: a bordo en cada vuelo (salvo vuelos a la vista del aeródromo). Contiene los límites (V~NE~, factores de carga), los procedimientos de emergencia y las tablas de carga. Léelo antes de volar un modelo nuevo.
-* **Certificados**: el avión necesita certificado de aeronavegabilidad, ARC en vigor, seguro y licencia de estación de radio. Pueden quedarse en el aeródromo (SAO.GEN.155). Sin ARC en vigor no se vuela, y la aseguradora puede negarse a cubrirte o repetir contra ti, según la póliza.
+* **Certificados**: el planeador necesita certificado de aeronavegabilidad, ARC en vigor, seguro y licencia de estación de radio. Pueden quedarse en el aeródromo. Sin ARC en vigor no se vuela, y la aseguradora puede negarse a cubrirte o repetir contra ti, según la póliza.
 * **Chequeos**: CB-SIFT-CBE antes de despegar, FUSTALL/WULF en viento en cola. Lee, comprueba y confirma; nunca de memoria.
-* **Diario técnico**: antes de volar, mira que no haya averías pendientes que te afecten. Al acabar, anota tu vuelo y cualquier incidencia.
+* **Diario de a bordo y registros de mantenimiento**: antes de volar, mira que no haya averías pendientes que te afecten ni inspecciones vencidas. Al acabar, anota tu vuelo y cualquier incidencia.
 :::

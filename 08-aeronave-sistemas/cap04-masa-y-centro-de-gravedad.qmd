@@ -1,57 +1,80 @@
 # Masa y centro de gravedad
 
-> El planeador que despega sobrecargado o mal centrado ya lleva el accidente a bordo. Este capítulo trata la masa y el centrado desde el punto de vista de los sistemas del avión: dónde va el lastre (*ballast*), qué dice la placa de limitaciones y cuándo hay que volver a pesar la aeronave.
+> El planeador que despega sobrecargado o mal centrado ya lleva el accidente a bordo. Este capítulo trata la masa y el centrado desde el punto de vista de los sistemas del planeador: dónde va el lastre (*ballast*), qué dice la placa de limitaciones y cuándo hay que volver a pesar la aeronave.
 >
 >
 > En este capítulo aprenderás:
 >
 >
-> * **La masa máxima al despegue (MTOW)** y la diferencia con la masa máxima sin agua.
+> * **La masa máxima al despegue (MTOW)** y la masa máxima de las partes no sustentadoras.
 > * **Los límites del centro de gravedad**: qué ocurre con un CG demasiado adelantado o, peor, demasiado retrasado.
-> * **La gestión del lastre (ballast)**: plomos de morro, depósito de cola y los límites del maletero.
+> * **La gestión del lastre**: lastre fijo, lastre desmontable de centrado, depósito de cola y los límites del maletero.
 > * **El pesaje de la aeronave**: cuándo se repite y dónde se documenta.
 
-Volar dentro de los límites de peso y equilibrio no es opcional: es un requisito legal y de seguridad. En un coche, la carga solo afecta al consumo. En un planeador decide si la aeronave es estable y controlable o si se convierte en una trampa el día que entres en pérdida.
+Volar dentro de los límites de masa y centrado es un requisito legal y de seguridad. En un coche, la carga solo afecta al consumo. En un planeador decide si la aeronave es estable y controlable o si se convierte en una trampa el día que entres en pérdida.
 
-## Masa y peso máximo
+## Masa máxima
 
-Cada planeador tiene definida una **masa máxima al despegue** (*MTOW, Maximum Take-Off Weight*). Superarla somete a la estructura a esfuerzos para los que no se diseñó, recorta el margen de seguridad en maniobra y empeora el ascenso.
+Cada planeador tiene definida una **masa máxima al despegue** (MTOW, *Maximum Take-Off Weight*). Superarla somete a la estructura a esfuerzos para los que no se diseñó, recorta el margen de seguridad en maniobra y empeora el ascenso.
 
-Conviene distinguir la masa máxima total de la masa máxima sin agua: el agua va en las alas y no castiga la unión de la raíz del ala con el fuselaje igual que lo hace el peso en la cabina. En la documentación de certificación CS-22, este concepto aparece como **masa máxima de las partes que no sustentan** (*Maximum weight of non-lifting parts*).
+El AFM fija además la **masa máxima de las partes no sustentadoras** (*maximum weight of non-lifting parts*): todo lo que no es ala, es decir, fuselaje, cola, ocupantes, paracaídas, equipaje y lastre de cabina o de cola. Ese peso cuelga del encastre y las alas tienen que sostenerlo: es el límite de la unión del ala con el fuselaje. El peso de las propias alas, y el del agua que llevan dentro, no cuenta, porque está repartido a lo largo de la envergadura, donde se genera la sustentación, y alivia la flexión en la raíz en vez de cargarla. Por eso un velero puede despegar con más masa total si la diferencia va en agua en las alas, pero no si va en la cabina.
+
+No confundas este límite con la masa del planeador sin agua: esa incluye las alas; la de las partes no sustentadoras, no.
 
 ## El centro de gravedad (CG)
 
 El **centro de gravedad** es el punto donde se concentra, en teoría, todo el peso de la aeronave. Para que el planeador sea estable, ese punto tiene que caer dentro de un rango muy estrecho fijado por el fabricante.
 
-* **Límite delantero**: con el CG muy adelantado (piloto pesado o mucho lastre en el morro), el planeador es muy estable pero "pesado" de mandos. En la toma puede faltarte profundidad para hacer la recogida y acabas golpeando con la rueda de morro.
-* **Límite trasero**: es el peligroso. Un CG retrasado (piloto ligero sin lastre) vuelve inestable al planeador. Si entras en pérdida, el morro tiende a subir solo y puede meterte en una barrena (**spin**) irrecuperable.
+* **Límite delantero**: con el CG muy adelantado (piloto pesado o mucho lastre en el morro), el planeador es muy estable pero «pesado» de mandos. En la toma puede faltarte profundidad para hacer la recogida y acabas golpeando con la rueda de morro.
+* **Límite trasero**: es el peligroso. Un CG retrasado (piloto ligero sin lastre) vuelve inestable al planeador. Si entras en pérdida, el morro tiende a subir solo y puede meterte en una barrena (*spin*) irrecuperable.
 
 ::: {.callout-important title="Normativa"}
-La certificación CS-22 exige una placa de limitaciones visible en cabina con las cargas mínima y máxima del asiento. Comprueba siempre el peso mínimo en cabina: si el tuyo (con paracaídas y ropa) queda por debajo de ese mínimo, es obligatorio instalar lastre antes de despegar, según indique el Manual de Vuelo.
+La certificación CS-22 exige una placa de limitaciones bien visible en cabina con la masa máxima y las cargas mínima y máxima de cabina^[Especificaciones de certificación CS-22 de EASA, CS 22.1557(h).]. Comprueba siempre el peso mínimo en cabina: si el tuyo (con paracaídas y ropa) queda por debajo de ese mínimo, es obligatorio instalar lastre antes de despegar, según indique el Manual de Vuelo. Antes de cada vuelo, el piloto al mando tiene que cerciorarse de que la masa y el centro de gravedad quedan dentro de los límites del AFM^[Reglamento de Ejecución (UE) 2018/1976, anexo II (Part-SAO), SAO.GEN.130(d)(4).].
 :::
 
 ## Gestión del lastre y maleteros
 
-Muchos planeadores modernos tienen compartimentos en el morro para alojar pesas de plomo. Algunos modelos de competición llevan incluso tanques de agua en la deriva (en la cola) para contrarrestar el agua de las alas y mantener el CG en su punto óptimo de rendimiento.
+La certificación distingue tres clases de lastre^[CS 22.31.]:
 
-El maletero, normalmente detrás del piloto, tiene límites de carga muy estrictos (a menudo menos de 10-15 kg). Cualquier objeto pesado ahí tiene un brazo de palanca grande y retrasa bastante el CG.
+* **Lastre fijo**: el que instala el fabricante o el taller para corregir de forma permanente el centrado del planeador. Forma parte de la masa en vacío y se pesa con ella^[CS 22.29(a)(1)(i).].
+* **Lastre desmontable de centrado** (*removable ballast*): las pesas de plomo que se ponen o se quitan antes del vuelo para completar el peso de un piloto ligero y llevar el CG a sus límites. No forma parte de la masa en vacío: se suma como carga, igual que el piloto. Va en los alojamientos previstos, normalmente en el morro o bajo el asiento, sujeto con sus anclajes, y una placa junto al alojamiento dice cuánto poner en cada caso^[CS 22.1557(g).]. Un plomo suelto en cabina es un proyectil y puede bloquear los mandos.
+* **Lastre desechable**: el agua de las alas, que se vacía en vuelo (capítulo 11).
+
+Algunos veleros de competición llevan además un pequeño depósito de agua o unas pesas en la deriva (**lastre de cola**) para compensar el agua de las alas o un piloto pesado y mantener el CG en su punto óptimo. Cuando ya no hace falta, hay que vaciarlo o retirarlo: si se queda, el CG se va atrás, y no sólo con un piloto ligero, porque basta con haber vaciado las alas para sacarlo de límites. Lo mismo vale para el carro de cola (*tail dolly*) que se usa para mover el planeador en tierra: un error clásico de la lista de prevuelo es despegar con él puesto.
+
+El maletero, normalmente detrás del piloto, tiene límites de carga muy estrictos (a menudo no más de 10 o 15 kg). Cualquier objeto pesado ahí tiene un brazo de palanca grande y retrasa bastante el CG.
 
 ## Pesaje y documentación
 
-Con el tiempo, las reparaciones, la pintura o los cambios de instrumentos alteran el peso en vacío del planeador. Determinar ese peso en vacío y su CG mediante pesaje es un requisito de certificación (CS 22.29). El procedimiento y la periodicidad del repesaje los fija el manual de mantenimiento del fabricante y el programa de mantenimiento de la aeronave: no hay un plazo universal, aunque muchos programas lo exigen tras reparaciones estructurales, repintados o cambios de equipo. Los datos del último pesaje quedan en el Certificado de Pesaje, dentro de la documentación de la aeronave.
+Con el tiempo, las reparaciones, la pintura o los cambios de instrumentos alteran el peso en vacío del planeador. Por eso la masa en vacío y su CG se determinan pesándolo, con el lastre fijo y el equipo mínimo y sin ocupantes ni paracaídas^[CS 22.29(a).]. Part-SAO lo convierte en una obligación del operador^[SAO.POL.100.]:
 
-![Ejemplo de cálculo de peso y centrado](imagenes/08-cap04-calculo-cg.jpg){#fig-08-cap04-calculo-cg}
+* el planeador se pesa de verdad antes de su primera entrada en servicio;
+* los efectos de cada modificación o reparación sobre la masa se van anotando, y el piloto al mando tiene esos datos a su disposición;
+* **hay que volver a pesarlo** cuando esos efectos no se conocen con precisión.
+
+El manual de mantenimiento del fabricante o el programa de mantenimiento pueden pedir, además, un repesaje periódico o tras ciertas reparaciones.
+
+El pesaje es una tarea de mantenimiento: lo hace personal certificador, que lo firma con un certificado de aptitud para el servicio (CRS)^[GM1 SAO.POL.100(b).], no el piloto. El resultado queda en el **informe de masa y centrado** (la ficha o certificado de pesaje, como se le llama en los clubes), dentro de la documentación de la aeronave. La @tbl-08-cap04-centrado muestra el cálculo con los datos de un pesaje y dos ocupantes.
+
+| Elemento | Masa (kg) | Brazo (cm) | Momento (kg·cm) |
+| --- | --: | --: | --: |
+| Planeador en vacío | 303,5 | +238,0 | +72.233,0 |
+| Piloto, asiento delantero | 81,6 | +111,3 | +9.082,1 |
+| Piloto, asiento trasero | 86,2 | +189,7 | +16.352,1 |
+| **Total** | **471,3** | **+207,2** | **+97.667,2** |
+: Cálculo de masa y centrado de un biplaza de ejemplo. El *datum* está por delante del morro, así que todos los brazos son positivos; el brazo del total es el CG, la suma de momentos dividida entre la masa total. Con una MTOW de 500 kg y un CG admisible, en este ejemplo, entre 195 y 215 cm del *datum*, el vuelo está dentro de límites. Las cifras de tu planeador están en su AFM y en su informe de masa y centrado. {#tbl-08-cap04-centrado}
 
 ::: {.callout-note title="Airmanship"}
-El cálculo numérico de masa y centrado (datum, brazos y momentos) se desarrolla con un ejemplo completo en el **Libro 7 — Planificación y Rendimiento de Vuelo**, capítulo 1. Aquí nos interesa la parte física: dónde está cada lastre y qué sistemas lo gestionan.
+El cálculo numérico de masa y centrado (*datum*, brazos y momentos) se desarrolla con un ejemplo completo en el **Libro 7 — Planificación y Rendimiento de Vuelo**, capítulo 1. Aquí nos interesa la parte física: dónde está cada lastre y qué sistemas lo gestionan.
 :::
 
 ::: {.postit}
 **Resumen del capítulo: masa y centrado (sistemas)**
 
-* **MTOW y masa sin agua**: dos límites distintos. El agua en las alas no castiga la raíz del ala como el peso en cabina.
+* **MTOW y partes no sustentadoras**: dos límites distintos. Las partes no sustentadoras son todo menos las alas (fuselaje, cola, ocupantes, carga y lastre de cabina o de cola). El agua de las alas no cuenta: alivia la raíz del ala en vez de castigarla.
 * **Límites de CG**: adelantado, mandos pesados y recogida corta; retrasado, inestable y barrena potencialmente irrecuperable. El trasero es el peligroso.
-* **Lastre fijo**: placas de plomo en el morro para corregir un CG atrasado (piloto ligero). Si no llegas al peso mínimo de la placa de limitaciones, lastre obligatorio.
-* **Lastre de cola**: depósito de agua o pesas en la deriva para ajustar el CG óptimo. Cuidado: olvidar vaciarlo con un piloto ligero delante es una emergencia grave (CG peligrosamente atrasado).
-* **Pesaje**: tras reparaciones, repintado o cambios de equipo, según el manual de mantenimiento. El resultado vive en el Certificado de Pesaje.
+* **Lastre desmontable de centrado**: pesas de plomo en su alojamiento, sujetas con sus anclajes, para corregir un CG atrasado con piloto ligero. Si no llegas al peso mínimo de la placa de limitaciones, es obligatorio. No confundir con el **lastre fijo**, que es permanente y forma parte de la masa en vacío.
+* **Lastre de cola**: depósito de agua o pesas en la deriva para ajustar el CG óptimo. Cuidado: olvidar vaciarlo deja el CG peligrosamente atrasado, sobre todo con un piloto ligero o con las alas ya vacías. Y no despegues con el carro de cola puesto.
+* **Pesaje**: obligatorio antes de la primera entrada en servicio y de nuevo cuando no se conoce con precisión el efecto de una modificación o reparación; además, cuando lo pida el manual de mantenimiento. Lo firma personal certificador, no el piloto. El resultado vive en el informe de masa y centrado (ficha de pesaje).
+* **Antes de cada vuelo**: el piloto al mando comprueba que masa y CG están dentro de los límites del AFM.
 :::

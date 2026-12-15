@@ -13,7 +13,7 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué contiene el **Manual de Vuelo (AFM)**?
     reverso: |
-      **Los límites (V_NE, factores de carga), los procedimientos de emergencia
+      **Los límites (V<sub>NE</sub>, factores de carga), los procedimientos de emergencia
       y las tablas de carga.**
 
       Léelo antes de volar un modelo nuevo.
@@ -27,17 +27,22 @@ tarjetas:
       **En el aeródromo**: certificados de matrícula, aeronavegabilidad, ARC,
       seguro y licencia de radio.
 
-      Excepción: en vuelos a la vista del aeródromo, toda la documentación —AFM
-      incluido— puede quedarse en tierra. Igual para licencia y médico del
-      piloto.
+      Excepción: en vuelos a la vista del aeródromo o lugar de operación, toda
+      la documentación —AFM incluido— puede quedarse allí. Igual para licencia
+      y médico del piloto. Vale el formato electrónico.
 
       *Fundamento: Part-SAO, SAO.GEN.155; licencia y médico, SFCL.045.*
     etiquetas: [Normativa]
 
   - id: sin-arc-no-hay-seguro
     tipo: basica
-    anverso: ¿Qué pasa con el seguro si el **ARC** está caducado?
-    reverso: "**No cubre nada.**"
+    anverso: ¿Qué pasa si vuelas con el **ARC** caducado?
+    reverso: |
+      **No se puede volar legalmente**, y la aseguradora puede negarse a
+      cubrirte o repetir contra ti, según la póliza.
+
+      Muchas pólizas condicionan la cobertura a que la aeronave sea
+      aeronavegable. Lee la tuya.
 
   - id: como-se-lee-una-checklist
     tipo: basica
@@ -51,9 +56,10 @@ tarjetas:
 
   - id: diario-tecnico
     tipo: basica
-    anverso: ¿Para qué se consulta el **diario técnico** antes de volar?
+    anverso: ¿Para qué se consultan el **diario de a bordo** y los registros de mantenimiento antes de volar?
     reverso: |
-      **Para ver que no haya averías pendientes que te afecten.**
+      **Para ver que no haya averías pendientes que te afecten ni inspecciones
+      vencidas.**
 
       Al acabar, anota tu vuelo y cualquier incidencia.
 

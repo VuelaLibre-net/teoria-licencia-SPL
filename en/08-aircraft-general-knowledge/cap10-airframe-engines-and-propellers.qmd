@@ -1,6 +1,6 @@
 ---
 origen: 08-aeronave-sistemas/cap10-estructura-motores-y-helices.qmd
-origen-commit: 97aa75e
+origen-commit: 0e73407
 ---
 
 # Airframe, engines and propellers
@@ -11,11 +11,13 @@ origen-commit: 97aa75e
 > In this chapter you will learn:
 >
 >
-> * **Powered configurations**: sustainer (**turbo**), self-launcher and touring motor glider (TMG).
+> * **Powered configurations**: sustainer (“turbo”), self-launcher and touring motor glider (TMG).
 > * **Types of engine**: two-stroke, four-stroke and electric (FES).
-> * **The systems of a combustion engine**: magneto ignition, carburation and carburettor icing, and fuel.
-> * **The retractable pylon and propellers** that fold or park in position, and blade pitch.
-> * **Managing the engine in flight**: starting sequence, decision heights and instruments.
+> * **Which licence you need** to fly a touring motor glider or take off under your own power.
+> * **The systems of a combustion engine**: magneto ignition, carburation and carburettor icing, fuel, cooling, lubrication and mixture.
+> * **The retractable pylon and propellers** that fold or park in position, blade pitch and feathering.
+> * **What the engine does to the airframe**: engine mount, firewall, centre of gravity and pitching moment.
+> * **Managing the engine in flight**: starting sequence, decision height, cooling down before shutdown and instruments.
 
 The engine has changed gliding: it has broken the total dependence on external launch methods and has provided a safety net against outlandings. The price is mechanical complexity and new responsibilities for the pilot.
 
@@ -27,19 +29,21 @@ Not all engines do the same job:
 * **Self-launcher**: a powerful engine that lets the sailplane take off on its own from the runway. Once the chosen height is reached, it is shut down and stowed completely.
 * **Touring motor glider (TMG)**: aircraft with a fixed (non-retractable) engine, such as the Super Dimona, halfway between a light aeroplane and a sailplane.
 
+The licence makes distinctions too. With the SPL you can fly sailplanes with a retractable engine, but taking off under your own power is one more launch method: you need training in it and must keep it current.^[Commission Implementing Regulation (EU) 2018/1976, Annex III (Part-SFCL), SFCL.155.] To fly a TMG you have to extend your privileges with training and a skill test in that kind of aircraft.^[SFCL.150.] The details are in **Book 1 — Air Law and ATC Procedures**, chapter 4.
+
 ## Types of engine
 
 1. **Two-stroke engines**: very common in retractable systems because they are light and powerful. They need a petrol and oil mixture, and they are noisier and vibrate more than four-strokes.
-2. **Electric engines (FES)**: the big new arrival. They use a folding propeller in the nose and lithium batteries. They are extremely reliable, quiet and start instantly.
+2. **Electric engines (FES)**: the most recent. They use a folding propeller in the nose and lithium batteries. They are very reliable, quiet and start instantly.
 3. **Four-stroke engines**: mainly in TMGs. Heavier, but more efficient and mechanically more reliable.
 
 ## Combustion engine systems
 
-Touring motor gliders (TMG) and self-launchers with a combustion engine add three systems the pilot must understand, because their failures have their own procedures.
+Touring motor gliders (TMG) and self-launchers with a combustion engine add systems the pilot must understand, because their failures have their own procedures.
 
 ### Ignition: the magnetos
 
-Ignition is produced by the *magnetos*, not by the battery. A magneto is a self-contained generator: as long as the crankshaft turns, it produces by itself the high voltage the spark plugs need, independently of the battery and the alternator. That is why the engine keeps running even if the electrical system fails. Aero engines have *dual* ignition (two magnetos and two spark plugs per cylinder) for safety and performance. Before flight you do the magneto check, confirming the small RPM drop with only one magneto running.
+Ignition is produced by the *magnetos*, not by the battery. A magneto is a self-contained generator: as long as the crankshaft turns, it produces by itself the high voltage the spark plugs need, independently of the battery and the alternator. That is why the engine keeps running even if the electrical system fails. Aero engines have dual ignition (two magnetos and two spark plugs per cylinder) for safety and performance. Before flight you do the magneto check, confirming the small RPM drop with only one magneto running.
 
 ::: {.callout-warning title="Safety"}
 Because the magneto generates current by itself, to stop it its primary winding has to be earthed (short-circuited). A magneto with a broken earth lead can leave the engine “live” even with the switch at *OFF*: always treat the propeller as if it could start.
@@ -47,44 +51,69 @@ Because the magneto generates current by itself, to stop it its primary winding 
 
 ### Carburation and icing
 
-Many engines feed the cylinders through a carburettor. As the air expands and the fuel vaporises, the mixture cools, and that drop in temperature can freeze the moisture in the air inside the carburettor: this is *carburettor icing*. The risk is greatest between −7 °C and +21 °C in high humidity, and its first symptom is a drop in RPM.
+Many engines feed the cylinders through a carburettor. As the air expands and the fuel vaporises, the mixture cools, and that drop in temperature can freeze the moisture in the air inside the carburettor: this is *carburettor icing*. The risk is greatest between −7 °C and +21 °C in high humidity, but in very humid air it can also appear outside that range. With a fixed-pitch propeller, the first symptom is a drop in RPM; with a constant-speed propeller the governor holds the RPM, and what drops is the manifold pressure (MAP).
 
-To clear it, *carburettor heat* is used, which brings in hot air from around the exhaust manifold. It reduces power, so use it with judgement: never on take-off, only as needed on the ground, in the cruise only if there is a risk of icing, and before reducing power on the approach.
+To clear it, *carburettor heat* is used, which brings in hot air from around the exhaust manifold. It reduces power, so use it with judgement: never on take-off, only as needed on the ground, in the cruise only if there is a risk of icing, and before reducing power on the approach. When you apply it, the engine usually loses a little more power and runs rough while the ice melts and the water passes through the cylinders; then it recovers.
 
 ### Fuel
 
-Motor gliders use AVGAS (aviation gasoline, leaded) or MOGAS (motor gasoline), always the one the AFM specifies. Before flight a sample is drained to rule out water or contamination, which can stop the engine: water, being denser, settles at the bottom of the fuel *tester*. As for quantity, the rules (SAO.OP.120) require enough fuel to complete the flight safely; the prudent practice is never to take off with less than 30–45 minutes' reserve.
+Motor gliders use AVGAS (aviation gasoline: 100LL is leaded and UL91 is not) or MOGAS (motor gasoline), always the one the AFM specifies. Before flight a sample is drained to rule out water or contamination, which can stop the engine: water, being denser, settles at the bottom of the fuel *tester*.
+
+As for quantity, if you intend to use the engine you must check before departure that you carry enough fuel, or battery charge, to complete the flight safely,^[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO), SAO.OP.120(c).] and in flight you must check it at regular intervals so that it never falls below what you need to land safely.^[SAO.OP.145.] With a passenger on board, there is no refuelling and no recharging or changing of propulsion batteries.^[SAO.OP.125.]
+
+What counts as “enough” depends on the flight: in a TMG cruising under power, the prudent practice is to land with 30 to 45 minutes' reserve; a sustainer or an FES has a total endurance of that order, so its margin is measured in height: the engine has to leave you above a field you can reach in a glide.
+
+### Cooling, lubrication and mixture
+
+The small engines of self-launchers and sustainers are air-cooled (fins on the cylinders) or liquid-cooled, with a radiator. Either way, a long climb at full power and low speed is the moment of most heat and least cooling air: that is why the AFM sets a climb speed and temperature limits that you have to watch.
+
+A two-stroke engine is lubricated by the oil carried in the fuel, mixed in the proportion the manufacturer specifies or metered by a pump, depending on the engine; without oil, it seizes in seconds. A four-stroke has its own oil in a sump or a tank, and its level is checked in the pre-flight inspection.
+
+Some four-stroke engines also have a mixture control: as you climb, the air is less dense and the mixture gets richer, so you lean it at altitude and enrich it again before descending or applying power. Others compensate for altitude by themselves and do not have one. The AFM says which is your case.
 
 ## The propeller and the pylon
 
-On most self-launchers, the engine is mounted on a retractable pylon behind the pilot.
+On most self-launchers, the engine is mounted on a retractable pylon behind the pilot (@fig-08-cap10-motor-retractil).
 
 * **Retractable propellers**: the blades stop in a precise vertical position (with a position sensor or a mechanical stop) so that they can be stowed inside the fuselage.
 * **Folding propellers (FES)**: in the nose, centrifugal force opens them as they turn, and air pressure folds them back against the fuselage when the motor stops.
 
-By blade pitch, the propeller can be *fixed pitch*, where the blade angle does not change (simple and robust), or *variable pitch / constant speed*, where a governor adjusts the angle: fine pitch and higher RPM for take-off, coarse pitch for an efficient cruise.
+By blade pitch, the propeller can be *fixed pitch*, where the blade angle does not change (simple and robust), or *variable pitch* or *constant speed*, where a governor adjusts the angle: fine pitch and higher RPM for take-off, coarse pitch for an efficient cruise.
+
+Many TMGs go further: with the engine stopped, the propeller is *feathered*, with the blades aligned with the airflow. A propeller stopped crosswise creates a lot of drag, and when feathered the motor glider gets back a good part of its glide.
+
+### What the engine does to the airframe
+
+An engine is not just one more weight. It is held by an *engine mount* that spreads its loads and vibrations through the structure, and a *firewall* separates it from the cockpit and the fuel. When the pylon is extended, the engine rises and moves a little, and the centre of gravity with it: the AFM already allows for this in the balance limits. And because the propeller pulls well above the centre of gravity, applying power pitches the nose down and cutting it pitches the nose up. You have to be ready for that pitching moment with your hand on the stick at every change of power, and above all on take-off.
 
 ## Managing and operating the engine
 
-A sailplane's engine needs disciplined handling. The starting sequence (extension, opening the doors, switching on the fuel pump, starting) must be perfectly memorised.
+You have to know the starting sequence (extension, opening the doors, switching on the fuel pump, starting) by heart.
+
+Extending the engine and starting it uses up height, so the AFM sets a minimum height above the ground for trying it: it is usually around 300 m AGL for retractable combustion engines, and somewhat more on some types. FES units, which start instantly, allow less. Below that height, or if the engine does not start at the first attempt, forget it and fly the landing in the field you had already chosen; the procedure is covered in **Book 6 — Operational Procedures**, chapter 2.
 
 ::: {.callout-warning title="Safety"}
 With the engine extended, the glide ratio drops sharply because of the drag of the pylon. If the engine does not start once it is out, you must be high enough to make the emergency landing with the engine extended, or to retract it in time. Always choose your field before trying to start: the engine is plan B, never plan A.
 :::
 
-![Sailplanes with engines, and a retractable engine in the running position.](imagenes/08-cap10-motor-retractil.jpg){#fig-08-cap10-motor-retractil}
+![Sailplanes with engines, and a retractable engine in the running position](imagenes/08-cap10-motor-retractil.jpg){#fig-08-cap10-motor-retractil fig-alt="Two photos: on the left, a motor glider with the engine and propeller in the nose flying over hills; on the right, a sailplane with the retractable engine raised on a pylon behind the cockpit."}
+
+After a full-power climb the engine is very hot. If you cut it abruptly and leave it stopped in the airflow of the glide, the cylinder heads cool much faster than the rest, and that uneven contraction can crack or distort them: this is *shock cooling*. It is avoided by reducing power gradually and leaving the engine at idle for a few moments before stopping it, as the AFM indicates. Once it has stopped, many AFMs ask you to wait a little with the pylon extended before stowing it, so as not to trap the heat inside the composite fuselage.
+
+Before retracting it, the propeller must be braked and in its stowed position, vertical. The rear-view mirror lets you check: a badly positioned blade can hit the bay doors or the fuselage.
 
 ## Instruments and fuel
 
 The electronic control unit (such as the ILEC) manages RPM and the cylinder head (CHT) and exhaust gas (EGT) temperatures. The motor glider pilot must keep a close eye on fuel level and temperature, because a two-stroke engine is very sensitive to overheating.
 
-
 ::: {.postit}
 **Chapter summary: motor gliders and retractable systems**
 
-* **Complexity**: an engine adds weight, complexity and failure modes. An in-flight start uses up height; that is why the minimum height for trying one is 300 m (see **Book 6 — Operational Procedures**, chapter 2).
+* **Complexity**: an engine adds weight, complexity and failure modes. To take off under your own power you need self-launch training; to fly a TMG, an extension of your licence privileges (see **Book 1**, chapter 4).
+* **Starting height**: an in-flight start uses up height, so the AFM sets a minimum height above the ground, around 300 m AGL for retractable combustion engines (see **Book 6 — Operational Procedures**, chapter 2).
 * **Failure to start**: always have a field chosen before trying to start. If the engine will not come out or will not fire, you are left with a sailplane carrying a giant “airbrake” (the pylon): the glide is cut in half.
-* **Shock cooling**: do not stop the engine abruptly after a full-power climb. Let it cool at idle, or glide for a few minutes with the engine extended, to avoid cracks in the cylinder head.
-* **Propeller**: make sure it is braked and vertical before retracting. The mirror is your friend. Fixed pitch or variable pitch (constant speed), depending on the type.
-* **Combustion engine**: magneto ignition is independent of the battery (to stop it, the primary is earthed). Watch for carburettor icing (−7 to +21 °C in humid air; first symptom, a drop in RPM) and drain the fuel before flight.
+* **Shock cooling**: after a full-power climb, reduce power gradually and leave the engine at idle before stopping it. Once stopped, wait as long as the AFM says before stowing it.
+* **Propeller**: make sure it is braked and vertical before retracting; check it in the mirror. Fixed pitch or variable pitch (constant speed), depending on the type; on many TMGs, feathered for gliding.
+* **Airframe**: the propeller pulls above the centre of gravity: applying power pitches the nose down and cutting it pitches it up.
+* **Combustion engine**: magneto ignition is independent of the battery (to stop it, the primary is earthed). Watch for carburettor icing (above all between −7 and +21 °C in humid air; first symptom, a drop in RPM, or in MAP with a constant-speed propeller), drain a fuel sample before flight and check that you carry enough fuel or battery charge.
 :::

@@ -9,17 +9,18 @@
 > * **El proceso de montaje**: el orden correcto y los cuidados con tetones y bulones.
 > * **Las conexiones de mandos**: automáticas y manuales (L’Hotellier), y por qué las segundas exigen pin de seguridad.
 > * **Los pasadores y seguros** de la unión ala-fuselaje.
-> * **El Positive Control Check (PCC)**: la verificación con asistente que cierra el montaje.
+> * **La comprobación positiva de mandos (PCC)**: la verificación con asistente que cierra el montaje.
 > * **El cintado**: por qué las cintas de las juntas no son estética.
+> * **La carga suelta**: por qué nada puede quedar suelto en el fuselaje.
 
-El montaje o **rigging** es una de las fases más críticas para la seguridad. Un planeador mal ensamblado se comporta de forma imprevisible o, en el peor de los casos, sufre un fallo catastrófico en vuelo. Tus mejores herramientas son la disciplina y seguir al pie de la letra el Manual de Vuelo (AFM).
+El montaje (*rigging*) es una de las fases más críticas para la seguridad. Un planeador mal ensamblado se comporta de forma imprevisible o, en el peor de los casos, sufre un fallo catastrófico en vuelo. Lo que te protege es la disciplina y seguir paso a paso el Manual de Vuelo (AFM).
 
 ## El proceso de montaje
 
 Cada modelo tiene sus particularidades, pero el orden general suele ser este:
 
 1. **Fuselaje**: se saca del remolque y se asegura en su cuna o borriqueta, en posición vertical.
-2. **Alas**: se insertan los largueros en el fuselaje en el orden exacto especificado por el manual de vuelo (dependiendo del diseño de solapamiento de los largueros, primero la izquierda o la derecha). Antes de introducirlas, limpia y engrasa ligeramente los tetones y bulones de unión.
+2. **Alas**: se insertan los largueros en el fuselaje en el orden que fija el AFM (según cómo se solapen los largueros, primero la izquierda o la derecha). Antes de introducirlas, limpia y engrasa ligeramente los tetones y bulones de unión.
 3. **Estabilizador horizontal**: el plano de profundidad se monta al final, asegurando su fijación mecánica.
 
 ## Conexiones de mandos
@@ -27,12 +28,14 @@ Cada modelo tiene sus particularidades, pero el orden general suele ser este:
 Según la antigüedad del planeador, las conexiones de alerones, aerofrenos y profundidad pueden ser de dos tipos:
 
 * **Conexiones automáticas**: al encastrar el ala o el estabilizador, los mandos se conectan solos mediante embudos o rótulas integradas. Son las más seguras.
-* **Conexiones manuales (L’Hotellier)**: obligan al piloto a conectar a mano una rótula. Son conexiones críticas y han causado numerosos accidentes por olvido (ver @fig-08-cap07-conectores-mandos).
+* **Conexiones manuales (L’Hotellier)**: obligan al piloto a conectar a mano una rótula. Son conexiones críticas y han causado numerosos accidentes por olvido.
 
-![Conector manual L’Hotellier con orificio visible para poner el pin de seguridad.](imagenes/08-cap07-conectores-mandos.jpg){#fig-08-cap07-conectores-mandos}
+Fíjate en la @fig-08-cap07-conectores-mandos. En el conector bien cerrado, la rótula asienta hasta el fondo, el manguito de muelle baja y el orificio de inspección queda despejado: por él pasa el pasador de seguridad. En el de la derecha, la rótula no ha entrado y el manguito se ha quedado arriba. Parece unido, pero se soltará. Algunos planeadores usan otros sistemas aprobados, como los manguitos de bloqueo Wedekind o los conectores Uerlings; el AFM dice cuál lleva el tuyo y cómo se asegura.
+
+![Conector manual L’Hotellier con orificio visible para poner el pin de seguridad](imagenes/08-cap07-conectores-mandos.jpg){#fig-08-cap07-conectores-mandos fig-alt="Dos conectores L’Hotellier de rótula. El de la izquierda, rotulado «Correcto» y «Cerrado», tiene la rótula asentada y el orificio de inspección despejado. El de la derecha, «Incorrecto», tiene la rótula fuera de su alojamiento y el manguito arriba."}
 
 ::: {.callout-warning title="Seguridad"}
-Si tu planeador usa conectores L’Hotellier, el pin de seguridad (imperdible) que bloquea el conector es de obligado cumplimiento en los modelos afectados por la directiva de aeronavegabilidad correspondiente. No te fíes nunca del "clic" del muelle: es el pin el que garantiza que la unión no se suelte por las vibraciones del vuelo.
+Si tu planeador usa conectores L’Hotellier, el pin de seguridad (imperdible) que bloquea el conector es de obligado cumplimiento en los modelos afectados por la directiva de aeronavegabilidad correspondiente. No te fíes nunca del «clic» del muelle: es el pin el que garantiza que la unión no se suelte por las vibraciones del vuelo.
 :::
 
 ## Pasadores y seguros
@@ -41,28 +44,33 @@ La unión principal entre las alas y el fuselaje se hace con bulones o pasadores
 
 ## El cintado de juntas
 
-Después del montaje, las juntas entre ala y fuselaje, y las del estabilizador, se sellan con cinta adhesiva específica. No es por estética: el cintado elimina fugas de aire que generan resistencia y ruido, y mejora bastante el rendimiento a baja velocidad. Usa cinta en buen estado y vigila que no se despegue por los bordes; una cinta suelta vibrando en vuelo puede hacerte pensar en problemas más serios de los que hay.
+Después del montaje, las juntas entre ala y fuselaje, y las del estabilizador, se sellan con cinta adhesiva específica. No es por estética: el cintado elimina fugas de aire que generan resistencia y ruido, y mejora el rendimiento en todo el rango de velocidades, más cuanto más deprisa vuelas. Usa cinta en buen estado y vigila que no se despegue por los bordes; una cinta suelta vibrando en vuelo puede hacerte pensar en problemas más serios de los que hay.
 
-## Verificación final: el Positive Control Check (PCC)
+## Nada suelto a bordo
 
-Con el avión montado, no vueles nunca sin hacer un chequeo de mandos positivo con un asistente:
+Antes de cerrar tapas y cúpula, repasa que no queda nada suelto: herramientas, la llave de los bulones, pesas, cinta o trapos olvidados en el fuselaje, en el hueco del tren o detrás del asiento. En vuelo, con la turbulencia o con una carga negativa, cualquier objeto suelto se desplaza, puede trabar un mando y, si pesa, cambia el centrado. Por eso el piloto al mando, antes de despegar, tiene que asegurarse de que todo el equipo y el equipaje van estibados y sujetos^[Reglamento de Ejecución (UE) 2018/1976, anexo II (Part-SAO), SAO.GEN.130(d)(5).]. Un buen hábito: contar las herramientas al sacarlas y al guardarlas.
 
-1. El piloto se sienta en la cabina y mueve los mandos.
+## Verificación final: la comprobación positiva de mandos (PCC)
+
+Con el planeador montado, no vueles nunca sin hacer una comprobación positiva de mandos con un asistente, el PCC (del inglés *Positive Control Check*):
+
+1. El piloto se sienta en la cabina y mueve los mandos, en los dos sentidos.
 2. El asistente sujeta con firmeza la superficie (el alerón, por ejemplo) e intenta impedir su movimiento.
-3. Se trata de comprobar no solo que la superficie se mueve en el sentido correcto, sino que la conexión es firme, sólida y sin holguras.
+3. Se comprueba que la superficie se mueve en el sentido correcto y, además, que la conexión es firme y sin holguras.
+
+Se hace con todas las superficies: alerones, profundidad, dirección, aerofrenos y, si los hay, flaps. Y también con conexiones automáticas: un mando mal encajado puede parecer normal si sólo lo miras moverse. Ni Part-SAO ni CS-22 imponen el PCC con ese nombre; es obligatorio cuando lo piden el AFM o los procedimientos del club, y EASA lo recomienda encarecidamente, también en la inspección diaria aunque el planeador no se haya desmontado^[EASA, Safety Information Bulletin 2019-07R1, que amplía el SIB 2012-04.].
 
 ::: {.callout-tip title="Regla de oro"}
-Si durante el montaje alguien te interrumpe para hablar, vuelve a empezar el paso en curso desde el principio. Las distracciones durante el rigging son la causa número uno de conexiones críticas olvidadas.
+Si durante el montaje alguien te interrumpe para hablar, vuelve a empezar el paso en curso desde el principio. Las distracciones durante el montaje son la causa número uno de conexiones críticas olvidadas.
 :::
 
-
 ::: {.postit}
-**Resumen del capítulo: montaje y rigging**
+**Resumen del capítulo: montaje (*rigging*)**
 
-* **Verificación de mandos**: tras montar, el test de "mando positivo" (PCC) es obligatorio. Una persona sujeta la superficie (el alerón) y tú intentas mover la palanca. Debe ofrecer resistencia sólida. Si se mueve libre, no está conectado.
+* **Verificación de mandos**: tras montar, la comprobación positiva de mandos (PCC), en todas las superficies y también con conexiones automáticas. Una persona sujeta la superficie (el alerón) y tú intentas mover la palanca. Debe ofrecer resistencia sólida. Si se mueve libre, no está conectado. Es obligatorio si lo piden el AFM o el club, y EASA lo recomienda siempre.
 * **Bulones principales**: son el seguro de vida de las alas. Deben entrar limpios y quedar asegurados (imperdibles o seguros R).
-* **L’Hotellier**: conexión manual crítica. Pin de seguridad siempre; el clic del muelle no basta.
-* **Cintado**: tapar las juntas ala-fuselaje no es solo estética; reduce el ruido y mejora bastante el rendimiento a baja velocidad.
+* **L’Hotellier**: conexión manual crítica. Rótula asentada, orificio de inspección despejado y pin de seguridad siempre; el clic del muelle no basta.
+* **Cintado**: tapar las juntas ala-fuselaje no es solo estética; reduce el ruido y la resistencia en todo el rango de velocidades, sobre todo a alta velocidad.
 * **Carga suelta**: un clásico error mortal es dejar herramientas o pesos sueltos en el fuselaje tras el montaje. Pueden desplazarse en vuelo y bloquear los mandos.
 :::
 

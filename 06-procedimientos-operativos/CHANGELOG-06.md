@@ -94,6 +94,13 @@ rompe la compilación.
   capítulo se mantiene. Hallazgo PED-01 de la auditoría de diciembre de 2026.
 * **Glosario, paracaídas** — de accionamiento manual o automático mediante cinta estática. Hallazgo
   ED-02 de la auditoría de diciembre de 2026.
+* **cap01 y Glosario, comprobación positiva de mandos (PCC)** — el nombre pasa a «comprobación
+  positiva de mandos», como en el libro 08. Ni Part-SAO ni CS-22 la imponen con ese nombre: es
+  obligatoria cuando la piden el AFM o el club, y EASA la recomienda siempre. El glosario toma
+  la definición del libro 08. Hallazgo NOR-04 de la auditoría del libro 08 de diciembre de 2026.
+* **Glosario, «Aerofrenos»** — los del tipo Schempp-Hirth salen casi siempre sólo por el
+  extradós, no «por arriba y por abajo». Toma la definición del libro 08. Hallazgo TEC-10 de la
+  auditoría del libro 08 de diciembre de 2026.
 
 ### Añadido
 

@@ -11,8 +11,8 @@ tarjetas:
     tipo: basica
     anverso: What is **water ballast** for, and when is it worth carrying?
     reverso: |
-      **It increases the wing loading and shifts the polar to the right: you fly
-      faster for the same glide angle.**
+      **It increases the wing loading and shifts the polar to the right and
+      down: you fly faster with the same best glide ratio.**
 
       Only worth it with strong thermals.
 
@@ -23,22 +23,45 @@ tarjetas:
       **Because water expands when it freezes and can burst the internal
       structure of the wing.**
 
+      That is why these sailplanes carry an outside air thermometer: keep an
+      eye on it.
+
   - id: vaciado-asimetrico-08
     tipo: basica
     anverso: If a valve fails and water is left in one wing only, what do you have?
     reverso: |
       **A serious lateral control emergency.**
 
-      Land with extra speed and care: the sailplane will want to roll towards
-      the heavy wing.
+      Close the valves so that it does not get worse. Land with extra speed
+      and care: the sailplane will want to roll towards the heavy wing.
 
   - id: por-que-no-aterrizar-con-agua
     tipo: basica
-    anverso: Why is dumping the water before landing an AFM limitation?
+    anverso: Why is the water dumped before landing, if the sailplane is certified at its maximum mass?
     reverso: |
-      **Because the sailplane is not designed to take the impact loads with
-      full tanks.**
+      **Because the landing is faster and the energy to be absorbed grows with
+      the square of the mass.**
 
-      It also greatly lengthens the landing run and increases the risk of
-      structural damage against an obstacle.
+      The landing run gets longer, the undercarriage suffers and an obstacle
+      does far more damage. Before an outlanding, always; on a runway, as the
+      AFM says.
+    etiquetas: [Safety]
+
+  - id: llenado-a-baja-presion
+    tipo: basica
+    anverso: Why are the ballast tanks not filled with a hose from the mains water supply?
+    reverso: |
+      **Because the tanks only have to withstand 0.20 bar, and the mains
+      supply gives 2-4 bar: it can burst them or debond the laminate.**
+
+      Fill them from a container, or as the AFM says.
+
+  - id: vaciar-la-cola-con-las-alas
+    tipo: basica
+    anverso: You have dumped the water from the wings. What else must you dump, and why?
+    reverso: |
+      **The fin ballast.**
+
+      If the water stays in the fin, the CG moves aft and can go out of
+      limits.
     etiquetas: [Safety]

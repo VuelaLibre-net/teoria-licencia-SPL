@@ -7,6 +7,54 @@ libro: en/08-aircraft-general-knowledge
 capitulo: 14
 titulo: "Emergency bail-out aid"
 tarjetas:
+  - id: gancho-roger
+    tipo: basica
+    anverso: What is the canopy's **Röger hook** for?
+    reverso: |
+      **To make the jettisoned canopy fly off upwards, away from the
+      cockpit.**
+
+      At the rear end, it acts as a hinge for an instant: the air lifts the
+      front first.
+
+  - id: asideros-de-evacuacion
+    tipo: basica
+    anverso: What are the cockpit **handholds** for, and how much must they withstand?
+    reverso: |
+      **To push yourself out of the seat even while the sailplane is
+      accelerating. At least 200 daN.**
+
+      Find them on the ground, before you need them.
+
+      *Basis: CS-22, CS 22.807(e).*
+    etiquetas: [Regulation]
+
+  - id: noah-ayuda-a-la-salida
+    tipo: basica
+    anverso: What does **NOAH** do, and when does it work?
+    reverso: |
+      **It releases the harness and inflates a cushion under the pilot that
+      lifts them up to the edge of the cockpit.**
+
+      It only works with the canopy already jettisoned.
+
+  - id: mando-de-desprendimiento-de-cupula
+    tipo: cloze
+    texto: |
+      It must be possible to jettison the canopy with {{c1::one or two}}
+      handles at most and a force of between {{c2::5 and 15 daN}}.
+    extra: "*Basis: CS-22, CS 22.807(d).*"
+    etiquetas: [Regulation]
+
+  - id: mensajero-no-es-baliza
+    tipo: basica
+    anverso: Does a commercial satellite messenger replace a 406 MHz PLB or ELT?
+    reverso: |
+      **No.** It uses private networks with a subscription and is not part of
+      the international satellite search and rescue system (Cospas-Sarsat).
+
+      It is a good complement.
+
   - id: elt-plb-406
     tipo: basica
     anverso: On what frequency must your beacon transmit, and why?

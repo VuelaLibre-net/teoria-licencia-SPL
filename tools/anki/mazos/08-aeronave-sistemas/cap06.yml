@@ -16,7 +16,8 @@ tarjetas:
       **El pitot (morro o cola) mide presión total; las estáticas (fuselaje),
       presión ambiente.**
 
-      Si se bloquean —insectos, agua— te quedas ciego de velocidad y altura.
+      El anemómetro mide la diferencia entre las dos; el altímetro y el
+      variómetro, la estática.
 
   - id: cuidado-de-las-tomas
     tipo: basica
@@ -33,11 +34,61 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué marca cada zona del anemómetro?
     reverso: |
-      * **Arco verde**: normal, hasta la **V_RA**.
-      * **Arco amarillo**: precaución, de V_RA a V_NE; sólo en aire en calma.
-      * **Línea roja**: **V_NE**.
-      * **Triángulo amarillo**: velocidad de aproximación con masa máxima sin
-        lastre.
+      * **Arco blanco** (sólo con flaps): posiciones positivas, desde
+        1,1 V<sub>S0</sub> hasta la **V<sub>FE</sub>**.
+      * **Arco verde**: normal, desde 1,1 V<sub>S1</sub> (masa máxima, flaps
+        neutros, tren recogido) hasta la **V<sub>RA</sub>**.
+      * **Arco amarillo**: precaución, de V<sub>RA</sub> a V<sub>NE</sub>;
+        sólo en aire en calma.
+      * **Línea roja**: **V<sub>NE</sub>**.
+      * **Triángulo amarillo**: velocidad **mínima** de aproximación
+        recomendada, a masa máxima sin agua. Con viento o rachas, más rápido.
+      * **Línea azul** (motorizados): V<sub>Y</sub>.
+
+      *Fundamento: CS 22.1545.*
+
+  - id: estaticas-tapadas-en-descenso
+    tipo: basica
+    anverso: Con las **tomas estáticas tapadas**, ¿qué marcan altímetro y anemómetro al descender?
+    reverso: |
+      **El altímetro se queda en la altitud del bloqueo y el anemómetro marca
+      de más.**
+
+      Es la trampa de la aproximación: crees ir rápido y puedes ir lento. Si la
+      indicación no cuadra con el ruido y la actitud, vuela por actitud.
+    etiquetas: [Seguridad]
+
+  - id: pitot-tapado-con-y-sin-drenaje
+    tipo: basica
+    anverso: ¿Qué marca el anemómetro si se tapa el **pitot**, con el drenaje libre y sin él?
+    reverso: |
+      **Con el drenaje libre, cae a cero. Con el drenaje también tapado (o sin
+      drenaje), funciona como un altímetro: marca de más al subir y de menos al
+      bajar.**
+
+      Altímetro y variómetro siguen bien: van a la estática.
+
+  - id: flarm-limites-08
+    tipo: basica
+    anverso: ¿Qué **no** detecta el FLARM?
+    reverso: |
+      **A quien no lleva un equipo compatible**: muchos aviones y helicópteros
+      no aparecen. El control tampoco lo recibe, y una antena tapada por el
+      carbono lo deja ciego hacia algún lado.
+
+      Es una ayuda para la vigilancia, nunca un sustituto de mirar fuera.
+    etiquetas: [Seguridad]
+
+  - id: radio-y-transpondedor-08
+    tipo: cloze
+    texto: |
+      La radio debe sintonizar canales separados {{c1::8,33 kHz}} y usar la
+      frecuencia de emergencia {{c2::121,5 MHz}}. El transpondedor recibe en
+      {{c3::1.030 MHz}}, contesta en {{c3::1.090 MHz}} y es obligatorio en las
+      {{c4::TMZ}}.
+    extra: |
+      *Fundamento: Reglamento de Ejecución (UE) 2023/1770, AUR.COM.3005; AMC1
+      SAO.IDE.130; SAO.IDE.135.*
 
   - id: qnh-vs-qfe
     tipo: basica
@@ -60,11 +111,13 @@ tarjetas:
       **Hora (horas y minutos), altitud de presión y velocidad indicada** para
       todo planeador; **más rumbo magnético** si es motorizado.
 
-      Para nubes o noche se añaden **velocidad vertical**, **actitud o
-      viraje-resbale** y **rumbo magnético**. El vuelo nocturno exige además
-      luces de navegación, anticolisión, aterrizaje y cabina.
+      Se añaden **velocidad vertical**, **actitud o viraje-resbale** y **rumbo
+      magnético** en tres casos: sin poder mantener la trayectoria sin
+      instrumentos (sin horizonte natural), en nubes y de noche. De noche hacen
+      falta además luces anticolisión, de navegación y de aterrizaje,
+      iluminación de instrumentos y una linterna independiente.
 
-      *Fundamento: Part-SAO, SAO.IDE.105 a) y b).*
+      *Fundamento: Part-SAO, SAO.IDE.105 a) y b); las luces, SAO.IDE.110.*
     etiquetas: [Normativa]
 
 
