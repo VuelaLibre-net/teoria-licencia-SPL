@@ -23,8 +23,9 @@ rompe la compilación.
   crestas, subsidencia suave sobre el valle, sin «(LIFT)»), el Foehn (de 15 °C a 22 °C, como el
   texto, «viento descendente cálido y seco» y sin planeador en la descendente; COH-02), la
   estabilidad («3.000 ft»), la onda de montaña («CCSL», sin la escala de temperatura) y la
-  microrráfaga, en una palabra. Estabilidad y microrráfaga vuelven a quedar «EN REVISIÓN» por un
-  rótulo ambiguo y otro erróneo. La captura del sondeo de cap10 deja de estar en revisión.
+  microrráfaga, en una palabra. Estabilidad y microrráfaga se rehacen otra vez: el panel B dice
+  que es el ambiente el que se enfría más despacio, y la viñeta 1 pasa de «Descendencia» a
+  «Corriente descendente». La captura del sondeo de cap10 deja de estar en revisión.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.

@@ -3,7 +3,7 @@ schema: 1
 figura: 03-cap09-cizalladura.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-16'
 herramienta:
   nombre: Importación local
   version: ''
@@ -50,3 +50,8 @@ outflow», «Internal updraft», «Circulation / roll at the edge».
 ## Sustitución del 2026-12-15
 
 Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.
