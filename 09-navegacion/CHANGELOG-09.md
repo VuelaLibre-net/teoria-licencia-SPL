@@ -30,10 +30,12 @@ rompe la compilación.
   tabla del texto y tenía un salto de +9º entre dos filas. La sustituye la fotografía de la
   tablilla real de un ASK 21, con pie que explica cómo se lee, y el texto ya no dice que todas se
   presentan en dos columnas. Hallazgo COH-02.
-* **cap03, figura de la carta AMA** — no es una carta de ENAIRE, sino una imagen inventada: cifras
-  AMA en subíndice, sin barra de escala y con datos y topónimos falsos. Queda marcada «EN
-  REVISIÓN» hasta que la sustituya un recorte real de la carta VFR 1:500.000, y el texto ya no
-  remite a su barra de escala, sino a la que trae cada hoja en el margen. Hallazgo TEC-03.
+* **cap03, figura de la carta AMA** — no era una carta de ENAIRE, sino una imagen inventada, sin
+  barra de escala y con datos y topónimos falsos. La sustituye un recorte real de la hoja LE2 de la
+  carta VFR 1:500.000 (edición 2025, información aeronáutica a 20-MAR-2025). El texto decía que la
+  cifra pequeña de la AMA va en superíndice; en la carta va abajo, a la derecha, y así lo dicen
+  ahora el texto, la tabla y el Ejercicio 3.2. Tampoco remite ya a la barra de escala de la figura,
+  sino a la que trae cada hoja en el margen. Hallazgo TEC-03.
 * **cap04, cadena de rumbos, resumen y Anki** — la variación se aplicaba a la trayectoria
   (`MH = TC ± VAR`), cuando se aplica al rumbo: `MH = TH + VAR_W` o `MH = TH − VAR_E`. En el
   resumen, TC es la trayectoria verdadera, no el «rumbo verdadero». Hallazgo COH-01.

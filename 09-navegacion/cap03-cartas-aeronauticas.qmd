@@ -18,7 +18,7 @@ Representar una superficie esférica sobre un papel plano siempre introduce defo
 Se la llama "conforme" porque conserva con gran fidelidad los ángulos y las formas del terreno.
 
 Para nosotros, tiene dos ventajas clave:
-* **Escala casi constante**: El cono corta la Tierra a lo largo de dos paralelos, los **paralelos estándar**, donde la escala es exacta. Entre ellos apenas varía, así que en la franja que cubre una hoja puedes usar la regla de navegación en cualquier parte y la medida será fiable.
+* **Escala casi constante**: El cono corta la Tierra a lo largo de dos paralelos, los **paralelos estándar** (37º N y 42º N en las cartas de ENAIRE), donde la escala es exacta. Entre ellos apenas varía, así que en la franja que cubre una hoja puedes usar la regla de navegación en cualquier parte y la medida será fiable.
 * **Líneas rectas**: Una línea recta trazada en esta carta se aproxima mucho a un círculo máximo (ortodrómica), que es la ruta más corta sobre la Tierra.
 
 ## Entendiendo la escala
@@ -88,7 +88,7 @@ Puestos a filtrar, la @tbl-09-cap03-lecturas-carta recoge las lecturas que se ha
 | `LER-71` | Zona **R**estringida número 71 (P prohibida, D peligrosa) | Comprueba en el AIP su horario y sus límites antes de entrar; algunas sólo están activas ciertos días |
 | `FL100` sobre `2500ft` | Límite superior e inferior del espacio aéreo | El «suelo» te dice si puedes pasar por debajo sin autorización |
 | `4100 (1200)` junto a un obstáculo | 4.100 ft de altitud AMSL, 1.200 ft de altura AGL | El altímetro te da AMSL: la cifra sin paréntesis es la comparable |
-| 7^4^ en una cuadrícula | Altitud Mínima de Área: 7.400 ft AMSL | Es una **altitud**, no una altura: no la restes del terreno |
+| 7~4~ en una cuadrícula | Altitud Mínima de Área: 7.400 ft AMSL | Es una **altitud**, no una altura: no la restes del terreno |
 | Trazo fino con marcas transversales | Tendido eléctrico | Casi invisible desde el aire; condiciona la elección de campo |
 | Aspas agrupadas | Parque eólico | Los aerogeneradores modernos superan los 200 m |
 | Triángulo junto a un nombre | Punto de notificación VFR: relleno, obligatorio; hueco, a petición | Es donde te pedirán que llames al entrar o salir de una zona controlada |
@@ -114,9 +114,9 @@ Antes de un vuelo de travesía, comprueba que la edición que llevas es la vigen
 
 El terreno se representa mediante **tintas hipsométricas** (cambios de color: verde para valles, marrones para montañas) y curvas de nivel.
 
-En cada cuadrícula de la carta (formada por paralelos y meridianos cada 30 minutos), verás un número grande acompañado de uno más pequeño en superíndice (ej: 4^7^, que se lee 4.700 ft). Es la **Altitud Mínima de Área (AMA)** (@fig-09-cap03-carta-enaire).
+En cada cuadrícula de la carta (formada por paralelos y meridianos cada 30 minutos), verás un número grande acompañado de uno más pequeño, abajo a su derecha (ej: 4~7~, que se lee 4.700 ft). Es la **Altitud Mínima de Área (AMA)** (@fig-09-cap03-carta-enaire).
 
-![La cuadrícula AMA sobre terreno de alta montaña en una carta de vuelo visual del Pirineo aragonés *(CORREGIR: no es una carta de ENAIRE sino una imagen inventada, con las cifras AMA en subíndice, sin barra de escala y con datos aeronáuticos y topónimos falsos. Debe sustituirse por un recorte real de la carta VFR 1:500.000 de ENAIRE, hoja LE2 o LE4, con la AMA en superíndice y citando la edición y el ciclo AIRAC en el pie.)*](imagenes/09-cap03-carta-enaire-ama.png){#fig-09-cap03-carta-enaire fig-alt="Imagen que imita una carta aeronáutica de montaña sobre una mesa, con relieve sombreado, cuadrículas con cifras de altitud mínima y rótulos de espacios aéreos y aeródromos. No es una carta oficial y está pendiente de sustituir." .corregir}
+![La cuadrícula AMA en el Pirineo aragonés, de Lumbier a Benabarre: en cada recuadro, la cifra grande da los miles de pies y la pequeña los cientos (13~2~ son 13.200 ft). Recorte de la carta aeronáutica VFR 1:500.000 de ENAIRE, hoja LE2 (Área Nordeste), edición 2025, con información aeronáutica a 20-MAR-2025; sólo uso didáctico, no apta para navegación.](imagenes/09-cap03-carta-enaire-ama.png){#fig-09-cap03-carta-enaire fig-alt="Recorte de la carta VFR de ENAIRE del Pirineo aragonés y su somontano, con Jaca, Huesca, Ainsa y Barbastro. Sobre el relieve sombreado, la cuadrícula de paralelos y meridianos lleva en cada recuadro su altitud mínima de área en cifras grises: 13 con un 2 pequeño en el Pirineo, 8 con un 8 en la sierra de Guara y 7 con un 8 o con un 0 en el llano. También se ven límites de TMA y de FIR, zonas restringidas, aeródromos, aerogeneradores y tendidos eléctricos."}
 
 ::: {.callout-warning title="Seguridad"}
 La AMA garantiza una separación mínima de **1000 pies** (o 2000 pies en zonas de alta montaña) sobre el obstáculo más alto de ese cuadrante. Es tu "red de seguridad" si pierdes la visibilidad o necesitas navegar con seguridad sobre el relieve. No es un mínimo legal: las alturas mínimas del VFR son otras, 150 m (500 ft) sobre el terreno o el obstáculo más alto en general y 300 m (1.000 ft) sobre el obstáculo más alto cuando vuelas sobre una población^[Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.5005(f).]. Volar por debajo de la AMA no es ilegal, pero te quita el margen garantizado sobre los obstáculos de la cuadrícula.
@@ -125,7 +125,7 @@ La AMA garantiza una separación mínima de **1000 pies** (o 2000 pies en zonas 
 ::: {.ejercicio}
 **Ejercicio 3.2 — Leer una cuadrícula AMA.**
 
-La cuadrícula por la que vas a pasar lleva un **7** grande con un **4** en superíndice. Tu altímetro, con el QNH del día, marca **2.600 m**. (a) ¿Cuánto margen tienes sobre la AMA? (b) Un compañero dice que como el terreno de ahí abajo está a 1.500 m, le sobran 1.100 m. ¿Dónde está el error?
+La cuadrícula por la que vas a pasar lleva un **7** grande con un **4** pequeño a su derecha. Tu altímetro, con el QNH del día, marca **2.600 m**. (a) ¿Cuánto margen tienes sobre la AMA? (b) Un compañero dice que como el terreno de ahí abajo está a 1.500 m, le sobran 1.100 m. ¿Dónde está el error?
 
 **Solución.** (a) La AMA es de **7.400 ft**. Pasamos tu altitud a pies:
 
