@@ -3,10 +3,10 @@ schema: 1
 figura: 01-cap01-libertades-chicago.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-11-20"
+fecha: '2026-12-15'
 herramienta:
-  nombre: "ChatGPT (chatgpt.com)"
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "OACI, Doc 7300/9, Convenio sobre Aviación Civil Internacional, y acuerdos anejos de tránsito y de transporte (recursos/fuentes/oaci/oaci-doc-7300-9-convenio-chicago.pdf)"
     licencia: "cita y referencia"
@@ -15,8 +15,8 @@ restricciones:
   - sin logotipos ni libreas de aerolíneas reales
   - texto visible en español, breve
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -80,3 +80,8 @@ Se edita la figura española nueva cambiando sólo los rótulos: «The first fiv
 country to a foreign country», «Carriage from a foreign country to the home country», «Carriage
 between two foreign countries, on a flight that starts or ends in the home country», «Home country
 (A)», «Foreign country (B)», «Foreign country (C)», «Passengers and cargo between B and C».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: ChatGPT (chatgpt.com).

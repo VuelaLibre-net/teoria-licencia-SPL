@@ -19,11 +19,22 @@ rompe la compilación.
 **Qué releer:** correcciones de la auditoría de diciembre de 2026 en los 14 capítulos y el glosario
 (altas normativas y de syllabus en cap02, cap04, cap06, cap07, cap10, cap12 y cap13; píldoras de
 syllabus, citas `@fig-`/`@tbl-`, micro-casos prácticos en cap06–cap07, notas al pie normativas y
-cuatro figuras regeneradas por código en cap01, cap02, cap06 y cap14). Nueve figuras manuales quedan
-marcadas «EN REVISIÓN» (`.corregir`).
+cuatro figuras regeneradas por código en cap01, cap02, cap06 y cap14). Se sustituyen las nueve
+figuras manuales marcadas; cuatro de ellas, en cap05, cap09 y cap11, siguen «EN REVISIÓN»
+(`.corregir`).
 
 ### Corregido
 
+* **cap01, cap03, cap07, cap08 y cap10, figuras** — se sustituyen cinco figuras marcadas en la
+  auditoría de diciembre de 2026 (PED-02): las libertades del aire (la viñeta 1 cruza el país
+  extranjero hacia un tercero y la 2 dibuja la frontera), la ubicación de la matrícula
+  («NACIONALIDAD» apunta al prefijo EC y «indicativo de competición» sustituye a «código de
+  competencia»), las clases de espacio aéreo (un corte vertical SFC–FL195+ con CTR, TMA, aerovías,
+  clase G y un planeador, en lugar de la pirámide), las dependencias ATC (sin el doble dos puntos) y
+  el circuito de tránsito («Final: senda controlada con frenos», sin la flecha N).
+* **cap05, cap09 y cap11, figuras** — también se sustituyen las alturas mínimas, la estructura del
+  AIP, la actuación en caso de accidente y las señales de socorro, pero siguen «EN REVISIÓN»
+  (`.corregir`): el pie de cada una dice lo que le falta.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.

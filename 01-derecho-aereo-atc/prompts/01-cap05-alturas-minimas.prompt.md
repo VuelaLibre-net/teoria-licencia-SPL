@@ -3,10 +3,10 @@ schema: 1
 figura: 01-cap05-alturas-minimas.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-11-20"
+fecha: '2026-12-15'
 herramienta:
-  nombre: "ChatGPT (chatgpt.com)"
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "Reglamento de Ejecución (UE) 923/2012 (SERA), SERA.5005 f) (recursos/fuentes/ue/reg-923-2012-sera-consol-2025-05-01.pdf)"
     licencia: "texto normativo"
@@ -17,8 +17,8 @@ restricciones:
   - el planeador de ladera, a barlovento
   - sin rascacielos reconocibles ni logotipos
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -88,3 +88,8 @@ a 9 pt al imprimirse.
 «Over congested areas: 300 m (1,000 ft) above the highest obstacle within 600 m», «Elsewhere: 150 m
 (500 ft) above the ground or the highest obstacle within 150 m», «Wind», «Windward: the air rises»,
 «Leeward: the air sinks», «Exception: ridge soaring (RD 1180/2018, art. 33)».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: ChatGPT (chatgpt.com).

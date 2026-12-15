@@ -3,10 +3,10 @@ schema: 1
 figura: 01-cap10-circuito-transito.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-11-20"
+fecha: '2026-12-15'
 herramienta:
-  nombre: "ChatGPT (chatgpt.com)"
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "Texto del cap10 y Libro 6, capítulo 4 (criterios de instrucción del circuito)"
     licencia: "cita y referencia"
@@ -15,8 +15,8 @@ restricciones:
   - sin punto inicial (IP) ni «tramo de entrada»
   - sin cifras de altura, que el texto da como criterio de instrucción
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -76,3 +76,8 @@ sentido contrario al aterrizaje y que la manga apunte a sotavento.
 «Downwind: pre-landing checks», «Base: adjust height and speed», «Final: glide path controlled with
 airbrakes», «Joining at 45°», «Wind», «Left-hand circuit». Términos de `en/terminologia.yml`
 («Downwind leg»).
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: ChatGPT (chatgpt.com).
