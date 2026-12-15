@@ -18,6 +18,15 @@ rompe la compilación.
 
 ### Corregido
 
+* **cap01, figura del *datum*** — la hoja de centrado imperial, con el *datum* por delante del morro,
+  se sustituye por un perfil en metros y kilogramos con el *datum* en el borde de ataque, brazos
+  negativos por delante y positivos por detrás, y el CG calculado (+0,33 m). El pie y el texto
+  alternativo se reescriben a juego.
+* **cap01, cap02 y cap04, otras figuras** — la polar anotada separa sus rótulos de las líneas y
+  lleva un pie que explica las tres velocidades; el diagrama de carga rotula el 60 en los dos ejes;
+  y el formulario manuscrito del plan de vuelo, con la casilla 19 mal rellenada, pasa a ser un
+  esquema de las casillas con su explicación. El diagrama de carga y el plan de vuelo siguen «EN
+  REVISIÓN»: el pie dice lo que les falta.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.

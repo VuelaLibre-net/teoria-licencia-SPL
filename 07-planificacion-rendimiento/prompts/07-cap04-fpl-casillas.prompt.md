@@ -3,10 +3,10 @@ schema: 1
 figura: 07-cap04-fpl-casillas.png
 tipo: documento
 estado: borrador
-fecha: "2026-12-14"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "plantilla oficial del formulario de plan de vuelo (Doc 4444, apéndice 2; AIP España, ENR 1.10) y texto de cap04-plan-de-vuelo-icao.qmd"
     licencia: "texto propio"
@@ -15,8 +15,8 @@ restricciones:
   - todas las casillas obligatorias coherentes con el texto del capítulo
   - sin datos personales reales
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -46,3 +46,13 @@ Es un documento oficial con datos: se rellena a mano o por código sobre la plan
 ## Edición inglesa
 
 El formulario oficial ya es bilingüe; la versión inglesa puede ser la misma lámina.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.
