@@ -18,6 +18,85 @@ rompe la compilación.
 
 ### Corregido
 
+* **cap02, Ejercicio 2.2(a)** — virando por la izquierda desde 090º hacia el Norte, mandaba
+  nivelar con la brújula en 320º, que es haberse pasado: la lectura que llega antes de 360 es
+  040º (entre 035º y 040º, según el alabeo). Hallazgo TEC-01 de la auditoría del libro 09 de
+  diciembre de 2026.
+* **cap02, variación en la Península, y figura de los tres nortes** — decía «1º a 3º W», un dato
+  de hace veinte años. Hoy va de unos 1º W en Galicia a unos 2º E en Cataluña y Baleares, con la
+  línea agónica por el oeste de la Meseta y medio grado E en Madrid; en Canarias, de 2,5º a 4,5º W.
+  Cambia unos 7'–10' al año hacia el Este (WMM2025 e IGRF-14). En la figura, el rótulo de la variación
+  ya no pisa la flecha. Hallazgo TEC-02.
+* **cap02, figura de la tablilla de desvíos** — era una tablilla en alemán que no casaba con la
+  tabla del texto y tenía un salto de +9º entre dos filas. La sustituye la fotografía de la
+  tablilla real de un ASK 21, con pie que explica cómo se lee, y el texto ya no dice que todas se
+  presentan en dos columnas. Hallazgo COH-02.
+* **cap03, figura de la carta AMA** — no era una carta de ENAIRE, sino una imagen inventada, sin
+  barra de escala y con datos y topónimos falsos. La sustituye un recorte real de la hoja LE2 de la
+  carta VFR 1:500.000 (edición 2025, información aeronáutica a 20-MAR-2025). El texto decía que la
+  cifra pequeña de la AMA va en superíndice; en la carta va abajo, a la derecha, y así lo dicen
+  ahora el texto, la tabla y el Ejercicio 3.2. Tampoco remite ya a la barra de escala de la figura,
+  sino a la que trae cada hoja en el margen. Hallazgo TEC-03.
+* **cap04, cadena de rumbos, resumen y Anki** — la variación se aplicaba a la trayectoria
+  (`MH = TC ± VAR`), cuando se aplica al rumbo: `MH = TH + VAR_W` o `MH = TH − VAR_E`. En el
+  resumen, TC es la trayectoria verdadera, no el «rumbo verdadero». Hallazgo COH-01.
+* **cap04, cara del viento del computador** — la figura dibujaba los arcos de TAS como círculos
+  centrados en el ojal, lo que no permite leer ninguna velocidad suelo. Se rehace con la regleta,
+  sus arcos y sus radiales de deriva, y con los datos del triángulo de velocidades (GS 78 km/h,
+  WCA 13º). Los pasos fijan el método de la marca arriba. Hallazgo TEC-04.
+* **cap04, velocidad suelo y resumen** — el ángulo α se mide desde la trayectoria, no desde el
+  rumbo, y `GS ≈ TAS ± V·cos α` es una aproximación que vale con derivas pequeñas: la exacta lleva
+  `TAS·cos(WCA)`. En el Ejercicio 4.6, con 15º de deriva, la GS real es de unos 58 kt y el ETE de
+  unos 44 min. Hallazgo TEC-05.
+* **cap05, cono de alcance con viento, figura y Glosario** — decía que el viento convierte el
+  círculo en un óvalo, y la figura dibujaba una curva que de costado llegaba más lejos que en aire
+  en calma. A TAS constante, el aire se mueve entero durante el planeo: el círculo conserva su
+  radio y se desplaza a favor del viento. Con las cifras del capítulo, 20 km de cara, 40 km a
+  favor y 28,3 km de costado. Mismo hallazgo TEC-05; coherente con el libro 07, capítulo 5.
+* **cap05, remisión al libro 07** — la polar está en su capítulo 2, y el planeo final, en el 5.
+  Hallazgo L07 de la issue transversal de derivados.
+* **cap06, Ejercicio 6.2** — el ángulo del viento, medido desde la trayectoria, se restaba del
+  rumbo, y salía 050º en lugar de 056º. Se descompone todo sobre el morro: viento de unos 056º /
+  18–19 km/h. El enunciado dice ya que el rumbo de 090º es verdadero, corregido de variación y
+  desvío. Hallazgo TEC-06.
+* **cap07, transpondedor, resumen y Anki** — llevarlo encendido si está operativo no es «la
+  práctica correcta», sino una obligación de SERA (SERA.13001(a)), con la exención para
+  aeronaves sin suministro eléctrico suficiente fuera de las zonas obligatorias. Dónde es
+  obligatorio no depende de la clase de espacio: en España, a FL145 o más, en siete TMA y en las
+  TMZ (AIP, ENR 1.6), como en el libro 01. Hallazgo NOR-01 (y COH-01 del libro 01).
+* **cap07, fuentes oficiales, resumen y Anki** — el plan de vuelo y los NOTAM (PIB) no se
+  presentan ni se consultan en Insignia VFR, que es el visor de cartas, sino en ICARO o en la
+  Oficina ARO (AIP, ENR 1.10); la meteorología oficial es la de AEMET. Hallazgo NOR-02.
+* **cap07, servicios al VFR por clase, y Anki** — la cita es SERA.6001 y su apéndice 4, no
+  SERA.8001. Hallazgo NOR-03.
+* **cap01, Ejercicio 1.1** — prometía un préstamo de minutos en la resta de latitudes y las
+  cifras no lo pedían. Ahora va de 41º 12' N a 39º 54' N: 1º 18', 78 NM. Hallazgo PED-01.
+* **cap02, brújula, tablilla y errores dinámicos, Glosario y Anki** — se añade cuándo es obligatoria
+  la brújula (Part-SAO), cuándo la tablilla (CS-22, salvo desvío menor de 5º) y el máximo de 10º,
+  o 15º con radio o motor, de una brújula compensada. Los errores de viraje y aceleración se dan
+  para el Hemisferio Norte, y su magnitud depende del alabeo. Hallazgo NOR-04.
+* **cap03, proyecciones y recuadro de la AMA** — la carta VFR no es UTM; la Lambert se presenta con
+  sus dos paralelos estándar. El recuadro de la AMA pasa a ser de seguridad y la distingue de los
+  mínimos VFR sobre el terreno (SERA.5005(f)). Hallazgo TEC-07.
+* **cap06, altitud GNSS y número de satélites, Glosario y Anki** — tres satélites dan posición en
+  dos dimensiones, con la altitud supuesta. La altitud GNSS y la del altímetro difieren aunque el
+  receptor corrija el geoide: el altímetro depende del QNH y de la temperatura real frente a la
+  ISA. Hallazgo TEC-08.
+* **Temario que faltaba, resúmenes, Glosario y Anki** — viento escrito verdadero y hablado
+  magnético (cap04); la regla del reloj como seno del ángulo (cap04); puntos de notificación VFR y
+  símbolos de aeródromo, RMZ y TMZ (cap03); EGNOS/SBAS, RAIM, *jamming* y *spoofing* (cap06); y,
+  en cap07, IDENT sólo a petición, los supuestos de plan de vuelo de SERA.4001(b), ARR, DLA,
+  AFIL, el asesoramiento anticolisión a petición en clases C y D y los 250 kt. El apéndice da el
+  formato del examen: 20 preguntas, 75 minutos y 75 % para aprobar. Hallazgo SYL-01.
+* **cap04 y cap05, cifras y términos** — los 5º de error en 100 km son casi 9 km (8,7), no 8;
+  la técnica de apuntar a un lado es el *aiming off*, no el *dog-leg*. Hallazgo PED-02.
+* **Figuras de cap04, cap05 y cap07** — la regla del 1 en 60 dibuja el desvío a la derecha, como el
+  Ejercicio 4.5, y sus rótulos ya no pisan las líneas, igual que en la triangulación. El pie de la
+  torre dice que es la de Fuentemilanos y que una torre no hace controlado un aeródromo. Todas las
+  figuras llevan texto alternativo. Hallazgo COH-02.
+* **Erratas** — `kts` por `kt`; «2.7» por «2,7»; «Oriente» por «Orienta»; Baleares, Ceuta, Melilla
+  y Canarias en los husos horarios; BeiDou; «Control de Tránsito Aéreo»; la ortodrómica que sigue un
+  meridiano o el ecuador no cambia de rumbo. Hallazgo ED-01.
 * **cap07, recuadro de normativa del plan de vuelo, y Anki** — el servicio de control al VFR se da
   en clases C y D, porque la B no se usa en España; la clase E por sí sola no exige plan de vuelo,
   radio ni autorización, pero sí una FPMZ, una RMZ o una TMZ. Como el glosario del FPL, hallazgo
@@ -35,6 +114,29 @@ rompe la compilación.
 
 ### Cambiado
 
+* **Redacción del libro** — repaso de la prosa capítulo a capítulo, sin cambiar contenido. Las
+  referencias de artículo pasan a notas al pie. Capítulo 1: el reloj de Part-SAO, la definición
+  de noche de SERA y la habilitación nocturna de TMG, a nota; minúsculas en ecuador, paralelos y
+  milla náutica; millares con punto. Capítulo 2: comillas españolas, minúsculas en norte,
+  variación, desvío y tablilla, y el mnemotécnico del viraje con su «SÍ» acentuado y en lista.
+  Capítulo 3: las dos listas de la proyección y de la escala salían pegadas al párrafo en el PDF
+  y el EPUB, por falta de una línea en blanco; comillas españolas, millares con punto y el
+  apartado «Entendiendo la escala» pasa a «La escala».
+  Capítulo 4: «La Fórmula Mágica» del resumen pasa a «La cadena de rumbos» y «Regla del 60» a
+  «Regla del 1 en 60»; las fórmulas de la regla llevan «Desvío» con tilde; minúsculas en deriva,
+  variación, desvío y rumbos; términos ingleses en cursiva y rayas sueltas a comas o paréntesis.
+  Capítulo 5: dos líneas casi paralelas se cortan en un ángulo muy agudo, no «muy abierto», en el
+  texto, el pie y la figura de la triangulación; el resumen deja de gritar en mayúsculas; *handrails*
+  y *uncertainty of position* en cursiva; comillas españolas y rayas a comas o paréntesis.
+  Capítulo 6: la lista de constelaciones salía pegada al párrafo, por la misma falta de línea en
+  blanco; «PDA o tablet» pasa a «ordenador de planeo o tableta»; *loggers* y *backup* en cursiva;
+  WGS-84 con guion; comillas españolas y rayas a paréntesis.
+  Capítulo 7: el recuadro del plan de vuelo, en lista y en tres párrafos, con SERA.4001(b) en nota;
+  «DEBES» y «ES OBLIGATORIO» en minúscula; «búsqueda y salvamento», como en el resto de la
+  colección; una viñeta de la entrada salía fuera del recuadro por un «>» que faltaba; el apartado
+  «Operando en espacios especiales» pasa a «Espacios aéreos especiales».
+  Introducción, glosario y apéndice: comillas españolas, una raya sin cerrar y *dead reckoning* en
+  cursiva. Las definiciones comunes con otros libros no se tocan.
 * **Reconocimientos (preliminares)** — se explica qué significa la marca ✓: quien la lleva ha
   revisado el libro con criterio de instructor, lo que no certifica cada afirmación técnica ni
   normativa. La frase de los autores de los manuales clásicos se separa de la lista de revisores.

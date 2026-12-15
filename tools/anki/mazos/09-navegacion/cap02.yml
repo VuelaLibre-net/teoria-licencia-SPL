@@ -54,7 +54,9 @@ tarjetas:
       Una tablilla sana varía poco y suavemente —del orden de +3º a −3º,
       describiendo una curva—, porque el campo que la produce es el mismo y sólo
       cambia su orientación. Un salto es aviso de tablilla mal copiada, caducada
-      o de hierro nuevo en la cabina.
+      o de hierro nuevo en la cabina. Los 10º son el máximo que CS-22 permite a
+      una brújula compensada en vuelo nivelado (15º con la radio transmitiendo o
+      el motor en marcha).
     etiquetas: [Airmanship]
 
   - id: cuando-dice-la-verdad-la-brujula
@@ -82,7 +84,7 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué hace la brújula al **virar** hacia el norte y hacia el sur?
     reverso: |
-      **Al norte se queda atrás; al sur se adelanta.**
+      **En el Hemisferio Norte, al norte se queda atrás; al sur se adelanta.**
 
       Mnemotécnico **NO me paso / SÍ me paso**: virando al norte, para antes de
       que la brújula llegue a 360; virando al sur, déjala pasar de 180 antes de
@@ -92,7 +94,11 @@ tarjetas:
   - id: magnitud-error-viraje
     tipo: basica
     anverso: ¿De qué orden es la **magnitud del error de viraje**?
-    reverso: "**De la latitud del lugar: unos 40º en España.**"
+    reverso: |
+      **De la latitud del lugar: unos 40º en España.**
+
+      Crece con el alabeo: en un viraje suave se queda en 30º–35º, y en una
+      térmica cerrada la brújula no sirve.
 
   - id: error-aceleracion-ands
     tipo: basica
@@ -100,7 +106,8 @@ tarjetas:
     reverso: |
       **Al acelerar, viraje aparente al norte; al frenar, al sur.**
 
-      Mnemotécnico **ANDS**: *Accelerate North, Decelerate South*.
+      Mnemotécnico **ANDS**: *Accelerate North, Decelerate South*. Vale en el
+      Hemisferio Norte; en el Sur se invierte.
 
 # ==========================================================================
 # MATERIAL DE ORIGEN — no lo lee ninguna herramienta, es para redactar.

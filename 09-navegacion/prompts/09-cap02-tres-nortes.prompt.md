@@ -3,7 +3,7 @@ schema: 1
 figura: 09-cap02-tres-nortes.png
 tipo: diagrama conceptual
 estado: revision-tecnica
-fecha:
+fecha: 2026-12-15
 herramienta:
   nombre: matplotlib
   version: "3.10.9"
@@ -19,9 +19,11 @@ master_editable: tools/figuras/09_navegacion.py
 
 # 09-cap02-tres-nortes
 
-**Qué enseña.** Norte verdadero, magnético y de la brújula, con la variación y el desvío marcados como arcos. Ángulos exagerados, con las cifras reales en el pie.
+**Qué enseña.** Norte verdadero, magnético y de la brújula, con la variación y el desvío marcados como arcos. Ángulos exagerados; el texto inferior da la declinación actual (1º W en Galicia, 0º en el oeste de la Meseta, 2º E en Cataluña y Baleares; 2,5º–4,5º W en Canarias, según WMM2025 e IGRF-14).
 
 **Por qué existe.** Figura nueva. Variación y desvío se explicaban por separado y en el cálculo aparecen encadenados.
+
+**Estado.** Regenerada el 15 de diciembre de 2026 (auditoría dic. 2026, TEC-02 y COH-02): declinación al día y rótulo de la variación fuera de la flecha.
 
 ## Cómo se genera
 

@@ -71,7 +71,7 @@ tarjetas:
       **oeste suma** grados y al **este resta**.
 
       El valor oeste entra con signo negativo dentro del paréntesis y, al
-      restarlo, acaba sumando. Equivale a `MH = TC + VAR_W` o `MH = TC − VAR_E`.
+      restarlo, acaba sumando. Equivale a `MH = TH + VAR_W` o `MH = TH − VAR_E`.
       De vuelta (de magnético a verdadero) los signos se invierten.
     etiquetas: [Regla de oro]
 
@@ -96,8 +96,27 @@ tarjetas:
   - id: coste-de-ignorar-variacion-en-ruta
     tipo: basica
     anverso: ¿Cuánto te saca de ruta un error de **5º** tras volar 100 km?
-    reverso: "**Unos 8 km.** Por eso no se ignora la variación donde es significativa."
+    reverso: "**Casi 9 km (8,7).** Por eso no se ignora la variación donde es significativa."
     etiquetas: [Airmanship]
+
+  - id: viento-verdadero-o-magnetico
+    tipo: basica
+    anverso: ¿El viento de un **METAR** y el que te da la **torre** van referidos al mismo norte?
+    reverso: |
+      **No: el escrito (METAR, TAF, mapas de viento) es verdadero; el hablado
+      (ATIS, torre, AFIS), magnético.**
+
+      El triángulo de velocidades necesita el verdadero.
+
+  - id: regla-del-reloj
+    tipo: basica
+    anverso: ¿Qué da la **regla del reloj** y cuánto vale para 15º, 30º, 45º y 60º?
+    reverso: |
+      **La componente cruzada del viento (aproxima el seno): 1/4, 1/2, 3/4 y
+      el viento entero.**
+
+      Para la componente de frente o de cola, el mismo reloj con el ángulo que
+      falta hasta 90º.
 
   - id: tiempo-distancia-velocidad
     tipo: basica

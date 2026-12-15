@@ -3,7 +3,7 @@ schema: 1
 figura: 09-cap05-triangulacion.png
 tipo: diagrama conceptual
 estado: revision-tecnica
-fecha:
+fecha: 2026-12-15
 herramienta:
   nombre: matplotlib
   version: "3.10.9"
@@ -19,9 +19,11 @@ master_editable: tools/figuras/09_navegacion.py
 
 # 09-cap05-triangulacion
 
-**Qué enseña.** Dos líneas de posición cortándose casi perpendicularmente y de forma muy abierta, con la elipse de incertidumbre resultante en cada caso.
+**Qué enseña.** Dos líneas de posición cortándose casi perpendicularmente y con un ángulo muy agudo, con la elipse de incertidumbre resultante en cada caso.
 
 **Por qué existe.** Sustituye a la ilustración provisional homónima (tarea 9.3) y añade lo que aquélla no decía: que el ángulo de corte determina la calidad del punto.
+
+**Estado.** Regenerada el 15 de diciembre de 2026 (auditoría dic. 2026, COH-02): rótulos fuera de la línea del río y «corte muy agudo» en lugar de «muy abierto».
 
 ## Cómo se genera
 

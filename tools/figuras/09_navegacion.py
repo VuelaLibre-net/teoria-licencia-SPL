@@ -132,12 +132,14 @@ def regla_1_en_60():
     """El error cometido y el ángulo de cierre, que es lo que se olvida.
 
     La regla popular «dobla el error» sólo vale a mitad de tramo, y la figura
-    lo enseña con las dos distancias marcadas por separado.
+    lo enseña con las dos distancias marcadas por separado. El desvío va a la
+    derecha de la ruta, como en el Ejercicio 4.5: volando hacia el Este, la
+    derecha queda abajo.
     """
     fig, ax = lienzo(0.52)
     salida = np.array([0.0, 0.0])
     destino = np.array([8.0, 0.0])
-    posicion = np.array([4.0, 0.62])   # 4 de 8 recorridas, desviado a la izq.
+    posicion = np.array([4.0, -0.62])   # 4 de 8 recorridas, desviado a la dcha.
 
     ax.plot([salida[0], destino[0]], [salida[1], destino[1]],
             ls=(0, (6, 4)), lw=1.3, color=ESTRUCTURA, alpha=0.6, zorder=1)
@@ -150,41 +152,44 @@ def regla_1_en_60():
 
     for punto, txt, ha in ((salida, "salida", "right"), (destino, "destino", "left")):
         ax.plot(*punto, "o", ms=7, color=ESTRUCTURA, zorder=4)
-        rotulo(ax, punto + np.array([0.18 if ha == "left" else -0.18, -0.30]),
+        rotulo(ax, punto + np.array([0.18 if ha == "left" else -0.18, 0.0]),
                txt, color=ESTRUCTURA, peso="bold", ha=ha, va="center")
     ax.plot(*posicion, "o", ms=7, color=RESISTENCIA, zorder=4)
-    rotulo(ax, posicion + np.array([0.0, 0.16]), "posición real",
-           color=RESISTENCIA, peso="bold", ha="center", va="bottom")
+    rotulo(ax, posicion + np.array([0.0, -0.16]), "posición real",
+           color=RESISTENCIA, peso="bold", ha="center", va="top")
 
-    rotulo(ax, np.array([4.12, 0.31]), "desvío\n2 NM", color=ATENCION,
-           ha="left", va="center")
-    rotulo(ax, np.array([2.0, -0.26]), "recorrido 20 NM", color=RESISTENCIA,
-           ha="center", va="top")
-    rotulo(ax, np.array([6.0, -0.26]), "restante 20 NM", color=SEGURA,
-           ha="center", va="top")
+    # El rótulo del desvío, en una línea y en el hueco entre el trazo
+    # discontinuo y la línea roja, lejos de la verde.
+    rotulo(ax, np.array([3.88, -0.17]), "desvío 2 NM", color=ATENCION,
+           ha="right", va="center")
 
-    ax.annotate("", xy=(3.9, -0.16), xytext=(0.1, -0.16),
+    # Las distancias, por encima de la ruta prevista.
+    ax.annotate("", xy=(3.9, 0.17), xytext=(0.1, 0.17),
                 arrowprops=dict(arrowstyle="<->", color=RESISTENCIA, lw=1.1))
-    ax.annotate("", xy=(7.9, -0.16), xytext=(4.1, -0.16),
+    ax.annotate("", xy=(7.9, 0.17), xytext=(4.1, 0.17),
                 arrowprops=dict(arrowstyle="<->", color=SEGURA, lw=1.1))
+    rotulo(ax, np.array([2.0, 0.27]), "recorrido 20 NM", color=RESISTENCIA,
+           ha="center", va="bottom")
+    rotulo(ax, np.array([6.0, 0.27]), "restante 20 NM", color=SEGURA,
+           ha="center", va="bottom")
 
-    # Los ángulos se rotulan por encima de su lado. Nada de arcos: el desvío va
-    # exagerado en vertical —2 NM en 20 no se verían— y un arco daría a entender
+    # Los ángulos se rotulan por debajo de su lado. Nada de arcos: el desvío va
+    # exagerado en vertical (2 NM en 20 no se verían) y un arco daría a entender
     # una escala angular que la figura no tiene.
-    rotulo(ax, np.array([1.55, 0.30]), "error 6º", color=RESISTENCIA,
-           peso="bold", ha="center", va="bottom")
-    rotulo(ax, np.array([6.45, 0.30]), "cierre 6º", color=SEGURA,
-           peso="bold", ha="center", va="bottom")
+    rotulo(ax, np.array([1.15, -0.36]), "error 6º", color=RESISTENCIA,
+           peso="bold", ha="center", va="top")
+    rotulo(ax, np.array([6.85, -0.36]), "cierre 6º", color=SEGURA,
+           peso="bold", ha="center", va="top")
 
-    ax.text(0.0, -0.62,
+    ax.text(0.0, -1.20,
             "Error = desvío × 60 / recorrido.  Cierre = desvío × 60 / restante.\n"
-            "La corrección total es la suma: aquí 12º. «Doblar el error» sólo "
-            "coincide\nporque se ha recorrido justo la mitad del tramo.\n"
+            "La corrección total es la suma: aquí 12º a la izquierda. «Doblar el "
+            "error»\nsólo coincide porque se ha recorrido justo la mitad del tramo.\n"
             "El desvío va exagerado en vertical: 2 NM en 20 no se verían.",
             fontsize=MENOR, color=TEXTO, ha="left", va="top")
 
-    ax.set_xlim(-0.9, 8.9)
-    ax.set_ylim(-1.35, 1.05)
+    ax.set_xlim(-1.3, 9.3)
+    ax.set_ylim(-1.95, 0.65)
     return guardar(fig, DESTINO / "09-cap04-regla-1-en-60.png")
 
 
@@ -192,74 +197,110 @@ def regla_1_en_60():
 # cap04 — La cara del viento del computador circular
 # --------------------------------------------------------------------------
 def computador_cara_viento():
-    """Esquema didáctico, sin marcas ni logotipos: no es una foto de producto."""
-    fig, ax = lienzo(0.82)
-    centro = np.array([0.0, 0.0])
-    radio = 1.0
+    """La cara del viento como es de verdad: disco giratorio sobre una regleta.
 
-    ax.add_patch(mpatches.Circle(centro, radio, fill=False, lw=2.0,
+    Los arcos de velocidad y las radiales de deriva pertenecen a la regleta y
+    tienen su centro muy por debajo del disco, en el «cero» de velocidades: por
+    eso, al deslizarla, el ojal recorre la escala y bajo él se lee la velocidad
+    suelo. Método «marca arriba» (*wind-up*), el de los cinco pasos del capítulo,
+    con los mismos datos que el triángulo de velocidades: TC 090º, TAS 100 km/h
+    y viento 040º / 30 km/h, que dan GS 78 km/h y WCA 13º a la izquierda.
+    """
+    tc, tas, viento_de, v_viento = 90.0, 100.0, 40.0, 30.0
+    rel = math.radians(viento_de - tc)          # el viento, girado con el disco
+    dx, dy = v_viento * math.sin(rel), v_viento * math.cos(rel)
+    gs = math.sqrt(tas ** 2 - dx ** 2) - dy     # la marca cae en el arco de la TAS
+    wca = math.degrees(math.atan2(-dx, gs + dy))
+
+    fig, ax = lienzo(0.95)
+    ojal = np.array([0.0, gs])
+    marca = ojal + np.array([dx, dy])
+    radio_disco = 46.0
+
+    # La regleta: un rectángulo con los arcos de velocidad (círculos con centro
+    # en el cero, fuera de la figura) y las radiales de deriva que salen de él.
+    x0, x1, y0, y1 = -60.0, 60.0, 30.0, 140.0
+    ax.add_patch(mpatches.Rectangle((x0, y0), x1 - x0, y1 - y0, fill=True,
+                                    fc="#F4F6F9", ec=ESTRUCTURA, lw=1.4,
+                                    zorder=0))
+    t = np.linspace(-math.radians(60), math.radians(60), 600)
+    for v in range(40, 150, 10):
+        xs, ys = v * np.sin(t), v * np.cos(t)
+        dentro = (xs > x0) & (xs < x1) & (ys > y0) & (ys < y1)
+        ax.plot(xs[dentro], ys[dentro], lw=1.3 if v % 50 == 0 else 0.7,
+                color=ESTRUCTURA, alpha=0.55, zorder=1)
+        # Cada arco se rotula donde corta el borde derecho de la regleta.
+        if v > x1 and y0 < math.sqrt(v ** 2 - x1 ** 2) < y1 - 3:
+            rotulo(ax, np.array([x1 - 1.0, math.sqrt(v ** 2 - x1 ** 2) + 0.8]),
+                   f"{v}", tam=MENOR - 1, color=ESTRUCTURA, ha="right",
+                   va="bottom")
+    for d in (-20, -15, -10, -5, 5, 10, 15, 20):
+        c, sn = math.cos(math.radians(d)), math.sin(math.radians(d))
+        ax.plot([y0 / c * sn, y1 / c * sn], [y0, y1], lw=0.7, ls=(0, (4, 3)),
+                color=ESTRUCTURA, alpha=0.5, zorder=1)
+        rotulo(ax, np.array([(y1 - 7) / c * sn, y1 - 7]), f"{abs(d)}º",
+               tam=MENOR - 1, color=ESTRUCTURA, ha="center", va="center",
+               bbox=dict(boxstyle="square,pad=0.1", fc="#F4F6F9", ec="none"))
+    ax.plot([0, 0], [y0, y1], lw=1.0, color=ESTRUCTURA, alpha=0.6, zorder=1)
+    # La radial por la que pasa la marca: ahí se lee el WCA.
+    ang_marca = math.degrees(math.atan2(dx, gs + dy))   # negativa: a la izquierda
+    c, sn = math.cos(math.radians(ang_marca)), math.sin(math.radians(ang_marca))
+    ax.plot([y0 / c * sn, (y1 - 12) / c * sn], [y0, y1 - 12], lw=1.6,
+            color=ATENCION, zorder=2)
+
+    # El disco giratorio, transparente, centrado en el ojal: trayectoria al índice.
+    ax.add_patch(mpatches.Circle(ojal, radio_disco, fill=False, lw=2.0,
                                  color=ESTRUCTURA, zorder=3))
-    # Los grados van por dentro del aro: por fuera chocarían con el índice.
     for grados in range(0, 360, 30):
-        p1 = rumbo(grados, radio)
-        p2 = rumbo(grados, radio * 0.95)
-        ax.plot([p1[0], p2[0]], [p1[1], p2[1]], lw=1.0, color=ESTRUCTURA)
-        rotulo(ax, rumbo(grados, radio * 0.87), f"{grados:03d}",
-               ha="center", va="center", tam=MENOR - 1)
+        rel_g = grados - tc
+        p1 = ojal + rumbo(rel_g, radio_disco)
+        p2 = ojal + rumbo(rel_g, radio_disco - 3.0)
+        ax.plot([p1[0], p2[0]], [p1[1], p2[1]], lw=1.0, color=ESTRUCTURA,
+                zorder=3)
+        if grados != tc:
+            rotulo(ax, ojal + rumbo(rel_g, radio_disco + 4.5), f"{grados:03d}",
+                   tam=MENOR - 1, color=ESTRUCTURA, ha="center", va="center",
+                   bbox=dict(boxstyle="square,pad=0.1", fc="#F4F6F9", ec="none"))
+    ax.plot([0, 0], [gs + radio_disco, y1 + 4], lw=2.6, color=ATENCION, zorder=4)
+    rotulo(ax, np.array([0.0, y1 + 5]),
+           f"índice: la trayectoria, {tc:03.0f}º", color=ATENCION, peso="bold",
+           ha="center", va="bottom")
 
-    # Arcos de TAS: las circunferencias concéntricas de la regleta. Se rotulan
-    # hacia el suroeste, lejos de la marca del viento y de su cota.
-    for r, etq in ((0.30, "60"), (0.50, "80"), (0.70, "100")):
-        ax.add_patch(mpatches.Circle(centro, r, fill=False, lw=0.9,
-                                     color=ESTRUCTURA, alpha=0.35, zorder=2))
-        rotulo(ax, rumbo(212, r), etq, tam=MENOR - 1, color=ESTRUCTURA,
-               ha="center", va="center",
-               bbox=dict(boxstyle="square,pad=0.12", fc="#FFFFFF", ec="none"))
-    rotulo(ax, rumbo(212, 0.88) + np.array([-0.30, -0.18]),
-           "arcos de TAS (km/h)", tam=MENOR - 1,
-           color=ESTRUCTURA, ha="center", va="center",
-           bbox=dict(boxstyle="square,pad=0.12", fc="#FFFFFF", ec="none"))
-
-    # Índice superior.
-    ax.plot([0, 0], [radio, radio * 1.16], lw=2.4, color=ATENCION, zorder=4)
-    rotulo(ax, np.array([0.0, radio * 1.34]), "índice: aquí va la trayectoria",
-           color=ATENCION, peso="bold", ha="center", va="bottom")
-
-    # Ojal central, rotulado con línea de guía para no tapar los arcos.
-    ax.plot(*centro, "o", ms=8, color=ESTRUCTURA, zorder=6)
-    ax.annotate("ojal: se lee la\nvelocidad suelo",
-                xy=(0, 0), xytext=(1.32, -0.38), fontsize=MENOR,
+    # La marca del viento, trazada hacia arriba desde el ojal cuando la
+    # dirección del viento estaba en el índice; al girar el disco, gira con él.
+    ax.plot([ojal[0], marca[0]], [ojal[1], marca[1]], lw=1.6,
+            color=VIENTO, zorder=5)
+    ax.plot(*marca, "x", ms=11, mew=2.6, color=VIENTO, zorder=6)
+    ax.annotate(f"marca del viento\n{viento_de:03.0f}º / {v_viento:.0f} km/h,\n"
+                f"en el arco de\nla TAS ({tas:.0f})",
+                xy=tuple(marca), xytext=(-66, marca[1]), fontsize=MENOR,
+                color=VIENTO, fontweight="bold", ha="right", va="center",
+                arrowprops=dict(arrowstyle="-", color=VIENTO, lw=1.0), zorder=6)
+    rotulo(ax, np.array([-66, 52]), f"la marca cae en\nla radial de "
+           f"{abs(wca):.0f}º:\nWCA {abs(wca):.0f}º a la\nizquierda",
+           color=ATENCION, peso="bold", ha="right", va="center")
+    ax.plot(*ojal, "o", ms=8, color=ESTRUCTURA, zorder=6)
+    ax.annotate(f"ojal: velocidad\nsuelo, {gs:.0f} km/h",
+                xy=tuple(ojal), xytext=(66, 59), fontsize=MENOR,
                 color=ESTRUCTURA, fontweight="bold", ha="left", va="center",
                 arrowprops=dict(arrowstyle="-", color=ESTRUCTURA, lw=1.0),
                 zorder=6)
+    rotulo(ax, np.array([x1 + 6, y0 + 2]), "regleta: arcos de\nvelocidad y "
+           "radiales\nde deriva", tam=MENOR - 1, color=ESTRUCTURA,
+           ha="left", va="bottom")
 
-    # La marca del viento y su desplazamiento lateral (el WCA).
-    marca = np.array([0.26, 0.62])
-    ax.plot(*marca, "x", ms=11, mew=2.4, color=VIENTO, zorder=6)
-    ax.annotate("marca del viento",
-                xy=tuple(marca), xytext=(1.32, 0.92), fontsize=MENOR,
-                color=VIENTO, fontweight="bold", ha="left", va="center",
-                arrowprops=dict(arrowstyle="-", color=VIENTO, lw=1.0),
-                zorder=6)
-    ax.plot([0, marca[0]], [marca[1], marca[1]], lw=1.4, ls=(0, (3, 2)),
-            color=ATENCION, zorder=5)
-    ax.annotate("desplazamiento\nlateral = WCA",
-                xy=(marca[0] / 2, marca[1]), xytext=(-1.28, 0.92),
-                fontsize=MENOR, color=ATENCION, fontweight="bold",
-                ha="right", va="center",
-                arrowprops=dict(arrowstyle="-", color=ATENCION, lw=1.0),
-                zorder=6)
-
-    ax.text(-1.95, -1.32,
-            "Cara del viento (esquema). 1) La dirección del viento en el índice y se "
-            "marca\nsu intensidad desde el centro.  2) Se gira la trayectoria al "
-            "índice.\n3) Se desliza la regleta hasta que la marca caiga en el arco de "
-            "la TAS.\nSe leen la velocidad suelo bajo el ojal y el WCA en el "
-            "desplazamiento lateral.",
+    ax.text(-112, 22,
+            f"Datos del triángulo de velocidades: trayectoria {tc:03.0f}º, TAS "
+            f"{tas:.0f} km/h, viento {viento_de:03.0f}º / {v_viento:.0f} km/h.\n"
+            "1) Viento en el índice y marca de 30 hacia arriba desde el ojal.  "
+            "2) Trayectoria en el índice.\n3) Regleta hasta que la marca caiga en "
+            f"el arco 100.  4) Bajo el ojal, GS {gs:.0f} km/h; la marca,\n"
+            f"en la radial de {abs(wca):.0f}º a la izquierda: rumbo verdadero "
+            f"{tc - abs(wca):03.0f}º.",
             fontsize=MENOR, color=TEXTO, ha="left", va="top")
 
-    ax.set_xlim(-1.98, 1.98)
-    ax.set_ylim(-2.10, 1.60)
+    ax.set_xlim(-114, 114)
+    ax.set_ylim(-10, y1 + 14)
     return guardar(fig, DESTINO / "09-cap04-computador-cara-viento.png")
 
 
@@ -356,24 +397,29 @@ def tres_nortes():
         rotulo(ax, rumbo(ang, largo * 1.06), etq, color=color, peso="bold",
                ha=ha, va="bottom")
 
-    for a1, a2, radio, color, etq in (
-        (v_magnetico, v_verdadero, 0.66, SUSTENTACION, "variación 3º W"),
-        (v_brujula, v_magnetico, 0.42, RESISTENCIA, "desvío 2º W"),
+    # La variación se rotula a la derecha del norte verdadero y el desvío a la
+    # izquierda de la flecha de la brújula: así ningún texto pisa una flecha.
+    for a1, a2, radio, color, etq, punto, ha in (
+        (v_magnetico, v_verdadero, 0.66, SUSTENTACION, "variación 3º W",
+         np.array([0.06, 0.62]), "left"),
+        (v_brujula, v_magnetico, 0.42, RESISTENCIA, "desvío 2º W",
+         rumbo((v_brujula + v_magnetico) / 2, 0.42) + np.array([-0.16, 0.0]),
+         "right"),
     ):
         ax.add_patch(mpatches.Arc((0, 0), 2 * radio, 2 * radio,
                                   theta1=90 - a2, theta2=90 - a1,
                                   lw=1.8, color=color, zorder=4))
-        rotulo(ax, rumbo((a1 + a2) / 2, radio) + np.array([-0.16, 0.0]),
-               etq, color=color, peso="bold", ha="right", va="center")
+        rotulo(ax, punto, etq, color=color, peso="bold", ha=ha, va="center")
 
     ax.plot(0, 0, "o", ms=7, color=ESTRUCTURA, zorder=5)
 
     ax.text(-1.55, -0.22,
-            "Ángulos muy exagerados para que se vean: en la Península la variación "
-            "ronda\n1º-3º y el desvío no suele llegar a 5º. Al Oeste, los nortes caen "
-            "a la izquierda\ndel verdadero y los rumbos SUMAN: verdadero 100º → "
-            "magnético 103º →\nde brújula 105º. Al Este, al revés. Es la convención "
-            "(W −) / (E +) vista de frente.",
+            "Ángulos muy exagerados para que se vean. Hoy la variación en la Península "
+            "es muy\npequeña: ronda 1º W en Galicia, 0º en el oeste de la Meseta\n"
+            "y 2º E en Cataluña y Baleares; en Canarias, 2,5º-4,5º W. El desvío\n"
+            "no suele llegar a 5º. Al Oeste, los nortes caen a la izquierda del verdadero\n"
+            "y los rumbos SUMAN: verdadero 100º → magnético 103º → de brújula 105º.\n"
+            "Al Este, al revés. Es la convención (W −) / (E +).",
             fontsize=MENOR, color=TEXTO, ha="left", va="top")
 
     ax.set_xlim(-1.58, 1.58)
@@ -385,60 +431,80 @@ def tres_nortes():
 # cap05 — El cono de alcance y su deformación por el viento
 # --------------------------------------------------------------------------
 def cono_de_alcance():
-    """Cómo el viento convierte el círculo de alcance en un óvalo descentrado.
+    """El círculo de alcance con viento: el mismo radio, desplazado a favor.
 
-    Se dibuja con las cifras del capítulo: fineza 30, 1.000 m de altura,
-    TAS 90 km/h y 30 km/h de viento.
+    A TAS constante el planeo dura lo mismo en cualquier dirección (h / tasa de
+    descenso), y durante ese tiempo la masa de aire se mueve entera con el
+    viento. Los puntos alcanzables forman, por tanto, un círculo exacto del radio
+    de aire en calma, desplazado viento × tiempo. Se dibuja con las cifras del
+    capítulo: fineza 30, 1.000 m de altura, TAS 90 km/h y 30 km/h de viento.
     """
     fineza, altura, tas, viento = 30, 1000, 90.0, 30.0
     r_calma = altura * fineza / 1000.0            # 30 km
+    deriva = viento * r_calma / tas               # 10 km en los 20 min de planeo
+    lateral = math.sqrt(r_calma ** 2 - deriva ** 2)   # 28,3 km de costado
 
     fig, ax = lienzo(0.66)
     ax.add_patch(mpatches.Circle((0, 0), r_calma, fill=False, lw=1.6,
                                  ls=(0, (5, 4)), color=ESTRUCTURA, zorder=3))
-
-    # Alcance en cada dirección: el factor GS/TAS con el viento del oeste.
-    th = np.linspace(0, 2 * np.pi, 361)
-    componente = viento * np.cos(th)              # + a favor hacia el este
-    radio = r_calma * (tas + componente) / tas
-    ax.fill(radio * np.cos(th), radio * np.sin(th), color=SEGURA, alpha=0.13,
-            zorder=1)
-    ax.plot(radio * np.cos(th), radio * np.sin(th), lw=2.4, color=SEGURA,
-            zorder=4)
+    ax.add_patch(mpatches.Circle((deriva, 0), r_calma, fc=SEGURA, alpha=0.13,
+                                 ec="none", zorder=1))
+    ax.add_patch(mpatches.Circle((deriva, 0), r_calma, fill=False, lw=2.4,
+                                 color=SEGURA, zorder=4))
 
     ax.plot(0, 0, "o", ms=9, color=ESTRUCTURA, zorder=6)
     ax.annotate("posición actual,\n1.000 m sobre el campo",
-                xy=(0, 0), xytext=(6, -40), fontsize=MENOR, color=ESTRUCTURA,
+                xy=(0, 0), xytext=(46, -36), fontsize=MENOR, color=ESTRUCTURA,
                 fontweight="bold", ha="left", va="center",
                 arrowprops=dict(arrowstyle="-", color=ESTRUCTURA, lw=1.0),
                 zorder=6)
+    ax.plot(deriva, 0, "+", ms=10, mew=1.8, color=SEGURA, zorder=6)
 
     flecha(ax, (-56, 48), (18, 0), VIENTO, 2.6)
     rotulo(ax, np.array([-36, 48]), "viento 30 km/h", color=VIENTO,
            peso="bold", ha="left", va="center")
 
-    ax.annotate("", xy=(-20, 0), xytext=(0, 0),
+    ax.annotate("", xy=(-r_calma + deriva, 0), xytext=(0, 0),
                 arrowprops=dict(arrowstyle="<->", color=SEGURA, lw=1.3))
-    ax.annotate("", xy=(40, 0), xytext=(0, 0),
+    ax.annotate("", xy=(r_calma + deriva, 0), xytext=(0, 0),
                 arrowprops=dict(arrowstyle="<->", color=SEGURA, lw=1.3))
-    rotulo(ax, np.array([-10, 3.0]), "20 km contra el viento", color=SEGURA,
-           peso="bold", ha="center", va="bottom")
-    rotulo(ax, np.array([20, -3.0]), "40 km a favor", color=SEGURA,
-           peso="bold", ha="center", va="top")
-    ax.annotate("30 km en aire en calma",
-                xy=(-19.3, 23.0), xytext=(-58, 34), fontsize=MENOR,
+    ax.annotate("", xy=(0, lateral), xytext=(0, 0),
+                arrowprops=dict(arrowstyle="<->", color=SEGURA, lw=1.3))
+    ax.annotate("20 km contra\nel viento", xy=(-10, 0), xytext=(-58, -18),
+                fontsize=MENOR, color=SEGURA, fontweight="bold", ha="left",
+                va="center",
+                arrowprops=dict(arrowstyle="-", color=SEGURA, lw=1.0), zorder=6)
+    ax.annotate("40 km a favor", xy=(30, 0), xytext=(46, -12),
+                fontsize=MENOR, color=SEGURA, fontweight="bold", ha="left",
+                va="center",
+                arrowprops=dict(arrowstyle="-", color=SEGURA, lw=1.0), zorder=6)
+    ax.annotate("28,3 km\nde costado", xy=(0, lateral * 0.62), xytext=(-58, 8),
+                fontsize=MENOR, color=SEGURA, fontweight="bold", ha="left",
+                va="center",
+                arrowprops=dict(arrowstyle="-", color=SEGURA, lw=1.0), zorder=6)
+    ax.annotate("30 km en aire\nen calma",
+                xy=(-r_calma * math.cos(math.radians(30)),
+                    r_calma * math.sin(math.radians(30))),
+                xytext=(-58, 30), fontsize=MENOR,
                 color=ESTRUCTURA, fontweight="bold", ha="left", va="center",
                 arrowprops=dict(arrowstyle="-", color=ESTRUCTURA, lw=1.0),
                 zorder=6)
+    ax.annotate("con viento: el mismo\ncírculo, 10 km a favor",
+                xy=(deriva + r_calma * math.cos(math.radians(40)),
+                    r_calma * math.sin(math.radians(40))),
+                xytext=(46, 34), fontsize=MENOR, color=SEGURA,
+                fontweight="bold", ha="left", va="center",
+                arrowprops=dict(arrowstyle="-", color=SEGURA, lw=1.0), zorder=6)
 
     ax.text(-58, -52,
-            "Fineza 30 a 90 km/h de TAS. El alcance cambia en la proporción GS/TAS: el\n"
-            "círculo de aire en calma se encoge contra el viento y se estira a favor.\n"
-            "Todavía sin descontar el margen de llegada ni la fineza degradada.",
+            "Fineza 30 a 90 km/h de TAS: el planeo dura 20 min, y en ese tiempo el "
+            "aire se\ndesplaza 10 km. El círculo conserva su radio y se corre a favor "
+            "del viento:\npierdes alcance de cara y de costado, y sólo lo ganas a favor. "
+            "Todavía sin\ndescontar el margen de llegada ni la fineza degradada.",
             fontsize=MENOR, color=TEXTO, ha="left", va="top")
 
-    ax.set_xlim(-58, 58)
-    ax.set_ylim(-66, 56)
+    ax.set_xlim(-58, 80)
+    ax.set_ylim(-70, 56)
     return guardar(fig, DESTINO / "09-cap05-cono-de-alcance.png")
 
 
@@ -616,36 +682,36 @@ def triangulacion():
     def escena(cx, ang2, color, titulo, nota, semieje):
         # Dos líneas de posición que se cortan en el mismo punto.
         for ang in (0.0, ang2):
-            d = rumbo(90 - ang, 3.2)
+            d = rumbo(90 - ang, 2.5)
             ax.plot([cx - d[0], cx + d[0]], [-d[1], d[1]], lw=2.0,
                     color=ESTRUCTURA, alpha=0.75, zorder=3)
-        # Elipse de incertidumbre: se estira cuanto más abierto es el corte.
+        # Elipse de incertidumbre: se estira cuanto más agudo es el corte.
         ax.add_patch(mpatches.Ellipse((cx, 0), semieje, 0.55, angle=ang2 / 2,
                                       color=color, alpha=0.30, zorder=4))
         ax.plot(cx, 0, "o", ms=8, color=color, zorder=6)
-        rotulo(ax, np.array([cx, 2.55]), titulo, color=color, peso="bold",
+        rotulo(ax, np.array([cx, 2.80]), titulo, color=color, peso="bold",
                ha="center", va="bottom")
-        rotulo(ax, np.array([cx, -2.75]), nota, color=color, peso="bold",
+        rotulo(ax, np.array([cx, -2.80]), nota, color=color, peso="bold",
                ha="center", va="top")
 
     escena(-3.6, 80.0, SEGURA, "corte casi perpendicular",
            "posición fiable", 0.75)
-    escena(3.6, 22.0, RESISTENCIA, "corte muy abierto",
+    escena(3.6, 22.0, RESISTENCIA, "corte muy agudo",
            "posición imprecisa a lo largo de la línea", 3.10)
 
-    rotulo(ax, np.array([-6.75, 0.16]), "carretera", color=ESTRUCTURA,
+    rotulo(ax, np.array([-6.05, 0.16]), "carretera", color=ESTRUCTURA,
            ha="left", va="bottom", tam=MENOR - 1)
-    rotulo(ax, np.array([-3.30, 1.95]), "río", color=ESTRUCTURA,
+    rotulo(ax, np.array([-3.02, 1.95]), "río", color=ESTRUCTURA,
            ha="left", va="center", tam=MENOR - 1)
 
-    ax.text(-7.4, -3.55,
+    ax.text(-7.4, -3.75,
             "Dos líneas de posición fijan un punto, pero la calidad del punto depende "
             "del\nángulo con que se cortan. Busca referencias que se crucen francamente:\n"
             "dos casi paralelas dejan la duda repartida a lo largo de varios kilómetros.",
             fontsize=MENOR, color=TEXTO, ha="left", va="top")
 
     ax.set_xlim(-7.5, 7.5)
-    ax.set_ylim(-6.0, 3.6)
+    ax.set_ylim(-6.1, 3.7)
     return guardar(fig, DESTINO / "09-cap05-triangulacion.png")
 
 

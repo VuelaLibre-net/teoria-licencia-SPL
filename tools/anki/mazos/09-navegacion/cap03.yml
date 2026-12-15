@@ -50,8 +50,10 @@ tarjetas:
       separación sobre el obstáculo más alto de ese cuadrante** (2000 ft en alta
       montaña).
 
-      Es tu red de seguridad si pierdes visibilidad o navegas sobre relieve.
-    etiquetas: [Normativa]
+      Es tu red de seguridad si pierdes visibilidad o navegas sobre relieve. No
+      es un mínimo legal: las alturas mínimas del VFR son las de SERA (500 ft
+      sobre el terreno, 1.000 ft sobre poblaciones).
+    etiquetas: [Seguridad]
 
   - id: ama-es-altitud
     tipo: basica
@@ -66,6 +68,14 @@ tarjetas:
     texto: |
       En la carta, las zonas **P** son {{c1::prohibidas}}, las **R**
       {{c1::restringidas}} y las **D** {{c1::peligrosas}}.
+
+  - id: puntos-notificacion-vfr
+    tipo: basica
+    anverso: En la carta VFR, ¿qué indica un **triángulo** junto a un nombre?
+    reverso: |
+      **Un punto de notificación VFR: relleno, obligatorio; hueco, a petición.**
+
+      Es donde te pedirán que llames al entrar o salir de una zona controlada.
 
   - id: tendidos-y-eolicos
     tipo: basica

@@ -47,14 +47,15 @@ tarjetas:
     tipo: basica
     anverso: ¿Cómo y dónde se lleva el transpondedor si está instalado y operativo?
     reverso: |
-      **Encendido y en modo ALT** (transmisión de altitud).
+      **Encendido durante todo el vuelo y en modo ALT** (transmisión de
+      altitud): lo exige SERA.
 
-      Es obligatorio en las **TMZ** y donde lo exijan la clase de espacio aéreo
-      o el AIP-España (**ENR 1.6**): clases A y C lo requieren, y la D
-      generalmente. Apagarlo por batería sólo cabe como decisión deliberada
-      fuera de esos espacios; nunca en TMZ, espacio controlado o tráfico
-      intenso.
-    etiquetas: [Seguridad]
+      Sólo una aeronave sin suministro eléctrico suficiente puede apagarlo, y
+      sólo fuera de las zonas obligatorias. En España es obligatorio, sea cual
+      sea la clase de espacio, a **FL145 o más**, dentro de **siete TMA**
+      (Madrid, Zaragoza, Sevilla, Barcelona, Palma, Valencia y Canarias) y en
+      las **TMZ** (AIP, ENR 1.6).
+    etiquetas: [Normativa]
 
   - id: cuando-es-obligatorio-el-fpl
     tipo: basica
@@ -69,17 +70,44 @@ tarjetas:
       autorización. Sí lo hacen una FPMZ (plan), una RMZ (radio) o una TMZ
       (transpondedor).
 
-      *Fundamento: SERA.4001 b).*
+      *Fundamento: SERA.4001(b).*
     etiquetas: [Normativa]
+
+  - id: ident-solo-si-lo-piden
+    tipo: basica
+    anverso: ¿Cuándo se activa la función **IDENT** del transpondedor?
+    reverso: |
+      **Sólo cuando lo pide el control** (SERA.13001(b)).
+
+      Hace destacar tu eco en la pantalla para que te identifique.
+    etiquetas: [Normativa]
+
+  - id: dla-umbrales-vfr
+    tipo: basica
+    anverso: ¿Cuándo hay que mandar un **DLA** en un plan de vuelo VFR?
+    reverso: |
+      **Con más de 30 minutos de retraso sobre la EOBT si el vuelo es
+      controlado, o más de 60 si no lo es.**
+
+      Si no se manda, el plan se cancela automáticamente (AIP, ENR 1.10).
+
+  - id: afil-antelacion
+    tipo: basica
+    anverso: ¿Qué es un **AFIL** y con qué antelación se presenta?
+    reverso: |
+      **Un plan de vuelo presentado en vuelo, por radio.**
+
+      Es excepcional, y la dependencia debe recibirlo al menos **10 minutos**
+      antes de que llegues al punto de entrada en el área de control.
 
   - id: cerrar-el-plan-de-vuelo
     tipo: basica
     anverso: ¿Qué hay que hacer al llegar si presentaste plan de vuelo?
     reverso: |
-      **Notificar la llegada a la dependencia ATS del destino cuanto antes, para
-      cerrarlo.**
+      **Notificar la llegada (ARR) a la dependencia ATS del destino cuanto
+      antes, para cerrarlo.**
 
-      Si no, se activan innecesariamente los servicios de búsqueda y rescate
+      Si no, se activan innecesariamente los servicios de búsqueda y salvamento
       (SAR).
     etiquetas: [Normativa]
 
@@ -99,7 +127,7 @@ tarjetas:
       * **E**: ni autorización ni radio; sólo información de tráfico si la hay.
       * **G**: sólo servicio de información de vuelo.
 
-      *Fundamento: SERA.8001.*
+      *Fundamento: SERA.6001 y apéndice 4.*
     etiquetas: [Normativa]
 
   - id: separacion-al-vfr
@@ -115,8 +143,9 @@ tarjetas:
     tipo: basica
     anverso: ¿Cuáles son las **fuentes oficiales** para NOTAM, plan de vuelo y cartas?
     reverso: |
-      **NOTAM y plan de vuelo, en Insignia VFR de ENAIRE; las cartas, en el
-      AIP.**
+      **NOTAM (PIB) y plan de vuelo, en ICARO de ENAIRE o en la Oficina ARO;
+      las cartas, en el AIP y en el visor Insignia VFR.** La meteorología
+      oficial es la de AEMET (AMA).
 
       Las aplicaciones de planificación no son fuente oficial: procesan datos
       con su propio calendario y no responden de lo que muestran. Úsalas para
