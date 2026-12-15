@@ -130,6 +130,10 @@ rompe la compilación.
   Capítulo 6: la lista de constelaciones salía pegada al párrafo, por la misma falta de línea en
   blanco; «PDA o tablet» pasa a «ordenador de planeo o tableta»; *loggers* y *backup* en cursiva;
   WGS-84 con guion; comillas españolas y rayas a paréntesis.
+  Capítulo 7: el recuadro del plan de vuelo, en lista y en tres párrafos, con SERA.4001(b) en nota;
+  «DEBES» y «ES OBLIGATORIO» en minúscula; «búsqueda y salvamento», como en el resto de la
+  colección; una viñeta de la entrada salía fuera del recuadro por un «>» que faltaba; el apartado
+  «Operando en espacios especiales» pasa a «Espacios aéreos especiales».
 * **Reconocimientos (preliminares)** — se explica qué significa la marca ✓: quien la lleva ha
   revisado el libro con criterio de instructor, lo que no certifica cada afirmación técnica ni
   normativa. La frase de los autores de los manuales clásicos se separa de la lista de revisores.

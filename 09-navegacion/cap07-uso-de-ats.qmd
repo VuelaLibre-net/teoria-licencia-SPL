@@ -9,35 +9,35 @@
 > * **ATC frente a FIS**: quién da órdenes obligatorias y quién facilita información.
 > * **El transpondedor**: los códigos squawk y cuándo es obligatorio llevarlo encendido.
 > * **El plan de vuelo (FPL)**: cuándo es obligatorio, dónde se presenta, su ciclo de vida y por qué hay que cerrarlo al aterrizar.
-* **Los NOTAM y las fuentes oficiales**: dónde se consultan de verdad, y por qué las aplicaciones que todos usamos no valen para eso.
+> * **Los NOTAM y las fuentes oficiales**: dónde se consultan de verdad, y por qué las aplicaciones que todos usamos no valen para eso.
 > * **Los espacios aéreos especiales**: qué te exigen y qué servicios recibes en cada clase.
 
-## ATC vs. FIS: ¿quién es quién?
+## ATC y FIS: ¿quién es quién?
 
-Conviene tener clara la diferencia entre "el control" y "la información":
+Conviene tener clara la diferencia entre «el control» y «la información»:
 
-* **ATC (Control de Tránsito Aéreo)**: Su función es separar tráficos mediante instrucciones obligatorias. Interactuarás con ellos en aeródromos controlados y espacios aéreos de clase C y D.
-* **FIS (Servicio de Información de Vuelo)**: No dan órdenes, sino información útil (meteorología, tráficos conocidos, estado de aeródromos). En España, gran parte de nuestros vuelos de distancia se realizan bajo la vigilancia de un centro FIS.
+* **ATC (Control de Tránsito Aéreo)**: su función es separar tráficos mediante instrucciones obligatorias. Interactuarás con ellos en aeródromos controlados y espacios aéreos de clase C y D.
+* **FIS (Servicio de Información de Vuelo)**: no da órdenes, sino información útil (meteorología, tráficos conocidos, estado de aeródromos). En España, gran parte de nuestros vuelos de distancia se hacen bajo la vigilancia de un centro FIS.
 
 En aeródromos no controlados puedes contar con algún servicio de información, pero el PIC es el responsable directo de todas las decisiones (@fig-09-cap07-control-aereo).
 
 ::: {.callout-note title="Airmanship"}
-Llamar a los servicios FIS (como Madrid o Barcelona Información) es una excelente práctica. Además de darte tranquilidad, si tienes que realizar un aterrizaje en campo, ellos sabrán tu última posición conocida y podrán coordinar ayuda si fuera necesario.
+Llamar a los servicios FIS (como Madrid o Barcelona Información) es muy buena práctica. Además de darte tranquilidad, si tienes que aterrizar en campo, ellos sabrán tu última posición conocida y podrán coordinar ayuda si fuera necesario.
 :::
 
 ## El transpondedor: hazte visible
 
-El transpondedor es el equipo que permite a los radares del ATC "verte" e identificar tu altitud.
+El transpondedor es el equipo que permite a los radares del ATC «verte» e identificar tu altitud.
 
-* **Squawk 7000**: Es el código estándar para vuelos VFR en España.
-* **7700**: Emergencia general.
-* **7600**: Fallo de radio.
-* **7500**: Interferencia ilícita (secuestro).
+* **Squawk 7000**: el código estándar para vuelos VFR en España.
+* **7700**: emergencia general.
+* **7600**: fallo de radio.
+* **7500**: interferencia ilícita (secuestro).
 
 La regla de uso es sencilla: **vuelas con 7000 salvo que el control te asigne un código concreto**, y en cuanto termina el servicio que motivó esa asignación vuelves a 7000. Los tres códigos de emergencia se seleccionan sin pedir permiso a nadie y sin esperar a que la situación empeore. El botón **IDENT**, en cambio, sólo se pulsa cuando el control te lo pide^[Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.13001(b).]: hace destacar tu eco en la pantalla para que te identifique.
 
 ::: {.callout-warning title="Seguridad"}
-Al girar las ruedas del transpondedor para poner un código, se pasa físicamente por códigos intermedios. Si estás poniendo, por ejemplo, un 7501 asignado, en el camino puedes emitir durante un instante un **7500** —interferencia ilícita— y disparar un aviso en el centro de control. Cambia el código **con decisión y sin detenerte**, o usa la posición de espera si tu equipo la tiene.
+Al girar las ruedas del transpondedor para poner un código, se pasa físicamente por códigos intermedios. Si estás poniendo, por ejemplo, un 7501 asignado, en el camino puedes emitir durante un instante un **7500** (interferencia ilícita) y disparar un aviso en el centro de control. Cambia el código **con decisión y sin detenerte**, o usa la posición de espera si tu equipo la tiene.
 :::
 
 ::: {.callout-important title="Normativa"}
@@ -54,10 +54,20 @@ Son los mismos tres casos del **Libro 1 — Derecho Aéreo y Procedimientos de C
 
 ## El plan de vuelo (FPL)
 
-El Plan de Vuelo (FPL) es tu contrato de seguridad con el sistema. En él indicas quién eres, qué planeador vuelas, tu ruta y cuánta autonomía tienes.
+El plan de vuelo (FPL) es tu contrato de seguridad con el sistema. En él indicas quién eres, qué planeador vuelas, tu ruta y cuánta autonomía tienes.
 
 ::: {.callout-important title="Normativa"}
-Según el reglamento **SERA** (SERA.4001 b)), es obligatorio presentar un FPL si vas a cruzar fronteras, si se te presta servicio de control de tránsito aéreo (clases C y D, porque la B no se usa en España), si despegas o aterrizas en un aeródromo controlado, si vuelas de noche y sales de las inmediaciones del aeródromo, o si entras en zonas o rutas que la autoridad haya designado para ello. Ojo con la clase E: es espacio controlado, pero al VFR no se le presta servicio de control, así que la clase por sí sola no le exige plan de vuelo, radio ni autorización. Sí lo hacen una zona de presentación obligatoria de plan de vuelo (FPMZ), una RMZ (radio) o una TMZ (transpondedor). Y lo más importante de todo: si presentaste plan, **DEBES notificar tu llegada** para cerrarlo. Si no lo haces, se activarán los servicios de búsqueda y rescate (SAR) innecesariamente.
+Según **SERA**, hay que presentar un FPL^[SERA.4001(b).] si:
+
+* vas a cruzar fronteras;
+* se te presta servicio de control de tránsito aéreo (clases C y D, porque la B no se usa en España);
+* despegas o aterrizas en un aeródromo controlado;
+* vuelas de noche y sales de las inmediaciones del aeródromo;
+* entras en zonas o rutas que la autoridad haya designado para ello.
+
+Ojo con la clase E: es espacio controlado, pero al VFR no se le presta servicio de control, así que la clase por sí sola no le exige plan de vuelo, radio ni autorización. Sí lo hacen una zona de presentación obligatoria de plan de vuelo (FPMZ), una RMZ (radio) o una TMZ (transpondedor).
+
+Y lo más importante: si presentaste plan, **tienes que notificar tu llegada** para cerrarlo. Si no lo haces, se activarán sin necesidad los servicios de búsqueda y salvamento (SAR).
 :::
 
 ### Dónde se consultan los NOTAM y se presenta el plan
@@ -71,26 +81,26 @@ En España las fuentes oficiales son de ENAIRE y de AEMET, y cada una sirve para
 * **AEMET**, con su Autoservicio Meteorológico Aeronáutico (AMA): la meteorología aeronáutica oficial, que se estudia en el Libro 3.
 
 ::: {.callout-important title="Normativa"}
-Circulan varias aplicaciones de planificación que casi todo el mundo usa y que están muy bien para preparar el vuelo. **Ninguna de ellas es fuente oficial.** Consultan datos que ellas mismas procesan, con su propio calendario de actualización, y no responden de lo que muestran. La consulta que cuenta —y la que se te exigirá si algo sale mal— es la de las fuentes oficiales: el AIP, ICARO y AEMET. Usa la aplicación que quieras para volar cómodo; comprueba en la oficial antes de despegar.
+Circulan varias aplicaciones de planificación que casi todo el mundo usa y que están muy bien para preparar el vuelo. **Ninguna de ellas es fuente oficial.** Consultan datos que ellas mismas procesan, con su propio calendario de actualización, y no responden de lo que muestran. La consulta que cuenta, y la que se te exigirá si algo sale mal, es la de las fuentes oficiales: el AIP, ICARO y AEMET. Usa la aplicación que quieras para volar cómodo; comprueba en la oficial antes de despegar.
 :::
 
-El plan no es un papel que se entrega y se olvida. Tiene un ciclo de vida con cuatro mensajes asociados que comunicas a la misma dependencia donde lo presentaste: **DEP** (salida), **DLA** (demora), **CHG** (cambio) y **CNL** (cancelación). Y lo cierra un quinto, el aviso de llegada (**ARR**), que das al aterrizar. Según el AIP, un FPL VFR debe presentarse con cierta antelación a la EOBT (hora estimada fuera de calzos): al menos **60 minutos antes** si solicitas servicio de control, o antes de la salida si solo pides información de vuelo y alerta. Si te retrasas más de **30 minutos** sobre la EOBT en un vuelo VFR controlado, o más de **60** en uno no controlado, hay que mandar un DLA; si no, el plan se cancela solo.
+El plan no es un papel que se entrega y se olvida. Tiene un ciclo de vida con cuatro mensajes asociados que comunicas a la misma dependencia donde lo presentaste: **DEP** (salida), **DLA** (demora), **CHG** (cambio) y **CNL** (cancelación). Y lo cierra un quinto, el aviso de llegada (**ARR**), que das al aterrizar. Según el AIP, un FPL VFR debe presentarse con cierta antelación a la EOBT (hora estimada fuera de calzos): al menos **60 minutos antes** si solicitas servicio de control, o antes de la salida si sólo pides información de vuelo y alerta. Si te retrasas más de **30 minutos** sobre la EOBT en un vuelo VFR controlado, o más de **60** en uno no controlado, hay que mandar un DLA; si no, el plan se cancela solo.
 
 En casos excepcionales, el plan se puede presentar ya en vuelo por radio (**AFIL**), de modo que la dependencia lo reciba al menos **10 minutos** antes de que llegues al punto de entrada en el área de control.
 
 ![La torre de un aeródromo no quiere decir que sea controlado: Fuentemilanos, en Segovia, tiene torre y es un aeródromo de vuelo sin motor sin servicio de control](imagenes/09-cap07-atc.jpg){#fig-09-cap07-control-aereo fig-alt="Torre del aeródromo de Fuentemilanos, con su nombre en grande, vista tras la deriva de un planeador Grob del Aeroclub Fuentemilanos; junto a los hangares, varias personas preparan el vuelo."}
 
-## Operando en espacios especiales
+## Espacios aéreos especiales
 
 No todas las zonas del cielo son iguales:
 
-* **Clase G (Espacio fuera de control)**: Puedes volar libremente bajo reglas VFR sin radio obligatoria (aunque muy recomendada). Recibes servicio de información de vuelo (FIS).
-* **Clase E**: Controlado, pero el VFR **no** necesita autorización ni radio obligatoria; recibes información de tráfico en la medida de lo posible.
-* **Clases C y D (Espacio Controlado)**: **OBLIGATORIO** contacto radio y autorización previa del ATC para entrar. En clase C, además, el control separa tu VFR del tráfico IFR; en clase D nadie te separa: solo recibes información de tráfico, y ver y evitar sigue siendo cosa tuya.
-* **Zonas Prohibidas/Restringidas (P/R)**: Evítalas a menos que tengas una autorización específica. Un "salto" de un segundo en una zona Prohibida puede acarrear sanciones graves.
+* **Clase G (espacio no controlado)**: puedes volar libremente bajo reglas VFR sin radio obligatoria (aunque muy recomendada). Recibes servicio de información de vuelo (FIS).
+* **Clase E**: controlado, pero el VFR **no** necesita autorización ni radio obligatoria; recibes información de tráfico en la medida de lo posible.
+* **Clases C y D (espacio controlado)**: contacto radio **obligatorio** y autorización previa del ATC para entrar. En clase C, además, el control separa tu VFR del tráfico IFR; en clase D nadie te separa: sólo recibes información de tráfico, y ver y evitar sigue siendo cosa tuya.
+* **Zonas prohibidas o restringidas (P/R)**: evítalas a menos que tengas una autorización específica. Un «salto» de un segundo en una zona prohibida puede acarrear sanciones graves.
 
 ::: {.callout-important title="Normativa"}
-Resumen de servicios al VFR según **SERA**^[SERA.6001 y apéndice 4.]: en **C y D** hay autorización ATC y radio obligatoria; en **E** ni autorización ni radio (solo información de tráfico si la hay); en **G** solo servicio de información de vuelo (la B y la F no se usan en España). El límite de 250 kt IAS por debajo de FL100 que SERA fija para el VFR en todas ellas no te afecta: ningún planeador llega a esa velocidad. Saber qué te van a dar —y qué te van a exigir— en cada clase es parte de la planificación.
+Resumen de servicios al VFR según **SERA**^[SERA.6001 y apéndice 4.]: en **C y D** hay autorización ATC y radio obligatoria; en **E** ni autorización ni radio (sólo información de tráfico si la hay); en **G** sólo servicio de información de vuelo (la B y la F no se usan en España). El límite de 250 kt IAS por debajo de FL100 que SERA fija para el VFR en todas ellas no te afecta: ningún planeador llega a esa velocidad. Saber qué te van a dar, y qué te van a exigir, en cada clase es parte de la planificación.
 :::
 
 La @tbl-09-cap07-clases-espacio lo pone en la forma en que se consulta mientras se prepara una ruta:
@@ -104,7 +114,7 @@ La @tbl-09-cap07-clases-espacio lo pone en la forma en que se consulta mientras 
 | **G** | No | No obligatoria | Nadie | Servicio de información de vuelo (FIS) si lo pides |
 : Qué te exigen y qué te dan en cada clase de espacio aéreo, volando VFR en planeador {#tbl-09-cap07-clases-espacio}
 
-Las dos columnas centrales son las que condicionan la ruta —si no llevas radio, la C y la D quedan fuera— y la cuarta es la que se malinterpreta más a menudo. **La separación entre VFR e IFR sólo existe en clase C.** En clase D tienes que pedir autorización, hablar por radio y recibir información de tráfico, y aun así **nadie te separa de nada**: ver y evitar sigue siendo tuyo. La misma tabla está en el **Libro 1 — Derecho Aéreo y Procedimientos de Control de Tránsito Aéreo (ATC)**, capítulo 7, junto a las zonas RMZ y TMZ y los casos en que el transpondedor es obligatorio.
+Las dos columnas centrales son las que condicionan la ruta (si no llevas radio, la C y la D quedan fuera), y la cuarta es la que se malinterpreta más a menudo. **La separación entre VFR e IFR sólo existe en clase C.** En clase D tienes que pedir autorización, hablar por radio y recibir información de tráfico, y aun así **nadie te separa de nada**: ver y evitar sigue siendo tuyo. La misma tabla está en el **Libro 1 — Derecho Aéreo y Procedimientos de Control de Tránsito Aéreo (ATC)**, capítulo 7, junto a las zonas RMZ y TMZ y los casos en que el transpondedor es obligatorio.
 
 ::: {.ejercicio}
 **Ejercicio 7.1 — ¿Por dónde paso?**
@@ -143,10 +153,10 @@ Es decir, una hora antes de mover el planeador. Y si al final se retrasa la sali
 ::: {.postit}
 **Resumen del capítulo: uso de los ATS**
 
-* **Dependencias**: El ATC (Control) gestiona aeródromos y espacios controlados. El FIS (Información) te ayuda en ruta con meteo y tráfico. Mantén contacto con FIS cuando sea posible; es una capa extra de seguridad.
-* **Transpondedor**: Es tu visibilidad para el radar. En VFR pon 7000; IDENT, sólo cuando te lo pidan. Si tienes una emergencia: 7700. Si pierdes la radio: 7600. Si está operativo, la norma obliga a llevarlo encendido y en ALT; sólo un planeador sin suministro eléctrico suficiente puede apagarlo, y sólo fuera de las zonas obligatorias. En España es obligatorio a FL145 o más, en siete TMA y en las TMZ, sea cual sea la clase de espacio.
-* **Plan de Vuelo**: Fundamental para que te busquen si no llegas. Se activa al despegar y **ES OBLIGATORIO notificar tu llegada** (ARR) a la dependencia ATS del aeródromo de destino tan pronto como sea posible (SERA). Con más de 30 minutos de retraso sobre la EOBT (60 si el vuelo VFR no es controlado), manda un DLA o el plan se cancela solo.
-* **Espacios Aéreos**: Conoce dónde estás. En Clase C o D necesitas autorización radio. En Clase G eres libre, pero el FIS sigue estando ahí para ayudarte.
+* **Dependencias**: el ATC (control) gestiona aeródromos y espacios controlados. El FIS (información) te ayuda en ruta con meteorología y tráfico. Mantén contacto con FIS cuando sea posible; es una capa extra de seguridad.
+* **Transpondedor**: es tu visibilidad para el radar. En VFR pon 7000; IDENT, sólo cuando te lo pidan. Si tienes una emergencia: 7700. Si pierdes la radio: 7600. Si está operativo, la norma obliga a llevarlo encendido y en ALT; sólo un planeador sin suministro eléctrico suficiente puede apagarlo, y sólo fuera de las zonas obligatorias. En España es obligatorio a FL145 o más, en siete TMA y en las TMZ, sea cual sea la clase de espacio.
+* **Plan de vuelo**: fundamental para que te busquen si no llegas. Se activa al despegar y **es obligatorio notificar tu llegada** (ARR) a la dependencia ATS del aeródromo de destino tan pronto como sea posible (SERA). Con más de 30 minutos de retraso sobre la EOBT (60 si el vuelo VFR no es controlado), manda un DLA o el plan se cancela solo.
+* **Espacios aéreos**: conoce dónde estás. En clase C o D necesitas autorización y radio. En clase G eres libre, pero el FIS sigue estando ahí para ayudarte.
 * **Separación al VFR**: sólo en **clase C**, y sólo respecto al IFR. En clase D pides autorización, hablas por radio y recibes información de tráfico, pero **nadie te separa**.
 * **El reloj del FPL**: la EOBT va en **UTC**, y la antelación de presentación se cuenta sobre ella. Local a Zulu, **se resta** (−1 en invierno, −2 en verano en la Península).
 * **Fuentes oficiales**: los NOTAM (PIB) y el plan de vuelo, en **ICARO** de ENAIRE o en la Oficina ARO; las cartas, en el AIP y en el visor **Insignia VFR**; la meteorología, en **AEMET** (AMA). Las aplicaciones de planificación que todos usamos sirven para volar cómodo, **no** para dar por consultado el briefing.
