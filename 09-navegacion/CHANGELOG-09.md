@@ -124,6 +124,9 @@ rompe la compilación.
   Capítulo 4: «La Fórmula Mágica» del resumen pasa a «La cadena de rumbos» y «Regla del 60» a
   «Regla del 1 en 60»; las fórmulas de la regla llevan «Desvío» con tilde; minúsculas en deriva,
   variación, desvío y rumbos; términos ingleses en cursiva y rayas sueltas a comas o paréntesis.
+  Capítulo 5: dos líneas casi paralelas se cortan en un ángulo muy agudo, no «muy abierto», en el
+  texto, el pie y la figura de la triangulación; el resumen deja de gritar en mayúsculas; *handrails*
+  y *uncertainty of position* en cursiva; comillas españolas y rayas a comas o paréntesis.
 * **Reconocimientos (preliminares)** — se explica qué significa la marca ✓: quien la lleva ha
   revisado el libro con criterio de instructor, lo que no certifica cada afirmación técnica ni
   normativa. La frase de los autores de los manuales clásicos se separa de la lista de revisores.

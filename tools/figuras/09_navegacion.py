@@ -685,7 +685,7 @@ def triangulacion():
             d = rumbo(90 - ang, 2.5)
             ax.plot([cx - d[0], cx + d[0]], [-d[1], d[1]], lw=2.0,
                     color=ESTRUCTURA, alpha=0.75, zorder=3)
-        # Elipse de incertidumbre: se estira cuanto más abierto es el corte.
+        # Elipse de incertidumbre: se estira cuanto más agudo es el corte.
         ax.add_patch(mpatches.Ellipse((cx, 0), semieje, 0.55, angle=ang2 / 2,
                                       color=color, alpha=0.30, zorder=4))
         ax.plot(cx, 0, "o", ms=8, color=color, zorder=6)
@@ -696,7 +696,7 @@ def triangulacion():
 
     escena(-3.6, 80.0, SEGURA, "corte casi perpendicular",
            "posición fiable", 0.75)
-    escena(3.6, 22.0, RESISTENCIA, "corte muy abierto",
+    escena(3.6, 22.0, RESISTENCIA, "corte muy agudo",
            "posición imprecisa a lo largo de la línea", 3.10)
 
     rotulo(ax, np.array([-6.05, 0.16]), "carretera", color=ESTRUCTURA,
