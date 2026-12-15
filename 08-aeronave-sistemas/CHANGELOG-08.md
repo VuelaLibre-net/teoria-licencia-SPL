@@ -207,6 +207,9 @@ rompe la compilación.
   Capítulo 13: títulos de sección sin frases hechas, *bail-out* y *rigger* en cursiva y los
   intervalos con «a». Capítulo 14: el recuadro del oxígeno, con SAO.OP.150 y su AMC1 en notas y
   sin códigos en el texto ni en el resumen; siglas en redonda y su desarrollo inglés en cursiva.
+  Glosario: términos ingleses en cursiva en los rótulos propios del libro y unidades con espacio
+  en el factor de carga. Apéndice: los títulos ingleses del syllabus en cursiva, como en los
+  capítulos, y la frase final más llana.
 
 ## [1.0-rc.2] — 21 de noviembre de 2026
 
