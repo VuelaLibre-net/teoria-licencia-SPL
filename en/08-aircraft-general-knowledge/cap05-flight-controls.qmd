@@ -1,11 +1,9 @@
 ---
 origen: 08-aeronave-sistemas/cap05-mandos-de-vuelo.qmd
-origen-commit: 2375434
+origen-commit: 0f374aa
 ---
 
 # Flight controls
-
-
 
 > Between your hand and the aileron there are several metres of push-rods, rod ends and cables. Knowing that path is what lets you spot on the ground the play, the chafing or the reversed control that in flight could no longer be put right.
 >
@@ -15,8 +13,8 @@ origen-commit: 2375434
 >
 > * **The primary controls**: ailerons, elevator and rudder, and how movement is transmitted (push-rods and cables).
 > * **The airbrakes**: the blue lever and its effect on the glide path.
-> * **Flaps**: positive and negative settings on performance sailplanes.
-> * **The trim**: spring or tab, and why it saves you so much work.
+> * **Flaps**: positive and negative settings, mainly on performance sailplanes.
+> * **The trim**: spring or tab, and what it is for.
 > * **The full and free, correct-sense control check** before every take-off.
 
 You fly a sailplane with your fingertips. Precise controls let you centre a narrow thermal or nail an approach. And if you understand how your movement travels from the cockpit to the control surfaces, you can catch a fault before take-off.
@@ -27,40 +25,46 @@ They control the sailplane about its three axes:
 
 * **Ailerons**: control roll (longitudinal axis). They move asymmetrically (one up, the other down) to bank the sailplane.
 * **Elevator**: controls pitch (lateral axis). When you pull back on the stick, the elevator goes up, the tail goes down and the nose rises.
-* **Rudder**: controls yaw (normal axis) through the pedals. You need it to coordinate turns and to counter the adverse yaw from the ailerons.
+* **Rudder**: controls yaw (normal axis) through the pedals. It is used to coordinate turns and to counter the adverse yaw from the ailerons.
 
 Most modern sailplanes use rigid push-rods for the elevator and ailerons, because they are precise and free of play, while the rudder is usually worked by high-strength steel cables.
 
+In the pre-flight inspection, look at whatever you can see of that path. On the push-rods and their rod ends, check that there is no play: move the surface by hand and the stick should follow it without slack. On the cables, check that they are under tension and not frayed, above all where they run over pulleys and through guides. And always check that each surface moves in the correct sense.
+
 ## Airbrakes
 
-The blue lever in the cockpit operates the airbrakes. Their job is to spoil part of the lift and increase drag, which lets you vary the glide angle without having to change your speed much.
+The blue lever in the cockpit operates the airbrakes. Their job is to spoil part of the lift and increase drag, which lets you vary the glide angle without having to change your speed much (@fig-08-cap05-8-5-3-1-el-aerofreno).
 
-![Airbrakes extended](imagenes/08-cap05-8-5-3-1-el-aerofreno.png){#fig-08-cap05-8-5-3-1-el-aerofreno}
+![Airbrakes extended](imagenes/08-cap05-8-5-3-1-el-aerofreno.png){#fig-08-cap05-8-5-3-1-el-aerofreno fig-alt="Close-up of the white wing of a sailplane, with the orange airbrake paddle raised above the upper surface."}
 
 ::: {.callout-note title="Airmanship"}
-When the airbrakes are opened, most sailplanes drop the nose slightly or vibrate a little. Anticipate it and correct the change of attitude with the elevator so as not to lose your approach speed.
+When the airbrakes are opened, most sailplanes drop the nose slightly or vibrate a little. Anticipate it and correct the change of attitude with the elevator so as not to lose your approach speed. Bear in mind, too, that with the airbrakes out the stalling speed rises a little: do not cut your speed fine on final approach.
 :::
 
 ## Flaps
 
-On competition sailplanes and performance two-seaters, flaps change the camber of the wing:
+On competition sailplanes and performance two-seaters, flaps change the camber of the wing. Some training sailplanes, such as the L-13 Blaník, and many motor gliders also have flaps, for landing only. They take up the inner part of the trailing edge, between the fuselage and the ailerons (@fig-08-cap05-8-5-3-2-flaps):
 
 * **Positive settings**: increase lift; good for circling in slow thermals and for landing.
 * **Negative settings**: reduce camber and drag; they let you cruise between thermals with minimum loss of height.
 
-![Flaps](imagenes/08-cap05-8-5-3-2-flaps.png){#fig-08-cap05-8-5-3-2-flaps}
+![Plan view of a sailplane with flaps: the flaps take up the inner part of the trailing edge and the ailerons the outer part; at the tail, the elevator with its trim tabs. *(FIX: one of the two “ALERÓN” arrows points at the outer end of the flap; they must point at the ailerons only. The airbrakes drawn on the upper surface are not labelled. The labels are in Spanish.)*](imagenes/08-cap05-8-5-3-2-flaps.png){#fig-08-cap05-8-5-3-2-flaps fig-alt="Plan drawing of a sailplane seen from above. On the trailing edge of each wing, a dark blue strip next to the fuselage labelled flaps and, towards the tip, the aileron, marked with two arrows. On each wing there is an unlabelled rectangle, the airbrake. At the tail, the elevator with two small trim tabs." .corregir}
 
 ## The trim
 
-The green lever, or the electric button that takes the load off the stick, saves you a lot of work. The trim does not “fly” the aircraft: it relieves the pressure you would otherwise have to hold on the elevator to keep a given speed.
+The green lever, or the electric button that takes the load off the stick, operates the trim and is your best ally. The trim does not “fly” the sailplane: it relieves the pressure you would otherwise have to hold on the elevator to keep a given speed.
 
 * **Spring trim**: the most common; springs “hold” the stick in the chosen position.
-* **Trim tab**: a small surface on the trailing edge of the elevator that moves the opposite way.
+* **Trim tab**: a small surface on the trailing edge of the elevator that moves the opposite way (@fig-08-cap05-8-5-3-2-el-compensador-trim-tab-en-ingle).
 
-![The trim](imagenes/08-cap05-8-5-3-2-el-compensador-trim-tab-en-ingle.png){#fig-08-cap05-8-5-3-2-el-compensador-trim-tab-en-ingle width="50%"}
+![The trim](imagenes/08-cap05-8-5-3-2-el-compensador-trim-tab-en-ingle.png){#fig-08-cap05-8-5-3-2-el-compensador-trim-tab-en-ingle width="50%" fig-alt="Tip of the tailplane of a Grob, with the small trim tab on the trailing edge of the elevator and, below, the fin painted in red and white stripes."}
 
 ::: {.callout-note title="Airmanship"}
-The cockpit controls follow a colour code. It is **a certification requirement, not a custom**: CS 22.780 sets it, and CS 22.1555 requires the controls to be marked according to it. **Blue** for the airbrakes, **green** for the trim, **yellow** for the tow cable release and **red** for the canopy jettison (white is for normal canopy opening, and if a single handle does both, red takes precedence). The standard also **reserves** those two colours: no other control in the cockpit may be yellow or red, which is why your eye can trust them. Find them in every sailplane before you fly.
+The colours of the cockpit controls are not a custom: certification requires them.^[EASA Certification Specifications CS-22, CS 22.780; the requirement to mark them, CS 22.1555.] **Blue** for the airbrakes, **green** for the trim, **yellow** for the tow cable release and **red** for the canopy jettison.
+
+White is for normal canopy opening, and if a single handle does both, red takes precedence. When the canopy is jettisoned with two handles and one of them also opens it normally, that one is white with a red ring or band.^[AMC 22.780.] The standard also reserves yellow and red: no other control in the cockpit may carry them, which is why your eye can trust them.
+
+It also sets the hand: the release and the airbrakes are operated with the left hand (in two-seaters, the airbrakes may be between the two seats), and preferably the trim as well. Find them in every sailplane before you fly.
 :::
 
 ::: {.callout-warning title="Safety"}
@@ -71,9 +75,9 @@ Before every take-off, always check that the controls are full and free and move
 **Chapter summary: flight controls**
 
 * **Primary controls**: ailerons (roll), elevator (pitch) and rudder (yaw). Rigid push-rods for roll and pitch; cables for the rudder. Check for play, tension and fraying during the inspection.
-* **Colour code (CS 22.780)**: blue (airbrakes), green (trim), yellow (tow release), red (canopy jettison). Not a custom: certification requires it, and it also reserves yellow and red for those controls and forbids them for all the others. Recognise it at a glance.
-* **Airbrakes**: blue lever. They spoil lift and increase drag to control the glide path. When they are opened the nose tends to drop: correct with the elevator.
-* **Flaps**: positive for thermalling and landing; negative for fast glides between thermals. Only on performance sailplanes.
-* **Trim**: green lever. It does not fly the aircraft: it relieves the stick pressure for a given speed. Adjust it in every phase of flight.
+* **Colour code**: blue (airbrakes), green (trim), yellow (tow release), red (canopy jettison). Not a custom: certification requires it, and it also reserves yellow and red for those controls and forbids them for all the others. Recognise it at a glance.
+* **Airbrakes**: blue lever. They spoil lift and increase drag to control the glide path. When they are opened the nose tends to drop (correct with the elevator) and the stalling speed rises a little.
+* **Flaps**: positive for thermalling and landing; negative for fast glides between thermals. Mainly on performance sailplanes; some training sailplanes and motor gliders have them for landing only.
+* **Trim**: green lever. It does not fly the sailplane: it relieves the stick pressure for a given speed. Adjust it in every phase of flight.
 * **Full and free, correct sense**: a complete control check before every take-off. A reversed control after maintenance is deadly.
 :::

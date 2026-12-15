@@ -1,6 +1,6 @@
 ---
 origen: 08-aeronave-sistemas/cap12-baterias.qmd
-origen-commit: 63531db
+origen-commit: d46a05a
 ---
 
 # Batteries (performance and operational limitations)
@@ -11,57 +11,82 @@ origen-commit: 63531db
 > In this chapter you will learn:
 >
 >
-> * **Types of battery**: lead-acid (gel/AGM) and lithium (LiFePO4), with their advantages and precautions.
+> * **Types of battery**: lead-acid (gel/AGM) and lithium (LiFePO4), with their voltages, their advantages and their traps.
+> * **Propulsion batteries** for electric motors, and what the rules require for them.
 > * **Securing the battery**: why certification requires crash-proof mountings.
 > * **Managing energy in flight**: ampere-hours, consumption and the effect of cold.
 > * **Protecting the system**: fuses and circuit breakers.
 
-The sailplane flies without an engine, but not without electricity. The radio, transponder, FLARM and electronic variometers need a reliable source of power. On long flights, managing the battery is as important as managing the fuel in a powered aeroplane.
+The radio, transponder, FLARM and electronic variometers need a reliable source of power. On long flights, managing the battery is as important as managing the fuel in a powered aeroplane.
 
 ## Types of battery
 
 Two technologies dominate in recreational aviation:
 
 * **Lead-acid (gel/AGM)**: the most common, because they are cheap and reliable. They are sealed and maintenance-free, but they are fairly heavy (between 2.5 and 4 kg each).
-* **Lithium (LiFePO4)**: much lighter, with a flatter discharge (they hold their voltage almost to the end). In exchange, they need specific chargers and careful handling to avoid fires from short circuits.
+* **Lithium iron phosphate (LiFePO4)**: much lighter, with a flatter discharge. It is the most stable lithium chemistry, the one with the lowest fire risk, but it needs its own charger.
+
+The two are managed differently (@tbl-08-cap12-baterias). A lead battery warns you: its voltage falls gradually as it discharges, and the cockpit voltmeter tells you how much is left. A LiFePO4 battery does not: it keeps almost the same voltage from full to nearly empty, and when it runs out its protection electronics (BMS) disconnect it at once. All the avionics go off together, with no prior warning. With a LiFePO4 battery, you keep the count of what is left yourself, by hours of use and consumption.
+
+| | Lead-acid (gel/AGM) | LiFePO4 |
+|---|---|---|
+| Voltage, full | 12.6–12.8 V | about 13.3 V, nominal 12.8 V |
+| Voltage, discharged | 11.8–12.0 V | drops suddenly at the end, and the BMS cuts out |
+| The voltmeter shows what is left | Yes | No: the curve is flat |
+| What damages it | Storing it discharged or discharging it deeply: it sulphates, and that cannot be undone | Charging it below 0 °C, or with a lead charger that has a desulphation mode |
+| Typical weight | 2.5–4 kg | less than half |
+
+: Lead-acid against LiFePO4, for a 12 V battery. The exact values are those of each battery's manufacturer {#tbl-08-cap12-baterias}
+
+With either of them, a short circuit without a fuse can burn the wiring: both deliver a lot of current at once.
 
 ## Location and structural safety
 
 The battery is usually carried in the centre section of the fuselage, behind the pilot, or in a compartment in the nose (to help the balance).
 
-It packs a lot of mass into a small space, so the way it is secured is a critical inspection point. A badly secured battery becomes a deadly projectile in a heavy landing or an accident.
+It packs a lot of mass into a very small space, so the way it is secured is a critical inspection point. A badly secured battery becomes a deadly projectile in a heavy landing or an accident.
 
 ::: {.callout-important title="Regulation"}
-**CS 22.561(d)** requires the supporting structure to restrain any item of mass that could injure an occupant if it came loose in a crash landing, under the ultimate inertia forces of **CS 22.561(b)(1)**: 15g forward, 9g downward, 7.5g upward and 6g sideward. Never secure the battery with bungee cords or improvised mountings: use the brackets or straps approved by the manufacturer and check that they are firm at every pre-flight inspection.
+Certification requires the supporting structure to restrain any item of mass that could injure an occupant if it came loose in an emergency landing.^[EASA Certification Specifications CS-22, CS 22.561(d).] It has to withstand the ultimate inertia forces of that landing: 15 g forward, 9 g downward, 7.5 g upward and 6 g sideward.^[CS 22.561(b)(1).] Never secure the battery with bungee cords or improvised mountings: use the brackets or straps approved by the manufacturer and check that they are firm at every pre-flight inspection.
 :::
 
 ## Managing energy in flight
 
 Capacity is measured in ampere-hours (Ah). A 12 Ah battery can, in theory, power a device drawing 1 ampere for 12 hours.
 
-But performance drops a lot in the cold: at 0 °C you have about 80 % of the rated capacity left. If you are planning a long flight at altitude, take off with the batteries at 100 %.
+Do the sum for your own cockpit. An electronic variometer, FLARM, the radio on listening watch and the transponder can draw about 1.5 A together: a 12 Ah battery would give about 8 hours in theory, and quite a lot less in practice, with a battery that is a few years old and every time you transmit.
 
-And if you are going to fly in cloud (with the relevant rating), do not take off without the batteries practically full. With no visual references, your instruments are the only thing keeping your wings level, and running out of power inside a cloud is a major emergency. The rules do not set a specific percentage; managing the energy available is your responsibility (SAO.OP.145 for powered sailplanes).
+And performance drops a lot in the cold: at 0 °C you have about 80 % of the rated capacity left, and at −20 °C, high in a wave, quite a lot less. If you are planning a long flight at altitude, take off with the batteries at 100 %.
+
+If you are going to fly in cloud (with the relevant rating), do not take off without the batteries practically full: with no visual references, your instruments are the only thing keeping your wings level, and running out of power inside a cloud is a major emergency. The rules do not set a specific percentage: managing the energy available is your responsibility.
+
+### Propulsion batteries
+
+Electric motors (FES and electric self-launchers) also carry a propulsion battery pack, much bigger, almost always lithium-ion or lithium polymer. Those chemistries do catch fire easily if they are damaged, badly charged or overheated, and that is why the AFM has its own instructions for charging, storing and inspecting them.
+
+For the rules, the charge in those batteries is like fuel. If you intend to use the motor, you must check before departure that there is enough to complete the flight safely,^[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO), SAO.OP.120(c).] and in flight you must check at regular intervals that it does not fall below what you need to land safely.^[SAO.OP.145.] With a passenger on board, they are not recharged or changed.^[SAO.OP.125(b).]
 
 ## Protecting the system: fuses
 
-The whole electrical system has to be protected to prevent fires.
+The whole electrical system has to be protected to prevent fires (@fig-08-cap12-sistema-electrico).
 
-* **Fuses**: fitted as close as possible to the positive terminal of the battery. A typical value in sailplanes is 5 amperes, although the correct one is always the one on your aircraft's wiring diagram.
-* **Circuit breakers**: on powered sailplanes, because of the high current drawn when starting, breakers are used that can be reset in flight.
+* **Main fuse**: as close as possible to the positive terminal of the battery. The unprotected length of cable, between the battery and the first fuse or the master switch, is normally limited to half a metre at most.^[AMC 22.1365(c).] A typical value in sailplanes is 5 amperes, although the correct one is always the one on your aircraft's wiring diagram.
+* **One fuse per item of equipment**: each item has its own protection, and none may protect more than one circuit essential to flight safety.^[CS 22.1365(b).] That way, a short circuit in the radio does not leave you without a variometer.
+* **Circuit breakers**: they do the same job as fuses, but they are reset with a button, with no spare needed. They are common on powered sailplanes and on sailplanes with a lot of avionics.
 
 ::: {.callout-tip title="Golden rule"}
-Always carry spare fuses in the cockpit pocket. If one blows in flight, replace it once. If it blows again, switch off the equipment concerned: you have a serious short circuit that can end in an electrical fire.
+Always carry spare fuses in the cockpit pocket. If one blows in flight, switch the equipment off and replace it once, with another of the same rating, never higher. If it blows again, disconnect the equipment concerned: you have a serious short circuit that can end in an electrical fire.
 :::
 
-![Diagram of the basic electrical system and battery location](imagenes/08-cap12-sistema-electrico.jpg){#fig-08-cap12-sistema-electrico}
+![Basic electrical system and battery location *(FIX: the positive bus goes straight to earth next to each instrument, a short circuit; each item of equipment should sit between its fuse and earth. The radio shows frequencies outside the aeronautical band, such as 170.00 and 152.00, and the arrows on the wiring loom point the wrong way)*](imagenes/08-cap12-sistema-electrico.jpg){#fig-08-cap12-sistema-electrico fig-alt="Wiring diagram: battery, main fuse and master switch feed a distribution bus with one fuse per item of equipment to the variometer, the GPS and the radio. Below, a cutaway sailplane with the battery behind the seat and the wiring loom running to the panel." .corregir}
 
 ::: {.postit}
 **Chapter summary: batteries and electrical system**
 
-* **Types**: lead-acid/gel (heavy, robust, cheap) against LiFePO4 (light, steady voltage, specific charger).
-* **Fuses**: essential. As close as possible to the battery terminal. A short circuit in flight without a fuse means fire in the cockpit within seconds.
+* **Types**: lead-acid/gel (heavy, robust, cheap; the voltmeter shows what is left) against LiFePO4 (light, steady voltage and a sudden cut-out when exhausted; never charged below 0 °C).
+* **Propulsion**: electric motor batteries are like fuel: enough for the flight, checked in flight and not recharged or changed with a passenger on board.
+* **Fuses**: essential. The main one as close as possible to the battery terminal, and one per item of equipment. A short circuit in flight without a fuse means fire in the cockpit within seconds. To change one, equipment off and the same rating.
 * **Effect of cold**: batteries lose capacity suddenly in the cold. One that seems full on the ground can die quickly in wave at −20 °C.
 * **Cloud flying**: take off with the batteries practically full. With no visual references, the instruments are your life, and no rule will save you from a flat battery inside a cloud.
-* **Securing**: the battery is a projectile weighing several kilos. Its mounting must withstand 15g forward (CS 22.561). Check that its “seat belt” is tight and locked before every flight.
+* **Securing**: the battery is a projectile weighing several kilos. Its mounting must withstand 15 g forward. Check that its “seat belt” is tight and locked before every flight.
 :::

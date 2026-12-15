@@ -11,8 +11,33 @@ tarjetas:
     tipo: basica
     anverso: Compare **lead-acid/gel** and **LiFePO4** batteries.
     reverso: |
-      **Lead/gel**: heavy, robust, cheap.
-      **LiFePO4**: light, steady voltage, specific charger.
+      **Lead/gel**: heavy, robust, cheap; the voltage drops as they discharge.
+      They are ruined if stored discharged (sulphation).
+
+      **LiFePO4**: light, steady voltage, specific charger; never charged
+      below 0 °C.
+
+  - id: lifepo4-corte-del-bms
+    tipo: basica
+    anverso: Why does the voltmeter not warn you that a **LiFePO4** battery is running out?
+    reverso: |
+      **Because its discharge curve is flat: the voltage hardly changes until
+      the end, and then the BMS cuts it off abruptly.**
+
+      All the avionics go off at once. Keep track by hours and consumption.
+    etiquetas: [Safety]
+
+  - id: baterias-de-propulsion
+    tipo: basica
+    anverso: With a passenger on board an electric sailplane, can the propulsion batteries be charged or changed?
+    reverso: |
+      **No.**
+
+      And if you intend to use the motor, its charge is treated like fuel:
+      enough for the flight and monitored in flight.
+
+      *Basis: Part-SAO, SAO.OP.125(b), SAO.OP.120(c) and SAO.OP.145.*
+    etiquetas: [Regulation]
 
   - id: fusible-junto-al-borne
     tipo: basica
@@ -27,8 +52,9 @@ tarjetas:
     tipo: basica
     anverso: If a fuse blows in flight, how many times do you replace it?
     reverso: |
-      **Once.** If it blows again, switch off the equipment concerned: you have
-      a serious short circuit that can end in an electrical fire.
+      **Once, with the equipment switched off and with one of the same rating,
+      never higher.** If it blows again, switch off the equipment concerned:
+      you have a serious short circuit that can end in an electrical fire.
 
       Carry spares in the cockpit pocket.
     etiquetas: [Golden rule]

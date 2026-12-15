@@ -36,7 +36,7 @@
   origen: revisado
   libros: ["01"]
   nota: "Figura española del Real Decreto 1189/2011: se conserva en español con glosa."
-- es: "Aerofrenos (airbrakes)"
+- es: "Aerofrenos (*airbrakes*)"
   en: "Airbrakes"
   origen: glosario
   libros: ["06", "08"]
@@ -244,10 +244,19 @@
   en: "AWY (Airway)"
   origen: glosario
   libros: ["01"]
+- es: "Ayudas a la evacuación de emergencia"
+  en: "Emergency exit aids"
+  origen: propuesta
+  libros: ["08"]
+  nota: "CS 22.807."
 - es: "Bail-out (Abandono del planeador)"
   en: "Bail-out"
   origen: glosario
   libros: ["06", "08"]
+- es: "Bancada del motor"
+  en: "Engine mount"
+  origen: propuesta
+  libros: ["08"]
 - es: "Barrena (autorrotación / *spin*)"
   en: "Spin (autorotation)"
   origen: revisado
@@ -264,6 +273,11 @@
   en: "Bernoulli's theorem"
   origen: revisado
   libros: ["05"]
+- es: "Bloqueo sobrecentro"
+  en: "Over-centre lock"
+  origen: propuesta
+  libros: ["08"]
+  nota: "Tren retráctil, CS 22.729."
 - es: "Borrasca (Depresión / L)"
   en: "Depression (Low, L)"
   origen: revisado
@@ -322,14 +336,15 @@
   en: "Wing loading"
   origen: glosario
   libros: ["07", "08"]
-- es: "Carga de rotura (Ultimate load)"
-  en: "Ultimate load"
-  origen: glosario
-  libros: ["08"]
-- es: "Carga límite (Limit load)"
+- es: "Carga límite (*limit load*)"
   en: "Limit load"
   origen: glosario
   libros: ["08"]
+- es: "Carga última (*ultimate load*)"
+  en: "Ultimate load"
+  origen: glosario
+  libros: ["08"]
+  nota: "Antes «Carga de rotura»: CS 22.301/303/305; 1,5 × carga límite."
 - es: "CAVOK (Visibilidad, nubes y tiempo presente mejores que los valores o condiciones prescritos)"
   en: "CAVOK (Visibility, cloud and present weather better than prescribed values or conditions)"
   origen: glosario
@@ -408,7 +423,7 @@
   en: "Col (barometric col)"
   origen: revisado
   libros: ["03"]
-- es: "Compensador (Trim)"
+- es: "Compensador (*trim*)"
   en: "Trim"
   origen: glosario
   libros: ["05", "08"]
@@ -437,6 +452,10 @@
   origen: revisado
   libros: ["09"]
   nota: "confirmar: «final glide cone» / «range cone»"
+- es: "Cortafuegos"
+  en: "Firewall"
+  origen: propuesta
+  libros: ["08"]
 - es: "CPL (Licencia de Piloto Comercial / Commercial Pilot Licence)"
   en: "CPL (Commercial Pilot Licence)"
   origen: glosario
@@ -483,7 +502,7 @@
   en: "Cumulonimbus (Cb)"
   origen: revisado
   libros: ["03"]
-- es: "Cúpula (Canopy)"
+- es: "Cúpula (*canopy*)"
   en: "Canopy"
   origen: glosario
   libros: ["08"]
@@ -610,6 +629,10 @@
   origen: revisado
   libros: ["02"]
   nota: "También «the bends» en el texto."
+- es: "Enfriamiento brusco"
+  en: "Shock cooling"
+  origen: propuesta
+  libros: ["08"]
 - es: "Engelamiento (icing)"
   en: "Icing"
   origen: glosario
@@ -808,10 +831,15 @@
   origen: propuesta
   libros: ["03"]
   nota: "ICAO: «area forecast for low-level flights»"
-- es: "Gancho de remolque (Towhook)"
+- es: "Gancho de remolque (*towhook*)"
   en: "Towhook"
   origen: glosario
   libros: ["08"]
+- es: "Gancho Röger (*Röger hook*)"
+  en: "Röger hook"
+  origen: propuesta
+  libros: ["08"]
+  nota: "Nombre propio del fabricante del cierre; también «Röger latch»."
 - es: "Gelcoat"
   en: "Gelcoat"
   origen: revisado
@@ -937,7 +965,7 @@
   en: "LAPL (Light Aircraft Pilot Licence)"
   origen: glosario
   libros: ["01"]
-- es: "Larguero (Spar)"
+- es: "Larguero (*spar*)"
   en: "Spar"
   origen: glosario
   libros: ["08"]
@@ -946,7 +974,7 @@
   origen: revisado
   libros: ["06"]
   nota: "mnemotecnia; confirmar si procede de fuente inglesa"
-- es: "Lastre (ballast)"
+- es: "Lastre (*ballast*)"
   en: "Ballast"
   origen: glosario
   libros: ["08"]
@@ -954,7 +982,7 @@
   en: "Water ballast"
   origen: glosario
   libros: ["06", "07", "08"]
-- es: "Lastre de cola (fin ballast)"
+- es: "Lastre de cola (*fin ballast*)"
   en: "Fin ballast (tail ballast)"
   origen: glosario
   libros: ["07", "08"]
@@ -968,6 +996,11 @@
   origen: propuesta
   libros: ["07"]
   nota: "CS 22.31(c): completa el peso de un piloto ligero; se ajusta antes del vuelo."
+- es: "Lastre desmontable de centrado"
+  en: "Removable trim ballast"
+  origen: propuesta
+  libros: ["08"]
+  nota: "Término del texto del libro 08; el mismo lastre que «Lastre desmontable» del 07."
 - es: "Lastre fijo"
   en: "Fixed ballast"
   origen: propuesta
@@ -989,6 +1022,11 @@
   en: "LFC (Level of Free Convection)"
   origen: glosario
   libros: ["03"]
+- es: "Línea estática"
+  en: "Static line"
+  origen: propuesta
+  libros: ["08"]
+  nota: "CS 22.595 y CS 22.1561."
 - es: "Lugar de operación"
   en: "Operating site"
   origen: revisado
@@ -1027,6 +1065,11 @@
   en: "Differential aileron"
   origen: revisado
   libros: ["05"]
+- es: "Marca de deslizamiento"
+  en: "Creep mark"
+  origen: propuesta
+  libros: ["08"]
+  nota: "Marca entre cubierta y llanta."
 - es: "Masa de aire"
   en: "Air mass"
   origen: revisado
@@ -1062,6 +1105,11 @@
   en: "Delay message (DLA)"
   origen: propuesta
   libros: ["07"]
+- es: "Mensajero satelital"
+  en: "Satellite messenger"
+  origen: propuesta
+  libros: ["08"]
+  nota: "Comercial, no es baliza de 406 MHz."
 - es: "METAR (Meteorological Aerodrome Report)"
   en: "METAR (Meteorological Aerodrome Report)"
   origen: glosario
@@ -1134,6 +1182,11 @@
   en: "Equilibrium level (EL)"
   origen: propuesta
   libros: ["03"]
+- es: "NOAH (*Notausstiegshilfe*)"
+  en: "NOAH (*Notausstiegshilfe*)"
+  origen: propuesta
+  libros: ["08"]
+  nota: "Alemán: «ayuda a la salida de emergencia»; se conserva."
 - es: "NORDO (Sin radio / No Radio)"
   en: "NORDO (No Radio)"
   origen: glosario
@@ -1213,11 +1266,16 @@
   en: "Part-SFCL (Sailplane Flight Crew Licensing)"
   origen: glosario
   libros: ["01"]
+- es: "Partes no sustentadoras"
+  en: "Non-lifting parts"
+  origen: propuesta
+  libros: ["08"]
+  nota: "CS 22.25(a)(2): masa máxima de todo salvo las alas."
 - es: "PAVE"
   en: "PAVE"
   origen: revisado
   libros: ["02"]
-- es: "PCC (Comprobación de mandos positiva / Positive Control Check)"
+- es: "PCC (Comprobación positiva de mandos / *Positive Control Check*)"
   en: "PCC (Positive Control Check)"
   origen: glosario
   libros: ["06", "08"]
@@ -1271,6 +1329,10 @@
   en: "PTT (Push-to-Talk)"
   origen: glosario
   libros: ["04"]
+- es: "Puesta en bandera"
+  en: "Feathering"
+  origen: propuesta
+  libros: ["08"]
 - es: "Pulsioxímetro"
   en: "Pulse oximeter"
   origen: revisado
@@ -1404,6 +1466,10 @@
   origen: revisado
   libros: ["02"]
   nota: "Sustituye a «sobrecarga cualitativa» (auditoría del libro 02, TEC-12)."
+- es: "Sonda de energía total"
+  en: "Total energy probe"
+  origen: propuesta
+  libros: ["08"]
 - es: "Sondeo termodinámico (Skew-T / Stüve)"
   en: "Thermodynamic diagram (Skew-T / Stüve)"
   origen: revisado

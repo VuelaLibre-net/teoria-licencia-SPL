@@ -14,8 +14,8 @@ tarjetas:
       **The pitot (nose or tail) measures total pressure; the static vents
       (fuselage) measure ambient pressure.**
 
-      If they are blocked (insects, water) you lose your speed and height
-      information.
+      The airspeed indicator measures the difference between the two; the
+      altimeter and the variometer, the static.
 
   - id: cuidado-de-las-tomas
     tipo: basica
@@ -33,11 +33,61 @@ tarjetas:
     tipo: basica
     anverso: What does each marking on the airspeed indicator show?
     reverso: |
-      * **Green arc**: normal, up to **V_RA**.
-      * **Yellow arc**: caution, from V_RA to V_NE; smooth air only.
-      * **Red line**: **V_NE**.
-      * **Yellow triangle**: approach speed at maximum mass without water
-        ballast.
+      * **White arc** (flaps only): positive settings, from
+        1.1 V<sub>S0</sub> up to **V<sub>FE</sub>**.
+      * **Green arc**: normal, from 1.1 V<sub>S1</sub> (maximum mass, flaps
+        neutral, undercarriage retracted) up to **V<sub>RA</sub>**.
+      * **Yellow arc**: caution, from V<sub>RA</sub> to V<sub>NE</sub>;
+        smooth air only.
+      * **Red line**: **V<sub>NE</sub>**.
+      * **Yellow triangle**: **minimum** recommended approach speed, at
+        maximum mass without water. With wind or gusts, faster.
+      * **Blue line** (powered sailplanes): V<sub>Y</sub>.
+
+      *Basis: CS 22.1545.*
+
+  - id: estaticas-tapadas-en-descenso
+    tipo: basica
+    anverso: With the **static vents blocked**, what do the altimeter and the airspeed indicator show in a descent?
+    reverso: |
+      **The altimeter stays at the altitude where the blockage happened, and
+      the airspeed indicator over-reads.**
+
+      It is the approach trap: you think you are fast and you may be slow. If
+      the reading does not match the noise and the attitude, fly by attitude.
+    etiquetas: [Safety]
+
+  - id: pitot-tapado-con-y-sin-drenaje
+    tipo: basica
+    anverso: What does the airspeed indicator show if the **pitot** is blocked, with the drain clear and without it?
+    reverso: |
+      **With the drain clear, it drops to zero. With the drain blocked too (or
+      no drain), it works like an altimeter: it over-reads in a climb and
+      under-reads in a descent.**
+
+      The altimeter and the variometer still work: they use the static.
+
+  - id: flarm-limites-08
+    tipo: basica
+    anverso: What does FLARM **not** detect?
+    reverso: |
+      **Anyone who does not carry compatible equipment**: many aeroplanes and
+      helicopters do not appear. ATC does not receive it either, and an antenna
+      screened by carbon fibre leaves it blind in some direction.
+
+      It is an aid to lookout, never a substitute for looking outside.
+    etiquetas: [Safety]
+
+  - id: radio-y-transpondedor-08
+    tipo: cloze
+    texto: |
+      The radio must tune {{c1::8.33 kHz}} channel spacing and use the
+      emergency frequency {{c2::121.5 MHz}}. The transponder receives on
+      {{c3::1,030 MHz}}, replies on {{c3::1,090 MHz}} and is mandatory in
+      {{c4::TMZs}}.
+    extra: |
+      *Basis: Commission Implementing Regulation (EU) 2023/1770,
+      AUR.COM.3005; AMC1 SAO.IDE.130; SAO.IDE.135.*
 
   - id: qnh-vs-qfe
     tipo: basica
@@ -60,9 +110,11 @@ tarjetas:
       **Time (hours and minutes), pressure altitude and indicated airspeed**
       for every sailplane; **plus magnetic heading** if it is powered.
 
-      For cloud or night, **vertical speed**, **attitude or turn and slip** and
-      **magnetic heading** are added. Night flying also requires navigation,
-      anti-collision, landing and cockpit lights.
+      **Vertical speed**, **attitude or turn and slip** and **magnetic
+      heading** are added in three cases: when the flight path cannot be
+      maintained without instruments (no natural horizon), in cloud and at
+      night. At night, anti-collision, navigation and landing lights,
+      instrument lighting and an independent torch are also required.
 
-      *Basis: Part-SAO, SAO.IDE.105(a) and (b).*
+      *Basis: Part-SAO, SAO.IDE.105(a) and (b); the lights, SAO.IDE.110.*
     etiquetas: [Regulation]

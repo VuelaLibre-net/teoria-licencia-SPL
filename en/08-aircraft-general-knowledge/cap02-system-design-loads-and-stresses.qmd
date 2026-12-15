@@ -1,6 +1,6 @@
 ---
 origen: 08-aeronave-sistemas/cap02-diseno-de-sistemas-cargas-y-tensiones.qmd
-origen-commit: 4640b79
+origen-commit: 0f374aa
 ---
 
 # System design, loads and stresses
@@ -13,21 +13,34 @@ origen-commit: 4640b79
 >
 > * **The load factor (n)**: what “pulling g” means and how turns and pull-outs produce it.
 > * **The design categories** Utility and Aerobatic under CS-22, and their g limits.
+> * **The five stresses** the structure carries: tension, compression, bending, torsion and shear.
 > * **Limit load and ultimate load**: what the 1.5 factor of safety protects and what it does not.
 > * **Structural fatigue** in composites and the life-extension inspections.
 > * **Flutter**: the vibration that can tear a sailplane apart in seconds.
 
-A sailplane has to be more than aerodynamically efficient. It also has to withstand the forces of the atmosphere and the pilot's manoeuvres. That structural design is governed by strict standards (such as CS-22 of EASA, the European Union Aviation Safety Agency), which set how much load the aircraft must carry before it suffers damage.
+A sailplane has to be aerodynamically efficient and, on top of that, withstand the forces of the atmosphere and the pilot's manoeuvres. Its structural design is governed by strict standards, such as the CS-22 certification specifications of EASA, the European Union Aviation Safety Agency, which set how much load the aircraft must carry before it suffers damage.
+
+## The five stresses
+
+Every part of the sailplane works under a mix of five basic stresses:
+
+* **Tension**: it stretches the part. Control cables carry it, for example, and so does the lower face of the spar in normal flight.
+* **Compression**: it squashes the part. In normal flight the upper face of the spar carries it.
+* **Bending**: it bends the part. It is the main stress in the wing, which curves upwards as it supports the weight of the fuselage; bending combines tension on one face with compression on the other.
+* **Torsion**: it twists the part. The ailerons, the flaps and the aerofoil itself produce it, as they tend to rotate the wing about its axis; it is taken mainly by the skin, which forms a closed box with the spar.
+* **Shear**: it makes one section slide over the next. The wing attachment pins and the spar web carry it.
+
+The spar (chapter 1) takes most of the bending; the skin, the torsion. That is why damage to either of them keeps the sailplane on the ground.
 
 ## The load factor (n)
 
-The **load factor** (in “g”) is the ratio between the total lift the wings produce and the weight of the sailplane. In straight and level flight it is 1g: the wings support exactly the weight of the aircraft. In a steep turn, or when you pull back on the stick to recover from a dive, the value rises and the structure works much harder.
+The **load factor**, measured in g, is the ratio between the total lift the wings produce and the weight of the sailplane. In straight and level flight it is 1 g: the wings support exactly the weight of the sailplane. In a steep turn, or when you pull back on the stick to recover from a dive, the value rises and the structure works much harder.
 
 In a turn, the load factor grows with the angle of bank, because the wings have to produce more lift to support the weight while they curve the flight path. The relationship is not linear:
 
 | Angle of bank | 0° | 30° | 45° | 60° |
 | --- | --- | --- | --- | --- |
-| Load factor | 1g | 1.15g | 1.41g | 2g |
+| Load factor | 1 g | 1.15 g | 1.41 g | 2 g |
 : Load factor as a function of angle of bank in a turn
 
 At 60° of bank the sailplane “weighs” twice as much: a 500 kg sailplane puts 1,000 kg on its wings. That is why a very steep turn, above all at low speed, brings you dangerously close to the stall.
@@ -36,11 +49,17 @@ At 60° of bank the sailplane “weighs” twice as much: a 500 kg sailplane put
 
 Not all sailplanes are designed for the same loads. The European rules distinguish two main categories:
 
-* **Utility category (U)**: for normal flying, thermalling and cross-country. Certified to withstand +5.3g and −2.65g at the manoeuvring speed. These limits narrow as speed increases, down to +4.0g and −1.5g at the design diving speed (V~D~); the full envelope (the V-n diagram) is covered in **Book 5 — Principles of Flight**, chapter 5.
-* **Aerobatic category (A)**: for extreme manoeuvres, with limits of +7g and −5g.
+* **Utility category (U)**: for normal flying, thermalling and cross-country. Certified to withstand +5.3 g and −2.65 g at the manoeuvring speed. These limits narrow as speed increases, down to +4.0 g and −1.5 g at the design diving speed (V~D~); the full envelope (the V-n diagram) is covered in **Book 5 — Principles of Flight**, chapter 5.
+* **Aerobatic category (A)**: for extreme manoeuvres, with limits of +7 g and −5 g.
+
+![V-n diagram of a Utility category sailplane under CS-22, with the speeds of an example sailplane that stalls at 70 km/h. The blue curves are the positive and negative stall; the thick line, the structural manoeuvring limits; the dashed straight lines, the load factor from the design gusts, with a schematic slope. The figures for your sailplane are in its AFM](imagenes/08-cap02-diagrama-vn.png){#fig-08-cap02-diagrama-vn fig-alt="V-n diagram with speed in kilometres per hour on the horizontal axis and load factor on the vertical axis. Two stall parabolas leave the origin, one upwards and one downwards. The positive one reaches +5.3 g at the manoeuvring speed, about 161 km/h; from there the limit falls in a straight line to +4.0 g at the diving speed, 270 km/h. Below, the negative limit runs from −2.65 g to −1.5 g. The rough-air speed, 180 km/h, and the never-exceed speed, 240 km/h, are also marked, together with four gust lines starting from 1 g."}
+
+@fig-08-cap02-diagrama-vn brings those limits together in a single graph. Besides manoeuvres, the structure has to withstand gusts: certification requires it to take vertical gusts of 15 m/s, up or down, at the design gust speed (V~B~), and of 7.5 m/s at the design diving speed (V~D~).^[EASA Certification Specifications CS-22, CS 22.333(c).] That is where V~RA~ comes from, the end of the green arc on the airspeed indicator (chapter 6): above it, rough air can ask more of the structure than it was designed for.
+
+With the **airbrakes out**, the margin narrows: the structure is only designed to take between +3.5 g and −1.5 g, at any speed up to V~D~.^[CS 22.345(a).] Opening them while you pull hard on the stick, in a pull-out from a dive for example, brings you close to that reduced limit.
 
 ::: {.callout-important title="Regulation"}
-**CS 22.337 (limit manoeuvring load factors)**: the Utility category must withstand +5.3 / −2.65 (at the manoeuvring speed) and the Aerobatic category +7.0 / −5.0. **CS 22.303 (factor of safety)**: unless otherwise specified, a factor of safety of 1.5 is applied to the limit loads to obtain the ultimate loads.
+The limit manoeuvring load factors are +5.3 g / −2.65 g in the Utility category, at the manoeuvring speed, and +7.0 g / −5.0 g in the Aerobatic category.^[CS 22.337.] Unless otherwise specified, a factor of safety of 1.5 is applied to those limit loads to obtain the ultimate loads, as the next section explains.
 
 The actual limits for your aircraft are in its Flight Manual. Check them before flying a new type.
 :::
@@ -50,7 +69,7 @@ The actual limits for your aircraft are in its Flight Manual. Check them before 
 Certification works with two key concepts:
 
 1. **Limit load**: the maximum load the sailplane can take without permanent deformation. Once it has been reached, the structure must return to its original shape without damage.
-2. **Ultimate load**: the value at which the structure fails catastrophically. As a general rule a factor of safety of 1.5 applies, so a sailplane with a limit load of 5.3g would have a theoretical ultimate load of about 8.0g.
+2. **Ultimate load**: the limit load multiplied by the factor of safety of 1.5.^[CS 22.303.] The structure must withstand it for at least three seconds without failure, although it may be left permanently deformed.^[CS 22.305.] Failure comes when it is exceeded, not when it is reached. With a limit load of +5.3 g, the ultimate load is 5.3 × 1.5 = +7.95 g, about +8 g.
 
 ::: {.callout-warning title="Safety"}
 Never use the factor of safety as a “manoeuvring margin”. That 1.5 is there to cover imperfections in the material or unexpected atmospheric conditions, not so that the pilot can fly outside the limits.
@@ -68,13 +87,13 @@ So manufacturers lay down service-life inspection programmes. Composite aircraft
 
 It is closely tied to speed. V~NE~ (never-exceed speed) is certified with a safety margin below the speed at which flutter appears. But that margin is not a blank cheque. A sailplane with play in the controls, with mass balances wrongly set after a repair, or with water trapped in the control surfaces can flutter even below V~NE~. That is why control surface balance is checked after any repair or repaint.
 
-![The V-n diagram or flight envelope](imagenes/08-cap02-diagrama-vn.jpg){#fig-08-cap02-diagrama-vn}
-
 ::: {.postit}
 **Chapter summary: loads and design**
 
-* **Load factor (n)**: sailplanes are strong, not invincible. It grows with the angle of bank (2g at 60° of bank). Utility category: +5.3g / −2.65g. Aerobatic category: +7g / −5g (CS 22.337).
+* **Stresses**: tension, compression, bending, torsion and shear. The spar takes the bending; the skin, the torsion.
+* **Load factor (n)**: sailplanes are strong, not invincible. It grows with the angle of bank (2 g at 60° of bank). Utility category: +5.3 g / −2.65 g. Aerobatic category: +7 g / −5 g.
+* **Gusts and airbrakes**: the structure is designed for gusts of 15 m/s up to V~B~ and 7.5 m/s up to V~D~. With the airbrakes out, only +3.5 g / −1.5 g: no harsh pull-outs with them open.
 * **Fatigue**: glass fibre lasts a very long time, but it is inspected periodically (3,000 h, 6,000 h…) for fine cracks or delamination.
-* **Limit and ultimate load**: the limit load is the maximum without permanent deformation; the ultimate load is the one that breaks the structure (1.5 times the limit load, CS 22.303). Stay well away from those values.
+* **Limit and ultimate load**: the limit load is the maximum without permanent deformation; the ultimate load, 1.5 times the limit load, is the one the structure withstands for at least 3 seconds without failure, although it may be left deformed. Above it comes failure. Stay well away from those values.
 * **Flutter**: a deadly self-excited vibration. V~NE~ is set with a margin against flutter, but play or imbalance in the controls can cause it even below that speed. Respecting V~NE~ is respecting your life.
 :::

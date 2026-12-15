@@ -13,15 +13,16 @@ tarjetas:
     reverso: |
       **Choose your field.**
 
-      The engine is plan B, never plan A. The minimum height for trying is
-      **300 m**.
+      The engine is plan B, never plan A. The minimum height for trying is set
+      by the AFM above the ground: around **300 m AGL** for retractable
+      combustion engines.
     etiquetas: [Safety]
 
   - id: pilon-como-freno-de-aire
     tipo: basica
     anverso: What happens to the glide if the engine comes out but does not start?
     reverso: |
-      **It is cut in half: the pylon is a giant airbrake.**
+      **It is cut in half: the pylon is a giant “airbrake”.**
 
       You must have the height to land with the engine extended, or to retract
       it in time.
@@ -30,16 +31,18 @@ tarjetas:
     tipo: basica
     anverso: What is **shock cooling**, and how do you avoid it?
     reverso: |
-      **Cracking of the cylinder head from stopping the engine abruptly after a
-      full-power climb.**
+      **Cooling of the cylinder heads so fast that their uneven contraction can
+      crack them.** It happens when a very hot engine is cut abruptly.
 
-      Let it cool at idle, or glide for a few minutes with the engine extended.
+      Reduce power gradually and leave it at idle for a few moments before
+      stopping it. Once it has stopped, wait as long as the AFM says before
+      retracting it.
 
   - id: helice-antes-de-retraer
     tipo: basica
     anverso: How must the **propeller** be left before retracting the engine?
     reverso: |
-      **Braked and vertical.** The mirror is your friend.
+      **Braked and vertical.** Check it in the mirror.
 
   - id: magneto-independiente
     tipo: basica
@@ -54,12 +57,76 @@ tarjetas:
 
   - id: engelamiento-de-carburador
     tipo: basica
-    anverso: In what range does **carburettor icing** occur, and what is the first symptom?
+    anverso: When is the risk of **carburettor icing** greatest, and what is the first symptom?
     reverso: |
-      **Between −7 and +21 °C in humid air**, and the first symptom is a **drop
-      in RPM**.
+      **Between −7 and +21 °C with high humidity**, although in very humid air
+      it can appear outside that range.
+
+      With a fixed-pitch propeller, a **drop in RPM**; with a constant-speed
+      propeller, a **drop in manifold pressure (MAP)**.
 
   - id: drenar-combustible
     tipo: basica
     anverso: What do you do with the fuel before flying a powered sailplane?
-    reverso: "**Drain a sample**, to get rid of water and sediment."
+    reverso: |
+      **Drain a sample** to rule out water and sediment.
+
+      Water, being denser, goes to the bottom of the fuel tester.
+
+  - id: combustible-suficiente-sao-op
+    tipo: basica
+    anverso: If you intend to use the engine, what must you check about the fuel or the battery, before and during the flight?
+    reverso: |
+      **Before, that there is enough to complete the flight safely; in flight,
+      at regular intervals, that it never falls below what is needed to land
+      safely.**
+
+      With a passenger on board, no refuelling and no charging or changing of
+      propulsion batteries.
+
+      *Basis: Part-SAO, SAO.OP.120(c), SAO.OP.125 and SAO.OP.145.*
+    etiquetas: [Regulation]
+
+  - id: reserva-tmg-y-sustentador
+    tipo: basica
+    anverso: Does it make sense to require a 30-45 minute fuel reserve of a sustainer or an FES?
+    reverso: |
+      **No: that is the prudent reserve of a TMG cruising under power.**
+
+      A sustainer or an FES has a total endurance of that order; its margin is
+      measured in height, over a field within gliding range.
+
+  - id: par-de-cabeceo-del-mastil
+    tipo: basica
+    anverso: On a self-launching sailplane with the engine on a pylon, what does the nose do when you apply power and when you cut it?
+    reverso: |
+      **It drops when you apply power; it rises when you cut it.**
+
+      The propeller pulls well above the centre of gravity.
+
+  - id: helice-en-bandera
+    tipo: basica
+    anverso: Why is a TMG's propeller **feathered**?
+    reverso: |
+      **To glide with the engine stopped: the blades, aligned with the
+      airflow, cause hardly any drag.**
+
+  - id: mando-de-mezcla
+    tipo: basica
+    anverso: With a mixture control, what do you do as you climb, and why?
+    reverso: |
+      **Lean it**, because the air is less dense and the mixture becomes
+      richer. Enrich it again before descending or applying power.
+
+  - id: licencia-tmg-y-autolanzamiento
+    tipo: basica
+    anverso: With the SPL, can you fly a TMG and take off under your own power in a self-launching sailplane?
+    reverso: |
+      **A TMG requires an extension of privileges**, with training and a
+      skill test in a TMG.
+
+      **Self-launching is one more launch method**: you need to have been
+      trained in it and to keep it current.
+
+      *Basis: Part-SFCL, SFCL.150 and SFCL.155.*
+    etiquetas: [Regulation]

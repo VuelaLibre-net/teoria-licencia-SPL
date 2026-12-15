@@ -1,31 +1,47 @@
 ---
 origen: 08-aeronave-sistemas/cap14-equipo-de-evacuacion-de-emergencia.qmd
-origen-commit: 2ba636d
+origen-commit: 31fab51
 ---
 
 # Emergency bail-out aid
 
-
-> If the flight ends badly and far from home, your survival depends on what you were wearing and what you loaded into the fuselage before take-off.
+> If the flight ends badly, getting out of the cockpit in time depends on how it is built and on your knowing how to use it; and if it ends far from home, your survival depends on what you were wearing and what you loaded into the fuselage before take-off.
 >
 >
 > In this chapter you will learn:
 >
 >
+> * **Emergency exit aids**: a canopy that jettisons cleanly, the Röger hook, the handholds, NOAH and getting out of an upturned sailplane.
 > * **Locator beacons**: fixed ELT and portable PLB, and why they must transmit on 406 MHz.
 > * **Oxygen systems**: continuous flow and EDS, and when the rules require them.
 > * **The essential survival kit** for mountain flights or flights over sparsely populated areas.
 
 When things go badly wrong, your emergency equipment and your ability to survive decide whether the rescue succeeds. Go prepared for the worst and you can fly with peace of mind.
 
+## Emergency exit aids
+
+Jumping out of a sailplane that is out of control is harder than it looks on paper: the canopy has to come away without hitting you, and with 3 or 4 g on you it is hard even to get up out of the seat. That is why CS-22 requires several aids in the cockpit, and some manufacturers go further.
+
+* **A canopy that comes away cleanly.** The cockpit must allow a quick, unobstructed exit with the parachute on, in flight and on the ground.^[EASA Certification Specifications CS-22, CS 22.807(a).] The canopy must be able to be opened or jettisoned at any speed up to V~DF~, the maximum demonstrated in flight tests, with one or two handles at most and a force of between 5 and 15 daN.^[CS 22.807(b) to (d).] Many sailplanes also have a *Röger hook* at the rear end of the canopy: when it is jettisoned, the hook acts as a hinge for an instant, so that the air lifts the front first and the canopy flies off rotating upwards, away from the cockpit.
+* **Handholds.** Parts of the cockpit or handholds placed so that you can push yourself out of the seat even while the sailplane is accelerating, able to take at least 200 daN.^[CS 22.807(e).] Find them on the ground, before you need them.
+* **NOAH** (*Notausstiegshilfe*, German for “emergency exit aid”). A cushion under the pilot that a gas bottle inflates in an instant. It only works with the canopy already jettisoned: pulling its handle releases the harness and the cushion lifts you up to the edge of the cockpit, from where you let yourself fall sideways. It is fitted to some modern sailplanes; its handle, with yellow and black stripes, is on the cockpit frame. With NOAH, the steps of the bail-out sequence are set by the AFM.
+* **Getting out of an upturned sailplane.** After a nose-over, the sailplane may end up upside down with the canopy against the ground. If the design makes it possible, a way out has to be provided: break-out areas in the canopy or the fuselage, or an approved tool for breaking it, such as a crash axe. In that case it is quicker to take the parachute off before getting out.^[AMC 22.807(a).]
+* **Whole-aircraft parachute.** A few sailplanes can carry a parachute that lowers the entire aircraft with its occupants. Its advantage is that you do not have to get out of the cockpit, which saves time and height.
+
+None of this helps if you do not know where it is. Find the canopy handles, the handholds and, if fitted, the NOAH handle on the ground, and rehearse the exit with your instructor. The bail-out sequence is in chapter 13 and, in full, in **Book 6 — Operational Procedures**, chapter 8.
+
+The rest of the emergency equipment is for afterwards: so that you are found, and so that you hold out until they arrive.
+
 ## Locator beacons: ELT and PLB
 
 If you have an accident or a forced landing in a remote area, you need the search and rescue (SAR) services to find you quickly.
 
-* **ELT (Emergency Locator Transmitter)**: permanently installed in the sailplane. It is activated automatically by the impact (g) or by hand.
-* **PLB (Personal Locator Beacon)**: a portable beacon that the pilot carries in a pocket or on the parachute. It is activated by hand.
+* **ELT (*Emergency Locator Transmitter*)**: permanently installed in the sailplane. It is activated automatically by the deceleration of the impact, or by hand.
+* **PLB (*Personal Locator Beacon*)**: a portable beacon that the pilot carries in a pocket or on the parachute. It is activated by hand.
 
-![Two-way satellite communicator](imagenes/08-cap14-1-11-2-equipos-de-emergencia-a-bordo.png){#fig-08-cap14-1-11-2-equipos-de-emergencia-a-bordo width="45%"}
+Do not confuse these beacons with commercial satellite messengers (@fig-08-cap14-1-11-2-equipos-de-emergencia-a-bordo). They send messages and positions over private networks that depend on a subscription, and they are not part of the international 406 MHz satellite search and rescue system (Cospas-Sarsat). They are a good complement, but they do not replace the PLB or the ELT.
+
+![Commercial satellite messenger, which is not a 406 MHz beacon *(FIX: replace it with a 406 MHz PLB, with its antenna and registration label, without brand names)*](imagenes/08-cap14-1-11-2-equipos-de-emergencia-a-bordo.png){#fig-08-cap14-1-11-2-equipos-de-emergencia-a-bordo width="45%" fig-alt="Orange and black hand-held satellite communicator, with antenna, screen, full keyboard and an S.O.S. key, next to a mobile phone with its messaging, tracking and S.O.S. app." .corregir}
 
 ::: {.callout-important title="Regulation"}
 Make sure your beacon transmits on 406 MHz. The old 121.5 MHz signals are no longer monitored by satellite; they are only used for close-range *homing* by the rescue teams. And the beacon must be officially registered.
@@ -33,12 +49,12 @@ Make sure your beacon transmits on 406 MHz. The old 121.5 MHz signals are no lon
 
 ## Oxygen systems and hypoxia
 
-As you climb, atmospheric pressure falls and fewer oxygen molecules reach your lungs. That causes **hypoxia**, with treacherous symptoms: euphoria, lack of concentration, tunnel vision. The full physiology of hypoxia, the time of useful consciousness and the “oxygen and descend” rule are covered in **Book 2 — Human Performance, chapter 4**. Here we concentrate on the equipment and the rules.
+As you climb, atmospheric pressure falls and fewer oxygen molecules reach your lungs. That causes **hypoxia**, with treacherous symptoms: euphoria, lack of concentration, tunnel vision. The full physiology of hypoxia, the time of useful consciousness and the “oxygen and descend” rule are covered in **Book 2 — Human Performance**, chapter 4. Here we concentrate on the equipment and the rules.
 
 ::: {.callout-important title="Regulation"}
-**SAO.OP.150 (use of supplemental oxygen)**: “The pilot-in-command shall ensure that all persons on board use supplemental oxygen whenever he or she determines that, at the altitude of the intended flight, lack of oxygen might result in impairment of their faculties or harmfully affect them.”
+Part-SAO leaves the decision to the pilot-in-command: “The pilot-in-command shall ensure that all persons on board use supplemental oxygen whenever he or she determines that, at the altitude of the intended flight, lack of oxygen might result in impairment of their faculties or harmfully affect them”.^[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO), SAO.OP.150.]
 
-**AMC1 SAO.OP.150** sets out the criterion as an acceptable means of compliance: when the pilot cannot determine that effect, they should ensure that all occupants use oxygen during any period in which the pressure altitude is above 10,000 ft.
+The acceptable means of compliance sets out the criterion: when the pilot cannot determine that effect, they should ensure that all occupants use oxygen during any period in which the pressure altitude is above 10,000 ft.^[AMC1 SAO.OP.150.]
 :::
 
 As good physiological practice, and not as a regulatory requirement, many pilots use oxygen from lower altitudes (around 5,000 ft) at dusk, because vision is the first thing to suffer from a lack of oxygen.
@@ -46,25 +62,26 @@ As good physiological practice, and not as a regulatory requirement, many pilots
 ## Oxygen equipment
 
 1. **Continuous flow**: oxygen flows constantly from a cylinder through a cannula or a mask. It is simple but inefficient: it uses a lot of gas. A cannula is only good up to about 18,000 ft (FL180); above that you need a mask (Book 2, chapter 4).
-2. **EDS (Electronic Delivery System)**: devices that detect when you breathe in and release a pulse of oxygen just when you need it. They make the cylinder last three or four times longer.
+2. **EDS (*Electronic Delivery System*)**: devices that detect when you breathe in and release a pulse of oxygen just when you need it (@fig-08-cap14-sistema-de-demanda-de-pulso-electronico). They make the cylinder last three or four times longer.
 
-![Electronic pulse-demand oxygen system (EDS)](imagenes/08-cap14-sistema-de-demanda-de-pulso-electronico.png){#fig-08-cap14-sistema-de-demanda-de-pulso-electronico width="45%"}
+![Oxygen system with an electronic pulse-demand regulator (EDS) *(FIX: redraw without corrupt labels and with the hose correctly connected, from the cylinder to the regulator and from the regulator to the cannula)*](imagenes/08-cap14-sistema-de-demanda-de-pulso-electronico.png){#fig-08-cap14-sistema-de-demanda-de-pulso-electronico width="45%" fig-alt="Green oxygen cylinder with its pressure regulator, connected by a hose to an electronic demand delivery unit; two mannequin heads show the two outlets, a mask and a nasal cannula, and in front there is a fabric cover." .corregir}
 
 ## Essential survival kit
 
-Do not take off without a basic survival kit, above all if you fly over mountains or sparsely populated areas. It should include:
+Do not take off without a basic survival kit, above all if you fly over mountains or sparsely populated areas (@fig-08-cap14-equipo-supervivencia). It should include:
 
 * **Water**: at least 1 or 2 litres. Dehydration clouds judgement.
 * **Signalling**: a signal mirror and a whistle.
 * **Thermal protection**: a survival (foil) blanket so as not to become hypothermic if you have to spend the night out.
 * **Power**: a mobile phone with a charged battery and, ideally, a power bank.
 
-![Essential components of the survival kit and PLB](imagenes/08-cap14-equipo-supervivencia.jpg){#fig-08-cap14-equipo-supervivencia width="45%"}
+![Essential components of the survival kit and PLB *(FIX: the PLB looks like a hand-held VHF radio; add the whistle, the mobile phone and the power bank from the text, and either remove the first-aid kit or mention it in the text)*](imagenes/08-cap14-equipo-supervivencia.jpg){#fig-08-cap14-equipo-supervivencia width="45%" fig-alt="Illustration of the pilot's survival equipment around an orange bag: locator beacon, water bottle, signal mirror, thermal blanket and first-aid kit." .corregir}
 
 ::: {.postit}
 **Chapter summary: emergency equipment**
 
-* **ELT / PLB**: your lifesaving beacon. 406 MHz beacons with GPS send your exact position to the satellite within minutes. The old 121.5 MHz ones are no longer monitored by satellite.
-* **Oxygen**: the rule is SAO.OP.150: the pilot assesses the risk of hypoxia; if they cannot assess it, oxygen always above 10,000 ft (AMC1). EDS (demand) systems save a lot of oxygen. The physiology is covered in **Book 2 — Human Performance**, chapter 4.
+* **Exit aids**: the canopy jettisons with one or two handles, and the Röger hook makes it fly off upwards, away from you; the handholds take 200 daN so that you can push yourself out; NOAH lifts you on a gas cushion, with the canopy already gone. Find all of them on the ground.
+* **ELT and PLB**: 406 MHz beacons with GPS send your exact position to the satellite within minutes. The old 121.5 MHz ones are no longer monitored by satellite. A commercial satellite messenger does not replace them.
+* **Oxygen**: the pilot-in-command assesses the risk of hypoxia; if they cannot assess it, oxygen for everyone above 10,000 ft pressure altitude. EDS (demand) systems save a lot of oxygen. The physiology is covered in **Book 2 — Human Performance**, chapter 4.
 * **Survival kit**: water, warm clothing, signal mirror, charged mobile phone. If you land on a remote hillside, it may take hours or days to get you out. Dress for the temperature outside, not for the one in the cockpit.
 :::

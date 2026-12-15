@@ -1,10 +1,9 @@
 ---
 origen: 08-aeronave-sistemas/cap06-instrumentos.qmd
-origen-commit: 5a7d271
+origen-commit: 0f374aa
 ---
 
 # Instruments
-
 
 > A sailplane's panel is spartan: three pressure instruments, a radio and not much else. With so few, you need to know what each one measures and how it fails.
 >
@@ -12,13 +11,13 @@ origen-commit: 5a7d271
 > In this chapter you will learn:
 >
 >
-> * **The pitot-static system**: the pressure sources that feed the basic instruments.
+> * **The pitot-static system**: the pressure sources that feed the basic instruments, and what they read when a source is blocked.
 > * **The basic trio**: airspeed indicator (and its colour arcs), altimeter and variometer.
 > * **The minimum required equipment**: which instruments the rules require for each type of flight.
 > * **The total energy variometer**: why it ignores “stick thermals” and only shows air that is really rising.
 > * **Safety avionics**: VHF radio, transponder and FLARM.
 
-The instruments are the pilot's extra “senses”. Much of soaring relies on perception (the sound of the air, the position of the nose, the pressure in the seat), but the instruments give the precision you need to get the most out of the sailplane and fly safely.
+The instruments are the pilot's “senses”. Much of soaring relies on perception (the sound of the air, the position of the nose, the pressure in the seat), but the instruments give the precision you need to get the most out of the sailplane and fly safely.
 
 ## Pressure sources: pitot and static
 
@@ -33,20 +32,33 @@ Pressure sources are a magnet for insects. A spider's nest in the pitot will mak
 
 ## The basic trio: airspeed indicator, altimeter and variometer
 
-1. **Airspeed indicator (ASI)**: shows the indicated airspeed (*IAS*). It is the most important instrument for safety; if it fails, fly by the sound of the air and the attitude of the nose.
-2. **Altimeter**: works as a barometer calibrated in feet or metres. It shows height above a reference (QNH or QFE).
-3. **Variometer**: shows vertical speed. In a sailplane, it is how you know whether you are in rising air (a thermal) or sinking air.
+1. **Airspeed indicator (ASI)**: inside the case there is an elastic capsule that receives the total pressure from the pitot on the inside; the case around it receives the static pressure. The capsule only feels the difference, the dynamic pressure, which grows with speed. That is how it shows the indicated airspeed (IAS). It is the most important instrument for safety; if it fails, fly by the sound of the air and the attitude of the nose.
+2. **Altimeter**: a sealed, almost evacuated aneroid capsule inside a case connected to the static source. As you climb, the pressure falls and the capsule expands; as you descend, it contracts. It works as a barometer calibrated in feet or metres, and what it shows depends on how you set it: with **QNH**, **altitude** above mean sea level; with **QFE**, **height** above the aerodrome; with **1013 hPa**, **pressure altitude**, the one used for flight levels.
+3. **Variometer**: shows vertical speed. It does not measure the pressure but how it changes: a flask (the **capacity bottle**) is connected to the outside through the instrument, and as you climb or descend air flows out of it or in, and the variometer measures that flow. In a sailplane it tells you whether you are in rising air (a thermal) or sinking air.
+
+### If a source is blocked
+
+Insects, water or ice can block a source in flight. The danger is not a needle dropping to zero, which you notice at once, but one that keeps moving with a false reading:
+
+| Blocked source | Airspeed indicator | Altimeter | Variometer |
+| --- | --- | --- | --- |
+| Pitot, with the drain clear | Drops to zero: the pressure escapes through the drain | Normal | Normal |
+| Pitot and its drain (or a pitot without a drain) | Works like an altimeter: over-reads in the climb and under-reads in the descent | Normal | Normal |
+| Static vents | Under-reads in the climb and **over-reads in the descent** | Stays at the altitude where the blockage happened | Zero, if it uses the static source |
+: What each instrument reads when a source is blocked {#tbl-08-cap06-bloqueos}
+
+The third row is the most treacherous (@tbl-08-cap06-bloqueos): on the approach, as you descend, the airspeed indicator shows more than you have, and if you trust it you can get slow without knowing. And a nest in a pitot without a drain leaves the needle at zero on the take-off run, but on the aerotow, as you climb, it starts to show a speed that does not exist. When a reading does not match the sound of the air and the attitude of the nose, fly by attitude and sound.
 
 ### The colour arcs on the airspeed indicator
 
-The face of the airspeed indicator carries colour markings that sum up the sailplane's speed limitations:
+The face of the airspeed indicator carries colour markings that sum up the sailplane's speed limitations; on digital indicators, such as the one in @fig-08-cap06-8-6-4-2-anemometro, they are drawn the same way on the screen:
 
 ::: {.arco-blanco}
-**White arc**: only on sailplanes with flaps (chapter 5). It marks the operating range for the **positive** settings, from 1.1 times the stalling speed with the flaps in the landing position up to **V~FE~**, the maximum flaps-extended speed. It sits in the lower part of the dial, overlapping the green arc: lowering flaps above V~FE~ can damage the flap and its control. The **negative** settings are another matter. They are meant for cruising between thermals and are used well above that arc; their limits are not on the dial but on the limitations placard and in the Flight Manual.
+**White arc**: only on sailplanes with flaps (chapter 5). It marks the operating range for the **positive** settings, from 1.1 times the stalling speed at maximum mass with the flaps in the landing position up to **V~FE~**, the maximum flaps-extended speed. It sits in the lower part of the dial, overlapping the green arc: lowering flaps above V~FE~ can damage the flap and its control. The **negative** settings are another matter. They are meant for cruising between thermals and are used well above that arc; their limits are not on the dial but on the limitations placard and in the Flight Manual.
 :::
 
 ::: {.arco-verde}
-**Green arc**: normal operating range, from 1.1 times the stalling speed up to **V~RA~**, the rough-air speed (CS 22.1545). Do not confuse it with the manoeuvring speed (V~A~): that is a structural limit that is not marked on the dial (it is covered in **Book 5 — Principles of Flight**, chapter 5).
+**Green arc**: normal operating range, from 1.1 times the stalling speed at maximum mass, with the flaps neutral and the undercarriage retracted, up to **V~RA~**, the rough-air speed.^[EASA Certification Specifications CS-22, CS 22.1545.] Do not confuse it with the manoeuvring speed (V~A~): that is a structural limit that is not marked on the dial (it is covered in **Book 5 — Principles of Flight**, chapter 5).
 :::
 
 ::: {.arco-amarillo}
@@ -54,12 +66,12 @@ The face of the airspeed indicator carries colour markings that sum up the sailp
 :::
 
 ::: {.arco-rojo}
-**Red radial line**: V~NE~ (never-exceed speed). An absolute limit, never a target.
+**Red radial line**: V~NE~, the never-exceed speed. An absolute limit, not a target.
 :::
 
-The **yellow triangle** found on many sailplanes is not an arc but a separate mark: the recommended approach speed at maximum mass without water ballast.
+The **yellow triangle** found on many sailplanes is not an arc but a separate mark: the **minimum** approach speed recommended by the manufacturer, at maximum mass without water ballast. It is a floor, not a fixed speed: with wind, gusts, wind gradient or water in the wings, approach faster. Powered sailplanes also have a **blue radial line**: V~Y~, the best rate-of-climb speed under power.^[CS 22.1545(e) and (f).]
 
-![Modern ADI2 airspeed indicator, with airspeed, altitude and vertical speed displays](imagenes/08-cap06-8-6-4-2-anemometro.png){#fig-08-cap06-8-6-4-2-anemometro}
+![Modern ADI2 airspeed indicator, with airspeed, altitude and vertical speed displays *(FIX: remove the “60 fps” label; better still, a clean analogue airspeed indicator with its arcs and marks, which is what the text explains)*](imagenes/08-cap06-8-6-4-2-anemometro.png){#fig-08-cap06-8-6-4-2-anemometro fig-alt="Round digital indicator with the speed scale in km/h and its colour arcs: green, yellow and a red mark near 140, with a yellow triangle near 100. In the centre, the altitude, the outside air temperature and the vertical speed." .corregir}
 
 These markings are backed up by the aerotow and winch launch speeds given on the limitations placard and in the Flight Manual. And take care in high-altitude wave flying: the **indicated** V~NE~ decreases; the reason is explained in **Book 5 — Principles of Flight**, chapter 5.
 
@@ -68,37 +80,45 @@ These markings are backed up by the aerotow and winch launch speeds given on the
 Not every instrument on the panel is compulsory. The European rules set a minimum that depends on the type of flight, and require more instruments the worse the visibility conditions.
 
 ::: {.callout-important title="Regulation"}
-**SAO.IDE.105** requires every sailplane to have a means of measuring and displaying the time (in hours and minutes), pressure altitude and indicated airspeed. Powered sailplanes must also have magnetic heading.
+Every sailplane must have a means of measuring and displaying the time (in hours and minutes), pressure altitude and indicated airspeed. Powered sailplanes must also have magnetic heading.^[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO), SAO.IDE.105(a).]
 
-For flying in cloud or at night, three more are added: vertical speed, attitude or turn and slip, and magnetic heading. Night flying also requires navigation, anti-collision, landing and cockpit lights.
+Vertical speed, attitude or turn and slip, and magnetic heading are added in three cases:^[SAO.IDE.105(b).]
+
+* when you cannot maintain the desired flight path without reference to an additional instrument (for example, with no natural horizon in sight);
+* when you fly in cloud;
+* when you fly at night.
+
+At night you also need anti-collision, navigation and landing lights; lighting for the essential instruments and equipment, supplied from the sailplane's electrical system; and an independent torch for the pilot-in-command and for each crew member.^[SAO.IDE.110.]
 :::
 
 ## Total energy (TE) variometer
 
-If you pull back on the stick, the sailplane climbs but loses speed. An ordinary variometer would show a climb when in fact you have not found any thermal: you have only traded speed for height. The **total energy variometer** (compensated by a venturi or a special probe) ignores these pilot-induced changes and only shows a climb when it really is the air mass pushing you upwards.
+If you pull back on the stick, the sailplane climbs but loses speed. An ordinary variometer would show a climb when in fact you have not found any thermal: you have only traded speed for height. The **total energy variometer** ignores these pilot-induced changes and only shows a climb when it really is the air mass pushing you upwards.
+
+To do that it is not connected to the static source but to a **total energy probe**: a small tube, usually on the fin, whose pressure is the static pressure minus the dynamic pressure. If you pull back on the stick you climb, but your speed falls; the pressure you lose by climbing you get back by flying slower, and the needle does not move (@fig-08-cap06-un-sistema-de-variometro-de-energia-tota).
 
 Modern electronic variometers add audio signals (beeps) that let you centre the thermal without taking your eyes off the sky, which also improves your lookout for traffic.
 
-![A total energy variometer system](imagenes/08-cap06-un-sistema-de-variometro-de-energia-tota.png){#fig-08-cap06-un-sistema-de-variometro-de-energia-tota}
+![Installation of a total energy variometer: the pitot and the static source feed the airspeed indicator and the altimeter, and the variometer, with its capacity bottle, is connected by a tube to the total energy probe on the fin. *(FIX: the enlarged variometer dial has a corrupt scale, with a 2 instead of the 0 and repeated or illegible figures; it should be symmetrical, 0, ±2, ±4… m/s. The probe label should say that it replaces the variometer's static source, with static minus dynamic pressure, not that it “regulates” that pressure. The labels are in Spanish.)*](imagenes/08-cap06-un-sistema-de-variometro-de-energia-tota.png){#fig-08-cap06-un-sistema-de-variometro-de-energia-tota fig-alt="Drawing of a sailplane with the nose cut away. In the nose, the pitot tube and a static source connected to the airspeed indicator and the altimeter; behind them, the variometer with its audio unit and the capacity bottle. A long tube runs along the fuselage to the total energy probe at the top of the fin. An enlargement shows the variometer dial with green figures above and red ones below." .corregir}
 
 ## Avionics: communication and safety
 
-* **VHF radio**: how you coordinate at the airfield and with air traffic control. Keep transmissions short to save the battery.
-* **Transponder**: makes the sailplane visible to controllers' radars and to the anti-collision systems (TCAS) of airliners.
-* **FLARM**: the anti-collision system built for gliding. It warns of other sailplanes nearby and of possible collision courses, with visual and audio alerts.
+* **VHF radio**: how you coordinate at the airfield and with air traffic control. When the sailplane has to carry a radio, it must be able to tune channels spaced at 8.33 kHz^[Commission Implementing Regulation (EU) 2023/1770, AUR.COM.3005.] and use the emergency frequency, 121.5 MHz.^[AMC1 SAO.IDE.130.] Keep transmissions short to save the battery. Radio technique and regulations are in **Book 4 — Communications**, chapters 3 and 7.
+* **Transponder**: it replies to secondary radar interrogations: it receives them on 1,030 MHz and replies on 1,090 MHz. A Mode S transponder also sends the aircraft's identification and its pressure altitude. It makes the sailplane visible to controllers' radars and to the anti-collision systems (TCAS) of airliners. It is compulsory in transponder mandatory zones (TMZ).^[SAO.IDE.135 and GM1 SAO.IDE.135.]
+* **FLARM**: the anti-collision system built for gliding. It transmits its position and flight path on the licence-free 868 MHz band and warns of other sailplanes nearby and of possible collision courses, with visual and audio alerts (@fig-08-cap06-4-2-ver-y-evitar). But it only sees aircraft with compatible equipment: many aeroplanes and helicopters do not show up, air traffic control does not receive it, and a badly placed antenna, screened by the carbon of the fuselage, leaves it blind in some direction. It is an aid to lookout, never a substitute for looking outside; its limits are covered in **Book 6 — Operational Procedures**, chapter 6.
 
-![FLARM detecting another sailplane below, “at eleven o'clock”](imagenes/08-cap06-4-2-ver-y-evitar.png){#fig-08-cap06-4-2-ver-y-evitar}
+![FLARM detecting another sailplane below, “at eleven o'clock” *(FIX: the dials in the cockpit photo, on the left, have meaningless figures; the FLARM diagram, on the right, is correct)*](imagenes/08-cap06-4-2-ver-y-evitar.png){#fig-08-cap06-4-2-ver-y-evitar fig-alt="Photo from the cockpit of a sailplane in flight, with another sailplane circled in red below and to the left. An enlargement shows the FLARM display, with its status lights and an eight-point rose pointing to the traffic below at eleven o'clock." .corregir}
 
-Some sailplanes also carry a magnetic compass and, as the cheapest and most reliable “instrument” of all, the yaw string taped to the canopy, which shows a sideslip better than any needle. Magnetism and the use of the compass are covered in **Book 9 — Navigation**, chapter 2; the yaw string in **Book 5 — Principles of Flight**, chapter 4.
-
+Some sailplanes also carry a magnetic compass (powered sailplanes always do). Once installed, its deviation must not exceed 10° in level flight (15° with the radio transmitting or the engine running), and if it exceeds 5° on any heading, there must be a card next to it with the deviations at intervals of no more than 30°.^[CS 22.1327(b) and CS 22.1547.] And, as the cheapest and most reliable “instrument” of all, there is the yaw string taped to the canopy, which shows a sideslip better than any needle. Magnetism and the use of the compass are covered in **Book 9 — Navigation**, chapter 2; the yaw string in **Book 5 — Principles of Flight**, chapter 4.
 
 ::: {.postit}
 **Chapter summary: instruments**
 
-* **Pitot and static**: the aircraft's senses. The pitot (nose or tail) measures total pressure; the static vents (fuselage) measure ambient pressure. If they are blocked (insects, water), you lose your speed and height information.
-* **Airspeed indicator**: know your colour arcs. White (flapped sailplanes only): positive settings, up to V~FE~; negative settings are used faster and their limit is on the placard, not on the dial. Green: normal, up to V~RA~ (rough-air speed). Yellow: caution, from V~RA~ to V~NE~ (smooth air only). Red line: V~NE~, danger to life. Yellow triangle: approach speed at maximum mass without water ballast.
-* **Minimum equipment (SAO.IDE.105)**: time, pressure altitude and indicated airspeed for every sailplane (plus magnetic heading if powered). For cloud or night, vertical speed, attitude or turn and slip, and magnetic heading are added.
-* **Altimeter**: remember to set it. QNH for altitude above mean sea level (routes, airspace); QFE for height above the airfield (circuit).
-* **Variometer (total energy)**: the instrument you use most. It ignores “stick thermals” (which trade speed for height) and only tells you whether the air mass is rising or sinking.
-* **Avionics**: VHF radio, transponder and FLARM. FLARM is the anti-collision safety net of gliding.
+* **Pitot and static**: the sailplane's senses. The pitot (nose or tail) measures total pressure; the static vents (fuselage) measure ambient pressure. The airspeed indicator measures the difference; the altimeter and the variometer, the static pressure.
+* **Blocked sources**: pitot with the drain clear, airspeed reads zero; pitot without a drain, the airspeed indicator over-reads in the climb and under-reads in the descent. Static vents blocked: altimeter frozen and an airspeed indicator that over-reads in the descent, the approach trap. If it does not match the sound and the attitude, fly by attitude.
+* **Airspeed indicator**: know your colour arcs. White (flapped sailplanes only): positive settings, up to V~FE~; negative settings are used faster and their limit is on the placard, not on the dial. Green: normal, up to V~RA~ (rough-air speed). Yellow: caution, from V~RA~ to V~NE~ (smooth air only). Red line: V~NE~, danger to life. Yellow triangle: minimum recommended approach speed, at maximum mass without water; with wind or gusts, faster. On powered sailplanes, blue line: V~Y~.
+* **Minimum equipment**: time, pressure altitude and indicated airspeed for every sailplane (plus magnetic heading if powered). With no natural horizon, in cloud or at night, vertical speed, attitude or turn and slip, and magnetic heading are added. At night, anti-collision, navigation and landing lights, instrument lighting and a torch as well.
+* **Altimeter**: remember to set it. QNH for altitude above mean sea level (routes, airspace); QFE for height above the airfield (circuit); 1013 hPa for pressure altitude.
+* **Variometer (total energy)**: connected to the total energy probe instead of the static source, it ignores “stick thermals” (which trade speed for height) and only tells you whether the air mass is rising or sinking.
+* **Avionics**: 8.33 kHz VHF radio, with 121.5 MHz for emergencies; transponder (1,030/1,090 MHz), compulsory in TMZs; FLARM, the anti-collision safety net of gliding, which only sees compatible equipment and never replaces looking outside.
 :::

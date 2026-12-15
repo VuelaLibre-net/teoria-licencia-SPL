@@ -1,6 +1,6 @@
 ---
 origen: 08-aeronave-sistemas/cap03-tren-de-aterrizaje-ruedas-neumaticos-y-frenos.qmd
-origen-commit: 4640b79
+origen-commit: e05d8d2
 ---
 
 # Landing gear, wheels, tyres and brakes
@@ -13,6 +13,7 @@ origen-commit: 4640b79
 >
 > * **Undercarriage configurations**: fixed and retractable, and the discipline each one demands.
 > * **Shock absorption and “fuse elements”**: how the undercarriage protects the pilot in a heavy landing.
+> * **Wheels and tyres**: the inflation pressure and the creep mark.
 > * **The braking system**: types of brake, how they are operated and their limits.
 > * **The tail skid and tailwheel**: the wear points to keep an eye on.
 > * **What to do if the undercarriage will not come down**: the mildest emergency in the catalogue, if you handle it well.
@@ -21,13 +22,17 @@ The undercarriage is the sailplane's interface with the ground. We spend almost 
 
 ## Undercarriage configurations
 
-Depending on the use and performance of the sailplane, there are two main types:
+Depending on the use and performance of the sailplane, there are two main types (@fig-08-cap03-mecanismo-tren):
 
 * **Fixed undercarriage**: common on training sailplanes (such as the ASK-21). Usually a sturdy main wheel, sometimes with a nose wheel and a tailwheel (or skid). Its great advantage is simplicity: there is nothing to forget to lower.
 * **Retractable undercarriage**: the standard on performance sailplanes. Hiding the wheel inside the fuselage removes a good part of the drag. The mechanism is usually manual, with a lever on the right-hand side of the cockpit.
 
+![Undercarriage configurations on three sailplanes: top, a classic with a skid, fixed main wheel and tailwheel; middle, a two-seater with nose, main and tail wheels; bottom, a sailplane with a retractable main wheel and a tailwheel. *(FIX: this is not a retractable undercarriage mechanism but a sheet of configurations. In the top photo, “Rueda de cola” labels a metal skid; “Rueda de cola desprendible” should be “Rueda de cola fusible” (not to be confused with the tail dolly); the accents are missing from “Patín” and “Patín de punta de ala”. The labels are in Spanish.)*](imagenes/08-cap03-mecanismo-tren.jpg){#fig-08-cap03-mecanismo-tren fig-alt="Sheet of three photographs of sailplanes with enlarged details of the undercarriage. Top, a classic high-wing sailplane with a skid under the nose, a fixed main wheel, a wingtip wheel and a tail skid labelled as a tailwheel. Middle, a two-seater with a nose wheel, a fixed main wheel, a wingtip skid and a tailwheel. Bottom, a sailplane in flight with the retractable main wheel down and a tailwheel." .corregir}
+
+On a retractable undercarriage, the leg comes down and locks by passing a dead centre: the linkage goes **over-centre**, so the weight of the sailplane pushes it against its stop instead of folding it. That is why it is not enough for the wheel to be out: it has to be **down and locked**, with the lever in its detent. Many sailplanes also have an audible warning that sounds if you open the airbrakes with the wheel up. V~LO~, the maximum speed for lowering or retracting the undercarriage, is shown on the cockpit placard or on the airspeed indicator: below it, certification guarantees that the mechanism moves without difficulty.^[EASA Certification Specifications CS-22, CS 22.729(b) and CS 22.1563(d).] Above it, the air pressure can prevent it or damage the doors.
+
 ::: {.callout-tip title="Golden rule"}
-Treat the management of a retractable undercarriage as sacred: it is retracted only after releasing from the launch and reaching a safe height, and it is lowered again on joining the downwind leg, without exception. Make it part of your mental check before landing.
+Handle a retractable undercarriage the same way every time: it is retracted only after releasing from the launch and reaching a safe height, and it is lowered again on joining the downwind leg, without exception. Make it part of your mental check before landing.
 :::
 
 ## Suspension and “fuse elements”
@@ -36,35 +41,43 @@ Unlike heavy aircraft, many sailplanes have only basic shock absorption: rubber 
 
 Even so, the undercarriage does an important safety job: it works as a **fuse element**. In a very heavy landing, the undercarriage mounting is designed to break before the main fuselage structure, absorbing part of the energy of the impact and protecting the pilot's spine.
 
+## Wheels and tyres
+
+The main wheel has a low-pressure tyre, almost always with an inner tube. The correct pressure is marked on the sailplane itself, next to the wheel or in the cockpit:^[CS 22.1557(e).] check it with a gauge, not by eye. Under-inflated, the tyre squashes, rolling resistance increases and it can come off the rim in a crosswind landing; over-inflated, it bounces and passes the shock on to the structure.
+
+In the inspection, look at the tyre (cuts, cracks, wear, flat spots from braking) and at the **creep mark**: a painted line across the tyre and the rim. If the two halves no longer line up, the tyre has turned on the rim, usually through low pressure or hard braking, and it drags the inner tube with it: the valve ends up torn off and the wheel goes flat at once. Check the rim as well, for dents or cracks, and that the valve stands straight.
+
 ## Tail skid and tailwheel
 
 At the tail, sailplanes have a skid (on classic types) or a small tailwheel. It protects the fuselage in nose-high landings and while taxiing or being moved on the ground. It is a point of constant wear: in the daily inspection, check the skid shoe or the tailwheel tyre and how firmly it is fixed to the fuselage. Many sailplanes also have small wheels or protective pads on the wingtips for turning on the ground.
 
 ## The braking system
 
-The wheel brake is key to stopping the landing run, above all on short runways or in outlandings.
+The wheel brake shortens the landing run, above all on short runways or in outlandings.
 
-* **Type of brake**: modern types have hydraulic disc brakes, which work very well; older ones have drum brakes.
+* **Type of brake**: modern types have hydraulic disc brakes, which work very well and get rid of heat better; older ones have drum brakes.
 * **Operation**: on most sailplanes the brake comes on when the airbrake lever is moved to the end of its travel. On others it is on the pedals or on a separate lever.
+* **Check**: before take-off, check that the brake works and holds the wheel.
 
 ::: {.callout-warning title="Safety"}
-Do not brake harshly at the start of the landing run if you are still fast: you can cause a nose-over (the nose digs into the ground) or flat-spot the tyre through excessive wear.
+Do not brake harshly at the start of the landing run if you are still fast: you can cause a nose-over (the nose digs into the ground) or lock the wheel and wear a flat spot on the tyre.
 :::
 
 ## Maintenance and emergencies
 
-An under-inflated tyre does not just increase rolling resistance: it can come off the rim in a crosswind landing. Always check the condition of the wheel and that the retraction cables are clean: mud or grass that builds up can jam the mechanism.
+Always check that the wheel well and the retraction cables are clean: mud or grass that builds up can jam the mechanism.
 
-And if the undercarriage will not come down? If the lever is stuck, a gentle jolt (a dive followed by a pull-up) sometimes helps gravity force it down. And if you do end up landing with the wheel up, do it on grass: the damage is usually limited to scrapes in the fuselage gelcoat, without putting the pilot at risk.
+And if the undercarriage will not come down? First, whatever the AFM says. Check that the lever is not held by its latch or by a loose object, and that you are below V~LO~. Only if the AFM does not advise against it, a gentle g load (a slight dive followed by a pull-up) can help gravity force it down. If the wheel comes out but does not lock down, the safest option is usually to retract it fully: a half-extended leg can fold on landing and break the fuselage.
 
-![Typical mechanism of a manual retractable undercarriage](imagenes/08-cap03-mecanismo-tren.jpg){#fig-08-cap03-mecanismo-tren}
+And if you have to land with the wheel up, do it on grass, at the minimum safe speed and with the harness pulled tight, and expect to have no wheel brake to shorten the run. The damage is usually limited to scrapes in the fuselage gelcoat, without putting the pilot at risk.
 
 ::: {.postit}
 **Chapter summary: undercarriage**
 
-* **Configurations**: fixed undercarriage (training, simple) or retractable (performance). The retractable one is lowered without fail on the downwind leg: wheel down and locked.
-* **Shock absorption**: on many sailplanes the only suspension is the tyre and your cushion. The undercarriage acts as a “fuse element”: in a very heavy landing it breaks before the fuselage does.
-* **Brakes**: disc (effective, but they can overheat) or drum. They come on at the end of the airbrake travel or with a separate lever. Check that they work before take-off.
+* **Configurations**: fixed undercarriage (training, simple) or retractable (performance). The retractable one is lowered without fail on the downwind leg and below V~LO~: wheel down and locked, with the linkage over-centre and the lever in its detent.
+* **Tyres**: pressure marked on the sailplane and checked with a gauge. The creep mark must still line up: if it has moved, the tyre is turning on the rim and can tear the valve off.
+* **Shock absorption**: on many sailplanes the only suspension is the tyre. The undercarriage acts as a “fuse element”: in a very heavy landing it breaks before the fuselage does.
+* **Brakes**: disc (more effective and better with heat) or drum. They come on at the end of the airbrake travel or with a separate lever. Check that they work before take-off.
 * **Tail skid**: protects the fuselage in nose-high landings. A wear point to keep an eye on.
-* **Undercarriage will not come down**: try a gentle jolt; if that fails, land on grass with the wheel up. Minor damage, pilot safe.
+* **Undercarriage will not come down**: AFM first; latch, obstructions and V~LO~; a gentle g load only if the AFM does not forbid it. If it will not lock down, retract it fully and land on grass with the wheel up, harness tight and no wheel brake. Minor damage, pilot safe.
 :::

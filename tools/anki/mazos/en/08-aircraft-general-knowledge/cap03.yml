@@ -23,7 +23,7 @@ tarjetas:
     reverso: |
       **It acts as a fuse element: it breaks before the fuselage does.**
 
-      On many sailplanes the only suspension is the tyre and the cushion.
+      On many sailplanes the only suspension is the tyre.
 
   - id: frenos-de-rueda
     tipo: basica
@@ -31,8 +31,8 @@ tarjetas:
     reverso: |
       **At the end of the airbrake lever's travel, or with a separate lever.**
 
-      Disc (effective, but they overheat) or drum. Check that they work before
-      take-off.
+      Disc (more effective and better at handling heat) or drum. Check that
+      they work before take-off.
 
   - id: frenar-con-brusquedad
     tipo: basica
@@ -46,10 +46,47 @@ tarjetas:
     tipo: basica
     anverso: If the undercarriage **will not come down**, what do you do?
     reverso: |
-      **A gentle jolt; if it still will not come down, land on grass with the
-      wheel up.**
+      **Whatever the AFM says: latch, obstructions and V<sub>LO</sub>; a
+      gentle g load only if the AFM does not forbid it.**
 
-      Minor damage, pilot safe.
+      If it does not lock down, retract it fully and land on grass with the
+      wheel up, harnesses tight and no wheel brake.
+
+  - id: tren-sobrecentrado-y-vlo
+    tipo: basica
+    anverso: What does it mean for a retractable undercarriage to be **down and locked**, and up to what speed is it operated?
+    reverso: |
+      **The linkage has passed its dead centre (over-centre) and the lever is
+      in its notch:** the weight pushes the leg against its stop instead of
+      folding it.
+
+      It is lowered or retracted below **V<sub>LO</sub>**, shown on the
+      placard or on the airspeed indicator.
+
+      *Basis: CS 22.729(b) and CS 22.1563(d).*
+
+  - id: marca-de-deslizamiento
+    tipo: basica
+    anverso: What does the wheel's **creep mark** show, and why does it matter?
+    reverso: |
+      **If the line painted across tyre and rim no longer lines up, the tyre
+      has turned on the rim.**
+
+      It drags the inner tube and can tear out the valve: the wheel goes flat
+      at once. It is usually caused by low pressure or hard braking.
+    etiquetas: [Safety]
+
+  - id: presion-del-neumatico
+    tipo: basica
+    anverso: Where is the **tyre pressure** shown, and what happens if it is low?
+    reverso: |
+      **Marked on the sailplane itself, next to the wheel or in the cockpit.**
+      It is checked with a pressure gauge.
+
+      With low pressure, rolling resistance increases and the tyre can come
+      off the rim in a crosswind.
+
+      *Basis: CS 22.1557(e).*
 
   - id: patin-de-cola
     tipo: basica

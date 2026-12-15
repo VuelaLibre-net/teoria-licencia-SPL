@@ -1,6 +1,6 @@
 ---
 origen: 08-aeronave-sistemas/cap13-paracaidas-de-emergencia.qmd
-origen-commit: 3da730a
+origen-commit: 4d106da
 ---
 
 # Emergency parachutes
@@ -11,56 +11,75 @@ origen-commit: 3da730a
 > In this chapter you will learn:
 >
 >
-> * **The parachute as a system**: canopy, container, ripcord handle and the enemies of nylon.
-> * **Maintenance**: periodic repacking, service life and daily care.
+> * **The parachute as a system**: canopy, container, ripcord handle or static line, and the enemies of nylon.
+> * **When it is compulsory** to wear one, and how it is certified.
+> * **Maintenance**: periodic repacking, service life, daily care and the check before flight.
 > * **Putting on and adjusting the harness**: why a loose harness causes injuries.
 > * **The bail-out sequence**, in summary; the full training is in **Book 6 — Operational Procedures**, chapter 8.
 
-The emergency parachute is the equipment no pilot wants to use for the first time, but that every pilot has to know how to handle perfectly. In gliding, where the risk of a collision in a thermal is real, it is your last line of defence.
+The emergency parachute is the equipment no pilot wants to use for the first time, but that every pilot has to know how to use. In gliding, where the risk of a collision in a thermal is real, it is the last thing you have left.
 
-## The parachute: your life insurance
+## The parachute as a system
 
 Most sailplane parachutes are manually opened. The canopy is packed in a container that the pilot wears on their back and which also serves as the seat back.
 
-It is a precision mechanical system, and it needs looking after.
+Others, common in training, are opened by a *static line*: a strap that is clipped before take-off to an anchorage in the cockpit and opens the container when it goes taut, once the pilot is already clear of the sailplane. That anchorage is marked in red^[EASA Certification Specifications CS-22, CS 22.1561.] and is designed to take 300 daN in any direction.^[CS 22.595.] Clipping it on is part of the checklist before take-off: if you forget, the parachute will not open by itself.
+
+It is not a passive object: it is a precision mechanical system, and it needs looking after.
 
 * **Damp**: sweat or rain make the fabric stick together and delay opening.
 * **UV rays**: sunlight degrades the nylon fibres. Always keep the parachute in its bag or inside the closed cockpit.
 
+::: {.callout-important title="Regulation"}
+Part-SAO does not in general require a parachute to be worn in a sailplane. It is required by the AFM of some types, by many clubs and by the rules of almost every competition. If you carry a passenger wearing a parachute, how to use it is part of the safety briefing you give before the flight.^[AMC1 SAO.OP.110, point (b).] Emergency parachutes are certified to the technical standard ETSO-C23, or its FAA equivalent, and their label shows the maximum user weight and the maximum speed at which they may be deployed.
+:::
+
 ## Maintenance and packing
 
-Over time, the air trapped between the folds of the fabric is gradually lost. So the manufacturer requires periodic repacking by certified staff (usually every 6 or 12 months, depending on the model). Parachutes also have a maximum service life (often 15 or 20 years) set by the manufacturer, after which they are withdrawn from service.
+The air trapped between the folds of the fabric is gradually lost over time. That is why the manufacturer requires periodic repacking by certified staff (usually every 6 or 12 months, depending on the model). Parachutes also have a service life limit (often 15 or 20 years) set by the manufacturer, after which they are withdrawn from service.
+
+Before each flight, a quick check:
+
+* **The packing card**, in date.
+* **The seal and the pins** that close the container, intact and in place.
+* **The ripcord handle and its cable**, undamaged and properly seated; or the static line, with no cuts or wear.
+* **The harness and its buckles**, with no fraying or distortion, and the container clean and dry.
 
 ::: {.callout-tip title="Golden rule"}
-A parachute packed a week ago opens much sooner than one packed a year ago. Do not stretch the inspection periods: those seconds of difference in opening can be vital at low height.
+A parachute packed a week ago opens much sooner than one packed a year ago. Do not stretch the repacking intervals: those seconds of difference in opening can be decisive at low height.
 :::
 
 ## Putting it on and adjusting it
 
-The parachute must fit your body, not the seat. Leg straps tight (but still letting you walk), and the chest strap fastened. If you jump with a loose harness, the jolt of the opening can cause serious injuries to your spine or shoulders.
+The parachute has to be fitted to your body, not to the seat. The leg straps tight (but still letting you walk), and the chest strap fastened. If you jump with a loose harness, the jolt of the opening can cause serious injuries to your spine or shoulders.
 
 ## The bail-out sequence
 
-**Bail-out** from the sailplane, in an emergency that has left it uncontrollable (a collision, a structural failure), demands a sequence that is crystal clear in your head:
+Abandoning the sailplane (*bail-out*) in an emergency that leaves it uncontrollable, such as a collision or a structural failure, requires you to have the sequence very clear:
 
-1. **Jettison the canopy**: pull the red emergency handle.
-2. **Release the harness**: open the central safety buckle.
-3. **Jump**: push yourself out.
-4. **Pull the ripcord**: grip the handle firmly and pull hard, straightening your arm.
+1. **Jettison the canopy as the AFM says**: operate the emergency handle or handles, usually red, in the order the AFM sets, and push the canopy out.
+2. **Release the harness**: open the central buckle.
+3. **Jump**: push off towards the clearest side, away from the tail.
+4. **Separate from the sailplane**: if you have height to spare, count “one thousand, two thousand, three thousand” before opening; at low height, pull as soon as you are clear of the fuselage and the tail.
+5. **Pull the ripcord handle**: grip it firmly and pull hard, straightening your arm. With a static line, the parachute opens by itself.
 
-The full procedure (the decision to bail out, getting out under g forces, the descent under the canopy and the landing, including landings in water and on power lines) is set out in **Book 6 — Operational Procedures, chapter 8**. Here we stay with the equipment: if the parachute is not properly packed, properly adjusted and within its service life, the best jumping technique will be of no use to you.
+These are the same five steps as in **Book 6** (@fig-08-cap13-secuencia-salto).
+
+The full procedure (the decision to bail out, getting out under g forces, the descent under the canopy and the landing, including landings in water and on power lines) is set out in **Book 6 — Operational Procedures**, chapter 8. Here we stay with the equipment: if the parachute is not properly packed, properly adjusted and within its service life, the best jumping technique will be of no use to you.
 
 ::: {.callout-warning title="Safety"}
-The minimum recommended height for a jump with a reasonable chance of success is 150 metres above the ground. The canopy needs between 50 and 90 metres to deploy fully, and getting out uses up the first 100. Below that height the margin is critical. If the emergency happens high up, do not hesitate: every second of delay is height lost.
+Getting out of the cockpit uses up about 100 metres, and the canopy needs between 50 and 90 more to deploy fully: between 150 and 190 metres with no margin at all. That is why the decision to bail out is taken with at least about 250 to 300 metres above the ground. About 150 metres is already the critical threshold: below it, the parachute is unlikely to open in time. If the emergency happens high up, do not hesitate: every second of delay is height lost.
 :::
 
-![Emergency bail-out sequence and parachute opening](imagenes/08-cap13-secuencia-salto.jpg){#fig-08-cap13-secuencia-salto}
+![The bail-out sequence, from the canopy to the open parachute](imagenes/08-cap13-secuencia-salto.png){#fig-08-cap13-secuencia-salto fig-alt="Five numbered panels of a bail-out: releasing the canopy, releasing the harness, free fall clear of the sailplane with a three-second count if height allows, pulling the D-ring and parachute open, with a dashed line following the fall."}
 
 ::: {.postit}
 **Chapter summary: parachute (system)**
 
-* **Maintenance**: it does not last for ever. It needs periodic repacking and airing by a certified **rigger** (every 6–12 months, depending on the manufacturer), and it has a maximum service life (15 or 20 years, for example).
-* **Fit**: harness snug to the body, leg straps tight, chest strap fastened. A loose harness turns the opening jolt into an injury.
-* **Daily care**: UV light, damp and dirt are its enemies. Always carry it in its bag and do not leave it lying on the runway.
-* **Sequence**: canopy, harness, jump, ripcord. Recommended minimum: 150 m AGL. The full procedure is trained with **Book 6 — Operational Procedures**, chapter 8.
+* **Maintenance**: it does not last for ever. It needs periodic repacking and airing by a certified packer (*rigger*) (every 6 or 12 months, depending on the manufacturer) and it has a service life limit (15 or 20 years, for example).
+* **Adjustment**: harness fitted to the body, leg straps tight, chest strap fastened. A loose harness turns the opening jolt into an injury.
+* **Daily care**: UV light, damp and dirt are its enemies. Always carry it in its bag and do not leave it lying on the airfield. Before flying, check the card, the seal, the pins, the handle and the harness.
+* **Static line**: clipped before take-off to the red anchorage in the cockpit; if not, the parachute does not open by itself.
+* **Obligation**: Part-SAO does not in general require one; the AFM, the club or the competition does.
+* **Sequence**: canopy as the AFM says, harness, jump, separate, handle. Decide to bail out with at least about 250 to 300 m AGL; about 150 m is already the critical threshold. The full procedure is trained with **Book 6 — Operational Procedures**, chapter 8.
 :::

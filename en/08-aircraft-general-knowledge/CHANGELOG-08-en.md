@@ -13,7 +13,11 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
-**What to reread:** nothing of substance; only the bibliography, the acknowledgements and the glossary entry “Trim”.
+**What to reread:** **the whole book**, which was corrected after the December 2026 audit of the
+Spanish book: above all cap02, cap04, cap06, cap09, cap10, cap13 and cap14 (new section on emergency
+exit aids), the tables in cap04, cap06 and cap12, the glossary entries listed below, the syllabus
+appendix (exam format) and the Anki cards of every chapter. Also the bibliography and the
+acknowledgements.
 
 ### Fixed
 
@@ -23,6 +27,119 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 * **Bibliography** — Annex 3 joins the ICAO annexes most relevant to the glider pilot; the editions of the Glider Flying Handbook (2024), the Easy Access Rules for Sailplanes (September 2020 revision) and Reichmann's Spanish edition (Paraninfo, 1992) are given. Ported from the Spanish edition.
 * **Acknowledgements** — the ✓ legend now says that the review is an instructor's judgement and does not certify every technical or regulatory statement; the sentence on the classic manuals no longer runs into the list of names.
 * **Glossary, “Trim”** — takes the definition from book 05: a secondary control surface that relieves the pressure on the stick and is reset at every change of flight regime. The previous one described the mechanism (spring or tab, green lever), which chapter 5 still explains. Ported from the Spanish edition.
+* **cap02, ultimate load, Glossary and Anki** — it said that the ultimate load is the one that
+  breaks the structure. The ultimate load is 1.5 times the limit load, and the structure must
+  withstand it for at least three seconds without failing, even if it is left deformed: failure
+  comes when it is exceeded. With +5.3 g limit, +7.95 g. In the glossary, flutter no longer
+  appears only “above V~NE~”: play, altered mass balances or water in the surfaces can trigger it
+  below. Finding TEC-01 of the December 2026 book 08 audit.
+* **cap02 to cap06, figures** — the V-n diagram was an FAA chart in miles per hour, with limits
+  that are not those of CS-22: it is replaced by the one from Book 5, drawn to CS-22 in km/h, and
+  moved to “Design categories”. The CG calculation figure in cap04 had moments that did not come
+  from multiplying mass by arm: it becomes a table in the text with the exact arithmetic, the
+  *datum* and the limits. The undercarriage, flaps and total energy variometer figures carry an
+  IN REVIEW mark until they are redrawn. Finding TEC-02.
+* **cap04, mass and ballast, Glossary and Anki** — the maximum mass of the non-lifting parts is not
+  the mass without water: it excludes the wings and is the limit of the wing-fuselage joint. The
+  lead weights fitted according to the pilot are **removable trim ballast**, secured in their
+  mountings and counted as load; **fixed ballast** is permanent and part of the empty mass. A
+  forgotten fin ballast moves the CG aft with any pilot, and the tail dolly is added. Findings
+  TEC-03 and PED-02.
+* **cap04, weighing, and Anki** — Part-SAO requires weighing before first entry into service and
+  again when the effect of a modification or repair is not accurately known. The weighing is
+  signed by certifying staff, and the pilot-in-command checks before every flight that mass and
+  CG are within limits. Finding NOR-01.
+* **cap06, blocked sources, Glossary and Anki** — no more “you are left blind”: a table says what
+  each instrument shows with the pitot or the static vents blocked. The danger is the false
+  reading. Finding TEC-04.
+* **cap06, airspeed indicator and equipment, and Anki** — the yellow triangle is the **minimum**
+  recommended approach speed; the arcs are defined at maximum mass, the green one with flaps
+  neutral and undercarriage retracted, and powered sailplanes carry the blue V~Y~ line. The arcs
+  card gains the white arc. Additional instruments are also required without a natural horizon,
+  and night lights, with the independent torch, come from SAO.IDE.110. Finding NOR-02.
+* **cap07 to cap10, body, summaries and Anki** — what the summary and the cards taught without the
+  chapter explaining it moves into the body: loose articles in the cockpit (cap07), the daily
+  inspection and the defect record (cap09), and the start height, shock cooling and the mirror
+  (cap10). The card on an expired ARC no longer says the insurance “covers nothing”. Finding
+  COH-01.
+* **cap08, documents on board** — the figure labels the ARC as a certificate of airworthiness and
+  mixes what goes on board with what stays at the aerodrome: it carries an IN REVIEW mark. Finding
+  TEC-05.
+* **cap09, CofA and pilot-owner maintenance, and Anki** — the CofA belongs to each aircraft, not to
+  the type, and does not expire while airworthiness is maintained. Appendix II to Part-ML lists
+  exclusions, not example tasks. Designated members of a non-profit club may also do that
+  maintenance, and the aircraft may not be used in declared commercial
+  operations (subpart DEC of Part-SAO). Finding NOR-03.
+* **cap10, engine, and Anki** — the start height is above the ground (AGL) and set by the AFM.
+  Shock cooling is explained properly. The 30-45 minute reserve belongs to a TMG cruising under
+  power, not to a sustainer. Part-SAO rules on fuel and batteries, AVGAS UL91 and the drop in
+  manifold pressure with a constant-speed propeller are added. Finding TEC-06.
+* **cap11, water ballast, and Anki** — the polar moves right and down, the best glide ratio does
+  not change and is reached at a higher speed, and the minimum sink gets worse. Water is always
+  dumped before an outlanding, and on a runway according to the AFM. Finding TEC-07.
+* **cap12, batteries, Glossary and Anki** — LiFePO4 is the most stable lithium chemistry; the ones
+  that catch fire easily are the lithium-ion and polymer propulsion batteries. A table compares
+  lead-acid and LiFePO4. The Part-SAO rule on energy in flight concerns propulsion, not avionics: a
+  section on propulsion batteries is added. Finding TEC-08.
+* **cap13, parachutes, and Anki** — the decision to bail out is taken at 250-300 m AGL and 150 m is
+  the critical threshold, as in Book 6. The sequence has the same five steps as Book 6, and the
+  figure becomes its own. A Regulation box, the static line and its red anchorage and the
+  pre-flight inspection are added. Finding TEC-09.
+* **cap12 and cap14, figures** — the electrical diagram, the satellite messenger shown as a beacon
+  and the EDS figure carry an IN REVIEW mark. The text tells 406 MHz beacons apart from commercial
+  satellite messengers. Finding TEC-05.
+* **cap05, cap07, cap08 and cap09, regulations, Glossary and Anki** — canopy handle colours and
+  which hand operates each control; the PCC is mandatory when the AFM or the club requires it and
+  always recommended by EASA; the documents on board, electronic format and journey log separated
+  from maintenance records; in Part-ML, who issues the ARC, the 90 and 30 days, the tolerance of
+  the minimum inspection programme, who signs the CRS and when an SB is mandatory. Finding NOR-04.
+* **Glossary, cap07, cap11 and cap12, technical details, and Anki** — Schempp-Hirth airbrakes
+  nearly always come out of the upper surface only; sealing tape helps across the whole speed
+  range; water ballast is filled at low pressure, with an outside air thermometer and only the
+  additives in the AFM; main fuse and one per item of equipment. Finding TEC-10.
+* **cap03, undercarriage that will not lower, and Anki** — before the g load, the AFM, the latch,
+  obstructions and V~LO~; the g load only if the AFM does not forbid it; if it does not lock down,
+  retract it fully; and land on grass with harnesses tight and no wheel brake. Pending validation
+  by an instructor (#91). Finding PED-01.
+* **cap03, cap05, cap07 and Glossary, summary and body** — the brake test, the inspection of rods
+  and cables and the reading of the L'Hotellier figure move into the body; the PCC covers every
+  surface, also with automatic connections. Finding PED-02.
+* **cap01, cap06, cap09 and cap14, secondary figures** — the numbered cockpit, the digital airspeed
+  indicator, the FLARM photo, the maintenance cycle and the survival kit carry an IN REVIEW mark.
+  Finding PED-03.
+* **All figures, references** — each figure is cited in the paragraph that explains it. Finding
+  COH-02.
+
+### Added
+
+* **cap02, syllabus content, and Anki** — the five stresses on the structure, the CS-22 design
+  gusts and the reduced load factor with airbrakes out (+3.5 g / −1.5 g). Finding SYL-02 of the
+  December 2026 book 08 audit.
+* **cap03, syllabus content, and Anki** — wheels and tyres (pressure placard, creep mark), the
+  over-centre lock of the retractable undercarriage, the warning and V~LO~. Finding SYL-02.
+* **cap06, syllabus content, and Anki** — how each pressure instrument works, the 8.33 kHz radio
+  with 121.5 MHz, the transponder (1,030/1,090 MHz, Mode S, TMZ), the limits of FLARM and the
+  permitted compass deviation. Finding SYL-02.
+* **cap10, syllabus content, and Anki** — which licence a TMG or self-launching requires,
+  feathering, the engine mount, the firewall, the CG and the pitching moment of the pylon, and
+  cooling, lubrication and the mixture control. Finding SYL-02.
+* **cap14, emergency exit aids, Glossary and Anki** — the chapter did not cover syllabus item 8.14.
+  New opening section: a canopy that jettisons cleanly and the Röger hook, 200 daN handholds,
+  NOAH, getting out of an upturned sailplane and the whole-aircraft parachute. The glossary gains
+  “NOAH” and “Röger hook”. Finding SYL-01.
+* **Appendix, examination** — format of the official examination: 10 questions in 20 minutes, or a
+  combined paper of 40 questions in 80 minutes. Finding SYL-03.
+* **cap05, flaps and airbrakes, Glossary and Anki** — some training sailplanes and many motor
+  gliders have landing flaps; with airbrakes out the stall speed rises slightly. Finding ED-01.
+
+### Layout and production
+
+* **All figures** — every figure has a screen-reader description (`fig-alt`); unused and replaced
+  images are removed. Findings ED-01 and COH-02.
+* **Whole book** — regulatory references move into footnotes, placed after the punctuation, and
+  dense regulatory paragraphs become short lists (cap04 weighing, cap06 additional instruments,
+  cap09 ARC extension, pilot-owner exclusions and deferred defects). Ported from the prose review
+  of the Spanish edition.
 
 ## [0.8.3] — 21 November 2026
 

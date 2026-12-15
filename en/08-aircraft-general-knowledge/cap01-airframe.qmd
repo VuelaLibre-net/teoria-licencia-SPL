@@ -1,10 +1,9 @@
 ---
 origen: 08-aeronave-sistemas/cap01-estructura.qmd
-origen-commit: 9c75009
+origen-commit: 5439489
 ---
 
 # Airframe
-
 
 > The airframe is the first thing you inspect every morning and the last thing that should fail you in flight. Knowing what your sailplane is made of, and how each material reacts to sun, damp or a knock, is the basis of every pre-flight inspection.
 >
@@ -58,7 +57,7 @@ Protect the surface from the sun with covers and clean it without rubbing it dry
 
 If the sailplane were a body, the **spar** would be the backbone of the wing. It is the wing's main load-bearing member and carries a large part of the bending loads; the skin and other members also carry load, depending on the design. If the spar is damaged, or you suspect it is, the sailplane is out of service until competent staff have assessed it and decided whether an approved repair is possible.
 
-Many areas of the wing and fuselage use **sandwich construction**: two thin, stiff layers of fibre (the “skins”) with a light core of rigid foam or honeycomb between them.
+Many areas of the wing and fuselage use **sandwich construction**: two thin, stiff layers of fibre (the “skins”) with a light core of rigid foam or honeycomb between them (@fig-08-cap01-estructura-ala).
 
 This gives large surfaces with enormous stiffness and minimal weight. The price is fragility against point impacts: a knock against the edge of a hangar door can delaminate the inside while leaving hardly a mark outside.
 
@@ -73,27 +72,25 @@ The Perspex canopy is, together with your eyes, your main defence against collis
 * **Emergency exit**: each type has its own procedure. Depending on the design, it may mean opening the canopy, jettisoning it, or operating two handles in a set order. Find the handles on the ground and learn the AFM sequence with your instructor; colour or position is not enough to guess it.
 * **Caring for the Perspex**: use plenty of water or an approved product and a clean, soft cloth, without rubbing it dry. Do not use solvents or household cleaners unless the manufacturer allows them.
 
-The illustration below shows one particular configuration. The numbers 16 and 3 belong to this drawing only: **they are not a valid sequence for every sailplane**. In the aircraft you are going to fly, the AFM and the markings on its own handles are what count.
+@fig-08-cap01-8-1-2-1-cabina-de-un-planeador shows one particular configuration. The numbers 16 and 3 belong to this drawing only: **they are not a valid sequence for every sailplane**. In the aircraft you are going to fly, the AFM and the markings on its own handles are what count.
 
-![Example of a cockpit with two red handles for emergency opening.](imagenes/08-cap01-8-1-2-1-cabina-de-un-planeador.png){#fig-08-cap01-8-1-2-1-cabina-de-un-planeador fig-alt="Drawing of a cockpit with numbered controls. A warning highlights handles 16 and 3 as part of one particular emergency opening configuration, not as a general procedure."}
+![Example of a cockpit with two red handles for emergency opening *(FIX: name the airspeed indicator in the key, paint the trim control (1) green and, if one of the two canopy handles also opens it normally, draw it white with a red band)*](imagenes/08-cap01-8-1-2-1-cabina-de-un-planeador.png){#fig-08-cap01-8-1-2-1-cabina-de-un-planeador fig-alt="Drawing of a cockpit with numbered controls. A warning highlights handles 16 and 3 as part of one particular emergency opening configuration, not as a general procedure." .corregir}
 
 ## The towhook
 
 The release hook is the point where the sailplane is attached to the winch cable or the tow rope. What it is used for depends on the approved installation and the AFM, not just on where it is fitted. In the most common Tost configuration you will find these two types:
 
-
 * **Nose hook**: usually a Tost E 85 fitted in the nose and intended for aerotow. It has no automatic release.
-* **CG hook**: usually a Tost G 88 fitted under the fuselage, near the centre of gravity, and intended for winch launching.
+* **CG hook**: usually a Tost G 88 fitted under the fuselage, near the centre of gravity, and intended for winch launching (@fig-08-cap01-planeador).
 
-
-The hook used for the winch must have an automatic release (*back-release*), as CS 22.711 and CS 22.713 require. If the sailplane overflies the winch with load still on the cable, the mechanism lets the cable go even if the pilot does not pull the release knob.
+The hook used for the winch must have an automatic release (*back-release*), as CS-22 requires.^[EASA Certification Specifications CS-22, CS 22.711(a) and CS 22.713(b).] If the sailplane overflies the winch with load still on the cable, the mechanism lets the cable go even if the pilot does not pull the release knob.
 
 Many training sailplanes have both. The usual arrangement is nose for aerotow and CG for winch. The rule that matters, though, is this one: **use the hook that the AFM and the sailplane's placards authorise for that launch method**. Some types allow aerotow from a hook close to the CG; on those, follow the specific procedure in the manual.
 
 ![Towhook fitted under the fuselage, near the centre of gravity](imagenes/08-cap01-planeador.png){#fig-08-cap01-planeador width="50%" fig-alt="View from below of a sailplane next to the main wheel. A red circle marks the towhook under the fuselage."}
 
 ::: {.callout-warning title="Safety"}
-For a winch launch, use only the hook that the AFM authorises and that has an automatic release (**back-release**). A standard Tost E 85 nose hook does not have one and cannot be used for the winch. Do not try to work out compatibility from the position or appearance of the hook: check the manual and the placards before the cable is attached.
+For a winch launch, use only the hook that the AFM authorises and that has an automatic release (*back-release*). A standard Tost E 85 nose hook does not have one and cannot be used for the winch. Do not try to work out compatibility from the position or appearance of the hook: check the manual and the placards before the cable is attached.
 :::
 
 ::: {.callout-warning title="Safety"}
@@ -108,5 +105,5 @@ The towhook wears and has its own inspections. Keep track of its limits in time 
 * **Spar**: the main load-bearing member of the wing, although it does not work alone. If you suspect it is damaged, the sailplane is out of service until competent staff have assessed it.
 * **Sandwich construction**: two hard layers with a light core (foam or honeycomb). Very stiff and light, but delicate against point impacts.
 * **Canopy**: catches locked before take-off, emergency handles located and the AFM procedure learnt on the ground. Clean the Perspex with products the manufacturer accepts.
-* **Towhook**: use the one the AFM and placards authorise for each method. The hook used for the winch must have an automatic release (**back-release**). Check that it works in the pre-flight inspection.
+* **Towhook**: use the one the AFM and placards authorise for each method. The hook used for the winch must have an automatic release (*back-release*). Check that it works in the pre-flight inspection.
 :::

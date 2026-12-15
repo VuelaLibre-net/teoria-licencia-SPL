@@ -9,10 +9,14 @@ titulo: "Mass and balance"
 tarjetas:
   - id: mtow-vs-masa-sin-agua
     tipo: basica
-    anverso: Why are there two mass limits, with and without water?
+    anverso: What is the **maximum mass of the non-lifting parts**, and why does the water in the wings not count?
     reverso: |
-      **Because water in the wings does not load the wing root the way weight
-      in the cockpit does.**
+      **Everything that is not wing: fuselage, tail, occupants, load and
+      cockpit or fin ballast.** It is the limit of the wing-fuselage joint.
+
+      The water in the wings, like the mass of the wings themselves, is spread
+      along the span and relieves the root instead of loading it. It is a
+      different limit from the MTOM.
 
   - id: limites-de-cg-cual-es-peligroso
     tipo: basica
@@ -27,29 +31,48 @@ tarjetas:
     tipo: basica
     anverso: What does the cockpit **limitations placard** (CS-22) require?
     reverso: |
-      **That the minimum and maximum seat loads are visible.**
+      **That the maximum mass and the minimum and maximum cockpit loads are
+      clearly visible.**
 
       If your weight with parachute and clothing is below the minimum, ballast
       must be fitted before take-off, as the AFM specifies.
+
+      *Basis: CS 22.1557(h); checking mass and CG before the flight is the
+      pilot-in-command's duty, SAO.GEN.130(d)(4).*
     etiquetas: [Regulation]
 
   - id: lastre-fijo-de-plomo
     tipo: basica
-    anverso: What is **fixed ballast** and what is it for?
+    anverso: What is the difference between **fixed ballast** and **removable trim ballast**?
     reverso: |
-      **Lead plates in the nose, to correct an aft CG with a light pilot.**
+      **Fixed ballast is permanent and part of the empty mass. Removable trim
+      ballast is the lead weights fitted before the flight to make up the
+      weight of a light pilot and correct an aft CG.**
+
+      Removable ballast goes in its housing, secured with its fixings, and
+      counts as load, just like the pilot.
+
+      *Basis: CS 22.29(a)(1)(i), CS 22.31 and CS 22.1557(g).*
 
   - id: olvidar-vaciar-el-lastre-de-cola
     tipo: basica
-    anverso: What happens if you forget to empty the **fin ballast** with a light pilot in front?
+    anverso: What happens if you forget to empty the **fin ballast**?
     reverso: |
-      **A serious emergency: a dangerously aft CG.**
+      **The CG ends up dangerously far aft.**
+
+      The risk is greater with a light pilot or with the wings already empty
+      of water, but it can take the CG out of limits with any pilot.
 
   - id: cuando-se-pesa-el-planeador
     tipo: basica
-    anverso: When must the sailplane be weighed again, and where is it recorded?
+    anverso: When must the sailplane be weighed, and where is it recorded?
     reverso: |
-      **After repairs, repaints or changes of equipment**, as the maintenance
-      manual specifies.
+      **Before its first entry into service, and again when the effect of a
+      modification or repair is not accurately known**; also when the
+      maintenance manual requires it.
 
-      The result lives in the **weighing record**.
+      It is signed by certifying staff with a CRS. The result lives in the
+      **mass and balance report** (weighing record).
+
+      *Basis: SAO.POL.100 and GM1 SAO.POL.100(b).*
+    etiquetas: [Regulation]
