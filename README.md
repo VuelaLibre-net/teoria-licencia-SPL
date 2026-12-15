@@ -83,6 +83,9 @@ Si cambias contenido, añade la línea bajo la versión en curso. El CI comprueb
 
 Los `.qmd` son la fuente canónica: se editan directamente, no se generan. Las figuras siguen la [Guía de ilustraciones](GUIA_ILUSTRACIONES.md).
 
+El [taller local de ilustraciones](tools/ilustraciones/README.md) permite revisar la
+galería de los nueve libros, editar pies y comparar sustituciones, también con ChatGPT en tu navegador.
+
 ---
 
 ## Requisitos
