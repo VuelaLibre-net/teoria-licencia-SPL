@@ -3,10 +3,10 @@ schema: 1
 figura: 08-cap06-4-2-ver-y-evitar.png
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-15"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap06-instrumentos.qmd, «Aviónica: comunicación y seguridad»"
     licencia: "texto propio"
@@ -14,8 +14,8 @@ restricciones:
   - coherente con el texto y el pie del capítulo
   - sin marcas comerciales ni rótulos corruptos
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -41,3 +41,8 @@ Sustituir la foto de cabina por una limpia o recortarla, y conservar el esquema 
 ## Edición inglesa
 
 Revisar si el esquema lleva texto; si lo lleva, hace falta versión inglesa.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.

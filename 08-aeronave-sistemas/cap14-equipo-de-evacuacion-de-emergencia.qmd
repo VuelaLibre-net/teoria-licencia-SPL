@@ -36,7 +36,7 @@ Si tienes un accidente o una toma forzosa en una zona remota, necesitas que los 
 
 No confundas estas balizas con los mensajeros satelitales comerciales (@fig-08-cap14-1-11-2-equipos-de-emergencia-a-bordo). Mandan mensajes y posiciones por redes privadas que dependen de una suscripción, y no forman parte del sistema internacional de búsqueda y salvamento por satélite de 406 MHz (Cospas-Sarsat). Son un buen complemento, pero no sustituyen a la PLB ni a la ELT.
 
-![Mensajero satelital comercial, que no es una baliza de 406 MHz *(CORREGIR: sustituir por una PLB de 406 MHz, con su antena y su etiqueta de registro, sin marcas comerciales)*](imagenes/08-cap14-1-11-2-equipos-de-emergencia-a-bordo.png){#fig-08-cap14-1-11-2-equipos-de-emergencia-a-bordo width="45%" fig-alt="Comunicador satelital de mano, naranja y negro, con antena, pantalla, teclado completo y una tecla S.O.S., junto a un teléfono móvil con su aplicación de mensajes, seguimiento y S.O.S." .corregir}
+![Mensajero satelital comercial y su aplicación: mensajes, seguimiento y S.O.S. por una red privada. No sustituye a una baliza de 406 MHz.](imagenes/08-cap14-1-11-2-equipos-de-emergencia-a-bordo.png){#fig-08-cap14-1-11-2-equipos-de-emergencia-a-bordo width="45%" fig-alt="Comunicador satelital de mano, naranja y negro, con antena, pantalla, teclado completo y una tecla S.O.S., junto a un teléfono móvil con su aplicación de mensajes, seguimiento y S.O.S."}
 
 ::: {.callout-important title="Normativa"}
 Asegúrate de que tu baliza emite en 406 MHz. Las antiguas señales de 121,5 MHz ya no se vigilan por satélite; solo sirven para el rastreo cercano (*homing*) de los equipos de rescate. Y la baliza debe estar registrada oficialmente.
@@ -59,7 +59,7 @@ Como buena práctica fisiológica, que no como requisito normativo, muchos pilot
 1. **Flujo continuo**: el oxígeno sale sin parar de un depósito a través de una cánula o una máscara. Es sencillo, pero poco eficiente: gasta mucho gas. La cánula sólo sirve hasta unos 18.000 ft (FL180); por encima hace falta mascarilla (Libro 2, capítulo 4).
 2. **Sistemas EDS (*Electronic Delivery System*)**: dispositivos que detectan tu inspiración y sueltan un pulso de oxígeno justo cuando lo necesitas (@fig-08-cap14-sistema-de-demanda-de-pulso-electronico). Multiplican por tres o cuatro la duración de la botella.
 
-![Sistema de oxígeno con regulador electrónico a demanda (EDS) *(CORREGIR: rehacer sin rótulos corruptos y con la manguera bien conectada, de la botella al regulador y del regulador a la cánula)*](imagenes/08-cap14-sistema-de-demanda-de-pulso-electronico.png){#fig-08-cap14-sistema-de-demanda-de-pulso-electronico width="45%" fig-alt="Botella verde de oxígeno con su manorreductor, unida por una manguera a una caja electrónica de suministro a demanda; dos maniquíes muestran las dos salidas, una mascarilla y una cánula nasal, y delante hay una funda de tela." .corregir}
+![Sistema de oxígeno con regulador electrónico a demanda (EDS) *(CORREGIR: la manguera roja «de conexión» sale del EDS y vuelve al propio EDS, y la que baja del regulador se pierde detrás de la botella, así que no se ve por dónde va el oxígeno; el tubo de la mascarilla tampoco llega al EDS. Dibujar una sola manguera del regulador de la botella a la entrada del EDS y, desde su salida, el tubo a la cánula, y, si se mantiene, el de la mascarilla como alternativa. Rotular «EDS» una sola vez.)*](imagenes/08-cap14-sistema-de-demanda-de-pulso-electronico.png){#fig-08-cap14-sistema-de-demanda-de-pulso-electronico .corregir width="45%" fig-alt="Botella verde de oxígeno con su manorreductor, unida por una manguera a una caja electrónica de suministro a demanda; dos maniquíes muestran las dos salidas, una mascarilla y una cánula nasal, y delante hay una funda de tela."}
 
 ## Kit de supervivencia esencial
 
@@ -68,9 +68,10 @@ No despegues sin un kit básico de supervivencia, sobre todo si vuelas sobre mon
 * **Agua**: al menos 1 o 2 litros. La deshidratación nubla el juicio.
 * **Señalización**: un espejo de señales y un silbato.
 * **Protección térmica**: una manta de supervivencia (*foil*) para no entrar en hipotermia si te toca pasar la noche fuera.
+* **Primeros auxilios**: un botiquín pequeño, con vendas, gasas, apósitos y desinfectante, y tu medicación habitual si tomas alguna.
 * **Energía**: un teléfono móvil con la batería cargada y, a poder ser, una batería externa (*powerbank*).
 
-![Componentes esenciales del kit de supervivencia y baliza PLB *(CORREGIR: la PLB parece una emisora VHF portátil; añadir el silbato, el móvil y la batería externa del texto, y quitar el botiquín o mencionarlo en el texto)*](imagenes/08-cap14-equipo-supervivencia.jpg){#fig-08-cap14-equipo-supervivencia width="45%" fig-alt="Ilustración del equipo de supervivencia del piloto alrededor de una bolsa naranja: baliza de localización, botella de agua, espejo de señales, manta térmica y botiquín." .corregir}
+![Componentes esenciales del kit de supervivencia y baliza PLB](imagenes/08-cap14-equipo-supervivencia.jpg){#fig-08-cap14-equipo-supervivencia width="45%" fig-alt="Ilustración del equipo de supervivencia del piloto alrededor de una bolsa naranja: baliza PLB, botella de agua, espejo de señales, manta térmica, botiquín de primeros auxilios, silbato, teléfono móvil y batería externa."}
 
 ::: {.postit}
 **Resumen del capítulo: equipo de emergencia**

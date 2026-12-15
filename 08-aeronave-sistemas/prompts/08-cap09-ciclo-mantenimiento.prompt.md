@@ -3,10 +3,10 @@ schema: 1
 figura: 08-cap09-ciclo-mantenimiento.jpg
 tipo: diagrama-de-flujo
 estado: borrador
-fecha: "2026-12-15"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap09-aeronavegabilidad-y-mantenimiento.qmd, «AD y SB: directivas y boletines»"
     licencia: "texto propio"
@@ -14,8 +14,8 @@ restricciones:
   - coherente con el texto y el pie del capítulo
   - sin marcas comerciales ni rótulos corruptos
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -43,3 +43,8 @@ Rehacer el ciclo en vectorial con los rótulos correctos y las dos prórrogas an
 ## Edición inglesa
 
 Los rótulos van en español. Hace falta una versión inglesa.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.

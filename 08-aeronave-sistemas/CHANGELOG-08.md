@@ -18,6 +18,24 @@ rompe la compilación.
 
 ### Corregido
 
+* **cap01, cap03, cap05, cap06 y cap11, figuras** — la cabina nombra el anemómetro y pinta el
+  compensador en verde; el tren pasa a ser una lámina de configuraciones con «Patín», «Patín de
+  punta de ala» y «Rueda de cola fusible», y su pie ya no llama rueda de cola al patín del
+  clásico; los flaps señalan sólo los alerones y rotulan los aerofrenos; los diales del FLARM ya
+  tienen sentido; el variómetro de energía total tiene la escala simétrica y la sonda «sustituye a
+  la toma estática»; el lastre de agua rotula «Válvula cerrada» y «Válvula abierta»; y el pie del
+  anemómetro digital se reescribe.
+* **cap08, cap09, cap12 y cap14, figuras** — los documentos van en dos columnas, «A bordo» y «En
+  el aeródromo», con el CofA y el ARC por separado; el ciclo de mantenimiento dice «CofA» y recoge
+  las dos prórrogas del ARC; el sistema eléctrico pone un fusible por equipo y frecuencias de radio
+  en banda; el kit de supervivencia lleva PLB, silbato, móvil y batería; y el oxígeno ya no tiene
+  rótulos corruptos. En cap14, el pie del mensajero satelital ya no le atribuye los 406 MHz, que
+  son de las balizas.
+* **cap14, kit de supervivencia** — la lista añade un botiquín de primeros auxilios, que la figura
+  ya dibujaba.
+* **Figuras que siguen «EN REVISIÓN»** — el tren (cap03), el anemómetro y el variómetro (cap06),
+  los documentos (cap08), el ciclo de mantenimiento (cap09), el sistema eléctrico (cap12) y el
+  oxígeno (cap14). El pie de cada una dice lo que le falta.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.

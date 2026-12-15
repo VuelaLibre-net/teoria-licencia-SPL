@@ -3,10 +3,10 @@ schema: 1
 figura: 08-cap01-8-1-2-1-cabina-de-un-planeador.png
 tipo: diagrama-tecnico
 estado: borrador
-fecha: "2026-12-15"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap01-estructura.qmd, «La cúpula»"
     licencia: "texto propio"
@@ -14,8 +14,8 @@ restricciones:
   - coherente con el texto y el pie del capítulo
   - sin marcas comerciales ni rótulos corruptos
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -42,3 +42,8 @@ Conservar la lámina y corregir sólo los colores y la leyenda: compensador verd
 ## Edición inglesa
 
 La leyenda va en español. Hace falta una versión con la leyenda en inglés; el pie inglés ya lleva *(FIX: …)*.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.

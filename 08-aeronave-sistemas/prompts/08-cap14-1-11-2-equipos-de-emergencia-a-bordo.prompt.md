@@ -3,10 +3,10 @@ schema: 1
 figura: 08-cap14-1-11-2-equipos-de-emergencia-a-bordo.png
 tipo: fotografia
 estado: borrador
-fecha: "2026-12-15"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap14-equipo-de-evacuacion-de-emergencia.qmd, «Balizas de localización: ELT y PLB»"
     licencia: "texto propio"
@@ -14,8 +14,8 @@ restricciones:
   - coherente con el texto y el pie del capítulo
   - sin marcas comerciales ni rótulos corruptos
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -42,3 +42,8 @@ Sustituir por una PLB de 406 MHz genérica, con su antena y su etiqueta de regis
 ## Edición inglesa
 
 Si no lleva texto, la misma imagen sirve para las dos ediciones.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.

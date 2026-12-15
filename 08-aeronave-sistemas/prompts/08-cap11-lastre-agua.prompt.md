@@ -3,10 +3,10 @@ schema: 1
 figura: 08-cap11-lastre-agua.jpg
 tipo: diagrama-tecnico
 estado: borrador
-fecha: "2026-12-15"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap11-sistemas-de-lastre-con-agua.qmd, «Componentes del sistema»"
     licencia: "texto propio"
@@ -14,8 +14,8 @@ restricciones:
   - coherente con el texto y el pie del capítulo
   - sin marcas comerciales ni rótulos corruptos
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -40,3 +40,8 @@ Traducir las cartelas a «Válvula cerrada» y «Válvula abierta» en la edici�
 ## Edición inglesa
 
 La imagen actual, con las cartelas en inglés, sirve tal cual para la edición inglesa; allí no lleva marca de revisión.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.
