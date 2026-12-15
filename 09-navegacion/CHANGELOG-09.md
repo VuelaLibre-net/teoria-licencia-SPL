@@ -121,6 +121,9 @@ rompe la compilación.
   Capítulo 3: las dos listas de la proyección y de la escala salían pegadas al párrafo en el PDF
   y el EPUB, por falta de una línea en blanco; comillas españolas, millares con punto y el
   apartado «Entendiendo la escala» pasa a «La escala».
+  Capítulo 4: «La Fórmula Mágica» del resumen pasa a «La cadena de rumbos» y «Regla del 60» a
+  «Regla del 1 en 60»; las fórmulas de la regla llevan «Desvío» con tilde; minúsculas en deriva,
+  variación, desvío y rumbos; términos ingleses en cursiva y rayas sueltas a comas o paréntesis.
 * **Reconocimientos (preliminares)** — se explica qué significa la marca ✓: quien la lleva ha
   revisado el libro con criterio de instructor, lo que no certifica cada afirmación técnica ni
   normativa. La frase de los autores de los manuales clásicos se separa de la lista de revisores.
