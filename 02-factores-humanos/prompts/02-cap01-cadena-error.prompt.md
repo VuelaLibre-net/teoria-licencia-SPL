@@ -3,10 +3,10 @@ schema: 1
 figura: 02-cap01-cadena-error.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-10-09"
+fecha: '2026-12-15'
 herramienta:
-  nombre: "ChatGPT (chatgpt.com)"
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "OACI, Doc 9683, § 2.4.3 (fallos activos y latentes)"
     licencia: "cita y referencia"
@@ -15,8 +15,8 @@ restricciones:
   - texto visible en español, breve
   - sin personas reconocibles
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -86,3 +86,8 @@ lean a 9 pt al imprimirse.
 textos traducidos al inglés, editada con ChatGPT a partir de ella (issue #60); la traducción sigue
 `en/terminologia.yml`. Mientras tanto lleva la clase `.corregir` y *(FIX: …)* en el pie inglés; la nueva versión
 española se traduce igual, con «Not secured!» en el aviso.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: ChatGPT (chatgpt.com).

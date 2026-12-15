@@ -16,6 +16,13 @@ rompe la compilación.
 
 ## [En curso]
 
+### Corregido
+
+* **cap01 y cap04, figuras** — la cadena del error marca con un aspa roja «Pernos de las alas
+  asegurados», que es el fallo que detecta la lista (COH-01), y la cianosis se redibuja como
+  dibujo plano, con un busto y una mano ampliada, sin cabina abierta (PED-04). Hallazgos de la
+  auditoría de diciembre de 2026.
+
 ## [1.0-rc.18] — 13 de diciembre de 2026
 
 **Qué releer:** auditoría de diciembre de 2026 del libro 02. Enteros **cap02** y **cap04**; en

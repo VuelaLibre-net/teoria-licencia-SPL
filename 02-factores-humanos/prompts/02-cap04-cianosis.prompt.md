@@ -3,10 +3,10 @@ schema: 1
 figura: 02-cap04-cianosis.jpg
 tipo: ilustracion-realista
 estado: borrador
-fecha: "2026-10-20"
+fecha: '2026-12-15'
 herramienta:
-  nombre: "ChatGPT (chatgpt.com)"
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "FAA, *Pilot's Handbook of Aeronautical Knowledge*, FAA-H-8083-25C (2023), cap. 17 (síntomas de hipoxia)"
     licencia: "dominio público (EE. UU.)"
@@ -15,8 +15,8 @@ restricciones:
   - texto visible en español, breve
   - sin personas reconocibles
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -85,3 +85,8 @@ lean a 9 pt al imprimirse.
 `en/02-human-performance/imagenes/` lleva desde el 20 de octubre de 2026 la figura española con los
 textos traducidos al inglés, editada con ChatGPT a partir de ella (issue #60); la traducción sigue
 `en/terminologia.yml`. Se quita la marca *(FIX: …)* del pie inglés, si la tenía.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: ChatGPT (chatgpt.com).
