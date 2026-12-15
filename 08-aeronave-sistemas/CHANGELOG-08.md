@@ -204,6 +204,8 @@ rompe la compilación.
   españolas y «mástil» también en el resumen. Capítulo 11: comillas españolas, *water ballast* en
   cursiva y «una sola ala». Capítulo 12: el recuadro de la fijación de la batería, con CS 22.561 en
   notas y sin códigos en el texto ni en el resumen; la entrada no repite la frase de la apertura.
+  Capítulo 13: títulos de sección sin frases hechas, *bail-out* y *rigger* en cursiva y los
+  intervalos con «a».
 
 ## [1.0-rc.2] — 21 de noviembre de 2026
 
