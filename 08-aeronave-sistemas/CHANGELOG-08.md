@@ -201,7 +201,8 @@ rompe la compilación.
   piloto-propietario y quién decide aplazar un defecto; el emisor del ARC en dos frases; el título
   de AD y SB ya no llama obligatorios a los boletines; el resumen sin la cita. Capítulo 10: el
   combustible suficiente, en dos párrafos; «dos tiempos» y «cuatro tiempos» con letra, comillas
-  españolas y «mástil» también en el resumen.
+  españolas y «mástil» también en el resumen. Capítulo 11: comillas españolas, *water ballast* en
+  cursiva y «una sola ala».
 
 ## [1.0-rc.2] — 21 de noviembre de 2026
 

@@ -1,6 +1,6 @@
 # Sistemas de lastre con agua (*water ballast systems*)
 
-> El agua en las alas es el "turbo" de los días de térmicas fuertes: más carga alar, más velocidad de crucero. Pero un sistema de lastre mal gestionado convierte esa ventaja en una emergencia.
+> El agua en las alas es el «turbo» de los días de térmicas fuertes: más carga alar, más velocidad de crucero. Pero un sistema de lastre mal gestionado convierte esa ventaja en una emergencia.
 >
 >
 > En este capítulo aprenderás:
@@ -12,7 +12,7 @@
 > * **Los riesgos**: congelación, vaciado asimétrico y aterrizaje con agua.
 > * **El lastre de cola**: el contrapeso que restaura el centrado óptimo.
 
-El lastre de agua (**water ballast**) es lo que permite a los planeadores de competición ajustar su peso a las condiciones del día. Con más peso, el velero vuela más rápido con el mismo planeo máximo, algo decisivo para hacer grandes distancias cuando las térmicas son potentes.
+El lastre de agua (*water ballast*) es lo que permite a los planeadores de competición ajustar su peso a las condiciones del día. Con más peso, el velero vuela más rápido con el mismo planeo máximo, algo decisivo para hacer grandes distancias cuando las térmicas son potentes.
 
 ## Para qué sirve: carga alar y velocidad
 
@@ -20,7 +20,7 @@ Añadir agua aumenta la **carga alar**, y eso desplaza la polar de velocidades h
 
 ## Componentes del sistema
 
-El sistema es sencillo de concepto, pero exige un mantenimiento escrupuloso:
+El sistema es sencillo de concepto, pero pide un mantenimiento cuidadoso:
 
 * **Tanques o bolsas**: en el interior de las alas, cerca del larguero. Pueden ser bolsas de goma o compartimentos estancos integrados en la estructura.
 * **Válvulas de descarga**: vacían el agua al exterior y se accionan desde la cabina. Cuando hay varios tanques, lo normal es que una sola palanca los vacíe a la vez^[Especificaciones de certificación CS-22 de EASA, AMC 22.895(a)(1).]; algunos sistemas compartimentados tienen una palanca para cada compartimento (@fig-08-cap11-lastre-agua).
@@ -30,7 +30,7 @@ El sistema es sencillo de concepto, pero exige un mantenimiento escrupuloso:
 
 ## Llenado y vaciado
 
-El llenado se hace por unos orificios en el extradós del ala. Es clave que los dos planos carguen la misma cantidad de agua, para mantener la simetría lateral. Y se llena con poca presión: cada tanque, con sus mangueras y válvulas, sólo tiene que aguantar 0,20 bar^[CS 22.892.], y una manguera conectada a la red de agua da entre 2 y 4 bar, bastante para reventarlo o despegar el laminado del ala. Llena desde un depósito o como indique el AFM.
+El llenado se hace por unos orificios en el extradós del ala. Los dos planos tienen que cargar la misma cantidad de agua, para mantener la simetría lateral. Y se llena con poca presión: cada tanque, con sus mangueras y válvulas, sólo tiene que aguantar 0,20 bar^[CS 22.892.], y una manguera conectada a la red de agua da entre 2 y 4 bar, bastante para reventarlo o despegar el laminado del ala. Llena desde un depósito o como indique el AFM.
 
 El vaciado en vuelo suele tardar entre 3 y 8 minutos, según el planeador. Al abrir las válvulas verás dos estelas de agua saliendo de las alas: la confirmación de que el sistema funciona.
 
@@ -41,20 +41,19 @@ Antes de un aterrizaje fuera de campo, vacía siempre el lastre de agua. En pist
 ## Riesgos y limitaciones
 
 1. **Congelación**: no cargues agua si vas a volar por encima de la cota de congelación (0 °C). Al congelarse, el agua aumenta de volumen y puede reventar los tanques o bloquear las válvulas. Por eso los planeadores con lastre de agua llevan termómetro de aire exterior^[CS 22.1303(d).]: vigílalo y vacía antes de llegar a 0 °C. Sólo se pueden añadir anticongelantes si el AFM los permite, y sólo los que aprueba^[CS 22.897.].
-2. **Asimetría**: si una válvula se bloquea y solo se vacía un ala, tendrás un desequilibrio lateral peligroso. Lo primero, cierra las válvulas, para que la diferencia no siga creciendo. Después vuela algo más rápido para conservar el control y prepárate para una toma con un ala "pesada": mantenla alta todo lo que puedas durante la toma y la carrera.
+2. **Asimetría**: si una válvula se bloquea y solo se vacía un ala, tendrás un desequilibrio lateral peligroso. Lo primero, cierra las válvulas, para que la diferencia no siga creciendo. Después vuela algo más rápido para conservar el control y prepárate para una toma con un ala «pesada»: mantenla alta todo lo que puedas durante la toma y la carrera.
 3. **Humedad**: vacía siempre los tanques después del vuelo y deja que se sequen, para evitar moho y corrosión en las válvulas.
 
 ## Lastre de cola
 
 Para compensar el desplazamiento del centro de gravedad que provoca el agua de las alas, algunos planeadores llevan un pequeño depósito en la deriva. Al llenar ese tanque de cola, se recupera el equilibrio óptimo del velero para volar rápido. Pero al vaciar las alas hay que vaciar también la cola: si el agua se queda en la deriva, el CG se va atrás, y puede salirse de límites (capítulo 4).
 
-
 ::: {.postit}
 **Resumen del capítulo: lastre de agua**
 
 * **Para qué sirve**: aumentar la carga alar y desplazar la polar a la derecha y hacia abajo (correr más con el mismo ángulo de planeo máximo). Solo merece la pena con térmicas fuertes.
 * **Riesgo de hielo**: el agua se expande al congelarse. Si subes por encima de la isocero, puede reventar la estructura interna del ala. Vigila el termómetro exterior y vacía antes de subir.
-* **Vaciado asimétrico**: si una válvula falla y te quedas con agua en un solo ala, tienes una emergencia grave de control lateral. Cierra las válvulas y aterriza con velocidad extra y cuidado: el planeador querrá alabear hacia el ala pesada.
+* **Vaciado asimétrico**: si una válvula falla y te quedas con agua en una sola ala, tienes una emergencia grave de control lateral. Cierra las válvulas y aterriza con velocidad extra y cuidado: el planeador querrá alabear hacia el ala pesada.
 * **Llenado y cola**: llena a baja presión (los tanques aguantan 0,20 bar, no la de la red) y, al vaciar las alas, vacía también la cola.
 * **Antes de aterrizar**: tira el agua siempre antes de una toma fuera de campo, y en pista según el AFM. Aterrizar con lastre sube la velocidad de toma, alarga la carrera y castiga el tren y la estructura.
 :::
