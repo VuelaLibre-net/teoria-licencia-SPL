@@ -3,10 +3,10 @@ schema: 1
 figura: 05-cap01-efecto-suelo.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "FAA, Glider Flying Handbook, FAA-H-8083-13B, 2024 (recursos/fuentes/faa/faa-h-8083-13b-glider-flying-handbook-2024.pdf), cap. 3, «Ground Effect», p. 3-5"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -17,8 +17,8 @@ restricciones:
   - la escala del efecto suelo es la envergadura b, no la cuerda c
   - sin matrículas ni nombres de modelo
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -80,3 +80,8 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 ## Edición inglesa
 
 Panel superior «OUT OF GROUND EFFECT (h > b)», «Large wingtip vortices», «Strong downwash», «High induced drag». Panel inferior «IN GROUND EFFECT (h < b)», «Weakened vortices», «Reduced downwash», «Low induced drag», «Stronger below b/2». Nota «b = wingspan».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.

@@ -18,6 +18,17 @@ rompe la compilación.
 
 ### Corregido
 
+* **cap01 y cap02, figuras** — se sustituyen cuatro figuras de la auditoría de diciembre de 2026:
+  el efecto suelo (líneas de corriente de delante hacia atrás y alturas medidas con la envergadura,
+  h > b fuera y h < b dentro; TEC-01), la curva polar (rótulos separados del eje), la capa límite
+  (pérdida con un ángulo de ataque elevado) y los torbellinos de punta de ala (*downwash* rotulado
+  y viento relativo en el panel 2; TEC-10). Capa límite y torbellinos siguen «EN REVISIÓN» por
+  detalles pendientes, igual que, sin sustituir, el efecto veleta (cap03), la recuperación de la
+  barrena (cap06) y la polar con viento de cara (cap02).
+* **cap07, figura del picado en espiral** — no comparaba la espiral con la barrena, como decía su
+  pie, sino que mostraba cómo se agrava una espiral al tirar sin nivelar. Ahora el pie dice eso y
+  la cita y la figura pasan a «El peligro mortal del instinto»; el diagnóstico por el anemómetro
+  se queda sin figura. Sigue «EN REVISIÓN» por dos erratas de los rótulos.
 * **cap01, alargamiento y *winglets*** — el párrafo anunciaba «dos razones» de que un planeador
   planee tan distinto de una avioneta y luego atribuía parte de la diferencia a los perfiles
   laminares. Ahora presenta el alargamiento y los *winglets* como los dos recursos del diseño
@@ -84,6 +95,10 @@ rompe la compilación.
 
 ### Añadido
 
+* **cap04, figura de la coordinación en viraje** — llega del libro 06, donde ilustraba un resbale
+  que no era el suyo: derrape, viraje coordinado y resbale vistos desde arriba, con el hilo de lana,
+  la bola y los mandos. Entra «EN REVISIÓN» porque sus recuadros corrigen también con la palanca, y
+  el texto dice que sólo con el pedal.
 * **cap01, el perfil alar y el ángulo de ataque** — apartado nuevo con figura dibujada por código:
   borde de ataque y de salida, cuerda, línea media, extradós, intradós, viento relativo y ángulo de
   ataque; la fórmula de la sustentación (L = ½ ρ V² S C~L~) y la curva C~L~–α hasta el ángulo
