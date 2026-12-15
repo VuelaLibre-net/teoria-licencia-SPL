@@ -20,8 +20,7 @@ rompe la compilación.
 (altas normativas y de syllabus en cap02, cap04, cap06, cap07, cap10, cap12 y cap13; píldoras de
 syllabus, citas `@fig-`/`@tbl-`, micro-casos prácticos en cap06–cap07, notas al pie normativas y
 cuatro figuras regeneradas por código en cap01, cap02, cap06 y cap14). Se sustituyen las nueve
-figuras manuales marcadas; cuatro de ellas, en cap05, cap09 y cap11, siguen «EN REVISIÓN»
-(`.corregir`).
+figuras manuales marcadas, y ninguna queda «EN REVISIÓN» (`.corregir`).
 
 ### Corregido
 
@@ -32,9 +31,12 @@ figuras manuales marcadas; cuatro de ellas, en cap05, cap09 y cap11, siguen «EN
   competencia»), las clases de espacio aéreo (un corte vertical SFC–FL195+ con CTR, TMA, aerovías,
   clase G y un planeador, en lugar de la pirámide), las dependencias ATC (sin el doble dos puntos) y
   el circuito de tránsito («Final: senda controlada con frenos», sin la flecha N).
-* **cap05, cap09 y cap11, figuras** — también se sustituyen las alturas mínimas, la estructura del
-  AIP, la actuación en caso de accidente y las señales de socorro, pero siguen «EN REVISIÓN»
-  (`.corregir`): el pie de cada una dice lo que le falta.
+* **cap05, cap09 y cap11, figuras** — se sustituyen las otras cuatro: las alturas mínimas (el
+  planeador vuela paralelo a la ladera de barlovento y la cota de 150 m sale de la copa del árbol),
+  la estructura del AIP (sin la cabecera heredada ni «Generalidades» repetido), la actuación en caso
+  de accidente (una alerta de baliza es DETRESFA, y un recorrido aparte muestra INCERFA, ALERFA y
+  DETRESFA cuando no hay baliza) y las señales de socorro («Se hacen en el suelo para que se vean
+  desde el aire»).
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.

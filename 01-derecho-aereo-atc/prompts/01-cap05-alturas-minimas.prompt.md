@@ -3,7 +3,7 @@ schema: 1
 figura: 01-cap05-alturas-minimas.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-16'
 herramienta:
   nombre: Importación local
   version: ''
@@ -93,3 +93,8 @@ a 9 pt al imprimirse.
 ## Sustitución del 2026-12-15
 
 Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: ChatGPT (chatgpt.com).
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.

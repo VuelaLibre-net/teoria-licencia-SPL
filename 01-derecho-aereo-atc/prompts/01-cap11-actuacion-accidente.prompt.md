@@ -3,7 +3,7 @@ schema: 1
 figura: 01-cap11-actuacion-accidente.jpg
 tipo: diagrama-de-flujo
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-16'
 herramienta:
   nombre: Importación local
   version: ''
@@ -53,3 +53,8 @@ Restricciones: todo el texto debe estar en español y ser breve. Composición ap
 ## Sustitución del 2026-12-15
 
 Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.
