@@ -193,7 +193,8 @@ rompe la compilación.
   en cursiva. Capítulo 5: el recuadro del código de colores, en tres párrafos y sin la cita en el
   resumen; «compensador» en vez de *trim* en los tipos. Capítulo 6: los tres casos de
   instrumentos adicionales, en lista; comillas españolas, la VNE sin mayúsculas inglesas y los
-  títulos de los otros libros como en su portada.
+  títulos de los otros libros como en su portada. Capítulo 7: *rigging* en cursiva, el orden de
+  las alas remite al AFM y el paso 3 del PCC sin «no solo… sino».
 
 ## [1.0-rc.2] — 21 de noviembre de 2026
 
