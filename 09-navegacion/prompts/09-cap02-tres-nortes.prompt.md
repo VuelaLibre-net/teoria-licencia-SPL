@@ -19,7 +19,7 @@ master_editable: tools/figuras/09_navegacion.py
 
 # 09-cap02-tres-nortes
 
-**Qué enseña.** Norte verdadero, magnético y de la brújula, con la variación y el desvío marcados como arcos. Ángulos exagerados; el texto inferior da la declinación actual (1º W en Galicia, 0º en el centro, 2º E en Cataluña y Baleares; 3º–4º W en Canarias).
+**Qué enseña.** Norte verdadero, magnético y de la brújula, con la variación y el desvío marcados como arcos. Ángulos exagerados; el texto inferior da la declinación actual (1º W en Galicia, 0º en el oeste de la Meseta, 2º E en Cataluña y Baleares; 2,5º–4,5º W en Canarias, según WMM2025 e IGRF-14).
 
 **Por qué existe.** Figura nueva. Variación y desvío se explicaban por separado y en el cálculo aparecen encadenados.
 

@@ -415,11 +415,11 @@ def tres_nortes():
 
     ax.text(-1.55, -0.22,
             "Ángulos muy exagerados para que se vean. Hoy la variación en la Península "
-            "es muy\npequeña: ronda 1º W en Galicia, 0º en el centro y 2º E en Cataluña "
-            "y Baleares;\nen Canarias, 3º-4º W. El desvío no suele llegar a 5º. Al Oeste, "
-            "los nortes caen\na la izquierda del verdadero y los rumbos SUMAN: verdadero "
-            "100º → magnético\n103º → de brújula 105º. Al Este, al revés. Es la "
-            "convención (W −) / (E +).",
+            "es muy\npequeña: ronda 1º W en Galicia, 0º en el oeste de la Meseta\n"
+            "y 2º E en Cataluña y Baleares; en Canarias, 2,5º-4,5º W. El desvío\n"
+            "no suele llegar a 5º. Al Oeste, los nortes caen a la izquierda del verdadero\n"
+            "y los rumbos SUMAN: verdadero 100º → magnético 103º → de brújula 105º.\n"
+            "Al Este, al revés. Es la convención (W −) / (E +).",
             fontsize=MENOR, color=TEXTO, ha="left", va="top")
 
     ax.set_xlim(-1.58, 1.58)

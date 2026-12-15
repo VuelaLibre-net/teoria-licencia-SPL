@@ -24,7 +24,8 @@ rompe la compilación.
   diciembre de 2026.
 * **cap02, variación en la Península, y figura de los tres nortes** — decía «1º a 3º W», un dato
   de hace veinte años. Hoy va de unos 1º W en Galicia a unos 2º E en Cataluña y Baleares, con la
-  línea agónica cerca del centro; en Canarias, 3º–4º W. En la figura, el rótulo de la variación
+  línea agónica por el oeste de la Meseta y medio grado E en Madrid; en Canarias, de 2,5º a 4,5º W.
+  Cambia unos 7'–10' al año hacia el Este (WMM2025 e IGRF-14). En la figura, el rótulo de la variación
   ya no pisa la flecha. Hallazgo TEC-02.
 * **cap02, figura de la tablilla de desvíos** — era una tablilla en alemán que no casaba con la
   tabla del texto y tenía un salto de +9º entre dos filas. La sustituye la fotografía de la
