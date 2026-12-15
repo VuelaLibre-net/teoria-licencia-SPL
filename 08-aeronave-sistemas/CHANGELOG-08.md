@@ -205,7 +205,8 @@ rompe la compilación.
   cursiva y «una sola ala». Capítulo 12: el recuadro de la fijación de la batería, con CS 22.561 en
   notas y sin códigos en el texto ni en el resumen; la entrada no repite la frase de la apertura.
   Capítulo 13: títulos de sección sin frases hechas, *bail-out* y *rigger* en cursiva y los
-  intervalos con «a».
+  intervalos con «a». Capítulo 14: el recuadro del oxígeno, con SAO.OP.150 y su AMC1 en notas y
+  sin códigos en el texto ni en el resumen; siglas en redonda y su desarrollo inglés en cursiva.
 
 ## [1.0-rc.2] — 21 de noviembre de 2026
 
