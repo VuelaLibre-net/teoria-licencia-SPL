@@ -3,56 +3,57 @@ schema: 1
 figura: 07-cap04-fpl-casillas.png
 tipo: documento
 estado: borrador
-fecha: '2026-12-15'
+fecha: "2026-12-16"
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: "3.11.2"
 fuentes:
-  - referencia: "plantilla oficial del formulario de plan de vuelo (Doc 4444, apéndice 2; AIP España, ENR 1.10) y texto de cap04-plan-de-vuelo-icao.qmd"
-    licencia: "texto propio"
+  - referencia: "texto de cap04-plan-de-vuelo-icao.qmd, «Casillas clave para planeadores»; formulario de plan de vuelo (Doc 4444, apéndice 2)"
+    licencia: misma que la obra
 restricciones:
-  - plantilla oficial limpia, sin erratas
-  - todas las casillas obligatorias coherentes con el texto del capítulo
+  - esquema de las casillas, no copia del formulario oficial ni de ninguna marca
+  - todos los valores coherentes con el texto del capítulo
   - sin datos personales reales
 revision:
-  persona: ''
-  fecha: ''
-master_editable: ""
+  persona:
+  fecha:
+master_editable: tools/figuras/07_planificacion.py
 ---
 
 # 07-cap04-fpl-casillas
 
-**Qué enseña.** Un formulario OACI rellenado para un vuelo de distancia en planeador, casilla a casilla. Texto en `cap04-plan-de-vuelo-icao.qmd`, «Casillas clave para planeadores».
+**Qué enseña.** Un plan de vuelo OACI rellenado para un vuelo de distancia en planeador, con las casillas que explica el texto y la 19 completa. Texto en `cap04-plan-de-vuelo-icao.qmd`, «Casillas clave para planeadores».
 
-**Estado.** Marcada con `.corregir` el 14 de diciembre de 2026 (auditoría dic. 2026, TEC-03, hallazgo alto). El pie avisa de que la casilla 19 no debe tomarse como modelo. Pendiente de rehacer.
+**Estado.** Rehecha por código el 16 de diciembre de 2026 (auditoría dic. 2026, TEC-03). Sustituye al esquema importado en el taller, al que le faltaban R/, S/, J/, D/ y N/, que explicaba E/ como autonomía de combustible y partía las casillas 13, 15 y 16. Queda en `borrador` hasta su revisión técnica.
 
-## Procedencia
+## El ejemplo
 
-La figura actual entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada.
+Un triángulo con salida y llegada en el «Campo de Santos», el campo sin indicador que usa el texto:
 
-## Qué falla en la figura actual
+* 13 `ZZZZ1030` y 16 `ZZZZ0205`, con el detalle en la 18: `DEP/` y `DEST/CAMPO DE SANTOS 4035N00407W`.
+* 15 `K0080VFR DCT 4050N00405W 4115N00340W`: los dos puntos de viraje del texto, por coordenadas y sin `DCT` entre ellos.
+* 19: `E/0900`, `P/001`; en `R/`, la U tachada y la V y la E sin tachar (radio del planeador en 121,5 MHz y ELT); `S/`, `J/` y `D/` tachados enteros; `A/WHITE`, `C/ANA LOPEZ` y `N/PLB 406 MHZ`.
 
-* La casilla 19 está mal rellenada: «R.T.» en lugar de E, tachados de S/, J/ y D/ incoherentes, «PLB/SI».
-* Faltan casillas obligatorias: 9 sin `GLID/L`, 13 sin hora, 16 sin duración total, 18 sin `DOF/` y con `DEST/AREA DE LA TAREA` en lugar de coordenadas.
-* La ruta de la casilla 15 usa nombres inventados con guion (`VTC-1`) y no lleva el nivel `VFR`.
-* Erratas en la plantilla: «Botes nurmaticos».
+Tres valores no salen del texto y se calculan en el código:
 
-## Cómo rehacerla
+* **EET 0205**: el triángulo mide 169 km; a la media de 80 km/h son 2 h 07, redondeadas a 5 minutos.
+* **E/0900**: de la salida a las 1030 UTC a la puesta de sol hacia las 1930 UTC, a finales de mayo en la Meseta.
+* **K0080**: una media de tarea realista. La `K0120` del texto sólo ilustra el formato.
 
-Sobre la plantilla oficial limpia, rellenar todas las casillas obligatorias de forma coherente con el texto del capítulo: 7 (matrícula sin guion), 8 `V G`, 9 `GLID/L`, 10, 13 con la hora, 15 `K0120VFR` y ruta en coordenadas, 16 con la duración total, 18 con `DOF/` y `DEP/` o `DEST/` con coordenadas, 19 con `R/ U V E` y los tachados correctos, `A/` y `C/`.
+No lleva `DOF/` en la casilla 18: el texto no lo explica y sólo hace falta cuando el plan se presenta con más de 24 horas de antelación.
 
-Es un documento oficial con datos: se rellena a mano o por código sobre la plantilla, no con un generador de imágenes (`GUIA_ILUSTRACIONES.md`).
+## Cómo se genera
+
+No se ha usado ningún generador de imágenes. La dibuja `tools/figuras/07_planificacion.py` con matplotlib:
+
+```bash
+python3 tools/figuras/07_planificacion.py 07-cap04-fpl-casillas
+```
+
+Los puntos, la media, la hora de salida y la puesta de sol son constantes `FPL_*` al principio de la función; la EET y la autonomía se calculan a partir de ellas. Si el texto cambia un ejemplo, hay que cambiarlo allí y regenerar: no hay guardián que detecte la divergencia.
+
+El estilo —paleta, Libertinus Sans y mínimo de 9 pt al tamaño final— vive en `tools/figuras/estilo.py`.
 
 ## Edición inglesa
 
-El formulario oficial ya es bilingüe; la versión inglesa puede ser la misma lámina.
-
-
-## Sustitución del 2026-12-15
-
-Imagen importada en el taller; pendiente de revisión técnica.
-
-
-## Sustitución del 2026-12-15
-
-Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.
+Los rótulos van en los dos idiomas con `t()`; los valores del formulario son los mismos. Se genera con `--lang en`.

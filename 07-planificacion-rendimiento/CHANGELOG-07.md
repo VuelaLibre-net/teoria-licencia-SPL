@@ -25,8 +25,16 @@ rompe la compilación.
 * **cap01, cap02 y cap04, otras figuras** — la polar anotada separa sus rótulos de las líneas y
   lleva un pie que explica las tres velocidades; el diagrama de carga rotula el 60 en los dos ejes;
   y el formulario manuscrito del plan de vuelo, con la casilla 19 mal rellenada, pasa a ser un
-  esquema de las casillas con su explicación. El diagrama de carga y el plan de vuelo siguen «EN
-  REVISIÓN»: el pie dice lo que les falta.
+  esquema de las casillas con su explicación.
+* **cap01, diagrama de carga** — las dos líneas discontinuas sin rótulo pasan a ser un ejemplo
+  resuelto, «96 kg delante + 84 kg detrás: dentro de límites», que el texto cita. Texto
+  alternativo nuevo.
+* **cap04, figura del plan de vuelo** — se dibuja por código con un ejemplo sacado del texto: un
+  triángulo con salida y llegada en un campo sin indicador (`ZZZZ` en las casillas 13 y 16 y
+  `DEP/` y `DEST/` con coordenadas en la 18), los puntos de viraje por coordenadas en la 15 y la
+  casilla 19 completa, con lo que no se lleva tachado en R/, S/, J/ y D/, la PLB en N/ y, en E/,
+  las horas de luz hasta la puesta de sol. Seis llamadas señalan sólo las trampas. Pie y texto
+  alternativo nuevos. Hallazgo TEC-03 de la auditoría de diciembre de 2026.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.

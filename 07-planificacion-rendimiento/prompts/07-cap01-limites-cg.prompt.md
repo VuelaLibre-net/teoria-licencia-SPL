@@ -3,7 +3,7 @@ schema: 1
 figura: 07-cap01-limites-cg.jpg
 tipo: diagrama-cuantitativo
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-16'
 herramienta:
   nombre: Importación local
   version: ''
@@ -46,3 +46,8 @@ Axes «front seat (kg)», «rear seat (kg)»; zone «within limits».
 ## Sustitución del 2026-12-15
 
 Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.
