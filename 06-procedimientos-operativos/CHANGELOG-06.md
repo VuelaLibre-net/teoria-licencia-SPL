@@ -22,8 +22,13 @@ rompe la compilación.
   2026: el PIO, ahora en la recogida y la toma en lugar del despegue; el vaciado asimétrico del
   lastre, con el ala cargada caída, su alerón bajado y palanca y pedal hacia el ala ligera
   (TEC-08); y el aterrizaje con paracaídas, ahora un diagrama de los cinco puntos de contacto del
-  PLF. Siguen «EN REVISIÓN», sin sustituir, el circuito estándar (cap04) y el viento cruzado
-  (cap06).
+  PLF.
+* **cap04 y cap06, circuito estándar y viento cruzado** — el circuito se dibuja con un planeador y
+  giros a la izquierda, los cuatro tramos numerados como el texto (viento cruzado, viento en cola,
+  base y final), los 45° entre el ala y el punto de toma en el giro a base y las alturas
+  orientativas del texto. El viento cruzado corrige los ángulos (unos 5° y 7° con el viento a 30°
+  y 45°), pasa las velocidades a km/h y añade la fase de justo antes de la toma: pedal para alinear
+  el morro y alerón para bajar el ala de barlovento. Textos alternativos nuevos.
 * **cap04, figura del resbale** — se retira: mostraba los errores de coordinación en viraje, no el
   resbale intencionado en la aproximación que explica el texto. Pasa al libro 05, cap04, donde se
   enseña la coordinación (TEC-10).

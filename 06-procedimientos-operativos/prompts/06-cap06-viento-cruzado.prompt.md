@@ -3,10 +3,10 @@ schema: 1
 figura: 06-cap06-viento-cruzado.png
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-14"
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap06-procedimientos-operativos-especiales-y-peligros.qmd, «Aterrizaje con viento cruzado»"
     licencia: "texto propio"
@@ -15,8 +15,8 @@ restricciones:
   - ángulos de corrección calculados: arcsen(Vw·sen θ / V)
   - fase de alineación antes de la toma: pedal para alinear el morro y alerón al viento
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -67,3 +67,8 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 ## Edición inglesa
 
 Labels «No wind: heading = track», «Crosswind from the right», «Crab: nose into wind», «Before touchdown: rudder to align, aileron into wind», «Wind: 20 km/h»; boxes «Airspeed: 100 km/h · wind at 30° · correction ≈ 6°», «wind at 45° · correction ≈ 8°», «wind at 90° · correction ≈ 12°».
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica.

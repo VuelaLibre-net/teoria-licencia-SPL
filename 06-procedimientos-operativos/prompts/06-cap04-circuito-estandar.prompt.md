@@ -3,10 +3,10 @@ schema: 1
 figura: 06-cap04-circuito-estandar.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-14"
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap04-circuitos-y-aterrizaje.qmd, «Estructura del circuito de tráfico»"
     licencia: "texto propio"
@@ -16,8 +16,8 @@ restricciones:
   - alturas de cap04: 250-300 m al completar el viraje a viento cruzado; viento en cola a 200-300 m y a 200-400 m de la pista; unos 150 m al iniciar la base
   - 45° entre el ala y el punto de toma al girar de viento en cola a base
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -68,3 +68,13 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 ## Edición inglesa
 
 Labels «1. Crosswind: 250-300 m», «2. Downwind: 200-300 m, 200-400 m from the runway», «3. Base: about 150 m», «4. Final», «Touchdown point», «45°».
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.
