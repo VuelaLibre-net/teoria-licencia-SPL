@@ -21,6 +21,9 @@ acknowledgements.
 
 ### Fixed
 
+* **cap06, ADI2 airspeed indicator figure** — no longer marked for revision. The “60 fps” label is
+  shown by the instrument's own display, which reports the frame rate it is drawing, so the
+  figure stays as it is.
 * **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
   “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
   audit.
