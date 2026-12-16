@@ -118,6 +118,8 @@ jobs:
   verificar:
     needs: localizar
     if: needs.localizar.outputs.run_id == ''
+    permissions:
+      contents: read         # El CI reutilizado necesita actions/checkout.
     uses: ./.github/workflows/ci.yml
 
   publicar:
