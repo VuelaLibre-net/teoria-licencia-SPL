@@ -16,6 +16,8 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
 **Qué releer:** correcciones de la auditoría de diciembre de 2026 en los 14 capítulos y el glosario
 (altas normativas y de syllabus en cap02, cap04, cap06, cap07, cap10, cap12 y cap13; píldoras de
 syllabus, citas `@fig-`/`@tbl-`, micro-casos prácticos en cap06–cap07, notas al pie normativas y

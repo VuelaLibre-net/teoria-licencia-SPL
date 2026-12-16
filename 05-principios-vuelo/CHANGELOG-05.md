@@ -16,6 +16,13 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los siete
+capítulos, con los apartados nuevos del perfil alar (cap01) y de los ejes y mandos (cap04), el
+diagrama V-n y los factores de carga (cap05) y la salida de barrena (cap06); las entradas del
+glosario y las tarjetas Anki que se citan abajo, y las figuras rehechas.
+
 ### Corregido
 
 * **cap01 y cap02, figuras** — se sustituyen cuatro figuras de la auditoría de diciembre de 2026:

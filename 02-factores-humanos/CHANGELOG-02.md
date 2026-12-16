@@ -16,6 +16,10 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** las figuras de cap01 y cap04: la cadena del error y la cianosis.
+
 ### Corregido
 
 * **cap01 y cap04, figuras** — la cadena del error marca con un aspa roja «Pernos de las alas

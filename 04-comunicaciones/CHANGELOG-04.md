@@ -16,6 +16,11 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** cap02, el plan de vuelo (FPL) y las zonas de radio obligatoria (RMZ), y la
+entrada FPL del glosario.
+
 ### Corregido
 
 * **cap02, el plan de vuelo (FPL)** — el servicio de control al VFR se da en clases C y D, porque la

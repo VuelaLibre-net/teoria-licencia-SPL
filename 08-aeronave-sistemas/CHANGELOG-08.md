@@ -16,6 +16,12 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los catorce
+capítulos, con el apartado nuevo de las ayudas a la evacuación (cap14); las entradas del glosario
+y las tarjetas Anki que se citan abajo, y las figuras rehechas.
+
 ### Corregido
 
 * **cap01, cap03, cap05, cap06 y cap11, figuras** — la cabina nombra el anemómetro y pinta el
