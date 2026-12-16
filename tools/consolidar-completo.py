@@ -84,7 +84,13 @@ def version_to_tuple(v_str):
     major = int(parts[0]) if len(parts) > 0 else 0
     minor = int(parts[1]) if len(parts) > 1 else 0
     patch = int(parts[2]) if len(parts) > 2 else 0
-    
+
+    # La serie antigua de candidatos (1.0-rc.N, sin parche) es anterior a la
+    # nueva (1.0.0-rc.N): sin esto, una 1.0-rc.6 se tomaba por posterior a la
+    # 1.0.0-rc.0 y el manual completo heredaba la versión del libro más maduro.
+    if pre and len(parts) < 3:
+        patch = -1
+
     if pre:
         # Pre-releases (ej. rc.7) ordenan antes que las finales
         pre_digits = re.findall(r'\d+', pre)
