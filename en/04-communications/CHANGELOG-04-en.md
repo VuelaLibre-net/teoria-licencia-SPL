@@ -15,6 +15,9 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ### Fixed
 
+* **EASA syllabus appendix, examination** — gave 10 questions and 20 minutes, the figures of EASA's
+  `AMC1 SFCL.135(c)`. In Spain the rule is AESA's AltMoC FOR-EFT-DT01, applicable from 1 July 2022:
+  12 questions and 24 minutes.
 * **cap02, the flight plan (FPL)** — air traffic control service for VFR is given in classes C and
   D, since class B is not used in Spain. Two cases were missing: night VFR beyond the vicinity of
   the aerodrome and the flight plan mandatory zones (FPMZ). Class E on its own requires no flight
@@ -30,6 +33,11 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
   class B is not used in Spain; class E on its own requires no flight plan, radio or clearance,
   but an FPMZ requires a flight plan, an RMZ a radio and a TMZ a transponder. Common to Books 04,
   07 and 09. Finding NOR-04 of the December 2026 book 07 audit.
+
+### Layout and production
+
+* **Glossary** — entries are set with a hanging indent: the term starts at the margin and the rest
+  of the entry is indented.
 
 ## [0.8.4] — 13 December 2026
 

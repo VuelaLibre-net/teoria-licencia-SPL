@@ -21,6 +21,10 @@ another in cap05, the bibliography and the acknowledgements.
 
 ### Fixed
 
+* **EASA syllabus appendix, examination** — gave 10 questions and 20 minutes, the figures of EASA's
+  `AMC1 SFCL.135(c)`. In Spain the rule is AESA's AltMoC FOR-EFT-DT01, applicable from 1 July 2022:
+  12 questions and 24 minutes, and the combined paper of the four subjects goes from 40 questions in
+  80 minutes to 48 in 96.
 * **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
   “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
   audit.
@@ -111,6 +115,8 @@ another in cap05, the bibliography and the acknowledgements.
 
 ### Layout and production
 
+* **Glossary** — entries are set with a hanging indent: the term starts at the margin and the rest
+  of the entry is indented.
 * **Alternative text for figures** — all ten carry `fig-alt` for the EPUB and the web; on those
   with an IN REVIEW mark it describes what the image shows today, including its Spanish labels.
   Finding ED-01.

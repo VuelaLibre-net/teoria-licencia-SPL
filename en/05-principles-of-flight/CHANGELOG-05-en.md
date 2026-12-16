@@ -17,6 +17,10 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ### Fixed
 
+* **EASA syllabus appendix, examination** — gave 10 questions and 20 minutes, the figures of EASA's
+  `AMC1 SFCL.135(c)`. In Spain the rule is AESA's AltMoC FOR-EFT-DT01, applicable from 1 July 2022:
+  12 questions and 24 minutes, and the combined paper of the four subjects goes from 40 questions in
+  80 minutes to 48 in 96.
 * **cap01, aspect ratio and winglets** — the paragraph announced “two reasons” why a sailplane
   glides so differently from a light aeroplane, then credited part of the gap to laminar aerofoils.
   It now presents aspect ratio and winglets as the two design measures against induced drag.
@@ -126,6 +130,8 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ### Layout and production
 
+* **Glossary** — entries are set with a hanging indent: the term starts at the margin and the rest
+  of the entry is indented.
 * **Wording in cap01 and cap02** — the introduction to drag and the accident-pattern warning
   follow the clearer Spanish wording; no data change.
 * **Alternative text for figures** — every figure has `fig-alt` for the EPUB and the web. Finding

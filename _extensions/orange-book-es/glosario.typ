@@ -1,6 +1,7 @@
 // Presentación del glosario al estilo de glossarium
 // (https://typst.app/universe/package/glossarium): término en negrita, raya y
-// definición seguida, con las entradas sin partir entre páginas.
+// definición seguida, en sangría francesa y con las entradas sin partir entre
+// páginas.
 //
 // No se usa el paquete en sí, a propósito: exige declarar las entradas como
 // diccionarios de Typst, lo que sacaría el glosario de los .qmd —que son la
@@ -33,6 +34,12 @@
 // o el ojo no distingue dónde acaba una definición y empieza la siguiente. Se
 // usa el mismo valor que las listas del cuerpo, por coherencia: si se toca el
 // leading en lib.typ, hay que revisar este número.
+//
+// Sangría francesa, como glossarium: el término arranca en el margen y las
+// líneas siguientes de la entrada se sangran, para que los términos se lean de
+// un vistazo en la columna izquierda. Tiene que ser un `par(...)` explícito: un
+// `set par(hanging-indent: ...)` dentro del bloque no surte efecto, porque el
+// contenido en línea de un block no llega a formar párrafo.
 #show terms.item: it => block(breakable: false, below: 1.2em, width: 100%)[
-  #text(weight: "bold")[#it.term]#h(0.35em)#sym.dash.em#h(0.35em)#_glosario-descripcion(it.description)
+  #par(hanging-indent: 1.8em)[#text(weight: "bold")[#it.term]#h(0.35em)#sym.dash.em#h(0.35em)#_glosario-descripcion(it.description)]
 ]
