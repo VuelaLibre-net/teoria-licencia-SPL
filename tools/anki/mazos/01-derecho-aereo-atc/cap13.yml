@@ -11,14 +11,19 @@ titulo: "Notificación de accidentes"
 tarjetas:
   - id: definicion-de-accidente
     tipo: basica
-    anverso: ¿Qué es un **accidente**?
+    anverso: ¿Qué consecuencias permiten calificar un suceso de vuelo como **accidente**?
     reverso: |
-      **Lesiones mortales o graves, daños estructurales a la aeronave, o
-      desaparición o inaccesibilidad de esta.**
+      Basta uno de estos supuestos durante la operación del planeador.
 
-      Los daños menores en el revestimiento (pequeñas abolladuras o
-      perforaciones) no bastan por sí solos, pero en un planeador de composite
-      una rotura o deslaminación sí puede afectar a la resistencia estructural.
+      * **Lesiones mortales o graves** por ir a bordo o por contacto directo con el planeador o sus piezas.
+      * **Daños o fallos estructurales** que afectan a la resistencia, las prestaciones o las características de vuelo y que normalmente exigen una reparación importante o sustituir el componente afectado.
+      * **Desaparición o inaccesibilidad total** de la aeronave.
+
+      Una pequeña abolladura en el revestimiento no basta por sí sola.
+      Una deslaminación en un planeador de materiales compuestos sí puede
+      comprometer su resistencia estructural.
+
+      *Fundamento: Reglamento (UE) n.º 996/2010, art. 2, punto 1.*
 
   - id: incidente-grave
     tipo: basica
@@ -31,48 +36,57 @@ tarjetas:
 
   - id: plazos-de-notificacion
     tipo: basica
-    anverso: ¿A quién y en qué plazo se notifica un accidente o incidente grave?
+    anverso: En España, ¿cuándo avisas a la autoridad de investigación si sufres un accidente o un incidente en tu planeador?
     reverso: |
-      **Sin demora a la autoridad de investigación de accidentes** (la antigua
-      CIAIAC), y **a AESA (SNS / ECCAIRS 2) en un máximo de 72 horas** (donde
-      también se notifican el resto de sucesos obligatorios del Reg. 2015/1018).
+      **Sin demora, aunque el incidente no sea grave.** Avisa a través de
+      la Secretaría General de la Autoridad. Si el incidente no es grave,
+      la Autoridad decide si lo investiga.
+
+      El plazo de 72 horas del SNS de AESA no se aplica a este aviso.
+
+      *Fundamento: Ley 2/2024, arts. 6 y 9.1.c), y Reglamento (UE) n.º 996/2010, art. 9.*
     etiquetas: [Normativa]
 
   - id: sucesos-de-notificacion-obligatoria
     tipo: basica
-    anverso: Además de accidentes e incidentes graves, ¿qué sucesos debe notificar obligatoriamente un piloto de planeador?
+    anverso: Como piloto al mando de un planeador, ¿qué debes notificar al SNS de AESA y en qué plazo?
     reverso: |
-      **Los de la lista del Reglamento 2015/1018** (anexo V, sección 2). Por
-      ejemplo: una violación de espacio aéreo, una cuasicolisión que exija
-      maniobra evasiva, una suelta del cable que haya puesto en peligro el
-      planeador, una llamada de emergencia o quedarte sin ninguna zona de
-      aterrizaje segura.
+      **Accidentes, incidentes graves y sucesos de la lista para planeadores**,
+      como una violación de espacio aéreo o una suelta del cable que haya
+      puesto o podido poner en peligro al planeador o a una persona.
 
-      *Fundamento: Reglamento (UE) 376/2014, art. 4; Reglamento de Ejecución
-      (UE) 2015/1018, anexo V.*
+      **72 horas desde que conoces el suceso**, salvo que te lo impidan
+      circunstancias excepcionales. Usa el sistema de tu organización o,
+      si no dispones de él, notifica directamente a AESA por ECCAIRS 2.
+
+      *Fundamento: Reglamento (UE) n.º 376/2014, art. 4, y Reglamento de Ejecución (UE) 2015/1018, anexo V, sección 2.*
     etiquetas: [Normativa]
 
   - id: preservar-los-restos
     tipo: basica
     anverso: Tras un accidente, ¿qué orden de prioridades hay?
     reverso: |
-      1. **Salvar vidas** y evitar más peligros (fuego).
-      2. **No tocar nada.**
+      Primero, **socorrer a los heridos y evitar otros peligros**.
 
-      Preservar los restos es vital para la investigación técnica. Sólo
-      muévelos por razones de seguridad o para socorrer a los heridos, y
+      **Deja los restos donde están.** Solo muévelos por seguridad, para
+      prestar auxilio o con autorización expresa de la autoridad que
+      controla el lugar. Si puedes hacerlo sin retrasar el socorro,
       fotografía antes lo que vayas a mover.
+
+      *Fundamento: Reglamento (UE) n.º 996/2010, art. 13.2.*
     etiquetas: [Seguridad]
 
   - id: cultura-justa-notificacion
     tipo: basica
-    anverso: ¿Para qué sirve notificar, según la **cultura justa**?
+    anverso: ¿Cómo te protege la **cultura justa** al notificar un error a AESA?
     reverso: |
-      **Para aprender, no para buscar culpables** —salvo negligencia grave o
-      dolo—.
+      Si AESA solo conoce una infracción involuntaria o un descuido por
+      la notificación, **no puede abrirte un expediente por ese motivo**.
 
-      No tengas miedo a reportar tus errores: es la única forma de que el
-      sistema mejore.
+      La protección tiene excepciones por **conducta indebida deliberada
+      o negligencia grave**. Sigue vigente la legislación penal.
+
+      *Fundamento: Reglamento (UE) n.º 376/2014, art. 16, apartados 6 y 10.*
     etiquetas: [Regla de oro]
 
 

@@ -239,94 +239,46 @@ def regla_semicircular():
 # cap13 — A quién se notifica un suceso
 # --------------------------------------------------------------------------
 def flujo_notificacion():
-    """Qué se notifica, a quién y en qué plazo.
+    """Cap. 13. Dos preguntas independientes para un mismo suceso en España.
 
-    Fuente (cap13…qmd, «El deber de notificar: sistema SNS» y «¿A quién y
-    cuándo?»): obligatorios los accidentes, los incidentes graves y los sucesos
-    de la lista del Reglamento de Ejecución (UE) 2015/1018, anexo V, sección 2;
-    a la autoridad de investigación, el accidente o incidente grave sin demora
-    (Reglamento 996/2010, art. 9); a AESA, en 72 horas (Reglamento 376/2014,
-    art. 4.7), por el sistema de la organización o directamente al SNS; lo que
-    AESA sepa sólo por la notificación no se usa contra un error involuntario
-    (art. 16.6).
-
-    ⚠️ No se dibuja la notificación de incidentes no graves a la autoridad de
-    investigación: es una pregunta abierta de la auditoría (NOR-05, Ley 2/2024,
-    art. 9.1 c)).
+    Ley 2/2024, art. 9.1.c), y Reglamento 996/2010, art. 9 (investigación).
+    Reglamento 376/2014, arts. 4 y 5, y Reglamento 2015/1018, anexo V,
+    sección 2 (SNS). Una respuesta negativa en una vía no cierra la otra.
     """
-    alto = 1.02
-    fig, ax = lienzo_cajas(alto)
+    fig, ax = lienzo_cajas(0.70)
+    caja(ax, 50, 64.5, 96, 7,
+         t("Comprueba las dos vías de notificación en España",
+           "Check both reporting channels in Spain"),
+         relleno=ESTRUCTURA, color_texto=FONDO, negrita=True)
 
-    col = {"acc": 17, "lista": 50, "vol": 83}
-    ancho_col = 31
+    for x, titulo, pregunta, accion in (
+        (25, t("Autoridad de investigación", "Investigation authority"),
+         t("¿Ha habido un accidente\no un incidente, aunque\nno sea grave?",
+           "Was there an accident\nor an incident, even if it\nwas not serious?"),
+         t("Avisa sin demora a la Autoridad\na través de su Secretaría General.",
+           "Notify the authority without delay\nthrough its General Secretariat.")),
+        (75, t("SNS de AESA", "AESA reporting system (SNS)"),
+         t("¿Es un accidente, un incidente\ngrave o un suceso de la lista\nobligatoria para planeadores?",
+           "Was it an accident, a serious incident\nor an occurrence on the mandatory\nreporting list for sailplanes?"),
+         t("Notificación obligatoria en 72 horas\ndesde que lo sepas, salvo que te lo\nimpidan circunstancias excepcionales.",
+           "Mandatory report within 72 hours\nof becoming aware of it, unless\nexceptional circumstances prevent it.")),
+    ):
+        ax.text(x, 56, titulo, ha="center", va="center", fontsize=CUERPO + 1,
+                color=ESTRUCTURA, fontweight="bold")
+        caja(ax, x, 45, 46, 14, pregunta, relleno=BANDA)
+        flecha(ax, (x, 38), (x, 31.3), color=ATENCION, etiqueta=t("Sí", "Yes"))
+        caja(ax, x, 24, 46, 14, accion, borde=ATENCION, trazo=2)
 
-    caja(ax, 50, 96, 34, 6.5, t("Ocurre un suceso", "An occurrence happens"),
-         tam=CUERPO + 1, negrita=True, trazo=1.8)
-    flecha(ax, (50, 92.75), (50, 86.6))
-
-    caja(ax, 50, 82, 40, 9, t("¿Es un accidente\no un incidente grave?",
-                             "Is it an accident\nor a serious incident?"),
-         negrita=True, trazo=2.2)
-    # «Sí» a la izquierda, «No» a la derecha; cada rótulo junto al tramo vertical
-    # de su flecha, para que no haya duda de a cuál pertenece.
-    codo(ax, [(30, 82), (col["acc"], 82), (col["acc"], 72.4)], color=ATENCION)
-    ax.text(col["acc"] + 1.2, 77, t("Sí", "Yes"), ha="left", va="center",
-            fontsize=MENOR, color=ATENCION, fontweight="bold")
-    # La caja de la lista abarca las columnas de la derecha, de 34,5 a 98,5.
-    centro_lista = 66.5
-    codo(ax, [(70, 82), (centro_lista + 8, 82), (centro_lista + 8, 72.4)])
-    ax.text(centro_lista + 9.2, 77, "No", ha="left", va="center", fontsize=MENOR,
-            color=ESTRUCTURA, fontweight="bold")
-
-    # Rama de la izquierda: dos destinos a la vez, con plazos distintos.
-    caja(ax, col["acc"], 66, ancho_col, 12,
-         t("Autoridad de investigación\nde accidentes: sin demora\n(Reglamento 996/2010, art. 9)",
-           "Accident investigation\nauthority: without delay\n(Regulation 996/2010, Art. 9)"),
-         borde=ATENCION, trazo=2.0)
-    flecha(ax, (col["acc"], 60), (col["acc"], 53.6), color=ATENCION)
-    ax.text(col["acc"] + 1.2, 56.8, t("y además", "and also"), ha="left", va="center",
-            fontsize=MENOR, color=ATENCION, fontweight="bold")
-
-    # Rama de la derecha: la lista del Reglamento 2015/1018.
-    caja(ax, centro_lista, 66, 64, 12,
-         t("¿Está en la lista del Reglamento 2015/1018\n(anexo V, sección 2)? P. ej., una violación\nde espacio aéreo o una cuasicolisión",
-           "Is it on the list in Regulation 2015/1018\n(Annex V, Section 2)? E.g. an airspace\ninfringement or a near collision"),
-         trazo=2.2)
-    flecha(ax, (col["lista"], 60), (col["lista"], 53.6), color=ATENCION)
-    ax.text(col["lista"] + 1.2, 56.8, t("Sí", "Yes"), ha="left", va="center",
-            fontsize=MENOR, color=ATENCION, fontweight="bold")
-    flecha(ax, (col["vol"], 60), (col["vol"], 53.6), color=SEGURA)
-    ax.text(col["vol"] + 1.2, 56.8, "No", ha="left", va="center",
-            fontsize=MENOR, color=SEGURA, fontweight="bold")
-
-    # Obligatoria o voluntaria lo dice el texto de la caja, no sólo su color.
-    for x in (col["acc"], col["lista"]):
-        caja(ax, x, 47, ancho_col, 12,
-             t("Obligatoria: AESA,\nen 72 horas (Reglamento\n376/2014, art. 4.7)",
-               "Mandatory: AESA,\nwithin 72 hours (Regulation\n376/2014, Art. 4(7))"),
-             borde=ATENCION, trazo=2.0)
-    caja(ax, col["vol"], 47, ancho_col, 12,
-         t("Voluntaria: AESA,\nsi otros pueden\naprender de ello",
-           "Voluntary: AESA,\nif others can\nlearn from it"),
-         borde=SEGURA, trazo=2.0, estilo=(0, (4, 2)))
-
-    for x in col.values():
-        flecha(ax, (x, 41), (x, 33.6))
-    caja(ax, 50, 29, 97, 9,
-         t("AESA analiza el riesgo y difunde las lecciones aprendidas\n"
-           "Se notifica por el sistema de tu organización o, si no tienes, directamente al SNS",
-           "AESA analyses the risk and shares the lessons learned\n"
-           "Reports go through your organisation’s system or, if you have none, straight to the SNS"),
-         trazo=1.8)
-
-    caja(ax, 50, 15, 97, 11,
-         t("Cultura justa: lo que AESA sepa sólo por tu notificación no puede usarlo\n"
-           "para abrirte un expediente por un error involuntario o un descuido\n"
-           "(Reglamento 376/2014, art. 16.6)",
-           "Just culture: what AESA learns only from your report cannot be used to\n"
-           "bring proceedings against you for an unintentional error or an oversight\n"
-           "(Regulation 376/2014, Art. 16(6))"),
-         relleno="#E8EEF5", borde="none", trazo=0)
+    # La notificación voluntaria sólo pertenece a la rama del SNS.
+    codo(ax, [(98, 45), (99.5, 45), (99.5, 9), (96, 9)], color=SEGURA)
+    caja(ax, 74, 9, 44, 11,
+         t("Si la respuesta es «no», puedes\nnotificarlo a AESA voluntariamente\nsi ayuda a mejorar la seguridad.",
+           "If you answer ‘no’ for the SNS, you can\nstill send AESA a voluntary report\nif it could improve safety."),
+         borde=SEGURA, estilo=(0, (4, 2)))
+    caja(ax, 25, 9, 46, 11,
+         t("En incidentes no graves, la Autoridad\ndecide si investiga. Tú debes avisar.",
+           "For other incidents, the authority\ndecides whether to investigate.\nYou must still report them."),
+         relleno=BANDA, borde="none", trazo=0)
     return guardar(fig, destino("01-cap13-flujo-notificacion.png"))
 
 

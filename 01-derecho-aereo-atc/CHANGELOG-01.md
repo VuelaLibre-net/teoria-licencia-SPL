@@ -16,10 +16,13 @@ rompe la compilación.
 
 ## [En curso]
 
-**Qué releer:** la bibliografía.
+**Qué releer:** el cap13 (incluidos el diagrama de notificación y el resumen) y la bibliografía.
 
 ### Corregido
 
+* **cap13 y Anki** — en España también se avisa sin demora a la autoridad de investigación
+  de los incidentes no graves (Ley 2/2024, art. 9.1, letra c). Se distingue este aviso de la
+  notificación al SNS de AESA y se explica cuándo hay que hacer ambos.
 * **Bibliografía** — se añaden el AIP España, el Reglamento (UE) n.º 748/2012 (Parte 21), los
   Reglamentos de Ejecución (UE) 2023/1770 y 2023/1771, la CS-22, la CS-ETSO (ETSO-C23, paracaídas),
   el Real Decreto 141/2026, el Doc 9432 de la OACI y la guía de fraseología de AESA (A-ASA-FRAS-01).
