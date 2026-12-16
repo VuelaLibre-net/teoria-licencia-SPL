@@ -33,9 +33,16 @@ rompe la compilación.
   son de las balizas.
 * **cap14, kit de supervivencia** — la lista añade un botiquín de primeros auxilios, que la figura
   ya dibujaba.
-* **Figuras que siguen «EN REVISIÓN»** — el tren (cap03), el anemómetro y el variómetro (cap06),
-  los documentos (cap08), el ciclo de mantenimiento (cap09), el sistema eléctrico (cap12) y el
-  oxígeno (cap14). El pie de cada una dice lo que le falta.
+* **cap03, cap08, cap09, cap12 y cap14, figuras que seguían en revisión** — se comprueba que el
+  tren clásico lleva una rueda de punta de ala. Los documentos añaden a bordo las cartas
+  actualizadas y la información sobre señales de interceptación, y en el aeródromo la licencia de
+  estación de radio; el manual es de un ASG 29 E y desaparecen las flechas decorativas. El ciclo
+  de mantenimiento gira en un solo sentido. El mazo de cables del sistema eléctrico va de la
+  batería al tablero. El oxígeno tiene una sola manguera, del regulador al EDS, y del EDS a la
+  cánula. Textos alternativos nuevos.
+* **cap06, anemómetro y variómetro** — el anemómetro digital sale de revisión sin cambios: el
+  rótulo «60 fps» es de su propia pantalla. El variómetro pierde la subesfera con cifras
+  corruptas y su escala pasa a ser completa y simétrica, de +10 a −10 m/s.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.

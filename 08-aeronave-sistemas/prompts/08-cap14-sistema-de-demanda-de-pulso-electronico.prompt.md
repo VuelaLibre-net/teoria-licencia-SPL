@@ -3,7 +3,7 @@ schema: 1
 figura: 08-cap14-sistema-de-demanda-de-pulso-electronico.png
 tipo: ilustracion-realista
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-16'
 herramienta:
   nombre: Importación local
   version: ''
@@ -46,3 +46,8 @@ Si se rehace sin texto, sirve para las dos ediciones.
 ## Sustitución del 2026-12-15
 
 Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.

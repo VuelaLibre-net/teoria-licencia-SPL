@@ -23,20 +23,16 @@ master_editable: ""
 
 **Qué enseña.** Las marcas de color del anemómetro que explica el texto: arcos blanco, verde y amarillo, línea roja, triángulo amarillo y, en motorizados, línea azul. Texto en `cap06-instrumentos.qmd`, «Los arcos de colores del anemómetro».
 
-**Estado.** Marcada con `.corregir` el 15 de diciembre de 2026 (auditoría dic. 2026, PED-03, prioridad secundaria; `d9d36df` ES / `b28783b` EN). El pie avisa de lo que hay que corregir. Pendiente de rehacer.
+**Estado.** Marcada con `.corregir` el 15 de diciembre de 2026 (auditoría dic. 2026, PED-03, prioridad secundaria; `d9d36df` ES / `b28783b` EN). Revisada el 16 de diciembre de 2026: se conserva sin cambios y sale de revisión.
 
 ## Procedencia
 
 La figura actual entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada.
 
-## Qué falla en la figura actual
+## Revisión del 16 de diciembre de 2026
 
-* Es un indicador digital ADI2 con el rótulo «60 fps», que no tiene que ver con el texto.
-* El texto explica un anemómetro analógico con sus arcos (CS 22.1545, AMC 22.1545).
-
-## Cómo rehacerla
-
-Mejor sustituirla por un anemómetro analógico limpio, tipo Winter, con los arcos de AMC 22.1545 (figura 1). Si se conserva, al menos borrar el rótulo «60 fps».
+* El rótulo «60 fps» es de la propia pantalla, que muestra los fotogramas por segundo que está dibujando: no es un resto de la captura y se deja.
+* Se conserva el indicador digital: el texto explica los arcos de color y dice que en los indicadores digitales se dibujan igual en la pantalla.
 
 ## Edición inglesa
 

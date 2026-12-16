@@ -3,7 +3,7 @@ schema: 1
 figura: 08-cap06-un-sistema-de-variometro-de-energia-tota.png
 tipo: diagrama-tecnico
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-16'
 herramienta:
   nombre: Importación local
   version: ''
@@ -46,3 +46,13 @@ Los rótulos van en español. Hace falta una versión inglesa.
 ## Sustitución del 2026-12-15
 
 Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.
