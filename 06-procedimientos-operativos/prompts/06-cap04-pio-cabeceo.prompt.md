@@ -3,10 +3,10 @@ schema: 1
 figura: 06-cap04-pio-cabeceo.png
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-14"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap04-circuitos-y-aterrizaje.qmd, «Oscilaciones inducidas por el piloto (*PIO*) en cabeceo»"
     licencia: "texto propio"
@@ -15,8 +15,8 @@ restricciones:
   - trayectoria que oscila con amplitud creciente
   - la corrección: congelar la palanca
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -66,3 +66,8 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 ## Edición inglesa
 
 Labels «Out-of-phase corrections: the oscillation grows», «Stick frozen: the oscillation dies out», «runway».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.

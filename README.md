@@ -23,15 +23,15 @@ Están escritos en **Quarto Markdown (.qmd)** y se compilan a **PDF** (Typst), *
 
 | # | Libro | Asignatura | Versión | Estado |
 | --- | --- | --- | --- | --- |
-| 1 | **`01-derecho-aereo-atc`** | Derecho Aéreo y Procedimientos de Control de Tránsito Aéreo (ATC) | `1.0-rc.17` | 🔵 Candidato de versión |
-| 2 | **`02-factores-humanos`** | Factores Humanos | `1.0-rc.18` | 🔵 Candidato de versión |
-| 3 | **`03-meteorologia`** | Meteorología | `1.0-rc.19` | 🔵 Candidato de versión |
-| 4 | **`04-comunicaciones`** | Comunicaciones | `1.0-rc.19` | 🔵 Candidato de versión |
-| 5 | **`05-principios-vuelo`** | Principios de Vuelo | `1.0-rc.11` | 🔵 Candidato de versión |
-| 6 | **`06-procedimientos-operativos`** | Procedimientos Operativos | `1.0-rc.6` | 🔵 Candidato de versión |
-| 7 | **`07-planificacion-rendimiento`** | Planificación y Rendimiento de Vuelo | `1.0-rc.6` | 🔵 Candidato de versión |
-| 8 | **`08-aeronave-sistemas`** | Conocimientos Generales de la Aeronave, Estructura, Sistemas y Equipo de Emergencia | `1.0-rc.2` | 🔵 Candidato de versión |
-| 9 | **`09-navegacion`** | Navegación | `1.0-rc.2` | 🔵 Candidato de versión |
+| 1 | **`01-derecho-aereo-atc`** | Derecho Aéreo y Procedimientos de Control de Tránsito Aéreo (ATC) | `1.0.0-rc.0` | 🔵 Candidato de versión |
+| 2 | **`02-factores-humanos`** | Factores Humanos | `1.0.0-rc.0` | 🔵 Candidato de versión |
+| 3 | **`03-meteorologia`** | Meteorología | `1.0.0-rc.0` | 🔵 Candidato de versión |
+| 4 | **`04-comunicaciones`** | Comunicaciones | `1.0.0-rc.0` | 🔵 Candidato de versión |
+| 5 | **`05-principios-vuelo`** | Principios de Vuelo | `1.0.0-rc.0` | 🔵 Candidato de versión |
+| 6 | **`06-procedimientos-operativos`** | Procedimientos Operativos | `1.0.0-rc.0` | 🔵 Candidato de versión |
+| 7 | **`07-planificacion-rendimiento`** | Planificación y Rendimiento de Vuelo | `1.0.0-rc.0` | 🔵 Candidato de versión |
+| 8 | **`08-aeronave-sistemas`** | Conocimientos Generales de la Aeronave, Estructura, Sistemas y Equipo de Emergencia | `1.0.0-rc.0` | 🔵 Candidato de versión |
+| 9 | **`09-navegacion`** | Navegación | `1.0.0-rc.0` | 🔵 Candidato de versión |
 
 ### Qué hay en cada libro
 
@@ -82,6 +82,9 @@ Si cambias contenido, añade la línea bajo la versión en curso. El CI comprueb
 ---
 
 Los `.qmd` son la fuente canónica: se editan directamente, no se generan. Las figuras siguen la [Guía de ilustraciones](GUIA_ILUSTRACIONES.md).
+
+El [taller local de ilustraciones](tools/ilustraciones/README.md) permite revisar la
+galería de los nueve libros, editar pies y comparar sustituciones, también con ChatGPT en tu navegador.
 
 ---
 

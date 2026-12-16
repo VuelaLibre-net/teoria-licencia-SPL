@@ -3,10 +3,10 @@ schema: 1
 figura: 01-cap03-ubicacion-matricula.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-11-20"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: ChatGPT (chatgpt.com)
+  version: ''
 fuentes:
   - referencia: "Orden FOM/1687/2015, arts. 4-5 y anexo II (recursos/fuentes/espana/orden-fom-1687-2015-marcas-aeronaves.pdf)"
     licencia: "texto normativo"
@@ -16,8 +16,8 @@ restricciones:
   - sin distintivo de competición
   - sin logotipos ni marcas de fabricantes
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -77,3 +77,8 @@ derecha en la vista desde abajo) y se lean desde abajo, no en espejo.
 «Side view», «View from below», «Fuselage or fin: minimum height 30 cm», «Underside of the left
 wing: minimum height 50 cm», «EC: nationality mark», «ABC: registration mark», «Spanish colours, as
 high as the marks». Las marcas EC-ABC no se traducen.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.

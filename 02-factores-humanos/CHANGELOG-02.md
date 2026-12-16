@@ -16,6 +16,17 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** las figuras de cap01 y cap04, la cadena del error y la cianosis, y el apéndice del
+syllabus: el formato del examen según el AltMoC de AESA.
+
+### Corregido
+
+* **cap01 y cap04, figuras** — la cadena del error marca con un aspa roja «Pernos de las alas
+  asegurados», que es el fallo que detecta la lista (COH-01), y la cianosis se redibuja como
+  dibujo plano, con un busto y una mano ampliada, sin cabina abierta (PED-04). Hallazgos de la
+  auditoría de diciembre de 2026.
 ### Corregido
 
 * **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del

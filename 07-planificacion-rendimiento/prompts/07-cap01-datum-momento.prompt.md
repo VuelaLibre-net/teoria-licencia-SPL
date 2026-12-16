@@ -3,10 +3,10 @@ schema: 1
 figura: 07-cap01-datum-momento.png
 tipo: diagrama-cuantitativo
 estado: borrador
-fecha: "2026-12-14"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap01-masa-y-centro-de-gravedad.qmd, «Cálculo de masa y centrado» y su ejemplo resuelto"
     licencia: "texto propio"
@@ -15,8 +15,8 @@ restricciones:
   - datum en el borde de ataque del ala, en el encastre
   - brazos negativos hacia el morro y positivos hacia la cola
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -44,3 +44,8 @@ Lleva cotas y cifras: se dibuja por código (`tools/figuras/07_planificacion.py`
 ## Edición inglesa
 
 Labels «*datum*», «arm», «pilot + parachute», «empty glider», «nose ballast», «fin ballast», «permitted CG range».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.

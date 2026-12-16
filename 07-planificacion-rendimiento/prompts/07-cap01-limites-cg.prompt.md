@@ -3,10 +3,10 @@ schema: 1
 figura: 07-cap01-limites-cg.jpg
 tipo: diagrama-cuantitativo
 estado: borrador
-fecha: "2026-12-14"
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap01-masa-y-centro-de-gravedad.qmd, «Centrado en biplaza»"
     licencia: "texto propio"
@@ -14,8 +14,8 @@ restricciones:
   - rotular todas las cifras de los ejes
   - ninguna línea sin rótulo
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -41,3 +41,13 @@ Editar la lámina actual: rotular el 60 en los dos ejes y explicar con un rótul
 ## Edición inglesa
 
 Axes «front seat (kg)», «rear seat (kg)»; zone «within limits».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.

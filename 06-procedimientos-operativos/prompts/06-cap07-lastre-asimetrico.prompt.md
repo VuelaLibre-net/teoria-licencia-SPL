@@ -3,10 +3,10 @@ schema: 1
 figura: 06-cap07-lastre-asimetrico.png
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-14"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap07-procedimientos-de-emergencia.qmd, «Vaciado asimétrico del lastre de agua»"
     licencia: "texto propio"
@@ -16,8 +16,8 @@ restricciones:
   - palanca y pedal sostenidos hacia el ala ligera
   - se conserva la leyenda inferior: aproximación +15-20 km/h, virajes suaves hacia el ala ligera, alas niveladas en la toma
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -67,3 +67,8 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 ## Edición inglesa
 
 Labels «ASYMMETRIC WATER BALLAST DUMPING», «Wing still holding water: heavier, drops», «aileron down», «aileron up», «Stick and rudder held towards the light wing», «View from behind», «Approach +15-20 km/h · gentle turns towards the light wing · wings level at touchdown».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.

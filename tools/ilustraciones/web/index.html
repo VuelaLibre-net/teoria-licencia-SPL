@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taller de ilustraciones SPL</title>
+  <link rel="stylesheet" href="/estilo.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <a class="marca" href="/">Vuelo a vela <span>SPL</span></a>
+    <button class="conexion discreto" id="conexion" type="button" aria-controls="ayuda">
+      <span class="luz" aria-hidden="true"></span><span id="estado-navegador">Comprobando navegador</span>
+    </button>
+  </header>
+  <dialog id="ayuda" aria-labelledby="ayuda-titulo">
+    <form method="dialog" class="cierre"><button class="discreto" type="submit">Cerrar ×</button></form>
+    <p class="rotulo">Conexión al navegador</p>
+    <h2 id="ayuda-titulo">ChatGPT en tu sesión</h2>
+    <ol>
+      <li>Abre <code>chrome://extensions</code> (Chrome) o <code>brave://extensions</code> (Brave) en el perfil donde ya usas ChatGPT.</li>
+      <li>Activa <strong>Modo de desarrollador</strong> y pulsa <strong>Cargar descomprimida</strong>.</li>
+      <li>Selecciona <code>tools/ilustraciones/extension</code> dentro del repositorio y recarga el taller.</li>
+    </ol>
+    <p>Al pulsar «Generar en ChatGPT» se abre un chat nuevo en ese perfil. El original se adjunta solo en el modo de corrección.</p>
+  </dialog>
+  <main>
+    <section class="entrada" aria-labelledby="titulo">
+      <div>
+        <p class="rotulo">Mesa de trabajo · Colección SPL</p>
+        <h1 id="titulo">Taller de<br>ilustraciones</h1>
+      </div>
+      <div class="entrada-datos">
+        <span class="rotulo">Cuaderno de edición</span>
+        <p>Revisa las láminas de cada libro, prepara el encargo y compara el resultado antes de publicarlo.</p>
+      </div>
+    </section>
+    <section id="biblioteca" class="biblioteca" aria-label="Biblioteca de ilustraciones">
+      <nav class="libros" aria-label="Libros de la colección">
+        <p class="rotulo">Índice de libros</p>
+        <div id="libros"></div>
+      </nav>
+      <section class="coleccion" aria-labelledby="libro-titulo">
+        <p class="rotulo" id="libro-version"></p>
+        <h2 id="libro-titulo">Cargando colección…</h2>
+        <div class="filtros">
+          <label>Buscar<input id="buscar" type="search" placeholder="Pie, capítulo o archivo"></label>
+          <label>Capítulo<select id="capitulo"></select></label>
+          <label>Estado<select id="filtro">
+            <option value="todas">Todas las imágenes</option>
+            <option value="revision">Marcadas «En revisión»</option>
+            <option value="tecnica">Ficha en revisión técnica</option>
+            <option value="cubiertas">Cubiertas</option>
+            <option value="sin-uso">Sin uso</option>
+          </select></label>
+        </div>
+        <p id="recuento" class="contador" role="status"></p>
+        <div id="galeria" class="galeria"></div>
+      </section>
+    </section>
+  </main>
+  <dialog id="ficha" class="dialog-ficha" aria-labelledby="ficha-titulo">
+    <div class="barra-ficha">
+      <div>
+        <p class="rotulo" id="ficha-libro"></p>
+        <h2 id="ficha-titulo">Ficha de imagen</h2>
+      </div>
+      <button id="cerrar" type="button" class="discreto">Cerrar ×</button>
+    </div>
+    <div class="interior-ficha">
+      <section class="comparador" aria-label="Comparador de imágenes">
+        <div id="comparacion" class="comparacion">
+          <figure>
+            <figcaption>Imagen actual <a id="ampliar" target="_blank" rel="noopener">Ampliar ↗</a></figcaption>
+            <img id="original" alt="">
+          </figure>
+          <figure id="figura-nueva" hidden>
+            <figcaption>Propuesta <button id="descartar" class="enlace" type="button">Quitar</button></figcaption>
+            <img id="propuesta" alt="Vista previa de la imagen propuesta">
+          </figure>
+        </div>
+        <p id="propiedades" class="detalles"></p>
+        <div id="soltar" class="soltar">
+          <label for="importar">
+            <span>Importar una propuesta</span>
+            <small>Suelta un archivo o elige uno · PNG, JPEG o WebP</small>
+          </label>
+          <input id="importar" type="file" accept="image/png,image/jpeg,image/webp">
+          <button id="pegar" class="secundario" type="button" aria-describedby="ayuda-pegar">Pegar desde el portapapeles</button>
+          <small id="ayuda-pegar">También puedes usar Ctrl+V o ⌘+V en la ficha.</small>
+        </div>
+        <p id="archivo-nuevo" class="detalles"></p>
+        <label id="origen-nuevo" hidden>Procedencia de la propuesta
+          <select id="origen">
+            <option value="local">Otro archivo local</option>
+            <option value="chatgpt">ChatGPT</option>
+          </select>
+        </label>
+      </section>
+      <section class="cambios" aria-label="Edición de la figura">
+        <div id="campos"></div>
+        <details id="procedencia">
+          <summary>Ficha técnica y procedencia</summary>
+          <div id="ficha-tecnica"></div>
+        </details>
+        <section class="encargo" aria-labelledby="titulo-encargo">
+          <h3 id="titulo-encargo">Encargo para ChatGPT</h3>
+          <p id="metodo" hidden></p>
+          <div id="con-prompt">
+            <label>Modalidad<select id="modo"></select></label>
+            <label>Prompt editable<textarea id="prompt" rows="8"></textarea></label>
+            <div class="acciones">
+              <button id="generar" type="button">Generar en ChatGPT ↗</button>
+              <button id="copiar" class="secundario" type="button">Copiar prompt</button>
+            </div>
+            <p class="detalles">También puedes <a href="https://chatgpt.com/" target="_blank" rel="noopener">abrir ChatGPT manualmente ↗</a>.</p>
+          </div>
+          <p id="estado-encargo" class="mensaje" role="status"></p>
+        </section>
+      </section>
+    </div>
+    <footer class="pie-ficha">
+      <p id="estado-guardado" class="mensaje" role="status"></p>
+      <button id="guardar" type="button" disabled>Guardar cambios</button>
+    </footer>
+  </dialog>
+</body>
+</html>

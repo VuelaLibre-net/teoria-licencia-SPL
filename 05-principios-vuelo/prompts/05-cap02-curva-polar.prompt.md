@@ -3,10 +3,10 @@ schema: 1
 figura: 05-cap02-curva-polar.jpg
 tipo: grafico-cuantitativo
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "FAA, Glider Flying Handbook, FAA-H-8083-13B, 2024 (recursos/fuentes/faa/faa-h-8083-13b-glider-flying-handbook-2024.pdf), cap. 5, «Glider Polars», p. 5-10"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -14,8 +14,8 @@ restricciones:
   - los rótulos de velocidad no pisan los números del eje
   - conservar la curva y los puntos 1, 2 y 3: el ejercicio 2.1 lee en ella 95 km/h y 0,84 m/s
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -46,3 +46,8 @@ gráfico, junto a sus líneas.
 ## Edición inglesa
 
 Rótulos «IAS: stall», «IAS: min. sink», «IAS: best glide», «Min. sink rate: 0.8», «Glide angle», ejes «km/h» y «m/s».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.

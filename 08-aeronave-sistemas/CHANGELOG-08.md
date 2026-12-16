@@ -16,8 +16,39 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los catorce
+capítulos, con el apartado nuevo de las ayudas a la evacuación (cap14); las entradas del glosario
+y las tarjetas Anki que se citan abajo, y las figuras rehechas.
+
 ### Corregido
 
+* **cap01, cap03, cap05, cap06 y cap11, figuras** — la cabina nombra el anemómetro y pinta el
+  compensador en verde; el tren pasa a ser una lámina de configuraciones con «Patín», «Patín de
+  punta de ala» y «Rueda de cola fusible», y su pie ya no llama rueda de cola al patín del
+  clásico; los flaps señalan sólo los alerones y rotulan los aerofrenos; los diales del FLARM ya
+  tienen sentido; el variómetro de energía total tiene la escala simétrica y la sonda «sustituye a
+  la toma estática»; el lastre de agua rotula «Válvula cerrada» y «Válvula abierta»; y el pie del
+  anemómetro digital se reescribe.
+* **cap08, cap09, cap12 y cap14, figuras** — los documentos van en dos columnas, «A bordo» y «En
+  el aeródromo», con el CofA y el ARC por separado; el ciclo de mantenimiento dice «CofA» y recoge
+  las dos prórrogas del ARC; el sistema eléctrico pone un fusible por equipo y frecuencias de radio
+  en banda; el kit de supervivencia lleva PLB, silbato, móvil y batería; y el oxígeno ya no tiene
+  rótulos corruptos. En cap14, el pie del mensajero satelital ya no le atribuye los 406 MHz, que
+  son de las balizas.
+* **cap14, kit de supervivencia** — la lista añade un botiquín de primeros auxilios, que la figura
+  ya dibujaba.
+* **cap03, cap08, cap09, cap12 y cap14, figuras que seguían en revisión** — se comprueba que el
+  tren clásico lleva una rueda de punta de ala. Los documentos añaden a bordo las cartas
+  actualizadas y la información sobre señales de interceptación, y en el aeródromo la licencia de
+  estación de radio; el manual es de un ASG 29 E y desaparecen las flechas decorativas. El ciclo
+  de mantenimiento gira en un solo sentido. El mazo de cables del sistema eléctrico va de la
+  batería al tablero. El oxígeno tiene una sola manguera, del regulador al EDS, y del EDS a la
+  cánula. Textos alternativos nuevos.
+* **cap06, anemómetro y variómetro** — el anemómetro digital sale de revisión sin cambios: el
+  rótulo «60 fps» es de su propia pantalla. El variómetro pierde la subesfera con cifras
+  corruptas y su escala pasa a ser completa y simétrica, de +10 a −10 m/s.
 * **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del
   `AMC1 SFCL.135(c)` de EASA. En España rige el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de
   julio de 2022: 12 preguntas y 24 minutos, y el ejercicio conjunto de las cuatro asignaturas pasa

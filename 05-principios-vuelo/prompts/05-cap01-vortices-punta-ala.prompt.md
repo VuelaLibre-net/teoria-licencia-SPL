@@ -3,10 +3,10 @@ schema: 1
 figura: 05-cap01-vortices-punta-ala.png
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "FAA, Glider Flying Handbook, FAA-H-8083-13B, 2024 (recursos/fuentes/faa/faa-h-8083-13b-glider-flying-handbook-2024.pdf), cap. 3, figura 3-6 «Induced drag from the production of lift», p. 3-4"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -14,8 +14,8 @@ restricciones:
   - el flujo descendente tras el ala se rotula como tal, no como «presión atmosférica»
   - el triángulo de fuerzas aparece una sola vez, en el panel 4
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -71,3 +71,13 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 ## Edición inglesa
 
 Panel 1 «High-pressure air flows around the wingtip towards the low-pressure side», «Low pressure», «High pressure»; panel 2 «Wingtip vortices form»; panel 3 «Behind the wing, the air moves down», «Downwash»; panel 4 «Vertical lift», «Total lift», «Induced drag», «Flight path relative wind», «Average relative wind».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.

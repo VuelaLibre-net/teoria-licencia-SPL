@@ -3,10 +3,10 @@ schema: 1
 figura: 05-cap02-curva-polar-viento-de-cara.png
 tipo: grafico-cuantitativo
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "FAA, Glider Flying Handbook, FAA-H-8083-13B, 2024 (recursos/fuentes/faa/faa-h-8083-13b-glider-flying-handbook-2024.pdf), cap. 5, figura 5-12 «Best speed to fly in a 20-knot headwind»"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -14,8 +14,8 @@ restricciones:
   - la llave superior se rotula «Viento de cara (40 km/h)»
   - el eje vertical va de 0,5 en 0,5 sin saltos
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -43,3 +43,8 @@ conviene hacer ésta con el mismo script y la misma curva.
 ## Edición inglesa
 
 Llave «Headwind (40 km/h)», ejes «Indicated airspeed (km/h)» y «Sink rate (m/s)», recuadro «Best glide speed».
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica.

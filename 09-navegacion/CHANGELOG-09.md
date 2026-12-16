@@ -16,6 +16,12 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los siete
+capítulos y sus ejercicios, el temario que faltaba, las entradas del glosario y las tarjetas Anki
+que se citan abajo, y las figuras de cap02 a cap05 y cap07.
+
 ### Corregido
 
 * **Apéndice del syllabus, examen** — decía que el ejercicio conjunto de las otras cuatro

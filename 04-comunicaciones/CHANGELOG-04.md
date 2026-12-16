@@ -16,6 +16,11 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** cap02, el plan de vuelo (FPL) y las zonas de radio obligatoria (RMZ); la entrada
+FPL del glosario, y el apéndice del syllabus: el formato del examen según el AltMoC de AESA.
+
 ### Corregido
 
 * **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del

@@ -21,6 +21,9 @@ acknowledgements.
 
 ### Fixed
 
+* **cap06, ADI2 airspeed indicator figure** — no longer marked for revision. The “60 fps” label is
+  shown by the instrument's own display, which reports the frame rate it is drawing, so the
+  figure stays as it is.
 * **EASA syllabus appendix, examination** — gave 10 questions and 20 minutes, the figures of EASA's
   `AMC1 SFCL.135(c)`. In Spain the rule is AESA's AltMoC FOR-EFT-DT01, applicable from 1 July 2022:
   12 questions and 24 minutes, and the combined paper of the four subjects goes from 40 questions in

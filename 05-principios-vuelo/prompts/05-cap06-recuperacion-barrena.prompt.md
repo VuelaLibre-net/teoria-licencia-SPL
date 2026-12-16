@@ -3,10 +3,10 @@ schema: 1
 figura: 05-cap06-recuperacion-barrena.png
 tipo: diagrama-operativo
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "EASA, Easy Access Rules for Sailplanes, nov. 2022, cap. 3, CS-22 (recursos/fuentes/easa/easa-easy-access-rules-sailplanes-2022-11.pdf), AMC 22.221(c), (d), (e) and (f) «Spinning»"
     licencia: "texto normativo"
@@ -18,8 +18,8 @@ restricciones:
   - «50–100 m», sin punto tras «m»
   - aviso de consultar el Manual de Vuelo de cada planeador
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -76,3 +76,8 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 ## Edición inglesa
 
 «1. Ailerons neutral», «2. Full opposite rudder», «3. Stick forward until the rotation stops», «4. Rudder central, wings level», «5. Ease out of the dive»; banda «Each turn costs 50–100 m of height. Always follow your sailplane's flight manual».
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica.

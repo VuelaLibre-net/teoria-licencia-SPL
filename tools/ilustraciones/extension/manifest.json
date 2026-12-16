@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Taller de ilustraciones SPL",
+  "version": "1.0.2",
+  "description": "Conecta el taller local de ilustraciones con ChatGPT en este perfil.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://*.oaiusercontent.com/*"],
+  "background": { "service_worker": "fondo.js" },
+  "content_scripts": [
+    {
+      "matches": ["http://127.0.0.1/*"],
+      "js": ["taller.js"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "js": ["imagen.js", "chatgpt.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

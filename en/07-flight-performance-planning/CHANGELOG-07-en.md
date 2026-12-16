@@ -21,6 +21,11 @@ another in cap05, the bibliography and the acknowledgements.
 
 ### Fixed
 
+* **cap04, flight plan figure** — redrawn by code from the Spanish book, with an example taken
+  from the text: a triangle that starts and ends at a site with no indicator (`ZZZZ` in Items 13
+  and 16, `DEP/` and `DEST/` with coordinates in Item 18), turn points as coordinates in Item 15 and
+  Item 19 complete, with what is not carried struck out in R/, S/, J/ and D/, the PLB in N/ and, in
+  E/, the hours of daylight to sunset. New caption and alt text.
 * **EASA syllabus appendix, examination** — gave 10 questions and 20 minutes, the figures of EASA's
   `AMC1 SFCL.135(c)`. In Spain the rule is AESA's AltMoC FOR-EFT-DT01, applicable from 1 July 2022:
   12 questions and 24 minutes, and the combined paper of the four subjects goes from 40 questions in

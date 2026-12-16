@@ -3,10 +3,10 @@ schema: 1
 figura: 05-cap03-efecto-veleta.png
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "FAA, Pilot's Handbook of Aeronautical Knowledge, FAA-H-8083-25C, 2023 (recursos/fuentes/faa/faa-h-8083-25c-phak-2023.pdf), cap. 5, «Directional Stability (Yawing)», figura 5-32"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -15,8 +15,8 @@ restricciones:
   - el giro se hace alrededor del CG
   - sin abreviaturas («der.», «izq.»)
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -71,3 +71,8 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 ## Edición inglesa
 
 «Relative wind», «CG», «Side force on the fin», «Moment arm», «Restoring yaw moment», panel derecho «Nose aligned with the relative wind».
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica.

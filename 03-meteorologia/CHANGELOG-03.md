@@ -16,8 +16,22 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los diez
+capítulos, con especial atención a cap02 a cap06, cap09 y cap10; las entradas del glosario y las
+tarjetas Anki que se citan abajo, y las figuras de cap02, cap03, cap04 y cap09.
+
 ### Corregido
 
+* **cap02, cap03, cap04 y cap09, figuras** — se sustituyen cinco figuras marcadas en la auditoría
+  de diciembre de 2026: el ciclo anabático y catabático (térmicas en las laderas soleadas y las
+  crestas, subsidencia suave sobre el valle, sin «(LIFT)»), el Foehn (de 15 °C a 22 °C, como el
+  texto, «viento descendente cálido y seco» y sin planeador en la descendente; COH-02), la
+  estabilidad («3.000 ft»), la onda de montaña («CCSL», sin la escala de temperatura) y la
+  microrráfaga, en una palabra. Estabilidad y microrráfaga se rehacen otra vez: el panel B dice
+  que es el ambiente el que se enfría más despacio, y la viñeta 1 pasa de «Descendencia» a
+  «Corriente descendente». La captura del sondeo de cap10 deja de estar en revisión.
 * **Apéndice del syllabus, examen** — las cifras (20 preguntas, 40 minutos) no cambian, pero se
   citaban del `AMC1 SFCL.135` de EASA; ahora, del AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1
   de julio de 2022, que es el que rige en España.

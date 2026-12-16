@@ -3,10 +3,10 @@ schema: 1
 figura: 08-cap06-un-sistema-de-variometro-de-energia-tota.png
 tipo: diagrama-tecnico
 estado: borrador
-fecha: "2026-12-15"
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap06-instrumentos.qmd, «Variómetro de energía total (TE)»"
     licencia: "texto propio"
@@ -14,8 +14,8 @@ restricciones:
   - coherente con el texto y el pie del capítulo
   - sin marcas comerciales ni rótulos corruptos
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -41,3 +41,18 @@ Redibujar en vectorial: esfera simétrica (0, ±2, ±4… m/s, o ±5 m/s), circu
 ## Edición inglesa
 
 Los rótulos van en español. Hace falta una versión inglesa.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.

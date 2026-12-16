@@ -3,10 +3,10 @@ schema: 1
 figura: 08-cap12-sistema-electrico.jpg
 tipo: diagrama-tecnico
 estado: borrador
-fecha: "2026-12-15"
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap12-baterias.qmd, «Protección del sistema: fusibles»"
     licencia: "texto propio"
@@ -14,8 +14,8 @@ restricciones:
   - coherente con el texto y el pie del capítulo
   - sin marcas comerciales ni rótulos corruptos
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -43,3 +43,13 @@ Diagrama vectorial: batería → fusible principal junto al borne → interrupto
 ## Edición inglesa
 
 Los rótulos van en español. Hace falta una versión inglesa.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.

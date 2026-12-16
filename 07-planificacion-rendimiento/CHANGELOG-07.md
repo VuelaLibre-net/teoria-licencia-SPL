@@ -16,8 +16,32 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los cinco
+capítulos, con los contenidos del programa añadidos, el plan de vuelo (cap04) y los ejercicios de
+cap01 y cap02; las tarjetas Anki y las entradas del glosario que se citan abajo, y las figuras,
+entre ellas el plan de vuelo rellenado, ahora dibujado por código.
+
 ### Corregido
 
+* **cap01, figura del *datum*** — la hoja de centrado imperial, con el *datum* por delante del morro,
+  se sustituye por un perfil en metros y kilogramos con el *datum* en el borde de ataque, brazos
+  negativos por delante y positivos por detrás, y el CG calculado (+0,33 m). El pie y el texto
+  alternativo se reescriben a juego.
+* **cap01, cap02 y cap04, otras figuras** — la polar anotada separa sus rótulos de las líneas y
+  lleva un pie que explica las tres velocidades; el diagrama de carga rotula el 60 en los dos ejes;
+  y el formulario manuscrito del plan de vuelo, con la casilla 19 mal rellenada, pasa a ser un
+  esquema de las casillas con su explicación.
+* **cap01, diagrama de carga** — las dos líneas discontinuas sin rótulo pasan a ser un ejemplo
+  resuelto, «96 kg delante + 84 kg detrás: dentro de límites», que el texto cita. Texto
+  alternativo nuevo.
+* **cap04, figura del plan de vuelo** — se dibuja por código con un ejemplo sacado del texto: un
+  triángulo con salida y llegada en un campo sin indicador (`ZZZZ` en las casillas 13 y 16 y
+  `DEP/` y `DEST/` con coordenadas en la 18), los puntos de viraje por coordenadas en la 15 y la
+  casilla 19 completa, con lo que no se lleva tachado en R/, S/, J/ y D/, la PLB en N/ y, en E/,
+  las horas de luz hasta la puesta de sol. Seis llamadas señalan sólo las trampas. Pie y texto
+  alternativo nuevos. Hallazgo TEC-03 de la auditoría de diciembre de 2026.
 * **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del
   `AMC1 SFCL.135(c)` de EASA. En España rige el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de
   julio de 2022: 12 preguntas y 24 minutos, y el ejercicio conjunto de las cuatro asignaturas pasa

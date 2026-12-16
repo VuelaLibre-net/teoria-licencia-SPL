@@ -3,10 +3,10 @@ schema: 1
 figura: 01-cap07-clases-espacio-aereo.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: ""
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.6001, SERA.5005(d)(2) y Apéndice 4; AIP España ENR 2.1"
     licencia: "texto normativo"
@@ -17,8 +17,8 @@ restricciones:
   - reflejar que por encima de FL195 todo es Clase C y el VFR está prohibido salvo reserva o autorización hasta FL285
   - sin etiquetas artificiales que repitan el color («CIMA ROJA», «BASE VERDE», etc.)
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -46,3 +46,8 @@ Restricciones: todo el texto debe estar en español y ser breve. No dibujes una 
 ## Edición inglesa
 
 «SFC», «FL195», «Above FL195 · Class C (VFR prohibited unless reserved or cleared up to FL285)», «CTR (from SFC)», «TMA (stepped base)», «Class A (IFR only)», «Class C», «Class D», «Class E (AWY)», «Class G (uncontrolled)», «ATZ».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.

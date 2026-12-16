@@ -3,10 +3,10 @@ schema: 1
 figura: 01-cap11-actuacion-accidente.jpg
 tipo: diagrama-de-flujo
 estado: borrador
-fecha: ""
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "AIP España GEN 3.6; Reglamento (UE) 2018/1976 SAO.IDE.125 y AMC1"
     licencia: "texto normativo"
@@ -15,8 +15,8 @@ restricciones:
   - distinguir correctamente la baliza personal PLB frente a la ELT instalada en la aeronave
   - indicar 406 MHz (satélites Cospas-Sarsat) y 121,5 MHz (localización final)
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -48,3 +48,13 @@ Restricciones: todo el texto debe estar en español y ser breve. Composición ap
 ## Edición inglesa
 
 «1. Activation: ELT (on glider) / PLB (personal) · 406 MHz», «2. Cospas-Sarsat satellites», «3. ARCC (Madrid / Palma / Canarias)», «4. SAR rescue · 121.5 MHz homing».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.

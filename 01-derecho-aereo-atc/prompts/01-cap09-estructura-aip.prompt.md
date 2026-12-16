@@ -3,10 +3,10 @@ schema: 1
 figura: 01-cap09-estructura-aip.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: ""
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "AIP España, GEN 3.1 (ENAIRE)"
     licencia: "documento operacional oficial"
@@ -15,8 +15,8 @@ restricciones:
   - sin flecha bidireccional «FLUJO DE INFORMACIÓN»
   - sin logotipos oficiales de ENAIRE ni OACI
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -48,3 +48,13 @@ Restricciones: todo el texto debe estar en español y ser breve. Entrega una com
 ## Edición inglesa
 
 «AIP España (Aeronautical Information Publication)», «GEN — General», «ENR — En-route», «AD — Aerodromes», «Permanent updates: AIP Amendments (AIP AMDT) and 28-day AIRAC cycle · Long temporary changes: SUP».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.

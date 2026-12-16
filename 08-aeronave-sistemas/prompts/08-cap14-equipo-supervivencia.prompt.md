@@ -3,10 +3,10 @@ schema: 1
 figura: 08-cap14-equipo-supervivencia.jpg
 tipo: ilustracion-realista
 estado: borrador
-fecha: "2026-12-15"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap14-equipo-de-evacuacion-de-emergencia.qmd, «Kit de supervivencia esencial»"
     licencia: "texto propio"
@@ -14,8 +14,8 @@ restricciones:
   - coherente con el texto y el pie del capítulo
   - sin marcas comerciales ni rótulos corruptos
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -42,3 +42,8 @@ Alinear el dibujo con la lista del texto: PLB con aspecto de baliza, silbato, m�
 ## Edición inglesa
 
 Si no lleva texto, sirve para las dos ediciones.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.

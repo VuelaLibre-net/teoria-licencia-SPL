@@ -3,10 +3,10 @@ schema: 1
 figura: 05-cap01-capa-limite.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "FAA, Pilot's Handbook of Aeronautical Knowledge, FAA-H-8083-25C, 2023 (recursos/fuentes/faa/faa-h-8083-25c-phak-2023.pdf), cap. 5, «Boundary Layer», p. 5-46, figura 5-66"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -15,8 +15,8 @@ restricciones:
   - en el panel de pérdida, el ángulo de ataque se ve elevado respecto al flujo incidente
   - texto visible en español, sin anglicismos entre paréntesis
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -75,3 +75,13 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 ## Edición inglesa
 
 Panel izquierdo «THE BOUNDARY LAYER», «Airflow», «Leading edge», «Laminar flow», «Transition point», «Turbulent flow: more drag»; lupas «Laminar boundary layer (thin and orderly)», «Dirt: early transition», «Turbulent boundary layer (thicker)». Panel derecho «FLOW SEPARATION AND STALL», «High angle of attack», «Separated flow», «Less lift, much more drag».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.

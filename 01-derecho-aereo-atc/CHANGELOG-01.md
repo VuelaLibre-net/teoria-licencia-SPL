@@ -16,14 +16,30 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
 **Qué releer:** correcciones de la auditoría de diciembre de 2026 en los 14 capítulos y el glosario
 (altas normativas y de syllabus en cap02, cap04, cap06, cap07, cap10, cap12 y cap13; píldoras de
 syllabus, citas `@fig-`/`@tbl-`, micro-casos prácticos en cap06–cap07, notas al pie normativas y
-cuatro figuras regeneradas por código en cap01, cap02, cap06 y cap14). Nueve figuras manuales quedan
-marcadas «EN REVISIÓN» (`.corregir`).
+cuatro figuras regeneradas por código en cap01, cap02, cap06 y cap14). Se sustituyen las nueve
+figuras manuales marcadas, y ninguna queda «EN REVISIÓN» (`.corregir`). También el apéndice del
+syllabus: el formato del examen según el AltMoC de AESA.
 
 ### Corregido
 
+* **cap01, cap03, cap07, cap08 y cap10, figuras** — se sustituyen cinco figuras marcadas en la
+  auditoría de diciembre de 2026 (PED-02): las libertades del aire (la viñeta 1 cruza el país
+  extranjero hacia un tercero y la 2 dibuja la frontera), la ubicación de la matrícula
+  («NACIONALIDAD» apunta al prefijo EC y «indicativo de competición» sustituye a «código de
+  competencia»), las clases de espacio aéreo (un corte vertical SFC–FL195+ con CTR, TMA, aerovías,
+  clase G y un planeador, en lugar de la pirámide), las dependencias ATC (sin el doble dos puntos) y
+  el circuito de tránsito («Final: senda controlada con frenos», sin la flecha N).
+* **cap05, cap09 y cap11, figuras** — se sustituyen las otras cuatro: las alturas mínimas (el
+  planeador vuela paralelo a la ladera de barlovento y la cota de 150 m sale de la copa del árbol),
+  la estructura del AIP (sin la cabecera heredada ni «Generalidades» repetido), la actuación en caso
+  de accidente (una alerta de baliza es DETRESFA, y un recorrido aparte muestra INCERFA, ALERFA y
+  DETRESFA cuando no hay baliza) y las señales de socorro («Se hacen en el suelo para que se vean
+  desde el aire»).
 * **Apéndice del syllabus, examen** — no daba el número de preguntas ni el tiempo del examen. Ahora:
   20 preguntas y 40 minutos, según el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de julio de
   2022.

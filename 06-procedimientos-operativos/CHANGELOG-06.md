@@ -16,8 +16,28 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los ocho
+capítulos, las tarjetas Anki que se citan abajo, las entradas del glosario y las figuras de cap04,
+cap06, cap07 y cap08.
+
 ### Corregido
 
+* **cap04, cap07 y cap08, figuras** — se sustituyen tres figuras de la auditoría de diciembre de
+  2026: el PIO, ahora en la recogida y la toma en lugar del despegue; el vaciado asimétrico del
+  lastre, con el ala cargada caída, su alerón bajado y palanca y pedal hacia el ala ligera
+  (TEC-08); y el aterrizaje con paracaídas, ahora un diagrama de los cinco puntos de contacto del
+  PLF.
+* **cap04 y cap06, circuito estándar y viento cruzado** — el circuito se dibuja con un planeador y
+  giros a la izquierda, los cuatro tramos numerados como el texto (viento cruzado, viento en cola,
+  base y final), los 45° entre el ala y el punto de toma en el giro a base y las alturas
+  orientativas del texto. El viento cruzado corrige los ángulos (unos 5° y 7° con el viento a 30°
+  y 45°), pasa las velocidades a km/h y añade la fase de justo antes de la toma: pedal para alinear
+  el morro y alerón para bajar el ala de barlovento. Textos alternativos nuevos.
+* **cap04, figura del resbale** — se retira: mostraba los errores de coordinación en viraje, no el
+  resbale intencionado en la aproximación que explica el texto. Pasa al libro 05, cap04, donde se
+  enseña la coordinación (TEC-10).
 * **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del
   `AMC1 SFCL.135(c)` de EASA. En España rige el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de
   julio de 2022: 12 preguntas y 24 minutos, y el ejercicio conjunto de las cuatro asignaturas pasa

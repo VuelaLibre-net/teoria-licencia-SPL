@@ -3,10 +3,10 @@ schema: 1
 figura: 08-cap14-sistema-de-demanda-de-pulso-electronico.png
 tipo: ilustracion-realista
 estado: borrador
-fecha: "2026-12-15"
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap14-equipo-de-evacuacion-de-emergencia.qmd, «Equipos de oxígeno»"
     licencia: "texto propio"
@@ -14,8 +14,8 @@ restricciones:
   - coherente con el texto y el pie del capítulo
   - sin marcas comerciales ni rótulos corruptos
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -41,3 +41,13 @@ Rehacer sin rótulos, o con rótulos limpios, y con la manguera de la botella al
 ## Edición inglesa
 
 Si se rehace sin texto, sirve para las dos ediciones.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.

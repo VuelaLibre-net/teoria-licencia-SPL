@@ -301,10 +301,201 @@ def metodo_tres_puntos():
     return guardar(fig, destino("07-cap05-metodo-tres-puntos.png"))
 
 
+# --------------------------------------------------------------------------
+# cap04 — El plan de vuelo rellenado
+# --------------------------------------------------------------------------
+# Puntos del triángulo, tal como los escribe el capítulo en las casillas 15 y 18.
+FPL_CAMPO = (40 + 35 / 60, -(4 + 7 / 60))        # DEP/ y DEST/ CAMPO DE SANTOS 4035N00407W
+FPL_VIRAJES = [(40 + 50 / 60, -(4 + 5 / 60)),     # 4050N00405W
+               (41 + 15 / 60, -(3 + 40 / 60))]    # 4115N00340W
+FPL_MEDIA = 80          # km/h, media estimada de la tarea (casilla 15: K0080)
+FPL_SALIDA = (10, 30)   # UTC, la hora del ejemplo de la casilla 13 (ZZZZ1030)
+FPL_PUESTA = (19, 30)   # UTC, puesta de sol a finales de mayo en la Meseta
+
+
+def _distancia_km(a, b):
+    """Distancia ortodrómica entre dos puntos (lat, lon) en grados."""
+    la1, lo1, la2, lo2 = map(np.radians, (*a, *b))
+    h = (np.sin((la2 - la1) / 2) ** 2
+         + np.cos(la1) * np.cos(la2) * np.sin((lo2 - lo1) / 2) ** 2)
+    return 2 * 6371.0 * np.arcsin(np.sqrt(h))
+
+
+def _hhmm(minutos):
+    return f"{int(minutos) // 60:02d}{int(minutos) % 60:02d}"
+
+
+def fpl_casillas():
+    """Formulario OACI rellenado para un vuelo de distancia en planeador.
+
+    Fuente (cap04-plan-de-vuelo-icao.qmd, «Casillas clave para planeadores»):
+    matrícula sin guion, `V` y `G`, `GLID/L`, `VY/S`, `ZZZZ1030`, la ruta
+    `DCT 4050N00405W 4115N00340W` y `DEP/` o `DEST/CAMPO DE SANTOS
+    4035N00407W`, que es el caso «si piensas volver a él». En la casilla 19,
+    tachado lo que no se lleva en R/, S/, J/ y D/, la PLB en lenguaje claro en
+    N/ y, en E/, las horas de luz hasta la puesta de sol.
+
+    El texto no da tres cifras y se derivan aquí: la duración total (casilla 16)
+    sale del triángulo a la media de la tarea, redondeada a 5 minutos (169 km a
+    80 km/h, 2 h 07 → 0205), y la autonomía, de la salida a la puesta de sol
+    (1030 → 1930 UTC: 0900). La K0080 es una media de tarea realista; la K0120
+    del texto sólo ilustra el formato.
+    """
+    puntos = [FPL_CAMPO, *FPL_VIRAJES, FPL_CAMPO]
+    km = sum(_distancia_km(a, b) for a, b in zip(puntos, puntos[1:]))
+    eet = _hhmm(5 * round(km / FPL_MEDIA * 60 / 5))
+    autonomia = _hhmm((FPL_PUESTA[0] - FPL_SALIDA[0]) * 60 + FPL_PUESTA[1] - FPL_SALIDA[1])
+    salida = f"{FPL_SALIDA[0]:02d}{FPL_SALIDA[1]:02d}"
+
+    mono = "DejaVu Sans Mono"
+    tinta = SUSTENTACION              # azul bolígrafo: lo que escribe el piloto
+    tachado = RESISTENCIA
+    fondo_form = "#F4F7FB"
+
+    W, H = 150, 186                   # en milímetros del ancho impreso
+    fig, ax = lienzo(H / W)
+    fig.subplots_adjust(0, 0, 1, 1)   # sin márgenes: una unidad, un milímetro
+    ax.set_xlim(0, W)
+    ax.set_ylim(0, H)
+
+    FX0, FX1 = 1, 98                  # formulario a la izquierda; llamadas a la derecha
+    L, R = 5, 52                      # columnas del formulario
+    ax.add_patch(mpatches.Rectangle((FX0, 1), FX1 - FX0, H - 2, facecolor=fondo_form,
+                                    edgecolor=ESTRUCTURA, lw=1.0))
+    ax.text((FX0 + FX1) / 2, H - 7, t("PLAN DE VUELO", "FLIGHT PLAN"), ha="center",
+            va="center", fontsize=12, fontweight="bold", color=ESTRUCTURA)
+
+    def rotulo(x, y, txt):
+        ax.text(x, y + 8, txt, fontsize=MENOR, color=ESTRUCTURA, va="bottom", ha="left")
+
+    def casilla(x, y, w, valor="", rot=None, h=7, cuerpo=10.5):
+        ax.add_patch(mpatches.Rectangle((x, y), w, h, facecolor="white",
+                                        edgecolor=ESTRUCTURA, lw=0.8))
+        if valor:
+            ax.text(x + 1.5, y + h / 2, valor, fontsize=cuerpo, family=mono, color=tinta,
+                    va="center", ha="left", fontweight="bold")
+        if rot:
+            rotulo(x, y + h - 7, rot)
+
+    def numero(x, y, n):
+        ax.text(x, y, f"{n}", fontsize=MENOR, fontweight="bold", color="white",
+                ha="center", va="center", zorder=5,
+                bbox=dict(boxstyle="circle,pad=0.22", facecolor=ATENCION, edgecolor="none"))
+
+    def letras(x, y, prefijo, celdas, rot):
+        """Letras impresas del formulario; las tachadas, con un trazo de bolígrafo."""
+        rotulo(x, y, rot)
+        ax.text(x, y + 3.5, prefijo, fontsize=10.5, family=mono, color=ESTRUCTURA,
+                fontweight="bold", va="center")
+        cx = x + 8
+        for letra, tachar in celdas:
+            ax.add_patch(mpatches.Rectangle((cx, y), 6.5, 7, facecolor="white",
+                                            edgecolor=ESTRUCTURA, lw=0.7))
+            ax.text(cx + 3.25, y + 3.5, letra, fontsize=10.5, family=mono, color=ESTRUCTURA,
+                    ha="center", va="center", fontweight="bold")
+            if tachar:
+                ax.plot([cx + 0.6, cx + 5.9], [y + 0.6, y + 6.4], color=tachado, lw=1.8)
+            cx += 7.5
+        return cx
+
+    paso = 15.5
+    y = H - 24
+    casilla(L, y, 36, "ECABC", t("7  IDENTIFICACIÓN", "7  IDENTIFICATION"))
+    casilla(R, y, 14, "V", t("8  REGLAS", "8  RULES"))
+    casilla(R + 20, y, 14, "G", t("TIPO", "TYPE"))
+
+    y -= paso
+    casilla(L, y, 36, "GLID/L", t("9  TIPO / ESTELA", "9  TYPE / WAKE"))
+    casilla(R, y, 34, "VY/S", t("10  EQUIPO", "10  EQUIPMENT"))
+
+    y -= paso
+    casilla(L, y, 36, f"ZZZZ{salida}", t("13  SALIDA Y HORA", "13  DEPARTURE, TIME"))
+    numero(L + 36, y + 7, 1)
+    casilla(R, y, 36, f"ZZZZ{eet}", t("16  DESTINO Y EET", "16  DESTINATION, EET"))
+
+    y -= paso
+    casilla(L, y, 88, f"K{FPL_MEDIA:04d}VFR DCT 4050N00405W 4115N00340W",
+            t("15  VELOCIDAD, NIVEL Y RUTA", "15  SPEED, LEVEL AND ROUTE"), cuerpo=10)
+    numero(L + 23, y - 2.6, 2)
+    numero(L + 64, y - 2.6, 3)
+
+    y -= paso + 11
+    casilla(L, y, 88, h=15)
+    rotulo(L, y + 8, t("18  OTROS DATOS", "18  OTHER INFORMATION"))
+    for dy, txt in ((11, "DEP/CAMPO DE SANTOS 4035N00407W"),
+                    (4, "DEST/CAMPO DE SANTOS 4035N00407W")):
+        ax.text(L + 1.5, y + dy, txt, fontsize=10, family=mono, color=tinta,
+                fontweight="bold", va="center")
+    numero(L + 88, y + 15, 1)
+
+    y -= 10
+    ax.add_patch(mpatches.Rectangle((FX0, y), FX1 - FX0, 6.5, facecolor="#DCE6F2",
+                                    edgecolor=ESTRUCTURA, lw=0.8))
+    ax.text((FX0 + FX1) / 2, y + 3.25,
+            t("19  INFORMACIÓN SUPLEMENTARIA (no se transmite)",
+              "19  SUPPLEMENTARY INFORMATION (not transmitted)"),
+            ha="center", va="center", fontsize=MENOR, fontweight="bold", color=ESTRUCTURA)
+
+    y -= paso
+    casilla(L, y, 24, autonomia, t("E/  AUTONOMÍA", "E/  ENDURANCE"))
+    numero(L + 24, y + 7, 4)
+    casilla(R, y, 20, "001", t("P/  PERSONAS", "P/  PERSONS"))
+
+    y -= paso
+    letras(L, y, "R/", [("U", True), ("V", False), ("E", False)],
+           t("RADIO DE EMERGENCIA", "EMERGENCY RADIO"))
+    fin = letras(R, y, "S/", [("P", True), ("D", True), ("M", True), ("J", True)],
+                 t("SUPERVIVENCIA", "SURVIVAL EQUIPMENT"))
+    numero(fin, y + 7, 5)
+
+    y -= paso
+    letras(L, y, "J/", [("L", True), ("F", True), ("U", True), ("V", True)],
+           t("CHALECOS", "JACKETS"))
+    rotulo(R, y, t("BOTES", "DINGHIES"))
+    ax.text(R, y + 3.5, "D/", fontsize=10.5, family=mono, color=ESTRUCTURA,
+            fontweight="bold", va="center")
+    ax.add_patch(mpatches.Rectangle((R + 8, y), 30, 7, facecolor="white",
+                                    edgecolor=ESTRUCTURA, lw=0.7))
+    ax.plot([R + 8.8, R + 37.2], [y + 1.2, y + 5.8], color=tachado, lw=1.8)
+
+    y -= paso
+    casilla(L, y, 36, "WHITE", t("A/  COLOR Y MARCAS", "A/  COLOUR, MARKINGS"))
+    casilla(R, y, 36, "ANA LOPEZ", t("C/  PILOTO AL MANDO", "C/  PILOT IN COMMAND"))
+
+    y -= paso
+    casilla(L, y, 88, "PLB 406 MHZ", t("N/  OBSERVACIONES", "N/  REMARKS"))
+    numero(L + 88, y + 7, 6)
+
+    # Llamadas: sólo las trampas, numeradas como en el formulario. El resto de
+    # casillas las explica la lista del capítulo, y repetirlas aquí sobra.
+    llamadas = [
+        t("ZZZZ: el campo no tiene\nindicador OACI. El lugar\nva en la 18, con nombre\ny coordenadas.",
+          "ZZZZ: the site has no\nICAO indicator. It goes\nin Item 18, with name\nand coordinates."),
+        t(f"K{FPL_MEDIA:04d}: la media estimada\nde la tarea, en km/h,\npegada al nivel VFR.",
+          f"K{FPL_MEDIA:04d}: the estimated\ntask average, in km/h,\nfollowed by VFR."),
+        t("Puntos de viraje por\ncoordenadas: entre ellos\nno hace falta DCT.",
+          "Turn points as\ncoordinates: no DCT is\nneeded between them."),
+        t(f"E/ es autonomía de\ncombustible. En planeador\npuro, horas de luz hasta\nla puesta: {salida} + {autonomia}.",
+          f"E/ is fuel endurance.\nIn a pure glider, hours\nof daylight to sunset:\n{salida} + {autonomia}."),
+        t("Tacha lo que NO llevas:\nlo que queda es lo que\nel SAR cree que llevas.",
+          "Strike out what you do\nNOT carry: what is left\nis what SAR expects."),
+        t("La baliza personal (PLB),\nen lenguaje claro en N/.",
+          "A personal locator\nbeacon (PLB), in plain\nlanguage in N/."),
+    ]
+    yy = H - 22
+    for n, txt in enumerate(llamadas, start=1):
+        numero(104, yy - 1.5, n)
+        ax.text(108, yy, txt, fontsize=MENOR, color=TEXTO, va="top", ha="left", linespacing=1.2)
+        yy -= 6 + 4.3 * txt.count("\n") + 8
+
+    return guardar(fig, destino("07-cap04-fpl-casillas.png"))
+
+
 FIGURAS = {
     "07-cap01-envolvente-centrado": envolvente_centrado,
     "07-cap02-ias-tas-altitud": ias_tas_altitud,
     "07-cap02-polar-peso": polar_peso,
+    "07-cap04-fpl-casillas": fpl_casillas,
     "07-cap05-metodo-tres-puntos": metodo_tres_puntos,
 }
 

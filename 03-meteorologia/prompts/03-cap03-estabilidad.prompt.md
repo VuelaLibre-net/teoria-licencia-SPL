@@ -3,10 +3,10 @@ schema: 1
 figura: 03-cap03-estabilidad.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "FAA, Glider Flying Handbook, FAA-H-8083-13B, 2024 (recursos/fuentes/faa/faa-h-8083-13b-glider-flying-handbook-2024.pdf), cap. 9, estabilidad de una burbuja seca"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -15,8 +15,8 @@ restricciones:
   - ambiente a 9 °C (A, inestable) y a 13 °C (B, estable) a esa altura
   - miles con punto: «3.000 ft»
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -55,3 +55,13 @@ Misma figura con «3,000 ft». Pie: «Unstable (A) and stable (B) air for a dry 
 3,000 ft (about 1,000 m) from 20 °C and reaches 11 °C. In A the surrounding air cools faster than the
 parcel, which stays warmer and keeps rising; in B it cools more slowly, and the parcel ends up colder
 and sinks back.»
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.

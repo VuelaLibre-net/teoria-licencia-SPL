@@ -16,8 +16,32 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los siete
+capítulos, con los apartados nuevos del perfil alar (cap01) y de los ejes y mandos (cap04), el
+diagrama V-n y los factores de carga (cap05) y la salida de barrena (cap06); las entradas del
+glosario y las tarjetas Anki que se citan abajo, y las figuras rehechas.
+
 ### Corregido
 
+* **cap01 y cap02, figuras** — se sustituyen cuatro figuras de la auditoría de diciembre de 2026:
+  el efecto suelo (líneas de corriente de delante hacia atrás y alturas medidas con la envergadura,
+  h > b fuera y h < b dentro; TEC-01), la curva polar (rótulos separados del eje), la capa límite
+  (pérdida con un ángulo de ataque elevado) y los torbellinos de punta de ala (*downwash* rotulado
+  y viento relativo en el panel 2; TEC-10).
+* **cap01, cap02, cap03 y cap06, figuras que seguían en revisión** — la capa límite se rehace: la
+  capa laminar señala el extradós limpio, se dibuja la zona de transición, una nota sustituye al
+  mosquito y se añaden los perfiles de velocidad. Los torbellinos pierden el rótulo suelto
+  «Presión atmosférica». La polar con viento de cara rotula «Viento de cara (40 km/h)» y su eje
+  llega al 6,0. El efecto veleta, que mostraba un despegue con viento cruzado, pasa a un esquema en
+  planta del planeador en vuelo con el CG, la fuerza sobre la deriva, su brazo y el momento
+  restaurador. La salida de barrena tiene una acción por viñeta, en el orden del texto y con el
+  pedal neutralizado antes de la recogida. Textos alternativos nuevos.
+* **cap07, figura del picado en espiral** — no comparaba la espiral con la barrena, como decía su
+  pie, sino que mostraba cómo se agrava una espiral al tirar sin nivelar. Ahora el pie dice eso y
+  la cita y la figura pasan a «El peligro mortal del instinto»; el diagnóstico por el anemómetro
+  se queda sin figura. Los rótulos dicen «fallo estructural» y «g», y el alabeo no cambia de lado.
 * **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del
   `AMC1 SFCL.135(c)` de EASA. En España rige el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de
   julio de 2022: 12 preguntas y 24 minutos, y el ejercicio conjunto de las cuatro asignaturas pasa
@@ -88,6 +112,10 @@ rompe la compilación.
 
 ### Añadido
 
+* **cap04, figura de la coordinación en viraje** — llega del libro 06, donde ilustraba un resbale
+  que no era el suyo: derrape, viraje coordinado y resbale vistos desde arriba, con el hilo de lana,
+  la bola y los mandos. Se rehace en un viraje a la izquierda y corrige sólo con el pedal, como el
+  texto: «pisa el pedal del lado de la bola».
 * **cap01, el perfil alar y el ángulo de ataque** — apartado nuevo con figura dibujada por código:
   borde de ataque y de salida, cuerda, línea media, extradós, intradós, viento relativo y ángulo de
   ataque; la fórmula de la sustentación (L = ½ ρ V² S C~L~) y la curva C~L~–α hasta el ángulo

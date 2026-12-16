@@ -3,10 +3,10 @@ schema: 1
 figura: 01-cap11-senales-socorro.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: ""
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "AIP España GEN 3.6; OACI Anexo 12 (código de señales visuales tierra-aire)"
     licencia: "documento operacional oficial"
@@ -14,8 +14,8 @@ restricciones:
   - incluir las 5 señales oficiales completas: V, X, N, Y y →
   - subtítulo coherente con el texto (señales construidas en tierra para ser vistas desde la aeronave de búsqueda, mínimo 2,5 m)
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -48,3 +48,13 @@ Restricciones: todo el texto debe estar en español y ser breve. No escribas «V
 ## Edición inglesa
 
 «Ground-to-air visual signals code (at least 2.5 m, high contrast)», «Laid out on the ground for the search aircraft», «V — Require assistance», «X — Require medical assistance», «N — No / Negative», «Y — Yes / Affirmative», «→ — Proceeding in this direction», «Confirmation from the air: by day, rocking wings; by night, flashing lights twice».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.

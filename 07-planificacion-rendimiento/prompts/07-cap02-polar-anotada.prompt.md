@@ -3,10 +3,10 @@ schema: 1
 figura: 07-cap02-polar-anotada.png
 tipo: gráfico cuantitativo
 estado: borrador
-fecha: "2026-12-14"
+fecha: '2026-12-15'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap02-polar-de-velocidades-de-planeadores-o-velocidad-de-crucero.qmd, «La polar: tu curva de rendimiento»"
     licencia: "texto propio"
@@ -14,8 +14,8 @@ restricciones:
   - ningún rótulo atravesado por una línea
   - mismas velocidades que el texto
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -42,3 +42,13 @@ Si se rehace entera, por código (`tools/figuras/07_planificacion.py`), con la m
 ## Edición inglesa
 
 Labels «IAS: stall», «IAS: min. sink», «IAS: best glide», «glide angle».
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.

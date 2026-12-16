@@ -3,10 +3,10 @@ schema: 1
 figura: 01-cap08-dependencias-atc.jpg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-11-20"
+fecha: '2026-12-15'
 herramienta:
-  nombre: "ChatGPT (chatgpt.com)"
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "AIP España, GEN 3.3 (recursos/fuentes/aip/aip-espana-GEN_3_3_es.pdf)"
     licencia: "cita y referencia"
@@ -15,8 +15,8 @@ restricciones:
   - la torre controla el aeródromo y el circuito
   - sin logotipos ni libreas de aerolíneas reales
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -74,3 +74,8 @@ espacio suficiente para que las etiquetas se lean a 9 pt al imprimirse.
 «Area control centre (ACC): en-route flights», «Approach control (APP): arrivals and departures
 around the airport», «Aerodrome control tower (TWR): aerodrome and circuit (take-offs, landings and
 taxiing)», «Traffic circuit». Términos de `en/terminologia.yml`.
+
+
+## Sustitución del 2026-12-15
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: ChatGPT (chatgpt.com).
