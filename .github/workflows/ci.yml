@@ -30,6 +30,9 @@ on:
   # botón —y `gh workflow run`— no existirán hasta que esté en `main`.
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 env:
   # Debe cumplir el quarto-required de _extensions/orange-book-es/_extension.yml.
   # Con versiones anteriores, Quarto ignora la extensión y maqueta con su

@@ -16,6 +16,8 @@ on:
   # release:
   #   types: [published]
 
+permissions: {}
+
 jobs:
   redeploy:
     runs-on: ubuntu-latest
