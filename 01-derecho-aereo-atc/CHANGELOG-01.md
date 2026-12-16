@@ -16,6 +16,21 @@ rompe la compilación.
 
 ## [En curso]
 
+**Qué releer:** la bibliografía.
+
+### Corregido
+
+* **Bibliografía** — se añaden el AIP España, el Reglamento (UE) n.º 748/2012 (Parte 21), los
+  Reglamentos de Ejecución (UE) 2023/1770 y 2023/1771, la CS-22, la CS-ETSO (ETSO-C23, paracaídas),
+  el Real Decreto 141/2026, el Doc 9432 de la OACI y la guía de fraseología de AESA (A-ASA-FRAS-01).
+  Entre los anexos OACI más relevantes figuran ahora el 4, el 5 y el 10. La parte común es igual en
+  los nueve libros (#89).
+
+### Maqueta y producción
+
+* **Anki, cap07** — un comentario interno, que no es tarjeta, remitía al capítulo 8 del Libro 4 para
+  la interceptación; es el capítulo 6.
+
 ## [1.0.0-rc.0] — 16 de diciembre de 2026
 
 **Qué releer:** correcciones de la auditoría de diciembre de 2026 en los 14 capítulos y el glosario

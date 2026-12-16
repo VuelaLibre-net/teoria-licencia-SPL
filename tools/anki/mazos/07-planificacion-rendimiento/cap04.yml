@@ -68,9 +68,9 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué es un plan **AFIL**?
     reverso: |
-      **Un plan de vuelo abierto por radio desde el aire**, con el FIC (Madrid,
-      Sevilla, Barcelona o Canarias Información), cuando no hay cobertura en
-      tierra.
+      **Un plan de vuelo abierto por radio desde el aire**, con el servicio de
+      información de vuelo (Madrid, Sevilla, Barcelona o Canarias Información),
+      cuando no hay cobertura en tierra.
 
       ATS tiene que recibirlo al menos 10 minutos antes de que entres en
       espacio controlado.
@@ -121,7 +121,7 @@ tarjetas:
 
   - id: fic-en-travesia
     tipo: basica
-    anverso: ¿Para qué sirve el **FIC** además de para abrir planes de vuelo?
+    anverso: ¿Para qué sirve la **frecuencia de información** además de para abrir planes de vuelo?
     reverso: |
       **Da tráfico esencial, NOTAM de última hora y un canal ya abierto si las
       cosas se tuercen.**
@@ -154,8 +154,8 @@ tarjetas:
 #     una frontera; antes de la salida si sales de un aeródromo no controlado y solo quieres
 #     información y alerta.
 #  [4]
-#     **AFIL**: sin cobertura en tierra, puedes abrir el plan por radio con el FIC (Madrid,
-#     Sevilla, Barcelona o Canarias Información). La dependencia tiene que recibirlo al menos 10
+#     **AFIL**: sin cobertura en tierra, puedes abrir el plan por radio con el servicio de
+#     información de vuelo (Madrid, Sevilla, Barcelona o Canarias Información). La dependencia tiene que recibirlo al menos 10
 #     minutos antes de que entres en espacio controlado.
 #  [5]
 #     **Demoras, cambios y cancelación**: DLA si sales con más de 60 minutos de retraso en VFR no
@@ -181,7 +181,7 @@ tarjetas:
 #     la dependencia ATS tiene que recibirlo al menos **10 minutos antes** de que llegues al punto
 #     de entrada en el espacio aéreo controlado o al cruce con una aerovía.
 #  [Airmanship 2]
-#     El FIC no es solo para abrir planes de vuelo. En travesía por zonas como el Sistema Central,
+#     La frecuencia de información no sirve solo para abrir planes de vuelo. En travesía por zonas como el Sistema Central,
 #     mantener escucha con Madrid Información te da tráfico esencial, NOTAM de última hora y un
 #     canal ya abierto si las cosas se tuercen. Apunta las frecuencias de los sectores de tu ruta
 #     en la planificación, junto a los puntos de escape.

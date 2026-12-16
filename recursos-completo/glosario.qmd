@@ -519,7 +519,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Sistema electrónico de alerta de tráfico y prevención de colisiones de corto alcance diseñado especialmente para planeadores, que transmite la posición GPS tridimensional proyectada a otras aeronaves equipadas.
 
 **Flutter (Flameo aeroelástico)**
-: Fenómeno físico de oscilaciones aeroelásticas autoexcitadas e inestables que afectan a las superficies sustentadoras o de control del planeador al superar la V~NE~, pudiendo destruir la estructura en segundos debido a la interacción del flujo de aire a alta velocidad con la flexibilidad estructural.
+: Fenómeno físico de oscilaciones aeroelásticas autoexcitadas e inestables que afectan a las superficies sustentadoras o de control del planeador a velocidades altas, pudiendo destruir la estructura en segundos debido a la interacción del flujo de aire con la flexibilidad estructural. La V~NE~ se fija con margen frente a él, pero las holguras en los mandos, las masas de equilibrado alteradas tras una reparación o el agua acumulada en las superficies de control pueden provocarlo incluso por debajo de la V~NE~.
 
 **FPL (Plan de vuelo / Flight Plan)**
 : Datos del vuelo previsto que el piloto presenta ante los servicios de tránsito aéreo. SERA lo exige (SERA.4001(b)), entre otros casos, para todo vuelo al que se preste servicio de control —para el VFR, las clases C y D, porque la B no se usa en España, y los aeródromos controlados—, para todo vuelo que cruce una frontera internacional y para los que discurran por áreas o rutas designadas por la autoridad competente para facilitar la información de vuelo, la alerta y el salvamento, como las FPMZ españolas. En clase E el VFR no recibe servicio de control, así que la clase por sí sola no le exige plan de vuelo, radio ni autorización, aunque una FPMZ le pedirá plan de vuelo, una RMZ radio y una TMZ transpondedor. Incluye tipo de aeronave, indicativo, aeródromo de origen y destino, ruta prevista, nivel de crucero y hora estimada.
@@ -1082,8 +1082,8 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 **VDF (Radiogoniometría VHF / VHF Direction Finding)**
 : Sistema que determina el rumbo de una aeronave a partir de la dirección de su señal radio. Los códigos Q asociados (QDM, QDR, QTE) permiten al FIS indicar al piloto el rumbo para llegar o alejarse de la estación, útil en caso de desorientación.
 
-**Velocidad de mejor planeo (V~G~)**
-: Velocidad a la que el planeador obtiene su máxima distancia recorrida por unidad de altura perdida en aire en calma (máxima fineza, correspondiente al L/D máximo determinado por la tangente a la curva polar).
+**Velocidad de mejor planeo (V~max\ planeo~ o V~G~)**
+: También llamada velocidad de máximo planeo. Velocidad a la que el planeador obtiene su máxima distancia recorrida por unidad de altura perdida en aire en calma (máxima fineza, correspondiente al L/D máximo determinado por la tangente a la curva polar).
 
 **Velocidad de mínimo descenso (Minimum Sink Speed)**
 : Velocidad a la que el planeador pierde la menor cantidad de altura posible por unidad de tiempo (obtenida en el vértice superior de la curva polar), óptima para centrar y explotar térmicas débiles.

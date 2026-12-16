@@ -21,6 +21,16 @@ another in cap05, the bibliography and the acknowledgements.
 
 ### Fixed
 
+* **cap04, flight information** — the text called Madrid and Barcelona Information «Flight
+  Information Centres (FIC)». Outside the Canary Islands the flight information service is provided
+  by the ACC; only Canarias Information is an FIC (AIP España, GEN 3.3), as Book 1 explains. Same in
+  the Anki cards.
+* **Glossary, *Best glide speed*** — the symbol V~G~ did not appear in the body. The entry now also
+  carries the notation V~best\ glide~ from Book 5.
+* **Bibliography** — added AIP España, Regulation (EU) No 748/2012 (Part 21), Implementing
+  Regulations (EU) 2023/1770 and 2023/1771, CS-22, CS-ETSO (ETSO-C23, parachutes), Royal Decree
+  141/2026, ICAO Doc 9432 and AESA's phraseology guide (A-ASA-FRAS-01). Annexes 4, 5 and 10 join the
+  list of the most relevant ICAO annexes. The common part is the same in all the books (#89).
 * **cap04, flight plan figure** — redrawn by code from the Spanish book, with an example taken
   from the text: a triangle that starts and ends at a site with no indicator (`ZZZZ` in Items 13
   and 16, `DEP/` and `DEST/` with coordinates in Item 18), turn points as coordinates in Item 15 and
