@@ -17,6 +17,18 @@ file it was translated from (`origen-commit`). Terminology follows `en/terminolo
 
 ### Fixed
 
+* **cap06, icing** — the text only said «descend at once». As in Book 3, the first step is now to
+  leave the cloud or the precipitation with a 180° turn, with a warning that in freezing rain (FZRA)
+  the warm air is usually above and descending may not be enough: if you cannot get out of it, land
+  as soon as possible. Same in the summary box and the Anki card.
+* **Glossary, *Icing*** — takes the Book 3 definition, with the 180° turn and the freezing rain
+  exception.
+* **Glossary, *Flutter*** — it said flutter occurs «above V~NE~». It now takes the Book 8
+  definition, which explains it can occur below V~NE~.
+* **Bibliography** — added AIP España, Regulation (EU) No 748/2012 (Part 21), Implementing
+  Regulations (EU) 2023/1770 and 2023/1771, CS-ETSO (ETSO-C23, parachutes), Royal Decree 141/2026,
+  ICAO Doc 9432 and AESA's phraseology guide (A-ASA-FRAS-01). Annexes 4, 5 and 10 join the list of
+  the most relevant ICAO annexes. The common part is the same in all the books (#89).
 * **EASA syllabus appendix, examination** — gave 10 questions and 20 minutes, the figures of EASA's
   `AMC1 SFCL.135(c)`. In Spain the rule is AESA's AltMoC FOR-EFT-DT01, applicable from 1 July 2022:
   12 questions and 24 minutes, and the combined paper of the four subjects goes from 40 questions in

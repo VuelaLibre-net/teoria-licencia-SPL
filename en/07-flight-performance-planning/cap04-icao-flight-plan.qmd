@@ -13,7 +13,7 @@ origen-commit: 57d7287
 >
 > * **When an FPL is mandatory** under the European rules of the air (SERA) and how that applies in Spain.
 > * **The key items of the ICAO form** for a glider, including the supplementary information (Item 19).
-> * **How to file a flight plan in the air (AFIL)** with the Spanish flight information centres.
+> * **How to file a flight plan in the air (AFIL)** with the Spanish flight information service.
 > * **The particulars of touring motor gliders (TMG)** and fuel endurance.
 > * **Closing the plan**: the step you must never, ever forget.
 
@@ -55,13 +55,13 @@ Filling in an ICAO form for a glider has its quirks (@fig-07-cap04-fpl-casillas)
 
 What if you take off from a field with no mobile coverage and no access to ENAIRE's ICARO app? The regulations provide for filing the flight plan **in flight (AFIL, *Air-Filed Flight Plan*)**, transmitting it by radio to an ATS unit:
 
-1. Tune in to the **Flight Information Centre (FIC)** for your region: in Spain, **Madrid Information** (south of latitude 39° N, **Sevilla Information**), **Barcelona Information** or **Canarias Information** (check the sector frequency in ENAIRE's AIP or on the navigation chart; it varies by area).
+1. Tune in to the **flight information service (FIS)** for your region. Outside the Canary Islands it is provided by the area control centre (ACC), with the callsigns **Madrid Information** (south of latitude 39° N, **Sevilla Information**) or **Barcelona Information**; in the Canary Islands, by the flight information centre (FIC), **Canarias Information** (check the sector frequency in ENAIRE's AIP or on the navigation chart; it varies by area).
 2. On first contact, state: identification, aircraft type (GLID), position and altitude, intentions (route and destination) and the express request to **file a flight plan in the air**.
 3. Have the form data ready before transmitting: the operator will essentially ask you for the same items as on the ground (speed, route, destination, endurance and persons on board).
 4. Remember the timing: the unit must receive the AFIL at least **10 minutes before** you enter controlled airspace or cross an airway.
 
 ::: {.callout-note title="Airmanship"}
-The FIC is not only for filing flight plans. On a crossing over areas such as the Sistema Central, keeping a listening watch with Madrid Information gives you essential traffic, last-minute NOTAMs and a channel already open if things go wrong. Write down the frequencies of the sectors along your route when you plan, next to the escape points.
+The information frequency is not only for filing flight plans. On a crossing over areas such as the Sistema Central, keeping a listening watch with Madrid Information gives you essential traffic, last-minute NOTAMs and a channel already open if things go wrong. Write down the frequencies of the sectors along your route when you plan, next to the escape points.
 :::
 
 ## Touring motor gliders (TMG)
@@ -94,7 +94,7 @@ Never go home without confirming that your flight plan is closed. If you land ou
 * **When is it mandatory?**: when crossing borders, when you are provided with a control service (classes C and D; class E on its own does not require it for VFR), to or from controlled aerodromes, in the flight plan mandatory zones (FPMZ), at night VFR beyond the vicinity of the aerodrome, and when the ATS authority requires it. Highly recommended on cross-country flights to trigger the alerting services (SAR).
 * **Key items**: speed (Item 15): the cruising **TAS**, with **K** for km/h (K0120) or **N** for knots (N0065); for a glider you enter your estimated average, followed by the level `VFR`. Type of aircraft (Item 9): `GLID/L`. Destination away from an aerodrome: ZZZZ in Item 16 and the details with coordinates in Item 18. Item 19: endurance (**E/** is fuel endurance; a pure glider carries none and by convention the hours until sunset are entered), persons on board, emergency radio, ELT and survival equipment, **crossing out what you do not carry**; this is what SAR will use.
 * **Filing times**: 60 minutes before departure if you are going to receive a control service or cross a border; before departure if you leave from an uncontrolled aerodrome and only want information and alerting.
-* **AFIL**: with no coverage on the ground, you can file the plan by radio with the FIC (Madrid, Sevilla, Barcelona or Canarias Information). The unit must receive it at least 10 minutes before you enter controlled airspace.
+* **AFIL**: with no coverage on the ground, you can file the plan by radio with the flight information service (Madrid, Sevilla, Barcelona or Canarias Information). The unit must receive it at least 10 minutes before you enter controlled airspace.
 * **Delays, changes and cancellation**: DLA if you depart more than 60 minutes late on an uncontrolled VFR flight (30 on a controlled one); CHG to correct data; CNL as soon as you know you are not flying.
 * **Touring motor gliders (TMG)**: if you fly a TMG as a touring aircraft, you follow the same rules as a light general aviation aeroplane: declare your real fuel endurance, not daylight.
 * **Closing the plan**: report your arrival as soon as possible after landing; there is no 30-minute grace period. If you land in a field and go off to dinner without closing the plan, a search and rescue operation is launched. Call the ATS reporting office (ARO) or the tower as soon as you have coverage.

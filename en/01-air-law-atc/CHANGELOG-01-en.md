@@ -15,6 +15,10 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ### Fixed
 
+* **Bibliography** — added AIP España, Regulation (EU) No 748/2012 (Part 21), Implementing
+  Regulations (EU) 2023/1770 and 2023/1771, CS-22, CS-ETSO (ETSO-C23, parachutes), Royal Decree
+  141/2026, ICAO Doc 9432 and AESA's phraseology guide (A-ASA-FRAS-01). Annexes 4, 5 and 10 join the
+  list of the most relevant ICAO annexes. The common part is the same in all the books (#89).
 * **EASA syllabus appendix, examination** — gave neither the number of questions nor the examination
   time. Now: 20 questions and 40 minutes, under AESA's AltMoC FOR-EFT-DT01, applicable from 1 July
   2022.

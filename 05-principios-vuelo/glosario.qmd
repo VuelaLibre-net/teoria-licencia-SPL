@@ -72,7 +72,7 @@ Este glosario recoge las definiciones y acrónimos esenciales de la aerodinámic
 : Relación entre la sustentación aerodinámica total y el peso del planeador, expresada en unidades *g*. En vuelo recto y nivelado: n = 1 g. En un viraje de 60° de inclinación: n = 2 g. El factor de carga eleva la velocidad de pérdida en proporción a su raíz cuadrada: a 2 g, sube un 41 %. Deflexiones bruscas y maniobras mal coordinadas en turbulencia pueden superar los límites del diagrama V-n.
 
 **Flutter (Flameo aeroelástico)**
-: Fenómeno físico de oscilaciones aeroelásticas autoexcitadas e inestables que afectan a las superficies sustentadoras o de control del planeador al superar la V~NE~, pudiendo destruir la estructura en segundos debido a la interacción del flujo de aire a alta velocidad con la flexibilidad estructural.
+: Fenómeno físico de oscilaciones aeroelásticas autoexcitadas e inestables que afectan a las superficies sustentadoras o de control del planeador a velocidades altas, pudiendo destruir la estructura en segundos debido a la interacción del flujo de aire con la flexibilidad estructural. La V~NE~ se fija con margen frente a él, pero las holguras en los mandos, las masas de equilibrado alteradas tras una reparación o el agua acumulada en las superficies de control pueden provocarlo incluso por debajo de la V~NE~.
 
 **Fugoide (modo fugoide)**
 : Modo de oscilación longitudinal lento y de largo período (de unos 10 a 15 segundos a las velocidades habituales de un planeador) en el que el planeador intercambia altitud y velocidad en ciclos suaves. Su amortiguamiento es débil (cuanto mayor es la fineza, menor), pero su lentitud hace que el piloto lo corrija sin esfuerzo y apenas se perciba si mantiene los mandos sujetos. No es peligroso por sí mismo, pero puede desconcertar al piloto inexperto que intenta corregirlo con entradas bruscas.
@@ -113,8 +113,8 @@ Este glosario recoge las definiciones y acrónimos esenciales de la aerodinámic
 **V~A~ (Velocidad de maniobra / Maneuvering Speed)**
 : Velocidad máxima a la que pueden aplicarse deflexiones totales en un solo mando sin causar daños estructurales. Por debajo de V~A~, ante una deflexión brusca completa, el planeador entra en pérdida antes de generar factor de carga suficiente para superar su límite. Se calcula a masa máxima (V~A~ = V~S1~ · √n~1~), así que baja cuando el planeador vuela ligero. No es la referencia frente a la turbulencia: para eso está la V~RA~. Por encima de V~A~, esa protección desaparece. Importante: la V~A~ no cubre entradas simultáneas en más de un eje de control; incluso por debajo de V~A~, combinar timón y palanca a fondo puede superar los límites estructurales.
 
-**Velocidad de mejor planeo (V~G~)**
-: Velocidad a la que el planeador obtiene su máxima distancia recorrida por unidad de altura perdida en aire en calma (máxima fineza, correspondiente al L/D máximo determinado por la tangente a la curva polar).
+**Velocidad de mejor planeo (V~max\ planeo~ o V~G~)**
+: También llamada velocidad de máximo planeo. Velocidad a la que el planeador obtiene su máxima distancia recorrida por unidad de altura perdida en aire en calma (máxima fineza, correspondiente al L/D máximo determinado por la tangente a la curva polar).
 
 **Velocidad de mínimo descenso (Minimum Sink Speed)**
 : Velocidad a la que el planeador pierde la menor cantidad de altura posible por unidad de tiempo (obtenida en el vértice superior de la curva polar), óptima para centrar y explotar térmicas débiles.

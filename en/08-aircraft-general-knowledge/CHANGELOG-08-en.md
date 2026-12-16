@@ -21,6 +21,10 @@ acknowledgements.
 
 ### Fixed
 
+* **Bibliography** — added AIP España, Regulation (EU) No 748/2012 (Part 21), Implementing
+  Regulations (EU) 2023/1770 and 2023/1771, CS-ETSO (ETSO-C23, parachutes), Royal Decree 141/2026,
+  ICAO Doc 9432 and AESA's phraseology guide (A-ASA-FRAS-01). Annexes 4, 5 and 10 join the list of
+  the most relevant ICAO annexes. The common part is the same in all the books (#89).
 * **cap06, ADI2 airspeed indicator figure** — no longer marked for revision. The “60 fps” label is
   shown by the instrument's own display, which reports the frame rate it is drawing, so the
   figure stays as it is.

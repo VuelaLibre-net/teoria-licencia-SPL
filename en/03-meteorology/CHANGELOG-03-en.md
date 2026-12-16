@@ -22,6 +22,10 @@ points and cards in every chapter.
 
 ### Fixed
 
+* **Bibliography** — added AIP España, Regulation (EU) No 748/2012 (Part 21), Implementing
+  Regulations (EU) 2023/1770 and 2023/1771, CS-22, CS-ETSO (ETSO-C23, parachutes), Royal Decree
+  141/2026, ICAO Doc 9432 and AESA's phraseology guide (A-ASA-FRAS-01). Annexes 4, 5 and 10 join the
+  list of the most relevant ICAO annexes. The common part is the same in all the books (#89).
 * **EASA syllabus appendix, examination** — the figures (20 questions, 40 minutes) do not change,
   but they were cited from EASA's `AMC1 SFCL.135`; now they are cited from AESA's AltMoC
   FOR-EFT-DT01, applicable from 1 July 2022, which is what applies in Spain.

@@ -66,9 +66,9 @@ tarjetas:
     tipo: basica
     anverso: What is an **AFIL** flight plan?
     reverso: |
-      **A flight plan filed by radio from the air**, with the FIC (Madrid,
-      Sevilla, Barcelona or Canarias Information), when there is no coverage on
-      the ground.
+      **A flight plan filed by radio from the air**, with the flight information
+      service (Madrid, Sevilla, Barcelona or Canarias Information), when there
+      is no coverage on the ground.
 
       ATS must receive it at least 10 minutes before you enter controlled
       airspace.
@@ -121,7 +121,7 @@ tarjetas:
 
   - id: fic-en-travesia
     tipo: basica
-    anverso: What is the **FIC** useful for, besides filing flight plans?
+    anverso: What is the **information frequency** useful for, besides filing flight plans?
     reverso: |
       **It gives you essential traffic, last-minute NOTAMs and a channel already
       open if things go wrong.**

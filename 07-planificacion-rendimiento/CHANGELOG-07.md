@@ -16,6 +16,25 @@ rompe la compilación.
 
 ## [En curso]
 
+**Qué releer:** en cap04, el paso 1 del AFIL, el recuadro de *airmanship* y la línea del resumen
+sobre el AFIL; la entrada *Velocidad de mejor planeo* del glosario; las tarjetas Anki `afil` y
+`fic-en-travesia`, y la bibliografía.
+
+### Corregido
+
+* **cap04, información de vuelo** — el texto llamaba «Centro de Información de Vuelo (FIC)» a Madrid
+  y Barcelona Información. Fuera de Canarias el servicio de información de vuelo lo presta el ACC;
+  sólo Canarias Información es un FIC (AIP España, GEN 3.3), como explica el Libro 1. Igual en las
+  tarjetas Anki.
+* **Glosario, *Velocidad de mejor planeo*** — la sigla V~G~ no aparecía en el cuerpo. La entrada
+  lleva ahora también la notación V~max\ planeo~ del Libro 5 y el nombre de velocidad de máximo
+  planeo, que es el que usa cap02.
+* **Bibliografía** — se añaden el AIP España, el Reglamento (UE) n.º 748/2012 (Parte 21), los
+  Reglamentos de Ejecución (UE) 2023/1770 y 2023/1771, la CS-22, la CS-ETSO (ETSO-C23, paracaídas),
+  el Real Decreto 141/2026, el Doc 9432 de la OACI y la guía de fraseología de AESA (A-ASA-FRAS-01).
+  Entre los anexos OACI más relevantes figuran ahora el 4, el 5 y el 10. La parte común es igual en
+  los nueve libros (#89).
+
 ## [1.0.0-rc.0] — 16 de diciembre de 2026
 
 **Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los cinco

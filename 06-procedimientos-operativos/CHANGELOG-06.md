@@ -16,6 +16,26 @@ rompe la compilación.
 
 ## [En curso]
 
+**Qué releer:** en cap06, el apartado «Engelamiento» y la línea del post-it sobre engelamiento y
+lluvia; las entradas *Engelamiento* y *Flutter* del glosario; la tarjeta Anki
+`contaminacion-del-borde-de-ataque`, y la bibliografía.
+
+### Corregido
+
+* **cap06, engelamiento** — ante el hielo el texto decía sólo «desciende de inmediato». Ahora, como
+  en el Libro 3, lo primero es salir de la nube o de la precipitación con un giro de 180°, y se
+  advierte de que con lluvia engelante (FZRA) el aire cálido suele estar encima y descender puede no
+  bastar: si no se sale de ella, se aterriza cuanto antes. Igual en el post-it y en la tarjeta Anki.
+* **Glosario, *Engelamiento*** — toma la definición del Libro 3, con el giro de 180° y la excepción
+  de la lluvia engelante. `consolidar-completo.py` ya no avisa de conflicto entre los dos libros.
+* **Glosario, *Flutter*** — decía que aparece «al superar la V~NE~». Toma la definición del Libro 8,
+  que explica que puede aparecer por debajo de ella.
+* **Bibliografía** — se añaden el AIP España, el Reglamento (UE) n.º 748/2012 (Parte 21), los
+  Reglamentos de Ejecución (UE) 2023/1770 y 2023/1771, la CS-ETSO (ETSO-C23, paracaídas), el Real
+  Decreto 141/2026, el Doc 9432 de la OACI y la guía de fraseología de AESA (A-ASA-FRAS-01). Entre
+  los anexos OACI más relevantes figuran ahora el 4, el 5 y el 10. La parte común es igual en los
+  nueve libros (#89).
+
 ## [1.0.0-rc.0] — 16 de diciembre de 2026
 
 **Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los ocho
