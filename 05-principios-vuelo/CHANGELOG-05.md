@@ -22,13 +22,19 @@ rompe la compilación.
   el efecto suelo (líneas de corriente de delante hacia atrás y alturas medidas con la envergadura,
   h > b fuera y h < b dentro; TEC-01), la curva polar (rótulos separados del eje), la capa límite
   (pérdida con un ángulo de ataque elevado) y los torbellinos de punta de ala (*downwash* rotulado
-  y viento relativo en el panel 2; TEC-10). Capa límite y torbellinos siguen «EN REVISIÓN» por
-  detalles pendientes, igual que, sin sustituir, el efecto veleta (cap03), la recuperación de la
-  barrena (cap06) y la polar con viento de cara (cap02).
+  y viento relativo en el panel 2; TEC-10).
+* **cap01, cap02, cap03 y cap06, figuras que seguían en revisión** — la capa límite se rehace: la
+  capa laminar señala el extradós limpio, se dibuja la zona de transición, una nota sustituye al
+  mosquito y se añaden los perfiles de velocidad. Los torbellinos pierden el rótulo suelto
+  «Presión atmosférica». La polar con viento de cara rotula «Viento de cara (40 km/h)» y su eje
+  llega al 6,0. El efecto veleta, que mostraba un despegue con viento cruzado, pasa a un esquema en
+  planta del planeador en vuelo con el CG, la fuerza sobre la deriva, su brazo y el momento
+  restaurador. La salida de barrena tiene una acción por viñeta, en el orden del texto y con el
+  pedal neutralizado antes de la recogida. Textos alternativos nuevos.
 * **cap07, figura del picado en espiral** — no comparaba la espiral con la barrena, como decía su
   pie, sino que mostraba cómo se agrava una espiral al tirar sin nivelar. Ahora el pie dice eso y
   la cita y la figura pasan a «El peligro mortal del instinto»; el diagnóstico por el anemómetro
-  se queda sin figura. Sigue «EN REVISIÓN» por dos erratas de los rótulos.
+  se queda sin figura. Los rótulos dicen «fallo estructural» y «g», y el alabeo no cambia de lado.
 * **cap01, alargamiento y *winglets*** — el párrafo anunciaba «dos razones» de que un planeador
   planee tan distinto de una avioneta y luego atribuía parte de la diferencia a los perfiles
   laminares. Ahora presenta el alargamiento y los *winglets* como los dos recursos del diseño
@@ -97,8 +103,8 @@ rompe la compilación.
 
 * **cap04, figura de la coordinación en viraje** — llega del libro 06, donde ilustraba un resbale
   que no era el suyo: derrape, viraje coordinado y resbale vistos desde arriba, con el hilo de lana,
-  la bola y los mandos. Entra «EN REVISIÓN» porque sus recuadros corrigen también con la palanca, y
-  el texto dice que sólo con el pedal.
+  la bola y los mandos. Se rehace en un viraje a la izquierda y corrige sólo con el pedal, como el
+  texto: «pisa el pedal del lado de la bola».
 * **cap01, el perfil alar y el ángulo de ataque** — apartado nuevo con figura dibujada por código:
   borde de ataque y de salida, cuerda, línea media, extradós, intradós, viento relativo y ángulo de
   ataque; la fórmula de la sustentación (L = ½ ρ V² S C~L~) y la curva C~L~–α hasta el ángulo

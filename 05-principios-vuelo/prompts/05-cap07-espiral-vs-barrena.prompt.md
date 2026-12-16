@@ -3,10 +3,10 @@ schema: 1
 figura: 05-cap07-espiral-vs-barrena.png
 tipo: infografia
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "FAA, Glider Flying Handbook, FAA-H-8083-13B, 2024 (recursos/fuentes/faa/faa-h-8083-13b-glider-flying-handbook-2024.pdf), cap. 8, p. 8-12: «A high or increasing airspeed indicates a spiral dive. In a spin, the airspeed reads at or below stalling speed»"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -15,8 +15,8 @@ restricciones:
   - el instrumento que las distingue es el anemómetro, no el altímetro
   - salida del picado en espiral: nivelar primero, luego recoger
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -73,3 +73,13 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 ## Edición inglesa
 
 Cabecera «SPIN», «SPIRAL DIVE». Filas «Wing» — «Stalled (one more than the other)» / «Flying, not stalled»; «Airspeed» — «Low and steady, near the stall» / «High and increasing»; «Load factor» — «Low» / «High and increasing»; «Flight path» — «Tight, near-vertical helix» / «Wide spiral that tightens»; «Recovery» — «Ailerons neutral, opposite rudder, stick forward, rudder central, pull out» / «Level the wings, then ease out».
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica.
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica. Herramienta anterior: Importación local.

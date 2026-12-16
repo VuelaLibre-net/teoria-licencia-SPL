@@ -3,10 +3,10 @@ schema: 1
 figura: 05-cap04-coordinacion-viraje.png
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-16"
+fecha: '2026-12-16'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: Importación local
+  version: ''
 fuentes:
   - referencia: "texto de cap04-control.qmd, «El hilo de lana: tu indicador de coordinación»"
     licencia: "texto propio"
@@ -15,8 +15,8 @@ restricciones:
   - giro a la izquierda, como en 05-cap04-hilo-lana-estados.png
   - en cada panel, la bola y el hilo de lana se desvían hacia lados opuestos
 revision:
-  persona: ""
-  fecha: ""
+  persona: ''
+  fecha: ''
 master_editable: ""
 ---
 
@@ -67,3 +67,8 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 ## Edición inglesa
 
 Labels «Skidding turn», «Coordinated turn», «Slipping turn», «Correction: step on the ball», «Yaw string», «Ball».
+
+
+## Sustitución del 2026-12-16
+
+Imagen importada en el taller; pendiente de revisión técnica.
