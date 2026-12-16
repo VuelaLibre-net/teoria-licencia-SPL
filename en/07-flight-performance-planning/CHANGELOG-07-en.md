@@ -21,6 +21,11 @@ another in cap05, the bibliography and the acknowledgements.
 
 ### Fixed
 
+* **cap04, flight plan figure** — redrawn by code from the Spanish book, with an example taken
+  from the text: a triangle that starts and ends at a site with no indicator (`ZZZZ` in Items 13
+  and 16, `DEP/` and `DEST/` with coordinates in Item 18), turn points as coordinates in Item 15 and
+  Item 19 complete, with what is not carried struck out in R/, S/, J/ and D/, the PLB in N/ and, in
+  E/, the hours of daylight to sunset. New caption and alt text.
 * **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
   “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
   audit.
