@@ -13,6 +13,17 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
+### Fixed
+
+* **EASA syllabus appendix, examination** — gave 10 questions and 20 minutes, the figures of EASA's
+  `AMC1 SFCL.135(c)`. In Spain the rule is AESA's AltMoC FOR-EFT-DT01, applicable from 1 July 2022:
+  12 questions and 24 minutes.
+
+### Layout and production
+
+* **Glossary** — entries are set with a hanging indent: the term starts at the margin and the rest
+  of the entry is indented.
+
 ## [0.8.5] — 13 December 2026
 
 **What to reread:** the whole of **cap02** and **cap04**; in **cap01**, the accident figures, the

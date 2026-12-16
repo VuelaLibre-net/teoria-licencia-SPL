@@ -22,7 +22,8 @@ rompe la compilación.
 (altas normativas y de syllabus en cap02, cap04, cap06, cap07, cap10, cap12 y cap13; píldoras de
 syllabus, citas `@fig-`/`@tbl-`, micro-casos prácticos en cap06–cap07, notas al pie normativas y
 cuatro figuras regeneradas por código en cap01, cap02, cap06 y cap14). Se sustituyen las nueve
-figuras manuales marcadas, y ninguna queda «EN REVISIÓN» (`.corregir`).
+figuras manuales marcadas, y ninguna queda «EN REVISIÓN» (`.corregir`). También el apéndice del
+syllabus: el formato del examen según el AltMoC de AESA.
 
 ### Corregido
 
@@ -39,6 +40,9 @@ figuras manuales marcadas, y ninguna queda «EN REVISIÓN» (`.corregir`).
   de accidente (una alerta de baliza es DETRESFA, y un recorrido aparte muestra INCERFA, ALERFA y
   DETRESFA cuando no hay baliza) y las señales de socorro («Se hacen en el suelo para que se vean
   desde el aire»).
+* **Apéndice del syllabus, examen** — no daba el número de preguntas ni el tiempo del examen. Ahora:
+  20 preguntas y 40 minutos, según el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de julio de
+  2022.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.
@@ -101,6 +105,11 @@ figuras manuales marcadas, y ninguna queda «EN REVISIÓN» (`.corregir`).
 * **Bibliografía, anexos de la OACI** — el Anexo 3 (servicio meteorológico para la navegación
   aérea) pasa a la lista de los más relevantes para el piloto de planeador. Común a los nueve
   libros. Hallazgo PED-12 de la auditoría del libro 03.
+
+### Maqueta y producción
+
+* **Glosario** — las entradas van en sangría francesa: el término arranca en el margen y el resto de
+  la entrada se sangra.
 
 ## [1.0-rc.17] — 21 de noviembre de 2026
 

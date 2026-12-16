@@ -42,6 +42,10 @@ glosario y las tarjetas Anki que se citan abajo, y las figuras rehechas.
   pie, sino que mostraba cómo se agrava una espiral al tirar sin nivelar. Ahora el pie dice eso y
   la cita y la figura pasan a «El peligro mortal del instinto»; el diagnóstico por el anemómetro
   se queda sin figura. Los rótulos dicen «fallo estructural» y «g», y el alabeo no cambia de lado.
+* **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del
+  `AMC1 SFCL.135(c)` de EASA. En España rige el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de
+  julio de 2022: 12 preguntas y 24 minutos, y el ejercicio conjunto de las cuatro asignaturas pasa
+  de 40 preguntas en 80 minutos a 48 en 96.
 * **cap01, alargamiento y *winglets*** — el párrafo anunciaba «dos razones» de que un planeador
   planee tan distinto de una avioneta y luego atribuía parte de la diferencia a los perfiles
   laminares. Ahora presenta el alargamiento y los *winglets* como los dos recursos del diseño
@@ -179,6 +183,8 @@ glosario y las tarjetas Anki que se citan abajo, y las figuras rehechas.
 
 ### Maqueta y producción
 
+* **Glosario** — las entradas van en sangría francesa: el término arranca en el margen y el resto de
+  la entrada se sangra.
 * **Redacción de los siete capítulos, la introducción y el glosario** — frases más directas sin
   cambiar datos, cifras ni criterios: menos gerundios encadenados y fórmulas infladas; «frenos
   aerodinámicos» pasa a «aerofrenos», también en Anki; en el glosario, «1 g» y «41 %» con espacio.

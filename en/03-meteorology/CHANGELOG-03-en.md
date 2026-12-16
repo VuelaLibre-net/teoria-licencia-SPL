@@ -22,6 +22,9 @@ points and cards in every chapter.
 
 ### Fixed
 
+* **EASA syllabus appendix, examination** — the figures (20 questions, 40 minutes) do not change,
+  but they were cited from EASA's `AMC1 SFCL.135`; now they are cited from AESA's AltMoC
+  FOR-EFT-DT01, applicable from 1 July 2022, which is what applies in Spain.
 * **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
   “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
   audit.
@@ -79,6 +82,8 @@ points and cards in every chapter.
 
 ### Layout and production
 
+* **Glossary** — entries are set with a hanging indent: the term starts at the margin and the rest
+  of the entry is indented.
 * **Figures under review** — five figures carry the class `.corregir`, the “IN REVIEW” watermark and a *(FIX: …)* note at the end of the caption until they are redrawn: the anabatic and katabatic cycle and Foehn (cap02), mountain wave (cap04), wind shear (cap09) and the sounding capture (cap10). The filter is enabled again in `_quarto.yml`. The stability figure, marked in Spanish for “3,000 ft”, is correct in English and is not marked.
 * **Acknowledgements** — the ✓ legend now says that the review is an instructor's judgement and does not certify every technical or regulatory statement; the sentence on the classic manuals no longer runs into the list of names.
 

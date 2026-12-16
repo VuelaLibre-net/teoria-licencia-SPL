@@ -24,6 +24,10 @@ acknowledgements.
 * **cap06, ADI2 airspeed indicator figure** — no longer marked for revision. The “60 fps” label is
   shown by the instrument's own display, which reports the frame rate it is drawing, so the
   figure stays as it is.
+* **EASA syllabus appendix, examination** — gave 10 questions and 20 minutes, the figures of EASA's
+  `AMC1 SFCL.135(c)`. In Spain the rule is AESA's AltMoC FOR-EFT-DT01, applicable from 1 July 2022:
+  12 questions and 24 minutes, and the combined paper of the four subjects goes from 40 questions in
+  80 minutes to 48 in 96.
 * **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
   “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
   audit.
@@ -137,6 +141,8 @@ acknowledgements.
 
 ### Layout and production
 
+* **Glossary** — entries are set with a hanging indent: the term starts at the margin and the rest
+  of the entry is indented.
 * **All figures** — every figure has a screen-reader description (`fig-alt`); unused and replaced
   images are removed. Findings ED-01 and COH-02.
 * **Whole book** — regulatory references move into footnotes, placed after the punctuation, and

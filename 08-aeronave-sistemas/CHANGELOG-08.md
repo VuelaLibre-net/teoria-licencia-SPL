@@ -49,6 +49,10 @@ y las tarjetas Anki que se citan abajo, y las figuras rehechas.
 * **cap06, anemómetro y variómetro** — el anemómetro digital sale de revisión sin cambios: el
   rótulo «60 fps» es de su propia pantalla. El variómetro pierde la subesfera con cifras
   corruptas y su escala pasa a ser completa y simétrica, de +10 a −10 m/s.
+* **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del
+  `AMC1 SFCL.135(c)` de EASA. En España rige el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de
+  julio de 2022: 12 preguntas y 24 minutos, y el ejercicio conjunto de las cuatro asignaturas pasa
+  de 40 preguntas en 80 minutos a 48 en 96.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.
@@ -208,6 +212,8 @@ y las tarjetas Anki que se citan abajo, y las figuras rehechas.
 
 ### Maqueta y producción
 
+* **Glosario** — las entradas van en sangría francesa: el término arranca en el margen y el resto de
+  la entrada se sangra.
 * **Todas las figuras** — todas llevan descripción para lectores de pantalla (`fig-alt`), y los
   pies, sin punto final. Se retiran del repositorio las imágenes sin uso
   (`08-cap05-sistema-mandos.jpg`, `08-cap06-panel-pitot.jpg`) y las sustituidas. Hallazgos ED-01

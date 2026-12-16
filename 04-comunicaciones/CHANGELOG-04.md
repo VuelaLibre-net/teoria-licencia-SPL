@@ -18,11 +18,14 @@ rompe la compilación.
 
 ## [1.0.0-rc.0] — 16 de diciembre de 2026
 
-**Qué releer:** cap02, el plan de vuelo (FPL) y las zonas de radio obligatoria (RMZ), y la
-entrada FPL del glosario.
+**Qué releer:** cap02, el plan de vuelo (FPL) y las zonas de radio obligatoria (RMZ); la entrada
+FPL del glosario, y el apéndice del syllabus: el formato del examen según el AltMoC de AESA.
 
 ### Corregido
 
+* **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del
+  `AMC1 SFCL.135(c)` de EASA. En España rige el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de
+  julio de 2022: 12 preguntas y 24 minutos.
 * **cap02, el plan de vuelo (FPL)** — el servicio de control al VFR se da en clases C y D, porque la
   B no se usa en España. Faltaban dos supuestos: el VFR nocturno fuera de las inmediaciones del
   aeródromo y las zonas de presentación obligatoria (FPMZ). La clase E por sí sola no exige plan
@@ -41,6 +44,8 @@ entrada FPL del glosario.
 
 ### Maqueta y producción
 
+* **Glosario** — las entradas van en sangría francesa: el término arranca en el margen y el resto de
+  la entrada se sangra.
 * **cap02, nota al pie del recuadro de airmanship (PDF)** — el recuadro sobre la entrada imprevista
   en espacio controlado saltaba a la página siguiente y dejaba su nota al pie de la anterior. Lo
   causaba el bloque con que Quarto envuelve cada recuadro; la extensión lo retira. Issue #98.

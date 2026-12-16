@@ -24,6 +24,9 @@ que se citan abajo, y las figuras de cap02 a cap05 y cap07.
 
 ### Corregido
 
+* **Apéndice del syllabus, examen** — decía que el ejercicio conjunto de las otras cuatro
+  asignaturas es de 10 preguntas cada una; según el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1
+  de julio de 2022, son 12.
 * **cap02, Ejercicio 2.2(a)** — virando por la izquierda desde 090º hacia el Norte, mandaba
   nivelar con la brújula en 320º, que es haberse pasado: la lectura que llega antes de 360 es
   040º (entre 035º y 040º, según el alabeo). Hallazgo TEC-01 de la auditoría del libro 09 de
@@ -153,6 +156,11 @@ que se citan abajo, y las figuras de cap02 a cap05 y cap07.
 * **Bibliografía, anexos de la OACI** — el Anexo 3 (servicio meteorológico para la navegación
   aérea) pasa a la lista de los más relevantes para el piloto de planeador. Común a los nueve
   libros. Hallazgo PED-12 de la auditoría del libro 03.
+
+### Maqueta y producción
+
+* **Glosario** — las entradas van en sangría francesa: el término arranca en el margen y el resto de
+  la entrada se sangra.
 
 ## [1.0-rc.2] — 21 de noviembre de 2026
 

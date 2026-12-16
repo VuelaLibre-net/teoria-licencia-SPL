@@ -32,6 +32,9 @@ tarjetas Anki que se citan abajo, y las figuras de cap02, cap03, cap04 y cap09.
   microrráfaga, en una palabra. Estabilidad y microrráfaga se rehacen otra vez: el panel B dice
   que es el ambiente el que se enfría más despacio, y la viñeta 1 pasa de «Descendencia» a
   «Corriente descendente». La captura del sondeo de cap10 deja de estar en revisión.
+* **Apéndice del syllabus, examen** — las cifras (20 preguntas, 40 minutos) no cambian, pero se
+  citaban del `AMC1 SFCL.135` de EASA; ahora, del AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1
+  de julio de 2022, que es el que rige en España.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.
@@ -392,6 +395,8 @@ tarjetas Anki que se citan abajo, y las figuras de cap02, cap03, cap04 y cap09.
 
 ### Maqueta y producción
 
+* **Glosario** — las entradas van en sangría francesa: el término arranca en el margen y el resto de
+  la entrada se sangra.
 * **cap06, notas al pie del recuadro de normativa (PDF)** — cuando el recuadro no cabía al final de
   la página y saltaba a la siguiente, sus cinco notas se quedaban al pie de la anterior, lejos de sus
   llamadas, y esa página quedaba medio en blanco. Lo causaba el bloque con que Quarto envuelve cada

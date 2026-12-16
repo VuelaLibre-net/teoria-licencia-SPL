@@ -15,9 +15,17 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ### Fixed
 
+* **EASA syllabus appendix, examination** — gave neither the number of questions nor the examination
+  time. Now: 20 questions and 40 minutes, under AESA's AltMoC FOR-EFT-DT01, applicable from 1 July
+  2022.
 * **Acknowledgements (front matter)** — Pedro Berlinches’s rating read “FES(A)”, a typo: it is
   “FE(S)”, sailplane flight examiner. Common to all nine books. Finding ED-02h of the book 02
   audit.
+
+### Layout and production
+
+* **Glossary** — entries are set with a hanging indent: the term starts at the margin and the rest
+  of the entry is indented.
 
 ## [0.8.4] — 13 December 2026
 
