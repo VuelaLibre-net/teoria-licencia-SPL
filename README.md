@@ -28,8 +28,8 @@ Están escritos en **Quarto Markdown (.qmd)** y se compilan a **PDF** (Typst), *
 | 3 | **`03-meteorologia`** | Meteorología | `1.0.0-rc.0` | 🔵 Candidato de versión |
 | 4 | **`04-comunicaciones`** | Comunicaciones | `1.0.0-rc.0` | 🔵 Candidato de versión |
 | 5 | **`05-principios-vuelo`** | Principios de Vuelo | `1.0.0-rc.0` | 🔵 Candidato de versión |
-| 6 | **`06-procedimientos-operativos`** | Procedimientos Operativos | `1.0-rc.6` | 🔵 Candidato de versión |
-| 7 | **`07-planificacion-rendimiento`** | Planificación y Rendimiento de Vuelo | `1.0-rc.6` | 🔵 Candidato de versión |
+| 6 | **`06-procedimientos-operativos`** | Procedimientos Operativos | `1.0.0-rc.0` | 🔵 Candidato de versión |
+| 7 | **`07-planificacion-rendimiento`** | Planificación y Rendimiento de Vuelo | `1.0.0-rc.0` | 🔵 Candidato de versión |
 | 8 | **`08-aeronave-sistemas`** | Conocimientos Generales de la Aeronave, Estructura, Sistemas y Equipo de Emergencia | `1.0.0-rc.0` | 🔵 Candidato de versión |
 | 9 | **`09-navegacion`** | Navegación | `1.0.0-rc.0` | 🔵 Candidato de versión |
 

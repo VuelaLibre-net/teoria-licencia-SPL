@@ -16,6 +16,12 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los ocho
+capítulos, las tarjetas Anki que se citan abajo, las entradas del glosario y las figuras de cap04,
+cap06, cap07 y cap08.
+
 ### Corregido
 
 * **cap04, cap07 y cap08, figuras** — se sustituyen tres figuras de la auditoría de diciembre de

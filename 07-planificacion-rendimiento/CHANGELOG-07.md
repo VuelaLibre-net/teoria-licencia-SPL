@@ -16,6 +16,13 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los cinco
+capítulos, con los contenidos del programa añadidos, el plan de vuelo (cap04) y los ejercicios de
+cap01 y cap02; las tarjetas Anki y las entradas del glosario que se citan abajo, y las figuras,
+entre ellas el plan de vuelo rellenado, ahora dibujado por código.
+
 ### Corregido
 
 * **cap01, figura del *datum*** — la hoja de centrado imperial, con el *datum* por delante del morro,
