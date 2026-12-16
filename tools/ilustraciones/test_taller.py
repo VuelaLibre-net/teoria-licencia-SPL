@@ -29,6 +29,17 @@ class EdicionTest(unittest.TestCase):
         shutil.copytree(RAIZ / LIBRO, self.directorio, symlinks=True, ignore=shutil.ignore_patterns(
             "_book", ".quarto", "*_files",
         ))
+        # Las pruebas necesitan una figura en revisión, con marca y nota: se la pone aquí para no
+        # depender de que el libro tenga alguna marcada.
+        pagina = self.directorio / "cap05-reglas-del-aire.qmd"
+        texto = pagina.read_text()
+        self.assertIn("{#fig-01-cap05-alturas-minimas}", texto)
+        pagina.write_text(texto.replace(
+            "![Alturas mínimas de seguridad.](imagenes/01-cap05-alturas-minimas.jpg)"
+            "{#fig-01-cap05-alturas-minimas}",
+            "![Alturas mínimas de seguridad. *(CORREGIR: rótulo de prueba.)*]"
+            "(imagenes/01-cap05-alturas-minimas.jpg){#fig-01-cap05-alturas-minimas .corregir}",
+        ))
         self.libro = Libro(self.raiz, LIBRO)
         self.ruta = self.libro.imagen(IMAGEN)
         ficha = self.libro.detalle(IMAGEN, self.ruta)
