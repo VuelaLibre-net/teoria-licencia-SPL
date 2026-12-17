@@ -2,16 +2,23 @@
 
 **Si estudiaste con la publicación anterior**
 
+De la edición `1.0-rc.17` de [VuelaLibre](https://vuelalibre.net/libros/derecho-aereo-atc/)
+(21 de noviembre de 2026) a la `1.0.0-rc.1`.
+
 * **Incidentes en España (cap. 13).** Avisa sin demora a la autoridad de investigación incluso
-  si el incidente no es grave. Si además debes notificarlo al SNS de AESA, dispones de 72 horas
-  desde que conoces el suceso, salvo que te lo impidan circunstancias excepcionales.
-* **Visibilidad (cap. 6).** Los 8 km de visibilidad mínima se exigen desde los 10.000 ft AMSL
-  inclusive. Si la altitud de transición es inferior a 10.000 ft, se exigen desde FL 100 inclusive.
+  si el incidente no es grave. El plazo de 72 horas desde que conoces el suceso corresponde a la
+  notificación al SNS de AESA, cuando proceda y salvo impedimento excepcional.
+* **Visibilidad (cap. 6).** El resumen anterior decía «por encima de FL 100». Los 8 km se exigen
+  desde los 10.000 ft AMSL inclusive, o desde FL 100 inclusive si la altitud de transición es menor.
 * **Licencia SPL (cap. 4).** El vuelo solo bajo supervisión de un FI(S) cuenta para las 5 horas
   de experiencia reciente en planeadores distintos de los motoveleros de turismo (TMG).
-  Repasa también la diferencia entre el autolanzamiento y las atribuciones de TMG.
+  Repasa también la diferencia entre autolanzamiento y atribuciones de TMG.
+* **Nuevos temas en los resúmenes.** Repasa el orden de prioridad en convergencia, que ahora
+  incluye a los dirigibles (cap. 5), la diferencia entre altitud y nivel de transición (cap. 6)
+  y las zonas P, R y D (cap. 7).
 
-**Examen en España** · 20 preguntas en 40 minutos (apéndice del programa).
+**Examen en España** · El apéndice incorpora el formato que faltaba en la edición anterior.
+Son **20 preguntas en 40 minutos** según el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
 
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.
@@ -29,6 +36,8 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.1] — 17 de diciembre de 2026
+
 **Qué releer:** el apartado «La licencia SPL» del cap04 y el cap13, incluidos el diagrama de
 notificación, el resumen y las tarjetas Anki.
 
@@ -39,6 +48,11 @@ notificación, el resumen y las tarjetas Anki.
 * **cap13 y Anki** — en España también se avisa sin demora a la autoridad de investigación
   de los incidentes no graves (Ley 2/2024, art. 9.1, letra c). Se distingue este aviso de la
   notificación al SNS de AESA y se explica cuándo hay que hacer ambos.
+
+### Añadido
+
+* **Registro de cambios** — al principio se resumen los puntos que conviene repasar si
+  estudiaste con la publicación anterior de VuelaLibre.
 
 ## [1.0.0-rc.0] — 16 de diciembre de 2026
 
