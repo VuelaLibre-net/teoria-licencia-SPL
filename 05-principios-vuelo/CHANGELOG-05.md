@@ -1,5 +1,28 @@
 # Registro de cambios — 05. Principios de Vuelo
 
+**Si estudiaste con la publicación anterior**
+
+Este repaso recoge los cambios desde la edición `1.0-rc.11` que publicó
+[VuelaLibre](https://vuelalibre.net/libros/principios-vuelo/) el 21 de noviembre de 2026,
+incluidas las correcciones en curso.
+
+* **Barrena (caps. 6 y 7).** El resumen anterior empezaba por el pedal contrario al giro.
+  La secuencia general empieza por comprobar que los **alerones están centrados**.
+  Sigue siempre el manual de vuelo de tu modelo. Repasa también cómo distinguir una
+  barrena de un picado en espiral.
+* **Velocidad de maniobra (cap. 5).** El resumen la llamaba «segura» en turbulencia.
+  La velocidad máxima en aire turbulento es la **V<sub>RA</sub>**, donde termina el arco
+  verde. La **V<sub>A</sub>** de cálculo baja al volar más ligero. La pérdida del ala al
+  tirar de la palanca no protege al timón de dirección.
+* **Carga límite (cap. 5).** El ala puede flexionarse y debe recuperar su forma al
+  descargarla. Si superas la carga límite, puedes dañar la estructura sin que se rompa.
+* **Lastre de agua (cap. 2).** Con agua alcanzas la misma fineza máxima a mayor velocidad.
+  Vacía el lastre antes de aterrizar salvo que el manual de vuelo permita otra cosa.
+
+**Examen en España** · El apéndice incorpora el formato del [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
+Son **12 preguntas en 24 minutos**. Si se agrupan las asignaturas 05 a 08, son **48 preguntas
+en 96 minutos**. Cada asignatura se aprueba por separado.
+
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.
 
@@ -16,8 +39,35 @@ rompe la compilación.
 
 ## [En curso]
 
-**Qué releer:** las entradas *Flutter* y *Velocidad de mejor planeo* del glosario, y la
-bibliografía.
+**Qué releer:** en cap05, el diagrama V-n, la velocidad de maniobra y el resumen. Revisa
+también las dos entradas del glosario y las cinco tarjetas Anki sobre el diagrama, las
+cargas y la velocidad de maniobra.
+
+### Corregido
+
+* **cap05, carga límite y carga última** — el resumen decía que la estructura «no se
+  deforma». El ejemplo de las alas al entrar en una térmica explica qué es la deformación
+  elástica. Se precisa cuándo se exigen los tres segundos en el ensayo de carga última,
+  según [CS 22.305](https://www.easa.europa.eu/sites/default/files/dfu/CS-22%20Amendment%203.pdf#page=34).
+* **cap05, velocidad de maniobra** — el ejemplo a 140 y 200 km/h explica cuándo puede
+  sobrecargarse el ala al tirar de la palanca. Se distingue la velocidad que se obtiene
+  del diagrama de la que fija el manual de vuelo, que puede ser menor.
+* **Glosario y Anki** — se corrigen las entradas del diagrama V-n y la velocidad de
+  maniobra. Las tarjetas distinguen el daño de la rotura y aclaran por qué la pérdida
+  del ala no protege frente a cualquier movimiento de los mandos.
+
+### Añadido
+
+* **Registro de cambios** — al principio se resumen los puntos que conviene repasar si
+  estudiaste con la publicación anterior de VuelaLibre.
+
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los siete
+capítulos, con los apartados nuevos del perfil alar (cap01) y de los ejes y mandos (cap04), el
+diagrama V-n y los factores de carga (cap05) y la salida de barrena (cap06); las entradas del
+glosario y las tarjetas Anki que se citan abajo, y las figuras rehechas.
+Revisa también *Flutter* y *Velocidad de mejor planeo* en el glosario y la bibliografía.
 
 ### Corregido
 
@@ -32,16 +82,6 @@ bibliografía.
   Decreto 141/2026, el Doc 9432 de la OACI y la guía de fraseología de AESA (A-ASA-FRAS-01). Entre
   los anexos OACI más relevantes figuran ahora el 4, el 5 y el 10. La parte común es igual en los
   nueve libros (#89).
-
-## [1.0.0-rc.0] — 16 de diciembre de 2026
-
-**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los siete
-capítulos, con los apartados nuevos del perfil alar (cap01) y de los ejes y mandos (cap04), el
-diagrama V-n y los factores de carga (cap05) y la salida de barrena (cap06); las entradas del
-glosario y las tarjetas Anki que se citan abajo, y las figuras rehechas.
-
-### Corregido
-
 * **cap01 y cap02, figuras** — se sustituyen cuatro figuras de la auditoría de diciembre de 2026:
   el efecto suelo (líneas de corriente de delante hacia atrás y alturas medidas con la envergadura,
   h > b fuera y h < b dentro; TEC-01), la curva polar (rótulos separados del eje), la capa límite
@@ -59,10 +99,9 @@ glosario y las tarjetas Anki que se citan abajo, y las figuras rehechas.
   pie, sino que mostraba cómo se agrava una espiral al tirar sin nivelar. Ahora el pie dice eso y
   la cita y la figura pasan a «El peligro mortal del instinto»; el diagnóstico por el anemómetro
   se queda sin figura. Los rótulos dicen «fallo estructural» y «g», y el alabeo no cambia de lado.
-* **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del
-  `AMC1 SFCL.135(c)` de EASA. En España rige el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de
-  julio de 2022: 12 preguntas y 24 minutos, y el ejercicio conjunto de las cuatro asignaturas pasa
-  de 40 preguntas en 80 minutos a 48 en 96.
+* **Apéndice del syllabus, examen** — se incorpora el formato de España según el AltMoC
+  FOR-EFT-DT01 de AESA, vigente desde el 1 de julio de 2022. Son 12 preguntas en 24 minutos
+  por asignatura y 48 en 96 minutos si se combinan las cuatro. Hallazgo ED-02.
 * **cap01, alargamiento y *winglets*** — el párrafo anunciaba «dos razones» de que un planeador
   planee tan distinto de una avioneta y luego atribuía parte de la diferencia a los perfiles
   laminares. Ahora presenta el alargamiento y los *winglets* como los dos recursos del diseño
@@ -158,9 +197,6 @@ glosario y las tarjetas Anki que se citan abajo, y las figuras rehechas.
   Hallazgos PED-01 y TEC-08 de la auditoría de diciembre de 2026.
 * **Bibliografía, CS-22** — la entrada de CS-22 Amendment 3, que el libro cita a menudo. Hallazgo
   ED-01 de la auditoría de diciembre de 2026.
-* **Apéndice del syllabus, formato del examen** — 10 preguntas en 20 minutos, o 40 en 80 minutos
-  junto con las otras tres asignaturas que pueden combinarse (AMC1 SFCL.135(c)). Hallazgo ED-02 de
-  la auditoría de diciembre de 2026.
 
 ### Cambiado
 
