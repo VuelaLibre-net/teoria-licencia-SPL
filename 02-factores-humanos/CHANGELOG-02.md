@@ -1,5 +1,22 @@
 # Registro de cambios — 02. Factores Humanos
 
+**Si estudiaste con la publicación anterior**
+
+De la edición `1.0-rc.17` de [VuelaLibre](https://vuelalibre.net/libros/factores-humanos/)
+(21 de noviembre de 2026) a la `1.0.0-rc.1`.
+
+* **Hiperventilación (caps. 2 y 4).** Descarta el antiguo consejo de respirar dentro de una
+  bolsa. Puede agravar una hipoxia. Ante la duda, trata primero la hipoxia.
+* **Desorientación (cap. 2).** Se retira el consejo de confiar ciegamente en los instrumentos.
+  Repasa cómo recuperar las referencias visuales en un planeador sin horizonte artificial.
+* **Alcohol (cap. 2).** El resumen corrige «inferior a» por «no superior a» 0,2 g/l al inicio del
+  vuelo, o al límite nacional si es más estricto. Sigue prohibido volar con las facultades mermadas.
+* **Nuevos temas en los resúmenes.** Repasa la diferencia entre error y violación (cap. 1), las
+  fuerzas G (cap. 2), los seis pasos de DECIDE y las 3 P (cap. 3) y la ley de Henry (cap. 4).
+
+**Examen en España** · El apéndice anterior indicaba 10 preguntas en 20 minutos. Se corrige a
+**12 preguntas en 24 minutos** según el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
+
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.
 
@@ -16,7 +33,30 @@ rompe la compilación.
 
 ## [En curso]
 
-**Qué releer:** la bibliografía.
+## [1.0.0-rc.1] — 17 de diciembre de 2026
+
+**Qué releer:** la hiperventilación en cap02 y cap04, incluidos los resúmenes, el glosario y la
+tarjeta Anki `hiperventilacion-tratamiento`.
+
+### Corregido
+
+* **cap04 y bibliografía** — se explica por qué antes se aconsejaba respirar dentro de una
+  bolsa y por qué se ha retirado ese consejo del texto y del resumen. Se añade un ejemplo de
+  cómo regular la respiración hablando en voz alta en cabina. La nota al pie cita la guía de
+  ANZCOR y el *Glider Flying Handbook* de la FAA. La bibliografía recoge los estudios de
+  van den Hout y Callaham.
+* **cap02, glosario y Anki** — se aclara que la hiperventilación puede acompañar a la hipoxia.
+  La tarjeta de tratamiento recoge la advertencia sobre la bolsa.
+
+### Añadido
+
+* **Registro de cambios** — al principio se resumen los puntos que conviene repasar si
+  estudiaste con la publicación anterior de VuelaLibre.
+
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** las figuras de la cadena del error (cap01) y la cianosis (cap04), la bibliografía
+y el formato del examen según el AltMoC de AESA en el apéndice del programa.
 
 ### Corregido
 
@@ -25,20 +65,10 @@ rompe la compilación.
   el Real Decreto 141/2026, el Doc 9432 de la OACI y la guía de fraseología de AESA (A-ASA-FRAS-01).
   Entre los anexos OACI más relevantes figuran ahora el 4, el 5 y el 10. La parte común es igual en
   los nueve libros (#89).
-
-## [1.0.0-rc.0] — 16 de diciembre de 2026
-
-**Qué releer:** las figuras de cap01 y cap04, la cadena del error y la cianosis, y el apéndice del
-syllabus: el formato del examen según el AltMoC de AESA.
-
-### Corregido
-
 * **cap01 y cap04, figuras** — la cadena del error marca con un aspa roja «Pernos de las alas
   asegurados», que es el fallo que detecta la lista (COH-01), y la cianosis se redibuja como
   dibujo plano, con un busto y una mano ampliada, sin cabina abierta (PED-04). Hallazgos de la
   auditoría de diciembre de 2026.
-### Corregido
-
 * **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del
   `AMC1 SFCL.135(c)` de EASA. En España rige el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de
   julio de 2022: 12 preguntas y 24 minutos.
