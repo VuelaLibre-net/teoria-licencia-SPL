@@ -6,10 +6,15 @@ Este repaso recoge los cambios desde la edición `1.0-rc.11` que publicó
 [VuelaLibre](https://vuelalibre.net/libros/principios-vuelo/) el 21 de noviembre de 2026,
 incluidas las correcciones en curso.
 
-* **Barrena (caps. 6 y 7).** El resumen anterior empezaba por el pedal contrario al giro.
-  La secuencia general empieza por comprobar que los **alerones están centrados**.
-  Sigue siempre el manual de vuelo de tu modelo. Repasa también cómo distinguir una
-  barrena de un picado en espiral.
+* **Barrena (cap. 6).** El pósit anterior empezaba por el pedal contrario. En la salida
+  estándar, comprueba antes que los **alerones están centrados**. Tras pisar el pedal
+  contrario, adelanta progresivamente la palanca. **Centra los pedales al cesar la
+  autorrotación**, aunque sigas virando. Tampoco puedes contar con perder 50–100 m
+  en cada vuelta.
+* **Picado en espiral (cap. 7).** Si estás tirando, **afloja, nivela las alas y recoge**
+  con suavidad y sin demora. El pósit anterior recomendaba sacar los aerofrenos cerca
+  de la V<sub>NE</sub>. Esa indicación por sí sola no basta para decidirlo. Tanto en
+  barrena como en espiral, **prevalece el manual de vuelo de tu planeador**.
 * **Velocidad de maniobra (cap. 5).** El resumen la llamaba «segura» en turbulencia.
   La velocidad máxima en aire turbulento es la **V<sub>RA</sub>**, donde termina el arco
   verde. La **V<sub>A</sub>** de cálculo baja al volar más ligero. La pérdida del ala al
@@ -39,9 +44,10 @@ rompe la compilación.
 
 ## [En curso]
 
-**Qué releer:** en cap05, el diagrama V-n, la velocidad de maniobra y el resumen. Revisa
-también las dos entradas del glosario y las cinco tarjetas Anki sobre el diagrama, las
-cargas y la velocidad de maniobra.
+**Qué releer:** en cap05, el diagrama V-n y la velocidad de maniobra. En cap06, la
+recuperación de la pérdida y la salida de barrena. En cap07, la tabla, la figura, la
+salida de la espiral y el ejercicio 7.1. Repasa también los tres resúmenes y sus
+correspondientes entradas del glosario y tarjetas Anki.
 
 ### Corregido
 
@@ -52,12 +58,29 @@ cargas y la velocidad de maniobra.
 * **cap05, velocidad de maniobra** — el ejemplo a 140 y 200 km/h explica cuándo puede
   sobrecargarse el ala al tirar de la palanca. Se distingue la velocidad que se obtiene
   del diagrama de la que fija el manual de vuelo, que puede ser menor.
+* **cap06, pérdida y barrena** — se distingue la caída de un ala de la barrena desarrollada.
+  La salida estándar sigue el [AMC 22.221 de EASA](https://www.easa.europa.eu/sites/default/files/dfu/CS-22%20Amendment%203.pdf#page=32).
+  El texto y el pie de la figura aclaran el sentido del pedal. Los límites de vueltas
+  de los ensayos se explican por configuración, incluida la salida tras la primera vuelta.
+  Un recuadro de seguridad recuerda que prevalece el manual de vuelo del planeador
+  concreto y que la salida de barrena se practica con un instructor.
+* **cap07, picado en espiral** — se explica por qué tirar de la palanca cierra el viraje.
+  Las aspas rojas de las viñetas 4 a 9 señalan el error del piloto y sus consecuencias
+  para evitar que se confundan con la maniobra de salida. La salida sigue la secuencia de la
+  [BGA](https://members.gliding.co.uk/wp-content/uploads/sites/3/2025/10/10-SPINS-SPIRAL-DIVES-PENd-with-spin-recovery-revision.pdf#page=3).
+  Un recuadro recuerda que prevalece el manual de vuelo del planeador y recomienda
+  practicar con un instructor cómo reconocer la espiral y cómo salir de ella.
+  Se retira la apertura de aerofrenos como último paso y se ilustra el margen de carga
+  con el ejemplo del cap05. El ejercicio 7.1 plantea el paso de barrena a espiral.
 * **Glosario y Anki** — se corrigen las entradas del diagrama V-n y la velocidad de
   maniobra. Las tarjetas distinguen el daño de la rotura y aclaran por qué la pérdida
-  del ala no protege frente a cualquier movimiento de los mandos.
+  del ala no protege frente a cualquier movimiento de los mandos. Se actualizan también
+  las explicaciones de pérdida, barrena y espiral.
 
 ### Añadido
 
+* **Anki, cap07** — dos tarjetas nuevas para repasar cuándo centrar los pedales al pasar
+  de barrena a espiral y qué tener en cuenta antes de abrir los aerofrenos.
 * **Registro de cambios** — al principio se resumen los puntos que conviene repasar si
   estudiaste con la publicación anterior de VuelaLibre.
 

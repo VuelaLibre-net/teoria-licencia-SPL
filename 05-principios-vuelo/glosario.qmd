@@ -15,7 +15,7 @@ Este glosario recoge las definiciones y acrónimos esenciales de la aerodinámic
 : Ver Barrena. Movimiento autosostenido de rotación y descenso producido por una pérdida asimétrica entre las dos alas: la guiñada y el alabeo se realimentan entre sí sin intervención del piloto.
 
 **Barrena (autorrotación / *spin*)**
-: Condición de vuelo resultado de una pérdida de sustentación asimétrica. Un ala entra en pérdida más profundamente que la otra, cae bruscamente y su mayor ángulo de ataque la ancla en la pérdida, mientras la otra ala continúa volando parcialmente. El desequilibrio genera un acoplamiento intenso de guiñada y alabeo: rotación rápida y descenso de hasta 100 m por vuelta, completando cada giro en unos 4 segundos. Recuperación estándar, salvo que el AFM diga otra cosa: alerones al centro, pedal contrario a la rotación a fondo, palanca adelante hasta que cese la rotación, centrar pedales y recuperar suavemente del picado con las alas niveladas.
+: Pérdida asimétrica con autorrotación. La velocidad indicada suele ser baja y puede oscilar. Para salir de una barrena desarrollada, sigue el manual de vuelo (AFM) de tu planeador. En la secuencia estándar, reduce a ralentí si procede, comprueba que los alerones están centrados, pisa a fondo el pedal contrario y adelanta progresivamente la palanca. Centra los pedales en cuanto cese la autorrotación, aunque el planeador siga virando. Nivela las alas y recoge con suavidad. Ver Picado en espiral.
 
 **Bernoulli, teorema de**
 : Principio de la física de fluidos que establece que, en un fluido en movimiento, un aumento de la velocidad del flujo se corresponde con una disminución de la presión estática. En aerodinámica describe la sustentación por la diferencia de presión: el aire que acelera sobre el extradós genera una zona de baja presión que aspira el ala hacia arriba. La deflexión del flujo hacia abajo en el borde de salida (acción-reacción, tercera ley de Newton) es otra descripción del mismo fenómeno, no una segunda fuerza que se sume.
@@ -60,7 +60,7 @@ Este glosario recoge las definiciones y acrónimos esenciales de la aerodinámic
 : Grado de respuesta de las superficies de control en función de la velocidad de vuelo. A alta velocidad, la presión dinámica es mayor y los mandos están duros y muy reactivos. A baja velocidad, disminuye y los mandos se vuelven blandos o «chiclosos». Esta pérdida de eficacia cerca de la velocidad de pérdida es un aviso: el ala se acerca al ángulo de ataque crítico.
 
 **Espiral del cementerio (*graveyard spiral*)**
-: Ver Picado en espiral. Nombre popular del picado en espiral, que alude a la tendencia mortal de tirar de la palanca sin nivelar previamente las alas, apretando la espiral hasta el fallo estructural.
+: Nombre que recibe el picado en espiral por el peligro de tirar de la palanca con las alas muy inclinadas. El viraje se cierra y la carga puede superar los límites del planeador. Ver Picado en espiral.
 
 **Estabilidad dinámica**
 : Comportamiento de la aeronave en el tiempo tras una perturbación. Si las oscilaciones se amortiguan progresivamente, la estabilidad dinámica es **positiva**; si se mantienen, es **neutra**; si crecen, es **negativa** o divergente. Modos relevantes para el planeador: el fugoide (oscilación longitudinal lenta e inocua) y la tendencia espiral (divergencia lateral que puede derivar en picado en espiral si no se supervisa).
@@ -87,10 +87,10 @@ Este glosario recoge las definiciones y acrónimos esenciales de la aerodinámic
 : Sistema de varillaje que hace que el alerón que sube (ala interior del giro) recorra un ángulo mayor que el alerón que baja (ala exterior). Al generar más resistencia parásita en el ala interior, compensa parcialmente la resistencia inducida del ala exterior y reduce la guiñada adversa de forma mecánica. No la elimina completamente: la coordinación pie-mano sigue siendo necesaria.
 
 **Pérdida de sustentación (*stall*)**
-: Condición aerodinámica que se produce cuando el ángulo de ataque supera el valor crítico (≈ 15°–18°) y el flujo de aire se desprende de forma turbulenta del extradós del ala. La sustentación cae drásticamente y la resistencia se dispara. Síntomas previos: morro alto, velocidad baja, mandos blandos y bataneo estructural. Recuperación: palanca adelante para reducir el ángulo de ataque. Nunca usar los alerones para levantar un ala caída durante la pérdida.
+: El ala supera el ángulo de ataque crítico (≈ 15°–18°), el flujo se desprende del extradós y disminuye la sustentación. Entre los avisos están el bataneo y la pérdida de eficacia de los mandos. Para salir, adelanta la palanca lo necesario para reducir el ángulo de ataque. Intentar levantar con alerón un ala caída en pérdida puede agravarla.
 
 **Picado en espiral (*spiral dive*)**
-: Condición de vuelo en la que el planeador, inclinado lateralmente, describe una trayectoria curva descendente con velocidad y factor de carga crecientes. El planeador *vuela*: no está en pérdida. Diagnóstico clave: velocidad alta o creciendo = espiral; velocidad baja y constante = barrena. El tratamiento es el opuesto en cada caso, por lo que confundirlos es letal. Recuperación de la espiral: nivelar las alas primero, recuperar suavemente del picado y, si la velocidad se acerca a la V~NE~, extender los aerofrenos con suavidad.
+: Viraje descendente con mucha inclinación en el que el ala sigue volando. La velocidad aumenta deprisa y los mandos se endurecen. Prevalece el manual de vuelo de tu planeador. Si estás tirando de la palanca, afloja. Nivela las alas con alerones y pedal coordinados y recoge con suavidad y sin demora. Vigila la velocidad y la carga durante toda la salida. El uso de los aerofrenos depende del procedimiento y de los límites del modelo.
 
 **Punto neutro**
 : Posición del centro de gravedad en la que el conjunto de ala y cola deja de ser estable en cabeceo. Con el CG por delante del punto neutro, el planeador es estable; justo en él, neutro; por detrás, inestable. El límite trasero de centrado del AFM se fija por delante de él, con margen.

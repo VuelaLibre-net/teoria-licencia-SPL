@@ -1,61 +1,76 @@
 # Picado en espiral (*spiral dive*)
 
-> El picado en espiral engaña al instinto del piloto: parece que hay que tirar de la palanca, pero esa reacción puede ser mortal. En este capítulo aprenderás a distinguirlo de una barrena, a entender por qué intentar subir el morro sin nivelar primero las alas agrava la situación, y a ejecutar la secuencia de recuperación correcta —nivelar las alas, recuperar suave del picado y controlar la velocidad— de forma procedimental y sin margen de error.
+> Estás virando en una térmica. Te distraes un momento y, cuando vuelves a mirar al frente, el morro está muy bajo y el horizonte gira. ¿Has entrado en barrena? Cada vez oyes más ruido de aire y notas que te hundes en el asiento. ¿Qué hace la aguja del anemómetro?
 
-## Diferencias críticas: no es una barrena
+## ¿Barrena o picado en espiral?
 
-No confundas un picado en espiral (o espiral descendente) con una barrena.
+En los dos casos pierdes altura mientras giras. La diferencia está en lo que le ocurre al ala. En la barrena sigue en pérdida. En el **picado en espiral**, también llamado espiral descendente, el ala vuela y el planeador gana velocidad con rapidez.
 
-En una barrena, el planeador está en pérdida asimétrica, cae verticalmente guiñando y su velocidad aerodinámica es baja y constante. Por el contrario, en un picado en espiral **el planeador está volando**; ninguna de sus alas está en pérdida. El planeador describe una trayectoria curva descendente cada vez más pronunciada en la que tanto la velocidad como el factor de carga aumentan de forma constante y rápida.
+El anemómetro te da una buena pista. Fíjate en cómo se mueve la aguja y en lo que notas en los mandos y en el asiento^[British Gliding Association (BGA), *Instructor Manual*, 5.ª edición, cap. 10, pág. 10-3.].
 
-Aplicar la técnica de recuperación de la barrena (pisar el pedal contrario a fondo) en un picado en espiral es un error gravísimo que puede sobrecargar la cola y el timón a esas altas velocidades.
+| Qué notas | Barrena desarrollada | Picado en espiral |
+|:---|:---|:---|
+| Anemómetro | La indicación suele ser baja y puede oscilar. | La velocidad aumenta deprisa. |
+| Giro | Suele ser rápido. | Suele ser más lento que en barrena. |
+| Mandos | La pérdida reduce su eficacia. | Se endurecen y responden bien. |
+| Factor de carga | Por lo general, apenas varía. | Aumenta si sigues tirando de la palanca. |
 
-La herramienta de diagnóstico más rápida y fiable es el **anemómetro**:
+Una barrena puede dar paso a una espiral. En cuanto cese la autorrotación, **centra los pedales** aunque el planeador siga virando. A medida que ganas velocidad, mantener el pedal a fondo puede sobrecargar la deriva.
 
-* **Velocidad alta o creciendo** → espiral descendente. El planeador vuela y acelera.
-* **Velocidad baja y constante, en torno a la de pérdida o incluso menos** → barrena. El ala está en pérdida y la velocidad no puede aumentar.
+## Por qué se cierra el viraje al tirar
 
-## El peligro mortal del instinto
+Ves que el morro baja y tiras de la palanca para levantarlo. Te notas más pesado en el asiento, pero el morro sigue bajo y la velocidad sigue aumentando.
 
-En aviación general, a la espiral descendente la llaman «espiral del cementerio», y con razón: engaña al instinto de supervivencia del piloto desorientado.
-
-Cuando el piloto percibe el morro apuntando hacia abajo y la velocidad disparándose, el instinto inmediato es tirar de la palanca para subir. Sin embargo, en un picado en espiral el planeador está fuertemente ladeado. Si tiras de la palanca **sin haber nivelado antes las alas**, el efecto es catastrófico: al estar de lado, el timón de profundidad empuja el planeador hacia el centro del giro y cierra aún más el radio. La espiral se aprieta, la velocidad crece y el factor de carga aumenta hasta superar el límite de diseño y romper la estructura (@fig-05-cap07-espiral-vs-barrena).
-
-![Cómo se agrava un picado en espiral: el morro baja y la velocidad crece; si tiras de la palanca sin nivelar antes las alas, el giro se cierra y el factor de carga aumenta hasta el fallo estructural.](imagenes/05-cap07-espiral-vs-barrena.png){#fig-05-cap07-espiral-vs-barrena fig-alt="Secuencia de nueve viñetas en la que un planeador en espiral descendente se aprieta cada vez más al tirar de la palanca sin nivelar las alas."}
+Recuerda el viraje del capítulo 2. La sustentación se inclina con las alas. Si tiras de la palanca con mucha inclinación, aumenta la sustentación y buena parte de esa fuerza apunta hacia el centro del viraje. El giro se cierra y sube el factor de carga. Puedes sobrepasar los límites del planeador (@fig-05-cap07-espiral-vs-barrena).
 
 ::: {.callout-warning title="Seguridad"}
-Nunca tires de la palanca de mando para intentar frenar un picado si las alas del planeador están inclinadas.
+En una espiral, evita tirar de la palanca mientras nivelas las alas. A gran velocidad, combinar el alabeo con una recogida fuerte puede sobrecargar la estructura.
 :::
 
-## La causa típica: pérdida de referencia visual
+![Lo que no debes hacer en una espiral. En la viñeta 4, el piloto tira de la palanca sin nivelar las alas. Las aspas rojas señalan el error y sus consecuencias.](imagenes/05-cap07-espiral-vs-barrena.png){#fig-05-cap07-espiral-vs-barrena fig-alt="Nueve viñetas de un picado en espiral. Las viñetas 4 a 9 están tachadas con un aspa roja. En la 4, el piloto comete el error de tirar de la palanca sin nivelar las alas. El viraje se cierra, aumentan la velocidad y el factor de carga y, en este ejemplo, se rompe un ala."}
 
-La situación clásica que desencadena una espiral descendente es la pérdida accidental de referencias visuales exteriores (VMC), por ejemplo, al meterte sin querer en la base de una nube o en una bruma densa mientras viras en una térmica fuerte.
+## Cuando pierdes de vista el horizonte
 
-Al perder el horizonte visual, el oído interno se desorienta rápidamente. El planeador, que habitualmente no es estable en espiral (tiende a aumentar gradualmente su ángulo de alabeo si se dejan sueltos los mandos en un viraje), comenzará a inclinarse y a bajar el morro de forma progresiva. El piloto desorientado no lo percibe hasta que el fuerte ruido aerodinámico y el aumento de la velocidad en el anemómetro revelan que el planeador está cayendo aceleradamente.
+Mientras centras una térmica, la bruma te borra el horizonte. El oído interno puede engañarte. Crees que sigues virando como antes, aunque el planeador ya se ha inclinado más y ha bajado el morro. Incluso con buena visibilidad, basta una distracción para que empiece la espiral.
 
-## Procedimiento de salida (recuperación)
+## Cómo salir del picado en espiral
 
-La salida de un picado en espiral sigue un procedimiento fijo, y en el primer momento tienes que luchar contra el instinto de tirar de la palanca:
+::: {.callout-warning title="Seguridad"}
+**Prevalece siempre el procedimiento del manual de vuelo (AFM) de tu planeador.**
 
-1. **Nivelar las alas:** es lo primero, porque el alabeo es lo que sostiene y aprieta la espiral. Aplica palanca lateral y pedal hacia el lado contrario del viraje, con decisión, hasta poner las alas completamente horizontales respecto a tu referencia o a los instrumentos.
-2. **Recuperar el picado:** sólo cuando las alas estén a 0° de inclinación lateral, tira de la palanca con firmeza pero con suavidad para elevar el morro. Hazlo de forma progresiva y vigila que el factor de carga no sea excesivo al salir de la trayectoria de picado.
-3. **Controlar la velocidad:** si la velocidad se aproxima a la V~NE~ (velocidad de nunca exceder), extiende los aerofrenos para frenar la aceleración; pero hazlo con suavidad, porque a alta velocidad y con factor de carga elevado una extensión brusca añade carga a la estructura. Recuerda además que, con los aerofrenos fuera, la estructura sólo está calculada para +3,5 g^[Especificaciones de certificación CS-22 de EASA, CS 22.345(a).]: no los saques mientras tiras con fuerza de la palanca.
+**Practica con tu instructor cómo reconocer el picado en espiral y cómo salir de él.** Antes de volar, repasad juntos los límites de velocidad y de carga del planeador y las indicaciones del manual sobre el uso de los aerofrenos^[EASA, *Easy Access Rules for Sailplanes*, ejercicio 10, págs. 70 y 71.].
+:::
+
+Vigila la velocidad y el factor de carga durante toda la salida^[BGA, *Instructor Manual*, cap. 10, págs. 10-2 y 10-3, *Spiral Dive Recovery*.].
+
+1. **Si estás tirando de la palanca, afloja.** Así reduces el factor de carga.
+2. **Nivela las alas** con alerones y pedal coordinados. A esa velocidad los mandos son muy eficaces. Evita los movimientos bruscos.
+3. **Recoge con las alas niveladas.** Levanta el morro de forma progresiva y sin demora. Si tardas, sigues ganando velocidad y perdiendo altura.
+
+::: {.callout-warning title="Seguridad"}
+**¿Y los aerofrenos?** A gran velocidad pueden abrirse de golpe y dejarte menos margen para la recogida. En el ejemplo del capítulo 5, a 200 km/h el límite positivo pasa de unos +4,8 g con los aerofrenos cerrados a +3,5 g con ellos fuera. Sigue las indicaciones y los límites de tu AFM^[Especificaciones de certificación CS-22 de EASA, CS 22.337 y 22.345(a). BGA, *Instructor Manual*, cap. 10, pág. 10-2.].
+:::
+
+Si durante los ensayos de certificación la barrena tiende a convertirse en espiral, EASA exige demostrar que se puede salir de ella sin usar los aerofrenos y sin superar los límites de velocidad y carga. Esa condición del ensayo no prohíbe usarlos en vuelo^[CS 22.223, *Spiral dive characteristics*.].
 
 ::: {.ejercicio}
 **Ejercicio 7.1 — ¿Barrena o espiral?**
 
-a) Has entrado sin querer en la base de una nube. Al salir por debajo, el morro apunta muy abajo, el horizonte gira y el anemómetro marca 75 km/h, sin moverse. ¿Qué te pasa y qué haces?
+a) Tras una pérdida, el planeador gira deprisa con el morro bajo. La aguja oscila en torno a 75 km/h y apenas notas cambios de carga. ¿Qué ha ocurrido?
 
-b) La misma situación, pero el anemómetro marca 160 km/h y sigue subiendo, y te notas hundido en el asiento. ¿Qué te pasa y qué haces?
+b) Cesa la autorrotación, pero sigues virando con mucha inclinación. Los mandos se endurecen y la velocidad sube deprisa. ¿Mantendrías el pedal a fondo hasta que dejara de girar el horizonte?
 
-**Solución.** a) Velocidad baja y estable con rotación: **barrena**. Alerones al centro, pedal contrario a fondo, palanca adelante hasta que pare el giro, pedal al centro y recogida suave (capítulo 6). b) Velocidad alta y creciente, con el factor de carga subiendo: **picado en espiral**. Primero nivelas las alas con alerones y pie coordinados; sólo entonces recoges con suavidad, vigilando la V~NE~. Pisar el pedal contrario a fondo aquí sería un error grave.
+**Solución.** a) Los indicios apuntan a una **barrena**. Aplica la salida de tu AFM (capítulo 6).
+
+b) **Centra los pedales en cuanto cese la autorrotación.** Has pasado a una espiral. Si estás tirando, afloja. Nivela las alas con los mandos coordinados y recoge con suavidad y sin demora.
 :::
 
 ::: {.postit}
 **Resumen del capítulo: picado en espiral**
 
-* **Diagnóstico rápido (mira el anemómetro)**: velocidad alta o creciendo = espiral (el planeador vuela y acelera). Velocidad baja y constante = barrena (el ala está en pérdida, no puede acelerar). No las confundas: la técnica es opuesta.
-* **El peligro del instinto**: si tiras de la palanca para subir el morro sin nivelar antes las alas, sólo cierras más la espiral y aumentas el factor de carga hasta el fallo estructural.
-* **Cómo salir**: 1. nivela las alas (alerones y pie coordinados al lado contrario del viraje) —es lo primero, el alabeo sostiene la espiral—; 2. recupera suave del picado; 3. si la velocidad se acerca a la V~NE~, frena con aerofrenos (suavemente: con ellos fuera, el límite baja a +3,5 g).
-* **Causa típica**: pérdida de referencia visual (entrada inadvertida en nube, bruma densa) y distracción. El planeador tiene tendencia espiral; si lo dejas solo con un pequeño alabeo, la espiral crece sola.
+* **Barrena.** Hay pérdida y autorrotación. La velocidad indicada suele ser baja y puede oscilar. Centra los pedales al cesar la autorrotación, aunque el planeador siga virando.
+* **Espiral.** El ala vuela, la velocidad aumenta deprisa y los mandos se endurecen. Si tiras con las alas muy inclinadas, cierras el viraje y aumenta el factor de carga.
+* **Salida.** Prevalece el AFM de tu planeador. Si estás tirando, afloja. Nivela las alas con alerones y pedal coordinados. Recoge con suavidad y sin demora. Vigila la velocidad y la carga desde el principio.
+* **Aerofrenos.** Acercarte a la V~NE~ no basta para decidir abrirlos. Con ellos fuera puede reducirse la carga admisible. Sigue las indicaciones del AFM.
+* **Cómo puede empezar.** Al perder de vista el horizonte o distraerte en un viraje, puede aumentar la inclinación sin que te des cuenta.
 :::
