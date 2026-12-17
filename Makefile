@@ -239,17 +239,20 @@ estado_libro = $$(v=$$($(SED_VERSION) $(1)/_quarto.yml 2>/dev/null || $(SED_VERS
 	elif [ "$$men" -ge 8 ]; then echo "Creando ilustraciones"; \
 	else echo "En desarrollo"; fi)
 
+# Versión base del libro, sin el sufijo de candidato: 1.0.0-rc.0 → 1.0.0.
+version_base_libro = $$(v=$$($(SED_VERSION) $(1)/_quarto.yml 2>/dev/null || $(SED_VERSION) $(1)/_quarto-completo.yml 2>/dev/null | head -1); echo "$${v%%-*}")
+
 # ⚠️ Sin dos puntos en las notas: Quarto lee el valor de --metadata como YAML y
 # «a: b» dejaría de ser un texto.
 nota_libro = $(call nota_libro_$(call idioma_de,$(1)),$(1))
 nota_libro_es = $$(case "$(call estado_libro,$(1))" in \
-	"Candidato de versión") echo "Revisión técnica completada por los instructores. Pueden entrar correcciones puntuales antes de la edición definitiva." ;; \
+	"Candidato de versión") echo "Candidato a versión final v$(call version_base_libro,$(1)). Revisión técnica completada. Esperando la validación final de los instructores. Pueden entrar correcciones puntuales antes de la edición definitiva." ;; \
 	"En revisión") echo "Edición pendiente de revisión técnica por más instructores. El contenido puede cambiar antes de la versión definitiva." ;; \
 	"Creando ilustraciones") echo "El texto está completo pero NO HA SIDO REVISADO y las ilustraciones aún se están elaborando." ;; \
 	"En desarrollo") echo "Texto e ilustraciones en elaboración. Contenido provisional, sujeto a cambios." ;; \
 	*) echo "" ;; esac)
 nota_libro_en = $$(case "$(call estado_libro,$(1))" in \
-	"Candidato de versión") echo "Technical review by the instructors is complete. Minor corrections may still be made before the final edition." ;; \
+	"Candidato de versión") echo "Release candidate for the final version v$(call version_base_libro,$(1)). Technical review complete. Awaiting final validation by the instructors. Minor corrections may still be made before the final edition." ;; \
 	"En revisión") echo "This edition is awaiting technical review by more instructors. The content may change before the final version." ;; \
 	"Creando ilustraciones") echo "The text is complete but HAS NOT BEEN REVIEWED, and the illustrations are still in progress." ;; \
 	"En desarrollo") echo "Text and illustrations in progress. Provisional content, subject to change." ;; \

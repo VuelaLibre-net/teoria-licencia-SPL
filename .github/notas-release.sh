@@ -54,7 +54,7 @@ done <<<"$estados"
 
 cat <<'PIE'
 
-**Candidato de versión**: revisión técnica completada por los instructores, pendiente de la edición definitiva. **En revisión**: el texto está completo, pendiente de revisión técnica por instructores. **Creando ilustraciones**: el texto está completo y faltan ilustraciones.
+**Candidato de versión**: candidato a versión final; revisión técnica completada, a la espera de la validación final de los instructores. **En revisión**: el texto está completo, pendiente de revisión técnica por instructores. **Creando ilustraciones**: el texto está completo y faltan ilustraciones.
 
 Este manual es una **herramienta de apoyo al estudio**. No sustituye a la instrucción teórica ni a la práctica obligatoria con un instructor de vuelo cualificado, y ante cualquier discrepancia prevalece el texto legal de AESA o EASA.
 

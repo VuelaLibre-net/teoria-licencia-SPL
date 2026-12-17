@@ -62,7 +62,7 @@ El estado se deduce de la versión del libro (campo `version:` en su `_quarto.ym
 | Versión | Estado | Significado |
 | --- | --- | --- |
 | `>= 1.0.0` | ✅ Completado | Edición definitiva. Sin marca de agua ni aviso. |
-| `1.x-rc.n` | 🔵 Candidato de versión | Revisión técnica completada; pendiente de la edición definitiva. |
+| `1.x-rc.n` | 🔵 Candidato de versión | Candidato a versión final. Revisión técnica completada; pendiente de la validación final de los instructores. |
 | `0.9.x` | 🟡 En revisión | Pendiente de revisión técnica por instructores. |
 | `0.8.x` | 🎨 Creando ilustraciones | Texto completo; faltan ilustraciones. |
 | `<= 0.7.x` | 🚧 En desarrollo | Texto e ilustraciones en elaboración. |
