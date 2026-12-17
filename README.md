@@ -25,7 +25,7 @@ Están escritos en **Quarto Markdown (.qmd)** y se compilan a **PDF** (Typst), *
 | --- | --- | --- | --- | --- |
 | 1 | **`01-derecho-aereo-atc`** | Derecho Aéreo y Procedimientos de Control de Tránsito Aéreo (ATC) | `1.0.0-rc.1` | 🔵 Candidato de versión |
 | 2 | **`02-factores-humanos`** | Factores Humanos | `1.0.0-rc.1` | 🔵 Candidato de versión |
-| 3 | **`03-meteorologia`** | Meteorología | `1.0.0-rc.0` | 🔵 Candidato de versión |
+| 3 | **`03-meteorologia`** | Meteorología | `1.0.0-rc.1` | 🔵 Candidato de versión |
 | 4 | **`04-comunicaciones`** | Comunicaciones | `1.0.0-rc.0` | 🔵 Candidato de versión |
 | 5 | **`05-principios-vuelo`** | Principios de Vuelo | `1.0.0-rc.0` | 🔵 Candidato de versión |
 | 6 | **`06-procedimientos-operativos`** | Procedimientos Operativos | `1.0.0-rc.0` | 🔵 Candidato de versión |

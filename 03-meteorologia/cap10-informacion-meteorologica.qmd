@@ -18,9 +18,21 @@ Para la operativa del vuelo a vela, dada su intrínseca dependencia de los fenó
   * `TEMPO`: fluctuaciones temporales, cada una de menos de una hora y en conjunto menos de la mitad del intervalo.
   * `PROB30` y `PROB40`: probabilidad del 30 % o del 40 % de que ocurra lo que sigue. **Son los dos únicos que existen**: si la probabilidad llega al 50 % el fenómeno se codifica como cambio (`BECMG`, `TEMPO` o `FM`, según la naturaleza del cambio), y por debajo del 30 % no se codifica en absoluto.
 
-Resulta imperativo para la tripulación asimilar esta codificación con fluidez. Es de especial relevancia operativa interpretar indicadores como:
+Lees `CAVOK` en el METAR del campo. ¿Puedes dar por hecho que el aire estará tranquilo? No. A sotavento de la sierra puedes encontrarte onda y rotores, y en el propio campo puede haber rachas de 30 nudos. **CAVOK no te dice nada del viento ni de la turbulencia.**
 
-* CAVOK: Indica condiciones VFR óptimas, y exige cuatro cosas **a la vez**: visibilidad horizontal igual o superior a 10 km; ninguna nube por debajo de 5.000 ft o de la altitud mínima de sector más alta, la que sea mayor; **ningún Cb ni TCU (cúmulo de gran desarrollo vertical) a cualquier nivel**; y ningún fenómeno meteorológico significativo. Ese «a cualquier nivel» se pasa por alto a menudo: un cumulonimbo con la base a 7.000 ft impide el CAVOK aunque quede muy por encima del umbral de los 5.000. Y CAVOK no dice nada del viento ni de la turbulencia: puede haber CAVOK con 30 nudos de racha o con onda y rotores a sotavento de la sierra. El rótulo es el de OACI; en el club se oye el retroacrónimo *Ceiling And Visibility OK*, que no es la denominación oficial.
+En el club oirás a menudo *Ceiling And Visibility OK*. Viene bien para recordar las letras, aunque la OACI usa simplemente CAVOK. Y si sólo te fijas en el techo y la visibilidad, puedes pasar por alto una nube que tengas muy por encima de ti.
+
+Para que el METAR dé CAVOK tienen que cumplirse **las cuatro condiciones a la vez**.
+
+* La visibilidad horizontal es de **10 km o más**.
+* No hay nubes por debajo de 5.000 ft o de la altitud mínima de sector (MSA) más alta, la que sea mayor.
+* No hay cumulonimbos (Cb) ni cúmulos de gran desarrollo vertical (TCU) **a ninguna altura**.
+* No hay fenómenos meteorológicos significativos.
+
+Fíjate en la tercera. Un solo cumulonimbo con la base a 7.000 ft ya impide el CAVOK, aunque el resto del cielo esté despejado.
+
+Si en lugar de CAVOK encuentras otro código, conviene saber qué ha visto el observador o qué ha detectado la estación automática.
+
 * NSC (No Significant Cloud): Ausencia de nubes por debajo de 5.000 ft (o de la altitud mínima de sector más alta, la que sea mayor) y ausencia de Cb y TCU, cuando los criterios de CAVOK no se cumplen —típicamente porque la visibilidad no llega a los 10 km—.
 * NCD (**No Cloud Detected**) y SKC (**Sky Clear**): se confunden a menudo con NSC y no dicen lo mismo. `NSC` no afirma que no haya nubes: afirma que ninguna es operativamente significativa, y es lo que escribe el observador humano cuando el cielo está despejado (o `CAVOK`, si se cumplen todas sus condiciones). `NCD` sólo lo emite una estación **automática** que no ha detectado nubes con sus sensores. `SKC` es un código de EE. UU. que no aparece en los METAR europeos.
 * Reducciones de visibilidad: Abreviaturas como `FG` (Niebla / **Fog**) o `BR` (Neblina / **Mist**) denotan condiciones de operatividad VFR marginal o restrictiva, condicionando temporalmente los despegues.
@@ -116,13 +128,17 @@ Mientras que METAR y TAF cubren aeropuertos concretos, los **Mapas de Tiempo Sig
 * Los SIGWX grafican la distribución de frentes (fríos, cálidos, estacionarios, ocluidos) y sistemas de presión, con sus desplazamientos previstos.
 * Identifican ejes de inestabilidad como **vaguadas** (**troughs**), que preceden al desarrollo de cúmulos y chubascos.
 
-Los servicios asociados emiten además alertas específicas. Se confunden con facilidad, y lo que los separa es el nivel:
+Al preparar un vuelo de distancia, ¿qué avisos te afectan y qué te cuenta el pronóstico de tu zona?
 
 * **SIGMET** (**Significant Meteorological Information**): fenómenos peligrosos para cualquier aeronave, **a cualquier nivel** y en toda la región de información de vuelo (FIR): engelamiento severo (`SEV ICE`), turbulencia severa (`SEV TURB`), cumulonimbos embebidos, cenizas volcánicas. Aunque la mayoría de esos fenómenos viva por encima del FL100, el aviso también va contigo: el Cb cuya cima justifica el SIGMET tiene la base a tu altura.
-* **AIRMET** (**Airmen’s Meteorological Information**): fenómenos de menor severidad que los del SIGMET, **por debajo del FL100** (FL150 en zonas montañosas, o más si hace falta) según la regla europea. En España, AEMET lo emite para toda la FIR hasta el **FL150**. Es el que está hecho a nuestra medida.
+* El **AIRMET** (**Airmen’s Meteorological Information**) avisa de fenómenos menos severos que los del SIGMET, pero que pueden complicarte el vuelo a baja altura. La regla europea fija el límite en FL100 y lo eleva a FL150 en montaña, o más si hace falta. En España, el AIRMET va dirigido a quienes vuelan **por debajo de FL150**, tanto en la sierra como en el llano. AEMET lo emite cuando el fenómeno no figura en la sección I del GAMET vigente.
 * **GAMET** (en la OACI, **area forecast for low-level flights**; *General Area Meteorological Forecast* es una expansión no oficial): pronóstico de área en lenguaje abreviado para niveles bajos (en España, hasta el FL150, como el mapa SIGWX de niveles bajos), no una alerta puntual.
 
-En España, la Oficina de Vigilancia Meteorológica de Valencia emite los SIGMET y AIRMET de los FIR de Madrid y Barcelona, y la de Las Palmas, los del FIR de Canarias. Un AIRMET se lee así (ejemplo ilustrativo con el formato de OACI que emplea AEMET):
+Si vuelas en el FIR de Madrid, fíjate en qué lado del paralelo 39° N queda tu ruta. Para los AIRMET hay dos zonas, una al norte y otra al sur. La Oficina de Vigilancia Meteorológica de Valencia emite los AIRMET de ambas zonas y los del FIR de Barcelona. También emite los SIGMET de los dos FIR.
+
+En Canarias, la oficina de Las Palmas emite los SIGMET para todo el FIR. Sus AIRMET sólo cubren la **subzona Islas**^[AIP España, GEN 3.5, apartados 8.1 y 8.2.].
+
+Imagina que vas a volar en onda en el Sistema Central y lees este AIRMET de ejemplo, en el formato de la OACI que emplea AEMET.
 
 ```
 LECM AIRMET 1 VALID 141200/141600 LEVA-
@@ -208,8 +224,9 @@ Si a pie de pista la meteorología real difiere del pronóstico favorable —nub
 ::: {.postit}
 **Resumen del capítulo: información meteorológica**
 
-* **METAR, SPECI y TAF**: Tus boletines de cabecera. METAR = foto actual (cada 30 min); SPECI = foto urgente, fuera de ciclo, porque algo ha cambiado; TAF = pronóstico (en España, para 24 o 30 h). Aprende a descodificarlos fluidamente (CAVOK indica visibilidad ≥ 10 km, sin nubes por debajo de 5.000 ft o de la MSA más alta, sin Cb ni TCU **a cualquier nivel** y sin fenómenos meteorológicos significativos, pero nada dice del viento ni de la turbulencia; FG indica niebla; BR neblina; las octas van FEW 1–2, SCT 3–4, BKN 5–7, OVC 8).
-* **Mapas Significativos (SIGWX)**: Muestran frentes, zonas de turbulencia y engelamiento. Cruciales para planificar rutas largas. Los avisos se distinguen por nivel: SIGMET a cualquiera, AIRMET en niveles bajos (en España, hasta el FL150).
+* **METAR, SPECI y TAF**. Mira la hora y quédate con el informe más reciente. El METAR sale cada 30 o 60 minutos, según el aeródromo. Entre dos METAR, un SPECI te avisa de un cambio significativo. El TAF es el pronóstico del campo y en España vale 24 o 30 h. FG indica niebla y BR, neblina. FEW equivale a 1–2 octas, SCT a 3–4, BKN a 5–7 y OVC a 8.
+* **CAVOK**. Tienes al menos 10 km de visibilidad y no hay fenómenos meteorológicos significativos. Para las nubes, compara 5.000 ft con la MSA más alta. Por debajo de la mayor de las dos cifras no puede haber nubes. Un Cb o un TCU impide el CAVOK **a cualquier altura**. Aun con CAVOK puedes encontrar viento fuerte y turbulencia.
+* **Mapas y avisos**. En el mapa SIGWX busca los frentes y las zonas de turbulencia y engelamiento. Un SIGMET puede afectarte a cualquier nivel. En España, los AIRMET van dirigidos a quienes vuelan **por debajo de FL150**. En el FIR de Canarias sólo cubren la **subzona Islas**.
 * **Radar, satélite y mapas**: El radar ve la precipitación y su movimiento, no las térmicas ni las nubes secas. El satélite visible sólo funciona de día; el infrarrojo, siempre, y los Cb salen como manchas muy blancas. El mapa de superficie da isobaras y frentes; el de 500 hPa, vaguadas y DANA.
 * **Sondeos (más allá del examen)**: El Skew-T da la base de los cúmulos, el techo térmico y el riesgo de sobredesarrollo. Es herramienta del vuelo de distancia, no materia de examen.
 * **Toma de decisiones**: No te fíes de una sola fuente. Cruza datos: METAR y TAF del campo y de los alternos + SIGWX + sondeo del día + lo que ves a pie de pista. Si la meteo pinta dudosa, el mejor vuelo es el que se queda en tierra (no-go).
