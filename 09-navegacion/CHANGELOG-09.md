@@ -1,5 +1,35 @@
 # Registro de cambios — 09. Navegación
 
+**Si estudiaste con la publicación anterior**
+
+De la edición `1.0-rc.2` de [VuelaLibre](https://vuelalibre.net/libros/navegacion/)
+(21 de noviembre de 2026) a la `1.0.0-rc.1`.
+
+* **Brújula (ejercicio 2.2, apartado a).** Al virar a la izquierda desde 090° hacia el norte,
+  las lecturas van bajando. En este ejemplo empiezas a nivelar entre **035° y 040°**.
+  Si esperas a los 320° de la solución anterior, ya te has pasado.
+* **Carta (cap. 3).** El antiguo pósit sólo mencionaba 1.000 ft de margen sobre el
+  obstáculo más alto. En alta montaña, la altitud mínima de área (AMA) deja **2.000 ft**.
+* **Rumbos y viento (cap. 4).** El antiguo pósit llamaba rumbo a la **trayectoria
+  verdadera (TC)** que trazas en la carta. Al corregir la deriva obtienes el **rumbo
+  verdadero (TH)**. Para estimar la velocidad suelo con poca deriva, **resta la
+  componente de cara y suma la de cola**.
+* **Viento (ejercicio 6.2).** Al comparar el rumbo y la TAS con los datos del GNSS,
+  sale viento de **056° a unos 19 km/h**. La solución anterior daba 050° porque
+  mezclaba rumbo y trayectoria.
+* **Antes de volar (cap. 7).** Para obtener el boletín de NOTAM y presentar el plan
+  de vuelo, usa **ICARO** o acude a la oficina ARO. En Insignia VFR puedes consultar
+  la ruta sobre la carta.
+* **Transpondedor (cap. 7).** El pósit decía «En VFR pon 7000». En España, al entrar
+  en cobertura de radar secundario sin instrucciones del control, selecciona **7000
+  en vuelo no controlado** y **2000 en vuelo controlado**. Conserva el código que
+  te asigne el control hasta que te indiquen lo contrario.
+* **Plan presentado en vuelo (AFIL, cap. 7).** Si prevés cruzar una aerovía a las
+  12:20 UTC, ATS debe haber recibido el plan **a las 12:10 UTC como muy tarde**.
+
+**Examen en España** · Navegación se examina por separado. Tienes **75 minutos para
+20 preguntas** y apruebas con **15 aciertos** ([AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6)).
+
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.
 
@@ -16,7 +46,35 @@ rompe la compilación.
 
 ## [En curso]
 
-**Qué releer:** la bibliografía.
+## [1.0.0-rc.1] — 18 de diciembre de 2026
+
+**Qué releer:** en cap04, el cálculo del viento y los ejercicios 4.3 y 4.6. En cap07,
+el transpondedor y el AFIL. Repasa también los dos pósits, la entrada «Squawk»
+del glosario y las tarjetas Anki de ambos capítulos.
+
+### Corregido
+
+* **cap04 y Anki** — se distingue la estimación de la deriva del cálculo exacto.
+  La fórmula de la nota al pie ya tiene en cuenta el signo del viento de cola.
+  En el ejercicio 4.6, la cuenta rápida da 42 minutos y el cálculo más preciso, 44.
+* **cap07, glosario y Anki** — se aclara cuándo usar 7000 y 2000 en España y
+  cuándo conservar el código asignado ([AIP España, ENR 1.6](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_6_es.html)
+  y Reglamento de Circulación Aérea, apartado 4.6.5.3.1).
+* **cap07 y Anki** — el plazo del AFIL incluye el cruce de aerovías y los supuestos
+  de asesoramiento, como en el libro 07 ([AIP España, ENR 1.10](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_es.html)).
+
+### Añadido
+
+* **Registro de cambios** — el repaso compara los siete pósits y los ejercicios con
+  la publicación anterior de VuelaLibre. La entrada de la primera candidata reúne
+  las correcciones que ya incluía.
+
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los siete
+capítulos y sus ejercicios, el temario que faltaba, las entradas del glosario y las tarjetas Anki
+que se citan abajo, y las figuras de cap02 a cap05 y cap07.
+Revisa también la bibliografía.
 
 ### Corregido
 
@@ -25,18 +83,9 @@ rompe la compilación.
   el Real Decreto 141/2026, el Doc 9432 de la OACI y la guía de fraseología de AESA (A-ASA-FRAS-01).
   Entre los anexos OACI más relevantes figuran ahora el 4, el 5 y el 10. La parte común es igual en
   los nueve libros (#89).
-
-## [1.0.0-rc.0] — 16 de diciembre de 2026
-
-**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los siete
-capítulos y sus ejercicios, el temario que faltaba, las entradas del glosario y las tarjetas Anki
-que se citan abajo, y las figuras de cap02 a cap05 y cap07.
-
-### Corregido
-
-* **Apéndice del syllabus, examen** — decía que el ejercicio conjunto de las otras cuatro
-  asignaturas es de 10 preguntas cada una; según el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1
-  de julio de 2022, son 12.
+* **Apéndice del programa, examen** — según el AltMoC FOR-EFT-DT01 de AESA, Navegación
+  tiene 20 preguntas en 75 minutos. Las asignaturas 05 a 08 pueden compartir un ejercicio
+  de 48 preguntas en 96 minutos, con 12 preguntas por asignatura y calificación separada.
 * **cap02, Ejercicio 2.2(a)** — virando por la izquierda desde 090º hacia el Norte, mandaba
   nivelar con la brújula en 320º, que es haberse pasado: la lectura que llega antes de 360 es
   040º (entre 035º y 040º, según el alabeo). Hallazgo TEC-01 de la auditoría del libro 09 de
@@ -105,8 +154,8 @@ que se citan abajo, y las figuras de cap02 a cap05 y cap07.
   magnético (cap04); la regla del reloj como seno del ángulo (cap04); puntos de notificación VFR y
   símbolos de aeródromo, RMZ y TMZ (cap03); EGNOS/SBAS, RAIM, *jamming* y *spoofing* (cap06); y,
   en cap07, IDENT sólo a petición, los supuestos de plan de vuelo de SERA.4001(b), ARR, DLA,
-  AFIL, el asesoramiento anticolisión a petición en clases C y D y los 250 kt. El apéndice da el
-  formato del examen: 20 preguntas, 75 minutos y 75 % para aprobar. Hallazgo SYL-01.
+  AFIL, el asesoramiento anticolisión a petición en clases C y D y los 250 kt. El apéndice recoge
+  el 75 % de aciertos necesario para aprobar. Hallazgo SYL-01.
 * **cap04 y cap05, cifras y términos** — los 5º de error en 100 km son casi 9 km (8,7), no 8;
   la técnica de apuntar a un lado es el *aiming off*, no el *dog-leg*. Hallazgo PED-02.
 * **Figuras de cap04, cap05 y cap07** — la regla del 1 en 60 dibuja el desvío a la derecha, como el

@@ -27,14 +27,21 @@ Llamar a los servicios FIS (como Madrid o Barcelona Información) es muy buena p
 
 ## El transpondedor: hazte visible
 
-El transpondedor es el equipo que permite a los radares del ATC «verte» e identificar tu altitud.
+El transpondedor responde al radar secundario con un código de cuatro cifras (*squawk*). Si transmite altitud, el controlador también puede ver a qué nivel vuelas.
 
-* **Squawk 7000**: el código estándar para vuelos VFR en España.
-* **7700**: emergencia general.
-* **7600**: fallo de radio.
-* **7500**: interferencia ilícita (secuestro).
+Vas de travesía en clase G con el **7000** y llamas a Madrid Información para preguntar por el tráfico. ¿Tienes que cambiar al 2000? **No.** Pedir información de vuelo no convierte tu vuelo en controlado.
 
-La regla de uso es sencilla: **vuelas con 7000 salvo que el control te asigne un código concreto**, y en cuanto termina el servicio que motivó esa asignación vuelves a 7000. Los tres códigos de emergencia se seleccionan sin pedir permiso a nadie y sin esperar a que la situación empeore. El botón **IDENT**, en cambio, sólo se pulsa cuando el control te lo pide^[Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.13001(b).]: hace destacar tu eco en la pantalla para que te identifique.
+En España, si vas a entrar en una zona con cobertura de radar secundario y el control no te ha dado otras instrucciones, selecciona **7000 para un vuelo no controlado** o **2000 para un vuelo controlado**. También puedes volar en VFR bajo control, por ejemplo, al cruzar una zona de clase D con autorización.
+
+Si el control te asigna un código, **consérvalo hasta que te indiquen lo contrario**. Al despedirte por radio, no vuelvas al 7000 por tu cuenta^[Reglamento de Circulación Aérea, apartado 4.6.5.3.1. Mientras haya cobertura de radar secundario, se conserva el último código asignado o seleccionado, salvo instrucción en contrario. El AIP España, ENR 1.6, apartado 2.1, recoge las mismas claves para la entrada en las FIR/UIR de Madrid, Barcelona y Canarias. Para otros países, consulta su AIP y SERA.13005(b).].
+
+Reserva estos tres códigos para las situaciones que indican^[Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.13005(a). En una emergencia, si el ATC ya te ha asignado un código, mantenlo salvo que tengas motivos concretos para considerar preferible el 7700. En caso de interferencia ilícita, intenta seleccionar el 7500 o, si las circunstancias lo aconsejan, el 7700.].
+
+* **7700** para una emergencia general.
+* **7600** para un fallo de comunicaciones por radio.
+* **7500** para una interferencia ilícita.
+
+Pulsa **IDENT** sólo cuando te lo pida el control. Así destaca tu eco en su pantalla y puede identificarte^[SERA.13001(b).].
 
 ::: {.callout-warning title="Seguridad"}
 Al girar las ruedas del transpondedor para poner un código, se pasa físicamente por códigos intermedios. Si estás poniendo, por ejemplo, un 7501 asignado, en el camino puedes emitir durante un instante un **7500** (interferencia ilícita) y disparar un aviso en el centro de control. Cambia el código **con decisión y sin detenerte**, o usa la posición de espera si tu equipo la tiene.
@@ -86,7 +93,9 @@ Circulan varias aplicaciones de planificación que casi todo el mundo usa y que 
 
 El plan no es un papel que se entrega y se olvida. Tiene un ciclo de vida con cuatro mensajes asociados que comunicas a la misma dependencia donde lo presentaste: **DEP** (salida), **DLA** (demora), **CHG** (cambio) y **CNL** (cancelación). Y lo cierra un quinto, el aviso de llegada (**ARR**), que das al aterrizar. Según el AIP, un FPL VFR debe presentarse con cierta antelación a la EOBT (hora estimada fuera de calzos): al menos **60 minutos antes** si solicitas servicio de control, o antes de la salida si sólo pides información de vuelo y alerta. Si te retrasas más de **30 minutos** sobre la EOBT en un vuelo VFR controlado, o más de **60** en uno no controlado, hay que mandar un DLA; si no, el plan se cancela solo.
 
-En casos excepcionales, el plan se puede presentar ya en vuelo por radio (**AFIL**), de modo que la dependencia lo reciba al menos **10 minutos** antes de que llegues al punto de entrada en el área de control.
+En España, sólo en casos excepcionales puedes presentar el plan por radio desde el aire (**AFIL**). La dependencia ATS debe recibirlo **al menos 10 minutos antes** de la hora a la que prevés entrar en un área de control o cruzar una aerovía^[AIP España, ENR 1.10, y SERA.4001(d)(4). El mismo plazo se aplica a la entrada en un área con servicio de asesoramiento o al cruce de una ruta con ese servicio.].
+
+Si prevés cruzar la aerovía a las 12:20 UTC, a las **12:10 UTC** ya deben tener tu plan. Haz la primera llamada con tiempo.
 
 ![La torre de un aeródromo no quiere decir que sea controlado: Fuentemilanos, en Segovia, tiene torre y es un aeródromo de vuelo sin motor sin servicio de control](imagenes/09-cap07-atc.jpg){#fig-09-cap07-control-aereo fig-alt="Torre del aeródromo de Fuentemilanos, con su nombre en grande, vista tras la deriva de un planeador Grob del Aeroclub Fuentemilanos; junto a los hangares, varias personas preparan el vuelo."}
 
@@ -154,8 +163,11 @@ Es decir, una hora antes de mover el planeador. Y si al final se retrasa la sali
 **Resumen del capítulo: uso de los ATS**
 
 * **Dependencias**: el ATC (control) gestiona aeródromos y espacios controlados. El FIS (información) te ayuda en ruta con meteorología y tráfico. Mantén contacto con FIS cuando sea posible; es una capa extra de seguridad.
-* **Transpondedor**: es tu visibilidad para el radar. En VFR pon 7000; IDENT, sólo cuando te lo pidan. Si tienes una emergencia: 7700. Si pierdes la radio: 7600. Si está operativo, la norma obliga a llevarlo encendido y en ALT; sólo un planeador sin suministro eléctrico suficiente puede apagarlo, y sólo fuera de las zonas obligatorias. En España es obligatorio a FL145 o más, en siete TMA y en las TMZ, sea cual sea la clase de espacio.
+* **Transpondedor.** En España, al entrar en cobertura de radar secundario sin instrucciones del control, selecciona **7000 en vuelo no controlado** y **2000 en vuelo controlado**. Mantén el código asignado hasta que te indiquen lo contrario. Pulsa IDENT sólo si te lo piden.
+* **Códigos especiales.** 7700 para emergencia, 7600 para fallo de radio y 7500 para interferencia ilícita.
+* **Uso del equipo.** Si está operativo, llévalo encendido y en ALT si transmite altitud. Si te falta alimentación eléctrica, sólo puedes apagarlo fuera de las zonas de uso obligatorio. En España es obligatorio desde FL145 inclusive, en siete TMA y en las TMZ.
 * **Plan de vuelo**: fundamental para que te busquen si no llegas. Se activa al despegar y **es obligatorio notificar tu llegada** (ARR) a la dependencia ATS del aeródromo de destino tan pronto como sea posible (SERA). Con más de 30 minutos de retraso sobre la EOBT (60 si el vuelo VFR no es controlado), manda un DLA o el plan se cancela solo.
+* **AFIL.** Presentar el plan desde el aire es excepcional. ATS debe recibirlo **al menos 10 minutos antes** de la hora prevista de entrada en un área de control o de cruce de una aerovía. El plazo también se aplica a las áreas y rutas con servicio de asesoramiento.
 * **Espacios aéreos**: conoce dónde estás. En clase C o D necesitas autorización y radio. En clase G eres libre, pero el FIS sigue estando ahí para ayudarte.
 * **Separación al VFR**: sólo en **clase C**, y sólo respecto al IFR. En clase D pides autorización, hablas por radio y recibes información de tráfico, pero **nadie te separa**.
 * **El reloj del FPL**: la EOBT va en **UTC**, y la antelación de presentación se cuenta sobre ella. Local a Zulu, **se resta** (−1 en invierno, −2 en verano en la Península).

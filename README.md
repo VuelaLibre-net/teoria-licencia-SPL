@@ -31,7 +31,7 @@ Están escritos en **Quarto Markdown (.qmd)** y se compilan a **PDF** (Typst), *
 | 6 | **`06-procedimientos-operativos`** | Procedimientos Operativos | `1.0.0-rc.1` | 🔵 Candidato de versión |
 | 7 | **`07-planificacion-rendimiento`** | Planificación y Rendimiento de Vuelo | `1.0.0-rc.1` | 🔵 Candidato de versión |
 | 8 | **`08-aeronave-sistemas`** | Conocimientos Generales de la Aeronave, Estructura, Sistemas y Equipo de Emergencia | `1.0.0-rc.1` | 🔵 Candidato de versión |
-| 9 | **`09-navegacion`** | Navegación | `1.0.0-rc.0` | 🔵 Candidato de versión |
+| 9 | **`09-navegacion`** | Navegación | `1.0.0-rc.1` | 🔵 Candidato de versión |
 
 ### Qué hay en cada libro
 

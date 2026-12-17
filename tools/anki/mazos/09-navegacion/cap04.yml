@@ -77,9 +77,10 @@ tarjetas:
 
   - id: formula-deriva
     tipo: basica
-    anverso: Fórmula del **ángulo de deriva** a partir del viento cruzado.
+    anverso: ¿Cómo estimas la **deriva** en grados con la regla del 1 en 60?
     reverso: |
-      **DA = (V_cruzado × 60) / TAS**
+      **DA ≈ (V_cruzado × 60) / TAS**. Usa las mismas unidades para las dos
+      velocidades y corrige hacia el viento.
 
       Con TAS baja, un viento moderado produce mucha deriva.
 
@@ -87,10 +88,10 @@ tarjetas:
     tipo: basica
     anverso: A **TAS 60 kt** con **20 kt de viento cruzado**, ¿cuánta deriva hay?
     reverso: |
-      **20º**, porque (20 × 60) / 60 = 20.
+      **Unos 20º** según la regla del 1 en 60.
 
-      Ese mismo viento de cara dejaría la GS en 40 kt; de cola, en 80. Con TAS
-      baja, el viento manda.
+      Con esos 20 kt de cara, la velocidad suelo sería **40 kt**.
+      Con 20 kt de cola, **80 kt**.
     etiquetas: [Regla de oro]
 
   - id: coste-de-ignorar-variacion-en-ruta
