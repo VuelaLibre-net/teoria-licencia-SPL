@@ -936,7 +936,7 @@ Este glosario unificado contiene las definiciones y acrónimos más relevantes d
 : Licencia de la Unión Europea, regulada por la Part-SFCL, que permite ejercer las atribuciones de piloto de planeador dentro de las condiciones aplicables.
 
 **Squawk**
-: Código de cuatro dígitos en base octal (0–7) que el transpondedor emite al ser interrogado por el radar secundario (SSR), permitiendo al controlador identificar la aeronave en pantalla. Código VFR estándar en Europa: 7000. Los códigos 7700 (emergencia), 7600 (fallo de radio, NORDO) y 7500 (interferencia ilícita) son de uso exclusivo en esas situaciones.
+: Código de cuatro cifras (del 0 al 7) con el que el transpondedor responde al radar secundario. En España, al entrar en cobertura sin instrucciones del control, se usa 7000 en vuelo no controlado y 2000 en vuelo controlado. Los códigos especiales son 7700 (emergencia), 7600 (fallo de radio) y 7500 (interferencia ilícita).
 
 **SRM (Gestión de recursos del piloto único / Single-Pilot Resource Management)**
 : Habilidad para administrar todos los recursos disponibles (instrumentos, ATC, listas de chequeo) para operar de forma segura, reduciendo la carga de trabajo y minimizando el riesgo de errores sistemáticos.

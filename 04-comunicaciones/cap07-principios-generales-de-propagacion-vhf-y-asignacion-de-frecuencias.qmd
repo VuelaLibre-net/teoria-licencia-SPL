@@ -92,22 +92,29 @@ Antes de cada travesía, anota las frecuencias de FIS de los sectores que atrave
 
 ## El transpondedor: identificación secundaria en vuelo
 
-El **transpondedor** (*XPDR*) responde automáticamente a los radares terrestres emitiendo un código de cuatro dígitos (*squawk*). Así el controlador ve tu aeronave identificada en pantalla.
+El **transpondedor** (*XPDR*) responde al radar secundario con un código de cuatro cifras (*squawk*). Si el controlador te pide «*Squawk ident*», pulsa **IDENT** para que tu eco destaque en su pantalla. Úsalo sólo cuando te lo pida^[SERA.13001(b).].
 
-Llevarlo y operarlo es **obligatorio** en los espacios designados por la autoridad competente^[AIP España, ENR 1.6, § 2.1.]:
+### ¿Qué código selecciono?
 
-* En las FIR/UIR Madrid, Barcelona y Canarias a **FL145 o superior**.
-* Dentro de las **TMAs de Madrid, Zaragoza, Sevilla, Barcelona, Palma de Mallorca, Valencia** (incluidos sus espacios delegados) y **Canarias**, a cualquier nivel.
-* En las **TMZ** (*Transponder Mandatory Zone*), publicadas en la **carta ENR 6.11**^[Reglamento de Ejecución (UE) n.º 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.6005(b).].
-* Donde lo exija la clase de espacio aéreo (véase la tabla del **Libro 1 — Derecho aéreo y procedimientos de control de tránsito aéreo (ATC)**, capítulo 7).
+En España, antes de entrar en cobertura de radar secundario, comprueba si el control te ha asignado un código. Si no has recibido instrucciones, selecciona **7000 en vuelo no controlado** o **2000 en vuelo controlado**. Recuerda que también puedes volar en VFR bajo control, por ejemplo, al cruzar una zona de clase D con autorización.
 
-Siempre que una aeronave lleve un transpondedor SSR operativo, el piloto está **obligado a utilizarlo en todo momento durante el vuelo** (en modo ALT si transmite altitud), utilice o no el espacio aéreo radar secundario para fines ATS^[SERA.13001(a).]. Existe una exención clave para el vuelo a vela: **fuera** de las zonas de uso obligatorio del transpondedor, las aeronaves sin suministro eléctrico suficiente quedan exentas de llevarlo encendido en todo momento^[SERA.13001(c).].
+Mientras sigas en cobertura, **mantén el último código** que te hayan asignado o que hayas seleccionado, salvo que el control te indique otra cosa^[Reglamento de Circulación Aérea, apartado 4.6.5.3.1. El AIP España, ENR 1.6, apartado 2.1, recoge las mismas claves para la entrada en las FIR/UIR de Madrid, Barcelona y Canarias. Si vuelas en otro país, consulta su AIP y SERA.13005(b).].
 
-* **7000**: Código VFR estándar.
-* **7500**: Interferencia ilícita (secuestro). Solo ante una amenaza real a la integridad de la aeronave. Su uso activa protocolos inmediatos de defensa aérea.
-* **7600**: Fallo de radio (NORDO).
-* **7700**: Emergencia general.
-* **Botón IDENT**: Hace parpadear tu etiqueta en el radar. Púlsalo **solo** cuando el controlador lo pida expresamente («*Squawk ident*»).
+Hay tres códigos especiales^[SERA.13005(a). En caso de emergencia, si el control ya te ha asignado un código, mantenlo salvo que tengas motivos concretos para preferir el 7700. En caso de interferencia ilícita, intenta seleccionar el 7500 o, si las circunstancias lo aconsejan, el 7700.].
+
+* **7700** para una emergencia general.
+* **7600** para un fallo de radio.
+* **7500** para una interferencia ilícita.
+
+### ¿Dónde es obligatorio?
+
+En España, salvo que la Dirección General de Aviación Civil te haya concedido una exención, tienes que llevar y usar el transpondedor en tres casos^[AIP España, ENR 1.6, apartado 2.1, y SERA.6005(b). La obligación es independiente de la clase de espacio aéreo.].
+
+* A **FL145 o superior** en las FIR/UIR de Madrid, Barcelona y Canarias.
+* A cualquier nivel en los **TMA** de Madrid, Zaragoza, Sevilla, Barcelona, Palma de Mallorca, Valencia (incluidos sus espacios delegados) y Canarias.
+* En las **TMZ** (*Transponder Mandatory Zone*). Puedes consultarlas en la carta ENR 6.11 del AIP España.
+
+¿Y fuera de esas zonas? Si tu planeador lleva un transpondedor operativo, **llévalo encendido durante todo el vuelo**, en modo ALT si transmite altitud. Si el suministro eléctrico es insuficiente, puedes apagarlo sólo fuera de las zonas de uso obligatorio^[SERA.13001(a) y (c) y SERA.13010(a). Mantén la transmisión de la altitud de presión salvo que el control te indique lo contrario.].
 
 ::: {.postit}
 **Resumen del capítulo: principios de propagación VHF**
@@ -117,5 +124,7 @@ Siempre que una aeronave lleve un transpondedor SSR operativo, el piloto está *
 * **Squelch**: Es la «puerta de ruido». Ajústalo justo hasta que desaparezca el ruido de fondo («siseo»). Si lo cierras demasiado, bloquearás señales débiles pero importantes.
 * **Bloqueo**: En valles profundos, puedes perder contacto con la red de repetidores. Ten previsto un plan de comunicaciones (o un relé con otro avión) si vuelas bajo en montaña.
 * **Frecuencias clave**. `121,500 MHz` es la frecuencia internacional de emergencia. Las de `122,600`, `123,375`, `123,400` y `123,500 MHz` tienen asignaciones locales. Comprueba en la Guía VFR o en la carta VAC cuál corresponde a tu campo. El uso oficial de `123,450 MHz` es la comunicación aire-aire en zonas oceánicas y remotas. Para el FIS, consulta el AIP España, GEN 3.3.
-* **Transpondedor (XPDR)**: Responde automáticamente al radar secundario (SSR). Códigos: **7000** (VFR estándar), **7600** (fallo de radio, NORDO), **7700** (emergencia activa). Obligatorio en **TMZ** (carta **ENR 6.11**), en **FL145+** en las FIR/UIR Madrid, Barcelona y Canarias, y en las TMAs de Madrid, Zaragoza, Sevilla, Barcelona, Palma, Valencia y Canarias. Si está instalado y operativo, es obligatorio llevarlo encendido en todo momento, salvo la exención por suministro eléctrico limitado fuera de zonas obligatorias. Botón **IDENT**: solo cuando lo pida el ATC.
+* **Transpondedor.** En España, si el control no te ha dado instrucciones, selecciona **7000 en vuelo no controlado** o **2000 en vuelo controlado** antes de entrar en cobertura de radar secundario. Mantén el código mientras sigas en cobertura, salvo que el control te indique otra cosa.
+* **Códigos especiales.** 7700 para emergencia, 7600 para fallo de radio y 7500 para interferencia ilícita. Pulsa **IDENT** sólo si te lo piden.
+* **Uso del equipo.** En España es obligatorio desde FL145 inclusive, en las TMZ y a cualquier nivel en los TMA de Madrid, Zaragoza, Sevilla, Barcelona, Palma, Valencia y Canarias. Si está operativo, llévalo encendido y en ALT si transmite altitud. Si te falta alimentación eléctrica, sólo puedes apagarlo fuera de las zonas de uso obligatorio.
 :::

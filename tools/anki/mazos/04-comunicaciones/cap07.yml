@@ -75,6 +75,16 @@ tarjetas:
       carta.
     etiquetas: [Airmanship]
 
+  - id: codigos-transpondedor-espana
+    tipo: basica
+    anverso: En España, ¿qué código seleccionas antes de entrar en cobertura de radar secundario si el control no te ha dado instrucciones?
+    reverso: |
+      **7000 en vuelo no controlado** y **2000 en vuelo controlado**.
+
+      Puedes volar en VFR en ambos casos. Pedir información de tráfico a
+      Madrid Información no convierte tu vuelo en controlado.
+    etiquetas: [Normativa]
+
   - id: boton-ident
     tipo: basica
     anverso: ¿Cuándo se pulsa el botón **IDENT** del transpondedor?
@@ -82,16 +92,18 @@ tarjetas:
 
   - id: tmz-transpondedor
     tipo: basica
-    anverso: ¿Dónde es obligatorio el transpondedor, y qué exige SERA si lo llevas instalado?
+    anverso: ¿Dónde es obligatorio el transpondedor en España? Si lo llevas, ¿cuándo debe estar encendido?
     reverso: |
-      **Obligatorio llevarlo y operarlo** en las **TMZ** (`SERA.6005(b)`, carta
-      **`ENR 6.11`**) y en las áreas de **`AIP España ENR 1.6`**: **FL145+** en
-      FIR/UIR Madrid, Barcelona y Canarias, y TMAs de Madrid, Zaragoza, Sevilla,
-      Barcelona, Palma, Valencia y Canarias.
+      En las **TMZ**, desde **FL145** inclusive en las FIR/UIR de Madrid,
+      Barcelona y Canarias y a cualquier nivel en los **TMA** de Madrid,
+      Zaragoza, Sevilla, Barcelona, Palma de Mallorca, Valencia (incluidos
+      sus espacios delegados) y Canarias.
 
-      Si está instalado y operativo, es **obligatorio llevarlo encendido en todo
-      momento** (`SERA.13001(a)`), salvo la **exención por suministro eléctrico
-      limitado** fuera de zonas obligatorias (`SERA.13001(c)`).
+      Si está operativo, llévalo encendido **todo el vuelo** y en ALT si
+      transmite altitud. Si el suministro eléctrico es insuficiente, sólo
+      puedes apagarlo fuera de las zonas de uso obligatorio.
+
+      AIP España, ENR 1.6 y ENR 6.11. SERA.13001 y SERA.13010.
     etiquetas: [Normativa]
 
   - id: apuntar-frecuencias-fis

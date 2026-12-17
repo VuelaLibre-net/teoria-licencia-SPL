@@ -267,10 +267,14 @@ Cuando necesites cambiar de frecuencia, hay dos casos (@fig-04-cap02-cambio-frec
 
 ### El transpondedor en ruta: código *squawk*
 
-Si tu planeador tiene **transpondedor**, emite un código de cuatro dígitos (*squawk*) que el ATC usa para identificarte en pantalla. En VFR, el código por defecto es **7000**, salvo que el ATC te asigne uno distinto. Los códigos de emergencia los encontrarás en los capítulos 5 y 6.
+Vuelves a Fuentemilanos en clase G con el **7000**. Has hablado con Madrid Información para preguntar por el tráfico. ¿Tienes que pasar al 2000 por haber llamado? **No.** Pedir información de vuelo no convierte tu vuelo en controlado.
 
-::: {.callout-important title="Normativa"}
-Los códigos 7600 (fallo de radio) y 7700 (emergencia) activan alertas inmediatas en todos los centros de control. Selecciónalos únicamente ante la situación real que corresponda y extrema la precaución al cambiar de código para no activarlos accidentalmente.
+El *squawk* es el código de cuatro cifras con el que tu **transpondedor** responde al radar secundario. En España, si el control no te ha dado otras instrucciones, selecciona **7000 en vuelo no controlado** o **2000 en vuelo controlado** antes de entrar en cobertura. Puedes volar en VFR en ambos casos.
+
+¿Y si te habían asignado otro código? **Consérvalo** al cambiar de frecuencia. Mientras sigas en cobertura, mantén el último código asignado o seleccionado, salvo que el control te indique otra cosa^[Reglamento de Circulación Aérea, apartado 4.6.5.3.1.].
+
+::: {.callout-important title="Al cambiar de código"}
+Comprueba las cuatro cifras. El **7600** indica fallo de radio y el **7700**, emergencia general. En el capítulo 7 verás cuándo mantener el código que ya te ha asignado el control.
 :::
 
 ### Zonas de radio obligatoria (RMZ)
@@ -305,11 +309,12 @@ Las RMZ están reguladas por el Reglamento SERA y permiten al Estado miembro est
 * **Autorización (*clearance*)**: En espacio controlado, la palabra de la Torre es ley. Necesitas autorización explícita para todo: arrancar, rodar, despegar, entrar en zona. Si no oyes «autorizado», no te muevas.
 * **Plan de vuelo (FPL)**: Tu billete de entrada. Preséntalo con al menos 60 minutos de antelación (o AFIL al menos 10 minutos antes de entrar en área controlada); los plazos exactos, en el AIP España ENR 1.10.
 * **Puntos de notificación**: Son las puertas de entrada/salida visual al CTR (**Sierra**, **November**, **Eco**…). Conócelos bien en la carta VAC y notifica sobre ellos con precisión (en pies al hablar con Torre o FIS).
-* **Colacionar todo**: En controlado es vital. Repite cada instrucción, sin el viento y con tu indicativo al final. «Autorizado a aterrizar pista 36, Eco Papa Eco».
+* **Colacionar todo**: En controlado es vital. Repite cada instrucción, sin el viento y con tu indicativo al final. «Autorizado a aterrizar pista 34, Eco Papa Eco».
 
 **Con ATC, en ruta**
 
 * **Servicio de Información de Vuelo (FIS)**: Es un servicio de asesoramiento, no de control. Te informan sobre tráficos y meteorología (si tienen carga de trabajo), pero la separación sigue siendo tu responsabilidad. «Para información, contacto con Madrid Información…».
 * **Cambio de frecuencia**. Si estás bajo control, pide permiso para cambiar. Si estás con el FIS, avisa antes de irte. «Madrid Información, EC-DPE, pasamos con Fuentemilanos, 123,400».
-* **Transpondedor en ruta**: Si dispones de transpondedor, código VFR por defecto: **7000**. Emergencias: **7700** (emergencia activa, **Mayday**; ver cap. 6) y **7600** (fallo de radio; ver cap. 5). Solo usar ante la emergencia real.
+* **Transpondedor en ruta.** En España, si el control no te ha dado instrucciones, selecciona **7000 en vuelo no controlado** o **2000 en vuelo controlado** antes de entrar en cobertura de radar secundario. Si te han asignado un código, consérvalo al cambiar de frecuencia salvo que te indiquen lo contrario.
+* **Códigos especiales.** 7600 para fallo de radio y 7700 para emergencia general (cap. 7).
 :::

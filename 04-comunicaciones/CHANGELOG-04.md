@@ -10,6 +10,10 @@ De la edición `1.0-rc.18` de [VuelaLibre](https://vuelalibre.net/libros/comunic
 * **Campos sin torre (caps. 2 y 7).** El 123,500 de Air Marugán no es un canal genérico.
   En Fuentemilanos se usa **123,400 MHz**. Repasa también el uso de 123,450 MHz en zonas
   oceánicas y remotas.
+* **Transpondedor (caps. 2 y 7).** Los pósits anteriores daban el 7000 por defecto
+  para todo vuelo VFR. En España, si el control no te ha dado instrucciones, selecciona
+  **7000 en vuelo no controlado** o **2000 en vuelo controlado** antes de entrar en
+  cobertura de radar secundario. Puedes volar en VFR en ambos casos.
 * **CAVOK (cap. 4).** Puede haber rachas y turbulencia. Si la MSA más alta supera los
   5.000 ft, no puede haber nubes por debajo de esa MSA. Un CB o TCU impide el CAVOK
   a cualquier altura.
@@ -41,14 +45,23 @@ rompe la compilación.
 
 ## [En curso]
 
-## [1.0.0-rc.1] — 17 de diciembre de 2026
+## [1.0.0-rc.1] — 18 de diciembre de 2026
 
-**Qué releer:** el cambio de frecuencia en cap02, CAVOK y VOLMET en cap04 y la tabla de frecuencias
-en cap07. Repasa también los tres resúmenes y las tarjetas Anki
-`no-esfumarse-de-una-frecuencia`, `cavok` y `frecuencias-clave`.
+**Qué releer** · Repasa el cambio de frecuencia en cap02, CAVOK y VOLMET en cap04,
+la tabla de frecuencias en cap07 y el transpondedor en cap02 y cap07. Revisa también
+los tres pósits y las tarjetas Anki `no-esfumarse-de-una-frecuencia`, `cavok`,
+`frecuencias-clave`, `codigos-transpondedor-espana` y `tmz-transpondedor`.
 
 ### Corregido
 
+* **cap02, cap07, glosarios y Anki** — los dos capítulos, sus pósits y la entrada
+  *Squawk* distinguen el vuelo controlado del no controlado, como en Navegación.
+  El ejemplo de Madrid Información explica por qué una llamada al FIS no cambia
+  el código. Mientras haya cobertura, conserva el último código asignado o seleccionado
+  salvo instrucción del control, según el
+  [Reglamento de Circulación Aérea, apartado 4.6.5.3.1](https://www.boe.es/buscar/act.php?id=BOE-A-2002-1097).
+  El cap07 y Anki recogen dónde es obligatorio el equipo según el
+  [AIP España, ENR 1.6, apartado 2.1](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_6_es.html).
 * **cap02, cap07 y Anki** — el ejemplo de cambio de frecuencia asignaba a Fuentemilanos
   123,500 MHz. La Guía VFR de ENAIRE publica 123,400 MHz para
   [Fuentemilanos](https://guiavfr.enaire.es/contenido_GuiaVFR/AD/LE_guiaVFR_LEFM.html)
