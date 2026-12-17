@@ -1,5 +1,18 @@
 # Registro de cambios — 01. Derecho Aéreo y Procedimientos de Control de Tránsito Aéreo
 
+**Si estudiaste con la publicación anterior**
+
+* **Incidentes en España (cap. 13).** Avisa sin demora a la autoridad de investigación incluso
+  si el incidente no es grave. Si además debes notificarlo al SNS de AESA, dispones de 72 horas
+  desde que conoces el suceso, salvo que te lo impidan circunstancias excepcionales.
+* **Visibilidad (cap. 6).** Los 8 km de visibilidad mínima se exigen desde los 10.000 ft AMSL
+  inclusive. Si la altitud de transición es inferior a 10.000 ft, se exigen desde FL 100 inclusive.
+* **Licencia SPL (cap. 4).** El vuelo solo bajo supervisión de un FI(S) cuenta para las 5 horas
+  de experiencia reciente en planeadores distintos de los motoveleros de turismo (TMG).
+  Repasa también la diferencia entre el autolanzamiento y las atribuciones de TMG.
+
+**Examen en España** · 20 preguntas en 40 minutos (apéndice del programa).
+
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.
 
@@ -16,8 +29,8 @@ rompe la compilación.
 
 ## [En curso]
 
-**Qué releer:** el apartado «La licencia SPL» del cap04, el cap13 (incluidos el diagrama de
-notificación y el resumen) y la bibliografía.
+**Qué releer:** el apartado «La licencia SPL» del cap04 y el cap13, incluidos el diagrama de
+notificación, el resumen y las tarjetas Anki.
 
 ### Corregido
 
@@ -26,16 +39,6 @@ notificación y el resumen) y la bibliografía.
 * **cap13 y Anki** — en España también se avisa sin demora a la autoridad de investigación
   de los incidentes no graves (Ley 2/2024, art. 9.1, letra c). Se distingue este aviso de la
   notificación al SNS de AESA y se explica cuándo hay que hacer ambos.
-* **Bibliografía** — se añaden el AIP España, el Reglamento (UE) n.º 748/2012 (Parte 21), los
-  Reglamentos de Ejecución (UE) 2023/1770 y 2023/1771, la CS-22, la CS-ETSO (ETSO-C23, paracaídas),
-  el Real Decreto 141/2026, el Doc 9432 de la OACI y la guía de fraseología de AESA (A-ASA-FRAS-01).
-  Entre los anexos OACI más relevantes figuran ahora el 4, el 5 y el 10. La parte común es igual en
-  los nueve libros (#89).
-
-### Maqueta y producción
-
-* **Anki, cap07** — un comentario interno, que no es tarjeta, remitía al capítulo 8 del Libro 4 para
-  la interceptación; es el capítulo 6.
 
 ## [1.0.0-rc.0] — 16 de diciembre de 2026
 
@@ -43,11 +46,16 @@ notificación y el resumen) y la bibliografía.
 (altas normativas y de syllabus en cap02, cap04, cap06, cap07, cap10, cap12 y cap13; píldoras de
 syllabus, citas `@fig-`/`@tbl-`, micro-casos prácticos en cap06–cap07, notas al pie normativas y
 cuatro figuras regeneradas por código en cap01, cap02, cap06 y cap14). Se sustituyen las nueve
-figuras manuales marcadas, y ninguna queda «EN REVISIÓN» (`.corregir`). También el apéndice del
-syllabus: el formato del examen según el AltMoC de AESA.
+figuras manuales marcadas, y ninguna queda «EN REVISIÓN» (`.corregir`). Revisa también la
+bibliografía y el formato del examen según el AltMoC de AESA en el apéndice del programa.
 
 ### Corregido
 
+* **Bibliografía** — se añaden el AIP España, el Reglamento (UE) n.º 748/2012 (Parte 21), los
+  Reglamentos de Ejecución (UE) 2023/1770 y 2023/1771, la CS-22, la CS-ETSO (ETSO-C23, paracaídas),
+  el Real Decreto 141/2026, el Doc 9432 de la OACI y la guía de fraseología de AESA (A-ASA-FRAS-01).
+  Entre los anexos OACI más relevantes figuran ahora el 4, el 5 y el 10. La parte común es igual en
+  los nueve libros (#89).
 * **cap01, cap03, cap07, cap08 y cap10, figuras** — se sustituyen cinco figuras marcadas en la
   auditoría de diciembre de 2026 (PED-02): las libertades del aire (la viñeta 1 cruza el país
   extranjero hacia un tercero y la 2 dibuja la frontera), la ubicación de la matrícula
@@ -129,6 +137,8 @@ syllabus: el formato del examen según el AltMoC de AESA.
 
 ### Maqueta y producción
 
+* **Anki, cap07** — un comentario interno, que no es tarjeta, remitía al capítulo 8 del Libro 4 para
+  la interceptación; es el capítulo 6.
 * **Glosario** — las entradas van en sangría francesa: el término arranca en el margen y el resto de
   la entrada se sangra.
 
