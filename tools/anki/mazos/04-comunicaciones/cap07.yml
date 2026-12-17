@@ -44,9 +44,9 @@ tarjetas:
     anverso: Frecuencias clave del vuelo a vela en España.
     reverso: |
       * **121,500** — emergencia internacional, escucha permanente.
-      * **122,600 / 123,375 / 123,400 / 123,500** — sub-bandas nacionales
-        (`AIP ENR 1.8-2`), muchas asignadas localmente a aeródromos (consultar
-        Guía VFR/VAC).
+      * **122,600 / 123,375 / 123,400 / 123,500** tienen asignaciones locales.
+        Fuentemilanos usa **123,400** y Air Marugán, **123,500**. Comprueba
+        el canal de cada campo en la Guía VFR o en la carta VAC.
       * **123,450** — oficialmente aire-aire en áreas oceánicas/remotas (no
         saturar en zonas locales ni usar con ATC/FIS).
 
@@ -123,8 +123,8 @@ tarjetas:
 #     previsto un plan de comunicaciones (o un relé con otro avión) si vuelas bajo en montaña.
 #  [5]
 #     **Frecuencias clave**: 121,500 MHz (emergencia internacional, escucha permanente). 122,600 /
-#     123,375 / 123,400 MHz (vuelo a vela). 123,450 MHz (charla entre pilotos). 123,500 MHz
-#     (aeródromo no controlado genérico). FIS regionales: consultar AIP España GEN 3.3.
+#     123,375 / 123,400 / 123,500 MHz (asignaciones locales, consulta la Guía VFR o la VAC).
+#     123,450 MHz (aire-aire en zonas oceánicas y remotas). FIS regionales en AIP España GEN 3.3.
 #  [6]
 #     **Transpondedor (XPDR)**: Responde automáticamente al radar secundario (SSR). Códigos:
 #     **7000** (VFR estándar), **7600** (fallo de radio — NORDO), **7700** (emergencia activa).

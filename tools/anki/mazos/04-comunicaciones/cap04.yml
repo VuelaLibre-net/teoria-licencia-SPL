@@ -38,14 +38,14 @@ tarjetas:
 
   - id: cavok
     tipo: basica
-    anverso: ¿Qué significa **CAVOK** y qué condiciones implica?
+    anverso: Oyes **CAVOK** en el ATIS. ¿Qué condiciones se cumplen? ¿Puede haber rachas?
     reverso: |
-      **Visibilidad ≥ 10 km, ninguna nube por debajo de 5.000 ft o de la MSA
-      más alta (la que sea mayor), sin CB ni TCU a ninguna altura, y sin
-      fenómenos significativos.**
+      * Visibilidad de 10 km o más.
+      * Ninguna nube por debajo de 5.000 ft o de la MSA más alta, la que sea mayor.
+      * Ni CB ni TCU a ninguna altura.
+      * Sin fenómenos meteorológicos significativos.
 
-      En la jerga, *Ceiling and Visibility OK*, que no es la denominación de
-      OACI. Las mejores condiciones posibles para VFR.
+      **Sí, puede haber rachas y turbulencia.** Escucha también el viento.
 
   - id: qnh-para-que
     tipo: basica
@@ -84,12 +84,13 @@ tarjetas:
 #     uso, viento, QNH y el **código de información** (p. ej., «Información Bravo»). Ahorra tiempo
 #     al controlador y agiliza la comunicación.
 #  [2]
-#     **VOLMET**: Emisora dedicada a difundir METAR, TAF y SIGMET de varios aeropuertos en bucle.
+#     **VOLMET**: En España difunde en inglés los METAR con QNH y TREND de varios aeropuertos.
 #     Permite planificar la llegada o seleccionar un alternativo sin saturar la frecuencia de
 #     control.
 #  [3]
-#     **Conceptos clave**: * **CAVOK**: **Ceiling and Visibility OK** (visibilidad ≥ 10 km, sin
-#     nubes bajas, sin fenómenos). Las mejores condiciones posibles para VFR. * **QNH**: Presión
+#     **Conceptos clave**: * **CAVOK**. Visibilidad de 10 km o más y sin fenómenos significativos.
+#     Sin nubes por debajo de 5.000 ft o de la MSA más alta (la que sea mayor), ni CB ni TCU
+#     a ninguna altura. Puede haber rachas y turbulencia. * **QNH**: Presión
 #     de referencia para leer la altitud sobre el nivel del mar. Fundamental para respetar los
 #     límites verticales de los espacios aéreos. * **Viento**: La Torre y el ATIS facilitan el
 #     viento referido al Norte Magnético (igual que la numeración de pistas). En mapas, METAR/TAF

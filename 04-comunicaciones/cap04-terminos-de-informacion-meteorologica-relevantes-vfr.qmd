@@ -34,15 +34,18 @@ En travesías largas (*cross-country*), cuando el tiempo empieza a empeorar y es
 
 ## Conceptos clave en las transmisiones meteorológicas
 
-Por radio, el tiempo no se describe con palabras propias: se usa terminología estandarizada que cualquier piloto entiende igual, con cualquier acento y con cualquier nivel de ruido de fondo.
-
 ### CAVOK
 
-Probablemente la palabra más bienvenida que puedes escuchar en el ATIS. En la jerga se lee como *Ceiling and Visibility OK* (techo y visibilidad correctos), aunque ese desarrollo no es la denominación de OACI. Significa que se cumplen tres condiciones a la vez:
+Si oyes CAVOK en el ATIS, se cumplen **las cuatro condiciones a la vez**.
 
-1. **Visibilidad** de 10 kilómetros o más.
-2. **Ninguna nube** convectiva (ni *cumulonimbus* CB, ni *cumulus congestus* TCU) y ninguna capa de nubes por debajo de 5.000 pies o de la altitud mínima del sector, lo que sea mayor.
-3. **Sin fenómenos** meteorológicos significativos en el aeródromo o cercanías: sin precipitaciones, tormentas, niebla somera ni ventisca baja.
+1. La **visibilidad** es de 10 km o más.
+2. No hay nubes por debajo de 5.000 ft o de la altitud mínima de sector (MSA) más alta, la que sea mayor.
+3. No hay cumulonimbos (CB) ni cúmulos de gran desarrollo vertical (TCU) **a ninguna altura**.
+4. No hay fenómenos meteorológicos significativos en el aeródromo ni en sus cercanías, como precipitaciones, tormentas, niebla somera o ventisca baja.
+
+En el club oirás *Ceiling and Visibility OK* (techo y visibilidad correctos). Es una forma de recordar las letras, aunque la OACI usa simplemente CAVOK. Fíjate en la tercera condición. Un solo cumulonimbo con la base a 7.000 ft ya impide el CAVOK.
+
+¿Y el viento? Si se te ha pasado, vuelve a escuchar el ATIS. Incluso con CAVOK puedes tener viento cruzado, rachas fuertes y turbulencia.
 
 ### Nubosidad, techo y visibilidad en radiotelefonía VFR
 
@@ -75,12 +78,12 @@ Cuando calculas el planeo final o la componente cruzada, necesitas saber en qué
 
 ### SIGMET y AIRMET
 
-Dos tipos de avisos meteorológicos que aparecen en el VOLMET y en los *briefings* prevuelo:
+El VOLMET te permite saber qué tiempo hace en los aeropuertos que cubre. ¿Y si hay turbulencia en la sierra que vas a cruzar? En España, el VOLMET difunde los METAR con QNH y TREND. Para saber qué avisos hay en ruta, consulta los **SIGMET** y **AIRMET** vigentes en la información meteorológica de AEMET antes de salir^[AIP España, GEN 3.5, apartados 7 y 8.].
 
 * **SIGMET** (*Significant Meteorological Information*): aviso emitido por los centros meteorológicos de vigilancia para fenómenos severos en ruta —tormentas eléctricas, engelamiento intenso, turbulencia severa, cenizas volcánicas—. Cubre grandes áreas y tiene validez de hasta 4 horas (6 h para cenizas volcánicas y ciclones tropicales).
 * **AIRMET** (*Airmen’s Meteorological Information*): aviso de menor severidad, dirigido especialmente a la aviación de bajo nivel y la aviación general. Cubre fenómenos moderados —turbulencia moderada, engelamiento moderado, visibilidad reducida— que no alcanzan el umbral del SIGMET.
 
-Ambos los encontrarás en el VOLMET regional o en el *briefing* meteorológico prevuelo. Si un SIGMET activo afecta a tu ruta, evalúa si las condiciones son operables antes de salir.
+Fíjate en la zona, los niveles y las horas de validez del aviso. Imagina que un AIRMET prevé turbulencia moderada en la sierra entre las 12:00 y las 16:00 UTC. Aunque los aeródromos de salida y destino den CAVOK, el aviso te afecta si vas a cruzar la sierra en ese intervalo y a los niveles indicados. Tenlo en cuenta al decidir si sales y por dónde vas a pasar.
 
 ## AIREP: el informe meteorológico especial en vuelo
 
@@ -102,7 +105,7 @@ El reglamento europeo **SERA** obliga al piloto al mando a notificar sin demora 
 * **ATIS**: Voz automática en aeropuertos (en España se emite en **inglés**). Escucharla antes de llamar proporciona pista en uso, viento, QNH y el **código de información** (p. ej., «Información Bravo»). Ahorra tiempo al controlador y agiliza la comunicación.
 * **VOLMET**: Emisora dedicada a difundir en bucle los informes meteorológicos de varios aeropuertos (en España, en **inglés**, METAR con QNH y TREND). Permite planificar la llegada o seleccionar un alternativo sin saturar la frecuencia de control.
 * **Conceptos clave**:
-  * **CAVOK**: visibilidad ≥ 10 km, sin nubes por debajo de **5.000 ft o de la MSA más alta** (la que sea mayor) ni **CB ni TCU a ninguna altura**, y sin fenómenos significativos (en la jerga, *Ceiling and Visibility OK*, que no es la denominación oficial). Las mejores condiciones posibles para VFR.
+  * **CAVOK**. Visibilidad de 10 km o más y sin fenómenos meteorológicos significativos. No hay nubes por debajo de **5.000 ft o de la MSA más alta** (la que sea mayor), ni **CB ni TCU a ninguna altura**. Escucha también el viento. CAVOK no descarta las rachas ni la turbulencia.
   * **Nubes y techo**: `FEW` (1–2 octas), `SCT` (3–4), `BKN` (5–7) y `OVC` (8); el techo es la capa más baja `BKN` u `OVC` bajo 20.000 ft. Visibilidad en metros hasta 5.000 m y en kilómetros a partir de 5 km.
   * **QNH**: Presión de referencia para leer la altitud sobre el nivel del mar. Fundamental para respetar los límites verticales de los espacios aéreos.
   * **Viento**: La Torre y el ATIS facilitan el viento referido al norte magnético (igual que la numeración de pistas). En mapas, METAR/TAF en texto y VOLMET el viento viene referido al norte geográfico (verdadero).
