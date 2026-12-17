@@ -2,9 +2,8 @@
 
 **Si estudiaste con la publicación anterior**
 
-Este repaso recoge los cambios desde la edición `1.0-rc.11` que publicó
-[VuelaLibre](https://vuelalibre.net/libros/principios-vuelo/) el 21 de noviembre de 2026,
-incluidas las correcciones en curso.
+De la edición `1.0-rc.11` de [VuelaLibre](https://vuelalibre.net/libros/principios-vuelo/)
+(21 de noviembre de 2026) a la `1.0.0-rc.1`.
 
 * **Barrena (cap. 6).** El pósit anterior empezaba por el pedal contrario. En la salida
   estándar, comprueba antes que los **alerones están centrados**. Tras pisar el pedal
@@ -43,6 +42,8 @@ exige que la versión en curso tenga su entrada aquí**: subir la versión sin r
 rompe la compilación.
 
 ## [En curso]
+
+## [1.0.0-rc.1] — 18 de diciembre de 2026
 
 **Qué releer:** en cap05, el diagrama V-n y la velocidad de maniobra. En cap06, la
 recuperación de la pérdida y la salida de barrena. En cap07, la tabla, la figura, la
