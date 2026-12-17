@@ -1,5 +1,29 @@
 # Registro de cambios — 07. Planificación y Rendimiento de Vuelo
 
+**Si estudiaste con la publicación anterior**
+
+De la edición `1.0-rc.6` de [VuelaLibre](https://vuelalibre.net/libros/planificacion-rendimiento/)
+(21 de noviembre de 2026) a la `1.0.0-rc.1`.
+
+* **Viento de cola (cap. 2).** El pósit anterior aconsejaba mantener la velocidad de
+  máximo planeo en calma. Para llegar lo más lejos posible sobre el suelo, vuela algo
+  más despacio, **sin bajar de la velocidad de mínimo descenso**.
+* **Planeo final (cap. 2).** El antiguo pósit hablaba de llegar con 200 m. En el ejercicio
+  reservas 300 m para el circuito. Con 40 km/h de viento de cara llegas con 200 m,
+  así que **te faltan 100 m**. Los 300 m son un ejemplo.
+* **Plan de vuelo (cap. 4).** En clase E, comprueba si la ruta atraviesa una zona de
+  presentación obligatoria de plan de vuelo (FPMZ). En la casilla 19, **tacha los equipos
+  que no llevas**. Tras aterrizar, avisa de la llegada cuanto antes.
+* **Plan presentado en vuelo (AFIL, cap. 4).** En España se reserva para casos
+  excepcionales. El antiguo pósit decía «con antelación suficiente». La dependencia
+  ATS debe recibirlo **al menos 10 minutos antes** de la hora prevista
+  de entrada en un área de control o de cruce de una aerovía. El plazo también se
+  aplica a las áreas y rutas con servicio de asesoramiento.
+
+**Examen en España** · El apéndice recoge el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
+Son **12 preguntas en 24 minutos**. Si se agrupan las asignaturas 05 a 08, son
+**48 preguntas en 96 minutos**. Cada asignatura se aprueba por separado.
+
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.
 
@@ -16,9 +40,33 @@ rompe la compilación.
 
 ## [En curso]
 
-**Qué releer:** en cap04, el paso 1 del AFIL, el recuadro de *airmanship* y la línea del resumen
-sobre el AFIL; la entrada *Velocidad de mejor planeo* del glosario; las tarjetas Anki `afil` y
-`fic-en-travesia`, y la bibliografía.
+## [1.0.0-rc.1] — 18 de diciembre de 2026
+
+**Qué releer:** el repaso inicial y, en cap04, el recuadro de plazos, el apartado del
+AFIL y el pósit. En Anki, las tarjetas `plazos-de-presentacion-fpl` y `afil`.
+
+### Corregido
+
+* **cap04, AFIL y Anki** — se precisa cuándo se puede presentar el plan desde el
+  aire en España y a qué entradas y cruces se aplica el plazo. El ejemplo de las
+  12:20 UTC distingue la primera llamada de la recepción del plan por ATS.
+  Fuentes en [AIP España, ENR 1.10](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_es.html)
+  y SERA.4001(d)(4).
+
+### Añadido
+
+* **Registro de cambios** — el repaso compara los cinco pósits con los de la publicación
+  anterior de VuelaLibre. La entrada de la primera candidata reúne las correcciones
+  que ya incluía y recoge una sola vez el formato del examen en España.
+
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los cinco
+capítulos, con los contenidos del programa añadidos, el plan de vuelo (cap04) y los ejercicios de
+cap01 y cap02; las tarjetas Anki y las entradas del glosario que se citan abajo, y las figuras,
+entre ellas el plan de vuelo rellenado, ahora dibujado por código.
+Revisa en especial el AFIL en cap04 y Anki, la velocidad de mejor planeo en el glosario
+y la bibliografía.
 
 ### Corregido
 
@@ -34,16 +82,6 @@ sobre el AFIL; la entrada *Velocidad de mejor planeo* del glosario; las tarjetas
   el Real Decreto 141/2026, el Doc 9432 de la OACI y la guía de fraseología de AESA (A-ASA-FRAS-01).
   Entre los anexos OACI más relevantes figuran ahora el 4, el 5 y el 10. La parte común es igual en
   los nueve libros (#89).
-
-## [1.0.0-rc.0] — 16 de diciembre de 2026
-
-**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los cinco
-capítulos, con los contenidos del programa añadidos, el plan de vuelo (cap04) y los ejercicios de
-cap01 y cap02; las tarjetas Anki y las entradas del glosario que se citan abajo, y las figuras,
-entre ellas el plan de vuelo rellenado, ahora dibujado por código.
-
-### Corregido
-
 * **cap01, figura del *datum*** — la hoja de centrado imperial, con el *datum* por delante del morro,
   se sustituye por un perfil en metros y kilogramos con el *datum* en el borde de ataque, brazos
   negativos por delante y positivos por detrás, y el CG calculado (+0,33 m). El pie y el texto
@@ -61,10 +99,9 @@ entre ellas el plan de vuelo rellenado, ahora dibujado por código.
   casilla 19 completa, con lo que no se lleva tachado en R/, S/, J/ y D/, la PLB en N/ y, en E/,
   las horas de luz hasta la puesta de sol. Seis llamadas señalan sólo las trampas. Pie y texto
   alternativo nuevos. Hallazgo TEC-03 de la auditoría de diciembre de 2026.
-* **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del
-  `AMC1 SFCL.135(c)` de EASA. En España rige el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de
-  julio de 2022: 12 preguntas y 24 minutos, y el ejercicio conjunto de las cuatro asignaturas pasa
-  de 40 preguntas en 80 minutos a 48 en 96.
+* **Apéndice del syllabus, examen** — se incorpora el formato de España según el AltMoC
+  FOR-EFT-DT01 de AESA, vigente desde el 1 de julio de 2022. Son 12 preguntas en 24 minutos
+  por asignatura y 48 en 96 minutos si se combinan las cuatro. Hallazgo SYL-01.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.
@@ -149,8 +186,6 @@ entre ellas el plan de vuelo rellenado, ahora dibujado por código.
   mensajes de demora, cambio y cancelación (DLA, CHG, CNL). Hallazgo SYL-01.
 * **cap05, replanificación, y Anki** — continuar sólo con opción de aterrizaje, espacio aéreo que
   se activa y autonomía en motoveleros. Hallazgo SYL-01.
-* **Apéndice del programa** — formato del examen teórico: 10 preguntas en 20 minutos, solo o
-  junto a otras tres asignaturas. Hallazgo SYL-01.
 
 ### Cambiado
 
