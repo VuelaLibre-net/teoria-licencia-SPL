@@ -1,5 +1,33 @@
 # Registro de cambios — 06. Procedimientos Operativos
 
+**Si estudiaste con la publicación anterior**
+
+De la edición `1.0-rc.6` de [VuelaLibre](https://vuelalibre.net/libros/procedimientos-operativos/)
+(21 de noviembre de 2026) a la `1.0.0-rc.1`.
+
+* **Antes de volar (cap. 1).** En la lista IMSAFE, responder «sí» puede ser buena señal.
+  Quédate en tierra si algún punto es desfavorable.
+* **Remolque (caps. 2 y 7).** El pósit del capítulo 2 decía «a un lado». Si no puedes
+  soltar el cable, la señal que describe el libro consiste en situarte **por debajo
+  y a la izquierda** del remolcador y alabear.
+* **Centrado de térmicas (cap. 3).** El pósit anterior invertía los ajustes del método 3
+  de Reichmann. **Abre el viraje cuando mejora el ascenso y ciérralo cuando empeora**.
+  Si la tasa de ascenso se mantiene, conserva la inclinación.
+* **Aproximación (cap. 4).** El ejemplo suma la mitad del viento de cara y la mitad
+  de la diferencia entre la racha y el viento medio. Con 20 km/h y rachas de 30, añade
+  **15 km/h** a la velocidad base. Sigue el manual de vuelo de tu planeador.
+* **Engelamiento (cap. 6).** El pósit anterior aconsejaba descender de inmediato.
+  La prioridad es salir de la zona de engelamiento. Con lluvia engelante (FZRA),
+  el aire más cálido puede estar por encima.
+* ***Flutter* (cap. 7).** El pósit anterior indicaba abrir los aerofrenos. Lo urgente
+  es reducir la velocidad. Para usar los aerofrenos, sigue el manual de vuelo.
+* **Paracaídas (cap. 8).** El antiguo pósit daba 150 m como altura mínima. Distingue
+  la altura que pierdes al salir de la cabina de la que necesita la campana para abrirse.
+
+**Examen en España** · El apéndice recoge el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
+Son **12 preguntas en 24 minutos**. Si se agrupan las asignaturas 05 a 08, son
+**48 preguntas en 96 minutos**. Cada asignatura se aprueba por separado.
+
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.
 
@@ -16,9 +44,29 @@ rompe la compilación.
 
 ## [En curso]
 
-**Qué releer:** en cap06, el apartado «Engelamiento» y la línea del post-it sobre engelamiento y
-lluvia; las entradas *Engelamiento* y *Flutter* del glosario; la tarjeta Anki
-`contaminacion-del-borde-de-ataque`, y la bibliografía.
+## [1.0.0-rc.1] — 17 de diciembre de 2026
+
+**Qué releer:** el repaso inicial y, en cap03, «El centrado de la térmica», la regla de
+oro, el pósit y la tarjeta Anki `centrado-de-termica`.
+
+### Añadido
+
+* **cap03, centrado de térmicas y Anki** — se completa el método 3 de Reichmann con el
+  caso de ascenso constante. El ejemplo del vario explica por qué una misma lectura
+  de 2 m/s puede pedir ajustes distintos. Al entrar, esperar dos o tres segundos
+  no garantiza que estés en el núcleo. La nota remite a *Cross-Country Soaring*,
+  edición inglesa de 1978, págs. 9-10.
+* **Registro de cambios** — el repaso compara los pósits con los de la publicación
+  anterior de VuelaLibre. La entrada de la primera candidata reúne las correcciones
+  que ya incluía y recoge una sola vez el formato del examen en España.
+
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los ocho
+capítulos, las tarjetas Anki que se citan abajo, las entradas del glosario y las figuras de cap04,
+cap06, cap07 y cap08.
+Revisa en especial el engelamiento en cap06 y Anki, *Engelamiento* y *Flutter* en el glosario
+y la bibliografía.
 
 ### Corregido
 
@@ -35,15 +83,6 @@ lluvia; las entradas *Engelamiento* y *Flutter* del glosario; la tarjeta Anki
   Decreto 141/2026, el Doc 9432 de la OACI y la guía de fraseología de AESA (A-ASA-FRAS-01). Entre
   los anexos OACI más relevantes figuran ahora el 4, el 5 y el 10. La parte común es igual en los
   nueve libros (#89).
-
-## [1.0.0-rc.0] — 16 de diciembre de 2026
-
-**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los ocho
-capítulos, las tarjetas Anki que se citan abajo, las entradas del glosario y las figuras de cap04,
-cap06, cap07 y cap08.
-
-### Corregido
-
 * **cap04, cap07 y cap08, figuras** — se sustituyen tres figuras de la auditoría de diciembre de
   2026: el PIO, ahora en la recogida y la toma en lugar del despegue; el vaciado asimétrico del
   lastre, con el ala cargada caída, su alerón bajado y palanca y pedal hacia el ala ligera
@@ -58,10 +97,9 @@ cap06, cap07 y cap08.
 * **cap04, figura del resbale** — se retira: mostraba los errores de coordinación en viraje, no el
   resbale intencionado en la aproximación que explica el texto. Pasa al libro 05, cap04, donde se
   enseña la coordinación (TEC-10).
-* **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del
-  `AMC1 SFCL.135(c)` de EASA. En España rige el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de
-  julio de 2022: 12 preguntas y 24 minutos, y el ejercicio conjunto de las cuatro asignaturas pasa
-  de 40 preguntas en 80 minutos a 48 en 96.
+* **Apéndice del syllabus, examen** — se incorpora el formato de España según el AltMoC
+  FOR-EFT-DT01 de AESA, vigente desde el 1 de julio de 2022. Son 12 preguntas en 24 minutos
+  por asignatura y 48 en 96 minutos si se combinan las cuatro. Hallazgo ED-02.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.
@@ -166,9 +204,6 @@ cap06, cap07 y cap08.
   obstáculo (cap05) y distancia recorrida en 12,5 segundos (cap06). Hallazgo PED-02 de la auditoría de diciembre de 2026.
 * **Bibliografía** — el *Pilot's Handbook of Aeronautical Knowledge* (FAA-H-8083-25C), las
   circulares AC 90-48E y AC 90-23G de la FAA y DG Flugzeugbau. Hallazgo ED-01 de la auditoría de diciembre de 2026.
-* **Apéndice del syllabus, formato del examen** — 10 preguntas en 20 minutos, o 40 en 80 minutos
-  junto con las otras tres asignaturas que pueden combinarse (AMC1 SFCL.135(c)). Hallazgo ED-02 de
-  la auditoría de diciembre de 2026.
 
 ### Cambiado
 
