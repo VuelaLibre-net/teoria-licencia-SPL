@@ -4,92 +4,72 @@
 
 ## Blurb corto (redes sociales / catálogo)
 
-> El cielo habla. Aprende a escucharlo antes de despegar.
+> En un planeador el cielo es tu motor y también tu mayor amenaza. Saber leerlo decide si haces el vuelo del año o si te quedas en tierra tomando café.
 
-El **Libro 3 de Meteorología** del Manual SPL enseña a leer la atmósfera como la lee un instructor con miles de horas: no para aprobar, sino para volver a casa. De la física del aire que te sostiene a los índices de sondeo que anticipan si el día será épico o peligroso.
+El **Libro 3 de Meteorología** del Manual SPL enseña la física de la atmósfera y los peligros convectivos desde la realidad de España: térmicas, onda, frentes, climatología peninsular y lectura práctica de METAR, TAF, SIGWX y AIRMET de AEMET. Descarga libre (CC BY-SA 4.0).
 
 ---
 
 ## Descripción larga (web / tienda / plataforma e-learning)
 
-### El tiempo no mata. No entenderlo, sí.
+### Mirar el cielo y saber qué está tramando
 
-Un planeador es la aeronave más expuesta a la meteorología que existe. No hay potencia con la que escapar ni sistemas antihielo que compren segundos. Lo único que te protege es saber qué te está diciendo el cielo, y actuar mientras todavía sirve de algo.
+Un piloto de avión con motor consulta el tiempo para ver si puede pasar. Un piloto de planeador lo consulta para saber si va a poder subir, hasta dónde le dejará llegar el techo y a qué hora conviene estar en el suelo antes de que la tarde se convierta en tormenta. Sin motor, sin radar y sin antihielo, entender la atmósfera lo es casi todo.
 
-Diez capítulos del syllabus EASA AMC1 SFCL.130, con el lenguaje del instructor que te lo cuenta tomando café en el hangar. Sin saltarse nada y sin relleno.
+Este tercer volumen cubre los diez capítulos del syllabus EASA (`AMC1 SFCL.130`) pensados para volar en España: la Meseta, el Sistema Central, la baja térmica peninsular, las brisas de costa, Canarias y los productos reales de AEMET.
 
-**Lo que encontrarás dentro:**
+**Qué vas a dominar en estos 10 capítulos:**
 
-- **La atmósfera que vuelas.** No el modelo ISA del manual, sino la que te encuentras al salir del hangar: gradientes reales, altitud de densidad y por qué un día caluroso en un aeródromo alto complica el despegue.
-
-- **El viento y sus trampas.** De la fuerza de Coriolis, que explica por qué el viento en altura no sigue las isobaras, a las brisas anabáticas que marcan las mejores térmicas de ladera. Por medio, el efecto Foehn: aire que baja seco por sotavento y llega hasta 15 °C más caliente.
-
-- **Termodinámica práctica.** Calcular la base de los cúmulos con una resta y una multiplicación antes de subir. Qué es una inversión y por qué actúa como techo invisible. Qué te dicen el K-Index, el CAPE y el LI sobre si el día promete o amenaza.
-
-- **Nubes: el mapa que siempre está ahí.** Los cirros que anuncian un frente cálido con un día de antelación. Las lenticulares que señalan onda de montaña y el rotor que esconden abajo. El cumulonimbo, del que hay que mantenerse entre 10 y 20 NM aunque el cielo bajo tus pies parezca tranquilo.
-
-- **Precipitación: más allá de «llueve».** Por qué el ala mojada sube la velocidad de pérdida. Cómo se forma el granizo dentro del Cb por capas, como una cebolla, hasta superar los 2-3 cm. La lluvia engelante que te opaca la cúpula en segundos. Y la virga, esa cortina que no llega al suelo, bajo la que puede esconderse un downburst.
-
-- **Frentes y masas de aire.** Por qué las jornadas de posfrente frío son las mejores del año para volar distancia. Cómo reconocer un frente cálido horas antes por la escalera de cirros, cirrostratos, altostratos y nimbostratos. Y por qué ante una oclusión lo razonable es posponer el vuelo.
-
-- **Sistemas de presión.** Leer un mapa sinóptico la noche antes y saber con 24-48 horas de margen si mañana vuelas. Anticiclones, borrascas, vaguadas, dorsales y el collado barométrico que incuba tormentas estáticas en verano.
-
-- **Climatología de España.** La meseta castellana, la baja térmica peninsular, los valles del Sistema Central y las convergencias de brisa que los pilotos de Fuentemilanos llevan años explotando.
-
-- **Peligros para el vuelo.** Engelamiento, turbulencia de estela, rotores orográficos y cizalladura en final. Los escenarios que sorprenden a pilotos con buena intención y poca información.
-
-- **Información meteorológica.** Leer un METAR, un TAF y un SIGWX sin que parezcan texto cifrado. Qué significa CAVOK, qué esconde un NSC y cuándo un sondeo está diciendo «hoy no».
+- **La atmósfera y el viento de verdad.** Presión, altitud de densidad en campos altos de verano, Coriolis, brisas anabáticas y catabáticas, y un efecto Foehn que puede calentar sotavento mientras deja un rotor brutal abajo.
+- **Termodinámica para leer el día.** Por qué sube una térmica, cómo calcular a ojo la base de los cúmulos antes de despegar, por qué el gradiente saturado (1,5 °C cada 1.000 ft cerca del suelo y con aire templado) cambia con el frío y la altura, y qué te chivan las inversiones. Incluye un bloque de ampliación para distancia con sondeos e índices (TT, K-Index, CAPE y LI).
+- **Nubes, niebla y precipitación peligrosa.** Del cúmulo que te marca la ascendencia a la lenticular que delata onda y rotor, y el cumulonimbo del que conviene guardar mucha distancia. Ala mojada, granizo, virga que esconde microrráfagas y lluvia engelante —donde bajar a buscar aire caliente suele empeorarlo, porque la capa cálida está arriba—.
+- **Frentes, borrascas y mapas sinópticos.** Cómo anticipar un frente cálido por la escalera de nubes altas, por qué los posfrentes fríos regalan jornadas largas y cómo leer un mapa de presión la noche anterior para saber si mañana vuela.
+- **Climatología española y peligros de cabina.** Situaciones típicas en España, engelamiento, turbulencia, cizalladura en final y rotores de montaña.
+- **METAR, TAF, SIGWX y AIRMET sin descifrar a ciegas.** Qué mirar primero en un METAR o SPECI, TAF españoles (24 o 30 horas), qué exige de verdad un CAVOK (MSA más alta y cero CB o TCU a cualquier altura) y cómo funcionan los AIRMET en España (por debajo de FL150, y en Canarias sólo en la subzona Islas).
 
 ---
 
-### Para quién es
+### Meteorología con los pies en la pista
 
-Si preparas el examen teórico AESA SPL y quieres entender la meteorología, no memorizarla.
-
-Si ya tienes licencia y quieres volar más lejos con más criterio, interpretando el entorno en vez de confiar en la suerte.
-
-Si vuelas VFR donde la convección manda: da igual que sea un ultraligero o un LAPL, la física del Cb no distingue licencias.
+Cada fenómeno se explica por lo que te va a hacer en vuelo: cómo te aplasta una subsidencia el techo térmico, por qué un parte con CAVOK puede traer rachas incómodas en final o qué pista te da un sondeo de que el día va a sobredesarrollar. Los diagramas y mapas reales acompañan el texto, y cada capítulo cierra con su resumen de repaso.
 
 ---
 
-### Qué lo hace distinto
+### Para quién funciona especialmente bien
 
-No es un compendio de definiciones. Es una conversación.
+Para alumnos que preparan el examen de Meteorología de AESA y quieren entender la lógica del tiempo en vez de pelearse con definiciones sueltas. Y para cualquier piloto VFR en España —planeador, ULM o avión ligero— que quiera sacarle partido a AEMET y a los mapas antes de salir del hangar.
 
-Cada concepto se explica por su consecuencia operativa. No «qué es la subsidencia», sino «qué le hace la subsidencia al techo de tus térmicas hoy». No «qué es el engelamiento», sino «qué haces en los próximos sesenta segundos si la cúpula empieza a escarchar».
-
-Los recuadros de **Seguridad**, **Airmanship** y **Regla de oro** traducen la teoría en decisiones concretas. Los diagramas enseñan lo que las palabras describen. Y el glosario cierra cada concepto con la definición que pide el examen.
-
-**Syllabus:** EASA AMC1 SFCL.130 — Meteorología (MET)
-**Formato:** PDF · HTML · EPUB
-**Licencia:** CC BY-SA 4.0
+**Ficha técnica**
+- **Syllabus:** EASA `AMC1 SFCL.130` — Meteorología (MET)
+- **Extensión:** 10 capítulos · 26 figuras · glosario de 84 términos
+- **Examen en España (AESA, AltMoC FOR-EFT-DT01):** 20 preguntas · 40 minutos · 15 aciertos (75 %)
+- **Formatos:** PDF · EPUB · HTML (VuelaLibre.net) · Markdown para RAG · Mazos Anki
+- **Licencia:** CC BY-SA 4.0 (descarga libre y gratuita)
 
 ---
 
 ## Texto de contraportada
 
-*(~120 palabras. Para imprimir en la contraportada del PDF encuadernado o en la página de presentación del EPUB.)*
+*(~115 palabras. Para la contracubierta del PDF encuadernado o la presentación del EPUB.)*
 
 ---
 
 **Tema 3 de 9 del examen teórico para la obtención de la licencia EASA de Piloto de Planeadores (SPL)**
 
-Unos miran el cielo y ven nubes. Otros ven información.
+Unos miran el cielo y ven nubes; otros ven información. En un planeador, sin potencia para escapar ni sistemas antihielo, anticiparte al tiempo es tu seguro de vida: oler un frente con horas de adelanto, sospechar de una virga, leer el rotor bajo una lenticular o detectar en el sondeo matinal que la tarde acabará mal.
 
-Un planeador vuela sin motor, sin radar y sin potencia con la que huir de lo que el tiempo tenga preparado. Su margen real es la anticipación: oler el frente con doce horas de adelanto, saber que detrás de esa virga puede esconderse un downburst, reconocer la inversión que te va a dejar pegado a los mil pies por mucho que apriete el sol.
+Diez capítulos recorren la atmósfera, el viento, la termodinámica, las nubes, los frentes, la climatología de España, los peligros para el vuelo y la lectura práctica de METAR, TAF, SIGWX y AIRMET de AEMET.
 
-Diez capítulos van de la física de la atmósfera a la lectura operativa de METAR, TAF y SIGWX, con parada en frentes, termodinámica y los sustos que la meteorología reserva a quien no la conoce.
-
-El cielo habla. Aprende a escucharlo antes de despegar.
+Entender el cielo para volar más lejos —y para saber cuándo es mejor no despegar.
 
 ---
 
 ## Taglines alternativos
 
-- *«El cielo tiene reglas. Este libro te las explica antes de que las aprendas por las malas.»*
-- *«Meteorología para quien vuela sin motor: la física del aire que te sostiene y del que puede tirarte abajo.»*
-- *«De los cirros que anuncian frente a los downbursts bajo la virga: el tiempo, contado para el piloto de planeo.»*
-- *«No vuelas el planeador. Vuelas la masa de aire que lo rodea. Apréndela.»*
+- *«El cielo es tu motor y tu mayor riesgo: diez capítulos de meteorología práctica para volar sin motor en España.»*
+- *«De la térmica al cumulonimbo, pasando por METAR, TAF y SIGWX de AEMET.»*
+- *«Aprende a leer la atmósfera para aprovechar los buenos días y reconocer a tiempo los que traen trampa.»*
+- *«Meteorología SPL con climatología peninsular y canaria, bajo licencia libre.»*
 
 ---
 

@@ -4,86 +4,72 @@
 
 ## Blurb corto (redes sociales / catálogo)
 
-> El mayor riesgo de la cabina no son las nubes ni el viento. Eres tú.
+> Casi ningún accidente de planeador empieza con un ala rota. Empieza cinco minutos antes, con una decisión que parecía razonable.
 
-El **Libro 2 de Factores Humanos** del Manual SPL explica cómo funciona de verdad el piloto: qué le lleva a decidir mal bajo presión, cómo la fatiga y el estrés le degradan el rendimiento sin que lo note, y qué herramientas mentales marcan la diferencia.
+El **Libro 2 de Factores Humanos** del Manual SPL explica cómo la fatiga, el estrés, la falta de oxígeno y los sesgos condicionan tu juicio en cabina, y qué herramientas prácticas ayudan a frenar a tiempo. Gratis, abierto (CC BY-SA 4.0) y adaptado al examen de AESA en España.
 
 ---
 
 ## Descripción larga (web / tienda / plataforma e-learning)
 
-### Nueve de cada diez accidentes de vuelo a vela tienen un factor común: el piloto.
+### El eslabón más difícil de revisar en la prevuelo eres tú
 
-No los materiales compuestos, ni la meteorología, ni el fallo mecánico. En torno al 90 % de los accidentes de aviación general y vuelo a vela, el factor humano es la causa principal o un elemento que contribuye. No es un dato para repartir culpa. Es el más esperanzador de toda la estadística de seguridad: si el problema está en la persona, la persona puede aprender a gestionarlo.
+A los mandos, a las conexiones y al paracaídas les pasamos lista antes de cada despegue. Con nuestra propia cabeza somos mucho más indulgentes. Y sin embargo, la FAA atribuye a los factores humanos alrededor del 80 % de los accidentes de aviación general, y los estudios específicos de vuelo a vela sitúan cerca del 90 % en errores del piloto.
 
-De ahí parte el **Libro 2: Factores Humanos**. No hay pilotos perfectos. Hay pilotos que conocen sus límites y los gestionan, y pilotos que no.
+Eso es una buena noticia: si el fallo está en cómo percibimos y decidimos, podemos entrenarlo. Este segundo volumen recorre los cuatro capítulos del syllabus EASA (`AMC1 SFCL.130`) pensados para quien vuela solo, sin cabina presurizada y sin motor para compensar un mal día.
 
-Cuatro capítulos del syllabus EASA AMC1 SFCL.130, dedicados a la dimensión humana del vuelo:
+**Lo que trabaja este libro:**
 
-**Lo que encontrarás dentro:**
-
-- **Modelos conceptuales: SHELL y el queso suizo.** Los accidentes no tienen una causa, tienen una cadena. El modelo de James Reason explica por qué basta con romper un eslabón para salvar el vuelo. El SHELL te enseña a ver las interfaces peligrosas entre tú, la máquina, el entorno y los demás.
-
-- **Toma de decisiones aeronáutica (ADM).** Cómo decide un cerebro saturado y qué atajos toma. Las trampas más frecuentes: sesgo de confirmación, continuación del plan, efecto halo. Y el modelo DECIDE como método sistemático.
-
-- **Gestión de recursos en cabina (CRM).** La cultura justa distingue el error involuntario de la violación deliberada. Por qué conviene reportar incidentes aunque no los haya visto nadie. Cómo la presión del grupo en el aeródromo empuja a despegar el día que lo sensato era quedarse.
-
-- **Conciencia situacional.** La pérdida de conciencia situacional no llega de golpe: se va instalando en silencio. Las señales que tu cabeza manda antes de que la situación sea irrecuperable.
-
-- **Fisiología aeronáutica.** La hipoxia te incapacita antes de que te des cuenta. La ilusión somatogravitatoria puede convencerte de que vuelas nivelado mientras giras. Los efectos de la hiperventilación, la desorientación espacial y la fatiga acumulada sobre la precisión del pilotaje.
-
-- **Psicología del piloto.** Estrés y fatiga sobre el rendimiento cognitivo. La curva de Yerkes-Dodson, y por qué demasiada poca activación es tan mala como demasiada. Los estados emocionales que no deberían subir contigo: duelo, conflicto, euforia sin freno.
-
-- **El chequeo IMSAFE.** Parece obvio y salva vidas cuando se hace con honestidad. Illness, Medication, Stress, Alcohol, Fatigue, Emotion: seis preguntas que solo sirven si te las respondes sin trampas.
-
-- **Uso de oxígeno.** Cuándo es obligatorio y cuándo recomendable. Los síntomas de hipoxia en una cabina de planeador, que no está presurizada. Por qué el umbral de confort está muy lejos del umbral de seguridad, y qué te dice un pulsioxímetro por debajo del 90 % de saturación.
+- **Cómo se encadenan los errores.** Los modelos SHELL y del queso suizo de Reason, la frontera entre un despiste involuntario y una violación consciente, y por qué la cultura justa sirve para aprender de un susto antes de que se repita.
+- **Tu cuerpo en altura y en cabina.** Por qué el ojo en cielo azul se queda miope mirando a pocos metros si no buscas el horizonte, cómo aparecen los disbarismos (Boyle y Henry), por qué en un planeador sin horizonte artificial la única defensa frente a la desorientación es no perder nunca referencias visuales, y qué dice realmente la norma sobre fatiga, medicación y alcohol en España (prohibición absoluta con facultades mermadas).
+- **Decidir cuando el día aprieta.** Cómo te engañan el sesgo de confirmación, la presión del aeródromo por salir o las ganas de llegar a casa. Métodos sencillos para ordenarte la cabeza antes y durante el vuelo: DECIDE, las 3 P y el chequeo IMSAFE.
+- **Oxígeno e hiperventilación sin mitos.** Hipoxia silenciosa, monóxido de carbono, cuándo actuar con el pulsioxímetro por debajo del 90 % (y cuándo no fiarte de su lectura), y por qué ya no se recomienda respirar dentro de una bolsa si hiperventilas en altura.
 
 ---
 
-### Para quién es
+### Escrito desde el aeródromo, no desde una consulta
 
-Si preparas el examen teórico AESA SPL y quieres entender la psicología y la fisiología del vuelo en lugar de memorizar listas de síntomas.
+Aquí no hay psicología abstracta ni listas interminables de síntomas. Cada tema aterriza en escenas que cualquiera reconoce: el día que despegarías cansado porque el remolcador ya está esperando, la nube oscura a la que te acercas «un poco más» o el primer aviso de hipoxia subiendo en onda.
 
-Si alguna vez tomaste una decisión en el aire que sabías que no debías tomar, y quieres entender por qué la tomaste.
-
-Si vuelas en entornos de alta demanda: térmica activa, espacio aéreo complejo, vuelo de distancia o visibilidad justa.
+Cada capítulo cierra con un resumen rápido para repasar y separa en recuadros (**Seguridad**, **Normativa**, **Airmanship** y **Regla de oro**) lo que conviene tener grabado antes de subir a cabina.
 
 ---
 
-### Qué lo hace distinto
+### Para quién tiene sentido leerlo
 
-Los factores humanos suelen enseñarse como un bloque teórico desconectado del vuelo. Aquí cada concepto aterriza en un escenario de vuelo a vela concreto: la decisión de no abortar un lanzamiento que no progresa, el vuelo que sigue hacia la tormenta porque «ya casi estamos en casa», el golpe al planeador que no se reporta por vergüenza.
+Para quien prepara Factores Humanos de la SPL en AESA y prefiere entender cómo funciona su cabeza bajo carga a aprenderse cuatro definiciones de memoria. Y para cualquier piloto que alguna vez haya aterrizado pensando: *«hoy he tenido más suerte que criterio»*.
 
-Los recuadros de **Seguridad**, **Airmanship** y **Regla de oro** convierten la psicología aeronáutica en criterio de decisión. Conocerse como piloto no es introspección: es la herramienta de seguridad más desaprovechada del hangar.
-
-**Syllabus:** EASA AMC1 SFCL.130 — Factores Humanos (HUM)
-**Formato:** PDF · HTML · EPUB
-**Licencia:** CC BY-SA 4.0
+**Ficha técnica**
+- **Syllabus:** EASA `AMC1 SFCL.130` — Factores Humanos (HUM)
+- **Extensión:** 4 capítulos · 15 figuras · 1 ejercicio resuelto · glosario de 44 términos
+- **Examen en España (AESA, AltMoC FOR-EFT-DT01):** 12 preguntas · 24 minutos · 9 aciertos (75 %)
+- **Formatos:** PDF · EPUB · HTML (VuelaLibre.net) · Markdown para RAG · Mazos Anki
+- **Licencia:** CC BY-SA 4.0 (descarga libre y gratuita)
 
 ---
 
 ## Texto de contraportada
 
-*(~120 palabras. Para imprimir en la contraportada del PDF encuadernado o en la página de presentación del EPUB.)*
+*(~115 palabras. Para la contracubierta del PDF encuadernado o la presentación del EPUB.)*
 
 ---
 
 **Tema 2 de 9 del examen teórico para la obtención de la licencia EASA de Piloto de Planeadores (SPL)**
 
-Nueve de cada diez accidentes de vuelo a vela arrancan en un factor humano. No hablamos de pilotos incompetentes, sino de límites fisiológicos y psicológicos que no se quedan en tierra cuando subes al planeador: la fatiga que enturbia una decisión, la presión del grupo que te empuja a despegar cuando lo sensato era esperar, la hipoxia que nubla el juicio sin avisar.
+La fibra de carbono aguanta mucho más de lo que creemos. Los que fallamos antes somos las personas: el cansancio que minimizas en tierra, la presión del grupo por salir cuando el día pinta raro, un sesgo que te empuja hacia delante o una hipoxia que te adormece el juicio sin avisar.
 
-Cuatro capítulos, del modelo SHELL al chequeo IMSAFE, te dan las herramientas que separan al piloto que gestiona sus límites del que finge no tenerlos.
+En cuatro capítulos directos —del modelo SHELL y la fisiología del vuelo al chequeo IMSAFE, DECIDE y el uso seguro del oxígeno—, este manual convierte los factores humanos en herramientas de cabina que de verdad usas antes y durante el vuelo.
 
-El mayor riesgo de la cabina eres tú. Aprende a gestionarlo.
+Conocerte bien como piloto es el margen de seguridad que no pesa ni ocupa sitio.
 
 ---
 
 ## Taglines alternativos
 
-- *«Fisiología, psicología y toma de decisiones para el piloto que sabe que el error humano es inevitable, y que gestionarlo no lo es.»*
-- *«El modelo SHELL, el queso suizo y el chequeo IMSAFE: lo que usan los pilotos que siempre vuelven.»*
-- *«El 90 % de los accidentes de vuelo a vela tienen un factor humano. Este libro va de ese 90 %.»*
-- *«No vuela mejor quien más horas tiene, sino quien conoce mejor cómo falla su propio cerebro bajo presión.»*
+- *«Casi ningún accidente empieza en el planeador. Este libro trata de lo que pasa en la cabeza del piloto.»*
+- *«Fatiga, sesgos, hipoxia y toma de decisiones, contados para quien vuela sin motor ni cabina presurizada.»*
+- *«SHELL, IMSAFE, DECIDE y oxígeno suplementario: cuatro capítulos prácticos para la teórica SPL.»*
+- *«Aprende a detectar cuándo el peor riesgo del día está sentado en tu asiento.»*
 
 ---
 

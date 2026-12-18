@@ -4,84 +4,71 @@
 
 ## Blurb corto (redes sociales / catálogo)
 
-> Los mejores pilotos de distancia no improvisan. Calculan, planifican y replantean en vuelo con los números delante.
+> Hay tres cuentas que nunca conviene hacer a ojo antes de una travesía: el centrado con pasajero, el viento de cara en el planeo final o las casillas del plan de vuelo OACI.
 
-El **Libro 7 de Planificación y Rendimiento** del Manual SPL enseña a leer la polar de tu planeador, ajustar la velocidad de crucero a la térmica del día, calcular el centrado antes de despegar y rellenar un plan de vuelo OACI sin que parezca un formulario en otro idioma.
+El **Libro 7 de Planificación y Rendimiento de Vuelo** del Manual SPL cubre masa y centro de gravedad, polar y MacCready, planificación de tareas y el plan de vuelo OACI adaptado al AIP España (FPMZ, AFIL y mensajes DLA/CHG/CNL/ARR). Gratis y libre (CC BY-SA 4.0).
 
 ---
 
 ## Descripción larga (web / tienda / plataforma e-learning)
 
-### El que sabe calcular tiene ventaja. El que no, confía en que el día perdone.
+### Números que te ahorran sustos y te regalan kilómetros
 
-En vuelo a vela la planificación no termina al salir del hangar. Empieza la noche antes con la meteorología, sigue en el briefing con el centrado y el lastre, y continúa en el aire con la gestión permanente de la ecuación distancia-altura-térmica que decide si llegas a meta o declaras campo fuera.
+Un piloto que llega con margen a pista o cierra su primera tarea de 300 kilómetros no hace magia: sabe leer su polar, comprueba el centrado con números antes de sentar a un piloto ligero delante y conoce qué casillas del plan de vuelo le van a ahorrar problemas si acaba tomando fuera de campo.
 
-El piloto que conoce su polar, entiende a MacCready y calcula masa y centrado en dos minutos no es un matemático. Es alguien que ha convertido los números en criterio.
+Este séptimo volumen cubre los cinco capítulos del syllabus EASA (`AMC1 SFCL.130`) adaptados a la normativa española vigente (Part-SAO y AIP de ENAIRE), con ejemplos resueltos paso a paso.
 
-Cinco capítulos del syllabus EASA AMC1 SFCL.130, con ejemplos de cálculo reales, polares anotadas y los escenarios de decisión propios de la competición y el vuelo de distancia.
+**Qué vas a sacar en claro:**
 
-**Lo que encontrarás dentro:**
-
-- **Masa y centro de gravedad.** Calcular el peso operativo con piloto, lastre de plomo y agua, y comprobar que el centrado cae dentro de los límites del manual de vuelo. Por qué el CG atrasado es el escenario más peligroso, y no siempre el más evidente. El procedimiento para pilotos ligeros que vuelan biplazas en solitario.
-
-- **La polar de velocidades.** Leer la curva y sacar de ella la fineza máxima, la velocidad de mínimo descenso y la de crucero óptima para un viento dado. Cómo la modifica el lastre de agua: por qué un planeador más pesado vuela más rápido con la misma fineza, y cuándo compensa ese intercambio.
-
-- **La teoría de MacCready.** El anillo que rodea al variómetro: ajustas la trepada esperada y te marca la velocidad que optimiza tu media de crucero. Qué velocidad volar entre térmicas cuando la siguiente promete 2 m/s, y cuándo conviene gastar lo que llevas para no acabar en el campo del vecino. Por qué la velocidad óptima con viento en cara y con viento en cola no es simétrica.
-
-- **Planificación de tareas.** Diseñar una tarea de distancia: criterios de recorrido, puntos de viraje con altura mínima garantizada y gestión de alternativas cuando el día se cae. La hoja de planificación que simplifica las decisiones en el aire y evita la saturación en una jornada termal fuerte. Y el equipo de supervivencia que Part-SAO exige sobre zonas donde el rescate sería difícil: ELT o PLB registrado, señales y lo apropiado a la ruta.
-
-- **El plan de vuelo OACI.** Cuándo es obligatorio, cuándo recomendable y cuándo es lo único que le dice a los servicios SAR dónde buscarte. La cumplimentación campo a campo. Y el cierre del plan, que demasiados olvidan después de aterrizar fuera y que activa un operativo que nadie necesitaba.
-
-- **Monitoreo y replanificación en vuelo.** Evaluar sobre la marcha si el plan sigue siendo viable: altura de seguridad por tramo, punto de no retorno y la decisión de abortar antes de que el margen desaparezca.
+- **Masa y centro de gravedad sin suposiciones.** Brazos desde el *datum* en el borde de ataque, límites anterior y posterior, diagrama de carga en biplaza, cálculo del lastre de cabina para pilotos ligeros y límite de las partes no sustentadoras.
+- **Polar, altitud, MacCready y viento.** Cómo desplaza la polar el lastre de agua, cómo crecen la TAS y los riesgos de V<sub>NE</sub> en altura (CS 22.1545), qué hace de verdad el anillo MacCready entre térmicas —su ajuste no depende del viento— y cómo corregir la velocidad en alcance máximo y planeo final: más rápido con viento de cara y algo más despacio con viento de cola, sin bajar nunca de mínimo descenso.
+- **Preparar una tarea de distancia.** Obligaciones previas al despegue (Part-SAO), triángulos FAI, puntos de viraje, alternativas en ruta y equipo de supervivencia cuando vuelas sobre terreno complicado.
+- **El plan de vuelo OACI tal como rige en España.** Dónde es obligatorio (fronteras, control en clases C y D, aeródromos controlados y zonas FPMZ en clase E), plazos reales (60 minutos para control o fronteras; AFIL sólo en casos excepcionales y antes de entrar en área controlada o cruzar aerovía), formulario rellenado casilla a casilla, mensajes DLA, CHG y CNL, motoveleros (TMG) y cierre inmediato tras aterrizar.
+- **Replanificar en el aire.** Cono de alcance con viento, comprobación continua de la altura de seguridad y cuándo cambiar de plan antes de quedarte sin campos buenos.
 
 ---
 
-### Para quién es
+### Ejercicios reales y un formulario OACI que por fin se entiende
 
-Si preparas el examen teórico AESA SPL y quieres entender la polar, el centrado y el plan de vuelo desde su lógica operativa.
-
-Si haces circuitos locales y quieres dar el salto a la distancia con las herramientas que los pilotos de competición usan desde el primer día.
-
-Si llevas años calculando el centrado a ojo y quieres saber por qué eso puede dejar de funcionar el día que subes al pasajero equivocado.
+Los **3 ejercicios resueltos** —lastre de cabina, centrado completo y planeo final con viento de cara— y un esquema anotado del formulario OACI señalan exactamente las trampas donde suele fallar la gente tanto en examen como en el club. Cada capítulo cierra con su resumen de repaso.
 
 ---
 
-### Qué lo hace distinto
+### Para quién resulta especialmente práctico
 
-La planificación se suele enseñar como ejercicio matemático desconectado del vuelo. Aquí cada cálculo tiene detrás un escenario que lo hace necesario.
+Para alumnos que preparan Planificación y Rendimiento en AESA, para pilotos locales que se estrenan en vuelo de distancia y para cualquiera que quiera tener claras las reglas vigentes del plan de vuelo en España (FPMZ, AFIL y cierre).
 
-El centrado fuera de límites no es un error administrativo: es lo que puede hacer irrecuperable una barrena a doscientos metros. Una velocidad de crucero subóptima no es una molestia: en un vuelo de 500 km es la diferencia entre cruzar la línea o aterrizar fuera. Y el plan de vuelo no es papeleo: es el único registro que le dice a SAR por dónde empezar.
-
-Los recuadros de **Seguridad** y **Regla de oro** recogen los atajos de cálculo mental que no figuran en ningún manual de performance y que se aplican en cada vuelo de distancia.
-
-**Syllabus:** EASA AMC1 SFCL.130 — Planificación y Rendimiento (PLN)
-**Formato:** PDF · HTML · EPUB
-**Licencia:** CC BY-SA 4.0
+**Ficha técnica**
+- **Syllabus:** EASA `AMC1 SFCL.130` — Planificación y Rendimiento de Vuelo (PLN)
+- **Extensión:** 5 capítulos · 10 figuras · 3 ejercicios resueltos · glosario de 14 términos
+- **Examen en España (AESA, AltMoC FOR-EFT-DT01):** 12 preguntas · 24 minutos · 9 aciertos (75 %) *(agrupable con 05, 06 y 08: 48 preguntas en 96 minutos, aprobando cada una por separado)*
+- **Formatos:** PDF · EPUB · HTML (VuelaLibre.net) · Markdown para RAG · Mazos Anki
+- **Licencia:** CC BY-SA 4.0 (descarga libre y gratuita)
 
 ---
 
 ## Texto de contraportada
 
-*(~120 palabras. Para imprimir en la contraportada del PDF encuadernado o en la página de presentación del EPUB.)*
+*(~115 palabras. Para la contracubierta del PDF encuadernado o la presentación del EPUB.)*
 
 ---
 
 **Tema 7 de 9 del examen teórico para la obtención de la licencia EASA de Piloto de Planeadores (SPL)**
 
-Lo que separa al piloto que cierra un vuelo de distancia del que acaba en el campo de un granjero no siempre es la técnica. Muchas veces son las cuentas que se hicieron, o que se dejaron sin hacer, en tierra: la polar que nadie consultó, el centrado calculado a ojo, el plan de vuelo que quedó sin cerrar tras el aterrizaje fuera.
+Cerrar una travesía o acabar eligiendo un campo a última hora depende muchas veces de cuentas hechas en tierra: el centrado comprobado con lápiz, la polar leída con cabeza, la velocidad elegida frente al viento y un plan de vuelo bien rellenado y cerrado al tomar tierra.
 
-Cinco capítulos transforman la polar, el MacCready, la masa y el plan de vuelo OACI en criterio de vuelo real.
+Cinco capítulos convierten esos cálculos en herramientas de cabina: masa y centro de gravedad, polar y teoría de MacCready, planificación de tareas, plan de vuelo OACI actualizado al AIP España (FPMZ, AFIL, DLA/CHG/CNL y aviso de llegada) y replanificación en vuelo.
 
-Los mejores pilotos de distancia no improvisan. Calculan.
+Cuentas claras y normativa vigente para volar más lejos sin apurar el margen.
 
 ---
 
 ## Taglines alternativos
 
-- *«Polar, MacCready, masa y centrado: las herramientas que separan el vuelo local del vuelo de distancia.»*
-- *«El anillo MacCready no es un truco de competición. Es cómo se le saca el máximo a cualquier planeador cualquier día.»*
-- *«Calcular el centrado antes del lanzamiento no es burocracia. Es la diferencia entre una barrena recuperable y una que no lo es.»*
-- *«El piloto que conoce su polar vuela más lejos, más rápido y con más margen.»*
+- *«Centrado, polar, MacCready y plan de vuelo OACI en cinco capítulos claros y actualizados al AIP España.»*
+- *«Deja de calcular el centrado a ojo y rellena un plan de vuelo OACI sin dudas en la casilla 19.»*
+- *«Las cuentas que separan el vuelo local de una travesía planificada con margen.»*
+- *«Planificación y Rendimiento de la SPL, con ejercicios resueltos y descarga libre.»*
 
 ---
 

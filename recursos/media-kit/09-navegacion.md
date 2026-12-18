@@ -4,86 +4,72 @@
 
 ## Blurb corto (redes sociales / catálogo)
 
-> Un planeador no puede desviarse del recorrido y «esperar a ver». Navegar sin motor es planificar con margen, ejecutar con precisión y replantear antes de que el margen se acabe.
+> En un planeador no puedes hacer una espera mientras buscas dónde estás en el mapa. Cada minuto de duda te cuesta altura que igual ya no recuperas.
 
-El **Libro 9 de Navegación** del Manual SPL enseña a leer una carta aeronáutica, calcular el rumbo con viento, navegar por estima y usar el GNSS sin convertirlo en una muleta que falla en el peor momento.
+El **Libro 9 de Navegación** del Manual SPL prepara el examen más largo de la licencia (20 preguntas en 75 minutos) y tus primeras travesías en España: cartas VFR de ENAIRE, brújula, triángulo de velocidades, GNSS, ICARO y **20 ejercicios resueltos paso a paso**. Descarga libre (CC BY-SA 4.0).
 
 ---
 
 ## Descripción larga (web / tienda / plataforma e-learning)
 
-### El piloto de vela que no navega bien aterriza donde puede, no donde quiere.
+### Veinte ejercicios resueltos para dominar el examen y volar distancia
 
-En un avión de motor, un error de navegación tiene arreglo: más combustible, más potencia, más tiempo para corregir. En un planeador no. La altura que llevas es la única que vas a tener hasta la siguiente ascendente. Si no sabes dónde estás, tampoco sabes qué terreno tienes delante, qué espacio aéreo vas a cruzar ni si el alternativo te queda dentro del alcance.
+Navegación va por libre en el examen de AESA: 20 preguntas, 75 minutos y mucho cálculo. También es la asignatura que convierte a un piloto de circuito local en alguien capaz de cruzar la Meseta o una sierra sin invadir un TMA ni quedarse sin campo alcanzable.
 
-Navegar en vuelo a vela combina cartografía clásica y tecnología, estimación mental rápida y planificación detallada en tierra. Quien domina las dos tiene opciones. Quien domina solo una depende de que la otra no falle.
+Este noveno volumen recorre los siete capítulos del programa EASA (`AMC1 SFCL.130`) trabajando con cartas y herramientas reales de España —ENAIRE, ICARO, Insignia VFR, AEMET y variación magnética actual— y resolviendo **20 ejercicios prácticos** de principio a fin.
 
-Siete capítulos del syllabus EASA AMC1 SFCL.130, con ejercicios de cálculo reales y cartas anotadas.
+**Qué vas a entrenar en estos 7 capítulos:**
 
-**Lo que encontrarás dentro:**
-
-- **Fundamentos de navegación.** Latitud y longitud, y por qué un minuto de latitud equivale a una milla náutica: no es casualidad, la milla se definió así y hoy vale 1852 m exactos. Eso te deja medir distancias directamente sobre los meridianos de la carta. Ortodrómica y loxodrómica, y por qué a las distancias del vuelo a vela la diferencia da igual. El tiempo UTC, y por qué METAR, NOTAM y planes de vuelo van en Zulú.
-
-- **Magnetismo y brújulas.** Norte verdadero, norte magnético y norte de la brújula. La declinación en España y cómo varía por zonas. La desviación y la tabla de corrección que debe estar en cabina. Y por qué la brújula sigue siendo el respaldo cuando el GNSS se cae.
-
-- **Cartas aeronáuticas.** Las proyecciones, y la serie VFR 1:500.000 de ENAIRE como referencia en España: cómo se traducen los centímetros del papel a kilómetros y millas del terreno. La simbología de espacios aéreos, obstáculos, frecuencias y altitudes mínimas. Y la lectura del relieve, que permite identificar valles termalmente activos desde la mesa.
-
-- **Navegación por estima.** Velocidad, rumbo y tiempo, y cómo se combinan para calcular la posición sin depender de nada externo. La corrección de viento con el triángulo de velocidades, que conviene resolver en menos de dos minutos. Y la estimación del punto de viraje alcanzable con la altura que tienes.
-
-- **Navegación en vuelo.** Comprobación de posición en ruta: los checkpoints que cuadran con la carta y los que no, y qué hacer con los segundos. Cómo se gestiona la incertidumbre cuando cae la visibilidad y desaparecen las referencias. Y el procedimiento cuando brújula y GNSS discrepan.
-
-- **GNSS: ventajas y límites.** El GPS como herramienta: precisión, requisitos legales de uso y limitaciones que hay que conocer antes de confiarle el vuelo. Por qué los mejores pilotos de distancia lo usan para confirmar su navegación, no para sustituirla.
-
-- **ATS y servicios de información en ruta.** Cómo usar el servicio de información de vuelo (FIS) en una travesía: qué puedes pedir, cómo te identificas y por qué la frecuencia de información no es una frecuencia de emergencia ni un servicio de control.
+- **Coordenadas y hora UTC.** Latitud, longitud, por qué un minuto de latitud equivale a una milla náutica (1.852 m), ortodrómica frente a loxodrómica y paso de hora local a Zulú en la Península y Canarias sin equivocar el signo.
+- **Magnetismo y brújulas.** Norte verdadero, magnético y de brújula, variación actual en España (WMM2025), lectura de una tablilla de desvíos real y errores de viraje y aceleración al nivelar.
+- **Cartas VFR de ENAIRE.** Proyecciones, escala 1:500.000, simbología de espacio aéreo, RMZ/TMZ, puntos de notificación VFR y altitudes mínimas de área (AMA: 1.000 ft de margen general y 2.000 ft en alta montaña).
+- **Estima y triángulo de velocidades.** Diferencia clara entre trayectoria verdadera (TC) y rumbo verdadero (TH), corrección de deriva, regla del reloj para estimar viento y velocidad suelo en cabina y cálculo de tiempos.
+- **Navegación en vuelo y GNSS.** Referencias visuales, cono de alcance con viento, qué hacer si te desorientas, cómo funcionan EGNOS/SBAS y RAIM, riesgos de *jamming* y *spoofing*, y cómo usar el navegador para confirmar tu ruta sin fiarte a ciegas de la pantalla.
+- **Servicios ATS en ruta.** Dónde se consultan los NOTAM y se presenta el FPL (ICARO o la oficina ARO, no Insignia VFR), transpondedor en España (7000 en no controlado y 2000 en controlado antes de entrar en cobertura radar), mensajes DEP, DLA, CHG, CNL y ARR, AFIL excepcional (recibido al menos 10 minutos antes) y tabla de servicios por clase de espacio aéreo.
 
 ---
 
-### Para quién es
+### Aprender con lápiz, regla y casos reales
 
-Si preparas el examen teórico AESA SPL y quieres cubrir la navegación desde los fundamentos cartográficos hasta el uso operativo del GNSS.
-
-Si vuelas circuitos locales y quieres dar el salto a la distancia con las herramientas que hacen que el primer vuelo fuera del radio conocido sea gestionable y no una aventura.
-
-Si vuelas VFR en España y quieres orientarte mejor en un país de espacios aéreos complicados y orografía exigente.
+Los **20 ejercicios resueltos** abarcan casi todo lo que cae en examen y en travesía: conversiones horarias, nivelado con brújula, escalas, triángulos de viento, estima rápida frente a cálculo exacto, conos de alcance, errores de GNSS y cruces de espacio controlado. Cada capítulo remata con un resumen de repaso.
 
 ---
 
-### Qué lo hace distinto
+### A quién le viene como anillo al dedo
 
-La navegación se suele enseñar como ejercicio matemático o como una serie de pasos para el examen escrito. Aquí se enseña como lo que es: saber en todo momento dónde estás, adónde vas y qué alternativas te quedan si cambian las condiciones.
+A alumnos que preparan Navegación de AESA y necesitan practicar cuentas reales, y a pilotos que dan el salto a la distancia y quieren manejar con soltura la carta VFR de ENAIRE, la estima y el contacto con FIS.
 
-Cada técnica llega con el escenario que la hace necesaria. No «cómo se calcula el rumbo magnético», sino «cómo se calcula cuando tienes treinta segundos entre una térmica y la siguiente y el checkpoint no aparece donde debería».
-
-Los recuadros de **Seguridad** señalan los errores que han acabado en incursión en espacio restringido o en campo fuera por quedarse sin alternativas. Los de **Regla de oro**, los atajos de cálculo mental que se usan en competición.
-
-**Syllabus:** EASA AMC1 SFCL.130 — Navegación (NAV)
-**Formato:** PDF · HTML · EPUB
-**Licencia:** CC BY-SA 4.0
+**Ficha técnica**
+- **Syllabus:** EASA `AMC1 SFCL.130` — Navegación (NAV)
+- **Extensión:** 7 capítulos · 14 figuras · 20 ejercicios resueltos · glosario de 66 términos
+- **Examen en España (AESA, AltMoC FOR-EFT-DT01):** 20 preguntas · 75 minutos · 15 aciertos (75 %)
+- **Formatos:** PDF · EPUB · HTML (VuelaLibre.net) · Markdown para RAG · Mazos Anki
+- **Licencia:** CC BY-SA 4.0 (descarga libre y gratuita)
 
 ---
 
 ## Texto de contraportada
 
-*(~120 palabras. Para imprimir en la contraportada del PDF encuadernado o en la página de presentación del EPUB.)*
+*(~115 palabras. Para la contracubierta del PDF encuadernado o la presentación del EPUB.)*
 
 ---
 
 **Tema 9 de 9 del examen teórico para la obtención de la licencia EASA de Piloto de Planeadores (SPL)**
 
-Un planeador no pide más altura cuando la estima salió torcida. No puede aguardar si no tiene clara su posición. Y no le sobra margen para el «más o menos» el día que la térmica no entra y el alternativo queda al filo del alcance.
+Un planeador no puede dar vueltas esperando mientras aclara dónde está ni tirar de motor para rodear un espacio aéreo que no había previsto. Navegar sin motor exige saber dónde estás y hasta dónde llegas con la altura que te queda.
 
-Siete capítulos van del sistema de coordenadas a los servicios ATS en ruta, pasando por la cartografía, la brújula, la estima y el GPS: lo que hace falta para saber siempre dónde estás y dónde vas a estar.
+Siete capítulos y veinte ejercicios resueltos recorren paso a paso las coordenadas y la hora UTC, la brújula con la variación magnética actual en España, las cartas VFR de ENAIRE, el triángulo de velocidades, el cono de alcance, el GNSS y el uso práctico de los servicios ATS, ICARO y el transpondedor.
 
-La navegación en vuelo a vela no es saber dónde estás. Es saber siempre dónde estarás.
+Navegación visual y de travesía entrenada para el examen más largo de la SPL y para la cabina.
 
 ---
 
 ## Taglines alternativos
 
-- *«Carta, brújula, estima y GNSS: las cuatro herramientas que hay que dominar antes del primer vuelo de distancia.»*
-- *«En un planeador, perder la orientación no es un contratiempo menor. Este libro te da con qué evitarlo.»*
-- *«Triángulo de velocidades, declinación magnética y lectura del espacio aéreo: navegación práctica para quien vuela sin motor.»*
-- *«El GPS puede fallar. La brújula, el reloj y la carta, no. Este libro te enseña a usarlos.»*
+- *«Veinte ejercicios resueltos para aprobar Navegación de AESA (20 preguntas en 75 minutos) y preparar tus primeras travesías.»*
+- *«Cartas VFR de ENAIRE, brújula, triángulo de velocidades, GNSS e ICARO en siete capítulos prácticos.»*
+- *«De la hora UTC al cono de alcance con viento: navegación pensada para quien vuela sin motor.»*
+- *«Carta, estima y GNSS trabajando juntos para no quedarte nunca sin alternativa.»*
 
 ---
 
