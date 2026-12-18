@@ -8,12 +8,16 @@ De la edición `1.0-rc.6` de [VuelaLibre](https://vuelalibre.net/libros/planific
 * **Viento de cola (cap. 2).** El pósit anterior aconsejaba mantener la velocidad de
   máximo planeo en calma. Para llegar lo más lejos posible sobre el suelo, vuela algo
   más despacio, **sin bajar de la velocidad de mínimo descenso**.
-* **Planeo final (cap. 2).** El antiguo pósit hablaba de llegar con 200 m. En el ejercicio
-  reservas 300 m para el circuito. Con 40 km/h de viento de cara llegas con 200 m,
-  así que **te faltan 100 m**. Los 300 m son un ejemplo.
-* **Plan de vuelo (cap. 4).** En clase E, comprueba si la ruta atraviesa una zona de
-  presentación obligatoria de plan de vuelo (FPMZ). En la casilla 19, **tacha los equipos
-  que no llevas**. Tras aterrizar, avisa de la llegada cuanto antes.
+* **Planeo final (cap. 2).** El antiguo pósit hablaba de llegar con 200 m, y el ejercicio
+  de planeo final con viento (ahora en cap. 2) concluía mal: si reservas 300 m para el
+  circuito y con 40 km/h de viento de cara llegas con 200 m, **te faltan 100 m** respecto
+  a tu altura de seguridad. Los 300 m son un ejemplo.
+* **Plan de vuelo (cap. 4).** Descarta los «30 minutos» en aeródromos no H24 y las
+  «12 millas de la costa» de la edición anterior: el plazo de **60 minutos** aplica
+  también al cruce de fronteras y, en clase E, comprueba si cruzas una zona de presentación
+  obligatoria de plan de vuelo (FPMZ). En la casilla 19, **tacha los equipos que no llevas**.
+  Tras aterrizar, avisa de la llegada cuanto antes: **no hay 30 minutos de cortesía**
+  (a los 30 minutos sin noticias se declara la fase de incertidumbre).
 * **Plan presentado en vuelo (AFIL, cap. 4).** En España se reserva para casos
   excepcionales. El antiguo pósit decía «con antelación suficiente». La dependencia
   ATS debe recibirlo **al menos 10 minutos antes** de la hora prevista
@@ -21,8 +25,8 @@ De la edición `1.0-rc.6` de [VuelaLibre](https://vuelalibre.net/libros/planific
   aplica a las áreas y rutas con servicio de asesoramiento.
 
 **Examen en España** · El apéndice recoge el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
-Son **12 preguntas en 24 minutos**. Si se agrupan las asignaturas 05 a 08, son
-**48 preguntas en 96 minutos**. Cada asignatura se aprueba por separado.
+Son **12 preguntas en 24 minutos** y apruebas con **9 aciertos**. Si se agrupan las
+asignaturas 05 a 08, son **48 preguntas en 96 minutos**; cada asignatura se aprueba por separado.
 
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.

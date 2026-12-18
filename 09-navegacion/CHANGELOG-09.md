@@ -20,15 +20,18 @@ De la edición `1.0-rc.2` de [VuelaLibre](https://vuelalibre.net/libros/navegaci
 * **Antes de volar (cap. 7).** Para obtener el boletín de NOTAM y presentar el plan
   de vuelo, usa **ICARO** o acude a la oficina ARO. En Insignia VFR puedes consultar
   la ruta sobre la carta.
-* **Transpondedor (cap. 7).** El pósit decía «En VFR pon 7000». En España, al entrar
+* **Transpondedor (cap. 7).** El pósit decía «En VFR pon 7000». En España, antes de entrar
   en cobertura de radar secundario sin instrucciones del control, selecciona **7000
   en vuelo no controlado** y **2000 en vuelo controlado**. Conserva el código que
   te asigne el control hasta que te indiquen lo contrario.
-* **Plan presentado en vuelo (AFIL, cap. 7).** Si prevés cruzar una aerovía a las
-  12:20 UTC, ATS debe haber recibido el plan **a las 12:10 UTC como muy tarde**.
+* **Plan presentado en vuelo (AFIL, cap. 7).** En España se reserva para casos
+  excepcionales. La dependencia ATS debe recibirlo **al menos 10 minutos antes**
+  de la hora prevista de entrada en un área de control o de cruce de una aerovía
+  (y lo mismo para áreas y rutas con servicio de asesoramiento).
 
-**Examen en España** · Navegación se examina por separado. Tienes **75 minutos para
-20 preguntas** y apruebas con **15 aciertos** ([AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6)).
+**Examen en España** · Navegación se examina por separado. Son **20 preguntas en
+75 minutos** ([AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6))
+y apruebas con **15 aciertos**.
 
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.

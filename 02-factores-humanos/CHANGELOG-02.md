@@ -15,7 +15,8 @@ De la edición `1.0-rc.17` de [VuelaLibre](https://vuelalibre.net/libros/factore
   fuerzas G (cap. 2), los seis pasos de DECIDE y las 3 P (cap. 3) y la ley de Henry (cap. 4).
 
 **Examen en España** · El apéndice anterior indicaba 10 preguntas en 20 minutos. Se corrige a
-**12 preguntas en 24 minutos** según el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
+**12 preguntas en 24 minutos** según el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6)
+y apruebas con **9 aciertos**.
 
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.

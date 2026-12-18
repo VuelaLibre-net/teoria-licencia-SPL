@@ -8,8 +8,9 @@ De la edición `1.0-rc.11` de [VuelaLibre](https://vuelalibre.net/libros/princip
 * **Barrena (cap. 6).** El pósit anterior empezaba por el pedal contrario. En la salida
   estándar, comprueba antes que los **alerones están centrados**. Tras pisar el pedal
   contrario, adelanta progresivamente la palanca. **Centra los pedales al cesar la
-  autorrotación**, aunque sigas virando. Tampoco puedes contar con perder 50–100 m
-  en cada vuelta.
+  autorrotación**, aunque sigas virando. La altura perdida no es fija (no des por buenos
+  50–100 m por vuelta): depende del planeador, del centrado y del desarrollo de la
+  barrena, y sigues perdiendo altura al recoger.
 * **Picado en espiral (cap. 7).** Si estás tirando, **afloja, nivela las alas y recoge**
   con suavidad y sin demora. El pósit anterior recomendaba sacar los aerofrenos cerca
   de la V<sub>NE</sub>. Esa indicación por sí sola no basta para decidirlo. Tanto en
@@ -24,8 +25,8 @@ De la edición `1.0-rc.11` de [VuelaLibre](https://vuelalibre.net/libros/princip
   Vacía el lastre antes de aterrizar salvo que el manual de vuelo permita otra cosa.
 
 **Examen en España** · El apéndice incorpora el formato del [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
-Son **12 preguntas en 24 minutos**. Si se agrupan las asignaturas 05 a 08, son **48 preguntas
-en 96 minutos**. Cada asignatura se aprueba por separado.
+Son **12 preguntas en 24 minutos** y apruebas con **9 aciertos**. Si se agrupan las asignaturas
+05 a 08, son **48 preguntas en 96 minutos**; cada asignatura se aprueba por separado.
 
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.

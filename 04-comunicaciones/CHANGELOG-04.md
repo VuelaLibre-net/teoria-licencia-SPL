@@ -7,9 +7,9 @@ De la edición `1.0-rc.18` de [VuelaLibre](https://vuelalibre.net/libros/comunic
 
 * **Canales VHF (cap. 1).** En 124,400 sobraba un cero al hablar. Di «uno dos cuatro
   coma cuatro». Sólo omites las dos últimas cifras si ambas son cero. En 118,050 dices las seis.
-* **Campos sin torre (caps. 2 y 7).** El 123,500 de Air Marugán no es un canal genérico.
-  En Fuentemilanos se usa **123,400 MHz**. Repasa también el uso de 123,450 MHz en zonas
-  oceánicas y remotas.
+* **Campos sin torre (caps. 2 y 7).** 123,500 MHz no es un canal genérico para campos sin torre:
+  corresponde a campos concretos, como Air Marugán. En Fuentemilanos se usa **123,400 MHz**.
+  Repasa también el uso de 123,450 MHz en zonas oceánicas y remotas.
 * **Transpondedor (caps. 2 y 7).** Los pósits anteriores daban el 7000 por defecto
   para todo vuelo VFR. En España, si el control no te ha dado instrucciones, selecciona
   **7000 en vuelo no controlado** o **2000 en vuelo controlado** antes de entrar en
@@ -17,8 +17,8 @@ De la edición `1.0-rc.18` de [VuelaLibre](https://vuelalibre.net/libros/comunic
 * **CAVOK (cap. 4).** Puede haber rachas y turbulencia. Si la MSA más alta supera los
   5.000 ft, no puede haber nubes por debajo de esa MSA. Un CB o TCU impide el CAVOK
   a cualquier altura.
-* **VOLMET (cap. 4).** En España oirás los METAR con QNH y TREND. Consulta los SIGMET
-  y AIRMET de tu ruta antes de salir.
+* **VOLMET (cap. 4).** En España difunde los METAR con QNH y TREND, **no incluye SIGMET ni
+  AIRMET**. Consulta los avisos vigentes de tu ruta antes de salir.
 * **Fallo de radio (cap. 5).** En vuelo, los destellos verdes te indican que regreses.
   La **luz verde fija** te autoriza a aterrizar. Si falla el receptor, anuncia a qué
   hora volverás a transmitir.
@@ -27,7 +27,8 @@ De la edición `1.0-rc.18` de [VuelaLibre](https://vuelalibre.net/libros/comunic
   nivel y rumbo. Añade cuántos vais a bordo.
 
 **Examen en España** · El apéndice incorpora el formato que faltaba en la edición anterior.
-Son **12 preguntas en 24 minutos** según el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
+Son **12 preguntas en 24 minutos** según el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6)
+y apruebas con **9 aciertos**.
 
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.
