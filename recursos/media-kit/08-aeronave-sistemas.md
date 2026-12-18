@@ -4,96 +4,71 @@
 
 ## Blurb corto (redes sociales / catálogo)
 
-> El piloto que conoce su planeador por dentro no se lleva sorpresas de las que no puede recuperarse.
+> Pasar la mano por el ala en la prevuelo sólo sirve si sabes qué estás buscando: un golpe en el laminado, un pasador mal asentado o una toma estática que puede engañarte en final.
 
-El **Libro 8: Conocimientos Generales de la Aeronave, Estructura, Sistemas y Equipo de Emergencia** explica la máquina con el nivel de detalle que necesita un piloto, no un ingeniero: lo justo para saber cuándo el planeador está en condiciones de volar y cuándo no.
+El **Libro 8 de Conocimientos Generales de la Aeronave** del Manual SPL explica tu planeador con el detalle que necesita un piloto, desde la estructura y el montaje hasta los instrumentos, la documentación, el paracaídas y las balizas de 406 MHz. Gratis y libre (CC BY-SA 4.0).
 
 ---
 
 ## Descripción larga (web / tienda / plataforma e-learning)
 
-### El planeador no es una caja negra. Es una máquina que habla si sabes escucharla.
+### Entender la máquina en la que te sientas cada fin de semana
 
-Hay quien sube al planeador como quien sube a un taxi, confiando en que alguien se ha ocupado de todo. Y hay quien sabe qué está mirando en cada punto de la prevuelo, qué significa ese crujido al montar el ala y por qué el variómetro deja de decir la verdad si hay humedad en la toma estática.
+Montar un planeador, revisar sus papeles y comprobar los instrumentos antes de despegar se convierte en un gesto mecánico si no sabes cómo está construido por dentro. Cuando entiendes qué aguanta el larguero, cómo actúan las conexiones automáticas o qué ocurre si se obstruye el tubo pitot, la inspección prevuelo cobra otro sentido.
 
-La diferencia entre unos y otros no es la experiencia. Es el conocimiento.
+Este octavo volumen abarca los catorce capítulos del programa EASA (`AMC1 SFCL.130`), con la mirada de quien monta, revisa y vuela planeadores de club y privados bajo la certificación CS-22.
 
-Catorce capítulos del syllabus EASA AMC1 SFCL.130, con diagramas técnicos y el tono de quien lleva décadas montando y desmontando planeadores.
+**Recorrido por los 14 capítulos:**
 
-**Lo que encontrarás dentro:**
-
-- **Estructura y materiales.** Los compuestos del planeador moderno: fibra de vidrio, fibra de carbono y por qué el gelcoat es blanco. El larguero como columna vertebral del ala y la estructura sándwich que junta resistencia con ligereza. Los daños que no se ven, y cómo una delaminación interna compromete el ala sin dejar rastro fuera.
-
-- **Diseño, sistemas y cargas.** Los límites de factor de carga del diagrama V-n y qué ocurre al superarlos. Las cargas de diseño y los márgenes que garantiza la certificación CS-22. Por qué una turbulencia severa que pilla al planeador fuera de su envolvente puede provocar un fallo estructural que el piloto no ve venir.
-
-- **Tren de aterrizaje.** Monorrueda fijo y retráctil: mecanismo, indicadores de posición y la comprobación que nunca se omite. Los patines y lo que implican en un campo fuera. Y por qué verificar tren abajo y bloqueado en final no es manía, es procedimiento.
-
-- **Mandos de vuelo.** Alerones, profundidad, dirección y aerofrenos: mecanismos, comprobación de movilidad y recorrido en prevuelo, y qué significa que un mando vaya duro o tenga holgura. El código de colores que exige CS 22.780: azul para aerofrenos, verde para el compensador, amarillo para la suelta de remolque, rojo para la suelta de cúpula. Amarillo y rojo quedan reservados, y por eso el ojo puede fiarse de ellos. Y la verificación cruzada en biplazas, donde la secuencia importa.
-
-- **Instrumentos.** Altímetro, variómetro, anemómetro y brújula: principios, errores y las tomas de presión estática y dinámica que los alimentan. El variómetro de energía total, compensado con Venturi o antena, que ignora los palancazos y solo marca cuando es el aire el que sube.
-
-- **Sistemas de lastre de agua.** Geometría de los tanques, válvulas de vaciado y comprobación previa. Por qué no se aterriza con los tanques llenos y cuánto margen hay que dejar para vaciarlos antes de entrar a circuito.
-
-- **Baterías y sistemas eléctricos.** El planeador vuela sin motor, pero no sin electricidad: radio, transpondedor, FLARM y variómetros electrónicos dependen de la batería. Su capacidad, su mantenimiento y su sujeción, que CS 22.561 no deja al gusto de cada uno: nada de gomas elásticas ni montajes improvisados.
-
-- **El paracaídas de emergencia.** No como procedimiento (eso está en el Libro 6) sino como sistema: tipos, plegado, vida útil y revisiones obligatorias. La fecha del arnés no es una formalidad.
-
-- **Equipo de evacuación y emergencia.** Las balizas de localización: el ELT fijo, que se dispara solo con el impacto, y el PLB que llevas en el bolsillo. Por qué tienen que emitir en 406 MHz y estar registradas, y por qué las viejas de 121.5 MHz ya no las vigila ningún satélite. Los equipos de oxígeno y el kit de supervivencia que se lleva de verdad.
-
-- **Manuales y documentación técnica.** El Manual de Vuelo (AFM/POH): cómo se organiza, qué información es vinculante y cuál informativa. Las limitaciones que no se saltan ni con el mejor criterio.
-
-- **Aeronavegabilidad y mantenimiento.** Certificado de Aeronavegabilidad, ARC e inspecciones anuales. Qué puede hacer el propietario y qué exige mecánico autorizado. Y por qué una directiva de aeronavegabilidad no es una sugerencia.
+- **Estructura, cargas y tren.** Fibra de vidrio, carbono, estructura sándwich, gelcoat, larguero, cúpula y gancho de remolque. Esfuerzos, diagrama V-n, carga límite y carga última (que el ala debe soportar sin romperse), fatiga y *flutter*. Tren fijo y retráctil, suspensión, ruedas y frenos.
+- **Centrado y mandos de cabina.** Masa máxima, centro de gravedad y la diferencia entre lastre fijo (parte de la masa en vacío) y lastre desmontable de centrado. Alerones, profundidad, dirección, aerofrenos, flaps, compensador y código de colores CS 22.780 (azul, verde, amarillo y rojo).
+- **Instrumentos y montaje de la aeronave.** Anemómetro (arcos de color y triángulo amarillo), altímetro, variómetro de energía total y aviónica. Bloqueos de tomas estáticas y pitot —cae a cero con el drenaje libre, pero sube al ascender y baja al descender como un altímetro si el drenaje también se tapa—. Montaje de alas, seguros, cintado de juntas y comprobación positiva de mandos (PCC).
+- **Manuales, aeronavegabilidad y motoveleros.** Qué parte del AFM/POH es vinculante, Certificado de Aeronavegabilidad, ARC, mantenimiento y directivas de aeronavegabilidad. Motores, hélices y sistemas específicos de motoveleros.
+- **Lastre de agua, baterías, paracaídas y emergencia.** Tanques y válvulas de vaciado, baterías y su sujeción obligatoria (CS 22.561). El paracaídas como equipo —anclaje rojo de línea estática, límites de masa y velocidad, tarjeta de plegado y vida útil—, además de balizas ELT y PLB de 406 MHz, oxígeno y kit de supervivencia.
 
 ---
 
-### Para quién es
+### Explicado desde el fallo, no como un catálogo de piezas
 
-Si preparas el examen teórico AESA SPL y quieres entender cómo está construido y cómo funciona lo que pilotas.
-
-Si acabas de comprar tu primer planeador y necesitas saber qué estás mirando cuando te entregan los documentos de aeronavegabilidad.
-
-Si quieres hacer la prevuelo sabiendo de verdad qué comprueba cada punto.
+Cada sistema se cuenta por lo que pasa cuando falla y por cómo se detecta antes de despegar: qué revisar tras montar un planeador con conexiones automáticas, por qué una toma estática obstruida es una trampa en aproximación o qué fechas hay que mirar de verdad en el paracaídas. Incluye 21 figuras técnicas y resúmenes de repaso por capítulo.
 
 ---
 
-### Qué lo hace distinto
+### A quién le saca más partido
 
-Los conocimientos de aeronave se suelen presentar como catálogo de componentes. Aquí cada sistema se explica por las consecuencias de su fallo.
+A quien prepara Conocimientos Generales de la Aeronave para AESA, a pilotos que montan su planeador cada jornada de vuelo y a copropietarios o pilotos en transición a veleros con flaps, tren retráctil, lastre de agua o motor.
 
-La delaminación interna no es un concepto abstracto: es el motivo por el que no se golpea la piel del ala con la palma para «ver si suena hueco». El Pitot obturado no es un fallo menor: es el anemómetro dando cero justo cuando más falta te hace la velocidad.
-
-Los recuadros de **Seguridad** señalan los sistemas cuyo fallo tiene efecto inmediato. Los de **Airmanship** aportan el criterio del propietario que cuida su planeador como lo que es.
-
-**Syllabus:** EASA AMC1 SFCL.130 — Conocimientos Generales de la Aeronave (AGK)
-**Formato:** PDF · HTML · EPUB
-**Licencia:** CC BY-SA 4.0
+**Ficha técnica**
+- **Syllabus:** EASA `AMC1 SFCL.130` — Conocimientos Generales de la Aeronave (AGK)
+- **Extensión:** 14 capítulos · 21 figuras · glosario de 48 términos
+- **Examen en España (AESA, AltMoC FOR-EFT-DT01):** 12 preguntas · 24 minutos · 9 aciertos (75 %) *(agrupable con 05, 06 y 07: 48 preguntas en 96 minutos, aprobando cada una por separado)*
+- **Formatos:** PDF · EPUB · HTML (VuelaLibre.net) · Markdown para RAG · Mazos Anki
+- **Licencia:** CC BY-SA 4.0 (descarga libre y gratuita)
 
 ---
 
 ## Texto de contraportada
 
-*(~120 palabras. Para imprimir en la contraportada del PDF encuadernado o en la página de presentación del EPUB.)*
+*(~115 palabras. Para la contracubierta del PDF encuadernado o la presentación del EPUB.)*
 
 ---
 
 **Tema 8 de 9 del examen teórico para la obtención de la licencia EASA de Piloto de Planeadores (SPL)**
 
-Un planeador moderno de fibra de carbono es ingeniería de precisión. También es una máquina que falla de maneras concretas y predecibles cuando se descuida el mantenimiento o cuando el piloto no sabe qué tiene delante en la prevuelo.
+Un planeador moderno de materiales compuestos es una máquina precisa y, a la vez, sencilla de entender si alguien te la explica desde el hangar. Los fallos serios casi siempre dejan pistas antes: un montaje sin comprobar, una toma tapada, un ARC caducado o una batería al límite.
 
-La delaminación que el gelcoat tapa por fuera. El ARC caducado que deja cada vuelo sin cobertura legal. La batería gastada que te quita la radio justo cuando más falta hace.
+Catorce capítulos recorren la estructura, las cargas límite y última, el tren, el centrado, los mandos y sus colores CS-22, los instrumentos y bloqueos de presión, el montaje y la comprobación positiva de mandos, el AFM y la aeronavegabilidad, los motoveleros, el lastre de agua, las baterías, el paracaídas y las balizas de 406 MHz.
 
-Catorce capítulos te dan el criterio técnico para decidir cuándo el planeador está en condiciones de volar y cuándo no.
-
-El piloto que conoce su planeador por dentro no se lleva sorpresas de las que no puede recuperarse.
+Conocer tu planeador por dentro para decidir con criterio cuándo está listo para volar.
 
 ---
 
 ## Taglines alternativos
 
-- *«Estructura, sistemas e instrumentos: el conocimiento técnico que la prevuelo exige y que el examen no reemplaza.»*
-- *«De la fibra de carbono al ARC: lo que un piloto debe saber sobre la máquina que lo lleva al aire.»*
-- *«El larguero, el tren, el variómetro y el paracaídas: cómo funcionan, cómo fallan y cómo se comprueban antes de que el fallo llegue en vuelo.»*
-- *«El planeador que conoces es el planeador que controlas.»*
+- *«De los materiales compuestos y el tubo pitot al montaje y las balizas de 406 MHz: tu planeador por dentro.»*
+- *«Catorce capítulos para hacer la prevuelo sabiendo qué miras y por qué importa.»*
+- *«Estructura, instrumentos, aeronavegabilidad, paracaídas y motoveleros según CS-22 y Part-SAO.»*
+- *«El nivel técnico justo para un piloto de planeador, sin perderse en manuales de ingeniería.»*
 
 ---
 

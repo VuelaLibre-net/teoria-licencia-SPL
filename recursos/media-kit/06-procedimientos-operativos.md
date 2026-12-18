@@ -4,88 +4,72 @@
 
 ## Blurb corto (redes sociales / catálogo)
 
-> Saber volar no basta. Los pilotos que vuelven saben operar: antes del vuelo, durante, y cuando nada sale según lo previsto.
+> Si se rompe el cable del torno a cien metros o falla la suelta en pleno remolque, nadie inventa un buen procedimiento en tres segundos. O lo llevas pensado de tierra, o llegas tarde.
 
-El **Libro 6 de Procedimientos Operativos** del Manual SPL recorre cada procedimiento del vuelo sin motor, del primer chequeo prevuelo al paracaídas de emergencia que nadie quiere usar y todos deben saber desplegar.
+El **Libro 6 de Procedimientos Operativos** del Manual SPL recoge toda la operación real del vuelo sin motor: prevuelo, torno, remolque, térmicas, circuitos, campo fuera, peligros en ruta, emergencias y paracaídas. Gratis, abierto (CC BY-SA 4.0) y adaptado al examen de AESA.
 
 ---
 
 ## Descripción larga (web / tienda / plataforma e-learning)
 
-### La técnica te lleva al aire. Los procedimientos te traen de vuelta.
+### Llevar las respuestas ensayadas antes de cerrar la cúpula
 
-Se puede tener una mano impecable en los mandos y aun así encontrarse sin protocolo. Un lanzamiento a torno que no progresa. Un campo fuera que desde el suelo no habías visto. Una emergencia a trescientos metros, donde cada segundo con el plan equivocado recorta opciones.
+Una mano fina en los mandos ayuda, pero el día que el remolcador no puede soltar, entra lluvia engelante o un campo fuera resulta más corto de lo que parecía desde 500 metros, manda el procedimiento. Tener la secuencia clara antes de despegar libera la cabeza justo cuando el tiempo corre más deprisa.
 
-Los procedimientos existen para que en esos momentos el cerebro no tenga que inventar nada. Para que la secuencia correcta esté grabada antes de que la adrenalina tome el mando.
+Este sexto volumen recorre los ocho capítulos del syllabus EASA (`AMC1 SFCL.130`), uniendo las reglas de Part-SAO con el oficio real de aeródromo, escuela y travesía.
 
-Ocho capítulos del syllabus EASA AMC1 SFCL.130, con el rigor de un manual de vuelo y el tono de quien ha visto de cerca lo que pasa cuando el procedimiento se salta.
+**Qué trabaja cada bloque:**
 
-**Lo que encontrarás dentro:**
-
-- **Requisitos generales y documentación.** Qué documentos van contigo en cabina y cuáles pueden quedarse en el aeródromo. El chequeo IMSAFE como primer procedimiento del día. Y la responsabilidad del PIC, que no se delega: si el planeador no está en condiciones, o no lo estás tú, la decisión de no volar es tuya.
-
-- **Métodos de lanzamiento.** El remolque por avión: señales, posiciones alta y baja, maniobra de desenganche y qué hacer si el remolcador no responde. El lanzamiento por torno: fases, velocidad de ascenso y el protocolo del lanzamiento incompleto a baja altura. Y el autolanzamiento en motoveleros, con el par de cabeceo del motor sobre mástil y los 300 m de altura de seguridad para arrancar en vuelo.
-
-- **Técnicas de planeo.** Vuelo térmico: cómo centrar, cuándo cambiar de ascendente y cuándo asumir que el día no da lo que prometía. Vuelo de onda: las señales que la identifican, las altitudes de trabajo y el rotor bajo la lenticular. Vuelo de ladera: las reglas de prioridad que evitan colisiones contra la pared.
-
-- **Circuito y aterrizaje.** Geometría del circuito, puntos de reporte y alturas de seguridad. La final: gestión de aerofrenos, velocidad de referencia y corrección de viento. Campo corto, viento cruzado, y qué hacer cuando el punto de toma no cae donde esperabas.
-
-- **Aterrizaje fuera de campo.** Seleccionar el campo desde el aire: los factores que lo hacen apto y los que matan a quien no los comprueba. La aproximación a un terreno desconocido. El briefing al pasajero cuando la toma va a ser fuera.
-
-- **Procedimientos especiales y peligros.** Espacio aéreo restringido. Operación en aeródromos sin servicio de información. Los riesgos del vuelo próximo y las separaciones mínimas en competición.
-
-- **Procedimientos de emergencia.** El motor en motoveleros. Fuego en vuelo y evacuación de cabina. Fallo del tren y toma sobre fuselaje. Incapacitación del piloto y qué puede hacer un pasajero que no vuela. Balizas ELT y PLB de 406 MHz: cuándo se activan y cuándo no.
-
-- **El paracaídas de emergencia.** Cuándo se usa, y por qué esperar de más es el error habitual. La secuencia de salida de cabina. La apertura. Y los escenarios para los que existe: colisión en vuelo y desestructuración de la aeronave.
+- **Prevuelo y requisitos generales.** Qué papeles van a bordo, responsabilidad del piloto, lista IMSAFE (quedarse en tierra ante cualquier punto desfavorable) y qué exige Part-SFCL para llevar pasajeros.
+- **Torno, remolque por avión y autolanzamiento.** Velocidades en torno, rotura de cable y por qué nunca se vuelve a pista por debajo de determinados metros («la maniobra imposible»). Remolque alto y bajo, *boxing the wake*, señales visuales y fallo de suelta —situándote bajo y a la izquierda del remolcador, jamás por encima—. Arranque seguro en vuelo en motoveleros.
+- **Térmica, ladera y onda.** Centrado de térmicas según Reichmann (abrir el viraje cuando mejora el ascenso y cerrarlo cuando empeora), convivencia en ascendente, prioridades de ladera y precauciones de onda.
+- **Circuito, aterrizaje y campo fuera.** Chequeos FUSTALL y WULF, manejo continuo de aerofrenos, corrección de velocidad por viento y factor de racha sin contar dos veces el viento medio (siempre bajo el criterio del AFM o del club), resbale lateral y escalera de campo fuera (600, 450 y 300 m) para elegir y preparar una toma en terreno desconocido.
+- **Peligros especiales y emergencias.** Vigilancia exterior y FLARM, aves, estelas turbulentas de aviones y helicópteros, engelamiento, viento cruzado, montaña, tráfico mixto, vuelo en nube y amerizaje. Emergencias de tren, fuego, lastre asimétrico, *flutter* (reducir velocidad; aerofrenos según el AFM) y uso de balizas ELT/PLB de 406 MHz.
+- **Paracaídas de emergencia.** Cuándo abandonar el planeador, cómo salir soltando los cinturones del velero sin tocar el arnés del paracaídas y cómo afrontar la apertura sin fiarte de cifras rígidas: prevalecen siempre el manual de tu equipo y lo practicado con tu instructor.
 
 ---
 
-### Para quién es
+### El porqué detrás de cada lista
 
-Si preparas el examen teórico AESA SPL y quieres entender la lógica que hay detrás de cada procedimiento, no memorizar pasos sueltos.
-
-Si estás pasando del vuelo local al vuelo de distancia y necesitas consolidar campo fuera y planificación de alternativas.
-
-Si eres instructor y quieres un referente actualizado del syllabus operativo para montar tus briefings de tierra.
+Las listas de memoria se olvidan bajo estrés; los procedimientos que entiendes se quedan. Aquí cada paso viene con su razón física y operativa, acompañado de 19 figuras, 3 ejercicios resueltos, recuadros de **Seguridad**, **Normativa**, **Airmanship** y **Regla de oro**, y un resumen rápido al final de cada capítulo.
 
 ---
 
-### Qué lo hace distinto
+### Cuándo merece la pena tenerlo a mano
 
-Los manuales de procedimientos suelen ser listas de pasos sin contexto. Aquí cada procedimiento viene con su porqué: por qué la velocidad óptima en torno no es la máxima que aguanta el cable sino la que maximiza la altura alcanzada; por qué el campo fuera se elige con dos alternativas y nunca con una; por qué el paracaídas se despliega a una altura a la que todavía parece que no hace falta.
+Tanto si preparas Procedimientos Operativos para AESA como si das el salto del vuelo local a tus primeras travesías —o eres instructor y buscas un material claro y actualizado a Part-SAO para tus briefings en tierra—.
 
-Los recuadros de **Seguridad** marcan los puntos donde desviarse tiene consecuencias medidas en accidentes reales. Los de **Airmanship** aportan el criterio que la normativa no puede codificar.
-
-**Syllabus:** EASA AMC1 SFCL.130 — Procedimientos Operativos (OPS)
-**Formato:** PDF · HTML · EPUB
-**Licencia:** CC BY-SA 4.0
+**Ficha técnica**
+- **Syllabus:** EASA `AMC1 SFCL.130` — Procedimientos Operativos (OPS)
+- **Extensión:** 8 capítulos · 19 figuras · 3 ejercicios resueltos · glosario de 34 términos
+- **Examen en España (AESA, AltMoC FOR-EFT-DT01):** 12 preguntas · 24 minutos · 9 aciertos (75 %) *(agrupable con 05, 07 y 08: 48 preguntas en 96 minutos, aprobando cada una por separado)*
+- **Formatos:** PDF · EPUB · HTML (VuelaLibre.net) · Markdown para RAG · Mazos Anki
+- **Licencia:** CC BY-SA 4.0 (descarga libre y gratuita)
 
 ---
 
 ## Texto de contraportada
 
-*(~120 palabras. Para imprimir en la contraportada del PDF encuadernado o en la página de presentación del EPUB.)*
+*(~115 palabras. Para la contracubierta del PDF encuadernado o la presentación del EPUB.)*
 
 ---
 
 **Tema 6 de 9 del examen teórico para la obtención de la licencia EASA de Piloto de Planeadores (SPL)**
 
-Hay vuelos que salen clavados al plan. Y hay vuelos que no.
+La mayoría de los vuelos terminan en la pista donde despegaron. El día que no ocurre —una rotura de cable en torno, una toma fuera de campo, un fallo de gancho o una emergencia en vuelo—, el buen tacto en la palanca necesita detrás un procedimiento claro y ensayado.
 
-Para esos otros (un lanzamiento que no tira, un campo fuera más corto de lo que prometía, un tren que se niega a bajar) la buena mano en los mandos no basta. Lo que salva el vuelo es el procedimiento correcto ejecutado a tiempo.
+En ocho capítulos, este manual recorre la operación real del vuelo sin motor: IMSAFE, torno, remolque y motovelero, centrado de térmicas, circuitos con viento y rachas, campo fuera, peligros en ruta (FLARM, aves, estelas, engelamiento), emergencias y abandono con paracaídas.
 
-Ocho capítulos van de la documentación previa al paracaídas de emergencia, pasando por todos los métodos de lanzamiento, las técnicas de planeo y los escenarios para los que el piloto competente llega con la respuesta preparada.
-
-La técnica te lleva al aire. Los procedimientos te traen de vuelta.
+Criterio operativo y protocolos razonados para volver siempre con margen.
 
 ---
 
 ## Taglines alternativos
 
-- *«Del lanzamiento por torno al paracaídas de emergencia: cada procedimiento del vuelo sin motor, con su razón operativa.»*
-- *«Aterrizaje fuera de campo, fallo de motor en motovelero y la emergencia que no estaba en el plan.»*
-- *«Prevuelo, circuito, campo fuera y emergencias: el manual operativo que tu instructor lleva años mandándote estudiar.»*
-- *«Los procedimientos no son burocracia. Son las decisiones que ya tomaste antes de que llegara la emergencia.»*
+- *«Torno, remolque, térmicas, campo fuera y emergencias: los procedimientos que conviene llevar pensados desde tierra.»*
+- *«Ocho capítulos de operación real en planeador, actualizados a Part-SAO y listos para el examen de AESA.»*
+- *«Del chequeo IMSAFE al paracaídas de emergencia, explicando el porqué de cada paso.»*
+- *«Volando sin motor, el mejor recurso en una emergencia es no tener que improvisarla.»*
 
 ---
 
