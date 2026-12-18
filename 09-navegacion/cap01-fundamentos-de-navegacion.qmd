@@ -154,15 +154,15 @@ O de cabeza, con la regla de los mil pies: 4.500 ft son cuatro veces y media 305
 ::: {.ejercicio}
 **Ejercicio 1.3 — La hora del ocaso.**
 
-Es **julio** y planificas un vuelo desde un aeródromo cuyo ocaso publicado en el AIP es a las **20:42 UTC**. Quieres tener el planeador en tierra **30 minutos antes** del ocaso. ¿A qué **hora local** debes haber aterrizado?
+Es **julio** y planificas un vuelo desde un aeródromo de la España peninsular cuyo ocaso publicado en el AIP es a las **19:42 UTC**. Quieres tener el planeador en tierra **30 minutos antes** del ocaso. ¿A qué **hora local** debes haber aterrizado?
 
 **Solución.** En julio, la hora local peninsular es UTC + 2, así que el ocaso local es:
 
 $$
-20{:}42 + 2{:}00 = 22{:}42 \ \mathrm{local}
+19{:}42 + 2{:}00 = 21{:}42 \ \mathrm{local}
 $$
 
-Restando el margen de 30 minutos, debes estar en tierra a las **22:12 hora local** (20:12 Z). Fíjate en que el margen se resta al final, sobre la hora ya convertida: mezclar las dos cosas en un solo paso es justo donde se cuela el error.
+Restando el margen de 30 minutos, debes estar en tierra a las **21:12 hora local** (19:12 Z). Fíjate en que el margen se resta al final, sobre la hora ya convertida: mezclar las dos cosas en un solo paso es justo donde se cuela el error.
 :::
 
 ::: {.postit}

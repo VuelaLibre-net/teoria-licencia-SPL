@@ -243,7 +243,7 @@ estado_libro = $$(v=$$($(SED_VERSION) $(1)/_quarto.yml 2>/dev/null || $(SED_VERS
 # «a: b» dejaría de ser un texto.
 nota_libro = $(call nota_libro_$(call idioma_de,$(1)),$(1))
 nota_libro_es = $$(case "$(call estado_libro,$(1))" in \
-	"Candidato de versión") echo "Revisión técnica completada por los instructores. Pueden entrar correcciones puntuales antes de la edición definitiva." ;; \
+	"Candidato de versión") echo "Revisión técnica completada, pendiente de la validación final de los instructores. Puede recibir correcciones puntuales antes de la edición definitiva." ;; \
 	"En revisión") echo "Edición pendiente de revisión técnica por más instructores. El contenido puede cambiar antes de la versión definitiva." ;; \
 	"Creando ilustraciones") echo "El texto está completo pero NO HA SIDO REVISADO y las ilustraciones aún se están elaborando." ;; \
 	"En desarrollo") echo "Texto e ilustraciones en elaboración. Contenido provisional, sujeto a cambios." ;; \
