@@ -15,9 +15,10 @@ De la edición `1.0-rc.2` de [VuelaLibre](https://vuelalibre.net/libros/aeronave
 * **Comprobación positiva de mandos (cap. 7).** El pósit la daba por obligatoria en
   todos los casos. Es obligatoria si la exige el manual de vuelo o el club. EASA la
   recomienda en la inspección diaria, incluso con conexiones automáticas.
-* **Paracaídas (cap. 13).** El pósit anterior daba 150 m sobre el terreno como mínimo
-  recomendado. Distingue la altura que pierdes al salir de la cabina de la que necesita
-  la campana para abrirse. Consulta el manual de tu paracaídas.
+* **Paracaídas (cap. 13).** El antiguo pósit recomendaba un mínimo de **150 m**.
+  La altura que necesita la campana para abrirse no incluye lo que pierdes al salir
+  de la cabina. Comprueba en el manual cuándo abrir y qué límites de masa y velocidad
+  tiene tu equipo.
 
 **Examen en España** · El apéndice recoge el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
 Son **12 preguntas en 24 minutos**. Si se agrupan las asignaturas 05 a 08, son
@@ -41,11 +42,20 @@ rompe la compilación.
 
 ## [1.0.0-rc.1] — 18 de diciembre de 2026
 
-**Qué releer:** el repaso inicial, «Carga límite y carga última» y el pósit del cap02,
-las dos entradas del glosario y la tarjeta Anki `carga-limite-y-de-rotura`.
+**Qué releer** · Repasa el cap13, su figura, el pósit y las tarjetas Anki
+`plegado-y-vida-util`, `ajuste-del-arnes` y `por-que-150-m`. En cap02 revisa
+«Carga límite y carga última», el pósit, las dos entradas del glosario y la tarjeta
+`carga-limite-y-de-rotura`.
 
 ### Corregido
 
+* **cap13, figura y Anki** — se distingue la altura de apertura de la que se pierde
+  al salir. El ejemplo de apertura manual coincide con el del Libro 6 y prescinde de
+  la cuenta de tres segundos. Se explica qué cinturones soltar y cómo comprobar
+  que la anilla queda libre.
+* **cap13 y bibliografía** — se explican los límites de masa y velocidad, la vigencia
+  del plegado y la vida útil con ejemplos de los manuales de SPEKON y Softie.
+  Se retira la afirmación de que un plegado reciente garantiza una apertura más rápida.
 * **cap02, glosario y Anki** — el ejemplo de +5,3 g aclara por qué el factor de
   seguridad no da margen para apretar el viraje. La nota explica cuándo se exigen
   los tres segundos de ensayo ([CS 22.305 de EASA](https://www.easa.europa.eu/sites/default/files/dfu/CS-22%20Amendment%202.pdf#page=47)).

@@ -11,22 +11,23 @@ titulo: "Paracaídas de emergencia"
 tarjetas:
   - id: plegado-y-vida-util
     tipo: basica
-    anverso: ¿Cada cuánto se pliega un paracaídas y cuánta vida útil tiene?
+    anverso: ¿Puede un paracaídas recién plegado estar a punto de agotar su vida útil?
     reverso: |
-      **Plegado y aireación cada 6-12 meses según fabricante, por un *rigger*
-      certificado**, y vida útil límite de 15 o 20 años, por ejemplo.
+      **Sí.** El plazo de plegado y la vida útil son distintos.
 
-      Uno plegado hace una semana se abre mucho antes que uno plegado hace un
-      año: no apures los plazos.
+      Comprueba la tarjeta de plegado y los límites del manual de tu equipo.
+      Encarga el plegado y la revisión a personal cualificado.
     etiquetas: [Regla de oro]
 
   - id: ajuste-del-arnes
     tipo: basica
-    anverso: ¿Cómo debe ir ajustado el **arnés**?
+    anverso: ¿Cómo ajustas el arnés del paracaídas y qué hebilla abres para salir del planeador en vuelo?
     reverso: |
-      **Ceñido al cuerpo, perneras apretadas y pecho cerrado.**
+      Ciñe el arnés al cuerpo y ajusta las perneras. Si lleva cinta de pecho,
+      comprueba que está bien abrochada y deja libre la anilla.
 
-      Un arnés flojo convierte el tirón de apertura en lesión.
+      **Abre la hebilla de los cinturones del planeador.** Conserva puesto
+      el arnés del paracaídas.
 
   - id: enemigos-del-paracaidas
     tipo: basica
@@ -38,12 +39,14 @@ tarjetas:
 
   - id: por-que-150-m
     tipo: basica
-    anverso: ¿Por qué el abandono se decide con unos **250-300 m AGL**, si salir y abrir suman 150-190 m?
+    anverso: ¿Por qué la altura de apertura que indica el fabricante no te dice cuándo decidir el abandono?
     reverso: |
-      **Porque 150-190 m es lo que se consume sin ningún margen: unos 100 m
-      salir de la cabina y 50-90 m desplegar la campana.**
+      **Porque antes tienes que salir de la cabina y mientras tanto pierdes
+      altura.** La cifra del manual se refiere a unas condiciones de apertura
+      concretas.
 
-      Unos 150 m son ya el umbral crítico.
+      Sigue el AFM y el manual de tu paracaídas. No hay una espera fija
+      antes de accionar la anilla.
     etiquetas: [Seguridad]
 
   - id: anclaje-linea-estatica
