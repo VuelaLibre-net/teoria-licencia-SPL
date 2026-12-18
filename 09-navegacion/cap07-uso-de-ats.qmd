@@ -132,9 +132,9 @@ Planificas un tramo de 60 km en línea recta. La carta muestra que la ruta direc
 
 **Solución.** Tres, y las tres son legítimas:
 
-1. **Pasar por debajo.** El suelo de la clase D está a 2.500 ft AMSL, así que por debajo de esa cota sigues en clase G y no necesitas autorización ni radio. Con la base a 4.000 ft tienes una ventana de trabajo, pero estrecha: quedarte por debajo de 2.500 ft AMSL limita mucho la térmica y el alcance de planeo. Comprueba en la carta la elevación del terreno antes de contar con esta opción.
-2. **Pedir autorización y cruzar.** Llamas antes de llegar al límite, pides cruce y esperas la autorización **antes** de entrar. Recibirás información de tráfico, pero no separación.
-3. **Rodear.** Mides el rodeo en la carta y decides si el tiempo extra compensa. Si el rodeo son 15 km más a 60 kt de velocidad suelo, son unos ocho minutos.
+1. **Pasar por debajo.** El suelo de la clase D está a 2.500 ft AMSL, así que por debajo de esa cota sigues en clase G y no necesitas autorización, ni radio salvo que la carta marque una RMZ. Con la base a 4.000 ft tienes una ventana de trabajo, pero estrecha: quedarte por debajo de 2.500 ft AMSL limita mucho la térmica y el alcance de planeo. Comprueba en la carta la elevación del terreno antes de contar con esta opción.
+2. **Pedir autorización y cruzar.** Llamas antes de llegar al límite, pides cruce y esperas la autorización **antes** de entrar. Recibirás información de tráfico, pero no separación. Y ojo a la franja: en clase D tienes que mantener al menos 1.000 ft por debajo de las nubes, 1.500 m de distancia horizontal a ellas y 5 km de visibilidad. Con la base a 4.000 ft y el suelo de la TMA a 2.500 ft, apenas dispones de 500 ft dentro de ella. No subas en térmica por encima de 3.000 ft, y si pierdes altura y bajas del suelo de la TMA, vuelves a la clase G: avísalo al control.
+3. **Rodear.** Mides el rodeo en la carta y decides si el tiempo extra compensa. Si el rodeo son 15 km más a 110 km/h de velocidad suelo (unos 60 kt), son unos ocho minutos.
 
 Lo que **no** es una opción es entrar sin autorización y avisar después. Y la decisión se toma en tierra, con el mapa delante, no cuando ya tienes el límite del espacio aéreo debajo del ala.
 :::
@@ -156,7 +156,7 @@ $$
 08{:}30 + 2{:}00 = \mathbf{10{:}30 \ local}
 $$
 
-Es decir, una hora antes de mover el planeador. Y si al final se retrasa la salida, el plan hay que actualizarlo con un mensaje **DLA**: un FPL con una EOBT que ya pasó no protege a nadie, y a partir de cierto margen dispara la fase de alerta.
+Es decir, una hora antes de mover el planeador. Y si al final se retrasa la salida, recuerda actualizar el plan con un mensaje **DLA**. En este vuelo VFR controlado, si la demora supera los **30 minutos** sobre la EOBT y no haces nada, el plan se cancela automáticamente. Podrías despegar creyendo que tienes un plan de vuelo vigente cuando ya no lo tienes.
 :::
 
 ::: {.postit}

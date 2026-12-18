@@ -72,9 +72,9 @@ La DOP merece un párrafo propio porque es la única de esas fuentes que cambia 
 ::: {.ejercicio}
 **Ejercicio 6.1 — Cuánto vale la geometría.**
 
-El error de medida de tu receptor sobre cada satélite es de unos **3 m**. (a) ¿Qué precisión de posición esperas con una DOP de **1,5**? (b) ¿Y volando por un valle encajonado, con una DOP de **6**? (c) ¿Qué error vertical aproximado tendrías en ese segundo caso?
+El error de medida de tu receptor sobre cada satélite es de unos **3 m**. (a) ¿Qué precisión horizontal esperas con una dilución horizontal de la precisión (**HDOP**) de **1,5**? (b) ¿Y volando por un valle encajonado, con una HDOP de **6**? (c) Si estimas que el error vertical es una vez y media el horizontal, ¿qué error vertical aproximado tendrías en ese segundo caso?
 
-**Solución.** (a) La DOP multiplica el error de medida:
+**Solución.** (a) La HDOP multiplica el error de medida:
 
 $$
 3 \times \text{1,5} = \mathbf{\text{4,5} \ m}

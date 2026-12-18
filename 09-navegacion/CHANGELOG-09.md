@@ -48,9 +48,10 @@ rompe la compilación.
 
 ## [1.0.0-rc.1] — 18 de diciembre de 2026
 
-**Qué releer:** en cap04, el cálculo del viento y los ejercicios 4.3 y 4.6. En cap07,
-el transpondedor y el AFIL. Repasa también los dos pósits, la entrada «Squawk»
-del glosario y las tarjetas Anki de ambos capítulos.
+**Qué releer:** en cap04, el cálculo del viento y los ejercicios 4.3 y 4.6. En cap07, el
+transpondedor y el AFIL. Repasa también los dos pósits, la entrada «Squawk» del glosario y
+las tarjetas Anki de ambos capítulos. Revisa además las soluciones de los ejercicios 1.3,
+3.2, 5.3, 7.1 y 7.2.
 
 ### Corregido
 
@@ -62,12 +63,35 @@ del glosario y las tarjetas Anki de ambos capítulos.
   y Reglamento de Circulación Aérea, apartado 4.6.5.3.1).
 * **cap07 y Anki** — el plazo del AFIL incluye el cruce de aerovías y los supuestos
   de asesoramiento, como en el libro 07 ([AIP España, ENR 1.10](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_es.html)).
+* **cap03** — en el ejercicio 3.2, la solución del apartado (b) acusaba al compañero de restar
+  el terreno a la AMA, cosa que no hace. Ahora explica que sus 1.100 m son altura sobre
+  el terreno de debajo, y que el margen sobre la AMA sigue siendo de 345 m.
+* **cap05** — en el ejercicio 5.3, esperar a los 600 m no deja la mitad del alcance. Con el
+  margen de llegada quedan unos 7 km de 19, poco más de un tercio.
+* **cap07** — en el ejercicio 7.1, la opción de cruzar la clase D avisa de que, con esa base de
+  nubes, sólo quedan 500 ft útiles dentro de la TMA. La de pasar por debajo recuerda que una RMZ
+  sí exige radio.
+* **cap07** — en el ejercicio 7.2, un plan sin DLA no dispara la fase de alerta: pasados 30
+  minutos sobre la EOBT se cancela solo, como ya decía el propio capítulo.
+* **cap01** — en el ejercicio 1.3, el ocaso de julio pasa de las 20:42 a las 19:42 UTC, que es lo
+  que se ve en la Península. El enunciado aclara además que el aeródromo es peninsular.
+* **cap06** — el ejercicio 6.1 trabaja con la HDOP y deja escrita la hipótesis de que el error
+  vertical es vez y media el horizontal.
 
 ### Añadido
 
 * **Registro de cambios** — el repaso compara los siete pósits y los ejercicios con
   la publicación anterior de VuelaLibre. La entrada de la primera candidata reúne
   las correcciones que ya incluía.
+
+### Cambiado
+
+* **cap02** — el ejercicio 2.1 cita la tabla de desvíos por su número, y el 2.2 deja de nombrar
+  los 320º de la solución antigua.
+* **cap04** — el ejercicio 4.4 presenta la regla del 2 % como aproximada y añade una nota: en
+  atmósfera estándar la TAS sale de unos 97 km/h, no de 99.
+* **cap05** — el ejercicio 5.1 conserva un decimal hasta el final (35,2 km), y así cuadra el
+  38 % de alcance perdido.
 
 ## [1.0.0-rc.0] — 16 de diciembre de 2026
 

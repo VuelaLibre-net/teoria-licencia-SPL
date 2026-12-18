@@ -141,7 +141,11 @@ $$
 
 Estás por encima de la AMA, con unos 345 m de sobra.
 
-(b) El error es confundir **altitud con altura**. La AMA es una altitud **AMSL**: ya incluye la elevación del terreno más el margen de seguridad. Tu compañero está restando la elevación del terreno a una cifra que ya la lleva dentro, y se está inventando margen que no existe. Con la AMA sólo se compara la lectura del altímetro puesto en QNH, y nada más.
+(b) La resta de tu compañero está bien hecha, pero responde a otra pregunta. Los 1.100 m son su **altura sobre el terreno que tiene justo debajo**. En otro punto de la misma cuadrícula puede haber un pico, una antena o un aerogenerador mucho más alto.
+
+La AMA tiene en cuenta el obstáculo más alto de toda la cuadrícula y añade un margen de seguridad. Por eso se expresa como una altitud **AMSL** y se compara directamente con la lectura del altímetro calado en QNH.
+
+Tienes 1.100 m sobre el terreno de ese punto y unos 345 m sobre la AMA. Son dos cosas distintas.
 :::
 
 ::: {.postit}
