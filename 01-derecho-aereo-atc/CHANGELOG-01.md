@@ -16,10 +16,13 @@ rompe la compilación.
 
 ## [En curso]
 
-**Qué releer:** el cap13 (incluidos el diagrama de notificación y el resumen) y la bibliografía.
+**Qué releer:** el apartado «La licencia SPL» del cap04, el cap13 (incluidos el diagrama de
+notificación y el resumen) y la bibliografía.
 
 ### Corregido
 
+* **cap04** — se aclara cuándo hace falta formación en autolanzamiento y por qué las
+  atribuciones para pilotar un motovelero de turismo (TMG) van aparte.
 * **cap13 y Anki** — en España también se avisa sin demora a la autoridad de investigación
   de los incidentes no graves (Ley 2/2024, art. 9.1, letra c). Se distingue este aviso de la
   notificación al SNS de AESA y se explica cuándo hay que hacer ambos.
