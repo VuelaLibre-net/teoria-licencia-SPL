@@ -21,8 +21,10 @@ De la edición `1.0-rc.6` de [VuelaLibre](https://vuelalibre.net/libros/procedim
   el aire más cálido puede estar por encima.
 * ***Flutter* (cap. 7).** El pósit anterior indicaba abrir los aerofrenos. Lo urgente
   es reducir la velocidad. Para usar los aerofrenos, sigue el manual de vuelo.
-* **Paracaídas (cap. 8).** El antiguo pósit daba 150 m como altura mínima. Distingue
-  la altura que pierdes al salir de la cabina de la que necesita la campana para abrirse.
+* **Paracaídas (cap. 8).** El antiguo pósit daba **150 m** como mínimo y pedía
+  **contar hasta tres**. Ninguna de las dos reglas sirve para todos los casos.
+  Repasa con tu instructor cómo salir de tu planeador y cuándo abrir tu paracaídas.
+  Al salir en vuelo, suelta los cinturones del planeador y conserva puesto el arnés del paracaídas.
 
 **Examen en España** · El apéndice recoge el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
 Son **12 preguntas en 24 minutos**. Si se agrupan las asignaturas 05 a 08, son
@@ -44,10 +46,22 @@ rompe la compilación.
 
 ## [En curso]
 
-## [1.0.0-rc.1] — 17 de diciembre de 2026
+## [1.0.0-rc.1] — 18 de diciembre de 2026
 
-**Qué releer:** el repaso inicial y, en cap03, «El centrado de la térmica», la regla de
-oro, el pósit y la tarjeta Anki `centrado-de-termica`.
+**Qué releer** · Repasa el cap08, incluida la figura de abandono, el pósit y las siete
+tarjetas Anki. En cap03, revisa «El centrado de la térmica», la regla de oro, el pósit
+y la tarjeta `centrado-de-termica`.
+
+### Corregido
+
+* **cap08, figura y Anki** — tras una colisión, que los mandos respondan puede no bastar
+  para aterrizar con seguridad. Se retiran la altura mínima general de abandono, la espera
+  fija antes de abrir y el consejo de esperar a la siguiente vuelta para salir con menos carga.
+  El ejemplo de apertura manual distingue los cinturones del planeador del arnés del paracaídas.
+* **cap08, descenso y mantenimiento** — se revisan los mandos de dirección, la toma en el
+  agua y el arrastre con viento según los manuales de SPEKON y Softie. Los cinco apoyos
+  de la caída coinciden con la lámina. Se aclara cuándo pedir una revisión aunque siga
+  vigente la tarjeta de plegado. La bibliografía recoge los manuales y la guía de la BGA.
 
 ### Añadido
 

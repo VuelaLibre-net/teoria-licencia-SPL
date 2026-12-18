@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2160" height="1440" viewBox="0 0 720 480">
+  <title>Abandono en vuelo con un paracaídas de apertura manual</title>
+  <desc>Ejemplo de secuencia. Consulta los dos manuales antes del vuelo.</desc>
+  <style>
+    text {font-family:"Libertinus Sans",sans-serif;font-size:19px;fill:#333333}
+    .head {font-size:22px;font-weight:bold;fill:#003366}
+    .n {font-size:21px;font-weight:bold;fill:white;text-anchor:middle}
+    .icon {fill:#e2eef7;stroke:#003366;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
+  </style>
+  <rect width="720" height="480" fill="white"/>
+  <path d="M25 42 V436" stroke="#7998b5" stroke-width="2"/>
+  <path d="M56 96H716 M56 192H716 M56 288H716 M56 384H716" stroke="#bdd0dd"/>
+  <g fill="#003366">
+    <circle cx="25" cy="48" r="18"/><circle cx="25" cy="144" r="18"/>
+    <circle cx="25" cy="240" r="18"/><circle cx="25" cy="336" r="18"/>
+    <circle cx="25" cy="432" r="18"/>
+  </g>
+  <g>
+    <text class="n" x="25" y="55">1</text><text class="n" x="25" y="151">2</text>
+    <text class="n" x="25" y="247">3</text><text class="n" x="25" y="343">4</text>
+    <text class="n" x="25" y="439">5</text>
+  </g>
+  <g class="icon" transform="translate(55 2)">
+    <path d="M12 38Q60 -5 102 20L116 30L113 36Z"/>
+    <path d="M60 17Q76 18 80 36" fill="none"/>
+    <path d="M142 51L115 51 108 57 29 60Q0 66 8 74Q23 88 90 76L142 66" fill="white"/>
+    <path d="M47 58L76 54 84 45 93 45 89 57M63 77L136 65" fill="none"/>
+    <path d="M33 59L109 56" stroke-width="4"/>
+    <path d="M125 36V12M119 18L125 12 131 18" fill="none"/>
+  </g>
+  <text class="head" x="214" y="40">Desprende la cúpula</text>
+  <text x="214" y="68">Sigue el manual de vuelo del planeador.</text>
+  <g class="icon" transform="translate(57 104)">
+    <path d="M13 11L26 4 57 45 45 54Z M127 11L114 4 83 45 95 54Z M7 64L4 49 48 39 52 54Z M133 64L136 49 92 39 88 54Z" fill="#597d9e"/>
+    <path d="M53 37H74V54H53Z M83 39H98V52H83Z" fill="white"/>
+    <circle cx="54" cy="45" r="20" fill="#fff"/><circle cx="54" cy="45" r="13"/>
+    <path d="M48 51L60 39" stroke-width="5"/>
+    <path d="M78 28H103M96 22L103 28 96 34" fill="none"/>
+  </g>
+  <text class="head" x="214" y="136">Suelta los cinturones del planeador</text>
+  <text x="214" y="164">El arnés del paracaídas se queda contigo.</text>
+  <g class="icon" transform="translate(61 195)">
+    <path d="M23 45Q25 39 45 39L52 3H58L57 40 112 43 118 31H122L121 43 127 45 121 47 122 59H118L112 47 57 50 58 87H52L45 51Q25 51 23 45Z"/>
+    <ellipse cx="36" cy="45" rx="7" ry="2.5" fill="#003366"/>
+    <path d="M24 28L5 12M6 23L5 12 16 11" fill="none" stroke-width="3"/>
+  </g>
+  <text class="head" x="214" y="232">Sal de la cabina</text>
+  <text x="214" y="260">Aléjate del fuselaje y de la cola.</text>
+  <g class="icon" transform="translate(60 292)">
+    <path d="M40 6L23 80 56 80 73 6" fill="#597d9e"/>
+    <path d="M38 10L32 36 65 43 71 17Z" fill="white"/>
+    <path d="M58 31L93 12Q118 47 82 72L55 52Z" stroke="#003366" stroke-width="11" fill="none"/>
+    <path d="M58 31L93 12Q118 47 82 72L55 52Z" stroke="#cc0000" stroke-width="6" fill="none"/>
+    <path d="M37 18L67 25 57 62 29 55Z" fill="#e2eef7"/>
+  </g>
+  <text class="head" x="214" y="328">Acciona la anilla</text>
+  <text x="214" y="356">Sigue las indicaciones del manual del paracaídas.</text>
+  <g class="icon" transform="translate(72 388)">
+    <path d="M6 38Q55 -26 104 38Q92 32 80 38Q68 32 55 38Q43 32 30 38Q18 32 6 38Z"/>
+    <path d="M6 38Q55 -26 104 38Q96 33 90 35Q55 -14 20 35Q13 33 6 38Z" fill="#003366"/>
+    <path d="M30 38Q35 8 55 6Q75 8 80 38M55 6V38M6 38L49 71 30 38M55 38L49 71M55 38L61 71 80 38M61 71L104 38" fill="none" stroke-width="1.6"/>
+    <path d="M49 71V78M61 71V78M49 78Q55 86 61 78" stroke-width="4" fill="none"/>
+  </g>
+  <text class="head" x="214" y="424">Campana desplegada</text>
+  <text x="214" y="452">Localiza los obstáculos y prepara la toma de tierra.</text>
+</svg>

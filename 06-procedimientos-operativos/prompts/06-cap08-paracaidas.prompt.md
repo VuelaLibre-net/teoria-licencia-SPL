@@ -8,10 +8,10 @@ herramienta:
   nombre: Importación local
   version: ''
 fuentes:
-  - referencia: "texto de cap08-uso-y-aterrizaje-con-paracaidas-de-emergencia.qmd, «Posición de aterrizaje estándar»"
+  - referencia: "texto de cap08-uso-y-aterrizaje-con-paracaidas-de-emergencia.qmd, «La caída de aterrizaje»"
     licencia: "texto propio"
 restricciones:
-  - los cinco puntos de contacto en orden: pie, pantorrilla, muslo, cadera y hombro
+  - "Cinco apoyos por orden: antepiés, cara externa de la pantorrilla, cara externa del muslo, glúteo y dorsal ancho"
   - piernas juntas, rodillas flexionadas
   - el piloto con arnés y paracaídas
 revision:
@@ -22,24 +22,24 @@ master_editable: ""
 
 # 06-cap08-paracaidas
 
-**Qué enseña.** La toma de tierra con paracaídas de emergencia y el rodamiento en cinco puntos (PLF). Texto en `cap08-uso-y-aterrizaje-con-paracaidas-de-emergencia.qmd`, «Posición de aterrizaje estándar».
+**Qué enseña.** La lámina muestra los cinco apoyos de la caída de aterrizaje (PLF) del capítulo 8.
 
-**Estado.** Marcada con `.corregir` el 14 de diciembre de 2026 (auditoría dic. 2026, PED-01, hallazgo medio). Pendiente de rehacer en el lote de ilustraciones.
+**Estado.** La lámina del 15 de diciembre sustituyó a la figura marcada para corregir. Sus rótulos coinciden con el texto revisado el 18 de diciembre. Pendiente de revisión técnica humana.
 
 ## Procedencia
 
-La figura actual entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada.
+La figura anterior entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada.
 
-## Qué falla en la figura actual
+## Qué fallaba en la figura anterior
 
 * Muestra a una persona saltando de un murete, sin arnés ni paracaídas.
 * No rotula los cinco puntos de contacto que nombra el texto.
 
-## Cómo rehacerla
+## Propuesta original de sustitución
 
 Sustituirla por un diagrama de cuatro o cinco poses del PLF, con el piloto colgado del paracaídas al principio y los cinco puntos numerados.
 
-## Prompt
+## Prompt histórico, anterior a la lámina actual
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
