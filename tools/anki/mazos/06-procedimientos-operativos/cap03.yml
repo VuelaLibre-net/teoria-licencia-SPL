@@ -11,13 +11,15 @@ titulo: "Técnicas de planeo"
 tarjetas:
   - id: centrado-de-termica
     tipo: basica
-    anverso: Al atravesar una térmica, ¿hacia dónde se vira?
+    anverso: ¿Hacia dónde viras al entrar en una térmica libre y cómo la centras con el método 3 de Reichmann?
     reverso: |
-      **Hacia el ala que sube: ahí está el núcleo.**
+      Vira **hacia el ala que se levanta**.
 
-      Una vez establecido el giro, no inviertas nunca el sentido: ajusta.
-      **Abre (aplana) el viraje cuando el ascenso mejora** y **ciérralo cuando
-      empeora**: así el círculo se desplaza hacia el núcleo.
+      Mantén el sentido de giro y fíjate en cómo cambia la tasa de ascenso.
+
+      * Si mejora, **abre el viraje**.
+      * Si empeora, **ciérralo**.
+      * Si se mantiene, **conserva la inclinación**.
     etiquetas: [Regla de oro]
 
   - id: sentido-de-giro-en-termica

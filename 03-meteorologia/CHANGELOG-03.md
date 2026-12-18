@@ -1,5 +1,28 @@
 # Registro de cambios — 03. Meteorología
 
+**Si estudiaste con la publicación anterior**
+
+De la edición `1.0-rc.19` de [VuelaLibre](https://vuelalibre.net/libros/meteorologia/)
+(21 de noviembre de 2026) a la `1.0.0-rc.1`.
+
+* **Aire saturado (cap. 3).** ¿Recuerdas que al subir se enfriaba «la mitad» que el aire
+  seco? Esa aproximación, **1,5 °C por cada 1.000 ft**, sirve cerca del suelo y con aire
+  templado. Cuando el aire ya está frío, suele enfriarse más deprisa.
+* **Lluvia engelante (caps. 5 y 9).** Si bajas en busca de aire más cálido, puedes seguir
+  bajo cero. Con lluvia engelante, la capa cálida suele estar por encima de ti. Sal de la
+  lluvia y, si no puedes, aterriza cuanto antes.
+* **METAR y TAF (cap. 10).** En algunos aeródromos el METAR sale cada hora en vez de cada
+  media hora. Si te preguntan por la validez del TAF en España, descarta las 9 horas del
+  antiguo resumen. Aquí son **24 o 30 horas**.
+* **CAVOK (cap. 10).** El resumen se quedaba en 5.000 ft. Si la altitud mínima de sector
+  (MSA) más alta supera esa cifra, no puede haber nubes por debajo de esa MSA. Un solo
+  Cb o TCU impide el CAVOK a cualquier altura.
+* **AIRMET (cap. 10).** En España, incluso en llano, el aviso va dirigido a quienes vuelan
+  **por debajo de FL150**. En el FIR de Canarias sólo cubre la **subzona Islas**.
+
+**Examen en España** · Se mantienen las **20 preguntas en 40 minutos**. El apéndice cita
+ahora el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
+
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.
 
@@ -16,7 +39,31 @@ rompe la compilación.
 
 ## [En curso]
 
-**Qué releer:** la bibliografía.
+## [1.0.0-rc.1] — 17 de diciembre de 2026
+
+**Qué releer:** METAR, CAVOK y AIRMET en el cap10 y su resumen, la entrada AIRMET del glosario
+y las tarjetas Anki `metar-vs-taf`, `codigos-fg-br-cavok` y `sigmet-airmet-nivel`.
+
+### Corregido
+
+* **cap10, glosario y Anki** — en la `1.0.0-rc.0` decíamos «hasta el FL150 en toda la FIR».
+  En España los AIRMET se emiten para vuelos por debajo de FL150 y en Canarias sólo
+  cubren la subzona Islas, según el
+  [AIP España, GEN 3.5, apartado 8.2](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_3_5_es.html).
+* **cap10 y Anki** — el resumen y las tarjetas explican cuándo hay que tomar la MSA más
+  alta como referencia para CAVOK y recogen el caso de los aeródromos que emiten un METAR
+  cada hora.
+
+### Añadido
+
+* **Registro de cambios** — al principio se resumen los puntos que conviene repasar si
+  estudiaste con la publicación anterior de VuelaLibre.
+
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026. Presta
+especial atención a los capítulos 2 a 6, 9 y 10, a las figuras de los capítulos 2, 3, 4 y 9,
+a las entradas del glosario y las tarjetas Anki que se citan abajo y a la bibliografía.
 
 ### Corregido
 
@@ -25,15 +72,6 @@ rompe la compilación.
   el Real Decreto 141/2026, el Doc 9432 de la OACI y la guía de fraseología de AESA (A-ASA-FRAS-01).
   Entre los anexos OACI más relevantes figuran ahora el 4, el 5 y el 10. La parte común es igual en
   los nueve libros (#89).
-
-## [1.0.0-rc.0] — 16 de diciembre de 2026
-
-**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los diez
-capítulos, con especial atención a cap02 a cap06, cap09 y cap10; las entradas del glosario y las
-tarjetas Anki que se citan abajo, y las figuras de cap02, cap03, cap04 y cap09.
-
-### Corregido
-
 * **cap02, cap03, cap04 y cap09, figuras** — se sustituyen cinco figuras marcadas en la auditoría
   de diciembre de 2026: el ciclo anabático y catabático (térmicas en las laderas soleadas y las
   crestas, subsidencia suave sobre el valle, sin «(LIFT)»), el Foehn (de 15 °C a 22 °C, como el

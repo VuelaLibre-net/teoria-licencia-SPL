@@ -16,10 +16,10 @@ tarjetas:
 
   - id: progresion-de-la-perdida
     tipo: basica
-    anverso: ¿Por dónde empieza la pérdida y qué consecuencia tiene?
+    anverso: ¿Qué ventaja tiene que la pérdida empiece en el encastre?
     reverso: |
-      **Empieza en el encastre y progresa hacia las puntas**, por eso los
-      alerones conservan algo de autoridad al principio.
+      Mientras la pérdida avanza hacia las puntas, **los alerones conservan
+      parte de su eficacia**.
 
   - id: avisos-de-perdida
     tipo: basica
@@ -40,65 +40,58 @@ tarjetas:
 
   - id: perdida-acelerada
     tipo: basica
-    anverso: ¿Qué es una **pérdida acelerada** y dónde es más letal?
+    anverso: ¿Cómo cambia la velocidad de pérdida en un viraje coordinado y nivelado de 60°?
     reverso: |
-      **La que ocurre con factor de carga alto**: en un viraje de 60° (2 g), la
-      velocidad de pérdida sube un 41 % y el ala puede rendirse con el morro en
-      actitud aparentemente normal.
-
-      El escenario más letal es el viraje **base-final** del circuito.
+      **Sube un 41 %** porque el factor de carga es de 2 g. Puedes entrar en
+      pérdida con el morro en una actitud aparentemente normal.
 
   - id: recuperacion-de-la-perdida
     tipo: basica
-    anverso: ¿Cuál es la única cura de una pérdida?
-    reverso: "**Palanca adelante: bajar el morro.**"
+    anverso: ¿Cómo sales de una pérdida si el morro ya apunta hacia abajo?
+    reverso: |
+      **Adelanta la palanca lo necesario para reducir el ángulo de ataque**
+      por debajo del crítico. La actitud del morro por sí sola no indica
+      si el ala sigue en pérdida.
 
   - id: no-usar-alerones-en-perdida
     tipo: basica
     anverso: ¿Por qué **no** se levanta con alerones un ala caída en pérdida?
     reverso: |
-      **Porque el alerón que baja aumenta el ángulo de ataque local de esa ala,
-      profundiza su pérdida e inicia la autorrotación.**
-
-      Palanca rigurosamente centrada en el eje lateral; para sostener las alas y
-      evitar la guiñada, **sólo pedal contrario**.
+      El alerón que baja puede **agravar la pérdida de esa ala**.
+      Reduce el ángulo de ataque y controla la guiñada según el manual de
+      vuelo de tu planeador.
     etiquetas: [Airmanship]
 
   - id: fases-de-la-barrena
     tipo: cloze
     texto: |
-      Fases de la barrena: {{c1::incipiente}} (recuperable antes de un giro),
-      {{c2::desarrollada}} (movimiento constante) y {{c3::recuperación}} (cesa
-      la rotación).
+      En la barrena, la fase {{c1::incipiente}} puede dar paso a la
+      {{c2::desarrollada}}. Al aplicar los mandos de salida comienza la
+      {{c3::recuperación}}.
     extra: |
-      Cada vuelta cuesta 50–100 m de altura. Un planeador certificado sale en
-      no más de una vuelta adicional, o vuelta y media si no está autorizado
-      para barrenas intencionadas.
+      Después de que cese la autorrotación aún pierdes altura al salir
+      del picado. La altura necesaria depende del modelo, del centrado y
+      de cuánto se haya desarrollado la barrena.
 
   - id: salida-de-barrena
     tipo: basica
-    anverso: Secuencia estándar de **salida de barrena**.
+    anverso: ¿Cuál es la secuencia estándar de salida de una **barrena desarrollada**?
     reverso: |
-      Con aerofrenos cerrados (y motor al ralentí en un motovelero):
+      **Prevalece el manual de vuelo (AFM) de tu planeador.** Reduce a
+      ralentí si procede.
 
-      1. **Alerones al centro.**
-      2. **Pie contrario** a la rotación, a fondo.
-      3. **Palanca adelante** hasta que pare el giro.
-      4. **Neutraliza el pedal** y recupera suavemente del picado con las alas
-         niveladas.
-
-      Consulta siempre el AFM de tu planeador.
+      1. Comprueba que los **alerones están centrados**.
+      2. Pisa a fondo el **pedal contrario** a la rotación.
+      3. **Adelanta progresivamente la palanca** hasta que cese la autorrotación.
+      4. **Centra los pedales** en ese momento, aunque pases a una espiral.
+         Con las alas niveladas, recoge con suavidad y sin demora.
 
   - id: base-final-escenario-letal
     tipo: basica
-    anverso: Describe el accidente más frecuente en el circuito de tráfico.
+    anverso: ¿Qué riesgo corres al meter demasiado pedal y tirar de la palanca en el viraje de base a final?
     reverso: |
-      **Viraje de base a final, a menos de 150 m**: el piloto mete pedal para
-      cuadrar la final, el morro se desvía, compensa tirando de palanca y entra
-      en pérdida asimétrica sin margen.
-
-      Volar el circuito coordinado y con margen de velocidad es lo que separa un
-      aterrizaje normal de un accidente.
+      Puedes entrar en **pérdida asimétrica** y acabar en barrena a muy poca
+      altura. Mantén el viraje coordinado y cuida la velocidad.
     etiquetas: [Seguridad]
 
 

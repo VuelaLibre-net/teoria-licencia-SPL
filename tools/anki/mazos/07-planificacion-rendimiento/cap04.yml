@@ -33,8 +33,11 @@ tarjetas:
         **60 minutos** antes de la salida.
       * Desde **aeródromo no controlado** y sólo con información y alerta:
         **antes de la salida**.
-      * En vuelo (**AFIL**): ATS tiene que recibirlo al menos **10 minutos**
-        antes de que entres en espacio controlado o cruces una aerovía.
+      * En vuelo (**AFIL**, excepcional en España), la dependencia ATS debe
+        recibirlo **al menos 10 minutos antes** de la hora prevista de entrada
+        en un área de control o de cruce de una aerovía. El plazo también se
+        aplica a la entrada en un área o al cruce de una ruta con servicio
+        de asesoramiento.
 
       *Fundamento: SERA.4001(d); AIP España, ENR 1.10.*
     etiquetas: [Normativa]
@@ -66,14 +69,14 @@ tarjetas:
 
   - id: afil
     tipo: basica
-    anverso: ¿Qué es un plan **AFIL**?
+    anverso: ¿Qué es un **AFIL**? Si prevés cruzar una aerovía a las 12:20 UTC, ¿hasta qué hora puede recibirlo la dependencia ATS?
     reverso: |
-      **Un plan de vuelo abierto por radio desde el aire**, con el servicio de
-      información de vuelo (Madrid, Sevilla, Barcelona o Canarias Información),
-      cuando no hay cobertura en tierra.
+      Es un **plan de vuelo presentado desde el aire**. En España se transmite
+      por radio en casos excepcionales. Según la zona, puedes llamar a Madrid,
+      Sevilla, Barcelona o Canarias Información.
 
-      ATS tiene que recibirlo al menos 10 minutos antes de que entres en
-      espacio controlado.
+      La dependencia ATS debe recibirlo **a las 12:10 UTC como muy tarde**,
+      al menos 10 minutos antes de la hora prevista de cruce.
 
   - id: tmg-autonomia
     tipo: basica

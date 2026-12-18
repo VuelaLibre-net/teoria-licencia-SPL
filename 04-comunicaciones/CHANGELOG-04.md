@@ -1,5 +1,34 @@
 # Registro de cambios — 04. Comunicaciones
 
+**Si estudiaste con la publicación anterior**
+
+De la edición `1.0-rc.18` de [VuelaLibre](https://vuelalibre.net/libros/comunicaciones/)
+(21 de noviembre de 2026) a la `1.0.0-rc.1`.
+
+* **Canales VHF (cap. 1).** En 124,400 sobraba un cero al hablar. Di «uno dos cuatro
+  coma cuatro». Sólo omites las dos últimas cifras si ambas son cero. En 118,050 dices las seis.
+* **Campos sin torre (caps. 2 y 7).** El 123,500 de Air Marugán no es un canal genérico.
+  En Fuentemilanos se usa **123,400 MHz**. Repasa también el uso de 123,450 MHz en zonas
+  oceánicas y remotas.
+* **Transpondedor (caps. 2 y 7).** Los pósits anteriores daban el 7000 por defecto
+  para todo vuelo VFR. En España, si el control no te ha dado instrucciones, selecciona
+  **7000 en vuelo no controlado** o **2000 en vuelo controlado** antes de entrar en
+  cobertura de radar secundario. Puedes volar en VFR en ambos casos.
+* **CAVOK (cap. 4).** Puede haber rachas y turbulencia. Si la MSA más alta supera los
+  5.000 ft, no puede haber nubes por debajo de esa MSA. Un CB o TCU impide el CAVOK
+  a cualquier altura.
+* **VOLMET (cap. 4).** En España oirás los METAR con QNH y TREND. Consulta los SIGMET
+  y AIRMET de tu ruta antes de salir.
+* **Fallo de radio (cap. 5).** En vuelo, los destellos verdes te indican que regreses.
+  La **luz verde fija** te autoriza a aterrizar. Si falla el receptor, anuncia a qué
+  hora volverás a transmitir.
+* **MAYDAY (cap. 6).** El resumen anterior adelantaba la posición. Tras identificarte,
+  el orden recomendado es decir qué te pasa y qué vas a hacer antes de dar posición,
+  nivel y rumbo. Añade cuántos vais a bordo.
+
+**Examen en España** · El apéndice incorpora el formato que faltaba en la edición anterior.
+Son **12 preguntas en 24 minutos** según el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
+
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.
 
@@ -16,7 +45,46 @@ rompe la compilación.
 
 ## [En curso]
 
-**Qué releer:** la bibliografía y una línea de cap04 (AIRMET).
+## [1.0.0-rc.1] — 18 de diciembre de 2026
+
+**Qué releer** · Repasa el cambio de frecuencia en cap02, CAVOK y VOLMET en cap04,
+la tabla de frecuencias en cap07 y el transpondedor en cap02 y cap07. Revisa también
+los tres pósits y las tarjetas Anki `no-esfumarse-de-una-frecuencia`, `cavok`,
+`frecuencias-clave`, `codigos-transpondedor-espana` y `tmz-transpondedor`.
+
+### Corregido
+
+* **cap02, cap07, glosarios y Anki** — los dos capítulos, sus pósits y la entrada
+  *Squawk* distinguen el vuelo controlado del no controlado, como en Navegación.
+  El ejemplo de Madrid Información explica por qué una llamada al FIS no cambia
+  el código. Mientras haya cobertura, conserva el último código asignado o seleccionado
+  salvo instrucción del control, según el
+  [Reglamento de Circulación Aérea, apartado 4.6.5.3.1](https://www.boe.es/buscar/act.php?id=BOE-A-2002-1097).
+  El cap07 y Anki recogen dónde es obligatorio el equipo según el
+  [AIP España, ENR 1.6, apartado 2.1](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_6_es.html).
+* **cap02, cap07 y Anki** — el ejemplo de cambio de frecuencia asignaba a Fuentemilanos
+  123,500 MHz. La Guía VFR de ENAIRE publica 123,400 MHz para
+  [Fuentemilanos](https://guiavfr.enaire.es/contenido_GuiaVFR/AD/LE_guiaVFR_LEFM.html)
+  y 123,500 MHz para [Air Marugán](https://guiavfr.enaire.es/contenido_GuiaVFR/AD/LE_guiaVFR_LEIR.html).
+  La tabla y el ejemplo de retransmisión dejan de presentar 123,500 MHz como canal genérico.
+* **cap04 y Anki** — retiramos la frase «Las mejores condiciones posibles para VFR».
+  El ejemplo del ATIS explica por qué conviene escuchar el viento aunque oigas CAVOK.
+  Se distinguen las cuatro condiciones, como en el libro de Meteorología.
+* **cap04, SIGMET y AIRMET** — dos frases aún remitían al VOLMET para consultar los
+  avisos en ruta. El apartado distingue lo que oirás en el VOLMET español de los avisos
+  que debes consultar antes del vuelo, según el
+  [AIP España, GEN 3.5, apartados 7 y 8](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_3_5_es.html).
+
+### Añadido
+
+* **Registro de cambios** — al principio se resumen los puntos que conviene repasar si
+  estudiaste con la publicación anterior de VuelaLibre.
+
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** el plan de vuelo (FPL) y las zonas de radio obligatoria (RMZ) en cap02, AIRMET
+en cap04, la entrada FPL del glosario, la bibliografía y el formato del examen según el AltMoC
+de AESA en el apéndice del programa.
 
 ### Corregido
 
@@ -26,15 +94,7 @@ rompe la compilación.
   el Real Decreto 141/2026, el Doc 9432 de la OACI y la guía de fraseología de AESA (A-ASA-FRAS-01).
   Entre los anexos OACI más relevantes figuran ahora el 4, el 5 y el 10. La parte común es igual en
   los nueve libros (#89).
-
-## [1.0.0-rc.0] — 16 de diciembre de 2026
-
-**Qué releer:** cap02, el plan de vuelo (FPL) y las zonas de radio obligatoria (RMZ); la entrada
-FPL del glosario, y el apéndice del syllabus: el formato del examen según el AltMoC de AESA.
-
-### Corregido
-
-* **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del
+* **Apéndice del syllabus, examen** — en 1.0-rc.19 daba 10 preguntas y 20 minutos, las cifras del
   `AMC1 SFCL.135(c)` de EASA. En España rige el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de
   julio de 2022: 12 preguntas y 24 minutos.
 * **cap02, el plan de vuelo (FPL)** — el servicio de control al VFR se da en clases C y D, porque la

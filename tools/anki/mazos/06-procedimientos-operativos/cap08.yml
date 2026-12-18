@@ -11,72 +11,67 @@ titulo: "Uso y aterrizaje con paracaídas de emergencia"
 tarjetas:
   - id: cuando-saltar
     tipo: basica
-    anverso: ¿Cuándo se salta en paracaídas?
+    anverso: Tras una colisión, el planeador aún responde a los mandos. ¿Basta eso para decidir quedarte dentro?
     reverso: |
-      **Sólo si el planeador es irrecuperable**: fallo estructural, colisión en
-      vuelo, fuego incontrolable o barrena irrecuperable.
+      **No. Valora si todavía puedes aterrizar con seguridad.**
 
-      Si el planeador vuela de forma controlable, quédate dentro.
+      Una cola dañada puede acabar de romperse en vuelo. También un incendio
+      incontrolable puede obligarte a salir aunque los mandos respondan.
 
   - id: altura-minima-de-salto
     tipo: basica
-    anverso: ¿Cuál es la **altura mínima** para saltar?
+    anverso: ¿Hay una altura mínima de abandono que sirva para todos los planeadores y paracaídas?
     reverso: |
-      **Decide el abandono con unos 250-300 m AGL como mínimo.**
-
-      Salir de la cabina cuesta unos 100 m en un planeador fuera de control, y
-      la campana necesita 50-90 m para abrirse. Ya fuera del planeador, por
-      debajo de 100-150 m no llega a abrirse del todo.
+      **No.** Pierdes altura mientras sales de la cabina y necesitas más
+      para que se abra la campana. Influyen la caída del planeador, el tiempo
+      que tardes en salir y las condiciones de apertura de tu equipo.
 
   - id: secuencia-de-salto
     tipo: basica
-    anverso: Secuencia de **salto** en emergencia.
+    anverso: Con un paracaídas de apertura manual, ¿qué sueltas al abandonar la cabina en vuelo y qué conservas puesto?
     reverso: |
-      * Desprender la **cúpula**, según el AFM de tu planeador.
-      * Soltar los **arneses**.
-      * **Saltar** por el lado más despejado, alejándote de la cola.
-      * Si sobra altura, contar «mil uno, mil dos, mil tres».
-      * **Tirar de la anilla** (en paracaídas manuales).
+      Sigue el AFM para desprender la cúpula y salir. **Suelta los cinturones
+      del planeador. El arnés del paracaídas se queda contigo.**
 
-      A baja altura, tira de la anilla en cuanto estés libre, sin contar.
+      Aléjate de la cola y acciona la anilla según el procedimiento de tu equipo.
 
   - id: saltar-con-g-elevadas
     tipo: basica
-    anverso: En barrena o espiral, ¿cómo se sale de la cabina con 3-4 g encima?
+    anverso: Si ya has decidido abandonar el planeador en una espiral, ¿puedes contar con que la próxima vuelta te facilite la salida?
     reverso: |
-      **Aprovechando el instante de menor carga al inicio de cada rotación para
-      empujar la cúpula y saltar.**
-
-      Actúa con decisión: cada segundo de demora es altura perdida.
+      **No.** La carga puede seguir aumentando hasta impedirte levantarte
+      del asiento. Actúa sin demora según el manual de vuelo.
     etiquetas: [Seguridad]
 
   - id: separarse-antes-de-tirar
     tipo: basica
-    anverso: ¿Por qué hay que estar separado del planeador antes de tirar de la anilla?
+    anverso: ¿Hay que contar hasta tres antes de tirar de la anilla?
     reverso: |
-      **Porque la campana puede engancharse en el estabilizador, el fuselaje o
-      las superficies de control e impedir la apertura completa.**
+      **No hay una espera fija.** La campana puede engancharse en el planeador,
+      pero algunos equipos requieren abrir en cuanto hayas salido.
+
+      Antes del vuelo, repasa con tu instructor el AFM y el manual del paracaídas.
     etiquetas: [Seguridad]
 
   - id: toma-de-tierra-en-paracaidas
     tipo: basica
-    anverso: ¿Cómo se toma tierra en paracaídas?
+    anverso: ¿Cómo preparas la toma de tierra con una campana redonda direccional?
     reverso: |
-      **Cara al viento** (si la campana es direccional, se gira tirando de las
-      bandas de las hombreras), en posición **PLF** (pies y rodillas juntos y flexionados), y
-      rodando al tocar.
+      Evita los obstáculos. Si tienes margen, oriéntate de cara al viento
+      con los mandos de tu equipo. Evita los giros bruscos cerca del suelo.
 
-      Con viento, tira de los cordones inferiores para colapsar la campana.
+      Para la **PLF**, junta pies y rodillas, flexiona un poco las rodillas
+      y rueda de costado al tocar tierra.
 
   - id: mantenimiento-del-paracaidas
     tipo: basica
-    anverso: ¿Cada cuánto se pliega e inspecciona el paracaídas, y qué lo invalida?
+    anverso: ¿Puedes usar un paracaídas que se ha mojado si la tarjeta de plegado sigue en vigor?
     reverso: |
-      **Cada 6-12 meses según fabricante, por técnico certificado.**
+      **Déjalo fuera de servicio hasta que lo revise el plegador.** Haz lo
+      mismo si ha recibido un golpe fuerte o se ha contaminado.
 
-      Nunca vueles con la tarjeta caducada, ni un solo día. Exposición a humedad
-      intensa, productos químicos (gasolina, aceites, disolventes) o impacto
-      mecánico obligan a inspección. Protégelo del UV.
+      Respeta los plazos del fabricante. Después de usarlo, hay que
+      revisarlo y volver a plegarlo.
     etiquetas: [Seguridad]
 
 

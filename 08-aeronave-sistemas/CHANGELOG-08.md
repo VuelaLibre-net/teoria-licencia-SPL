@@ -1,5 +1,29 @@
 # Registro de cambios — 08. Conocimientos Generales de la Aeronave
 
+**Si estudiaste con la publicación anterior**
+
+De la edición `1.0-rc.2` de [VuelaLibre](https://vuelalibre.net/libros/aeronave-sistemas/)
+(21 de noviembre de 2026) a la `1.0.0-rc.1`.
+
+* **Carga última (cap. 2).** El antiguo pósit la llamaba «carga de rotura».
+  El ala debe **soportar la carga última sin romperse**, aunque quede deformada.
+* **Centrado (cap. 4).** Las pesas que instalas para alcanzar la masa mínima del piloto
+  son **lastre desmontable**. El lastre fijo ya está incluido en la masa en vacío.
+* **Pitot obstruido (cap. 6).** Si la toma estática sigue libre, fíjate en el drenaje.
+  Con el drenaje libre, el anemómetro cae a cero. Si también se tapa, la indicación
+  **aumenta al subir y disminuye al bajar**, como en un altímetro.
+* **Comprobación positiva de mandos (cap. 7).** El pósit la daba por obligatoria en
+  todos los casos. Es obligatoria si la exige el manual de vuelo o el club. EASA la
+  recomienda en la inspección diaria, incluso con conexiones automáticas.
+* **Paracaídas (cap. 13).** El antiguo pósit recomendaba un mínimo de **150 m**.
+  La altura que necesita la campana para abrirse no incluye lo que pierdes al salir
+  de la cabina. Comprueba en el manual cuándo abrir y qué límites de masa y velocidad
+  tiene tu equipo.
+
+**Examen en España** · El apéndice recoge el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
+Son **12 preguntas en 24 minutos**. Si se agrupan las asignaturas 05 a 08, son
+**48 preguntas en 96 minutos**. Cada asignatura se aprueba por separado.
+
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.
 
@@ -16,7 +40,38 @@ rompe la compilación.
 
 ## [En curso]
 
-**Qué releer:** la bibliografía.
+## [1.0.0-rc.1] — 18 de diciembre de 2026
+
+**Qué releer** · Repasa el cap13, su figura, el pósit y las tarjetas Anki
+`plegado-y-vida-util`, `ajuste-del-arnes` y `por-que-150-m`. En cap02 revisa
+«Carga límite y carga última», el pósit, las dos entradas del glosario y la tarjeta
+`carga-limite-y-de-rotura`.
+
+### Corregido
+
+* **cap13, figura y Anki** — se distingue la altura de apertura de la que se pierde
+  al salir. El ejemplo de apertura manual coincide con el del Libro 6 y prescinde de
+  la cuenta de tres segundos. Se explica qué cinturones soltar y cómo comprobar
+  que la anilla queda libre.
+* **cap13 y bibliografía** — se explican los límites de masa y velocidad, la vigencia
+  del plegado y la vida útil con ejemplos de los manuales de SPEKON y Softie.
+  Se retira la afirmación de que un plegado reciente garantiza una apertura más rápida.
+* **cap02, glosario y Anki** — el ejemplo de +5,3 g aclara por qué el factor de
+  seguridad no da margen para apretar el viraje. La nota explica cuándo se exigen
+  los tres segundos de ensayo ([CS 22.305 de EASA](https://www.easa.europa.eu/sites/default/files/dfu/CS-22%20Amendment%202.pdf#page=47)).
+
+### Añadido
+
+* **Registro de cambios** — el repaso compara los catorce pósits con los de la publicación
+  anterior de VuelaLibre. La entrada de la primera candidata reúne las correcciones
+  que ya incluía y recoge una sola vez el formato del examen en España.
+
+## [1.0.0-rc.0] — 16 de diciembre de 2026
+
+**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los catorce
+capítulos, con el apartado nuevo de las ayudas a la evacuación (cap14); las entradas del glosario
+y las tarjetas Anki que se citan abajo, y las figuras rehechas.
+Revisa también la bibliografía.
 
 ### Corregido
 
@@ -25,15 +80,6 @@ rompe la compilación.
   Decreto 141/2026, el Doc 9432 de la OACI y la guía de fraseología de AESA (A-ASA-FRAS-01). Entre
   los anexos OACI más relevantes figuran ahora el 4, el 5 y el 10. La parte común es igual en los
   nueve libros (#89).
-
-## [1.0.0-rc.0] — 16 de diciembre de 2026
-
-**Qué releer:** **todo el libro**, corregido tras la auditoría de diciembre de 2026: los catorce
-capítulos, con el apartado nuevo de las ayudas a la evacuación (cap14); las entradas del glosario
-y las tarjetas Anki que se citan abajo, y las figuras rehechas.
-
-### Corregido
-
 * **cap01, cap03, cap05, cap06 y cap11, figuras** — la cabina nombra el anemómetro y pinta el
   compensador en verde; el tren pasa a ser una lámina de configuraciones con «Patín», «Patín de
   punta de ala» y «Rueda de cola fusible», y su pie ya no llama rueda de cola al patín del
@@ -59,19 +105,18 @@ y las tarjetas Anki que se citan abajo, y las figuras rehechas.
 * **cap06, anemómetro y variómetro** — el anemómetro digital sale de revisión sin cambios: el
   rótulo «60 fps» es de su propia pantalla. El variómetro pierde la subesfera con cifras
   corruptas y su escala pasa a ser completa y simétrica, de +10 a −10 m/s.
-* **Apéndice del syllabus, examen** — daba 10 preguntas y 20 minutos, las cifras del
-  `AMC1 SFCL.135(c)` de EASA. En España rige el AltMoC FOR-EFT-DT01 de AESA, en vigor desde el 1 de
-  julio de 2022: 12 preguntas y 24 minutos, y el ejercicio conjunto de las cuatro asignaturas pasa
-  de 40 preguntas en 80 minutos a 48 en 96.
+* **Apéndice del syllabus, examen** — se incorpora el formato de España según el AltMoC
+  FOR-EFT-DT01 de AESA, vigente desde el 1 de julio de 2022. Son 12 preguntas en 24 minutos
+  por asignatura y 48 en 96 minutos si se combinan las cuatro. Hallazgo SYL-03.
 * **Reconocimientos (preliminares)** — la titulación de Pedro Berlinches decía «FES(A)», una
   errata: es «FE(S)», examinador de vuelo de planeador. Común a los nueve libros. Hallazgo ED-02h
   de la auditoría del libro 02.
 * **cap14, remisión al libro 02** — «tiempo útil de conciencia», como en el libro 02. Hallazgo
   COH-03 de la auditoría del libro 02.
-* **cap02, carga última, Glosario y Anki** — decía que la carga «de rotura» es la que parte la
-  estructura. La carga última es 1,5 veces la límite, y la estructura tiene que aguantarla al
-  menos tres segundos sin romperse, aunque quede deformada: la rotura llega al superarla. Con
-  +5,3 g de límite, +7,95 g. En el glosario, el *flutter* ya no aparece sólo «al superar la
+* **cap02, carga última, Glosario y Anki** — la primera candidata sustituyó «carga de rotura»
+  por «carga última» e incorporó el ejemplo de +5,3 g y +7,95 g. La distinción entre carga
+  última y rotura se completa en la entrada de `1.0.0-rc.1`.
+  En el glosario, el *flutter* ya no aparece sólo «al superar la
   V~NE~»: holguras, masas de equilibrado alteradas o agua en las superficies pueden provocarlo
   por debajo. Hallazgo TEC-01 de la auditoría del libro 08 de diciembre de 2026.
 * **cap02 a cap06, figuras** — el diagrama V-n era una lámina de la FAA en millas por hora, con
@@ -196,9 +241,6 @@ y las tarjetas Anki que se citan abajo, y las figuras rehechas.
   del programa. Sección nueva al principio: la cúpula que se desprende limpia y el gancho Röger,
   los asideros de 200 daN, el NOAH, la salida con el planeador volcado y el paracaídas de toda
   la aeronave. El glosario gana «Gancho Röger» y «NOAH». Hallazgo SYL-01.
-* **Apéndice, examen** — formato del examen oficial: 10 preguntas en 20 minutos, o un ejercicio
-  conjunto de 40 preguntas en 80 minutos con Principios de vuelo, Procedimientos operativos y
-  Planificación y rendimiento. Hallazgo SYL-03.
 * **cap05, flaps y aerofrenos, Glosario y Anki** — los flaps no son sólo de los veleros de
   rendimiento: algunos de escuela, como el Blaník, y muchos motoveleros los llevan para
   aterrizar. Con los aerofrenos fuera, la velocidad de pérdida sube un poco. Hallazgo ED-01.

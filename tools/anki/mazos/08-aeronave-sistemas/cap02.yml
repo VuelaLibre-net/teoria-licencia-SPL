@@ -23,16 +23,12 @@ tarjetas:
 
   - id: carga-limite-y-de-rotura
     tipo: basica
-    anverso: Diferencia entre **carga límite** y **carga última**.
+    anverso: ¿Qué diferencia hay entre **carga límite** y **carga última**?
     reverso: |
-      **La límite es la máxima sin deformación permanente. La última es 1,5
-      veces la límite: la estructura debe aguantarla al menos 3 segundos sin
-      romperse, aunque quede deformada.**
+      Al retirar la **carga límite**, el ala debe **recuperar su forma**.
 
-      La rotura llega al superarla. Con +5,3 g de límite, la última es
-      +7,95 g (unos +8 g).
-
-      *Fundamento: CS 22.303 (factor 1,5) y CS 22.305 (los 3 segundos).*
+      La **carga última** suele ser 1,5 veces la límite. El ala debe soportarla
+      **sin romperse**, aunque quede deformada.
 
   - id: cinco-esfuerzos-estructurales
     tipo: cloze

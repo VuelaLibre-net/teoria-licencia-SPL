@@ -44,9 +44,9 @@ tarjetas:
     anverso: Frecuencias clave del vuelo a vela en España.
     reverso: |
       * **121,500** — emergencia internacional, escucha permanente.
-      * **122,600 / 123,375 / 123,400 / 123,500** — sub-bandas nacionales
-        (`AIP ENR 1.8-2`), muchas asignadas localmente a aeródromos (consultar
-        Guía VFR/VAC).
+      * **122,600 / 123,375 / 123,400 / 123,500** tienen asignaciones locales.
+        Fuentemilanos usa **123,400** y Air Marugán, **123,500**. Comprueba
+        el canal de cada campo en la Guía VFR o en la carta VAC.
       * **123,450** — oficialmente aire-aire en áreas oceánicas/remotas (no
         saturar en zonas locales ni usar con ATC/FIS).
 
@@ -75,6 +75,16 @@ tarjetas:
       carta.
     etiquetas: [Airmanship]
 
+  - id: codigos-transpondedor-espana
+    tipo: basica
+    anverso: En España, ¿qué código seleccionas antes de entrar en cobertura de radar secundario si el control no te ha dado instrucciones?
+    reverso: |
+      **7000 en vuelo no controlado** y **2000 en vuelo controlado**.
+
+      Puedes volar en VFR en ambos casos. Pedir información de tráfico a
+      Madrid Información no convierte tu vuelo en controlado.
+    etiquetas: [Normativa]
+
   - id: boton-ident
     tipo: basica
     anverso: ¿Cuándo se pulsa el botón **IDENT** del transpondedor?
@@ -82,16 +92,18 @@ tarjetas:
 
   - id: tmz-transpondedor
     tipo: basica
-    anverso: ¿Dónde es obligatorio el transpondedor, y qué exige SERA si lo llevas instalado?
+    anverso: ¿Dónde es obligatorio el transpondedor en España? Si lo llevas, ¿cuándo debe estar encendido?
     reverso: |
-      **Obligatorio llevarlo y operarlo** en las **TMZ** (`SERA.6005(b)`, carta
-      **`ENR 6.11`**) y en las áreas de **`AIP España ENR 1.6`**: **FL145+** en
-      FIR/UIR Madrid, Barcelona y Canarias, y TMAs de Madrid, Zaragoza, Sevilla,
-      Barcelona, Palma, Valencia y Canarias.
+      En las **TMZ**, desde **FL145** inclusive en las FIR/UIR de Madrid,
+      Barcelona y Canarias y a cualquier nivel en los **TMA** de Madrid,
+      Zaragoza, Sevilla, Barcelona, Palma de Mallorca, Valencia (incluidos
+      sus espacios delegados) y Canarias.
 
-      Si está instalado y operativo, es **obligatorio llevarlo encendido en todo
-      momento** (`SERA.13001(a)`), salvo la **exención por suministro eléctrico
-      limitado** fuera de zonas obligatorias (`SERA.13001(c)`).
+      Si está operativo, llévalo encendido **todo el vuelo** y en ALT si
+      transmite altitud. Si el suministro eléctrico es insuficiente, sólo
+      puedes apagarlo fuera de las zonas de uso obligatorio.
+
+      AIP España, ENR 1.6 y ENR 6.11. SERA.13001 y SERA.13010.
     etiquetas: [Normativa]
 
   - id: apuntar-frecuencias-fis
@@ -123,8 +135,8 @@ tarjetas:
 #     previsto un plan de comunicaciones (o un relé con otro avión) si vuelas bajo en montaña.
 #  [5]
 #     **Frecuencias clave**: 121,500 MHz (emergencia internacional, escucha permanente). 122,600 /
-#     123,375 / 123,400 MHz (vuelo a vela). 123,450 MHz (charla entre pilotos). 123,500 MHz
-#     (aeródromo no controlado genérico). FIS regionales: consultar AIP España GEN 3.3.
+#     123,375 / 123,400 / 123,500 MHz (asignaciones locales, consulta la Guía VFR o la VAC).
+#     123,450 MHz (aire-aire en zonas oceánicas y remotas). FIS regionales en AIP España GEN 3.3.
 #  [6]
 #     **Transpondedor (XPDR)**: Responde automáticamente al radar secundario (SSR). Códigos:
 #     **7000** (VFR estándar), **7600** (fallo de radio — NORDO), **7700** (emergencia activa).

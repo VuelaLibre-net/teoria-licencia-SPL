@@ -13,9 +13,11 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué representa el **diagrama V-n**?
     reverso: |
-      **Los G que aguanta la estructura a cada velocidad.**
+      Relaciona **velocidad y factor de carga**. Te permite ver a qué
+      carga entra en pérdida el ala y qué límites tiene la estructura
+      a cada velocidad.
 
-      Salirse de la caja significa romper el planeador.
+      Si superas la carga límite, puedes dañar el planeador sin que se rompa.
 
   - id: limites-cs22
     tipo: basica
@@ -47,10 +49,14 @@ tarjetas:
     tipo: basica
     anverso: ¿Qué diferencia hay entre **carga límite** y **carga última**?
     reverso: |
-      **Hasta la carga límite, la estructura no queda deformada. La última es
-      1,5 veces la límite y la estructura debe aguantarla sin romperse.**
+      Con la **carga límite**, el ala puede flexionarse. Al retirar la carga
+      debe recuperar su forma, sin deformación permanente.
 
-      Entre una y otra, el planeador puede quedar dañado: el margen no se usa.
+      Con la **carga última** (por regla general, 1,5 veces la límite),
+      la estructura debe aguantar sin romperse, aunque pueda quedar deformada.
+      En el ensayo estático debe resistir al menos tres segundos.
+
+      Ese margen no se usa en vuelo.
 
   - id: rafagas-de-calculo
     tipo: basica
@@ -64,32 +70,34 @@ tarjetas:
 
   - id: velocidad-de-maniobra
     tipo: basica
-    anverso: ¿Qué protege la **V_A** (velocidad de maniobra)?
+    anverso: ¿Qué ocurre si tiras de la palanca por debajo de la **V_A de cálculo**?
     reverso: |
-      **Por debajo de ella, el planeador entra en pérdida antes de romperse**
-      ante una deflexión brusca de un mando.
+      En el diagrama V-n, **el ala entra en pérdida antes de alcanzar
+      el límite de carga positivo**. Esto explica el efecto de tirar de la
+      palanca. La pérdida del ala no protege al timón de dirección.
 
-      Por encima, esa misma deflexión puede dañar la estructura.
+      Respeta la V_A del manual de vuelo, que puede ser inferior a la
+      de cálculo. Por encima de ella, no muevas los mandos bruscamente
+      ni los lleves a fondo.
 
   - id: va-y-masa
     tipo: basica
-    anverso: ¿Por qué la **V_A** publicada protege menos cuando vuelas ligero?
+    anverso: ¿Cómo cambia la **V_A de cálculo** cuando vuelas más ligero?
     reverso: |
-      **Porque se calcula a masa máxima: V_A = V_S1 · √n1.**
+      **Baja** porque disminuye la velocidad de pérdida. V_A = V_S1 · √n1.
 
-      Ligero, tu velocidad de pérdida baja y tu V_A real también. A la V_A
-      publicada, un tirón a fondo puede superar el límite antes de la pérdida.
+      A la velocidad calculada para la masa máxima, un tirón de la palanca
+      puede ahora sobrecargar el ala antes de que entre en pérdida.
     etiquetas: [Seguridad]
 
   - id: va-no-protege-de-entradas-combinadas
     tipo: basica
     anverso: ¿De qué **no** te protege la V_A?
     reverso: |
-      **De entradas combinadas simultáneas en más de un eje.**
+      **De combinar varios mandos a fondo o invertir bruscamente un mando.**
 
-      La certificación cubre deflexión completa de **un** mando cada vez.
-      Profundidad a fondo y pedal a fondo a la vez, aun por debajo de V_A,
-      pueden superar el límite de diseño. En turbulencia, mandos suaves.
+      Incluso por debajo de la V_A, tirar de la palanca a fondo y pisar
+      el pedal a fondo a la vez puede sobrecargar la estructura.
     etiquetas: [Seguridad]
 
   - id: marcas-del-anemometro
@@ -161,44 +169,51 @@ tarjetas:
 # MATERIAL DE ORIGEN — no lo lee ninguna herramienta, es para redactar.
 # ==========================================================================
 #
-# POST-IT (5 viñetas)
+# POST-IT (8 viñetas)
 #  [1]
-#     **Diagrama V-n**: el mapa de seguridad de tu estructura. Muestra los Gs que aguantas a cada
-#     velocidad. Salirte de la "caja" significa romper el planeador. Límites CS-22: cat. U +5,3g /
-#     −2,65g en V~A~, que se estrechan a +4,0g / −1,5g en V~D~; cat. A +7,0g / −5,0g.
+#     **Diagrama V-n**. Con aerofrenos cerrados, los mínimos de CS-22 en categoría U son +5,3
+#     g / −2,65 g en V~A~ y +4,0 g / −1,5 g en V~D~. En categoría A son +7,0 g / −5,0 g.
+#     Consulta los límites de tu planeador en el AFM.
 #  [2]
-#     **Velocidad de maniobra (V~A~)**: la velocidad "segura" para turbulencia o mandazos
-#     individuales. Si vas más lento de V~A~, el planeador entrará en pérdida antes de romperse.
-#     Si vas más rápido, una deflexión brusca puede dañar la estructura. Pero cuidado: la V~A~ no
-#     protege de entradas combinadas simultáneas en más de un eje. En turbulencia fuerte, quédate
-#     en el arco verde del anemómetro.
+#     **Carga límite**. El ala puede flexionarse, pero debe recuperar su forma **sin
+#     deformación permanente**. A la **carga última** (en general, 1,5 veces la límite) debe
+#     resistir sin romperse, aunque quede deformada.
 #  [3]
-#     **Marcas del anemómetro (CS 22.1545)**: el arco verde termina en la **V~RA~** (velocidad
-#     máxima en aire turbulento), donde empieza el arco amarillo, que acaba en la línea roja de la
-#     V~NE~. La V~A~ es un límite estructural y **no** es una marca del anemómetro, aunque en
-#     muchos veleros su valor sea parecido al de la V~RA~.
+#     **Aerofrenos fuera**: el límite positivo baja a +3,5 g. Las ráfagas de cálculo son de
+#     15 m/s en V~B~ y de 7,5 m/s en V~D~.
 #  [4]
-#     **V~NE~ (velocidad de nunca exceder)**: el límite absoluto de velocidad (CS 22.1505),
-#     marcado con la **línea roja** del anemómetro. No es una recomendación, es un límite físico.
-#     Pasarla invita al **flutter** (vibración aeroelástica), que puede desintegrar el planeador
-#     en segundos. Cerca de la V~NE~, limita las deflexiones de mando a un tercio de su recorrido.
+#     **Velocidad de maniobra (V~A~)**. En el diagrama, la V~A~ de cálculo **baja cuando
+#     vuelas ligero**. Por debajo de ella, al tirar de la palanca alcanzas la pérdida antes
+#     que el límite positivo. Respeta la V~A~ del manual y evita combinar mandos a fondo o
+#     invertirlos bruscamente.
 #  [5]
-#     **Factor de carga y pérdida**: las Gs "engordan" al planeador. En un viraje de 60° (2 Gs),
-#     la velocidad de pérdida sube un 41%.
+#     **Turbulencia fuerte**: quédate en el arco verde, por debajo de la **V~RA~** (y de la
+#     V~A~, si es menor).
+#  [6]
+#     **Marcas del anemómetro**: el arco verde termina en la **V~RA~**, donde empieza el arco
+#     amarillo, que acaba en la línea roja de la V~NE~. La V~A~ **no** es una marca del
+#     anemómetro.
+#  [7]
+#     **V~NE~ (velocidad de nunca exceder)**: el límite absoluto de velocidad, marcado con la
+#     **línea roja**. Pasarla invita al *flutter*, que puede desintegrar el planeador en
+#     segundos. Baja con la altitud. Cerca de ella, nunca más de **un tercio** del recorrido
+#     de los mandos: es una limitación del AFM.
+#  [8]
+#     **Pérdida**. En viraje coordinado y nivelado a 60° de alabeo (2 g), la velocidad de
+#     pérdida sube un 41 %.
 #
 # RECUADROS (5)
 #  [Regla de oro 1]
-#     En turbulencia fuerte, reduce enseguida la velocidad por debajo de la V~A~ para proteger la
-#     estructura. Tu referencia visual está en el anemómetro: quédate en el arco verde, que
-#     termina en la V~RA~ (velocidad máxima en aire turbulento). El arco amarillo, de la V~RA~ a
-#     la V~NE~, es solo para aire en calma.
+#     En turbulencia fuerte, reduce enseguida a la V~RA~ o menos: quédate en el arco verde
+#     del anemómetro, que termina en ella. Si la V~A~ de tu planeador es más baja que la
+#     V~RA~, quédate también por debajo de la V~A~, y recuerda que baja cuando vuelas ligero.
+#     El arco amarillo, de la V~RA~ a la V~NE~, es sólo para aire en calma.
 #  [Seguridad 2]
-#     La V~A~ **no te protege de entradas combinadas simultáneas en más de un eje**. Los
-#     requisitos de certificación cubren deflexiones completas en un único mando a la vez. Si
-#     aplicas timón de profundidad a fondo y pedal a fondo **al mismo tiempo** —aunque estés por
-#     debajo de V~A~— puedes generar una carga estructural que supere el límite de diseño. En
-#     turbulencia, mantén los mandos suaves y evita movimientos bruscos coordinados en múltiples
-#     ejes simultáneamente.
+#     La curva azul explica qué pasa cuando **tiras de la palanca**. Si pisas el pedal a
+#     fondo, la carga recae sobre la deriva y el timón de dirección. No cuentes con que la
+#     pérdida del ala vaya a protegerlos. Incluso por debajo de la V~A~, puedes sobrecargar
+#     la estructura si combinas mandos a fondo o si llevas bruscamente un mando de un extremo
+#     al otro. En turbulencia, mueve los mandos con suavidad.
 #  [Seguridad 3]
 #     La V~NE~ disminuye con la altitud: en aire menos denso, la velocidad aerodinámica verdadera
 #     (TAS) —de la que depende el flutter— aumenta respecto a la indicada (IAS) que lees en el

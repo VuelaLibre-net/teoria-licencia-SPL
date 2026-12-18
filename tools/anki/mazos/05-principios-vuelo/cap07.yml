@@ -13,43 +13,57 @@ tarjetas:
     tipo: basica
     anverso: ¿Cómo se distingue un **picado en espiral** de una **barrena**?
     reverso: |
-      **Mirando el anemómetro.**
+      En la **barrena** hay pérdida y autorrotación. La velocidad indicada
+      suele ser baja y puede oscilar.
 
-      Velocidad alta o creciendo → **espiral**: el planeador vuela y acelera.
-      Velocidad baja y constante → **barrena**: el ala está en pérdida y no
-      puede acelerar.
-
-      La técnica de salida es opuesta: no las confundas.
+      En la **espiral** el ala vuela. La velocidad aumenta deprisa, los mandos
+      se endurecen y, si sigues tirando, notas que te hundes en el asiento.
 
   - id: instinto-en-la-espiral
     tipo: basica
     anverso: ¿Qué pasa si tiras de la palanca en una espiral **sin nivelar las alas**?
     reverso: |
-      **Cierras más la espiral y aumentas el factor de carga hasta el fallo
-      estructural.**
-
-      Nunca tires para frenar un picado con las alas inclinadas.
+      **Cierras el viraje y aumenta el factor de carga.** Con mucha inclinación,
+      buena parte de la sustentación adicional apunta hacia el centro del viraje.
+      Puedes sobrepasar los límites del planeador.
     etiquetas: [Seguridad]
 
   - id: salida-de-espiral
     tipo: basica
     anverso: Secuencia de salida de un **picado en espiral**.
     reverso: |
-      1. **Nivela las alas** (alerones y pie coordinados al lado contrario del
-         viraje). Es lo primero: el alabeo sostiene la espiral.
-      2. **Recupera suave** del picado.
-      3. Si la velocidad se acerca a la V_NE, **frena con aerofrenos**, con
-         suavidad: con ellos fuera, el límite baja a +3,5 g.
+      **Prevalece el manual de vuelo (AFM) de tu planeador.**
+
+      1. Si estás tirando de la palanca, **afloja**.
+      2. **Nivela las alas** con alerones y pedal coordinados.
+      3. **Recoge** con suavidad y sin demora.
+
+      Vigila la velocidad y la carga desde el principio.
 
   - id: causa-tipica-de-la-espiral
     tipo: basica
-    anverso: ¿Cuál es la causa típica de un picado en espiral?
+    anverso: ¿Cómo puede empezar una espiral al perder de vista el horizonte?
     reverso: |
-      **Pérdida de referencia visual (entrada inadvertida en nube, bruma
-      densa) y distracción.**
+      La inclinación puede aumentar sin que lo notes. El morro baja y el
+      planeador gana velocidad. También puede ocurrir si te distraes en un viraje.
 
-      El planeador tiene tendencia espiral: si lo dejas solo con un pequeño
-      alabeo, la espiral crece sola.
+  - id: transicion-de-barrena-a-espiral
+    tipo: basica
+    anverso: Cesa la autorrotación, pero sigues virando y la velocidad aumenta deprisa. ¿Mantienes el pedal a fondo?
+    reverso: |
+      **Centra los pedales en cuanto cese la autorrotación.** Puedes haber
+      pasado a una espiral. Mantener el pedal a fondo puede sobrecargar la
+      deriva. Sigue el procedimiento del manual de vuelo de tu planeador.
+    etiquetas: [Seguridad]
+
+  - id: aerofrenos-en-espiral
+    tipo: basica
+    anverso: ¿Basta con acercarte a la línea roja en una espiral para decidir sacar los aerofrenos?
+    reverso: |
+      **No.** A gran velocidad pueden abrirse de golpe y reducir la carga
+      admisible durante la recogida. Sigue el procedimiento y los límites
+      del manual de vuelo de tu planeador.
+    etiquetas: [Seguridad]
 
 
 # ==========================================================================

@@ -29,8 +29,15 @@ tarjetas:
   - id: codigos-transpondedor
     tipo: cloze
     texto: |
-      Códigos de transpondedor: VFR {{c1::7000}}, emergencia {{c2::7700}},
-      fallo de radio {{c3::7600}}, interferencia ilícita {{c4::7500}}.
+      En España, al entrar en cobertura de radar secundario sin instrucciones
+      del control, selecciona {{c1::7000}} en vuelo no controlado y
+      {{c1::2000}} en vuelo controlado.
+
+      Emergencia {{c2::7700}}, fallo de radio {{c3::7600}} e interferencia
+      ilícita {{c4::7500}}.
+    extra: |
+      Pedir información de vuelo no convierte tu vuelo en controlado.
+      Mantén el código asignado hasta que te indiquen lo contrario.
 
   - id: cambiar-codigo-con-decision
     tipo: basica
@@ -47,8 +54,7 @@ tarjetas:
     tipo: basica
     anverso: ¿Cómo y dónde se lleva el transpondedor si está instalado y operativo?
     reverso: |
-      **Encendido durante todo el vuelo y en modo ALT** (transmisión de
-      altitud): lo exige SERA.
+      **Encendido durante todo el vuelo** y en modo **ALT** si transmite altitud.
 
       Sólo una aeronave sin suministro eléctrico suficiente puede apagarlo, y
       sólo fuera de las zonas obligatorias. En España es obligatorio, sea cual
@@ -93,12 +99,14 @@ tarjetas:
 
   - id: afil-antelacion
     tipo: basica
-    anverso: ¿Qué es un **AFIL** y con qué antelación se presenta?
+    anverso: ¿Qué es un **AFIL** y cuándo debe recibirlo la dependencia ATS?
     reverso: |
-      **Un plan de vuelo presentado en vuelo, por radio.**
+      Es un **plan de vuelo presentado por radio desde el aire**. En España
+      se reserva para casos excepcionales.
 
-      Es excepcional, y la dependencia debe recibirlo al menos **10 minutos**
-      antes de que llegues al punto de entrada en el área de control.
+      ATS debe recibirlo **al menos 10 minutos antes** de la hora prevista
+      de entrada en un área de control o de cruce de una aerovía. El plazo
+      también se aplica a las áreas y rutas con servicio de asesoramiento.
 
   - id: cerrar-el-plan-de-vuelo
     tipo: basica
