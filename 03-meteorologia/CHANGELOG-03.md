@@ -16,12 +16,12 @@ De la edición `1.0-rc.19` de [VuelaLibre](https://vuelalibre.net/libros/meteoro
   antiguo resumen. Aquí son **24 o 30 horas**.
 * **CAVOK (cap. 10).** El resumen se quedaba en 5.000 ft. Si la altitud mínima de sector
   (MSA) más alta supera esa cifra, no puede haber nubes por debajo de esa MSA. Un solo
-  Cb o TCU impide el CAVOK a cualquier altura.
+  CB o TCU impide el CAVOK a cualquier altura.
 * **AIRMET (cap. 10).** En España, incluso en llano, el aviso va dirigido a quienes vuelan
   **por debajo de FL150**. En el FIR de Canarias sólo cubre la **subzona Islas**.
 
-**Examen en España** · Se mantienen las **20 preguntas en 40 minutos**. El apéndice cita
-ahora el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
+**Examen en España** · Se mantienen las **20 preguntas en 40 minutos** y apruebas con
+**15 aciertos**. El apéndice cita ahora el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
 
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.

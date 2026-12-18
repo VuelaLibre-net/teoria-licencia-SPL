@@ -21,8 +21,8 @@ De la edición `1.0-rc.2` de [VuelaLibre](https://vuelalibre.net/libros/aeronave
   tiene tu equipo.
 
 **Examen en España** · El apéndice recoge el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
-Son **12 preguntas en 24 minutos**. Si se agrupan las asignaturas 05 a 08, son
-**48 preguntas en 96 minutos**. Cada asignatura se aprueba por separado.
+Son **12 preguntas en 24 minutos** y apruebas con **9 aciertos**. Si se agrupan las
+asignaturas 05 a 08, son **48 preguntas en 96 minutos**; cada asignatura se aprueba por separado.
 
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.

@@ -8,8 +8,8 @@ De la edición `1.0-rc.17` de [VuelaLibre](https://vuelalibre.net/libros/derecho
 * **Incidentes en España (cap. 13).** Avisa sin demora a la autoridad de investigación incluso
   si el incidente no es grave. El plazo de 72 horas desde que conoces el suceso corresponde a la
   notificación al SNS de AESA, cuando proceda y salvo impedimento excepcional.
-* **Visibilidad (cap. 6).** El resumen anterior decía «por encima de FL 100». Los 8 km se exigen
-  desde los 10.000 ft AMSL inclusive, o desde FL 100 inclusive si la altitud de transición es menor.
+* **Visibilidad (cap. 6).** El resumen anterior decía «por encima de FL100». Los 8 km se exigen
+  desde los 10.000 ft AMSL inclusive, o desde FL100 inclusive si la altitud de transición es menor.
 * **Licencia SPL (cap. 4).** El vuelo solo bajo supervisión de un FI(S) cuenta para las 5 horas
   de experiencia reciente en planeadores distintos de los motoveleros de turismo (TMG).
   Repasa también la diferencia entre autolanzamiento y atribuciones de TMG.
@@ -18,7 +18,8 @@ De la edición `1.0-rc.17` de [VuelaLibre](https://vuelalibre.net/libros/derecho
   y las zonas P, R y D (cap. 7).
 
 **Examen en España** · El apéndice incorpora el formato que faltaba en la edición anterior.
-Son **20 preguntas en 40 minutos** según el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
+Son **20 preguntas en 40 minutos** según el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6)
+y apruebas con **15 aciertos**.
 
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.

@@ -5,17 +5,19 @@
 De la edición `1.0-rc.6` de [VuelaLibre](https://vuelalibre.net/libros/procedimientos-operativos/)
 (21 de noviembre de 2026) a la `1.0.0-rc.1`.
 
-* **Antes de volar (cap. 1).** En la lista IMSAFE, responder «sí» puede ser buena señal.
-  Quédate en tierra si algún punto es desfavorable.
+* **Antes de volar (cap. 1).** El resumen anterior decía que un solo «sí» en la lista
+  IMSAFE bastaba para quedarse en tierra, pero en preguntas como descanso o alimentación
+  el «sí» es buena señal. Quédate en tierra si algún punto es desfavorable.
 * **Remolque (caps. 2 y 7).** El pósit del capítulo 2 decía «a un lado». Si no puedes
   soltar el cable, la señal que describe el libro consiste en situarte **por debajo
   y a la izquierda** del remolcador y alabear.
 * **Centrado de térmicas (cap. 3).** El pósit anterior invertía los ajustes del método 3
   de Reichmann. **Abre el viraje cuando mejora el ascenso y ciérralo cuando empeora**.
   Si la tasa de ascenso se mantiene, conserva la inclinación.
-* **Aproximación (cap. 4).** El ejemplo suma la mitad del viento de cara y la mitad
-  de la diferencia entre la racha y el viento medio. Con 20 km/h y rachas de 30, añade
-  **15 km/h** a la velocidad base. Sigue el manual de vuelo de tu planeador.
+* **Aproximación (cap. 4).** La regla del libro suma la mitad del viento de cara y la
+  mitad del factor de racha (racha menos viento medio), para no contar dos veces el viento
+  medio. Con 20 km/h y rachas de 30, añade **15 km/h** a la velocidad base. Si el manual de
+  vuelo o tu club fijan otra regla, prevalece la suya.
 * **Engelamiento (cap. 6).** El pósit anterior aconsejaba descender de inmediato.
   La prioridad es salir de la zona de engelamiento. Con lluvia engelante (FZRA),
   el aire más cálido puede estar por encima.
@@ -27,8 +29,8 @@ De la edición `1.0-rc.6` de [VuelaLibre](https://vuelalibre.net/libros/procedim
   Al salir en vuelo, suelta los cinturones del planeador y conserva puesto el arnés del paracaídas.
 
 **Examen en España** · El apéndice recoge el [AltMoC de AESA](https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf#page=6).
-Son **12 preguntas en 24 minutos**. Si se agrupan las asignaturas 05 a 08, son
-**48 preguntas en 96 minutos**. Cada asignatura se aprueba por separado.
+Son **12 preguntas en 24 minutos** y apruebas con **9 aciertos**. Si se agrupan las
+asignaturas 05 a 08, son **48 preguntas en 96 minutos**; cada asignatura se aprueba por separado.
 
 Este registro existe para que **un revisor no tenga que releer el libro entero**. Cada entrada dice
 qué cambió, en qué capítulo, y si el cambio toca el contenido técnico o sólo la maqueta.
