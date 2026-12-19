@@ -17,7 +17,7 @@ El objetivo de los Servicios de Tránsito Aéreo (**ATS**, *Air Traffic Services
 
 Para todo eso, el ATS se divide en tres servicios muy distintos, y conviene saber en cada momento cuál estás recibiendo.
 
-## 1. Servicio de control (ATC)
+## Servicio de control (ATC)
 
 El servicio de primera división. Su misión principal es **separar** aeronaves.
 
@@ -33,7 +33,7 @@ En España, el ACC presta además el servicio de información de vuelo en ruta (
 
 ![Estructura de dependencias ATC.](imagenes/01-cap08-dependencias-atc.jpg){#fig-01-cap08-dependencias-atc}
 
-## 2. Servicio de información de vuelo (FIS)
+## Servicio de información de vuelo (FIS)
 
 Es lo que recibimos los planeadores la mayor parte del tiempo, en Clase G o E. Lo prestan controladores o técnicos de información (FISO), y lo que te dan es **asesoramiento e información**: si hay tráfico, qué tiempo hace, si hay áreas peligrosas activas…
 
@@ -44,7 +44,7 @@ Aquí la responsabilidad es **tuya**. El FIS te avisa («tráfico a las 12»), p
 * **FIS**: «Tráfico convergiendo a su derecha». (Información: **tú** decides qué hacer para no chocar).
 :::
 
-## 3. Servicio de alerta (ALRS)
+## Servicio de alerta (ALRS)
 
 Es el que sale a buscarte. Se activa cuando hay una emergencia o se teme por la seguridad de una aeronave, y funciona en tres fases de preocupación creciente (@fig-01-cap08-fases-emergencia):
 

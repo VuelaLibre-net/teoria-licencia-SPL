@@ -22,7 +22,7 @@ The Air Traffic Services (**ATS**) do more than “watch”. Under SERA,^[Commis
 
 For that, ATS is split into three very different services, and it makes all the difference to know which one you are getting at any given moment.
 
-## 1. Air traffic control service (ATC)
+## Air traffic control service (ATC)
 
 The top tier. Its main task is to **separate** aircraft.
 
@@ -38,7 +38,7 @@ In Spain, the ACC also provides the en-route flight information service (in the 
 
 ![Structure of ATC units. *(FIX: remove the double colon in the lower TWR panel.)*](imagenes/01-cap08-dependencias-atc.jpg){#fig-01-cap08-dependencias-atc .corregir}
 
-## 2. Flight information service (FIS)
+## Flight information service (FIS)
 
 This is the service gliders get most of the time, in class G or E. Controllers or flight information service officers (FISOs) provide it, and what they give you is **advice and information**: whether there is traffic, what the weather is doing, whether danger areas are active…
 
@@ -49,7 +49,7 @@ Here the responsibility is **yours**. FIS warns you (“traffic at 12 o'clock”
 * **FIS**: “Traffic converging on your right” (*Tráfico convergiendo a su derecha*). (Information; YOU decide what to do to avoid a collision.)
 :::
 
-## 3. Alerting service (ALRS)
+## Alerting service (ALRS)
 
 Your life insurance. It is activated when there is an emergency or when there are fears for an aircraft's safety, and it works in three phases of growing concern (@fig-01-cap08-fases-emergencia):
 

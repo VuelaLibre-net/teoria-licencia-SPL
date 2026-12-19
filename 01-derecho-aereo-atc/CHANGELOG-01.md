@@ -37,6 +37,11 @@ rompe la compilación.
 
 ## [En curso]
 
+### Maqueta y producción
+
+* **cap01, cap02, cap05 y cap08, títulos** — once títulos llevaban su propio número además del que
+  pone Quarto («5.3.1 1. La jerarquía de maniobrabilidad»). Se quita el escrito a mano (#121).
+
 ## [1.0.0-rc.1] — 17 de diciembre de 2026
 
 **Qué releer:** el apartado «La licencia SPL» del cap04 y el cap13, incluidos el diagrama de

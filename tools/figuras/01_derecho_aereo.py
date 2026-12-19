@@ -780,7 +780,7 @@ def recencia_requisitos():
 def fases_emergencia():
     """INCERFA, ALERFA y DETRESFA, con lo que dispara cada una.
 
-    Fuente (cap08…qmd, «3. Servicio de alerta (ALRS)», corregido en la auditoría
+    Fuente (cap08…qmd, «Servicio de alerta (ALRS)», corregido en la auditoría
     según ATS.TR.405 del Reglamento de Ejecución (UE) 2017/373): los criterios de
     cada fase; los medios de búsqueda y salvamento salen en DETRESFA; en DETRESFA
     basta un peligro grave e inminente O necesitar asistencia inmediata; el RCC
