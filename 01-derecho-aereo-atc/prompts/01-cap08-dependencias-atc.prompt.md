@@ -23,7 +23,7 @@ master_editable: ""
 # 01-cap08-dependencias-atc
 
 **Qué enseña.** Las tres dependencias del servicio de control y la fase de vuelo de cada una. Texto
-en `cap08-servicio-de-transito-aereo.qmd`, «1. Servicio de control (ATC)».
+en `cap08-servicio-de-transito-aereo.qmd`, «Servicio de control (ATC)».
 
 **Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, ED-02h) para
 eliminar el doble dos puntos del panel inferior TWR («Torre (TWR): aeródromo y circuito (despegues,

@@ -23,7 +23,7 @@ master_editable: ""
 # 01-cap05-prioridades-paso
 
 **Qué enseña.** Quién cede el paso y cómo, en los tres encuentros entre planeadores: de frente,
-convergencia y alcance. Texto en `cap05-reglas-del-aire.qmd`, «2. Situaciones de conflicto».
+convergencia y alcance. Texto en `cap05-reglas-del-aire.qmd`, «Situaciones de conflicto».
 
 **Estado.** Sustituida el 20 de noviembre de 2026 (issue #58) por una versión generada con
 ChatGPT, en las dos ediciones; se quitan la clase `.corregir` y la nota del pie. Estuvo marcada
@@ -77,7 +77,7 @@ etiquetas se lean a 9 pt al imprimirse.
 ## Al sustituirla
 
 La remisión `@fig-01-cap05-prioridades` estaba en la viñeta «Aterrizaje», una regla que la figura
-no muestra. Ahora va en la frase que abre «2. Situaciones de conflicto», en las dos ediciones, y la
+no muestra. Ahora va en la frase que abre «Situaciones de conflicto», en las dos ediciones, y la
 figura sigue a esa frase, antes de la lista.
 
 ## Edición inglesa

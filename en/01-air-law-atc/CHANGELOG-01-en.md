@@ -30,6 +30,8 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 * **Glossary** — entries are set with a hanging indent: the term starts at the margin and the rest
   of the entry is indented.
+* **Ch. 1, 2, 5 and 8, headings** — eleven headings carried their own number as well as the one
+  Quarto adds (“5.3.1 1. The manoeuvrability hierarchy”). The hand-written one is removed (#121).
 
 ## [0.8.4] — 13 December 2026
 
