@@ -1,6 +1,6 @@
 ---
 origen: 05-principios-vuelo/glosario.qmd
-origen-commit: 3df7910
+origen-commit: 3eda542
 ---
 
 # Glossary of terms
@@ -23,7 +23,7 @@ This glossary brings together the essential definitions and acronyms of aerodyna
 : A principle of fluid physics which states that, in a moving fluid, an increase in the speed of the flow goes with a decrease in static pressure. In aerodynamics it describes lift through the pressure difference: the air speeding up over the upper surface creates an area of low pressure that draws the wing upwards. The downward deflection of the flow at the trailing edge (action and reaction, Newton's third law) is another description of the same phenomenon, not a second force to be added.
 
 **Best glide speed (V~best\ glide~ or V~G~)**
-: Speed at which the glider achieves its greatest distance covered per unit of height lost in still air (maximum glide ratio, corresponding to the maximum L/D determined by the tangent to the polar curve).
+: Also called maximum glide speed. Speed at which the glider achieves its greatest distance covered per unit of height lost in still air (maximum glide ratio, corresponding to the maximum L/D determined by the tangent to the polar curve).
 
 **Boundary layer**
 : The thin layer of air flowing in direct contact with the surface of the wing, in which the speed falls gradually from that of the free stream to zero at the solid surface. It can be **laminar** (orderly flow, minimum drag) or **turbulent** (chaotic flow, more drag). The transition point between the two regimes determines the performance of the aerofoil: a few squashed insects on the leading edge can move it forward and degrade the glide measurably.
@@ -59,7 +59,7 @@ This glossary brings together the essential definitions and acronyms of aerodyna
 : Ratio between the aircraft's lift and total drag, equivalent to the horizontal distance covered per unit of height lost in still air (a glider with an L/D of 40 covers 40 km for every kilometre of height given up).
 
 **Graveyard spiral**
-: See Spiral dive. The popular name for the spiral dive, which refers to the deadly tendency to pull back on the stick without first levelling the wings, tightening the spiral until the structure fails.
+: A name given to the spiral dive because of the danger of pulling on the stick with the wings steeply banked. The turn tightens and the load can exceed the sailplane's limits. See Spiral dive.
 
 **Ground effect**
 : A temporary improvement in aerodynamic efficiency that the sailplane experiences when flying less than one wingspan above the ground. The ground acts as a barrier that squeezes the wingtip vortices, reduces the *downwash* and lowers induced drag. As a result, the sailplane “floats” further than expected and is reluctant to touch down: an approach that is long or too fast lengthens the landing and can leave you with no runway ahead.
@@ -98,16 +98,16 @@ This glossary brings together the essential definitions and acronyms of aerodyna
 : The direction and speed of the airflow meeting the wing, opposite to the sailplane's actual flight path. The angle of attack is always measured relative to the relative airflow, never to the horizon or the nose attitude. A sailplane can have its nose up and still have the relative airflow coming from above if the actual flight path is climbing; conversely, it can have its nose low and a dangerously high angle of attack if the descending flight path is steeper than the attitude.
 
 **Spin (autorotation)**
-: A flight condition that results from an asymmetric stall. One wing stalls more deeply than the other and drops sharply, and its greater angle of attack locks it in the stall, while the other wing is still partly flying. The imbalance strongly couples yaw and roll: a fast rotation and a descent of up to 100 m per turn, each turn taking about 4 seconds. Standard recovery, unless the AFM says otherwise: ailerons neutral, full rudder against the rotation, stick forward until the rotation stops, centralise the rudder and ease out of the dive smoothly with the wings level.
+: An asymmetric stall with autorotation. The indicated speed is usually low and may fluctuate. To recover from a developed spin, follow your sailplane's flight manual (AFM). In the standard sequence, close the throttle if applicable, check that the ailerons are neutral, apply full opposite rudder and move the stick progressively forward. Centralise the rudder as soon as autorotation stops, even though the sailplane goes on turning. Level the wings and pull out smoothly. See Spiral dive.
 
 **Spiral dive**
-: A flight condition in which the banked sailplane follows a descending curved path with increasing speed and load factor. The sailplane *is flying*; it is not stalled. Key diagnosis: speed high or increasing = spiral dive; speed low and constant = spin. The treatment is opposite in each case, so confusing them is deadly. Spiral dive recovery: level the wings first, ease out of the dive smoothly and, if the speed is approaching V~NE~, extend the airbrakes smoothly.
+: A steeply banked descending turn in which the wing is still flying. The speed builds up fast and the controls stiffen. Your sailplane's flight manual takes precedence. If you are pulling on the stick, relax. Level the wings with coordinated aileron and rudder and ease out smoothly and without delay. Watch speed and load throughout the recovery. The use of the airbrakes depends on the procedure and the limits of the type.
 
 **Spiral instability**
 : A lateral dynamic stability characteristic found in most sailplanes: if left alone with a small angle of bank, the bank slowly increases until a spiral dive develops. The sailplane is statically stable in roll but dynamically divergent in the spiral mode when left unwatched. It is the root cause of loss-of-control accidents in reduced visibility.
 
 **Stall**
-: An aerodynamic condition that occurs when the angle of attack exceeds the critical value (≈ 15°–18°) and the airflow breaks away turbulently from the upper surface of the wing. Lift drops dramatically and drag shoots up. Warning signs: high nose, low speed, soft controls and structural buffet. Recovery: stick forward to reduce the angle of attack. Never use the ailerons to raise a dropped wing during the stall.
+: The wing exceeds the critical angle of attack (≈ 15°–18°), the airflow breaks away from the upper surface and lift decreases. The warnings include buffet and loss of control effectiveness. To recover, move the stick forward as far as necessary to reduce the angle of attack. Trying to lift a dropped wing with aileron during a stall can make it worse.
 
 **Static stability**
 : The aircraft's initial tendency in response to a disturbance. If it tends to return to its equilibrium position, static stability is **positive**; if it stays in the new position, it is **neutral**; if it moves even further from equilibrium, it is **negative**. Positive static stability is the basic design condition of all civil training sailplanes.
@@ -116,10 +116,10 @@ This glossary brings together the essential definitions and acronyms of aerodyna
 : A secondary control surface (or an adjusting mechanism on the main surface) that relieves the pressure on the stick once the desired attitude has been set. It is not a comfort accessory: it is an essential aerodynamic control that lets you hold a constant speed without sustained effort. It must be adjusted every time the flight regime changes.
 
 **V~A~ (Manoeuvring Speed)**
-: The maximum speed at which full deflection of a single control can be applied without causing structural damage. Below V~A~, if a full abrupt deflection is applied, the sailplane stalls before it generates enough load factor to exceed its limit. It is calculated at maximum mass (V~A~ = V~S1~ · √n~1~), so it is lower when the sailplane is flying light. It is not the reference speed for turbulence: that is V~RA~. Above V~A~, that protection disappears. Important: V~A~ does not cover simultaneous inputs on more than one control axis; even below V~A~, combining full rudder and full stick can exceed the structural limits.
+: The speed above which you must not move the controls abruptly or to full deflection. It is set by the flight manual and may be lower than the design figure (V~A~ = V~S1~ · √n~1~). On the V-n diagram, the design speed is where the positive stall curve crosses the load limit, and it falls as mass is reduced. That curve explains what happens when you pull on the stick. Even below V~A~, combining full control deflections or reversing them abruptly can overload the structure. The maximum speed in rough air is V~RA~.
 
 **V-n diagram (flight envelope)**
-: A graphical representation of the sailplane's structural limits that relates speed (V) to load factor (n). It marks out the “box” of safe operation: inside the envelope the structure holds; outside it, permanent deformation or failure occurs. CS-22 sets certification minimums, with the airbrakes closed: category U (utility) must withstand from +5.3 g to −2.65 g at V~A~, limits that narrow to +4.0 g and −1.5 g at V~D~; category A (aerobatic), from +7.0 g to −5.0 g. With the airbrakes extended, the positive limit drops to +3.5 g. The limits for each type are in its AFM, and they are valid only if the speed limits are also respected. The diagram also includes the design gusts: 15 m/s at V~B~ and 7.5 m/s at V~D~.
+: A graph that relates speed (V) to load factor (n). It shows where the wing stalls and what loads the structure can take at each speed. If you exceed the limit load, you can cause permanent damage even though the structure does not break. CS-22 sets certification minimums, with the airbrakes closed: category U (utility) must withstand from +5.3 g to −2.65 g at V~A~, limits that narrow to +4.0 g and −1.5 g at V~D~; category A (aerobatic), from +7.0 g to −5.0 g. With the airbrakes extended, the positive limit drops to +3.5 g. The limits for each type are in its AFM, and they are valid only if the speed limits are also respected. The diagram also includes the design gusts: 15 m/s at V~B~ and 7.5 m/s at V~D~.
 
 **V~NE~ (Never Exceed Speed)**
 : The sailplane's absolute speed limit, marked by the red line on the airspeed indicator. Exceeding it exposes the sailplane to the risk of aeroelastic flutter, which can break the structure apart within seconds, without warning. V~NE~ decreases with altitude because TAS increases relative to IAS in thinner air. Close to V~NE~, control deflections must not exceed one third of their full travel. It is a flight manual limitation: the structure is only designed for one third of the deflection at V~D~. Regulation: CS 22.1505 (the speed), CS 22.1545(a) (the red line), AMC 22.423, CS 22.441(b) and CS 22.455(b) (the one-third deflection), and CS 22.1583(a)(1) and AMC 22.1581 (its entry in the AFM).

@@ -17,6 +17,12 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ### Fixed
 
+* **Stall, spin and spiral dive, chapters 6 and 7** — rewritten: the flight manual takes
+  precedence, rudder centralised when autorotation stops, spin turning into a spiral dive,
+  airbrakes in the recovery. Glossary and cards follow.
+* **Limit load and manoeuvring speed, chapter 5** — limit and ultimate load, design V~A~ against
+  the flight manual V~A~, what V~A~ does not protect.
+* **Figure of turn coordination, chapter 4** — added.
 * **Glossary, *Flutter*** — it said flutter occurs «above V~NE~». It now takes the Book 8
   definition: V~NE~ is set with a margin against it, but play in the controls, altered mass balances
   or water in the control surfaces can trigger it below V~NE~.

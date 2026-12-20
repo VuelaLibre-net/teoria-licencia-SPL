@@ -14,10 +14,10 @@ tarjetas:
 
   - id: progresion-de-la-perdida
     tipo: basica
-    anverso: Where does the stall start, and what follows from that?
+    anverso: What is the advantage of the stall starting at the wing root?
     reverso: |
-      **It starts at the wing root and spreads towards the tips**, which is
-      why the ailerons keep some authority at first.
+      While the stall spreads towards the tips, **the ailerons keep part of their
+      effectiveness**.
 
   - id: avisos-de-perdida
     tipo: basica
@@ -39,64 +39,56 @@ tarjetas:
 
   - id: perdida-acelerada
     tipo: basica
-    anverso: What is an **accelerated stall**, and where is it deadliest?
+    anverso: How does the stall speed change in a coordinated, level 60° turn?
     reverso: |
-      **A stall at a high load factor**: in a 60° turn (2 g), the stall speed
-      rises by 41 % and the wing can let go with the nose in an apparently
-      normal attitude.
-
-      The deadliest scenario is the **base-to-final** turn in the circuit.
+      **It rises by 41 %** because the load factor is 2 g. You can stall with the
+      nose in an apparently normal attitude.
 
   - id: recuperacion-de-la-perdida
     tipo: basica
-    anverso: What is the only cure for a stall?
-    reverso: "**Stick forward: lower the nose.**"
+    anverso: How do you recover from a stall if the nose is already pointing down?
+    reverso: |
+      **Move the stick forward as far as necessary to reduce the angle of attack**
+      below the critical one. The nose attitude on its own does not tell you
+      whether the wing is still stalled.
 
   - id: no-usar-alerones-en-perdida
     tipo: basica
     anverso: Why do you **not** use aileron to raise a dropped wing in a stall?
     reverso: |
-      **Because the down-going aileron increases the local angle of attack of
-      that wing, deepens its stall and starts autorotation.**
-
-      Keep the stick strictly centred laterally; to hold the wings up and stop
-      the yaw, use **opposite rudder only**.
+      The down-going aileron can **make the stall of that wing worse**. Reduce the
+      angle of attack and control the yaw as your sailplane's flight manual says.
     etiquetas: [Airmanship]
 
   - id: fases-de-la-barrena
     tipo: cloze
     texto: |
-      Phases of the spin: {{c1::incipient}} (recoverable within one turn),
-      {{c2::developed}} (steady motion) and {{c3::recovery}} (the rotation
-      stops).
+      In a spin, the {{c1::incipient}} phase can lead to the
+      {{c2::developed}} one. {{c3::Recovery}} begins when you apply the
+      recovery controls.
     extra: |
-      Each turn costs 50–100 m of height. A certified sailplane recovers in no
-      more than one additional turn, or one and a half if it is not approved
-      for intentional spinning.
+      After autorotation stops you still lose height getting out of the dive.
+      The height needed depends on the type, on the CG position and on how far
+      the spin has developed.
 
   - id: salida-de-barrena
     tipo: basica
-    anverso: The standard **spin recovery** sequence.
+    anverso: What is the standard recovery sequence for a **developed spin**?
     reverso: |
-      With the airbrakes closed (and the engine at idle in a powered
-      sailplane):
+      **Your sailplane's flight manual (AFM) takes precedence.** Close the
+      throttle if applicable.
 
-      1. **Ailerons neutral.**
-      2. **Full rudder** against the rotation.
-      3. **Stick forward** until the rotation stops.
-      4. **Centralise the rudder** and ease out of the dive smoothly with the
-         wings level.
-
-      Always check your sailplane's AFM.
+      1. Check that the **ailerons are neutral**.
+      2. Apply **full rudder against** the rotation.
+      3. **Move the stick progressively forward** until autorotation stops.
+      4. **Centralise the rudder** at that moment, even if you go into a spiral
+         dive. With the wings level, pull out smoothly and without delay.
 
   - id: base-final-escenario-letal
     tipo: basica
-    anverso: Describe the most common accident in the circuit.
+    anverso: What risk do you run by pushing too much rudder and pulling on the stick in the base-to-final turn?
     reverso: |
-      **The base-to-final turn, below 150 m**: the pilot uses rudder to line
-      up with final, the nose swings, the pilot compensates by pulling back on
-      the stick and enters an asymmetric stall with no margin.
-
-      Flying the circuit coordinated and with a speed margin is what separates
-      a normal landing from an accident.
+      You can enter an **asymmetric stall** and end up in a spin at very low
+      height. Keep the turn coordinated and watch your speed.
     etiquetas: [Safety]
+

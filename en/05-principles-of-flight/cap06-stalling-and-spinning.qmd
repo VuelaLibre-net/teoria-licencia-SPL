@@ -1,17 +1,17 @@
 ---
 origen: 05-principios-vuelo/cap06-perdida-de-sustentacion-y-autorrotacion.qmd
-origen-commit: 3df7910
+origen-commit: 3eda542
 ---
 
 # Stalling and spinning
 
-> The stall and the spin are the situations new pilots fear most and the ones practised most in training. In this chapter you will learn to recognise the symptoms that warn you before the stall arrives and to carry out the recovery correctly, even though it goes against instinct. You will also learn to tell a clean stall from autorotation, so that you apply the right technique in each case.
+> Can a sailplane be stalled with its nose pointing at the ground? Yes. What counts is the angle at which the air meets the wing. Understanding this will help you to recognise the stall and to stop a dropping wing from ending in a spin.
 
 ## The stall
 
 A stall occurs when the sailplane's wing exceeds its **critical angle of attack** (roughly between 15° and 18°). At that critical angle to the relative airflow, the air can no longer follow the curve of the upper surface of the wing and breaks away turbulently, causing a massive loss of lift and a large increase in drag.
 
-Learn to read these symptoms: the sailplane warns you before the stall arrives.
+These are some of the warnings you may notice before the stall.
 
 * An unusually high nose attitude relative to the horizon.
 * Very low speed on the airspeed indicator.
@@ -21,7 +21,7 @@ Learn to read these symptoms: the sailplane warns you before the stall arrives.
 
 When the stall comes, the wing lets go and the nose drops, often with one wing going before the other.
 
-The stall does not arrive all at once across the whole span: it starts at the **wing root** (where the wing joins the fuselage) and spreads towards the tips. This is by design: the wing has a greater angle of incidence at the root than at the tips, so the root stalls first. The ailerons, out at the tips, keep some authority for the first few moments: it is a design margin that lets you keep the wings level while the stall gives its warning. But if a wing does drop, do not try to raise it with aileron; hold it up with rudder, as you will see below.
+In many sailplanes the stall starts at the **wing root**, where the wing joins the fuselage, and spreads towards the tips. To encourage this, the designer may give the wing a greater angle of incidence at the root than at the tips. The ailerons then keep some effectiveness while the stall gives its warning.
 
 ### What moves the stall speed
 
@@ -35,12 +35,12 @@ The critical angle of attack does not change, but the speed at which you reach i
 
 ## Stall recovery
 
-The instinctive reaction to the drop is to pull back on the stick. In flying, that makes things worse. The only way out is to reduce the angle of attack.
+When the nose drops, you feel like pulling back on the stick. If you do, you increase the angle of attack and keep the wing stalled.
 
-Move the stick **forward** to the centre: the nose drops, the angle of attack decreases and the air reattaches to the upper surface. The sailplane gains speed, pulled along by gravity. Once you have regained a safe speed (the process typically uses between 30 and 50 metres of height), ease back on the stick to level off.
+**Move the stick forward** as far as necessary to bring the angle of attack below the critical one. The air follows the shape of the wing again and the controls regain their effectiveness. As soon as you have enough speed, ease out smoothly to avoid a second stall.
 
 ::: {.callout-note title="Airmanship"}
-During a stall recovery, always keep the stick strictly centred laterally (no aileron). Instinctively trying to raise a dropped wing with aileron will make things worse: the down-going aileron increases the local angle of attack of that dropped wing, deepening its stall and violently starting the feared autorotation, or spin. Always use opposite rudder, and only rudder, to stop the yaw and hold the wings up.
+If a wing drops as you stall, resist the temptation to lift it with aileron. The down-going aileron can make the stall of that wing worse. Reduce the angle of attack at once and control the yaw as your sailplane's flight manual says. A wing drop on its own does not yet mean a developed spin^[British Gliding Association (BGA), *Instructor Manual*, 5th edition, chapter 10, pp. 10-2 and 10-3.].
 :::
 
 ## The accelerated stall: the danger in the turn
@@ -50,41 +50,51 @@ The stall speed given in the Flight Manual is for straight flight at 1 g. As you
 This **accelerated stall** is treacherous because the nose does not have to be particularly high. With an apparently normal nose attitude, pulling back on the stick in a steep turn can take the wing past the critical angle of attack without the pilot noticing until the wing lets go.
 
 ::: {.callout-warning title="Safety"}
-The statistically deadliest scenario: the **base-to-final** turn in the circuit, below 150 metres. The pilot uses rudder to line up with final, the nose swings to one side, the pilot compensates by pulling back on the stick… and the sailplane enters an asymmetric stall with no room to recover. Flying the circuit coordinated and with a speed margin is not a technical nicety: it is what separates a normal landing from an accident.
+In the **base-to-final** turn you see that you are going to overshoot the extended runway centreline. If you push too much rudder to point at the runway and pull back on the stick so that the nose does not drop, you can cause an asymmetric stall. So low, you may not have the height to get out. Keep the turn coordinated and watch your speed.
 :::
 
-## The spin: an aggravated, asymmetric stall
+## How a spin starts
 
-The spin (also called autorotation) is an extreme flight condition that results from an **asymmetric stall**: one wing stalls more deeply than the other.
-
-It is usually triggered in turbulent air or when the pilot is flying uncoordinated (with too much rudder or with crossed controls) close to the stall speed. The inner wing of the turn, already flying more slowly, stalls completely and drops sharply. As it drops, its angle of attack increases further and locks it in the stall, while the outer wing is still partly flying. That imbalance couples yaw and roll into a very fast rotation and a steep descent: up to 100 metres lost on each turn of about 4 seconds.
+In that turn, if one wing stalls more deeply than the other, the difference in lift and drag between them makes the sailplane roll and yaw towards the dropping wing. As it goes down, that wing meets the air at an even greater angle of attack. The motion feeds itself. This is the **autorotation** that characterises the spin.
 
 ### The three phases of the spin
 
-You need to know the three phases, because acting in the first costs much less height than acting in the third:
+* In the **incipient phase** the sailplane starts to rotate and the nose drops. If you reduce the angle of attack at once, you can break the stall before the spin develops.
+* In the **developed spin** the sailplane is still stalled. The rate of rotation and the rate of descent usually settle, although in some types they oscillate.
+* **Recovery** starts when you apply the recovery controls. When autorotation stops, you still have to get out of the dive. You lose height in the pull-out too.
 
-* **Incipient phase:** the spin is starting. The forces have not yet settled and the rotation is not yet steady. Recovering here (before the first full turn) costs much less height.
-* **Developed phase:** the rotation settles: rate of rotation, airspeed and rate of descent stabilise. The motion becomes regular. From here on, getting out can take one or more extra turns.
-* **Recovery phase:** from the moment you apply the recovery controls until the rotation stops. A sailplane certified under CS-22 must recover within one additional turn if it is approved for intentional spinning, and within one and a half turns if it is not^[EASA Certification Specifications CS-22, CS 22.221(c) and (d).]. If it takes longer, suspect your technique or a CG outside the limits. Each turn costs between 50 and 100 metres.
+How much height do you need to get out? It depends on the sailplane, on the CG position and on how far the spin has developed. Do not count on losing the same number of metres on every turn^[BGA, *Full spin recovery and aircraft flight manuals*, 12 March 2026.].
+
+In certification tests, EASA distinguishes configurations approved for intentional spinning from the rest. In the former it allows up to one additional turn to recover and in the latter, up to one and a half turns. If recovery is started on completing the first turn, the maximum is one additional turn in any configuration. The height the sailplane loses until it is back in level flight is measured separately^[EASA Certification Specifications CS-22, CS 22.221(b) to (f).].
 
 ## Spin recovery
 
-Getting out of a spin needs a methodical, counter-intuitive technique learned by heart (@fig-05-cap06-recuperacion-barrena). Always check the Aircraft Flight Manual (AFM) for your particular sailplane; the standard sequence is as follows^[AMC 22.221(c), (d), (e) and (f), *Spinning*; FAA, *Glider Flying Handbook* (FAA-H-8083-13B), 2024, chapter 8.]. First of all, in a powered sailplane, close the throttle; close the airbrakes if they were out and, if you have landing flap set, retract it as soon as you can. Then:
+::: {.callout-warning title="Safety"}
+**The procedure in your sailplane's flight manual (AFM) always takes precedence.**
 
-1. **Ailerons neutral:** stick laterally central. Aileron into the turn can speed up the rotation, and aileron against it can drive the wing deeper into the stall.
-2. **Full opposite rudder:** identify the direction of rotation and firmly apply the opposite pedal all the way (if you are turning right, full left rudder). This stops the yaw that feeds the rotation.
-3. **Stick forward:** move it forward until the rotation stops, to reduce the angle of attack and break the stall on both wings equally.
-4. **Recovery from the dive:** as soon as the rotation stops, **centralise the rudder** before pulling back on the stick. If you keep opposite rudder applied while pulling out of the dive, the resulting yaw can start a rotation in the opposite direction. With the rudder central and the wings level, pull back **gradually** to ease out of the dive: an abrupt pull-out can overstress the structure or cause a second stall.
+**Practise spin recovery with your instructor.** Before flying, check together that the configuration is approved for intentional spinning and go over the use of flaps and airbrakes. Having the airbrakes open can make recovery harder^[EASA, *Easy Access Rules for Sailplanes*, exercise 10, pp. 70 and 71. BGA, *Instructor Manual*, chapter 10, p. 10-3.].
+:::
+
+@fig-05-cap06-recuperacion-barrena shows the standard recovery from a **developed spin**. In a powered sailplane with the engine running, close the throttle first^[EASA, AMC 22.221(c) to (f), *Spinning*. The BGA sets out the use of full rudder and the transition to a spiral dive in the *Instructor Manual*, chapter 10, p. 10-3.].
+
+1. **Check that the ailerons are neutral.** The stick stays central laterally.
+2. **Apply full rudder against the rotation** to check the yaw that keeps the spin going.
+3. **Move the stick progressively forward** until autorotation stops. Even though you see the ground ahead of the nose, the wing is still stalled and you have to reduce the angle of attack.
+4. **Centralise the rudder as soon as autorotation stops.** With the wings level, pull out smoothly and without delay. If you pull sharply, you can overstress the structure or cause a second stall.
 
 ![Standard spin recovery technique (a universal method, but check the manual for YOUR sailplane!). *(FIX: the sequence leaves out moving the stick forward until the rotation stops and centralising the rudder when it stops, and the last panel pulls out of the dive with about 45° of bank. Redo it as: ailerons neutral → full opposite rudder → stick forward until the rotation stops → rudder central and wings level → smooth pull-out. Write “50–100 m”, with no full stop after “m”.)*](imagenes/05-cap06-recuperacion-barrena.png){#fig-05-cap06-recuperacion-barrena .corregir fig-alt="Sequence of panels seen from the cockpit: the sailplane enters a spin, the pilot applies opposite rudder and centres the stick, the rotation stops and the pilot pulls out of the dive."}
+
+::: {.callout-warning title="Safety"}
+**And if the sailplane goes on turning?** A spin can turn into a spiral dive. The speed builds up fast and the controls stiffen. Centralise the rudder as soon as autorotation stops, even though the horizon is still going round. Holding full rudder at that speed can overload the fin. If you are in a spiral dive, apply the recovery in chapter 7.
+:::
 
 ::: {.postit}
 **Chapter summary: stalling and spinning**
 
-* **Stall**: the wing “gives up” when it exceeds the critical angle of attack (≈ 15–18°). The stall starts at the wing root and spreads towards the tips: that is why the ailerons keep some authority at first. Warnings: high nose, soft controls and buffet; when the wing lets go, the nose drops.
-* **What raises the stall speed**: more mass, more load factor, airbrakes out and a dirty or iced wing. Positive flap lowers it.
-* **Accelerated stall**: in a steep turn (60° → 2 g), the stall speed rises by 41%. The wing can stall with the nose in an apparently normal attitude. The **base-to-final** turn in the circuit is the deadliest scenario.
-* **Stall recovery**: stick forward (lower the nose) is the only cure. Do not use aileron to raise a dropped wing: it deepens the stall and starts a spin.
-* **Spin (autorotation)**: an aggravated, asymmetric stall with three phases: **incipient** (recoverable within one turn), **developed** (steady motion) and **recovery** (the rotation stops). A certified sailplane recovers within one additional turn, or one and a half if it is not approved for spinning. Each turn costs 50–100 m of height.
-* **Spin recovery**: always check your sailplane's AFM. The standard sequence, with the airbrakes closed (and the throttle closed in a powered sailplane): 1. ailerons neutral; 2. full rudder against the rotation; 3. stick forward until the rotation stops; 4. **centralise the rudder** and ease out of the dive smoothly with the wings level.
+* The wing **stalls** when it exceeds the critical angle of attack (≈ 15–18°). In many sailplanes the stall starts at the wing root and spreads towards the tips. The warnings include a high nose, soft controls and buffet.
+* The **stall speed** rises with mass, load factor, airbrakes out and dirt or ice on the wing. Positive flap lowers it.
+* **Accelerated stall.** In a coordinated, level 60° turn (2 g), the stall speed rises by 41%. In the base-to-final turn you can stall with the nose in an apparently normal attitude and very little height to recover.
+* **At the first sign of the stall**, move the stick forward as far as necessary to reduce the angle of attack. If a wing drops, trying to lift it with aileron can make the stall worse.
+* In a **spin** there is an asymmetric stall and autorotation. It can go from the incipient phase to the developed one. During recovery you go on losing height until you are out of the dive.
+* **Recovery from a developed spin.** Your sailplane's AFM takes precedence. In the standard sequence, close the throttle if applicable, check that the ailerons are neutral, apply full opposite rudder and move the stick progressively forward. **Centralise the rudder when autorotation stops**, even if you go into a spiral dive. Level the wings before pulling out smoothly.
 :::
