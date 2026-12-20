@@ -21,6 +21,8 @@ another in cap05, the bibliography and the acknowledgements.
 
 ### Fixed
 
+* **Latest Spanish revision** — AFIL (exceptional in Spain, time limit), fin ballast, best glide
+  speed label, and new figures with their descriptions.
 * **cap04, flight information** — the text called Madrid and Barcelona Information «Flight
   Information Centres (FIC)». Outside the Canary Islands the flight information service is provided
   by the ACC; only Canarias Information is an FIC (AIP España, GEN 3.3), as Book 1 explains. Same in

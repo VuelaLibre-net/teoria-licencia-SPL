@@ -31,8 +31,10 @@ tarjetas:
         **60 minutes** before departure.
       * From an **uncontrolled aerodrome**, with information and alerting only:
         **before departure**.
-      * In flight (**AFIL**): ATS must receive it at least **10 minutes** before
-        you enter controlled airspace or cross an airway.
+      * In flight (**AFIL**, exceptional in Spain), the ATS unit must receive
+        it **at least 10 minutes before** the expected time of entry into a
+        control area or of crossing an airway. The time limit also applies to
+        entering an advisory area or crossing an advisory route.
 
       *Basis: SERA.4001(d); AIP España, ENR 1.10.*
     etiquetas: [Regulation]
@@ -64,14 +66,14 @@ tarjetas:
 
   - id: afil
     tipo: basica
-    anverso: What is an **AFIL** flight plan?
+    anverso: What is an **AFIL**? If you expect to cross an airway at 12:20 UTC, by what time must the ATS unit receive it?
     reverso: |
-      **A flight plan filed by radio from the air**, with the flight information
-      service (Madrid, Sevilla, Barcelona or Canarias Information), when there
-      is no coverage on the ground.
+      It is a **flight plan filed from the air**. In Spain it is transmitted by
+      radio in exceptional cases. Depending on the area, you can call Madrid,
+      Sevilla, Barcelona or Canarias Information.
 
-      ATS must receive it at least 10 minutes before you enter controlled
-      airspace.
+      The ATS unit must receive it **by 12:10 UTC at the latest**, at least
+      10 minutes before the expected crossing time.
 
   - id: tmg-autonomia
     tipo: basica
