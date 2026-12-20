@@ -17,6 +17,8 @@ file it was translated from (`origen-commit`). Terminology follows `en/terminolo
 
 ### Fixed
 
+* **Latest Spanish revision** — emergency parachute chapter rewritten, thermal centring
+  (Reichmann method 3), positive control check, airbrakes, and new figures with their descriptions.
 * **cap06, icing** — the text only said «descend at once». As in Book 3, the first step is now to
   leave the cloud or the precipitation with a 180° turn, with a warning that in freezing rain (FZRA)
   the warm air is usually above and descending may not be enough: if you cannot get out of it, land

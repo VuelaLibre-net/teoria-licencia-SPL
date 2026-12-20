@@ -1,6 +1,6 @@
 ---
 origen: 06-procedimientos-operativos/cap03-tecnicas-de-planeo.qmd
-origen-commit: 47fd0a0
+origen-commit: 9498c45
 ---
 
 # Soaring techniques
@@ -28,18 +28,20 @@ Think of a pan of boiling water: the heat rises from the bottom in irregular, in
 
 Finding a thermal is the easy part; the hard part is centring it well. The basic technique is **shifting the circle** towards the core (@fig-06-cap03-centrado-termica):
 
-1. When the vario starts to climb strongly, wait **2–3 seconds** to make sure you are inside the core and not on its leading edge.
+1. As you enter the thermal you may feel a **push in the seat** before the vario registers the climb. Watch how the climb develops to decide when to start turning.
 2. Start a coordinated turn with a bank of between **30° and 45°**. The sailplane will take between 15 and 25 seconds to complete each turn.
-3. Watch the vario during the turn: if the climb is stronger in one sector of the circle, the core lies towards that side. Widen the turn for 2–3 seconds in that direction (reducing the bank for a moment) and then tighten it again. You will be “carrying” the centre of your turn towards the core.
+3. During the turn, notice **how the rate of climb changes**. Imagine the vario reads 2 m/s. If a moment ago it read 1 m/s, the climb is improving. If it read 3 m/s, it is getting worse, even though you are still going up.
 
 And what if you turned the wrong way on entry and the vario sinks as soon as the turn is established? That is where the **270-degree technique** comes in: remember at which point of the turn you had the best climb, complete 270° of turn, fly straight for 2–4 seconds towards that point and turn again in the same direction. It works better than reversing the turn, which takes time, covers more distance and usually takes you away from the core.
 
-In @fig-06-cap03-centrado-termica, the climb is strongest each time the high wing points towards the lake. That is where the core is: as you pass that point of the circle, flatten the turn for a few seconds to move towards the lake, then tighten it again. The whole circle shifts towards the good area.
+In @fig-06-cap03-centrado-termica, each time the high wing points towards the lake you are passing through the area of best climb. The lake is your reference for remembering which way you want to move the circle. The dashed line shows the result.
 
 ![Thermal centring technique: shifting the turn towards the core](imagenes/06-cap03-centrado-termica.jpg){#fig-06-cap03-centrado-termica fig-alt="Relief map seen from above with a lake to the north-east. One continuous turning circle over the slope and a dashed one shifted towards the lake, labelled “Move the circle towards the lake”. Another label says that lift is strongest when the high wing points towards the lake."}
 
 ::: {.callout-tip title="Golden rule"}
-If one wing lifts as you fly through a thermal, the core is on that side: **turn towards the rising wing**. Once the turn is established, never reverse it: adjust it. **Widen (flatten) the turn when the climb improves**, to move towards the core, and **tighten it when the climb gets worse**, to come back towards the good area. With time this adjustment becomes automatic and you no longer need to work it out consciously.
+If the thermal is free and a wing lifts as you enter it, turn towards that side. Once in the turn, **Reichmann's method 3** lets you centre the thermal without changing direction^[Helmut Reichmann, *Cross-Country Soaring*, Thomson Publications, 1978, pp. 9-10. In “Three Centering Methods” (p. 10), Reichmann explains that the adjustment depends on how the rate of climb varies. The bank angles he proposes are a guide only.].
+
+If the climb improves, **widen the turn** by reducing the bank. If it gets worse, **tighten it** by increasing the bank. If the climb stays the same, **hold the bank**.
 :::
 
 ### Traffic in the thermal
@@ -121,7 +123,7 @@ A sailplane carrying water ballast has a **significantly higher stall speed** (u
 ::: {.postit}
 **Chapter summary: soaring techniques**
 
-* **Centring a thermal**: feel the push in the seat. If the right wing lifts, the core is to the right: turn right. Widen (flatten) the turn when the climb improves and tighten it when it gets worse. With practice, this cycle becomes automatic. In a shared thermal, turn the same way as the first sailplane there.
+* **Centring a thermal**: you may feel the push in the seat before the vario climbs. If the thermal is free, turn towards the wing that lifts. If there is already another sailplane in it, respect its direction of turn. With Reichmann's method 3, widen the turn if the climb improves, tighten it if it gets worse and hold the bank if the climb stays the same.
 * **Side string**: an optional complementary technique for showing, as a teaching aid, the angle of attack in slow flight; it does not replace the central string or the airspeed indicator.
 * **MacCready ring**: your selector of the best speed. Set the ring to the climb rate you expect to find (for example, 2 m/s) and fly at the speed it shows. Speed up in sinking air, slow down in rising air.
 * **Ridge**: stay close in on the windward side, with an escape route towards the valley always available. If the hill is on your right, you have right of way. Never turn towards the hill.
