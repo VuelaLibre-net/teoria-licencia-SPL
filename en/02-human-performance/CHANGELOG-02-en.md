@@ -11,6 +11,15 @@ The English edition is a translation of the Spanish book `02-factores-humanos`. 
 records in its front matter the Spanish file it comes from (`origen`) and the commit of that file it
 was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
+## [In progress]
+
+### Fixed
+
+* **Chapter 2, disorientation, and Anki** — ported from the Spanish: “trust your instruments
+  blindly” is restored for when the visual reference is lost, with the instruments the glider
+  carries and the cloud flying rating (SFCL.215) as context; without it, get back into visual
+  conditions at once. Safety box, summary and card `ilusiones-sensoriales`. Technical change.
+
 ## [0.9.0] — 20 December 2026
 
 **What to reread:** hyperventilation in **cap02** and **cap04**, the examination figures in the

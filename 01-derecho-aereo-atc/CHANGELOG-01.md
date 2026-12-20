@@ -41,7 +41,7 @@ rompe la compilación.
 
 * **cap04 y Anki** — la formación en autolanzamiento pide al menos 5 lanzamientos en doble mando,
   que pueden hacerse en un TMG, y 5 en solitario bajo supervisión. Para mantener el
-  autolanzamiento cuentan también los despegues en TMG, sin que eso dé atribuciones de TMG
+  autolanzamiento cuentan también los despegues en TMG, aunque no dan atribuciones de TMG
   (SFCL.155, letras a y c; #123). Se amplía la tarjeta `recencia-por-metodo-de-lanzamiento`.
 
 ### Maqueta y producción
