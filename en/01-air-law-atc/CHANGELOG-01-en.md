@@ -15,6 +15,13 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ### Fixed
 
+* **Chapter 13, accident reporting** — ported from the Spanish: accident, incident and serious
+  incident are redefined; in Spain **every** incident, serious or not, is notified without delay to
+  the investigation authority, and the 72-hour deadline applies to AESA's SNS; just culture now
+  states its limits. Five Anki cards rewritten. Technical change; reread the whole chapter.
+* **Chapter 4, licensing** — ported from the Spanish: a retractable engine does not by itself give
+  self-launch privileges, and TMG privileges are needed even if you hold the self-launch one.
+  Technical change.
 * **Bibliography** — added AIP España, Regulation (EU) No 748/2012 (Part 21), Implementing
   Regulations (EU) 2023/1770 and 2023/1771, CS-22, CS-ETSO (ETSO-C23, parachutes), Royal Decree
   141/2026, ICAO Doc 9432 and AESA's phraseology guide (A-ASA-FRAS-01). Annexes 4, 5 and 10 join the

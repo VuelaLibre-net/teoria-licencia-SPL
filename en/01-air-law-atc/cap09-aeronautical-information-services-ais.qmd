@@ -1,11 +1,11 @@
 ---
 origen: 01-derecho-aereo-atc/cap09-servicios-de-informacion-aeronautica-ais.qmd
-origen-commit: 7ee3ea1
+origen-commit: 610f46d
 ---
 
 # Aeronautical information services (AIS)
 
-> Information is safety. A pilot who ignores the NOTAMs is flying blind towards danger.
+> Take off without reading the NOTAMs and you are flying blind: you do not know which areas are active or what has changed on your route.
 >
 >
 > In this chapter you will learn:
@@ -15,7 +15,7 @@ origen-commit: 7ee3ea1
 > * The pilot's legal duty to consult the available information before the flight.
 > * Where to consult all this, and how to see the NOTAMs and restrictions on the map.
 
-## Information is safety
+## Getting informed before you fly
 
 Before take-off, the pilot must “become familiar with all available information appropriate to the intended operation”. It is not advice but a **legal obligation**.^[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.2010.] To help you comply, States provide Aeronautical Information Services (**AIS**).
 
@@ -23,7 +23,7 @@ In Spain, the main provider is **ENAIRE**, and it all comes together in the Inte
 
 ## The AIP (Aeronautical Information Publication)
 
-The **AIP** is a country's aviation “bible”. It holds the permanent information you need to navigate, organised in three parts (@fig-01-cap09-estructura-aip):
+The **AIP** holds the permanent information you need to navigate, organised in three parts (@fig-01-cap09-estructura-aip):
 
 1. **GEN (General)**: regulations, distress signals, conversion tables, sunrise and sunset, available services.
 2. **ENR (En-route)**: airspace structure (airways, prohibited and restricted areas), radio navigation aids, navigation warnings.

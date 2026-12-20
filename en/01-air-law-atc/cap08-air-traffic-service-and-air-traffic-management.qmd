@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/cap08-servicio-de-transito-aereo.qmd
-origen-commit: 7ee3ea1
+origen-commit: 06a636e
 ---
 
 # Air traffic service (ATS) and air traffic management (ATM)
@@ -51,7 +51,7 @@ Here the responsibility is **yours**. FIS warns you (“traffic at 12 o'clock”
 
 ## Alerting service (ALRS)
 
-Your life insurance. It is activated when there is an emergency or when there are fears for an aircraft's safety, and it works in three phases of growing concern (@fig-01-cap08-fases-emergencia):
+This is the one that comes looking for you. It is activated when there is an emergency or when there are fears for an aircraft's safety, and it works in three phases of growing concern (@fig-01-cap08-fases-emergencia):
 
 1. **INCERFA (uncertainty phase)**: there is uncertainty about the safety of the aircraft and its occupants, and ATS starts gathering information. It is declared in two situations:
   
@@ -84,7 +84,7 @@ Of the three, the one that affects you directly is the second.
 
 For decades, military airspace was military seven days a week, used or not. Today the **flexible use of airspace** (**FUA**) applies: airspace is a single resource, shared out every day according to who really needs it. Each afternoon a management cell decides which areas will be activated the next day and publishes them in the **Airspace Use Plan (AUP)** —and any same-day updates in the **Updated Airspace Use Plan (UUP)**—.
 
-The result is areas that only exist at certain times: **TSAs** (*Temporary Segregated Areas*, closed to all other traffic while active) and **TRAs** (*Temporary Reserved Areas*, where ATC may authorise transit under published conditions). And routes that are only open when the area they cross is free: **CDRs** (*Conditional Routes*).
+The result is areas that only exist at certain times: **TSAs** (*Temporary Segregated Areas*, closed to all other traffic while active) and **TRAs** (*Temporary Reserved Areas*, where ATC may authorise transit under certain conditions). And routes that are only open when the area they cross is free: **CDRs** (*Conditional Routes*).
 
 ::: {.callout-tip title="Golden rule"}
 The chart tells you where an area is, never whether it is active today. For that you need the NOTAMs and the daily airspace publication (**AUP/UUP**), and you check them while preparing the flight, not in the air.

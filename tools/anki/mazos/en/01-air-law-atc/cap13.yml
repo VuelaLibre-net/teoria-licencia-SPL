@@ -9,14 +9,18 @@ titulo: "Accident reporting"
 tarjetas:
   - id: definicion-de-accidente
     tipo: basica
-    anverso: What is an **accident**?
+    anverso: Which consequences make a flight occurrence an **accident**?
     reverso: |
-      **Fatal or serious injuries, structural damage to the aircraft, or the
-      aircraft missing or inaccessible.**
+      Any one of these cases during the operation of the glider is enough.
 
-      Minor damage to the aircraft skin (small dents or puncture holes) does
-      not suffice on its own, but in a composite glider skin cracking or
-      delamination can affect structural strength.
+      * **Fatal or serious injuries** through being on board or through direct contact with the glider or its parts.
+      * **Damage or structural failure** that affects strength, performance or flight characteristics and would normally require major repair or replacement of the affected component.
+      * The aircraft is **missing or completely inaccessible**.
+
+      A small dent in the skin is not enough on its own. A delamination in a
+      composite glider can compromise its structural strength.
+
+      *Basis: Regulation (EU) No 996/2010, Article 2(1).*
 
   - id: incidente-grave
     tipo: basica
@@ -29,45 +33,55 @@ tarjetas:
 
   - id: plazos-de-notificacion
     tipo: basica
-    anverso: To whom, and by when, is an accident or serious incident reported?
+    anverso: In Spain, when do you notify the investigation authority if you have an accident or incident in your glider?
     reverso: |
-      **Without delay to the accident investigation authority** (formerly the
-      CIAIAC), and **to AESA (SNS / ECCAIRS 2) within 72 hours at most** (which
-      also receives all other mandatory occurrences under Reg. 2015/1018).
+      **Without delay, even if the incident is not serious.** Notify through
+      the authority's General Secretariat. If the incident is not serious, the
+      authority decides whether to investigate it.
+
+      The 72-hour deadline for AESA's SNS does not apply to this notification.
+
+      *Basis: Ley 2/2024, Articles 6 and 9(1)(c), and Regulation (EU) No 996/2010, Article 9.*
     etiquetas: [Regulation]
 
   - id: sucesos-de-notificacion-obligatoria
     tipo: basica
-    anverso: Apart from accidents and serious incidents, which occurrences must a sailplane pilot report?
+    anverso: As pilot-in-command of a glider, what must you report to AESA's SNS, and by when?
     reverso: |
-      **Those listed in Regulation 2015/1018** (Annex V, Section 2). For
-      example: an airspace infringement, a near collision requiring an
-      avoidance manoeuvre, a cable release that endangered the sailplane, an
-      emergency call, or being left with no safe landing area.
+      **Accidents, serious incidents and the occurrences on the sailplane list**,
+      such as an airspace infringement or a cable release that endangered or
+      could have endangered the glider or a person.
 
-      *Basis: Regulation (EU) No 376/2014, Article 4; Commission Implementing
-      Regulation (EU) 2015/1018, Annex V.*
+      **72 hours from becoming aware of the occurrence**, unless exceptional
+      circumstances prevent it. Use your organisation's system or, if you have
+      none, report directly to AESA through ECCAIRS 2.
+
+      *Basis: Regulation (EU) No 376/2014, Article 4, and Commission Implementing Regulation (EU) 2015/1018, Annex V, Section 2.*
     etiquetas: [Regulation]
 
   - id: preservar-los-restos
     tipo: basica
     anverso: After an accident, what is the order of priorities?
     reverso: |
-      1. **Save lives** and prevent further danger (fire).
-      2. **Do not touch anything.**
+      First, **help the injured and prevent other dangers**.
 
-      Preserving the wreckage is vital for the technical investigation. Only
-      move it for safety reasons or to help the injured, and photograph
-      anything before you move it.
+      **Leave the wreckage where it is.** Only move it for safety, to give
+      assistance or with the express authorisation of the authority in control
+      of the site. If you can do so without delaying help, photograph anything
+      before you move it.
+
+      *Basis: Regulation (EU) No 996/2010, Article 13(2).*
     etiquetas: [Safety]
 
   - id: cultura-justa-notificacion
     tipo: basica
-    anverso: What is reporting for, according to **just culture**?
+    anverso: How does **just culture** protect you when you report a mistake to AESA?
     reverso: |
-      **To learn, not to find someone to blame** (except for gross negligence
-      or wilful misconduct).
+      If AESA learns of an unpremeditated or inadvertent infringement only from
+      the report, **it may not bring proceedings against you for that reason**.
 
-      Do not be afraid to report your mistakes: it is the only way the system
-      improves.
+      The protection has exceptions for **wilful misconduct or gross
+      negligence**. Criminal law still applies.
+
+      *Basis: Regulation (EU) No 376/2014, Article 16(6) and (10).*
     etiquetas: [Golden rule]

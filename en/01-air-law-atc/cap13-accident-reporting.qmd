@@ -1,64 +1,77 @@
 ---
 origen: 01-derecho-aereo-atc/cap13-notificacion-de-accidentes.qmd
-origen-commit: 7ee3ea1
+origen-commit: dcfcec5
 ---
 
 # Accident reporting
 
-> Reporting occurrences is not about finding someone to blame. It is about learning from mistakes so that the sky stays safe for everyone.
+> Telling others what happened to you in flight can help another pilot avoid the same danger.
 >
 >
 > In this chapter you will learn:
 >
 >
-> * The legal differences between an accident, a serious incident and an incident.
-> * When you must report an occurrence to the accident investigation authority and to AESA, and the deadlines: without delay to the former, within 72 hours to the latter.
-> * The “just culture” principle: reporting honest mistakes without fear of punishment.
+> * To tell an accident from an incident and to recognise when an incident is serious.
+> * When you must tell the investigation authority without delay, and when you must also report to AESA.
+> * How “just culture” protects you when you report a mistake.
 
 ## Key definitions
 
-In aviation, not everything is an accident. European rules distinguish three levels of severity (@fig-01-cap13-piramide-sucesos):^[Regulation (EU) No 996/2010, Article 2, and Regulation (EU) No 376/2014, Article 2.]
+In aviation, not everything is an accident. To know how an event is classified, look at the injuries, the damage and the risk you ran (@fig-01-cap13-piramide-sucesos).^[Regulation (EU) No 996/2010, Article 2.]
 
-1. **ACCIDENT**: between the time anyone boards with the intention of flight and the time everyone has disembarked, someone is fatally or **seriously** injured (for instance, hospitalisation for more than 48 hours commencing within 7 days of the injury, or fractures other than simple fractures of fingers, toes or nose); the aircraft suffers major structural damage or failures that affect its strength or flight capability; or the aircraft goes missing or becomes inaccessible. Note: damage limited to parts such as wing tips, wheels, brakes or minor damage to the aircraft skin (such as small dents or puncture holes) is not enough, on its own, to make it an accident; in a composite glider, however, skin cracking or delamination can affect structural strength and constitute an accident.
-2. **SERIOUS INCIDENT**: an occurrence with a high probability of having ended in an accident. The classic “near miss”.
-3. **INCIDENT**: any other occurrence that affects or could affect safety, without reaching the above.
+1. **Accident**. It can happen from the time anyone boards with the intention of flight until disembarkation. Any one of these cases is enough.
 
-![Occurrence severity pyramid (Regulation (EU) No 996/2010).](imagenes/01-cap13-piramide-sucesos.png){#fig-01-cap13-piramide-sucesos width="100%"}
+   * A person is fatally or seriously injured through being on board or through direct contact with the glider or any of its parts. For example, an injury is serious if it requires more than 48 hours in hospital and admission begins within 7 days. Fractures also count, except simple fractures of fingers, toes or nose.
+   * The aircraft sustains damage or structural failure that affects its structural strength, performance or flight characteristics and would normally require major repair or replacement of the affected component.
+   * The aircraft is missing or completely inaccessible.
 
-## The duty to report: the occurrence reporting system
+   Take care with damage. A small dent in the skin, or damage limited to a wing tip, a wheel or the brakes, is not enough on its own. In a composite glider, skin cracking or delamination can indeed compromise structural strength and constitute an accident.
 
-To improve safety, the State needs data: not to punish, but to prevent. That is why there are two systems side by side:
+2. **Incident**. An occurrence associated with the operation of the aircraft, other than an accident, which affects or could affect safety of operation.
+3. **Serious incident**. An incident in which there was a high probability of an accident. The classic “near miss”.
 
-* **Mandatory reporting**: accidents and serious incidents and, in addition, the sailplane occurrences listed in Regulation 2015/1018.^[Commission Implementing Regulation (EU) 2015/1018, Annex V, Section 2.] They include an airspace infringement, a cable release that endangered the glider, a near collision requiring an emergency avoidance manoeuvre, an emergency call, and being left with no safe landing area.
-* **Voluntary reporting**: if something happens to you that you do not have to report, but you think others could learn from it, report it anyway.
+![Severity and frequency of occurrences in flight.](imagenes/01-cap13-piramide-sucesos.png){#fig-01-cap13-piramide-sucesos width="100%"}
 
-### To whom, and when?
+## Whom do you tell, and when?
 
-1. **The accident investigation authority**: investigates the technical causes so that the same thing does not happen again. Since 15 July 2026 it has been the Autoridad Administrativa Independiente para la Investigación Técnica de Accidentes e Incidentes ferroviarios, marítimos y de aviación civil (the Spanish independent authority for the technical investigation of railway, maritime and civil aviation accidents and incidents), which replaced the CIAIAC (Comisión de Investigación de Accidentes e Incidentes de Aviación Civil, the Spanish Civil Aviation Accident and Incident Investigation Commission).^[Ley 2/2024 of 1 August and Real Decreto 141/2026 of 25 February.]
-2. **AESA** (Agencia Estatal de Seguridad Aérea, the Spanish Aviation Safety Agency): runs the occurrence reporting system (*Sistema de Notificación de Sucesos*, SNS), supplemented in Spain by national rules^[Real Decreto 1088/2020 of 9 December.] and integrated with the European **ECCAIRS 2** portal, to analyse risks. It may not use what it learns only from your report to bring proceedings against you for an unintentional error or an oversight.^[Regulation (EU) No 376/2014, Article 16(6).]
+During an aerotow, the cable releases early and puts your glider in danger. You manage to land without damage. Whom do you tell? In Spain you have to give **two notifications** (@fig-01-cap13-flujo-notificacion).
 
-The deadlines and recipients differ (@fig-01-cap13-flujo-notificacion). To the investigation authority, report **accidents and serious incidents** **without delay**.^[Regulation (EU) No 996/2010, Article 9.] To AESA, report accidents, serious incidents and all other mandatory occurrences within **72 hours** of becoming aware of them,^[Regulation (EU) No 376/2014, Article 4(7).] through your organisation's system or, if you do not belong to one, directly to AESA's SNS (via ECCAIRS 2).
+### To the investigation authority, without delay
+
+The release endangered the flight. That is enough for it to be an incident. In Spain, as pilot, you must notify the investigation authority **without delay** of any accident or incident involving your glider. Do so through its General Secretariat (*Secretaría General*).^[Regulation (EU) No 996/2010, Article 9(1), and Ley 2/2024 of 1 August, Article 9(1)(c), second paragraph.]
+
+**What if the incident is not serious?** You still have to notify. In that case, the authority decides whether investigating it can help prevent other incidents.^[Ley 2/2024, Article 6(1).] This body replaced the CIAIAC (the Spanish Civil Aviation Accident and Incident Investigation Commission) on 15 July 2026.^[Autoridad Administrativa Independiente para la Investigación Técnica de Accidentes e Incidentes ferroviarios, marítimos y de aviación civil (the Spanish independent authority for the technical investigation of railway, maritime and civil aviation accidents and incidents). Ley 2/2024, first additional provision, and Real Decreto 141/2026 of 25 February.]
+
+### To AESA's occurrence reporting system, within 72 hours
+
+The Spanish Aviation Safety Agency (AESA, *Agencia Estatal de Seguridad Aérea*) analyses risks through the occurrence reporting system (*Sistema de Notificación de Sucesos*, SNS).^[Real Decreto 1088/2020 of 9 December.] As pilot-in-command you must report **accidents, serious incidents and the occurrences on the mandatory list for sailplanes**.^[Regulation (EU) No 376/2014, Article 4(1) and 4(6)(a), and Commission Implementing Regulation (EU) 2015/1018, Annex V, Section 2.]
+
+Why give the second notification? Because the list includes any winch or aerotow cable release that endangered or could have endangered the glider, its occupants or another person. It also includes airspace infringements, near collisions requiring an emergency avoidance manoeuvre, emergency calls and situations in which you are left without a safe landing area.
+
+Use your organisation's system. If you do not belong to one, or yours has no system of its own, report directly to AESA through the European **ECCAIRS 2** portal. You have **72 hours from becoming aware of the occurrence**, unless exceptional circumstances prevent it.^[Regulation (EU) No 376/2014, Article 4(7).] Do not wait until you have filled in the form to notify the investigation authority.
+
+If an occurrence could help other pilots and it is not mandatory to report it to the SNS, you may report it to AESA voluntarily.^[Regulation (EU) No 376/2014, Article 5.]
+
+![In Spain, a single occurrence can require two notifications with different deadlines.](imagenes/01-cap13-flujo-notificacion.png){#fig-01-cap13-flujo-notificacion width="100%" fig-alt="Two independent questions. Notify the investigation authority without delay of any accident or incident, even if it is not serious. For accidents, serious incidents and occurrences on the sailplane list, report to the SNS within 72 hours of becoming aware of them, unless exceptional circumstances prevent it."}
 
 ::: {.callout-tip title="Golden rule"}
-European regulations promote a “just culture”. The aim of reporting is **NOT to find someone to blame** (except for gross negligence or wilful misconduct), but to **learn**. Do not be afraid to report your mistakes: it is the only way the system gets better.
+**Just culture** protects you when you own up to a mistake. If AESA learns of an unpremeditated or inadvertent infringement only from the report, it may not bring proceedings against you for that reason. There are exceptions for wilful misconduct or gross negligence, and criminal law still applies.^[Regulation (EU) No 376/2014, Article 16(6) and (10).]
 :::
-
-![The occurrence reporting process.](imagenes/01-cap13-flujo-notificacion.png){#fig-01-cap13-flujo-notificacion width="100%"}
 
 ::: {.callout-warning title="Safety"}
 If you suffer or witness an accident:
 
-1. Priority: **save lives** and prevent further danger (fire, etc.).
-2. Then: **DO NOT TOUCH ANYTHING**. The technical investigation depends on the wreckage being left as it is. Only move it if this is necessary for safety reasons or to help the injured, or if the person in control of the site authorises it; and, if you can, photograph anything before you move it.^[Regulation (EU) No 996/2010, Article 13.]
+1. **Save lives** and prevent other dangers, such as a fire.
+2. **Leave the wreckage where it is**. Only move it for safety reasons, to help the injured or with the express authorisation of the authority in control of the site. If you can, photograph anything before you move it.^[Regulation (EU) No 996/2010, Article 13.]
 :::
 
 ::: {.postit}
 **Chapter summary: accidents and incidents**
 
-* **Accident**: there are fatal or serious injuries, structural damage to the aircraft, or the aircraft goes missing or becomes inaccessible.
-* **Serious incident**: an incident in which the circumstances indicate that there was a high probability of an accident (Regulation 996/2010 gives examples in its Annex).
-* **To whom and by when**: **accidents and serious incidents** must be reported **without delay** to the **accident investigation authority** (formerly the CIAIAC); those cases and all other mandatory occurrences must be reported to **AESA** (via SNS / ECCAIRS 2) within **72 hours** at most.
-* **What must be reported to AESA**: not only accidents and serious incidents, but also the occurrences listed in Regulation 2015/1018, such as an airspace infringement, a near collision with an avoidance manoeuvre or a cable release that endangered the glider.
-* **Just culture**: the aim of reporting is to learn, not to punish honest mistakes or oversights (except for gross negligence or wilful misconduct).
-* **Evidence**: do not touch anything, except to save lives or prevent another hazard. The investigation needs the wreckage left as it is.
+* **Accident**. There are fatal or serious injuries, major structural damage to the aircraft, or it goes missing or is completely inaccessible.
+* **Incident**. It affects or could affect safety of operation. It is **serious** if there was a high probability of an accident.
+* In Spain, notify the **investigation authority without delay** of any accident or incident, even if it is not serious.
+* **AESA's SNS**. Report accidents, serious incidents and the occurrences on the sailplane list, such as an airspace infringement. You have **72 hours from becoming aware**, unless exceptional circumstances prevent it. Use your organisation's system or, if you have none, ECCAIRS 2.
+* **Just culture** protects you when you report an unintentional mistake. There are exceptions for gross negligence or wilful misconduct.
+* **Evidence**. Preserve the accident wreckage. Helping the injured and safety take priority.
 :::
