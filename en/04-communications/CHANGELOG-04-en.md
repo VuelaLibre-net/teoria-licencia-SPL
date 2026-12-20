@@ -15,6 +15,10 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ### Fixed
 
+* **Figures** — the English edition now shows the same figures as the current Spanish one. Figures
+  drawn by code are regenerated with English labels; the others that had been redrawn in Spanish
+  carry Spanish labels until an English version is drawn, with their captions and descriptions
+  updated.
 * **Transponder codes, frequencies and CAVOK, chapters 2, 4 and 7** — in Spain 7000 (uncontrolled)
   or 2000 (controlled) absent instructions; local assignment of gliding frequencies; CAVOK as four
   conditions; where to find SIGMET and AIRMET. Glossary and cards follow.
