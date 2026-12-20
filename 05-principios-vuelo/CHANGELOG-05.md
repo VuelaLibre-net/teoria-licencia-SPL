@@ -5,16 +5,16 @@
 De la edición `1.0-rc.11` de [VuelaLibre](https://vuelalibre.net/libros/principios-vuelo/)
 (21 de noviembre de 2026) a la `1.0.0-rc.1`.
 
-* **Barrena (cap. 6).** El pósit anterior empezaba por el pedal contrario. En la salida
-  estándar, comprueba antes que los **alerones están centrados**. Tras pisar el pedal
-  contrario, adelanta progresivamente la palanca. **Centra los pedales al cesar la
+* **Barrena (cap. 6).** En la salida estándar, pisa a fondo el pedal contrario y adelanta
+  progresivamente la palanca **sin tocar los alerones**. **Centra los pedales al cesar la
   autorrotación**, aunque sigas virando. La altura perdida no es fija (no des por buenos
   50–100 m por vuelta): depende del planeador, del centrado y del desarrollo de la
   barrena, y sigues perdiendo altura al recoger.
 * **Picado en espiral (cap. 7).** Si estás tirando, **afloja, nivela las alas y recoge**
-  con suavidad y sin demora. El pósit anterior recomendaba sacar los aerofrenos cerca
-  de la V<sub>NE</sub>. Esa indicación por sí sola no basta para decidirlo. Tanto en
-  barrena como en espiral, **prevalece el manual de vuelo de tu planeador**.
+  con suavidad y sin demora. Si la velocidad se acerca a la V<sub>NE</sub>, los aerofrenos
+  sirven para frenarla: en muchos planeadores pueden abrirse del todo hasta la
+  V<sub>NE</sub>. Sácalos poco a poco y lo justo. Tanto en barrena como en espiral,
+  **prevalece el manual de vuelo de tu planeador**.
 * **Velocidad de maniobra (cap. 5).** El resumen la llamaba «segura» en turbulencia.
   La velocidad máxima en aire turbulento es la **V<sub>RA</sub>**, donde termina el arco
   verde. La **V<sub>A</sub>** de cálculo baja al volar más ligero. La pérdida del ala al
@@ -43,6 +43,17 @@ exige que la versión en curso tenga su entrada aquí**: subir la versión sin r
 rompe la compilación.
 
 ## [En curso]
+
+### Corregido
+
+* **cap06, glosario y Anki** — la salida de barrena empieza por el pedal contrario a fondo, y
+  los alerones no se tocan durante la salida. Afecta a los pasos, al resumen, a la entrada
+  «Barrena» del glosario y a la tarjeta `salida-de-barrena`. La figura de la salida de barrena
+  queda marcada para rehacer, porque su primera viñeta es «Alerones al centro» (#124, punto 05-2).
+* **cap07 y Anki** — se recuperan los aerofrenos en la salida de la espiral. Muchos planeadores
+  los admiten abiertos del todo hasta la V<sub>NE</sub>; se usan poco a poco y lo justo, dentro
+  del límite del modelo, y con ellos fuera baja la carga de cálculo. Afecta al recuadro
+  «¿Y los aerofrenos?», al resumen y a la tarjeta `aerofrenos-en-espiral` (#124, punto 05-3).
 
 ## [1.0.0-rc.1] — 18 de diciembre de 2026
 

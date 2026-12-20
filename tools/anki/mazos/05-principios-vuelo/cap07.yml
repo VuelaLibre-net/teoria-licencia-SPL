@@ -58,11 +58,12 @@ tarjetas:
 
   - id: aerofrenos-en-espiral
     tipo: basica
-    anverso: ¿Basta con acercarte a la línea roja en una espiral para decidir sacar los aerofrenos?
+    anverso: La espiral te lleva hacia la V_NE. ¿Puedes sacar los aerofrenos?
     reverso: |
-      **No.** A gran velocidad pueden abrirse de golpe y reducir la carga
-      admisible durante la recogida. Sigue el procedimiento y los límites
-      del manual de vuelo de tu planeador.
+      **Sí, si tu AFM lo permite: muchos planeadores los admiten abiertos del
+      todo hasta la V_NE.** Sácalos poco a poco y lo justo, porque a gran
+      velocidad la succión puede abrirlos de golpe. Con ellos fuera baja la
+      carga admisible.
     etiquetas: [Seguridad]
 
 
@@ -81,7 +82,7 @@ tarjetas:
 #  [3]
 #     **Cómo salir**: 1. nivela las alas (alerones y pie coordinados al lado contrario del viraje)
 #     —es lo primero, el alabeo sostiene la espiral—; 2. recupera suave del picado; 3. si la
-#     velocidad se acerca a la V~NE~, frena con aerofrenos (suavemente).
+#     velocidad se acerca a la V_NE, frena con aerofrenos (suavemente).
 #  [4]
 #     **Causa típica**: pérdida de referencia visual (nubes, noche) y distracción. El planeador
 #     tiene tendencia espiral; si lo dejas solo con un pequeño alabeo, la espiral crece sola.
