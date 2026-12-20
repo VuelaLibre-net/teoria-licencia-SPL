@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/cap07-reglamentacion-de-transito-aereo-estructura-del-espacio-aereo.qmd
-origen-commit: 15c23b5
+origen-commit: 6bca31f
 ---
 
 # Air traffic regulations: airspace structure
@@ -18,7 +18,7 @@ origen-commit: 15c23b5
 
 ## The road map of the sky
 
-The air is not free, or at least not all of it. To keep traffic in order, airspace is divided into **classes** (A to G) and **zones**. You need to know where you are, both to stay within the law and to stay out of danger.
+The air is not free, or at least not all of it. To keep traffic in order, airspace is divided into **classes** (A to G) and **zones**, and different rules apply in each.
 
 ## Controlled vs uncontrolled airspace
 
@@ -45,7 +45,7 @@ The **transponder** does not depend on the airspace class. In Spain it is mandat
 ICAO rules define classes **B** and **F**, but in practice they are not used for general aviation or training in Spain. Below FL195 and outside TMAs, CTRs and airways, Spanish airspace is mostly class G; classes A, C, D and E are found on routes and around airports. Above FL195 everything is class C,^[SERA.6001(b).] but VFR flight above FL195 is prohibited as a general rule, except in airspace reserved for the purpose (such as wave windows) or up to and including FL285 with an ATS clearance under the procedures published in the AIP.^[SERA.5005(d)(2).]
 :::
 
-![Visual summary of the airspace classes used in Spain (A, C, D, E, G). *(FIX: replace the pyramid with a true SFC–FL195+ vertical cross-section showing CTR, TMA, airways, class G, class C vs D separation and gliders.)*](imagenes/01-cap07-clases-espacio-aereo.jpg){#fig-01-cap07-clases-espacio .corregir}
+![Visual summary of the airspace classes used in Spain (A, C, D, E, G).](imagenes/01-cap07-clases-espacio-aereo.jpg){#fig-01-cap07-clases-espacio}
 
 ## Airspace volumes
 

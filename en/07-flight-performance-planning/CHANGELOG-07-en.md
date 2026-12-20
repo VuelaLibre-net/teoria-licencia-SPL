@@ -11,7 +11,7 @@ The English edition is a translation of the Spanish book `07-planificacion-rendi
 records in its front matter the Spanish file it comes from (`origen`) and the commit of that file it
 was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
-## [In progress]
+## [0.9.0] — 20 December 2026
 
 **What to reread:** **the whole of cap01, cap02 and cap04**, which were reworked after the
 December 2026 audit of the Spanish book; in cap03, the new section on what the rules require
@@ -21,6 +21,12 @@ another in cap05, the bibliography and the acknowledgements.
 
 ### Fixed
 
+* **Figures** — the English edition now shows the same figures as the current Spanish one. Figures
+  drawn by code are regenerated with English labels; the others that had been redrawn in Spanish
+  carry Spanish labels until an English version is drawn, with their captions and descriptions
+  updated.
+* **Latest Spanish revision** — AFIL (exceptional in Spain, time limit), fin ballast, best glide
+  speed label, and new figures with their descriptions.
 * **cap04, flight information** — the text called Madrid and Barcelona Information «Flight
   Information Centres (FIC)». Outside the Canary Islands the flight information service is provided
   by the ACC; only Canarias Information is an FIC (AIP España, GEN 3.3), as Book 1 explains. Same in

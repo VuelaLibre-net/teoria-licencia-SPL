@@ -1,0 +1,149 @@
+---
+origen: 09-navegacion/cap06-uso-de-gnss.qmd
+origen-commit: 20182aa
+---
+
+# Use of GNSS
+
+> The Global Navigation Satellite System (GNSS), which covers networks such as the American GPS and the European Galileo, has completely changed soaring. It gives us position, altitude and ground speed with a precision that seemed unthinkable years ago. Even so, in the hangar we sum it up in one sentence: GPS is an excellent servant but a terrible master.
+>
+>
+> In this chapter you will learn:
+>
+>
+> * **How GNSS works**: why you need to receive four satellites for a three-dimensional position.
+> * **The WGS-84 datum**: the common geographical “language” of the receiver and the paper chart, and why its altitude is not the altimeter's.
+> * **IGC loggers**: the digital proof of the flight used to validate records and FAI badges.
+> * **Limitations and sources of error**: why GPS is an aid and never a substitute for the chart.
+
+## How does GNSS work?
+
+For your device to give you a three-dimensional position (latitude, longitude and altitude), it needs to “see” at least **4 satellites**. With three it could only place you on the map by assuming an altitude; to measure how high you are flying as well, the fourth is needed.
+
+Most modern receivers combine signals from several constellations to improve accuracy:
+
+* **GPS**: the original American system.
+* **Galileo**: the European system, newer and with greater civil accuracy.
+* **GLONASS**: the Russian system.
+* **BeiDou**: the Chinese system.
+
+The principle is a measurement of **distances from the signal's time of flight**. Each satellite sends a message saying who it is and at exactly what instant it sends it; the receiver compares this with its own clock and deduces the distance. With three distances it would have the position, but its clock is cheap and is not synchronised with the atomic clocks on the satellites: the fourth satellite resolves that extra unknown. That is why it takes four and not three.
+
+### The WGS-84 datum
+
+For GPS and the paper chart to understand each other, they must use the same geographical “language” or **datum**. The world standard we use is **WGS-84**. Always make sure your device is set to this system; a wrong datum could shift your true position by several hundred metres from what you see on the screen.
+
+### GNSS altitude is not altimeter altitude
+
+This is the confusion that costs most. GNSS gives a **geometric** altitude, measured above the WGS-84 reference ellipsoid, which is a mathematical model of the shape of the Earth. The altimeter gives a **barometric** altitude, deduced from pressure and set with the day's QNH. They are two different quantities and need not coincide: the difference between the ellipsoid and mean sea level is about **50 metres** in mainland Spain, and to that you add the GNSS's own vertical measurement error, which is roughly **one and a half times** the horizontal error.
+
+Many receivers and glide computers already correct those 50 metres with a geoid model and show altitude above mean sea level. Even so, they will not agree with the altimeter, because barometric altitude starts from the standard atmosphere (ISA): it depends on the setting (QNH, or 1013 hPa if you fly by flight levels) and on the actual temperature. On a hot day, 15 ºC above ISA, at 3,000 m the GNSS may read 150 m more than the altimeter, and the difference grows with height.
+
+::: {.callout-warning title="Safety"}
+The vertical limits of airspace, the altitudes on the chart and the AMA are defined in **barometric altitude**. To decide whether you are below the upper limit of a TMA you look at the **altimeter**, never at the GNSS figure. Having the two displays a hand's width apart does not make them comparable.
+:::
+
+::: {.mas-alla}
+## IGC loggers
+
+[**↗ BEYOND THE EXAM.**]{.mas-alla-tag} IGC loggers and the validation of records and FAI badges should not be examination material. They are included as an introduction to cross-country competition and badge flying; do not study them with the same priority as the rest of the syllabus.
+
+In the sailplane world, GNSS is used for more than navigation. We use certified devices called **IGC loggers** that record every second of our flight.
+
+These digital files (.igc) are the proof that you passed the turning points of a task, and they serve to validate FAI records and badges. After landing you can download the flight into analysis programs to learn from your decisions and see exactly where you found that good thermal.
+
+Modern equipment combines GNSS with a **moving map** showing route, airspace and glide data (@fig-09-cap06-gnss-cabina).
+
+![A modern GNSS device that can be fitted in a sailplane's instrument panel](imagenes/09-cap06-gnss-cabina.jpg){#fig-09-cap06-gnss-cabina fig-alt="Two GNSS flight computers for a sailplane panel, one upright and one landscape, with moving map, airspace, turning points and flight data at the bottom of the screen."}
+:::
+
+## Limitations and situational awareness
+
+GPS can fail. And it will fail at the most inconvenient moment.
+
+* **Power failure**: the battery of the glide computer or tablet may run down, or the charging cable may work loose in turbulence.
+* **Loss of signal**: in deep valleys or because of interference you may temporarily lose satellite coverage.
+* **Out-of-date database**: if you do not update the airspace in your device, you could enter a prohibited area without knowing it.
+* **Deliberate interference**: *jamming* swamps the signal with noise and the receiver loses its position; *spoofing*, more treacherous, sends false signals and the receiver gives a wrong position as if it were good. In Europe the areas where this is happening are published by NOTAM.
+
+In addition, the signal itself has sources of error that degrade accuracy even when the equipment is working: **ionospheric and tropospheric delay** (the signal slows as it crosses the atmosphere), **multipath** (reflections of the signal off terrain or structures), small **clock drifts** and **satellite geometry** (if they are badly spread across the sky, the **dilution of precision** or DOP gets worse). In normal conditions accuracy is a few metres, more than enough for flying, but it is worth knowing it is not infallible.
+
+There are two ways of monitoring those errors. **EGNOS**, the European satellite-based augmentation system (SBAS), broadcasts corrections and integrity warnings from geostationary satellites that improve the accuracy of compatible receivers. **RAIM** is done by the receiver itself: by comparing spare satellites it checks that none is giving absurd measurements. It needs at least 5 satellites to detect that one has failed and 6 to know which and exclude it.
+
+DOP deserves a paragraph of its own because it is the only one of those sources that changes from minute to minute and that the receiver shows you. It is a **multiplier**: the final error is the measurement error of each satellite multiplied by the DOP. Four satellites widely separated across the whole sky give a DOP close to 1 and the error stays as it is; four satellites bunched in the same corner (which happens in a deep valley or close to a slope) can give a DOP of 6 or more and multiply the error sixfold without anything appearing wrong on the screen (@fig-09-cap06-dilucion-precision).
+
+![Satellite geometry multiplies the error: well spread across the sky they give a low DOP; bunched in one corner of the sky, the same receiver gives a position several times worse](imagenes/09-cap06-dilucion-precision.png){#fig-09-cap06-dilucion-precision width="100%" fig-alt="Two sky domes above a receiver. On the left, four satellites spread from horizon to horizon give a DOP of 1.5 and an error of about 4.5 m. On the right, four satellites bunched in one corner of the sky give a DOP of 6 and an error of about 18 m."}
+
+::: {.ejercicio}
+**Exercise 6.1 — What geometry is worth.**
+
+Your receiver's measurement error on each satellite is about **3 m**. (a) What horizontal accuracy do you expect with a horizontal dilution of precision (**HDOP**) of **1.5**? (b) And flying along an enclosed valley, with an HDOP of **6**? (c) If you estimate that the vertical error is one and a half times the horizontal, what approximate vertical error would you have in that second case?
+
+**Solution.** (a) HDOP multiplies the measurement error:
+
+$$
+3 \times 1.5 = \mathbf{4.5 \ m}
+$$
+
+(b) With the same measurement and worse geometry:
+
+$$
+3 \times 6 = \mathbf{18 \ m}
+$$
+
+(c) The vertical error is of the order of one and a half times the horizontal:
+
+$$
+18 \times 1.5 = \mathbf{27 \ m}
+$$
+
+Neither 4.5 nor 18 metres is going to get you lost on a VFR flight: for navigating, both will do. The lesson is not the figure; it is that **the equipment can be working perfectly and give you a position four times worse** without any alarm telling you. If the receiver shows the DOP or the number of satellites, look at it when you are flying close to a slope.
+:::
+
+::: {.ejercicio}
+**Exercise 6.2 — The wind, deduced from the screen.**
+
+You are flying steadily on a **true heading of 090º** (already corrected for variation and deviation) at a **TAS of 100 km/h**. The GNSS shows a **track of 097º** and a **ground speed of 85 km/h**. Where is the wind coming from, and roughly how strong is it?
+
+**Solution.** The track is **7º to the right** of the heading, so the wind is displacing you to the right: it **comes from the left**. So as not to mix axes, resolve everything relative to the nose (090º). There the whole TAS is forward, and what gets split is the ground speed, which points 7º to the right. The part of the GS that goes sideways is the crosswind component:
+
+$$
+V_{cross} = GS \cdot \sin 7^\circ \approx 10.4 \ \mathrm{km/h}
+$$
+
+The 1 in 60 rule gives almost the same: $7 \times 85 / 60 \approx 10$ km/h. The head component is what the GS loses, along the nose, relative to the TAS:
+
+$$
+V_{head} = TAS - GS \cdot \cos 7^\circ \approx 100 - 84.4 \approx 15.6 \ \mathrm{km/h}
+$$
+
+With the two components, the full wind comes from Pythagoras:
+
+$$
+V = \sqrt{10.4^2 + 15.6^2} \approx 19 \ \mathrm{km/h}
+$$
+
+And its direction, relative to the nose: $\arctan(10.4 / 15.6) \approx 34^\circ$ to the left of 090º, that is, a wind of about **056º / 18–19 km/h**. Watch out for the typical error: that angle is measured from the heading, because the components were taken on the nose. Subtracting it from the track, or taking the components on the track and subtracting them from the heading, throws the result out by the 7º of drift.
+
+This is exactly what the on-board computer does every time it shows you the wind arrow, only averaging many measurements. Knowing how to do it by hand serves two purposes: understanding where that figure comes from, and being able to estimate it when all you have is a handheld GPS giving track and ground speed.
+:::
+
+::: {.callout-note title="Airmanship"}
+GNSS does not excuse you from knowing how to navigate visually: VFR flight relies on ground features, with or without a screen. And bear it in mind for the SPL skill test: the examiner may switch off your device to check that you can get back to the aerodrome with map and compass.
+:::
+
+::: {.callout-tip title="Golden rule"}
+Always carry a **backup**. If you rely on a tablet, have your phone with a navigation app charged and, of course, the paper chart folded and ready in the side pocket of the cockpit.
+:::
+
+::: {.postit}
+**Chapter summary: use of GNSS (GPS)**
+
+* **An aid, not a substitute**: GPS is a fabulous tool for situational awareness, but it must never replace visual navigation and the chart. Batteries fail, signals are lost and devices freeze.
+* **Sources of error**: GPS can fail for lack of satellites (you need 4 for a 3D position), interference or database errors. Always check that the destination and coordinates are correct.
+* **DOP multiplies**: the final error is the measurement error times the dilution of precision. With satellites bunched (in valleys or beside slopes), the error grows several times over with no alarm.
+* **Integrity**: EGNOS (the European SBAS) corrects and warns from geostationary satellites; RAIM is the receiver's own monitoring, with 5 satellites to detect a failure and 6 to exclude it. *Jamming* leaves you without a position; *spoofing*, with a false one.
+* **GNSS altitude ≠ altimeter altitude**: GNSS altitude is geometric; the altimeter's is barometric and depends on QNH and temperature. They do not agree even if the receiver corrects for the geoid. Check airspace limits and the AMA **with the altimeter**.
+* **Backup**: always carry a paper chart and a compass. If the GPS dies in the middle of a cross-country flight, you must be able to get home “the old way”.
+* **Settings**: make sure your datum (normally WGS-84) and units (NM, kt, m) match your planning and what you expect to see on the instruments.
+:::

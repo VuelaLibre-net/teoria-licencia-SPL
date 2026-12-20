@@ -1,0 +1,108 @@
+# Anki deck for en/09-navigation, chapter 5.
+#
+# Canonical source, edited by hand. Translated from
+# tools/anki/mazos/09-navegacion/cap05.yml, with the same ids:
+# an id is the card's identity in the student's collection, do NOT rename it.
+libro: en/09-navigation
+capitulo: 5
+titulo: "In-flight navigation"
+tarjetas:
+  - id: referencias-visuales-buenas
+    tipo: basica
+    anverso: |
+      Which **visual references** serve for navigating, and which do not?
+    reverso: |
+      **Large, linear, contrasting ones work**: rivers, motorways, coastlines, a reservoir of recognisable shape, a village with a grain silo.
+
+      Just any village on a plateau with twenty identical villages does not: it is not a check point, it is a trap.
+    etiquetas: [Golden rule]
+
+  - id: orientar-la-carta
+    tipo: basica
+    anverso: |
+      How is the chart orientated in flight, and how often do you fix your position?
+    reverso: |
+      **In the direction of flight** —what you see on the right on the ground, on the right on the paper— and **you fix your position every 10–15 minutes**.
+
+  - id: cono-de-alcance
+    tipo: basica
+    anverso: |
+      How is the **glide cone** calculated?
+    reverso: |
+      **D = h × (L/D)**, corrected for wind with the factor **GS/TAS**.
+
+      Take the arrival margin off the height first.
+
+  - id: fineza-degradada
+    tipo: basica
+    anverso: |
+      Why do you not plan your range with the **handbook glide ratio**?
+    reverso: |
+      **Because it is measured in still air and steady straight flight, and the real air between thermals sinks: that sink adds to yours.**
+
+      Many pilots plan with half the nominal glide ratio and arrive with height to spare — 300 m above the field is a reasonable minimum to organise the circuit.
+    etiquetas: [Safety]
+
+  - id: flecha-del-ordenador
+    tipo: basica
+    anverso: |
+      What does the **glide computer** not know when it draws its glide cone?
+    reverso: |
+      **The air you are going to meet in the next twenty kilometres.**
+
+      It knows the polar, the measured wind and the field altitude. The green arrow is a hypothesis, not a promise.
+    etiquetas: [Airmanship]
+
+  - id: triangulacion
+    tipo: basica
+    anverso: |
+      What does **position fixing with lines of position** consist of?
+    reverso: |
+      **Crossing at least two lines of position** —for example a road and the line of a mountain ridge— instead of relying on a single reference.
+
+      The closer to perpendicular they cross, the better.
+
+  - id: error-deliberado
+    tipo: basica
+    anverso: |
+      What is the **deliberate error** and what problem does it solve?
+    reverso: |
+      **Aiming on purpose to one side of the destination, towards a linear feature: when you arrive you know for certain which way to turn.**
+
+      It swaps a doubt for a detour. Almost always a good deal, above all if the point is a small aerodrome, the terrain is monotonous and little height remains.
+    etiquetas: [Golden rule]
+
+  - id: incertidumbre-de-posicion
+    tipo: basica
+    anverso: |
+      What do you do when faced with **uncertainty of position**?
+    reverso: |
+      **Do not carry on flying blind.** Hold your heading, look for large features, trust your initial dead reckoning and, if necessary, fly to something unmistakable (a river, the coast).
+
+  - id: prioridad-al-perderse
+    tipo: basica
+    anverso: |
+      If the doubt persists and height is running out, what comes first?
+    reverso: |
+      **Landing.** Navigating is secondary; flying the sailplane and ensuring a safe landing come first.
+    etiquetas: [Safety]
+
+  - id: pedir-ayuda-atc
+    tipo: basica
+    anverso: |
+      When do you ask ATC for help over doubts about your position?
+    reverso: |
+      **Before the situation becomes critical.**
+
+      “Madrid, EC-XYZ, unsure of position, request vector or confirmation”. There is no shame in asking.
+    etiquetas: [Airmanship]
+
+  - id: decidir-el-desvio-con-altura
+    tipo: basica
+    anverso: |
+      With how much height do you decide on a **diversion**, and on what information?
+    reverso: |
+      **With height in hand**, and on three pieces of information: where you are, what you can reach and what lies within that range.
+
+      At 1,500 m the decision has several good solutions; at 400 m it has only one, and you are not the one choosing it.
+    etiquetas: [Safety]

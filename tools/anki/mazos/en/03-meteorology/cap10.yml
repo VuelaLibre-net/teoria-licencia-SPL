@@ -9,17 +9,26 @@ titulo: "Meteorological information"
 tarjetas:
   - id: metar-vs-taf
     tipo: basica
-    anverso: What is the difference between a **METAR** and a **TAF**?
+    anverso: What does the **METAR** for the field tell you, and what does the **TAF**?
     reverso: |
-      **METAR: a current snapshot, every 30 minutes. TAF: a forecast, for 9, 24
-      or 30 hours; in Spain, only 24 or 30 hours.**
+      The **METAR** tells you what the weather was at the time of the
+      observation. It is issued every 30 minutes or, at some aerodromes,
+      every hour.
+
+      The **TAF** tells you what weather is expected. It may be valid for
+      9, 24 or 30 hours. In Spain it is **24 or 30 hours**.
 
   - id: codigos-fg-br-cavok
     tipo: cloze
     texto: |
-      In a METAR, {{c1::CAVOK}} means visibility ≥ 10 km, no cloud below
-      5,000 ft, no {{c2::Cb or TCU at any level}} and no significant weather;
-      {{c3::FG}} means fog and {{c4::BR}} mist.
+      If you read {{c1::CAVOK}} in the METAR, there is at least 10 km of
+      visibility and no significant weather.
+
+      Compare 5,000 ft with the highest minimum sector altitude (MSA).
+      There can be no cloud below the greater of the two figures.
+      Nor can there be {{c2::Cb or TCU at any height}}.
+
+      {{c3::FG}} means fog and {{c4::BR}}, mist.
 
   - id: speci
     tipo: basica
@@ -62,12 +71,15 @@ tarjetas:
     tipo: basica
     anverso: How do a **SIGMET** and an **AIRMET** differ?
     reverso: |
-      **In level and severity: a SIGMET covers any level in the FIR; an AIRMET,
-      less severe phenomena at low levels: in Spain, up to FL150 for the whole
-      FIR.**
+      A **SIGMET** may affect you at any level. The **AIRMET** warns of less
+      severe phenomena that may endanger low-level flight.
 
-      A GAMET is not a warning but an area forecast in abbreviated plain
-      language for low levels.
+      In Spain, AIRMETs are addressed to those flying **below FL150**. They
+      cover the two areas of the Madrid FIR and the Barcelona FIR. In the
+      Canarias FIR they only cover the **Islands subarea**.
+
+      The **GAMET** is the area forecast for low levels. It is written in
+      abbreviated language.
 
   - id: aemet-ama-fuente-oficial
     tipo: basica

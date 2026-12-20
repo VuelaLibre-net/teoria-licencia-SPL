@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/glosario.qmd
-origen-commit: 32bef79
+origen-commit: 04f6b88
 ---
 
 # Glossary of terms
@@ -89,7 +89,7 @@ Acronyms and technical terms of aeronautical communications for the SPL licence,
 : Common rules of the air laid down by Commission Implementing Regulation (EU) No 923/2012.
 
 **Squawk**
-: A four-digit code in octal (0–7) that the transponder transmits when interrogated by the secondary surveillance radar (SSR), allowing the controller to identify the aircraft on the screen. Standard VFR code in Europe: 7000. Codes 7700 (emergency), 7600 (radio failure, NORDO) and 7500 (unlawful interference) are reserved for those situations.
+: A four-digit code (digits 0 to 7) with which the transponder replies to the secondary radar. In Spain, on entering coverage with no instructions from control, 7000 is used on an uncontrolled flight and 2000 on a controlled one. The special codes are 7700 (emergency), 7600 (radio failure) and 7500 (unlawful interference).
 
 **SSR (Secondary Surveillance Radar)**
 : Radar that interrogates on-board transponders and obtains coded information: the **squawk** code (Mode A), barometric altitude (Mode C) and extended identity (Mode S). It complements the primary radar by adding a label on the screen with the flight number and altitude.

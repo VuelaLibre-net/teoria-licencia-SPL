@@ -1,6 +1,6 @@
 ---
 origen: 07-planificacion-rendimiento/cap01-masa-y-centro-de-gravedad.qmd
-origen-commit: 664c80c
+origen-commit: d4cdea3
 ---
 
 # Mass and balance
@@ -54,7 +54,7 @@ $$
 CG = \frac{\sum \text{Moments}}{\sum \text{Weights}}
 $$
 
-![Loading sheet for a two-seater in pounds and inches, with the *datum* ahead of the nose and every arm positive: the same calculation, with the convention of US manuals. *(FIX: this is an imperial table, not the diagram the text announces. Replace it with a side view of the glider in metres and kilograms, with the* datum *at the leading edge of the wing, the pilot and nose ballast with negative arms, and the empty glider and fin ballast with positive arms. The labels are in Spanish.)*](imagenes/07-cap01-datum-momento.png){#fig-07-cap01-datum-momento fig-alt="Loading sheet for a two-seater in US units, with item, weight in pounds, arm in inches and moment. Empty weight, 669 pounds at 93.7 inches; front pilot, 180 at 43.8; rear pilot, 190 at 74.7. In total, 1,039 pounds and a moment of 84,762, with the centre of gravity at 81.58 inches." .corregir}
+![Centre of gravity with the *datum* at the leading edge of the wing, at the root: nose ballast and pilot, ahead of it, have negative arms; the empty glider and the fin ballast, behind it, positive ones. Fictitious data.](imagenes/07-cap01-datum-momento.png){#fig-07-cap01-datum-momento fig-alt="Side view of a glider with the datum at the leading edge of the wing. Nose ballast, 5 kg at −2.00 m, −10 kg·m; pilot, 80 kg at −0.80 m, −64 kg·m; empty glider, 300 kg at +0.60 m, +180 kg·m; fin ballast, 5 kg at +4.50 m, +22.5 kg·m. Below: moment equals mass times arm, and the CG, 128.5 kg·m divided by 390 kg, about +0.33 m aft of the datum."}
 
 ### Worked example of a loading sheet
 
@@ -99,9 +99,9 @@ The starting weights and arms come from the glider's official **weighing record*
 
 ### Balance in a two-seater
 
-In a two-seater the calculation is the same, with one more line: the occupant of the rear seat. Since there are two weights that can change at once, the flight manual does not usually give a single minimum pilot weight, but a loading diagram with the permitted weights in each seat (@fig-07-cap01-limites-cg). Each pair of weights, front and rear, falls inside or outside the limits. In the example, with less than 70 kg in the rear seat, the front seat needs at least 70 kg; with more in the rear, 60 is enough. For solo flight, the manual designates the seat to fly from, almost always the front one.^[CS 22.1523.]
+In a two-seater the calculation is the same, with one more line: the occupant of the rear seat. Since there are two weights that can change at once, the flight manual does not usually give a single minimum pilot weight, but a loading diagram with the permitted weights in each seat (@fig-07-cap01-limites-cg). Each pair of weights, front and rear, falls inside or outside the limits. In the example, with less than 70 kg in the rear seat, the front seat needs at least 70 kg; with more in the rear, 60 is enough. The marked pair, 96 kg in front and 84 kg in the rear, falls inside. For solo flight, the manual designates the seat to fly from, almost always the front one.^[CS 22.1523.]
 
-![Loading diagram of a two-seater: permitted weights in the front and rear seats. *(FIX: label the 60 on both axes, explain or remove the unlabelled dashed lines at about 96 kg front and 84 kg rear, and translate the labels, which are in Spanish.)*](imagenes/07-cap01-limites-cg.jpg){#fig-07-cap01-limites-cg fig-alt="Loading diagram of a two-seater with the front-seat weight on the horizontal axis and the rear-seat weight on the vertical one. The green area, within limits, requires at least 70 kg in front, or 60 kg if there are 70 kg or more in the rear, and does not exceed 110 kg in either seat nor 100 kg in the rear with 110 in front. Two unlabelled dashed lines mark about 96 kg in front and 84 kg in the rear." .corregir width="55%"}
+![Loading diagram of a two-seater: permitted weights in the front and rear seats.](imagenes/07-cap01-limites-cg.jpg){#fig-07-cap01-limites-cg fig-alt="Loading diagram of a two-seater with the front-seat weight on the horizontal axis and the rear-seat weight on the vertical one. The green area, within limits, requires at least 70 kg in front, or 60 kg if there are 70 kg or more in the rear, and does not exceed 110 kg in either seat nor 100 kg in the rear with 110 in front. A marked point, 96 kg in front and 84 kg in the rear, falls within limits." width="55%"}
 
 ## Managing mass: MTOM and overloading
 

@@ -1,6 +1,6 @@
 ---
 origen: 03-meteorologia/cap04-nubes-y-niebla.qmd
-origen-commit: 272f06b
+origen-commit: a98f741
 ---
 
 # Clouds and fog
@@ -66,7 +66,7 @@ They show a steady laminar flow that has crossed a mountain barrier and is bounc
 
 In @fig-03-cap04-nubes-onda-montana, the left-hand panel shows what the wave needs in order to form: a wind that increases with height and a **stable layer** near the summits, in which the temperature hardly falls. On the right, the flow undulates downwind of the mountain: it rises in one branch of the wave (purple arrows) and sinks in the other (red arrows), and lenticulars form at the crests (ACSL and, higher up, CCSL). The **cap cloud** sits over the summit, and under the wave crests, near the ground, rotor clouds (the “roll clouds” in the figure) mark the rotors of the lower turbulent zone.
 
-![Mountain wave system downwind of a ridge. *(FIX: change the abbreviation “CCLS” to “CCSL”, like “ACSL”, and remove the “Temperature” legend with its colour scale at the foot of the left-hand panel.)*](imagenes/03-cap04-onda-montana.jpg){#fig-03-cap04-nubes-onda-montana .corregir}
+![Mountain wave system downwind of a ridge.](imagenes/03-cap04-onda-montana.jpg){#fig-03-cap04-nubes-onda-montana}
 
 ::: {.callout-warning title="Safety"}
 Below the wave, at low level, lurks the **rotor**: a very violent cylinder of rotating turbulence that sometimes gives itself away with ragged, unstable fractocumulus. But if the air is dry, in what is called **blue wave**, the rotor forms no cloud at all and is just as violent: not seeing it does not mean it is not there. If you are towed in a wave area, the tug will be thrown about hard as it crosses the rotor. Always keep enough height to avoid it and follow the tug pilot's instructions at all times.

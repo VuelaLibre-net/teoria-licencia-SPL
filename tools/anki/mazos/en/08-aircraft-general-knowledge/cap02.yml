@@ -21,17 +21,13 @@ tarjetas:
 
   - id: carga-limite-y-de-rotura
     tipo: basica
-    anverso: The difference between **limit load** and **ultimate load**.
+    anverso: What is the difference between **limit load** and **ultimate load**?
     reverso: |
-      **The limit load is the maximum without permanent deformation. The
-      ultimate load is 1.5 times the limit load: the structure must withstand
-      it for at least 3 seconds without failing, even if it is left
-      deformed.**
+      When the **limit load** is removed, the wing must **return to its
+      shape**.
 
-      Failure comes when it is exceeded. With +5.3 g limit, the ultimate load
-      is +7.95 g (about +8 g).
-
-      *Basis: CS 22.303 (factor 1.5) and CS 22.305 (the 3 seconds).*
+      The **ultimate load** is usually 1.5 times the limit load. The wing must
+      withstand it **without failing**, although it may be left deformed.
 
   - id: cinco-esfuerzos-estructurales
     tipo: cloze

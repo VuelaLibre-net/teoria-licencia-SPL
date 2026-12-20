@@ -11,10 +11,24 @@ The English edition is a translation of the Spanish book `01-derecho-aereo-atc`.
 records in its front matter the Spanish file it comes from (`origen`) and the commit of that file it
 was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
-## [In progress]
+## [0.9.0] — 20 December 2026
+
+**What to reread:** the whole of **cap13** and, in **cap04**, self-launch and TMG privileges; also the
+bibliography, the syllabus appendix and the redrawn figures.
 
 ### Fixed
 
+* **Figures** — the English edition now shows the same figures as the current Spanish one. Figures
+  drawn by code are regenerated with English labels; the others that had been redrawn in Spanish
+  carry Spanish labels until an English version is drawn, with their captions and descriptions
+  updated.
+* **Chapter 13, accident reporting** — ported from the Spanish: accident, incident and serious
+  incident are redefined; in Spain **every** incident, serious or not, is notified without delay to
+  the investigation authority, and the 72-hour deadline applies to AESA's SNS; just culture now
+  states its limits. Five Anki cards rewritten. Technical change; reread the whole chapter.
+* **Chapter 4, licensing** — ported from the Spanish: a retractable engine does not by itself give
+  self-launch privileges, and TMG privileges are needed even if you hold the self-launch one.
+  Technical change.
 * **Bibliography** — added AIP España, Regulation (EU) No 748/2012 (Part 21), Implementing
   Regulations (EU) 2023/1770 and 2023/1771, CS-22, CS-ETSO (ETSO-C23, parachutes), Royal Decree
   141/2026, ICAO Doc 9432 and AESA's phraseology guide (A-ASA-FRAS-01). Annexes 4, 5 and 10 join the

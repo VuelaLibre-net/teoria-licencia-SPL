@@ -9,73 +9,66 @@ titulo: "Emergency parachute operation and landing"
 tarjetas:
   - id: cuando-saltar
     tipo: basica
-    anverso: When do you bail out with the parachute?
+    anverso: After a collision the sailplane still responds to the controls. Is that enough to decide to stay inside?
     reverso: |
-      **Only if the sailplane cannot be recovered**: structural failure,
-      mid-air collision, uncontrollable fire or an unrecoverable spin.
+      **No. Judge whether you can still land safely.**
 
-      If the sailplane is flying under control, stay inside.
+      A damaged tail can finish breaking in flight. An uncontrollable fire, too, can
+      force you out even though the controls respond.
 
   - id: altura-minima-de-salto
     tipo: basica
-    anverso: What is the **minimum height** for bailing out?
+    anverso: Is there a minimum bail-out height that holds for every sailplane and parachute?
     reverso: |
-      **Decide to bail out with at least 250–300 m AGL.**
-
-      Getting out of the cockpit costs about 100 m in a sailplane out of
-      control, and the canopy needs 50–90 m to open. Once clear of the
-      sailplane, below 100–150 m it will not open fully.
+      **No.** You lose height while getting out of the cockpit and need more for the
+      canopy to open. It depends on how the sailplane is falling, how long you take
+      to get out and the opening conditions of your equipment.
 
   - id: secuencia-de-salto
     tipo: basica
-    anverso: The emergency **bail-out** sequence.
+    anverso: With a manually opened parachute, what do you release when abandoning the cockpit in flight and what do you keep on?
     reverso: |
-      * Jettison the **canopy**, following your sailplane's AFM.
-      * Release the **harness**.
-      * **Jump** from the clearer side, getting away from the tail.
-      * If there is height to spare, count “one thousand, two thousand, three
-        thousand”.
-      * **Pull the handle** (on manual parachutes).
+      Follow the AFM to jettison the canopy and get out. **Release the sailplane's
+      straps. The parachute harness stays on you.**
 
-      At low height, pull the handle as soon as you are clear, without
-      counting.
+      Get clear of the tail and pull the ripcord handle following your equipment's
+      procedure.
 
   - id: saltar-con-g-elevadas
     tipo: basica
-    anverso: In a spin or spiral, how do you get out of the cockpit with 3–4 g on you?
+    anverso: If you have decided to abandon the sailplane in a spiral dive, can you count on the next turn making it easier to get out?
     reverso: |
-      **By using the moment of lowest load at the start of each rotation to push
-      the canopy away and jump.**
-
-      Act firmly: every second of delay is height lost.
+      **No.** The load can go on building until you cannot lift yourself out of the
+      seat. Act without delay, following the flight manual.
     etiquetas: [Safety]
 
   - id: separarse-antes-de-tirar
     tipo: basica
-    anverso: Why must you be clear of the sailplane before pulling the handle?
+    anverso: Do you have to count to three before pulling the handle?
     reverso: |
-      **Because the canopy can catch on the stabiliser, the fuselage or the
-      control surfaces and fail to open fully.**
+      **There is no fixed wait.** The canopy can catch on the sailplane, but some
+      equipment must be opened as soon as you are out.
+
+      Before flying, go over the AFM and the parachute manual with your instructor.
     etiquetas: [Safety]
 
   - id: toma-de-tierra-en-paracaidas
     tipo: basica
-    anverso: How do you land under a parachute?
+    anverso: How do you prepare for landing under a steerable round canopy?
     reverso: |
-      **Into wind** (if the canopy is steerable, turn it by pulling the
-      shoulder risers), in the **PLF** position (feet and knees together and bent), and roll as you
-      touch down.
+      Avoid obstacles. If you have margin, turn into wind with your equipment's
+      controls. Avoid sharp turns close to the ground.
 
-      In wind, pull the lower lines to collapse the canopy.
+      For the **PLF**, put feet and knees together, bend your knees slightly and roll
+      sideways as you touch down.
 
   - id: mantenimiento-del-paracaidas
     tipo: basica
-    anverso: How often is the parachute packed and inspected, and what makes it unserviceable?
+    anverso: Can you use a parachute that has got wet if the packing card is still valid?
     reverso: |
-      **Every 6–12 months depending on the manufacturer, by a certified
-      rigger.**
+      **Take it out of service until the rigger has inspected it.** Do the same if it
+      has taken a hard knock or been contaminated.
 
-      Never fly with an expired card, not even by a single day. Exposure to
-      heavy damp, chemicals (petrol, oils, solvents) or a mechanical impact
-      calls for an inspection. Protect it from UV.
+      Respect the manufacturer's intervals. After use, it must be inspected and
+      repacked.
     etiquetas: [Safety]

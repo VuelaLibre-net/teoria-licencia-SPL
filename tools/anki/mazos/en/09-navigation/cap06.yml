@@ -1,0 +1,113 @@
+# Anki deck for en/09-navigation, chapter 6.
+#
+# Canonical source, edited by hand. Translated from
+# tools/anki/mazos/09-navegacion/cap06.yml, with the same ids:
+# an id is the card's identity in the student's collection, do NOT rename it.
+libro: en/09-navigation
+capitulo: 6
+titulo: "Use of GNSS"
+tarjetas:
+  - id: gnss-ayuda-no-sustituto
+    tipo: basica
+    anverso: |
+      What role does **GNSS** play in VFR navigation?
+    reverso: |
+      **It aids situational awareness; it does not replace visual navigation or the chart.**
+
+      Batteries fail, signals are lost and devices freeze.
+
+  - id: satelites-necesarios
+    tipo: basica
+    anverso: |
+      How many satellites are needed for a **3D** position?
+    reverso: |
+      **Four.**
+
+      With three it can only place you on the map by assuming an altitude: the fourth resolves the receiver's clock error.
+
+  - id: fuentes-de-error-gnss
+    tipo: basica
+    anverso: |
+      Why can a **GNSS** receiver fail?
+    reverso: |
+      **For lack of satellites, interference or database errors.**
+
+      Always check that the destination and coordinates are correct.
+
+  - id: dop
+    tipo: basica
+    anverso: |
+      What is **DOP** and why is it dangerous?
+    reverso: |
+      **Dilution of precision: it multiplies the measurement error according to the geometry of the satellites.**
+
+      With the satellites bunched —valleys, slopes— the error grows several times over **with no alarm**.
+
+  - id: altitud-gnss-vs-altimetro
+    tipo: basica
+    anverso: |
+      Why do **GNSS** altitude and **altimeter** altitude not agree?
+    reverso: |
+      **GNSS altitude is geometric, above the ellipsoid; the altimeter's is barometric.**
+
+      Even if the receiver corrects for the geoid (about 50 m in mainland Spain), the altimeter depends on QNH and on the actual temperature relative to ISA: on a hot day, at 3,000 m, the difference may exceed 150 m.
+
+  - id: egnos-sbas
+    tipo: basica
+    anverso: |
+      What is **EGNOS**?
+    reverso: |
+      **The European satellite-based augmentation system (SBAS).**
+
+      From geostationary satellites it sends corrections and integrity warnings that improve the accuracy of compatible receivers.
+
+  - id: raim-satelites
+    tipo: basica
+    anverso: |
+      What is **RAIM** and how many satellites does it need?
+    reverso: |
+      **The integrity monitoring done by the receiver itself: 5 satellites to detect that one has failed and 6 to identify and exclude it.**
+
+  - id: jamming-spoofing
+    tipo: basica
+    anverso: |
+      What is the difference between *jamming* and *spoofing*?
+    reverso: |
+      ***Jamming* swamps the signal with noise and the receiver loses its position; *spoofing* sends false signals and the receiver gives a wrong position as if it were good.**
+
+      The second is the more treacherous: there is no alarm.
+
+  - id: con-que-se-comprueba-el-espacio-aereo
+    tipo: basica
+    anverso: |
+      Which instrument do you use to check the vertical limits of airspace and the AMA?
+    reverso: |
+      **The altimeter, never the GNSS figure.**
+
+      They are defined in barometric altitude. Having the two displays a hand's width apart does not make them comparable.
+    etiquetas: [Safety]
+
+  - id: backup-gnss
+    tipo: basica
+    anverso: |
+      What backup should you carry if you navigate with GNSS?
+    reverso: |
+      **Paper chart and compass**, and if you rely on a tablet, your phone with an app charged.
+
+      If the GPS dies in the middle of a cross-country flight, you must be able to get home the old way.
+    etiquetas: [Golden rule]
+
+  - id: gnss-en-el-examen
+    tipo: basica
+    anverso: |
+      What may the examiner do with your GNSS on the SPL skill test?
+    reverso: |
+      **Switch it off, to check that you can get back to the aerodrome with map and compass.**
+    etiquetas: [Airmanship]
+
+  - id: datum-y-unidades
+    tipo: basica
+    anverso: |
+      What should you check in the receiver's **settings**?
+    reverso: |
+      **That the datum (normally WGS-84) and the units (NM, kt, m) match your planning and what you expect to see on the instruments.**

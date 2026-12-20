@@ -1,0 +1,101 @@
+# Anki deck for en/09-navigation, chapter 3.
+#
+# Canonical source, edited by hand. Translated from
+# tools/anki/mazos/09-navegacion/cap03.yml, with the same ids:
+# an id is the card's identity in the student's collection, do NOT rename it.
+libro: en/09-navigation
+capitulo: 3
+titulo: "Charts"
+tarjetas:
+  - id: proyeccion-lambert
+    tipo: basica
+    anverso: |
+      What projection do the 1:500,000 VFR charts use and what are its properties?
+    reverso: |
+      **The Lambert projection.**
+
+      It is *conformal* (it keeps shapes), a straight line is very close to a great circle, and the scale is practically constant between the two standard parallels, which is the usable area of the chart.
+
+  - id: escala-500000
+    tipo: basica
+    anverso: |
+      On a **1:500,000** chart, what does 1 cm represent?
+    reverso: |
+      **5 km, or 2.7 NM.**
+
+  - id: medir-con-la-barra
+    tipo: basica
+    anverso: |
+      What do you measure distances on the chart with, and why?
+    reverso: |
+      **With the scale bar printed on the chart itself.**
+
+      A graduated ruler is quicker, but the bar never lies and does not depend on your having picked up the right ruler. With two charts of different scales on your knees, measure with the bar of the one you are using.
+    etiquetas: [Golden rule]
+
+  - id: cifras-de-obstaculo
+    tipo: basica
+    anverso: |
+      On an obstacle symbol, what do the two figures mean?
+    reverso: |
+      **The figure without brackets is the altitude above mean sea level (AMSL); the one in brackets, the height above ground (AGL).**
+
+  - id: ama-que-es
+    tipo: basica
+    anverso: |
+      What is the **AMA** (Area Minimum Altitude) and what does it guarantee?
+    reverso: |
+      **The large number in each square of the chart: it guarantees 1,000 ft clearance above the highest obstacle in that square** (2,000 ft in high mountains).
+
+      It is your safety net if you lose visibility or navigate over high ground. It is not a legal minimum: the VFR minimum heights are those of SERA (500 ft above the ground, 1,000 ft over towns).
+    etiquetas: [Safety]
+
+  - id: ama-es-altitud
+    tipo: basica
+    anverso: |
+      How is the **AMA** compared with the altimeter?
+    reverso: |
+      **Directly, with the altimeter set to QNH: it is an altitude AMSL.**
+
+      The terrain elevation is not subtracted from it. And it is not a “highest point”.
+
+  - id: zonas-p-r-d
+    tipo: cloze
+    texto: |
+      On the chart, **P** areas are {{c1::prohibited}}, **R** areas {{c1::restricted}} and **D** areas {{c1::danger areas}}.
+
+  - id: puntos-notificacion-vfr
+    tipo: basica
+    anverso: |
+      On the VFR chart, what does a **triangle** next to a name indicate?
+    reverso: |
+      **A VFR reporting point: solid, compulsory; open, on request.**
+
+      This is where you will be asked to call when entering or leaving a controlled zone.
+
+  - id: tendidos-y-eolicos
+    tipo: basica
+    anverso: |
+      Which obstacles should you watch for when planning a possible **outlanding**?
+    reverso: |
+      **High-voltage power lines and wind farms.**
+
+      On the chart, thin black lines with cross ticks, and rotor symbols.
+    etiquetas: [Safety]
+
+  - id: preparar-la-carta-en-tierra
+    tipo: basica
+    anverso: |
+      What must be done on the chart **before take-off**?
+    reverso: |
+      **Route drawn, cumulative distances marked every 10 km, magnetic heading written on each leg and airspace circled.**
+
+      What is not drawn before take-off you are not going to draw at 1,500 m with a thermal waiting.
+    etiquetas: [Airmanship]
+
+  - id: tintas-hipsometricas
+    tipo: basica
+    anverso: |
+      What are the **hypsometric tints** on a chart for?
+    reverso: |
+      **To get a quick idea of the relief from the colour of the terrain.**

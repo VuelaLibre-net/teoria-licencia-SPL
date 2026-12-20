@@ -1,6 +1,6 @@
 ---
 origen: 07-planificacion-rendimiento/glosario.qmd
-origen-commit: 1cea012
+origen-commit: 261405a
 ---
 
 # Glossary of terms
@@ -10,8 +10,8 @@ This glossary contains the most relevant definitions and acronyms of flight perf
 **Arm**
 : Horizontal distance from the *datum* to the centre of gravity of each weight on board the glider. By convention, positive aft and negative forward.
 
-**Best glide speed (V~best\ glide~ or V~G~)**
-: Speed at which the glider achieves its greatest distance covered per unit of height lost in still air (maximum glide ratio, corresponding to the maximum L/D determined by the tangent to the polar curve).
+**Best glide speed (V~max\ glide~ or V~G~)**
+: Also called the maximum glide speed. Speed at which the glider achieves its greatest distance covered per unit of height lost in still air (maximum glide ratio, corresponding to the maximum L/D determined by the tangent to the polar curve).
 
 **CG (Centre of Gravity)**
 : Theoretical point at which the resultant of all the gravitational forces acting on the glider is considered to be applied. Its longitudinal position is key to the stability and control of the flight.
@@ -20,7 +20,7 @@ This glossary contains the most relevant definitions and acronyms of flight perf
 : Imaginary vertical plane from which the arms are measured to calculate the balance. The manufacturer defines it in the flight manual, usually at the leading edge of the wing, at the root.
 
 **Fin ballast (tail ballast)**
-: Small water tank or weight holder in the fin that compensates for the shift of the CG caused by the wing ballast or by a heavy pilot, restoring the optimum balance. Forgetting to empty it with a light pilot produces a dangerously aft CG.
+: Small water tank or weight holder in the fin that compensates for the shift of the CG caused by the wing ballast or by a heavy pilot, restoring the optimum balance. Forgetting to empty it moves the CG dangerously aft with any pilot, and even more so with a light one or with the wings already empty.
 
 **FPL (Flight Plan)**
 : Information about the intended flight that the pilot submits to the air traffic services. SERA requires it (SERA.4001(b)), among other cases, for any flight provided with an air traffic control service —for VFR, classes C and D, since class B is not used in Spain, and controlled aerodromes—, for any flight crossing an international border, and for flights within areas or along routes designated by the competent authority to facilitate flight information, alerting and search and rescue, such as Spain's flight plan mandatory zones (FPMZ). In class E, VFR traffic receives no control service, so the class on its own requires no flight plan, no radio and no clearance, although an FPMZ will require a flight plan, an RMZ a radio and a TMZ a transponder. It includes the aircraft type, callsign, departure and destination aerodromes, intended route, cruising level and estimated time.

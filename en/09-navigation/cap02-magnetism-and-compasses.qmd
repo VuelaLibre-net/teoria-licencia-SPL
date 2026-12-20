@@ -1,0 +1,161 @@
+---
+origen: 09-navegacion/cap02-magnetismo-y-brujulas.qmd
+origen-commit: 20182aa
+---
+
+# Magnetism and compasses
+
+> The magnetic compass is probably the simplest and most reliable instrument in the cockpit. It uses no battery and does not depend on the pitot tube: it simply lines up with the Earth's magnetic field. To get the most out of it, though, you have to know its quirks.
+>
+>
+> In this chapter you will learn:
+>
+>
+> * **True and magnetic north**: variation (declination) and the rule “variation west, heading best”.
+> * **Deviation and the deviation card**: why the sailplane itself fools the compass and how this is compensated.
+> * **Turning errors**: why the compass leads or lags when you turn towards north or south.
+> * **Acceleration errors (ANDS)**: the false readings when you speed up or slow down on east or west headings.
+
+## True north and magnetic north
+
+Although we tend to think of “north” as a single point, in navigation we distinguish two:
+
+* **True (geographic) north**: the point through which the Earth's axis of rotation passes. It is the north of maps and aeronautical charts.
+* **Magnetic north**: the point towards which compasses point. It is not fixed: it moves a little every year.
+
+The angle between the two is called **magnetic variation** or **declination**. On charts you will see dashed lines called **isogonals** that give the value of this variation in each area.
+
+And there is still a third north: the one **your** compass shows, deviated from magnetic north by the iron in the aircraft itself. The three of them, with the two corrections that separate them, are in @fig-09-cap02-tres-nortes.
+
+![The three norths and the two corrections that separate them: variation takes you from true to magnetic, and deviation from magnetic to compass](imagenes/09-cap02-tres-nortes.png){#fig-09-cap02-tres-nortes width="100%" fig-alt="Three arrows starting from the same point: true north, vertical; magnetic north, 3º to its left (variation 3º W), and compass north, 2º further left (deviation 2º W), with the angles exaggerated. A true heading of 100º becomes 103º magnetic and 105º compass."}
+
+::: {.callout-tip title="Golden rule"}
+For your calculations, remember this rhyme: **“variation west, heading best”** (if the variation is westerly, the magnetic heading is greater than the true heading). Its partner is “variation east, heading least”.
+:::
+
+Variation is not fixed for ever: the magnetic pole moves, so the chart carries the **date and annual rate** of change of the isogonals. Today, in mainland Spain, the variation is very small and **changes sign** from west to east: it is about 1º W in Galicia, passes through 0º (the agonic line) in the west of the meseta, between Salamanca and Seville, and reaches about 2º E in Catalonia and the Balearics; in Madrid it is already half a degree E. In the Canary Islands it is still west, between 2.5º and 4.5º, more the further west you go. The isogonals move east by about 7'–10' of arc a year (a little over a degree per decade), so always read the value from the current chart. It is small enough for many pilots to ignore on short flights, and large enough for a long leg to end several kilometres to one side.
+
+::: {.callout-warning title="Safety"}
+Ignoring 2º of variation on a 100 km leg puts you **3.5 km** off track. That does not matter if you are looking for a large aerodrome; it does matter if you are looking for a particular field you were counting on, or if it takes you towards the edge of a restricted airspace.
+:::
+
+## Deviation and the deviation card
+
+A sailplane is not a magnetically clean environment. The steel tubes in the fuselage, the radio loudspeakers and the electronic instruments generate their own magnetic fields, which fool the compass. This local error is called **deviation**.
+
+Not every sailplane carries a compass: the operating rules require it only in powered sailplanes and, in a pure sailplane, for flight in cloud or at night.^[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO), SAO.IDE.105(a)(4) and (b)(3).] But almost all of them have one, and an installed compass is compensated. What is left over is written on the **deviation card**, placed next to the compass where the pilot can see it (@fig-09-cap02-tablilla-desvios). Certification requires it unless the deviation is less than 5º on every heading,^[EASA Certification Specifications CS-22, CS 22.1547.] and it is good practice to carry it always.
+
+![A real deviation card from an ASK 21, in English: *For* is the magnetic heading you want to fly and *Steer* is the correction you add to what the compass reads. Below, the date it was drawn up and the make of the compass](imagenes/09-cap02-tablilla-desvios.jpg){#fig-09-cap02-tablilla-desvios fig-alt="Photograph of the deviation card of an ASK 21: a grid with headings every 30 degrees in the “For” rows and, handwritten in blue in the “Steer” rows, the corrections: zero on almost every heading, +5 at 090º and 120º and +3 at 240º. Dated 27/03/19."}
+
+The card is specific to **that** sailplane; it is drawn up on the ground by turning the aircraft on a compass swinging base, and it is redone whenever anything is fitted that could alter the field: a radio, a computer, a metal bracket. Some cards give only the correction, like the one in the figure; others give the number you have to set on the compass, in two columns (@tbl-09-cap02-tablilla-desvios):
+
+| To fly (magnetic) | Steer on the compass |
+| --- | --- |
+| N (000º) | 002º |
+| 030º | 031º |
+| 060º | 059º |
+| E (090º) | 088º |
+| 120º | 117º |
+| 150º | 147º |
+| S (180º) | 178º |
+| 210º | 209º |
+| 240º | 241º |
+| W (270º) | 273º |
+| 300º | 303º |
+| 330º | 332º |
+: Deviation card: read from left to right, “to fly 090º magnetic, hold 088º on the compass” {#tbl-09-cap02-tablilla-desvios}
+
+The left-hand column is what you **want**; the right-hand one is what you **will see**. And there lies the sign trap: if to fly 090º magnetic you have to set 088º on the compass, the deviation is **2º E** and it **subtracts**. Just like variation: going from magnetic to compass, east subtracts and west adds.
+
+::: {.callout-note title="Airmanship"}
+The deviations on a healthy card vary **little and smoothly** from one heading to the next: here they go from +3º to −3º along a curve, because the field that causes them is the same and only its orientation relative to the compass changes. A sharp jump between two adjacent rows, or deviations of more than 10º, are not data: they are a warning that the card has been copied wrongly, is out of date, or that someone has put iron in the cockpit since it was drawn up. The 10º is not a random figure: it is the most a compensated compass is allowed in level flight, or 15º with the radio transmitting or the engine running.^[CS 22.1327(b).]
+:::
+
+::: {.ejercicio}
+**Exercise 2.1 — From chart to compass, with a deviation card.**
+
+You measure a true track of **270º** on the chart. The variation in the area is **2º W** and you use the two-column card (@tbl-09-cap02-tablilla-desvios). There is no wind. What number do you hold on the compass?
+
+**Solution.** First, from true to magnetic. Variation west, heading best:
+
+$$
+MH = TH + 2 = 270 + 2 = 272^\circ
+$$
+
+Now the card. Look up 272º magnetic; the table gives the row 270º → 273º, that is, a deviation of **3º W** (the compass over-reads). With the same 3º on 272º:
+
+$$
+CH = 272 + 3 = \mathbf{275^\circ}
+$$
+
+Two practical points. The card is interpolated by eye between rows, because it goes in steps of thirty degrees and you fly wherever you have to. And the total correction has been 5º on the chart heading: on a leg of 60 NM, those 5º are **5 NM** of deviation, some nine kilometres.
+:::
+
+## Dynamic compass errors
+
+The magnetic compass is only fully reliable in straight flight, wings level and at constant speed. In any other case it suffers errors due to magnetic *dip* (the inclination of the lines of force towards the ground).
+
+It helps to understand where they come from, because then you do not have to memorise four separate cases. The Earth's magnetic field is not horizontal except at the magnetic equator: at our latitudes it **dips towards the ground** by about 60º. Everything that follows applies to the **Northern Hemisphere**, which is where we fly: in the Southern Hemisphere the field points upwards and both errors are reversed. The compass card, which floats and can only turn in its own plane, tends to tilt to follow that vertical component. To prevent this, the manufacturer hangs the weight of the card **below** the point of suspension. And that offset weight is precisely what reacts to any acceleration, whether from a turn or from a change of speed. The two errors that follow are the same thing seen in two ways.
+
+### Turning errors
+
+When we turn to intercept a north or south heading, the compass leads or lags. The error is greatest when passing through N/S and zero at E/W.
+
+* **Turning towards north**: the compass lags (it shows less turn than you have made).
+* **Turning towards south**: the compass leads (it shows more turn than you have made).
+
+::: {.callout-note title="Airmanship"}
+Use the mnemonic **UNOS**: **U**ndershoot **N**orth, **O**vershoot **S**outh.
+
+* When turning towards **north**, stop the turn before the compass reaches 360 (**undershoot**).
+* When turning towards **south**, let the compass pass 180 before levelling (**overshoot**).
+:::
+
+How much is “before”, and how much is “past”? The classic rule of thumb says that the lead or lag is **of the order of the local latitude**. Flying in mainland Spain, at about latitude 40º, that means about 40 degrees: not a subtlety, but almost half a quadrant. The error grows with bank: in a gentle navigation turn it stays at about 30º–35º, and in a tight thermal the compass is useless. It is an approximation, and that is enough: the compass is not the instrument you fine-tune a heading with, it is the one you check it with.
+
+::: {.ejercicio}
+**Exercise 2.2 — Rolling out on the right heading.**
+
+You are flying heading **090º** over the Castilian meseta (about **40º N**) and you want to turn left onto **360º**. (a) At what compass reading do you start to roll out? (b) And if from 090º you turned right onto **180º**, at what reading?
+
+**Solution.** (a) You are turning **towards north**, so the compass **lags**: by the time it shows 360 you will already have gone past. You have to roll out earlier, and “earlier” is of the order of the latitude, about 40º. Turning left from 090º, the numbers **decrease** (090 → 060 → 040 → 030 → 360), so the reading that comes **before** 360 is:
+
+$$
+000 + 40 = \mathbf{040^\circ}
+$$
+
+In practice, between 035º and 040º, depending on the bank. Check it against the mnemonic: **undershoot north**. If you waited to see 360º on the compass, you would already have passed north.
+
+(b) You are turning **towards south**, and there the compass **leads**: it will show 180 before you are there. You have to let it go about 40º past. Turning right from 090º the numbers increase, so you roll out when it shows about:
+
+$$
+180 + 40 = \mathbf{220^\circ}
+$$
+
+Then, once in straight and level flight, wait a few seconds for the card to settle and **adjust**. That is the right order: first the approximate turn, then the good reading. It does not work the other way round, because during the turn the compass is not telling the truth.
+:::
+
+### Acceleration errors (ANDS)
+
+If we speed up or slow down while flying east or west headings, the inertia of the pendulous compass system causes false readings:
+
+* **Accelerating**: the compass shows a turn towards north.
+* **Decelerating**: the compass shows a turn towards south.
+
+We remember this with the rule **ANDS**: **A**ccelerate **N**orth, **D**ecelerate **S**outh.
+
+In a sailplane this error appears more often than you might think, because we change speed all the time: diving to cross an area of sink, pulling up to enter a thermal, opening the airbrakes. If at that moment you are flying east or west, the compass will tell you of a turn that does not exist. The error is **zero on north and south headings** and greatest on east and west, just the opposite of the turning error.
+
+::: {.callout-tip title="Golden rule"}
+The two errors come down to one sentence: **the compass only tells the truth when you do not disturb it**. Straight flight, wings level, constant speed and a few seconds of calm. At any other time it is an instrument reacting to the manoeuvre, not to magnetic north.
+:::
+
+::: {.postit}
+**Chapter summary: magnetism and compasses**
+
+* **True and magnetic north**: the compass points to magnetic north, which does not coincide with geographic (true) north. The difference is the **variation** (or declination). Rule: “variation west, heading best”.
+* **Deviation**: the sailplane itself has magnetic fields (steel tubes, radios) that affect the compass. This error is deviation and is corrected with the deviation card in the cockpit, which reads “to fly X, steer Y” and is specific to that aircraft.
+* **Compass errors**: it only tells the truth in straight, level and unaccelerated flight. Both dynamic errors come from the same source: the weight of the card hangs below its suspension to counteract the dip of the field, and that weight reacts to any acceleration.
+* **Turning error**: in the Northern Hemisphere, turning towards north the compass lags (**undershoot**); towards south it leads (**overshoot**). The amount is of the order of the **local latitude**, about 40º in Spain, and grows with bank.
+* **Acceleration error**: accelerating on E/W headings it shows a turn towards north; slowing down, towards south (**ANDS**: **Accelerate North, Decelerate South**).
+:::

@@ -1,6 +1,6 @@
 ---
 origen: 05-principios-vuelo/cap04-control.qmd
-origen-commit: 3df7910
+origen-commit: 19fb957
 ---
 
 # Control
@@ -56,9 +56,11 @@ Stuck to the middle of the canopy of almost every sailplane is a short piece of 
 
 String straight: coordinated flight. When it moves off centre, the string swings to the same side the nose is pointing relative to the flight path: string to the left, nose to the left of the relative airflow. What that means depends on the direction of the turn. String blown towards the inside of the turn: a **skid**, you have too much inside rudder. String towards the outside: a **slip**, you need more rudder. The correction is always the same: press the pedal on the side opposite the string, never the stick.
 
-The skid is the one to avoid: the inner wing is flying more slowly and can reach the critical angle of attack without warning, starting an asymmetric stall. The slip looks more dramatic (the fuselage causes more drag and the turn is inefficient), but it is rarely dangerous in itself. @fig-05-cap04-hilo-lana-estados sums up the three states of the string and how to read them.
+The skid is the one to avoid: the inner wing is flying more slowly and can reach the critical angle of attack without warning, starting an asymmetric stall. The slip looks more dramatic (the fuselage causes more drag and the turn is inefficient), but it is rarely dangerous in itself. @fig-05-cap04-hilo-lana-estados sums up the three states of the string and how to read them. @fig-05-cap04-coordinacion-viraje draws them in plan view, with the ball and the position of the controls in each case.
 
 ![The three states of the yaw string in a left turn, from left to right: slip, coordinated and skid.](imagenes/05-cap04-hilo-lana-estados.png){#fig-05-cap04-hilo-lana-estados fig-alt="Three canopies in a left turn: with the string blown towards the outside of the turn, a slip; with the string straight, coordinated flight; with the string towards the inside, a skid."}
+
+![Skidding, coordinated and slipping turns seen from above, with the yaw string, the ball and the position of the controls in each case.](imagenes/05-cap04-coordinacion-viraje.png){#fig-05-cap04-coordinacion-viraje fig-alt="Three sailplanes seen from above in a left turn: skidding, coordinated and slipping. Under each, the yaw string against the horizon, the ball, the stick and the rudder pedals. In the skid the string goes towards the inside of the turn and the ball towards the outside; in the slip, the other way round. The correction is to step on the pedal on the ball side."}
 
 ::: {.callout-tip title="Golden rule"}
 Fly with the string straight. If it moves, correct it with the pedal. And if the string is off centre and the controls feel soft at the same time, act: you are about to stall.
