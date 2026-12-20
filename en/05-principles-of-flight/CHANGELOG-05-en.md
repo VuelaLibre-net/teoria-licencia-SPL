@@ -17,6 +17,10 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ### Fixed
 
+* **Figures** — the English edition now shows the same figures as the current Spanish one. Figures
+  drawn by code are regenerated with English labels; the others that had been redrawn in Spanish
+  carry Spanish labels until an English version is drawn, with their captions and descriptions
+  updated.
 * **Stall, spin and spiral dive, chapters 6 and 7** — rewritten: the flight manual takes
   precedence, rudder centralised when autorotation stops, spin turning into a spiral dive,
   airbrakes in the recovery. Glossary and cards follow.

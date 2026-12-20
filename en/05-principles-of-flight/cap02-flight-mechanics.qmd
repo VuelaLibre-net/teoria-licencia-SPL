@@ -26,7 +26,7 @@ The polar curve is your sailplane's performance ID card. It shows the relationsh
 * **Minimum sink speed (V~min\ sink~):** at the top of the curve (the point closest to zero on the Y axis). At this speed you lose the least height per unit of time, so it is the speed that keeps you in the air longest. It is your reference when turning steeply in the core of a thermal or when holding.
 * **Best glide speed (V~best\ glide~, also called the speed for best L/D):** found by drawing a tangent from the origin (0,0) to touch the curve. It gives the best ratio of distance covered to height lost. It is the speed for clean glides between thermals and for covering the greatest possible distance over the ground.
 
-![The speed polar of a sailplane: 1 stall; 2 maximum time in the air; 3 maximum distance. *(FIX: move the vertical labels “Vi: pérdida”, “Vi: mín. desc.” and “Vi: máx. planeo” clear of the 80 and 100 marks on the horizontal axis, which they now overlap.)*](imagenes/05-cap02-curva-polar.jpg){#fig-05-cap02-curva-polar .corregir fig-alt="Polar curve of a sailplane: speed on the horizontal axis and rate of sink on the vertical one. It marks three points: the stall speed, the minimum sink speed at the top of the curve and the best glide speed, where the tangent drawn from the origin touches it."}
+![The speed polar of a sailplane: 1 stall; 2 maximum time in the air; 3 maximum distance.](imagenes/05-cap02-curva-polar.jpg){#fig-05-cap02-curva-polar fig-alt="Polar curve of a sailplane: speed on the horizontal axis and rate of sink on the vertical one. It marks three points: the stall speed, the minimum sink speed at the top of the curve and the best glide speed, where the tangent drawn from the origin touches it."}
 
 ## Efficiency and glide ratio (L/D)
 
@@ -36,7 +36,7 @@ In real air, the figures in the manual are only theory: wind and moving air mass
 
 * **Headwind:** into wind, your progress over the ground falls even if you hold the same airspeed. Fly faster than V~best\ glide~: as a rule of thumb, add 50% of the headwind component to your cruising speed (@fig-05-cap02-curva-polar-viento-de-cara).
 
-![The speed polar of a sailplane with a headwind. *(FIX: change the label on the top brace, “Cambio de viento de cara”, to “Headwind (40 km/h)”.)*](imagenes/05-cap02-curva-polar-viento-de-cara.png){#fig-05-cap02-curva-polar-viento-de-cara .corregir fig-alt="Polar curve with the starting point of the tangent moved to the right by as many kilometres per hour as the headwind. The new tangent touches the curve at a higher speed than in still air."}
+![The speed polar of a sailplane with a headwind.](imagenes/05-cap02-curva-polar-viento-de-cara.png){#fig-05-cap02-curva-polar-viento-de-cara fig-alt="Polar curve with the starting point of the tangent moved to the right by as many kilometres per hour as the headwind. The new tangent touches the curve at a higher speed than in still air."}
 
 * **Tailwind:** with the wind behind you, the ground passes faster than the polar suggests. You can fly a little slower than the still-air V~best\ glide~, but never below V~min\ sink~. It is not a large adjustment; the margin above the stall always comes first.
 * **Sinking air:** when you fly through a descending air mass, your actual rate of sink increases by the same amount. The best speed to fly rises above V~best\ glide~: fly faster to get out of that area as soon as possible and limit the height you lose in it.
