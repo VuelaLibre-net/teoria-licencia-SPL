@@ -7,8 +7,9 @@ De la edición `1.0-rc.17` de [VuelaLibre](https://vuelalibre.net/libros/factore
 
 * **Hiperventilación (caps. 2 y 4).** Descarta el antiguo consejo de respirar dentro de una
   bolsa. Puede agravar una hipoxia. Ante la duda, trata primero la hipoxia.
-* **Desorientación (cap. 2).** Se retira el consejo de confiar ciegamente en los instrumentos.
-  Repasa cómo recuperar las referencias visuales en un planeador sin horizonte artificial.
+* **Desorientación (cap. 2).** La defensa es no perder la referencia visual. Si la pierdes, sigue
+  valiendo confiar ciegamente en los instrumentos; volar así en nube exige la habilitación de
+  vuelo en nube. Repasa cómo salir a condiciones visuales en un planeador sin horizonte artificial.
 * **Alcohol (cap. 2).** El resumen corrige «inferior a» por «no superior a» 0,2 g/l al inicio del
   vuelo, o al límite nacional si es más estricto. Sigue prohibido volar con las facultades mermadas.
 * **Nuevos temas en los resúmenes.** Repasa la diferencia entre error y violación (cap. 1), las
@@ -33,6 +34,13 @@ exige que la versión en curso tenga su entrada aquí**: subir la versión sin r
 rompe la compilación.
 
 ## [En curso]
+
+### Corregido
+
+* **cap02 y Anki** — se recupera «confía ciegamente en los instrumentos» si se pierde la referencia
+  visual, con los instrumentos que lleve el planeador y la habilitación de vuelo en nube
+  (`SFCL.215`) como contexto; sin ella, se sale de inmediato a condiciones visuales. Afecta al
+  recuadro de seguridad, al resumen y a la tarjeta `ilusiones-sensoriales` (#124, punto 02-2).
 
 ## [1.0.0-rc.1] — 17 de diciembre de 2026
 
