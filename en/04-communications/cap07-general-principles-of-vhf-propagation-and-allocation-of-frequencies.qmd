@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap07-principios-generales-de-propagacion-vhf-y-asignacion-de-frecuencias.qmd
-origen-commit: 3644bb0
+origen-commit: 04f6b88
 ---
 
 # General principles of VHF propagation and allocation of frequencies
@@ -69,20 +69,20 @@ VHF waves travel in straight lines and do not pass through rock. If you drop bel
 In high mountains, prepare for this with two measures:
 
 1. **Anticipate the lack of coverage**: if you have to make a position report to FIS, do it **before** you go into that valley or behind that ridge.
-2. **The bridge aircraft (relay)**: in an emergency from the bottom of a valley with no coverage, remember that above you there are gliders from your own club flying higher, or airliners en route. They can “see” both your position in the valley and the distant tower. Use them as **relay stations**. Transmit: “Traffic on 123.500, this is Echo Papa Echo in an emergency at the bottom of the Jerte valley, can anyone relay my Mayday to Madrid Information?” (*Tráfico en 123,500, aquí Eco Papa Eco en emergencia en el fondo del valle del Jerte, ¿alguien puede retransmitir mi Mayday a Madrid Información?*). Their signal will reach the tower with no obstacles in the way, and they will relay your call.
+2. **The bridge aircraft (relay)**. From the bottom of the Jerte valley Madrid Information may not hear you, but a glider flying above the ridges will. If you need help, ask another aircraft to act as a **relay station**. “All stations, this is Echo Papa Echo in an emergency at the bottom of the Jerte valley, can anyone relay my Mayday to Madrid Information?” (*A todas las estaciones, aquí Eco Papa Eco en emergencia en el fondo del valle del Jerte, ¿alguien puede retransmitir mi Mayday a Madrid Información?*).
 
 ## Common frequencies in sport aviation
 
-If you know the most common frequencies by heart, you can tune them without looking at the chart and react quickly to any change or emergency.
+You leave Fuentemilanos and you are going to land at Marugán. If you leave the radio on 123.400 MHz, you may go on hearing the Fuentemilanos traffic and miss the calls from those already in the circuit at Marugán, on 123.500 MHz. Before you set off, note down the channel of every aerodrome you are going to use^[ENAIRE, VFR Guide, sheets for Fuentemilanos (LEFM) and Air Marugán (LEIR).].
 
 | Frequency (MHz) | Typical use | Scope and note |
 | --- | --- | --- |
 | **121.500** | International aeronautical emergency | International. Monitored 24 h a day by airliners at cruising altitude, military air defence installations and area control centres. |
-| **122.600** | Gliding (common in Spain) | National sub-band. Assigned locally to specific fields (e.g. Ocaña); always check the VFR Guide before using en route. |
+| **122.600** | Gliding | Local assignment, for example at Ocaña. |
 | **123.375** | Gliding (common) | National sub-band. May be assigned to local aerodromes (e.g. Lillo); verify in VFR Guide / VAC. |
 | **123.400** | Gliding (common) | National sub-band. Assigned locally to gliding sites (e.g. Fuentemilanos); respect local traffic. |
 | **123.450** | Air-to-air in remote/oceanic areas | Officially an air-to-air frequency for oceanic and remote areas (in AIP España ENR 1.8-4, NAT RVSM contingency). Used informally in sport aviation, but **must not** crowd local traffic areas or be used with ATC/FIS. |
-| **123.500** | Generic uncontrolled aerodrome | Blind broadcasts at many uncontrolled or restricted aerodromes where assigned in the VFR Guide / VAC. |
+| **123.500** | Self-announce at specific aerodromes | For example, Air Marugán. Check the assignment in the VFR Guide or on the aerodrome's VAC. |
 : Reference VHF frequencies for the glider pilot
 
 The **regional FIS** frequencies in Spain (Madrid, Barcelona, Sevilla, Palma de Mallorca, Gran Canaria) vary by sector and altitude. They are published in AIP España (GEN 3.3) and on the ICAO 1:500,000 aeronautical charts. Every aerodrome with a tower, AFIS or its own frequency publishes its channel in the **VFR Guide** or **VAC**. Apart from `121.500 MHz`, the frequencies in the table above fall within the national sub-bands of AIP España,^[AIP España, ENR 1.8-2.] but many are locally assigned to specific aerodromes: always check the VFR Guide before transmitting.
@@ -97,22 +97,29 @@ Before every cross-country flight, write down the FIS frequencies for the sector
 
 ## The transponder: secondary identification in flight
 
-The **transponder** (*XPDR*) answers ground radars automatically by transmitting a four-digit code (*squawk*), so the controller sees your aircraft identified on the screen.
+The **transponder** (*XPDR*) replies to the secondary radar with a four-digit code (*squawk*). If the controller asks you to “*Squawk ident*”, press **IDENT** so that your return stands out on their screen. Use it only when asked^[SERA.13001(b).].
 
-Carrying and operating one is **mandatory** in airspace designated by the competent authority:^[AIP España, ENR 1.6, § 2.1.]
+### Which code do I select?
 
-* In the Madrid, Barcelona and Canarias FIRs/UIRs at **FL145 or above**.
-* Inside the **TMAs of Madrid, Zaragoza, Sevilla, Barcelona, Palma de Mallorca, Valencia** (including delegated airspace) and **Canarias**, at any level.
-* Inside **TMZs** (*Transponder Mandatory Zones*), published on **chart ENR 6.11**.^[Commission Implementing Regulation (EU) No 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.6005(b).]
-* Wherever the airspace class requires it (see the table in **Book 1 — Air Law and ATC Procedures**, chapter 7).
+In Spain, before you enter secondary radar coverage, check whether control has assigned you a code. If you have had no instructions, select **7000 on an uncontrolled flight** or **2000 on a controlled flight**. Remember that you may also fly VFR under control, for example when crossing a class D zone with a clearance.
 
-Whenever an aircraft is equipped with a serviceable SSR transponder, the pilot **must operate it at all times during flight** (in ALT mode if altitude-reporting is fitted), regardless of whether the airspace uses SSR for ATS purposes.^[SERA.13001(a).] There is a key exemption for gliding: **outside** airspace designated as mandatory for transponder operation, aircraft without sufficient electrical power supply are exempted from operating it at all times.^[SERA.13001(c).]
+While you remain in coverage, **keep the last code** you were assigned or selected, unless control tells you otherwise^[Reglamento de Circulación Aérea (Spanish Air Traffic Regulations), section 4.6.5.3.1. AIP España, ENR 1.6, section 2.1, gives the same codes for entering the Madrid, Barcelona and Canarias FIRs/UIRs. If you fly in another country, check its AIP and SERA.13005(b).].
 
-* **7000**: standard VFR code.
-* **7500**: unlawful interference (hijacking). Only in the face of a real threat to the aircraft. Using it triggers immediate air defence procedures.
-* **7600**: radio failure (NORDO).
-* **7700**: general emergency.
-* **IDENT button**: makes your label flash on the radar. Press it **only** when the controller asks for it explicitly (“*Squawk ident*”).
+There are three special codes^[SERA.13005(a). In an emergency, if control has already assigned you a code, keep it unless you have specific reasons to prefer 7700. In a case of unlawful interference, try to select 7500 or, if circumstances make it advisable, 7700.].
+
+* **7700** for a general emergency.
+* **7600** for a radio failure.
+* **7500** for unlawful interference.
+
+### Where is it mandatory?
+
+In Spain, unless the Directorate General of Civil Aviation (DGAC) has granted you an exemption, you must carry and use the transponder in three cases^[AIP España, ENR 1.6, section 2.1, and SERA.6005(b). The obligation is independent of the airspace class.].
+
+* At **FL145 or above** in the Madrid, Barcelona and Canarias FIRs/UIRs.
+* At any level in the **TMAs** of Madrid, Zaragoza, Sevilla, Barcelona, Palma de Mallorca, Valencia (including their delegated airspace) and Canarias.
+* In **TMZs** (*Transponder Mandatory Zones*). You can look them up on chart ENR 6.11 of AIP España.
+
+And outside those areas? If your glider carries a serviceable transponder, **keep it switched on for the whole flight**, in ALT mode if it reports altitude. If the electrical supply is insufficient, you may switch it off only outside the mandatory areas^[SERA.13001(a) and (c) and SERA.13010(a). Keep transmitting pressure altitude unless control tells you otherwise.].
 
 ::: {.postit}
 **Chapter summary: principles of VHF propagation**
@@ -121,6 +128,8 @@ Whenever an aircraft is equipped with a serviceable SSR transponder, the pilot *
 * **8.33 kHz spacing**: VHF band `117.975–137 MHz` (channels up to `136.990` in 8.33 kHz). Make sure your radio is 8.33 kHz compliant (national 25 kHz exemption until 31 December 2028 in national sub-bands, except public-use aerodromes and heliports).
 * **Squelch**: the “noise gate”. Set it just to the point where the background noise (“hiss”) disappears. Set it too tight and you will block weak but important signals.
 * **Blocking**: in deep valleys you can lose contact with the repeater network. Have a communications plan (or a relay through another aircraft) ready if you fly low in the mountains.
-* **Key frequencies**: `121.500 MHz` (international emergency, permanent watch). `122.600 / 123.375 / 123.400 / 123.500 MHz` (national sub-bands; many locally assigned to aerodromes, check VFR Guide/VAC). `123.450 MHz` (officially air-to-air in oceanic/remote areas; do not crowd local areas). Regional FIS: see AIP España GEN 3.3.
-* **Transponder (XPDR)**: answers the secondary surveillance radar (SSR) automatically. Codes: **7000** (standard VFR), **7600** (radio failure, NORDO), **7700** (active emergency). Mandatory in **TMZs** (chart **ENR 6.11**), at **FL145+** in the Madrid, Barcelona and Canarias FIR/UIR, and in the Madrid, Zaragoza, Sevilla, Barcelona, Palma, Valencia and Canarias TMAs. If fitted and serviceable, it must be operated at all times, subject to the electrical-supply exemption outside mandatory areas. **IDENT** button: only when ATC asks for it.
+* **Key frequencies**. `121.500 MHz` is the international emergency frequency. `122.600`, `123.375`, `123.400` and `123.500 MHz` have local assignments. Check in the VFR Guide or on the VAC which one belongs to your aerodrome. The official use of `123.450 MHz` is air-to-air communication in oceanic and remote areas. For FIS, see AIP España, GEN 3.3.
+* **Transponder.** In Spain, if control has given you no instructions, select **7000 on an uncontrolled flight** or **2000 on a controlled flight** before you enter secondary radar coverage. Keep the code while you remain in coverage, unless control tells you otherwise.
+* **Special codes.** 7700 for emergency, 7600 for radio failure and 7500 for unlawful interference. Press **IDENT** only if asked.
+* **Using the equipment.** In Spain it is mandatory from FL145 inclusive, in TMZs and at any level in the TMAs of Madrid, Zaragoza, Sevilla, Barcelona, Palma, Valencia and Canarias. If it is serviceable, keep it on and in ALT if it reports altitude. If you are short of electrical power, you may switch it off only outside the mandatory areas.
 :::

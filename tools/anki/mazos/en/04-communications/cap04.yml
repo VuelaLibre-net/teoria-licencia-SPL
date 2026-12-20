@@ -39,14 +39,14 @@ tarjetas:
 
   - id: cavok
     tipo: basica
-    anverso: What does **CAVOK** mean, and what conditions does it imply?
+    anverso: You hear **CAVOK** on the ATIS. What conditions are met? Can there be gusts?
     reverso: |
-      **Visibility ≥ 10 km, no cloud below 5,000 ft or the highest MSA
-      (whichever is greater), no CB or TCU at any height, and no significant
-      weather.**
+      * Visibility of 10 km or more.
+      * No cloud below 5,000 ft or the highest MSA, whichever is greater.
+      * No CB or TCU at any height.
+      * No significant weather.
 
-      In radio slang, *Ceiling and Visibility OK*, which is not ICAO's name
-      for it. The best possible conditions for VFR.
+      **Yes, there can be gusts and turbulence.** Listen for the wind too.
 
   - id: qnh-para-que
     tipo: basica

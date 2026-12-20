@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap02-comunicaciones-vfr.qmd
-origen-commit: 83d34ca
+origen-commit: 04f6b88
 ---
 
 # VFR communications
@@ -204,7 +204,7 @@ Your readback is:
 The wind need not be read back, but the runway clearance must.
 
 ::: {.callout-tip title="Golden rule"}
-If a controller's instruction includes a landing or take-off runway clearance, a heading or altitude to maintain, a QNH or a transponder code, your reply on the radio **CANNOT be “Wilco”** or “Copied” (*Copiado*), however you note it down, mentally or on your kneeboard. You must read those parameters back exactly as they were given to you.
+If the controller gives you a runway clearance, a heading, an altitude, a QNH or a transponder code, never reply “Wilco” or “Copied” (*Copiado*): repeat the parameters exactly as they were given to you.
 :::
 
 ### Phraseology exercises
@@ -264,16 +264,22 @@ Do not disappear from a frequency without a word. The Tower, Approach or Informa
 When you need to change frequency, there are two cases (@fig-04-cap02-cambio-frecuencia):
 
 * **If you are under ATC control**: ask for permission. “Tower, EC-DPE, request to leave the frequency for club operations on 123.400” (*Torre, EC-DPE, solicito abandonar frecuencia para pasar a operaciones de club en 123.400*).
-* **If you are on an Information (FIS) frequency**: it is not control, so you just tell them. “Madrid Information, EC-DPE, leaving your frequency for Fuentemilanos 123.500. Good day” (*Madrid Información, EC-DPE, abandonamos su frecuencia para pasar con Fuentemilanos 123.500. Buen día*).
+* **If you are with Information (FIS)**, it is enough to tell them. “Madrid Information, EC-DPE, leaving your frequency for Fuentemilanos, 123.400. Good day” (*Madrid Información, EC-DPE, abandonamos su frecuencia para pasar con Fuentemilanos, 123.400. Buen día*).
+
+And if you are going to Marugán? Then you would change to 123.500 MHz, as in the example in the figure. Before you set off, check the channel on the aerodrome sheet^[ENAIRE, VFR Guide, sheets for Fuentemilanos (LEFM) and Air Marugán (LEIR).].
 
 ![An orderly transition between units and frequencies.](imagenes/04-cap02-cambio-frecuencia.jpg){#fig-04-cap02-cambio-frecuencia}
 
 ### The transponder en route: the squawk code
 
-If your glider has a **transponder**, it transmits a four-digit code (*squawk*) that ATC uses to identify you on the screen. In VFR, the default code is **7000**, unless ATC assigns you a different one. You will find the emergency codes in chapters 5 and 6.
+You are returning to Fuentemilanos in class G airspace with **7000**. You have spoken to Madrid Information to ask about traffic. Do you have to change to 2000 because you called? **No.** Asking for flight information does not turn your flight into a controlled one.
 
-::: {.callout-important title="Regulation"}
-Codes 7600 (radio failure) and 7700 (emergency) trigger immediate alerts at every control centre. Select them only when that situation is real, and take great care when changing code so as not to set them off by accident.
+The *squawk* is the four-digit code with which your **transponder** replies to the secondary radar. In Spain, if control has given you no other instructions, select **7000 on an uncontrolled flight** or **2000 on a controlled flight** before you enter radar coverage. You may fly VFR in either case.
+
+And if you had been assigned a different code? **Keep it** when you change frequency. While you remain in coverage, keep the last code assigned or selected, unless control tells you otherwise^[Reglamento de Circulación Aérea (Spanish Air Traffic Regulations), section 4.6.5.3.1.].
+
+::: {.callout-important title="When changing code"}
+Check all four digits. **7600** means radio failure and **7700**, general emergency. In chapter 7 you will see when to keep the code control has already assigned to you.
 :::
 
 ### Radio mandatory zones (RMZ)
@@ -297,7 +303,7 @@ RMZs are governed by the SERA Regulation, which allows a Member State to set rad
 
 **At uncontrolled aerodromes**
 
-* **Blind broadcast**: at a field without a tower, you are the controller. Broadcast your position and intentions “into the air”. “Fuentemilanos traffic, glider EC-DPE, downwind runway 34” (*Fuentemilanos, velero EC-DPE, viento en cola pista 34*).
+* **Blind broadcast**: at a field without a tower, you are the controller. Broadcast your position and intentions “into the air”. “Fuentemilanos, glider EC-DPE, downwind runway 34” (*Fuentemilanos, velero EC-DPE, viento en cola pista 34*).
 * **See and avoid**: the radio helps, but your eyes are in charge. Do not assume everyone has a radio or has heard you. Actively look for other traffic.
 * **The right frequency**: tune the field frequency 10 minutes before arrival. Listening to others will tell you the runway in use, the wind and the traffic density.
 * **Standard circuit**: unless told otherwise, the circuit is left-hand. Report: joining, downwind, base and final.
@@ -308,11 +314,12 @@ RMZs are governed by the SERA Regulation, which allows a Member State to set rad
 * **Clearance**: in controlled airspace, the Tower's word is law. You need an explicit clearance for everything: start-up, taxi, take-off, entering the zone. If you do not hear “cleared” (*autorizado*), do not move.
 * **Flight plan (FPL)**: your entry ticket. File it at least 60 minutes in advance (or AFIL at least 10 minutes before entering a control area); exact deadlines in AIP España ENR 1.10.
 * **Reporting points**: the visual entry and exit gates to the CTR (**Sierra**, **November**, **Echo**…). Know them well on the VAC and report over them accurately (in feet when talking to Tower or FIS).
-* **Read back everything**: vital in controlled airspace. Repeat every instruction, without the wind and with your callsign at the end. “Cleared to land runway 36, Echo Papa Echo” (*Autorizado a aterrizar pista 36, Eco Papa Eco*).
+* **Read back everything**: vital in controlled airspace. Repeat every instruction, without the wind and with your callsign at the end. “Cleared to land runway 34, Echo Papa Echo” (*Autorizado a aterrizar pista 34, Eco Papa Eco*).
 
 **With ATC, en route**
 
 * **Flight Information Service (FIS)**: an advisory service, not a control service. They tell you about traffic and weather (workload permitting), but separation is still your responsibility. “For information, contact Madrid Information…” (*Para información, contacte con Madrid Información…*).
-* **Changing frequency**: never “vanish” from a controlled or information frequency. Ask for the change or report that you are leaving the frequency. “Madrid, EC-DPE, changing to club frequency 123.500” (*Madrid, EC-DPE, paso a frecuencia de club 123,500*).
-* **Transponder en route**: if you have a transponder, the default VFR code is **7000**. Emergencies: **7700** (active emergency, **Mayday**; see chapter 6) and **7600** (radio failure; see chapter 5). Use them only in a real emergency.
+* **Changing frequency**. If you are under control, ask permission to change. If you are with FIS, tell them before you leave. “Madrid Information, EC-DPE, changing to Fuentemilanos, 123.400” (*Madrid Información, EC-DPE, pasamos con Fuentemilanos, 123.400*).
+* **Transponder en route.** In Spain, if control has given you no instructions, select **7000 on an uncontrolled flight** or **2000 on a controlled flight** before you enter secondary radar coverage. If you have been assigned a code, keep it when you change frequency unless you are told otherwise.
+* **Special codes.** 7600 for radio failure and 7700 for general emergency (chapter 7).
 :::

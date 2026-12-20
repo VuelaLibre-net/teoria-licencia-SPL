@@ -15,6 +15,9 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ### Fixed
 
+* **Transponder codes, frequencies and CAVOK, chapters 2, 4 and 7** — in Spain 7000 (uncontrolled)
+  or 2000 (controlled) absent instructions; local assignment of gliding frequencies; CAVOK as four
+  conditions; where to find SIGMET and AIRMET. Glossary and cards follow.
 * **Bibliography** — added AIP España, Regulation (EU) No 748/2012 (Part 21), Implementing
   Regulations (EU) 2023/1770 and 2023/1771, CS-22, CS-ETSO (ETSO-C23, parachutes), Royal Decree
   141/2026, ICAO Doc 9432 and AESA's phraseology guide (A-ASA-FRAS-01). Annexes 4, 5 and 10 join the
