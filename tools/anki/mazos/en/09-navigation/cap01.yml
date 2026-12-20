@@ -1,0 +1,161 @@
+# Anki deck for en/09-navigation, chapter 1.
+#
+# Canonical source, edited by hand. Translated from
+# tools/anki/mazos/09-navegacion/cap01.yml, with the same ids:
+# an id is the card's identity in the student's collection, do NOT rename it.
+libro: en/09-navigation
+capitulo: 1
+titulo: "Basics of navigation"
+tarjetas:
+  - id: minuto-latitud-milla-nautica
+    tipo: basica
+    anverso: |
+      How far is **1 minute of latitude**, and why?
+    reverso: |
+      **1 nautical mile (exactly 1,852 m).**
+
+      It is no coincidence: the nautical mile was defined as the length of one minute of arc of a meridian. It lets you measure distances directly on the latitude scale of a chart.
+    etiquetas: [Golden rule]
+
+  - id: grado-latitud-60-nm
+    tipo: basica
+    anverso: |
+      How many nautical miles is **1 degree of latitude**?
+    reverso: |
+      **60 NM**, because a degree has 60 minutes and each minute is 1 NM.
+
+  - id: minuto-longitud-variable
+    tipo: basica
+    anverso: |
+      Why is **1 minute of longitude** not equal to 1 nautical mile?
+    reverso: |
+      **Because its value varies with latitude.**
+
+      The meridians converge at the poles: a minute of longitude is 1 NM at the equator and shrinks to zero. Only the *latitude* scale serves to measure distances on the chart.
+
+  - id: paralelos-meridianos
+    tipo: cloze
+    texto: |
+      **Latitude** is measured on the {{c1::parallels}} and runs from {{c2::N to S}}; **longitude** is measured on the {{c1::meridians}} and runs from {{c2::E to W}}.
+
+  - id: ortodromica-definicion
+    tipo: basica
+    anverso: |
+      What is a **great circle (orthodrome)** route and what is its drawback?
+    reverso: |
+      **The shortest distance between two points: the arc of a great circle.**
+
+      Its drawback is that the heading changes continuously, because it cuts each meridian at a different angle.
+
+  - id: loxodromica-definicion
+    tipo: basica
+    anverso: |
+      What is a **rhumb line (loxodrome)** route and what is its drawback?
+    reverso: |
+      **The one that holds a constant heading: it cuts all meridians at the same angle.**
+
+      Its drawback is that it is longer than the great circle.
+
+  - id: cual-se-vuela-en-planeador
+    tipo: basica
+    anverso: |
+      In soaring, do you navigate along the great circle or the rhumb line?
+    reverso: |
+      **The rhumb line: constant heading.**
+
+      Even on flights of 300, 500 or 1,000 km the difference from the great circle is negligible, and a constant heading is much simpler to fly.
+    etiquetas: [Airmanship]
+
+  - id: por-que-utc
+    tipo: basica
+    anverso: |
+      Why does aviation work in **UTC** (“Zulu”) and not in local time?
+    reverso: |
+      **To avoid confusion from time zones and seasonal clock changes.**
+
+      A single worldwide reference for weather reports, NOTAMs, flight plans and communications.
+
+  - id: local-a-zulu-peninsula
+    tipo: basica
+    anverso: |
+      In mainland Spain, how do you go from **local time to Zulu**?
+    reverso: |
+      **Subtract: 1 hour in winter and 2 in summer.**
+
+      Local = UTC + 1 (winter) or UTC + 2 (summer), so the way back is a subtraction.
+
+  - id: error-signo-utc
+    tipo: basica
+    anverso: |
+      What is the classic error when converting the time, and how is it avoided?
+    reverso: |
+      **Applying the sign the wrong way round and believing you have an extra hour of daylight.**
+
+      Check the conversion against something you already know —the time of the last weather report, for example— before deciding whether to go.
+    etiquetas: [Safety]
+
+  - id: ocaso-no-es-noche
+    tipo: basica
+    anverso: |
+      When does **night** begin for aviation? Does it coincide with sunset?
+    reverso: |
+      **No. Sunset is the sun on the horizon; night begins when civil twilight ends, with the sun 6º below the horizon.**
+
+      Between the two there is a margin of light that is not night time.
+
+  - id: horas-orto-ocaso-aip
+    tipo: basica
+    anverso: |
+      Where are the official **sunrise and sunset** times for each aerodrome published?
+    reverso: |
+      **In AIP España, section GEN 2.7.**
+    etiquetas: [Regulation]
+
+  - id: vuelo-nocturno-spl
+    tipo: basica
+    anverso: |
+      May an **SPL** holder fly at night?
+    reverso: |
+      **Only with touring motor glider (TMG) privileges, the night rating and the required lighting equipment.**
+
+      Sailplane flying is VFR and, as a general rule, by day.
+    etiquetas: [Regulation]
+
+  - id: sao-ide-105-reloj
+    tipo: basica
+    anverso: |
+      What do the rules require for **measuring time** on board?
+    reverso: |
+      **That every sailplane carries a means of measuring and displaying the time in hours and minutes.**
+
+      Keep it on UTC, or be clear about the day's time difference.
+
+      *Basis: Part-SAO, SAO.IDE.105.*
+    etiquetas: [Regulation]
+
+  - id: kmh-a-nudos
+    tipo: basica
+    anverso: |
+      Mental rule for going from **km/h to knots**.
+    reverso: |
+      **Take off half and add 8 %.**
+
+      100 km/h → 50 + 4 = 54 kt.
+    etiquetas: [Golden rule]
+
+  - id: nudos-a-kmh
+    tipo: basica
+    anverso: |
+      Mental rule for going from **knots to km/h**.
+    reverso: |
+      **Double and take off 8 %.**
+
+      50 kt → 100 − 8 = 92 km/h.
+    etiquetas: [Golden rule]
+
+  - id: mil-pies-en-metros
+    tipo: basica
+    anverso: |
+      How many metres is **1,000 ft**?
+    reverso: |
+      **305 m.**

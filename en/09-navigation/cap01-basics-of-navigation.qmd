@@ -1,0 +1,181 @@
+---
+origen: 09-navegacion/cap01-fundamentos-de-navegacion.qmd
+origen-commit: 20182aa
+---
+
+# Basics of navigation
+
+> Navigating is, in essence, taking the sailplane from one point to another safely and without wasting energy. That takes two things: understanding how we move over the sphere of the Earth, and knowing how to measure our position and time.
+>
+>
+> In this chapter you will learn:
+>
+>
+> * **The coordinate system**: latitude and longitude, and why one minute of latitude equals one nautical mile.
+> * **Great circle and rhumb line**: the shortest route against the constant-heading one, and which you actually fly.
+> * **Time in aviation**: what UTC (Zulu time) is and why the whole of aviation works with it.
+> * **Sunrise, sunset and day flying**: where the legal limit of daylight lies for a sailplane.
+> * **Nautical units**: the nautical mile, the knot and the foot, and how to convert them in your head.
+
+## The coordinate system: latitude and longitude
+
+To place ourselves anywhere in the world, we use an imaginary grid of lines wrapped around the Earth.
+
+* **Latitude (parallels)**: circles parallel to the equator that measure the distance north or south. The equator is latitude 0º.
+* **Longitude (meridians)**: semicircles running from pole to pole. The Greenwich meridian is longitude 0º.
+
+This grid of parallels and meridians (@fig-09-cap01-coordenadas) lets us pin down any point on the Earth precisely.
+
+::: {.callout-tip title="Golden rule"}
+Always remember this fundamental equivalence: **1 minute of latitude equals 1 nautical mile**. It is no coincidence: the nautical mile was defined precisely as the length of one minute of arc of a meridian, and today it is exactly 1,852 m. This lets you measure distances directly on the meridians of an aeronautical chart.
+:::
+
+![The grid of parallels and meridians: parallels measure latitude from the equator and meridians measure longitude from Greenwich](imagenes/09-cap01-coordenadas.png){#fig-09-cap01-coordenadas width="100%" fig-alt="Globe with its grid of parallels and meridians: the equator highlighted in green as latitude 0º, the Greenwich meridian in red as longitude 0º, and labels showing that parallels measure latitude from 0º to 90º N or S and meridians measure longitude from 0º to 180º E or W. Example position: 41º 06' 30'' N, 004º 33' 45'' W."}
+
+### How they are written and read
+
+Coordinates are always given **latitude first, then longitude**, each with its letter (N/S and E/W). You will see two formats, and you need to recognise both:
+
+* **Degrees, minutes and seconds**: `41º 06' 30" N   004º 33' 45" W`. This is the format of the AIP and the charts.
+* **Degrees and decimal minutes**: `41º 06.50' N   004º 33.75' W`. This is what almost all glide computers and turning point files use.
+
+To go from one to the other, divide the seconds by 60: 30" are 0.50'; 45" are 0.75'. And when you subtract two latitudes remember that **a degree has 60 minutes**, not 100: you subtract as you do with hours on a clock.
+
+The equivalence between the minute of latitude and the nautical mile is not a memory trick: it comes from the very definition of the unit (@fig-09-cap01-minuto-de-latitud). And for that very reason **it does not carry over to longitude**, whose meridians converge towards the poles.
+
+![One minute of arc of a meridian defines the nautical mile. Along a parallel the equivalence does not hold: at latitude 41º, one minute of longitude is 0.75 NM](imagenes/09-cap01-minuto-de-latitud.png){#fig-09-cap01-minuto-de-latitud width="100%" fig-alt="Section of the Earth along a meridian: an angle of one minute at the centre spans on the surface an arc of one nautical mile, which is one minute of latitude. A red dashed line marks the parallel of 41º N, shorter than the equator, along which one minute of longitude is only 0.75 NM."}
+
+::: {.ejercicio}
+**Exercise 1.1 — Distance along a meridian.**
+
+Two points are on the **same meridian**: the first at **41º 12' N** and the second at **39º 54' N**. What is the distance between them, in nautical miles and in kilometres?
+
+**Solution.** On the same meridian only the latitude changes, so you just subtract. Since the second has more minutes than the first (54 against 12), borrow one degree from the first, which is 60 minutes: 41º 12' becomes 40º 72'. Now you can subtract column by column:
+
+$$
+40^\circ 72' - 39^\circ 54' = 1^\circ 18' = 60 + 18 = 78'
+$$
+
+And since **one minute of latitude is one nautical mile**, the distance is **78 NM**. In kilometres:
+
+$$
+78 \times 1.852 \approx \mathbf{144 \ km}
+$$
+
+This trick only works along meridians, measuring latitude. A minute of **longitude** is not a nautical mile except at the equator: at latitude 41º it is about 0.75 NM, because the meridians draw together towards the poles.
+:::
+
+## Great circle and rhumb line
+
+When you draw a line on the map, you need to know what you are really drawing on an Earth that is curved.
+
+* **Great circle (orthodrome)**: the shortest path between two points. Its drawback is that the heading changes constantly as you cross meridians, unless the route follows a meridian or the equator.
+* **Rhumb line (loxodrome)**: the line that cuts every meridian at the same angle. It is easier to fly because you hold a constant heading, although the path is somewhat longer.
+
+::: {.callout-note title="Airmanship"}
+Over the distances we usually deal with in soaring (flights of 300, 500 or even 1,000 km), the difference between the great circle and the rhumb line route is negligible. We always fly constant headings (rhumb lines) for simplicity.
+:::
+
+Put figures on it and it is clearer. On an east-west leg of **500 km** at the latitude of the Spanish meseta (about 41º N), the rhumb line is **97 metres longer** than the great circle. Over 500 kilometres. That is less than a badly centred thermal takes you off track, and far less than the error of measuring the track with a plastic protractor. On a 300 km leg the difference drops to **21 metres**.
+
+The distinction matters on transoceanic routes of thousands of kilometres and at high latitudes, where the meridians converge quickly. Not on a cross-country flight in a sailplane.
+
+## Time in aviation: UTC and Zulu
+
+Crossing time zones and dragging seasonal clock changes around would make flight planning a mess. That is why aviation works with a single reference: **Coordinated Universal Time (UTC)**.
+
+It is also known as **Zulu time (Z)**. It is the time on the 0º meridian (Greenwich). METARs and NOTAMs always give the time in Zulu.
+
+::: {.callout-important title="Regulation"}
+Every sailplane must carry a means of measuring and displaying the time in hours and minutes.^[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO), SAO.IDE.105(a)(1).] Keep it set to UTC or be clear about the day's time difference (in mainland Spain, the Balearics, Ceuta and Melilla, UTC +1 h in winter and +2 h in summer; in the Canary Islands, +0 h and +1 h).
+:::
+
+There is no mystery in the conversion, and yet people get it wrong every day: mainland Spanish local time is **UTC + 1 in winter and UTC + 2 in summer**, so to go from local to Zulu **you subtract**. A take-off at 12:30 local time in July is 10:30 Z. In the Canary Islands the difference is one hour less: UTC + 0 in winter and UTC + 1 in summer.
+
+::: {.callout-warning title="Safety"}
+The classic error is not the sum: it is applying the sign the wrong way round and believing you have an extra hour of daylight. Check the conversion against something you already know (the time of the last weather report, for example) before you rely on it to decide whether to go.
+:::
+
+## Sunrise, sunset and day flying
+
+Planning the time of a soaring flight is not only a matter of thermals: daylight sets a legal and safety limit you need to know.
+
+* **Sunrise**: when the upper edge of the sun's disc appears over the eastern horizon.
+* **Sunset**: when the upper edge of the sun's disc disappears below the western horizon.
+
+Do not confuse sunset with the start of night. For aviation, **night** is the period between the end of evening **civil twilight** and the beginning of morning civil twilight,^[Commission Implementing Regulation (EU) No 923/2012 (SERA), Art. 2, point 97.] and civil twilight ends (or begins) when the centre of the sun is **6º below the horizon**. In other words: after sunset there is still a while of usable light before it is officially night.
+
+::: {.callout-important title="Regulation"}
+Sailplane flying is done under visual flight rules (VFR) and, as a general rule, **by day**. Night flying is only open to an SPL holder with touring motor glider (TMG) privileges who holds the **TMG night rating**,^[Commission Implementing Regulation (EU) 2018/1976, Annex III (Part-SFCL), SFCL.210.] and with the required lights on board.
+
+Always check the time of sunset when planning: at height you will have light for a while longer, but once on the ground darkness comes quickly. The official sunrise and sunset times for each aerodrome are published in AIP España (GEN 2.7).
+:::
+
+## Standard units of measurement
+
+Horizontal navigation uses nautical units, in Spain and almost everywhere in the world:
+
+* **Nautical mile (NM)**: 1 NM = 1,852 m.
+* **Knot (kt)**: the unit of speed, one nautical mile per hour.
+
+Although airspeed indicators in kilometres per hour (km/h) are common on many European sailplanes of classic design, navigation and aeronautical charts are based on nautical miles and knots. You should be able to convert between them in your head.
+
+And this is not academic fussiness: on a single flight you will read speed in km/h on the airspeed indicator, distance in NM on the chart, altitude in feet on the altimeter and the height of the cloud base in metres in the weather report. The equivalences in @tbl-09-cap01-equivalencias are the ones to carry in your head.
+
+| Quantity | Exact equivalence | Mental shortcut |
+| --- | --- | --- |
+| 1 nautical mile (NM) | 1,852 m | “nearly two kilometres” |
+| 1 km | 0.54 NM | “half, and a bit more” |
+| 1 knot (kt) | 1.852 km/h | like the mile, per hour |
+| 100 km/h | 54 kt | take off half |
+| 1 degree of latitude | 60 NM = 111 km | one degree, one hour of slow flying |
+| 1 metre | 3.28 ft | “three feet and a bit” |
+| 1,000 ft | 305 m | “a thousand feet, three hundred metres” |
+| 1 statute mile (sm) | 1,609 m | the one in North American material |
+: Everyday equivalences in navigation {#tbl-09-cap01-equivalencias}
+
+::: {.callout-tip title="Golden rule"}
+To go from km/h to knots in your head: **take off half and add 8 %**. 100 km/h → 50 + 4 = 54 kt. The other way, from knots to km/h: **double and take off 8 %**. 50 kt → 100 − 8 = 92 km/h. Two significant figures are more than enough for navigation.
+:::
+
+::: {.ejercicio}
+**Exercise 1.2 — Changing units without a calculator.**
+
+Your airspeed indicator reads **95 km/h**. The weather report gives a wind of **25 kt**. The altimeter reads **4,500 ft**. Convert all three figures into the other units.
+
+**Solution.** The speed, into knots: half of 95 is 47.5, and 8 % of 47.5 is about 4. Total, **51 kt**. Exact check: $95 / 1.852 = 51.3$ kt.
+
+The wind, into km/h: double 25 is 50, less 8 % (4) is **46 km/h**. Exact: $25 \times 1.852 = 46.3$ km/h.
+
+The altitude, into metres:
+
+$$
+\text{4,500} \times 0.3048 \approx \mathbf{\text{1,372} \ m}
+$$
+
+Or in your head, with the thousand-foot rule: 4,500 ft is four and a half times 305 m, that is, about 1,370 m. Good enough to decide whether you fit under a cloud ceiling given in metres.
+:::
+
+::: {.ejercicio}
+**Exercise 1.3 — The time of sunset.**
+
+It is **July** and you are planning a flight from an aerodrome in mainland Spain whose sunset published in the AIP is at **19:42 UTC**. You want to have the sailplane on the ground **30 minutes before** sunset. By what **local time** must you have landed?
+
+**Solution.** In July, mainland local time is UTC + 2, so local sunset is:
+
+$$
+19{:}42 + 2{:}00 = 21{:}42 \ \mathrm{local}
+$$
+
+Subtracting the 30-minute margin, you must be on the ground by **21:12 local time** (19:12 Z). Note that the margin is subtracted at the end, from the time already converted: mixing the two in a single step is exactly where the error creeps in.
+:::
+
+::: {.postit}
+**Chapter summary: basics of navigation**
+
+* **Coordinates**: latitude (parallels, N/S) and longitude (meridians, E/W). One minute of latitude equals one nautical mile, because the mile was defined as one minute of arc of a meridian. A minute of longitude is worth less the further you are from the equator.
+* **Great circle and rhumb line**: the great circle is the shortest path, but its heading changes continuously. The rhumb line holds the heading (it cuts all meridians at the same angle), but is longer. Over sailplane distances, the difference is negligible.
+* **Time**: aviation uses UTC (*Coordinated Universal Time*) or Zulu time, to avoid confusion with time zones and clock changes. In mainland Spain, local = UTC + 1 in winter and UTC + 2 in summer; to go from local to Zulu, **subtract**.
+* **Sunrise and sunset are not night**: sunset is the sun on the horizon; night begins when civil twilight ends, with the sun 6º below. The official times are in AIP España (GEN 2.7).
+* **Units**: get used to thinking in nautical miles (NM) and knots (kt). They are the international standard and make mental arithmetic easier (1 degree of latitude = 60 NM). From km/h to knots, **take off half and add 8 %**; the other way, **double and take off 8 %**. 1,000 ft is 305 m.
+:::

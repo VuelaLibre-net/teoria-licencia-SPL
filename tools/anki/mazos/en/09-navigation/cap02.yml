@@ -1,0 +1,101 @@
+# Anki deck for en/09-navigation, chapter 2.
+#
+# Canonical source, edited by hand. Translated from
+# tools/anki/mazos/09-navegacion/cap02.yml, with the same ids:
+# an id is the card's identity in the student's collection, do NOT rename it.
+libro: en/09-navigation
+capitulo: 2
+titulo: "Magnetism and compasses"
+tarjetas:
+  - id: variacion-definicion
+    tipo: basica
+    anverso: |
+      What is magnetic **variation** (or declination)?
+    reverso: |
+      **The angle between geographic (true) north and magnetic north,** which is where the compass points.
+
+  - id: declinacion-oeste-rumbo-suma
+    tipo: basica
+    anverso: |
+      How is variation applied when going from true to magnetic heading?
+    reverso: |
+      **“Variation west, heading best”.**
+
+      With westerly variation, the magnetic heading is greater than the true heading.
+    etiquetas: [Golden rule]
+
+  - id: coste-de-ignorar-variacion
+    tipo: basica
+    anverso: |
+      How far off does ignoring **2º of variation** put you on a 100 km leg?
+    reverso: |
+      **3.5 km off track.**
+
+      It does not matter for a large aerodrome; it does for the particular field you were counting on, or if it takes you towards the edge of a restricted airspace.
+    etiquetas: [Safety]
+
+  - id: desvio-definicion
+    tipo: basica
+    anverso: |
+      What is compass **deviation** and what does it depend on?
+    reverso: |
+      **The error introduced by the magnetic fields of the aircraft itself** (steel tubes, radios).
+
+      It is specific to *that* aircraft and is corrected with the deviation card in its cockpit, which reads “to fly X, steer Y”.
+
+  - id: tablilla-desvios-sana
+    tipo: basica
+    anverso: |
+      How do you recognise a suspect **deviation card**?
+    reverso: |
+      **By sharp jumps between adjacent rows or deviations of more than 10º.**
+
+      A healthy card varies little and smoothly —of the order of +3º to −3º, along a curve—, because the field that causes it is the same and only its orientation changes. A jump warns of a card copied wrongly, out of date, or of new iron in the cockpit. The 10º is the maximum CS-22 allows a compensated compass in level flight (15º with the radio transmitting or the engine running).
+    etiquetas: [Airmanship]
+
+  - id: cuando-dice-la-verdad-la-brujula
+    tipo: basica
+    anverso: |
+      Under what conditions is the **compass** reading reliable?
+    reverso: |
+      **Only in straight, level and unaccelerated flight.**
+
+      “The compass only tells the truth when you do not disturb it”: wings level, constant speed and a few seconds of calm. At any other time it is reacting to the manoeuvre, not to magnetic north.
+    etiquetas: [Golden rule]
+
+  - id: origen-errores-dinamicos
+    tipo: basica
+    anverso: |
+      Where do the compass's **dynamic errors** come from?
+    reverso: |
+      **From the counterweight of the compass card.**
+
+      It hangs below its suspension to counteract the dip of the Earth's field, and that weight reacts to any acceleration: hence the turning error and the acceleration error.
+
+  - id: error-de-viraje
+    tipo: basica
+    anverso: |
+      What does the compass do when you **turn** towards north and towards south?
+    reverso: |
+      **In the Northern Hemisphere, towards north it lags; towards south it leads.**
+
+      Mnemonic **UNOS**: **U**ndershoot **N**orth, **O**vershoot **S**outh. Turning north, stop before the compass reaches 360; turning south, let it pass 180 before levelling.
+    etiquetas: [Airmanship]
+
+  - id: magnitud-error-viraje
+    tipo: basica
+    anverso: |
+      Of what order is the **size of the turning error**?
+    reverso: |
+      **The local latitude: about 40º in Spain.**
+
+      It grows with bank: in a gentle turn it stays at 30º–35º, and in a tight thermal the compass is useless.
+
+  - id: error-aceleracion-ands
+    tipo: basica
+    anverso: |
+      What does the compass show when you speed up or slow down on **east or west** headings?
+    reverso: |
+      **Speeding up, an apparent turn towards north; slowing down, towards south.**
+
+      Mnemonic **ANDS**: *Accelerate North, Decelerate South*. It applies in the Northern Hemisphere; in the Southern it is reversed.

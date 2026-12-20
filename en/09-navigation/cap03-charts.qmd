@@ -1,0 +1,164 @@
+---
+origen: 09-navegacion/cap03-cartas-aeronauticas.qmd
+origen-commit: 20182aa
+---
+
+# Charts
+
+> An aeronautical chart is not simply a map; it is a flight instrument that we must learn to read as fluently as the variometer. In Spain, our basic reference is the 1:500,000 VFR chart series published by ENAIRE.
+>
+>
+> In this chapter you will learn:
+>
+>
+> * **The Lambert projection**: why aeronautical cartography chose it and what advantages it has for flying.
+> * **The 1:500,000 scale**: how to turn centimetres on paper into kilometres and miles on the ground.
+> * **The symbols**: airspace, P/R/D areas, obstacles and the difference between AMSL and AGL.
+> * **Relief and the area minimum altitude (AMA)**: the safety net the chart gives you over the terrain.
+
+## The Lambert conformal projection
+
+Showing a spherical surface on flat paper always introduces distortion, and each family of projections decides what to sacrifice. **Cylindrical** projections (such as the classic Mercator) keep headings as straight lines but greatly distort distances away from the equator; **azimuthal** ones project onto a tangent plane; and **conic** ones onto a cone. Aviation at middle latitudes chose the **Lambert** conformal conic.
+
+It is called “conformal” because it preserves angles and the shapes of the terrain very faithfully.
+
+For us it has two advantages:
+
+* **Almost constant scale**: the cone cuts the Earth along two parallels, the **standard parallels** (37º N and 42º N on ENAIRE charts), where the scale is exact. Between them it hardly varies, so across the band a sheet covers you can use the navigation ruler anywhere and the measurement will be reliable.
+* **Straight lines**: a straight line drawn on this chart is very close to a great circle, which is the shortest route on the Earth.
+
+## Scale
+
+The standard scale we use is **1:500,000**. This means that any distance measured on the paper is 500,000 times greater in reality.
+
+To make mental arithmetic in the cockpit easier, remember:
+
+* **1 cm on the chart = 5 kilometres** on the ground.
+* **1 cm on the chart ≈ 2.7 nautical miles (NM)**.
+
+With a simple navigation ruler we measure on the chart and carry the distance over to the ground; the scale bar printed in the margin of each sheet lets you do it at a glance.
+
+Where those two numbers come from, so that you do not have to take them on trust: if 1 cm on paper is 500,000 real cm, that is 5,000 m, or 5 km. And those 5 km in nautical miles:
+
+$$
+\frac{5}{1.852} \approx 2.7 \ \mathrm{NM}
+$$
+
+::: {.callout-tip title="Golden rule"}
+A graduated ruler is quicker than arithmetic, but **the scale bar printed on the chart never lies** and does not depend on your having picked up the right ruler. If you have two charts of different scales on your knees, always measure with the bar of the chart you are using.
+:::
+
+::: {.ejercicio}
+**Exercise 3.1 — From paper to watch.**
+
+You draw a leg on the 1:500,000 chart and measure **17.4 cm**. (a) How many kilometres is that? (b) And nautical miles? (c) If you expect a ground speed of **75 km/h**, how long will it take?
+
+**Solution.** (a) At 5 km per centimetre:
+
+$$
+17.4 \times 5 = \mathbf{87 \ km}
+$$
+
+(b) Dividing by 1.852, or directly at 2.7 NM per centimetre:
+
+$$
+\frac{87}{1.852} \approx 47 \ \mathrm{NM}
+\qquad
+17.4 \times 2.7 \approx 47 \ \mathrm{NM}
+$$
+
+(c) Time equals distance divided by speed:
+
+$$
+T = \frac{87}{75} \approx 1.16 \ \mathrm{h}
+$$
+
+The decimal part times 60: $0.16 \times 60 \approx 10$ min. That is, **1 h 10 min**. And that number is what decides whether the leg fits into the thermal day or not.
+:::
+
+## Symbols and airspace
+
+A chart comes loaded with information, and part of the craft is knowing how to filter it. What matters most to us as sailplane pilots is this:
+
+* **Airspace**: shown with coloured borders (blue, magenta, green) and codes giving its class (A, C, D…) and vertical limits (for example, `FL100 / 2500ft`).
+* **Restricted areas**: identified by a letter (P, prohibited; R, restricted; D, danger) followed by a number (for example, `LER-71`).
+* **Obstacles**: towers, masts and wind turbines. You will see two numbers next to the obstacle symbol: the one without brackets is the altitude above mean sea level (AMSL); the one in brackets is the actual height above ground (AGL).
+
+::: {.callout-warning title="Safety"}
+Pay particular attention to high-voltage power lines and wind farms, even more so if you are planning a possible outlanding. On the chart they appear as thin black lines with cross ticks, or as rotor symbols.
+:::
+
+As for filtering, @tbl-09-cap03-lecturas-carta gathers the readings you make every day on a cross-country flight:
+
+| What you see on the chart | How it reads | Why it matters to you |
+| --- | --- | --- |
+| `LER-71` | **R**estricted area number 71 (P prohibited, D danger) | Check its hours and limits in the AIP before entering; some are only active on certain days |
+| `FL100` over `2500ft` | Upper and lower limits of the airspace | The “floor” tells you whether you can pass underneath without clearance |
+| `4100 (1200)` next to an obstacle | 4,100 ft altitude AMSL, 1,200 ft height AGL | The altimeter gives you AMSL: the figure without brackets is the comparable one |
+| 7~4~ in a grid square | Area minimum altitude: 7,400 ft AMSL | It is an **altitude**, not a height: do not subtract the terrain from it |
+| Thin line with cross ticks | Power line | Almost invisible from the air; it conditions the choice of field |
+| Cluster of rotor symbols | Wind farm | Modern wind turbines exceed 200 m |
+| Triangle next to a name | VFR reporting point: solid, compulsory; open, on request | This is where you will be asked to call when entering or leaving a controlled zone |
+| Aerodrome symbol | The sheet legend distinguishes civil, military, restricted-use and microlight aerodromes | When choosing an alternate: not all of them accept a sailplane or are always open |
+| `RMZ` or `TMZ` next to the edge of a zone | Radio mandatory zone or transponder mandatory zone | It requires a radio or transponder whatever the class of airspace |
+: Chart readings made on every cross-country flight {#tbl-09-cap03-lecturas-carta}
+
+::: {.callout-note title="Airmanship"}
+The chart is prepared **on the ground**, not on your knees. Draw the route, mark cumulative distances every 10 km, write the magnetic heading of each leg next to the line and circle the airspace the route brushes against. What is not drawn before take-off you are not going to draw at 1,500 m with a thermal waiting.
+:::
+
+### Where the chart comes from
+
+Airspace changes: areas are created, limits move, frequencies are renumbered. An old chart does not warn you that it is old, and flying with it means flying with data that no longer exist.
+
+The official charts are published by **ENAIRE** as part of AIP España, and can be downloaded from the printed Insignia charts section:
+
+[https://aip.enaire.es/AIP/CartasInsigniaImpresas-es.html](https://aip.enaire.es/AIP/CartasInsigniaImpresas-es.html)
+
+Before a cross-country flight, check that the edition you carry is current. And even if it is, changes after its publication **do not appear on the paper**: they arrive by NOTAM, which you consult separately (chapter 7).
+
+## Relief and the area minimum altitude (AMA)
+
+The terrain is shown by **hypsometric tints** (changes of colour: green for valleys, browns for mountains) and contour lines.
+
+In each grid square of the chart (formed by parallels and meridians every 30 minutes) you will see a large number with a smaller one at its lower right (for example, 4~7~, which reads 4,700 ft). This is the **area minimum altitude (AMA)** (@fig-09-cap03-carta-enaire).
+
+![The AMA grid in the Aragonese Pyrenees, from Lumbier to Benabarre: in each square, the large figure gives thousands of feet and the small one hundreds (13~2~ is 13,200 ft). Extract from the ENAIRE 1:500,000 VFR aeronautical chart, sheet LE2 (Northeast Area), 2025 edition, with aeronautical information as of 20 MAR 2025; for teaching use only, not for navigation.](imagenes/09-cap03-carta-enaire-ama.png){#fig-09-cap03-carta-enaire fig-alt="Extract from the ENAIRE VFR chart of the Aragonese Pyrenees and their foothills, with Jaca, Huesca, Ainsa and Barbastro. Over the shaded relief, the grid of parallels and meridians carries in each square its area minimum altitude in grey figures: 13 with a small 2 in the Pyrenees, 8 with an 8 in the Sierra de Guara and 7 with an 8 or a 0 on the plain. TMA and FIR boundaries, restricted areas, aerodromes, wind turbines and power lines can also be seen."}
+
+::: {.callout-warning title="Safety"}
+The AMA guarantees a minimum clearance of **1,000 feet** (2,000 in high mountain areas) above the highest obstacle in that square. It is your “safety net” if you lose visibility or have to navigate over high ground. It is not a legal minimum: the VFR minimum heights are different, 150 m (500 ft) above the ground or the highest obstacle in general, and 300 m (1,000 ft) above the highest obstacle when flying over a town.^[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.5005(f).] Flying below the AMA is not illegal, but it takes away your guaranteed margin over the obstacles in the square.
+:::
+
+::: {.ejercicio}
+**Exercise 3.2 — Reading an AMA square.**
+
+The square you are about to cross carries a large **7** with a small **4** to its right. Your altimeter, set to the day's QNH, reads **2,600 m**. (a) What margin do you have above the AMA? (b) A colleague says that since the ground below is at 1,500 m, you have 1,100 m to spare. Where is the mistake?
+
+**Solution.** (a) The AMA is **7,400 ft**. Convert your altitude into feet:
+
+$$
+\text{2,600} \times 3.28 \approx \text{8,530} \ \mathrm{ft}
+$$
+
+$$
+\text{8,530} - \text{7,400} = \mathbf{\text{1,130} \ ft} \approx 345 \ \mathrm{m}
+$$
+
+You are above the AMA, with about 345 m to spare.
+
+(b) Your colleague's subtraction is correct, but it answers a different question. The 1,100 m are the **height above the ground immediately below**. Somewhere else in the same square there may be a peak, a mast or a wind turbine that is much higher.
+
+The AMA takes into account the highest obstacle in the whole square and adds a safety margin. That is why it is expressed as an altitude **AMSL** and is compared directly with the reading of the altimeter set to QNH.
+
+You have 1,100 m above the ground at that point and about 345 m above the AMA. These are two different things.
+:::
+
+::: {.postit}
+**Chapter summary: charts**
+
+* **Lambert projection**: the standard for VFR charts (1:500,000). It is “conformal” (it keeps shapes) and a straight line is very close to a great circle (the shortest route). The scale is practically constant between the two standard parallels of the projection (the usable area of the chart).
+* **Symbols**: you have to read the chart fluently. Know the obstacle symbols (the figure without brackets is the altitude above mean sea level, AMSL; the one in brackets, the height above ground, AGL), airspace (classes A to G), RMZ and TMZ, P/R/D areas (prohibited, restricted, danger), VFR reporting points (solid triangle, compulsory; open, on request) and aerodromes.
+* **Scale**: 1:500,000 means that 1 cm on paper is 5 km (2.7 NM) in reality. Measure with the scale bar printed on the chart itself.
+* **The chart is prepared on the ground**: route drawn, cumulative distances marked, magnetic heading written on each leg and airspace circled.
+* **Elevations**: the hypsometric tints (terrain colours) give a quick idea of the relief. The **area minimum altitude (AMA)**, not “highest point”, is the large number in each square. It gives a minimum clearance of 1,000 ft (2,000 in high mountains) above the highest obstacle in that area. It is an **altitude AMSL**: compare it directly with the altimeter set to QNH and do not subtract the terrain elevation from it.
+:::

@@ -1,0 +1,333 @@
+---
+origen: 09-navegacion/cap04-navegacion-por-estima.qmd
+origen-commit: 20182aa
+---
+
+# Dead reckoning navigation
+
+> Dead reckoning means working out where you are from a known point by applying heading, speed and elapsed time. It is what lets you go away from the field always knowing where you are, even if the GNSS goes dark.
+>
+>
+> In this chapter you will learn:
+>
+>
+> * **The triangle of velocities**: TAS, wind and GS, and the difference between IAS, TAS and GS.
+> * **Drift and the wind correction angle (WCA)**: how to “crab into wind” so that you do not leave your route.
+> * **The chain of headings**: going from the track on the chart to the number on the compass with the (W−/E+) convention, with a worked example.
+> * **Working out drift and ground speed**: the quick mental formulas, with numerical examples.
+> * **The flight computer**: the circular slide rule and its electronic equivalents.
+> * **Time, speed and distance**: the arithmetic that closes the dead reckoning, including recalculation in flight.
+> * **The 1 in 60 rule**: correcting your heading as you go without a protractor.
+
+## The triangle of velocities
+
+Everything in dead reckoning comes down to a vector triangle made of three elements:
+
+1. **TAS (true airspeed)**: your speed relative to the air mass. It is the vector that shows where the sailplane is pointing.
+2. **Wind**: the direction and strength of the air mass you are floating in.
+3. **GS (ground speed)**: the resultant. Your actual speed over the ground and the path you are going to “draw” on the map.
+
+The vector sum of these three elements is the basis of every calculation in this chapter (@fig-09-cap04-triangulo-velocidades).
+
+Before calculating anything, separate two words that are confused all the time. The **track** (TC when it is true) is the line you want to draw over the ground. The **heading** (TH) is where the nose points. With a crosswind they do not coincide, and measuring that difference is the whole job of this chapter.
+
+::: {.callout-note title="Airmanship"}
+Do not confuse the three speeds that come into play: **IAS** (indicated) is what the airspeed indicator shows; **TAS** (true) is IAS corrected for density, and increases by about **2 % for every 300 m** of altitude (some 6.5–7 % for every 1,000 m); and **GS** (ground) is TAS combined with the wind. In navigation we always reason with **TAS** and **GS**, never with plain IAS. (**Book 7 — Flight Performance and Planning** uses this same rule in its “2 % per 300 m” form.)
+:::
+
+![The triangle of velocities to scale: heading and TAS, wind, and the track and ground speed that result from adding them](imagenes/09-cap04-triangulo-velocidades.png){#fig-09-cap04-triangulo-velocidades width="100%" fig-alt="Triangle of velocities to scale: the heading and TAS vector of 100 km/h points 13º left of the desired track; the wind from 040º at 30 km/h pushes it towards the track, and the result is a path along the track at a ground speed of 78 km/h."}
+
+## Drift and wind correction angle (WCA)
+
+If the wind blows from the side, it will “drag” us off the desired route. This effect is called **drift**. To compensate for it, you have to point the nose of the sailplane a little into wind. That adjustment is the **wind correction angle** (WCA).
+
+::: {.callout-tip title="Golden rule"}
+“Put your nose into wind”. If the wind comes from the right, your correction angle must be to the right (add degrees to your desired track).
+:::
+
+The wind rarely blows exactly from the side or exactly head-on, so the first thing is to **resolve** it into two parts that do different things:
+
+* The **crosswind component** takes you off the route. It is what produces drift and the only one that forces you to correct your heading.
+* The **headwind or tailwind component** does not take you off course: it only changes your speed over the ground, and with it the flight time.
+
+In a sailplane this distinction weighs much more than in an aeroplane. With a cruise TAS of 90–110 km/h, a wind of 20 kt is not a nuisance: it is almost half your own speed. A badly corrected heading does not cost you a few metres. It costs you the turning point.
+
+Before putting the wind into the calculation, look at where its direction comes from. **Written** wind (METAR, TAF, upper wind charts) is referred to **true** north. Wind given to you **by voice** (ATIS, tower, AFIS) is referred to **magnetic** north, so that you can compare it directly with the runway. The triangle of velocities is solved on the true track, so it needs the true wind: if you only have the tower's wind, correct it first for variation.
+
+## The chain of headings: from chart to compass
+
+To know what number you need to see on the compass to follow a line drawn on the map, follow this order:
+
+1. **TC (true track)**: the angle measured on the chart with the protractor.
+2. **TH (true heading)**: we apply the WCA ($TC \pm WCA = TH$).
+3. **MH (magnetic heading)**: we apply magnetic variation ($TH \pm VAR = MH$).
+4. **CH (compass heading)**: we apply our sailplane's deviation ($MH \pm DEV = CH$).
+
+::: {.callout-note title="Airmanship"}
+In the air we usually simplify. If the wind is light, the WCA will be small. But never ignore variation if you are flying in an area where it is significant, since an error of 5 degrees puts you almost 9 km (8.7) off route after flying 100 km.
+:::
+
+::: {.callout-tip title="Golden rule"}
+The sign is what confuses people most. The rule is simple: on the true heading, a **west (W)** variation or deviation **adds** degrees, and **east (E)** **subtracts**. In the formulas we write it as **(W −) / (E +)**: the west value goes into the brackets with a minus sign and, when subtracted, ends up adding. The same idea is also expressed as $MH = TH + VAR_W$ or $MH = TH - VAR_E$; it is the same convention in different notation. Note that variation is applied to the **heading** (TH), not to the track: applied to the TC it would give the magnetic track, which is not what the compass shows.
+:::
+
+::: {.ejercicio}
+**Exercise 4.1 — From chart to compass.**
+
+We draw on the chart a true track **TC = 100º**. There is no wind (WCA = 0), the variation in the area is **5º W** and the deviation of our compass on that heading is **2º E**. What number should we see on the compass?
+
+**Solution.** With no wind there is no drift correction, so $TH = TC = 100^\circ$. We apply variation and then deviation with the (W −) / (E +) convention:
+
+$$
+MH = TH - VAR = 100 - (-5) = 105^\circ
+$$
+
+$$
+CH = MH - DEV = 105 - (+2) = 103^\circ
+$$
+
+We will therefore fly with the compass reading **103º**. Note how the west variation **increased** the heading (from 100 to 105) and the east deviation **reduced** it (from 105 to 103): exactly what the convention predicts.
+:::
+
+::: {.ejercicio}
+**Exercise 4.2 — The way back.**
+
+You are flying with the compass reading **CH = 270º**. The deviation on that heading is **3º E** and the variation in the area is **4º W**. There is no wind. What true track are you actually following?
+
+**Solution.** The chain is followed backwards, so **the signs are reversed**: what you added before you now subtract.
+
+$$
+MH = CH + DEV = 270 + (+3) = 273^\circ
+$$
+
+$$
+TH = MH + VAR = 273 + (-4) = 269^\circ
+$$
+
+And with no wind, $TC = TH = \mathbf{269^\circ}$. Check: if you make the outward calculation from 269º with the same data you get back to 270º, the number you started with. **Always do it**: it is the only cheap way of catching a reversed sign.
+:::
+
+## Working out drift and ground speed
+
+You are flying at 60 kt TAS. With 20 kt of headwind you advance over the ground at **40 kt**. If you turn round and hold the same TAS, you advance at **80 kt**. **Headwind, subtract. Tailwind, add.**
+
+And if the wind comes in at an angle? Measure the angle $\alpha$ between the track you have drawn on the chart and the direction **the wind is coming from**. Take the smaller of the two angles, between 0º and 180º.
+
+If the wind blows at speed $V$, the **crosswind component** is $V_{cross} = V \cdot \sin\alpha$. With the 1 in 60 rule you can estimate the drift angle (DA) in degrees. Use the same units for wind and TAS.
+
+$$
+DA \approx \frac{V_{cross} \cdot 60}{TAS}
+$$
+
+To estimate the **ground speed**, work out how many knots of head or tail wind you have. If the drift is small, simply subtract the headwind from the TAS or add the tailwind to it. The more you have to put your nose into wind, the more optimistic that sum will be.^[If you use the cosine, the sign is already included. For small drift angles, $GS \approx TAS - V \cdot \cos\alpha$. With a tailwind the cosine is negative, and subtracting it adds. The exact formula is $GS = TAS \cdot \cos(WCA) - V \cdot \cos\alpha$, where WCA is the wind correction angle.]
+
+To do the sum in your head, use the **clock rule**. Work with angles from 0º to 90º. If the wind comes from behind, count the degrees that separate it from a pure tailwind. For example, if $\alpha$ is 150º, use 30º.
+
+Think of the minutes in an hour. At 15º, count a quarter of the wind as crosswind. At 30º, half. At 45º, three quarters. From 60º up, count the whole wind. To estimate the head or tail component, do the same sum with the degrees left to reach 90º.
+
+::: {.callout-tip title="Golden rule — numerical example"}
+You are flying at **60 kt TAS** with **20 kt straight across from the right**. The 1 in 60 rule gives $(20 \times 60) / 60 = 20^\circ$. To hold your track, point the nose about **20º to the right**.
+:::
+
+::: {.ejercicio}
+**Exercise 4.3 — Resolving the wind.**
+
+You want to follow a true track of **060º** at a **TAS of 75 kt**. The forecast wind is **100º / 15 kt**. What true heading do you fly, and at what ground speed?
+
+**Solution.** The angle between the track and the direction the wind is coming from is $\alpha = 100 - 60 = 40^\circ$. Resolving:
+
+$$
+V_{cross} = 15 \cdot \sin 40^\circ \approx 9.6 \ \mathrm{kt}
+\qquad
+V_{head} = 15 \cdot \cos 40^\circ \approx 11.5 \ \mathrm{kt}
+$$
+
+With the 1 in 60 rule we estimate the drift:
+
+$$
+DA \approx \frac{9.6 \times 60}{75} \approx 8^\circ
+$$
+
+The wind comes from 100º and we are flying 060º: it comes in **from the right**, so it would push us to the left. We put the nose into wind by adding: $TH = 060 + 8 = \mathbf{068^\circ}$.
+
+And the head component slows us down:
+
+$$
+GS \approx 75 - 11.5 \approx \mathbf{64 \ kt}
+$$
+
+Watch the split: of the 15 kt of wind, only 9.6 take you off course and 11.5 slow you down. A wind “from the side” is hardly ever entirely from the side.
+:::
+
+## The flight computer
+
+All the calculations above can be done with a pencil, a calculator or in your head. But the classic tool, the one that still turns up in training, is the **circular flight computer**, the round slide rule known as the *whizz-wheel*. It has two faces, and each solves a different family of problems.
+
+**The calculator side** is a circular slide rule: two concentric logarithmic scales. By lining up a figure on the outer scale with another on the inner one you solve at a stroke all the proportions of the same kind. It serves for time-speed-distance, for conversions (NM ↔ km, m ↔ ft, kt ↔ km/h) and for going from IAS to TAS with the altitude and temperature window.
+
+**The wind side** solves the triangle of velocities without trigonometry (@fig-09-cap04-computador-cara-viento). The procedure is always the same:
+
+1. Turn the disc until the **wind direction** is at the top index.
+2. Mark a pencil dot **above the centre eyelet**, on the axis, as many units up **as the strength of the wind**. This is the *wind-up* method; some computers are used wind-down, and are then read the other way round.
+3. Turn the disc until the **desired track** is at the top index. The mark turns with it.
+4. Slide the card until the wind mark falls on **the arc of your TAS**.
+5. Read both results: the **ground speed** on the arc under the eyelet, and the **wind correction angle** on the drift line through the mark. If the mark is left of the axis, the WCA is subtracted from the track; if it is to the right, it is added.
+
+![The wind side of the circular computer, with the data of the triangle of velocities: the wind mark falls on the TAS arc and the 13º drift line, and the ground speed is read under the eyelet](imagenes/09-cap04-computador-cara-viento.png){#fig-09-cap04-computador-cara-viento width="100%" fig-alt="Diagram of the wind side: a rectangular slide with speed arcs from 70 to 140 and drift lines every 5 degrees, under a rotating graduated disc with 090 at the top index. From the central eyelet the 30 km/h wind mark goes up and to the left, falling on the 100 arc and the 13-degree left drift line. The eyelet sits over 78 km/h."}
+
+::: {.callout-note title="Airmanship"}
+The circular computer is not nostalgia. It works without a battery, does not fade with the sun on it and forces you to see the problem for what it is: a triangle. Someone who knows how to use it spots at once that a result from the on-board computer is absurd, because they carry the order of magnitude in their head.
+:::
+
+In flight that work is now done by **glide computers** (LXNAV, Naviter Oudie, XCSoar and others), which solve the triangle continuously with the wind they themselves deduce from the drift measured in each circle. The practical difference lies in which figure you believe: the computer gives you the **actual, current** wind; your preparation on the ground, the **forecast** one. When they disagree widely, neither wins: the question is why they disagree.
+
+::: {.ejercicio}
+**Exercise 4.4 — Conversions and TAS.**
+
+Your sailplane flies at **90 km/h IAS** in the cross-country cruise. (a) How many knots is that? (b) If you are flying at **1,500 m** altitude, what is your approximate TAS, in km/h?
+
+**Solution.** (a) A knot is one nautical mile per hour, and a nautical mile is 1,852 m, that is, 1.852 km:
+
+$$
+\frac{90}{1.852} \approx \mathbf{49 \ kt}
+$$
+
+(b) TAS increases by about 2 % for every 300 m. At 1,500 m that is five steps of 300 m, or 10 %:^[The 2 % rule is a mental arithmetic approximation. In the standard atmosphere, at 1,500 m and ignoring airspeed indicator errors, TAS would be about 97 km/h: the rule overestimates it by some 2 km/h.]
+
+$$
+TAS \approx 90 \times 1.10 = \mathbf{99 \ km/h}
+$$
+
+Nine km/h free of charge that do not show on the airspeed indicator. Over a one-hour leg that is nine kilometres: which is why dead reckoning is done with TAS and not IAS.
+:::
+
+## Time, speed and distance
+
+The basic arithmetic of dead reckoning closes the triangle: with two figures you get the third from $GS = D / T$.
+
+$$
+T = \frac{D}{GS} \qquad D = GS \cdot T \qquad GS = \frac{D}{T}
+$$
+
+Example: if we plan a leg of **45 NM** and expect a ground speed of **90 kt**, it will take $T = 45 / 90 = 0.5\ \mathrm{h} = 30$ minutes. Turning decimal hours into minutes is just multiplying the decimal part by 60 (0.5 h × 60 = 30 min).
+
+These calculations produce two times that should not be confused. **ETE** (*Estimated Time En route*) is how long the leg will take you; **ETA** (*Estimated Time of Arrival*) is the clock time at which you will arrive, that is, departure time plus ETE. ETE is worked out once on the ground; **ETA is recalculated in flight**, every time you fix your position, because the real ground speed is almost never the forecast one.
+
+::: {.callout-note title="Airmanship"}
+Always have the watch running from the last known point. Elapsed time multiplied by your estimated ground speed is your best ally for knowing **where you will be**, which is what soaring navigation is about.
+:::
+
+## The 1 in 60 rule
+
+The **1 in 60 rule** is one of those that seem like magic and fit in your head: if you are **1 nautical mile** off your route after flying **60 miles**, your heading error is exactly **1 degree**. In general form:
+
+$$
+\text{Error} = \frac{\text{Distance off} \times 60}{\text{Distance flown}}
+$$
+
+That figure is the error **made**, and by correcting it you fly *parallel* to the planned route again, but displaced, and never get back to it. To reach the destination you need a second correction, the **closing angle**, worked out with the same formula over the **distance remaining**:
+
+$$
+\text{Closing angle} = \frac{\text{Distance off} \times 60}{\text{Distance to go}}
+$$
+
+The total correction is the sum of the two (@fig-09-cap04-regla-1-en-60). Hence the popular rule “double the error”: **it only works if you have flown exactly half the leg**, because then the distance flown and the distance to go are equal. Otherwise, doubling the error takes you somewhere else.
+
+![The 1 in 60 rule: the error made is worked out over the distance flown and the closing angle over the distance to go; the correction is the sum of the two](imagenes/09-cap04-regla-1-en-60.png){#fig-09-cap04-regla-1-en-60 width="100%" fig-alt="Leg of 40 NM between departure and destination. After 20 NM, the actual position is 2 NM right of the route: the error is 6º and the closing angle to the destination, over the remaining 20 NM, another 6º; the total correction is 12º to the left."}
+
+::: {.ejercicio}
+**Exercise 4.5 — Correcting as you go.**
+
+You are flying a leg of **40 NM**. After **20 NM** you identify a village and find that you are **2 NM to the right** of the planned route. (a) What is your heading error? (b) How much do you have to turn to reach the destination? (c) What if you had noticed the deviation after the same 20 NM but the leg were 60 NM?
+
+**Solution.** (a) Error made:
+
+$$
+\text{Error} = \frac{2 \times 60}{20} = 6^\circ
+$$
+
+(b) There are $40 - 20 = 20$ NM to go, so the closing angle is $(2 \times 60)/20 = 6^\circ$. Total: $6 + 6 = \mathbf{12^\circ}$ **to the left** (you are to the right, so you must come back to the left). Here “double the error” does work: you have flown exactly half.
+
+(c) With a 60 NM leg there are 40 NM to go, and the closing angle is smaller:
+
+$$
+\text{Closing angle} = \frac{2 \times 60}{40} = 3^\circ
+$$
+
+Total: $6 + 3 = \mathbf{9^\circ}$ to the left. Note that the error made has not changed (it depends only on what you have flown), but the correction has. **Doubling the error would have over-corrected by 3º.**
+:::
+
+::: {.ejercicio}
+**Exercise 4.6 — A complete leg, from planning to ETA.**
+
+On the chart you measure a leg of **42 NM** with a true track **TC = 250º**. Your cruise TAS is **70 kt**. The forecast wind is **310º / 20 kt**, the variation in the area **2º W** and the deviation of your compass on that heading **1º E**.
+
+(a) Prepare the leg: compass heading, ground speed and ETE. You leave at **10:15 UTC**: what is your ETA?
+(b) At **10:35** you fix your position over a reservoir and find that you have covered **16 NM**. Recalculate the ETA.
+
+**Solution (a).** Angle between track and wind: $\alpha = 310 - 250 = 60^\circ$.
+
+$$
+V_{cross} = 20 \cdot \sin 60^\circ \approx 17.3 \ \mathrm{kt}
+\qquad
+V_{head} = 20 \cdot \cos 60^\circ = 10 \ \mathrm{kt}
+$$
+
+$$
+DA \approx \frac{17.3 \times 60}{70} \approx 15^\circ
+$$
+
+The wind comes in from the right (310º on a track of 250º), so we put the nose to the right:
+
+$$
+TH = 250 + 15 = 265^\circ
+$$
+
+Now the chain of headings, with the (W −) / (E +) convention:
+
+$$
+MH = TH - VAR = 265 - (-2) = 267^\circ
+$$
+
+$$
+CH = MH - DEV = 267 - (+1) = 266^\circ
+$$
+
+With 10 kt on the nose, the quick sum gives $GS \approx 70 - 10 = 60$ kt. With that estimate, the flight time is:
+
+$$
+ETE = \frac{42}{60} = 0.7 \ \mathrm{h} = 42 \ \mathrm{min}
+$$
+
+With the quick sum, you will fly with the compass on **266º** and a ground speed of **60 kt**. The estimated time en route (ETE) is **42 min**. Arrival (ETA) is expected at **10:57 UTC**.
+
+If you allow for how much you have had to put your nose into wind, the ground speed drops to **58 kt**. It will take about **44 minutes** and you will arrive at around **10:59 UTC**.^[The correction angle is $\arcsin(17.3/70) \approx 14.3^\circ$. The ground speed is $70 \cdot \cos 14.3^\circ - 10 \approx 57.8$ kt.]
+
+**Solution (b).** Twenty minutes (a third of an hour) have passed and you have covered 16 NM, so your **actual** ground speed is:
+
+$$
+GS_{actual} = \frac{16}{1/3} = 48 \ \mathrm{kt}
+$$
+
+That is 12 kt less than the quick sum gave. There are $42 - 16 = 26$ NM to go:
+
+$$
+T = \frac{26}{48} \approx 0.54 \ \mathrm{h} \approx 33 \ \mathrm{min}
+$$
+
+You now calculate that you will arrive at **11:08 UTC**, eleven minutes later than the quick sum showed.
+:::
+
+::: {.postit}
+**Chapter summary: dead reckoning**
+
+* **The triangle of velocities**: the basis of everything. Three vectors: **TAS** (your speed relative to the air), **wind** (the air's speed relative to the ground) and **GS** (your ground speed). If you know two, you can work out the third.
+* **Track is not heading**: the track (TC) is the line over the ground; the heading (TH) is where the nose points. With a crosswind they do not coincide.
+* **Drift**: the angle by which the wind takes you off your heading. It is corrected by “putting your nose into wind” (**wind correction angle**, WCA).
+* **The chain of headings**: TC (true track) $\pm$ WCA = TH (true heading). TH $\pm$ VAR = MH (magnetic heading). MH $\pm$ DEV = CH (compass heading). Sign convention: **(W −) / (E +)**. On the way back, the signs are reversed.
+* **Drift and ground speed.** Estimate the drift in degrees with $DA \approx (V_{cross} \times 60)/TAS$. Correct into wind. For small drift angles, subtract the headwind component from the TAS or add the tailwind component.
+* **True or magnetic wind**: written wind (METAR, TAF, charts) is referred to true north; spoken wind (ATIS, tower), to magnetic north. The triangle is solved with the true one.
+* **The flight computer**: calculator side for time/speed/distance and conversions; wind side for the triangle. Glide computers do the same with the actual wind measured in flight.
+* **Time/distance/speed**: $T = D/GS$. Turn decimal hours into minutes by multiplying by 60. **ETE** is worked out on the ground; **ETA is recalculated in flight** with the actual ground speed.
+* **1 in 60 rule**: $\text{Error} = (\text{Distance off} \times 60)/\text{Distance}$. To reach the destination you have to add the closing angle, worked out over the distance **to go**. “Double the error” only works halfway along the leg.
+:::

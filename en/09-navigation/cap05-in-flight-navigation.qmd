@@ -1,0 +1,209 @@
+---
+origen: 09-navegacion/cap05-navegacion-en-vuelo.qmd
+origen-commit: 20182aa
+---
+
+# In-flight navigation
+
+> In the air, paper theory becomes a craft: comparing what you see through the canopy with what you had planned. And in a sailplane this calls for an extra measure of attention, because we cannot get lost while we are also managing energy and looking for the next thermal.
+>
+>
+> In this chapter you will learn:
+>
+>
+> * **The three ways of navigating**: dead reckoning, map reading and visual, and how they are combined in flight.
+> * **The map-to-ground technique**: look on the map for what you see outside, never the other way round.
+> * **The glide cone**: how far you can get from where you are, and how the wind changes it.
+> * **Position fixing**: crossing two lines of position to establish where you are with certainty.
+> * **The deliberate error**: how to find a small point without having to guess which way to turn.
+> * **Managing uncertainty of position (UOP)**: what to do when you doubt where you are.
+
+## Three ways of navigating
+
+In practice we combine three techniques that complement each other:
+
+* **Dead reckoning**: we deduce position from heading, speed and time (the previous chapter). It is our basis for calculation, but small errors accumulate.
+* **Map reading (pilotage)**: we fix position by recognising the terrain (rivers, roads, villages) and comparing it with the chart.
+* **Visual navigation**: the combination of the two (we calculate by dead reckoning and **confirm** with ground features). This is the one we really use in soaring.
+
+None of them works on its own. Unchecked dead reckoning accumulates error until you are lost; map reading without dead reckoning leaves you searching the whole map instead of a circle of ten kilometres. What a cross-country pilot does is alternate them: work out where they should be, then look there for confirmation.
+
+## The map-to-ground technique
+
+The golden rule of visual navigation is: **never search the ground for what you see on the map; search the map for what you see on the ground.**
+
+* **Choose large features**: motorways, coastlines, large lakes or cities. Small rivers can be confusing if they meander a lot or are dry.
+* **Orientate the map**: always fly with the map turned in the direction of flight (“up” is where you are going). That way, if you see a mountain on your left on the ground, it must be on the left on your map.
+* **Thumb on the map**: leave your finger on the last point you confirmed and move it only when you confirm the next one. When you look up after twenty minutes of thermalling, your finger tells you where to start from.
+
+The rhythm matters as much as the technique. On a cross-country flight you fix your position **every 10 or 15 minutes**, and always before a turning point or before entering airspace with conditions attached. More often wastes flying time; less often, and the dead reckoning error grows until you no longer know which half of the sheet to look at.
+
+::: {.callout-tip title="Golden rule"}
+Choose check points that are **unmistakable and on your route**: a motorway crossing a river, a reservoir of recognisable shape, a village with a grain silo. Just any village on a plateau with twenty identical villages is not a check point: it is a trap.
+:::
+
+## The glide cone: how far you can get
+
+A sailplane navigates under a constraint no aeroplane has: every kilometre is paid for in height. Knowing **how far you can get from where you are** turns the map into something different from what a power pilot sees. Around your position there is a circle, the **glide cone**, and only what falls inside it is open to decision. If the destination is inside, carry on; if it is outside, the route has to be rethought: thermal, diversion or field.
+
+Here we treat it as what it is for navigation, **a radius on the chart**. Monitoring the final glide, the point of no return and reading the polar belong to performance and are studied in **Book 7 — Flight Performance and Planning**: the polar in chapter 2, the final glide in chapter 5.
+
+Range in still air is immediate: the **glide ratio** (lift/drag, L/D) says how many metres you advance for each metre you descend.
+
+$$
+D = h \cdot (L/D)
+$$
+
+With 1,000 m of height above the field and a glide ratio of 30, you reach 30,000 m, or 30 km. That radius, drawn around your position, is the **glide cone**.
+
+The wind changes it, and a lot. At constant TAS, the glide lasts the same whichever way you go, and during that time the whole air mass moves with the wind. So the circle keeps its radius and **shifts downwind**. On the wind line, the distance covered over the ground changes in the same proportion as the ground speed:
+
+$$
+D_{actual} = h \cdot (L/D) \cdot \frac{GS}{TAS}
+$$
+
+With that same theoretical range of 30 km, flying at 90 km/h TAS, the glide lasts 20 minutes, and a 30 km/h wind carries the air 10 km in that time. Into wind it leaves you at 20 km; downwind it takes you to 40 km; and across wind you get 28.3 km, because part of your speed is spent correcting for drift. You only gain range downwind (@fig-09-cap05-cono-de-alcance). If you also adapt your speed to the wind, as seen in Book 7, the figure is no longer an exact circle, but across wind it still does not exceed the 30 km of still air.
+
+![The glide cone with wind: at constant TAS, the still-air circle keeps its radius and shifts downwind by the distance the air travels during the glide](imagenes/09-cap05-cono-de-alcance.png){#fig-09-cap05-cono-de-alcance width="100%" fig-alt="Two circles of 30 km radius. The still-air one, dashed, is centred on the sailplane's position; the wind one, green, is shifted 10 km downwind of a 30 km/h wind. From the position, the green circle is 20 km away into wind, 40 km downwind and 28.3 km across wind."}
+
+::: {.callout-warning title="Safety"}
+The handbook glide ratio is measured in still air and in steady straight flight. The real air between thermals is **sinking**, and that sink adds to yours. Always plan with a degraded glide ratio (many pilots use half the nominal figure) and **arrive with height to spare**: 300 m above the field is a reasonable minimum to have time to organise the circuit.
+:::
+
+::: {.ejercicio}
+**Exercise 5.1 — Will I reach the field?**
+
+You are flying a sailplane with a glide ratio of **38**. You are **1,500 m** above aerodrome altitude. (a) What is your range in still air? (b) And with a **25 km/h headwind**, flying at **110 km/h** TAS? (c) And if you also want to arrive with **300 m** above the field?
+
+**Solution.** (a) In still air:
+
+$$
+D = \text{1,500} \times 38 = \text{57,000} \ \mathrm{m} = \mathbf{57 \ km}
+$$
+
+(b) Your ground speed is $110 - 25 = 85$ km/h, so the range is reduced in the ratio $85/110$:
+
+$$
+D_{actual} = 57 \times \frac{85}{110} \approx \mathbf{44 \ km}
+$$
+
+(c) The arrival margin is taken off **the height, before multiplying**. Usable height: $\text{1,500} - 300 = \text{1,200}$ m.
+
+$$
+D_{actual} = \text{1,200} \times 38 \times \frac{85}{110} \approx \text{35,200} \ \mathrm{m} = \mathbf{35.2 \ km}
+$$
+
+From 57 to 35.2 km without anything changing in the sailplane. Wind and margin have eaten 38 % of the range.
+:::
+
+::: {.ejercicio}
+**Exercise 5.2 — The glide ratio you really have.**
+
+Same sailplane with a glide ratio of 38 at **110 km/h** TAS, **1,500 m** above the field, no wind. But the air between thermals is **sinking at 1 m/s**. What is your actual range?
+
+**Solution.** First, your own sink rate at that speed. TAS in metres per second is $110 / 3.6 \approx 30.6$ m/s, and the glide ratio relates distance and descent:
+
+$$
+v_{sink} = \frac{30.6}{38} \approx 0.8 \ \mathrm{m/s}
+$$
+
+The air around you is also going down at 1 m/s, and the two sinks add up: $0.8 + 1 = 1.8$ m/s. Your **effective** glide ratio is:
+
+$$
+(L/D)_{effective} = \frac{30.6}{1.8} \approx 17
+$$
+
+$$
+D = \text{1,500} \times 17 \approx \text{25,500} \ \mathrm{m} \approx \mathbf{25 \ km}
+$$
+
+Less than half the 57 km of the previous exercise, and not a breath of wind. This is why you plan with a degraded glide ratio: one metre per second of sinking air is a normal day, not a bad one.
+:::
+
+::: {.ejercicio}
+**Exercise 5.3 — The decision.**
+
+You are **1,200 m** above the altitude of your departure aerodrome, which is **32 km** away. Your sailplane has a nominal glide ratio of 35, but you decide to plan with **25** because of the sinking air. You are flying at **100 km/h** TAS with a **20 km/h headwind** and want to arrive with a margin of **250 m**. Do you carry on to the field or look for a thermal?
+
+**Solution.** Usable height: $\text{1,200} - 250 = 950$ m. Ground speed: $100 - 20 = 80$ km/h.
+
+$$
+D_{actual} = 950 \times 25 \times \frac{80}{100} = \text{19,000} \ \mathrm{m} = 19 \ \mathrm{km}
+$$
+
+You can reach 19 km and the field is 32 away. **You will not make it**: you are 13 km short. The decision is to look for a thermal now, while you still have height to choose where to do it and which alternate field you have below. If you wait until you are at 600 m, with the same margin you will have 350 m usable: about 7 km of range, little more than a third, and far fewer options.
+:::
+
+::: {.callout-note title="Airmanship"}
+This calculation is what glide computers do continuously, and they do it better: they know the sailplane's polar, the measured wind and the field altitude. What they do not know is the air you are going to meet in the next twenty kilometres. The green arrow on the screen is a hypothesis, not a promise.
+:::
+
+The factor $GS/TAS$ is the exact version of a cockpit rule you already know from Book 7: *“with a headwind, halve your range”*. That rule is deliberately pessimistic and serves for deciding in a second. The formula serves for preparing the flight with paper in front of you, and for understanding why the rule is so conservative.
+
+## Position fixing: knowing where you are with certainty
+
+Do not rely on a single reference. To confirm your position, use the technique of position fixing with lines of position:
+
+1. Identify a linear, well-defined feature (a main road, a river or a railway line, for example).
+2. Find a second reference that crosses it or lines up with a notable point (for example, “I am over the N-VI road just as village X is at my 3 o'clock”).
+
+The crossing of those two lines of position fixes your position with reasonable certainty.
+
+The two lines should cross as close to **perpendicular** as possible (@fig-09-cap05-triangulacion). Two nearly parallel references cross at a very acute angle and the point of intersection becomes imprecise: a small error in either shifts the position several kilometres along the line.
+
+![Two lines of position fix a point, but the quality of the fix depends on the angle at which they cross: the more acute, the more the uncertainty stretches along the line](imagenes/09-cap05-triangulacion.png){#fig-09-cap05-triangulacion width="100%" fig-alt="Two crossings of lines of position. On the left, a road and a river crossing almost at right angles, with a small area of uncertainty: reliable position. On the right, two lines crossing at a very narrow angle, with an area of uncertainty elongated along them: imprecise position."}
+
+## The deliberate error
+
+Looking for a small point by flying exactly at it has a problem: when you get to the area and do not see it, you do not know whether it is to your left or to your right. And with an even chance of being wrong, you spend height searching on the wrong side.
+
+The classic solution is called **deliberate error** (*dog-leg*, or *aiming off*): instead of aiming at the point, you aim **clearly to one side** (ten or fifteen degrees are enough) towards a linear feature that passes through it: a road, a river, a railway. When you reach that line there is no doubt which way to turn, because you know for certain which side you are on (@fig-09-cap05-error-deliberado). You fly a little further and arrive for sure.
+
+![The deliberate error: by aiming to one side on purpose, when you cross the linear feature you know for certain which way to turn](imagenes/09-cap05-error-deliberado.png){#fig-09-cap05-error-deliberado width="100%" fig-alt="From the departure point, the direct route to a small target beside a linear feature leaves doubt about which way to turn on arrival. The route with deliberate error aims on purpose to one side of the target, crosses the feature and turns along it towards the target without hesitation."}
+
+::: {.callout-tip title="Golden rule"}
+The deliberate error swaps **a doubt for a detour**. It is almost always a good deal, above all when the point you are looking for is a small aerodrome, the terrain is monotonous and you have little height left for exploring.
+:::
+
+## Managing uncertainty of position (UOP)
+
+If at any time you are not sure of your exact position (*uncertainty of position*, UOP), stay calm and follow this procedure:
+
+* **Do not zigzag**: hold the heading you had. If you start circling blindly, you will get lost faster and spend precious height.
+* **Trust your dead reckoning**: look at your watch. If you have been flying for 10 minutes at 100 km/h, look for features about 15–20 km from your last known point.
+* **Look for handrails**: fly towards the largest linear feature you can see (a coast, a main mountain range).
+
+::: {.callout-warning title="Safety"}
+If the uncertainty persists and your height is running out, stop trying to navigate and concentrate on landing. **Navigating is secondary; flying the sailplane and ensuring a safe landing come first.**
+:::
+
+::: {.callout-note title="Airmanship"}
+If you have a radio and are in contact with an ATC unit, do not hesitate to ask: “Madrid, EC-XYZ, unsure of position, request vector or confirmation”. There is no shame in asking for help before the situation becomes critical.
+:::
+
+## Changing the plan: diversion
+
+A cross-country flight in a sailplane is rethought constantly, and that is not a failure: it is the craft. The turning point that was reasonable at two in the afternoon stops being so when the sky closes in from the west.
+
+A diversion is decided on three pieces of information, which you should always have to hand:
+
+1. **Where you are** and at what height above the ground.
+2. **What you can reach** with the height you have, already corrected for wind and degraded glide ratio.
+3. **What lies within that range**: aerodromes, suitable fields, and what airspace there is on the way.
+
+With that, the diversion is drawn on the map, heading and distance are measured, and time is recalculated. It is exactly the procedure of the previous chapter, done in a hurry and on your knees. That is why you practise it on the ground: so that in the air it comes by itself.
+
+::: {.callout-warning title="Safety"}
+Decide the diversion **with height in hand**, not when you have no other choice left. A decision taken at 1,500 m has several good solutions; the same decision at 400 m has only one, and you are not the one choosing it.
+:::
+
+::: {.postit}
+**Chapter summary: in-flight navigation**
+
+* **Visual references**: use large, linear, contrasting objects (rivers, motorways, coastlines). Always orientate the chart in the direction of flight (what you see on the right on the ground, on the right on the paper). Fix your position every 10–15 minutes.
+* **Glide cone**: $D = h \cdot (L/D)$, corrected for wind with the factor $GS/TAS$. With wind, the circle shifts downwind: you lose range into wind and across wind. Take the arrival margin off the height first. Plan with a degraded glide ratio: the air between thermals sinks and adds to your sink.
+* **Position fixing**: do not trust a single reference. Cross at least two lines of position (for example, where a road crosses the line of a mountain ridge) to know where you are with certainty. The closer to perpendicular they cross, the better.
+* **Deliberate error**: to find a small point, aim on purpose to one side towards a linear feature. When you reach it you know for certain which way to turn.
+* **Uncertainty of position**: if you get lost, **do not carry on flying blind**. Hold your heading, look for large features, trust your initial dead reckoning and, if necessary, fly to a known place (a river, a coast) or land safely before you run out of height.
+* **Diversion**: decided with height in hand and on three pieces of information: where you are, what you can reach and what lies within that range. It is the planning of chapter 4 done on your knees.
+:::
