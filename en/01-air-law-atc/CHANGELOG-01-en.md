@@ -11,6 +11,20 @@ The English edition is a translation of the Spanish book `01-derecho-aereo-atc`.
 records in its front matter the Spanish file it comes from (`origen`) and the commit of that file it
 was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
+## [In progress]
+
+### Fixed
+
+* **Chapter 4, licensing, and Anki** — ported from the Spanish: self-launch training needs at least
+  5 dual launches, which may be done in a TMG, and 5 solo launches under supervision. To keep
+  self-launch privileges, TMG take-offs also count, without giving TMG privileges (SFCL.155(a) and
+  (c)). The card `recencia-por-metodo-de-lanzamiento` is extended. Technical change.
+
+### Layout and production
+
+* **Chapter 5, minimum heights figure** — moved to the end of the minimum heights section, before
+  the exceptions, as in the Spanish edition.
+
 ## [0.9.0] — 20 December 2026
 
 **What to reread:** the whole of **cap13** and, in **cap04**, self-launch and TMG privileges; also the
