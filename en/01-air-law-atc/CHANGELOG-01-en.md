@@ -15,6 +15,10 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ### Fixed
 
+* **Figures** — the English edition now shows the same figures as the current Spanish one. Figures
+  drawn by code are regenerated with English labels; the others that had been redrawn in Spanish
+  carry Spanish labels until an English version is drawn, with their captions and descriptions
+  updated.
 * **Chapter 13, accident reporting** — ported from the Spanish: accident, incident and serious
   incident are redefined; in Spain **every** incident, serious or not, is notified without delay to
   the investigation authority, and the 72-hour deadline applies to AESA's SNS; just culture now
