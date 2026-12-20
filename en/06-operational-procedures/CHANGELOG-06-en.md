@@ -11,12 +11,14 @@ The English edition is a translation of the Spanish book `06-procedimientos-oper
 `.qmd` records in its front matter the Spanish file it comes from (`origen`) and the commit of that
 file it was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
-## [In progress]
+## [0.9.0] — 20 December 2026
 
 **What to reread:** all eight chapters, the glossary, the bibliography and the syllabus appendix. The changes are ported from the Spanish edition (December 2026 audit, issue #85).
 
 ### Fixed
 
+* **Latest Spanish revision** — emergency parachute chapter rewritten, thermal centring
+  (Reichmann method 3), positive control check, airbrakes, and new figures with their descriptions.
 * **cap06, icing** — the text only said «descend at once». As in Book 3, the first step is now to
   leave the cloud or the precipitation with a 180° turn, with a warning that in freezing rain (FZRA)
   the warm air is usually above and descending may not be enough: if you cannot get out of it, land

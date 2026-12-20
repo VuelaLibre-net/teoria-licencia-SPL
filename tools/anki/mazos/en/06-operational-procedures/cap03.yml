@@ -9,13 +9,15 @@ titulo: "Soaring techniques"
 tarjetas:
   - id: centrado-de-termica
     tipo: basica
-    anverso: Flying through a thermal, which way do you turn?
+    anverso: Which way do you turn on entering a free thermal, and how do you centre it with Reichmann's method 3?
     reverso: |
-      **Towards the rising wing: that is where the core is.**
+      Turn **towards the wing that lifts**.
 
-      Once the turn is established, never reverse it: adjust it. **Widen
-      (flatten) the turn when the climb improves** and **tighten it when it
-      gets worse**: that moves the circle towards the core.
+      Keep the direction of turn and watch how the rate of climb changes.
+
+      * If it improves, **widen the turn**.
+      * If it gets worse, **tighten it**.
+      * If it stays the same, **hold the bank**.
     etiquetas: [Golden rule]
 
   - id: sentido-de-giro-en-termica

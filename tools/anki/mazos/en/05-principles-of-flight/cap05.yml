@@ -11,9 +11,11 @@ tarjetas:
     tipo: basica
     anverso: What does the **V-n diagram** show?
     reverso: |
-      **The g the structure can take at each speed.**
+      It relates **speed to load factor**. It lets you see at what load the
+      wing stalls and what limits the structure has at each speed.
 
-      Leaving the box means breaking the sailplane.
+      If you exceed the limit load, you can damage the sailplane without
+      breaking it.
 
   - id: limites-cs22
     tipo: basica
@@ -45,12 +47,14 @@ tarjetas:
     tipo: basica
     anverso: What is the difference between **limit load** and **ultimate load**?
     reverso: |
-      **Up to the limit load, the structure is not left deformed. The ultimate
-      load is 1.5 times the limit load, and the structure must withstand it
-      without breaking.**
+      With the **limit load**, the wing may flex. When the load is removed it
+      must recover its shape, without permanent deformation.
 
-      Between the two, the sailplane may be damaged: that margin is not for
-      using.
+      With the **ultimate load** (as a general rule, 1.5 times the limit load),
+      the structure must hold without breaking, although it may be left
+      deformed. In the static test it must hold for at least three seconds.
+
+      That margin is not for using in flight.
 
   - id: rafagas-de-calculo
     tipo: basica
@@ -64,33 +68,33 @@ tarjetas:
 
   - id: velocidad-de-maniobra
     tipo: basica
-    anverso: What does **V_A** (manoeuvring speed) protect you against?
+    anverso: What happens if you pull back on the stick below the **design V_A**?
     reverso: |
-      **Below it, the sailplane stalls before it breaks** if you deflect a
-      control abruptly.
+      On the V-n diagram, **the wing stalls before reaching the positive load
+      limit**. This explains the effect of pulling on the stick. The wing stalling
+      does not protect the rudder.
 
-      Above it, the same deflection can damage the structure.
+      Respect the V_A in the flight manual, which may be lower than the design
+      figure. Above it, do not move the controls abruptly or to full deflection.
 
   - id: va-y-masa
     tipo: basica
-    anverso: Why does the published **V_A** protect you less when you fly light?
+    anverso: How does the **design V_A** change when you fly lighter?
     reverso: |
-      **Because it is calculated at maximum mass: V_A = V_S1 · √n1.**
+      **It comes down**, because the stall speed is lower. V_A = V_S1 · √n1.
 
-      When light, your stall speed drops and so does your real V_A. At the
-      published V_A, a full pull on the stick can exceed the limit before the
-      stall.
+      At the speed calculated for maximum mass, a pull on the stick can now
+      overload the wing before it stalls.
     etiquetas: [Safety]
 
   - id: va-no-protege-de-entradas-combinadas
     tipo: basica
-    anverso: What does V_A **not** protect you against?
+    anverso: What does V_A **not** protect you from?
     reverso: |
-      **Simultaneous inputs on more than one axis.**
+      **Combining several full control deflections or abruptly reversing a control.**
 
-      Certification covers full deflection of **one** control at a time. Full
-      elevator and full rudder together, even below V_A, can exceed the design
-      limit. In turbulence, smooth control inputs.
+      Even below V_A, pulling the stick fully back and pushing a pedal fully down
+      at the same time can overload the structure.
     etiquetas: [Safety]
 
   - id: marcas-del-anemometro

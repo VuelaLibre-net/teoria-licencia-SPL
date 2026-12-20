@@ -11,10 +11,21 @@ The English edition is a translation of the Spanish book `04-comunicaciones`. Ea
 in its front matter the Spanish file it comes from (`origen`) and the commit of that file it was
 translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
-## [In progress]
+## [0.9.0] — 20 December 2026
+
+**What to reread:** **cap02** (flight plan and radio mandatory zones), the transponder codes,
+frequencies and CAVOK in **cap02**, **cap04** and **cap07**, the FPL glossary entry and the syllabus
+appendix.
 
 ### Fixed
 
+* **Figures** — the English edition now shows the same figures as the current Spanish one. Figures
+  drawn by code are regenerated with English labels; the others that had been redrawn in Spanish
+  carry Spanish labels until an English version is drawn, with their captions and descriptions
+  updated.
+* **Transponder codes, frequencies and CAVOK, chapters 2, 4 and 7** — in Spain 7000 (uncontrolled)
+  or 2000 (controlled) absent instructions; local assignment of gliding frequencies; CAVOK as four
+  conditions; where to find SIGMET and AIRMET. Glossary and cards follow.
 * **Bibliography** — added AIP España, Regulation (EU) No 748/2012 (Part 21), Implementing
   Regulations (EU) 2023/1770 and 2023/1771, CS-22, CS-ETSO (ETSO-C23, parachutes), Royal Decree
   141/2026, ICAO Doc 9432 and AESA's phraseology guide (A-ASA-FRAS-01). Annexes 4, 5 and 10 join the

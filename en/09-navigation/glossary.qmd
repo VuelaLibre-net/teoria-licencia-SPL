@@ -1,0 +1,206 @@
+---
+origen: 09-navegacion/glosario.qmd
+origen-commit: f1cd53a
+---
+
+# Glossary of terms
+
+This glossary contains the most relevant definitions and acronyms of navigation applicable to the Sailplane Pilot Licence (SPL).
+
+**1 in 60 rule**
+: Mental arithmetic approximation: being 1 NM off the route after flying 60 NM is equivalent to a heading error of 1º. It serves to correct the heading as you go.
+
+**AGL (Above Ground Level)**
+: Height referred to the ground surface below the aircraft or the point considered.
+
+**AIP (Aeronautical Information Publication)**
+: Official publication containing lasting aeronautical information essential to air navigation, organised into General (GEN), En Route (ENR) and Aerodromes (AD).
+
+**AMA (Area Minimum Altitude)**
+: Figure printed in each grid square of the chart (parallels and meridians every 30') giving a safe altitude above the highest obstacle in the square, with a minimum margin of 1,000 ft (2,000 ft in high mountains). It is read as thousands and hundreds of feet.
+
+**AMSL (Above Mean Sea Level)**
+: Altitude referred to mean sea level.
+
+**ANDS (Accelerate North, Decelerate South)**
+: Mnemonic for the compass acceleration error: on east or west headings, accelerating makes the compass tend to show a turn towards north and decelerating, towards south. It applies in the Northern Hemisphere; in the Southern Hemisphere it is reversed.
+
+**ATC (Air Traffic Control)**
+: Air traffic service intended to prevent collisions and to expedite and maintain an orderly flow of air traffic.
+
+**ATS (Air Traffic Services)**
+: Generic term covering air traffic control (ATC), the flight information service (FIS) and the alerting service (ALRS).
+
+**Civil twilight**
+: Period of transition between day and night. For aviation, night begins at the end of evening civil twilight and ends at the start of morning civil twilight, when the centre of the sun is 6º below the horizon.
+
+**Controlled airspace**
+: Volume of airspace (classes A to E) in which a control service is provided. In **class A** only IFR is admitted: VFR flights may not enter. In **classes B, C and D** VFR flights need an ATC clearance and two-way communication; class B is not used in Spain. **Class E** is also controlled airspace, but VFR flights are not provided with a control service there and need neither clearance nor radio.
+
+**Crosswind component**
+: Part of the wind perpendicular to the track, equal to $V \cdot \sin\alpha$. It is what produces drift and forces a heading correction; the remaining component, parallel to the track, only changes the ground speed.
+
+**Dead reckoning**
+: Method of deducing position from a known point by applying heading, speed and elapsed time. Its small errors accumulate, so it is confirmed with ground features.
+
+**Deliberate error (dog-leg)**
+: Technique for finding a small point: you fly on purpose to one side of the target, aiming at a linear feature that passes through it, so that when you reach it there is no doubt which way to turn. It swaps a doubt for a detour.
+
+**Deviation**
+: Local compass error caused by the glider's own magnetic fields (steel tubes, radio, instruments). It is corrected by consulting the deviation card in the cockpit.
+
+**Deviation card (compass card)**
+: Card fitted next to the compass, in view of the pilot, giving the correction to apply on each heading to compensate for the aircraft's own deviation. CS-22 requires it unless the deviation is less than 5º on every heading.
+
+**DOP (Dilution of Precision)**
+: Degradation of GNSS accuracy due to the geometry of the visible satellites: when they are badly spread across the sky, the calculated position is less accurate.
+
+**Drift**
+: Lateral deviation of the glider's path over the ground caused by a crosswind (in navigation).
+
+**EGNOS (European Geostationary Navigation Overlay Service)**
+: European satellite-based augmentation system (SBAS). From geostationary satellites it sends corrections and integrity warnings that improve GNSS accuracy in compatible receivers.
+
+**EOBT (Estimated Off-Block Time)**
+: Estimated time at which the aircraft will commence movement associated with departure.
+
+**ETA (Estimated Time of Arrival)**
+: Time at which the aircraft is expected to arrive at the relevant point or reference location.
+
+**ETE (Estimated Time En Route)**
+: Expected time to cover a leg, $ETE = D / GS$. It is calculated on the ground when preparing the flight; the ETA derived from it is recalculated in flight with the actual ground speed.
+
+**FIS (Flight Information Service)**
+: Service provided for the purpose of giving advice and information useful for the safe and efficient conduct of flights.
+
+**Flight computer (whizz-wheel)**
+: Two-sided circular slide rule: the calculator side solves time, speed and distance proportions and unit conversions; the wind side solves the triangle of velocities graphically. Glide computers do the same continuously with the wind measured in flight.
+
+**FPL (Flight Plan)**
+: Information about the intended flight that the pilot submits to the air traffic services. SERA requires it (SERA.4001(b)), among other cases, for any flight provided with an air traffic control service —for VFR, classes C and D, since class B is not used in Spain, and controlled aerodromes—, for any flight crossing an international border, and for flights within areas or along routes designated by the competent authority to facilitate flight information, alerting and search and rescue, such as Spain's flight plan mandatory zones (FPMZ). In class E, VFR traffic receives no control service, so the class on its own requires no flight plan, no radio and no clearance, although an FPMZ will require a flight plan, an RMZ a radio and a TMZ a transponder. It includes the aircraft type, callsign, departure and destination aerodromes, intended route, cruising level and estimated time.
+
+**Geometric altitude (ellipsoidal height)**
+: Altitude calculated by GNSS, measured above the WGS-84 reference ellipsoid. It does not coincide with the barometric altitude of the altimeter (in mainland Spain, the difference between the ellipsoid and mean sea level is about 50 m) and must not be used to check airspace limits or the AMA. Even if the receiver corrects for the geoid and shows altitude above mean sea level, it will still not agree with the altimeter, which depends on QNH and on the actual temperature relative to ISA.
+
+**Glide cone**
+: Area of ground that can be reached by gliding from the present position and height, $D = h \cdot (L/D)$. In still air it is a circle centred below the glider. With wind, at constant TAS, the same circle shifts downwind by the distance the air travels during the glide: range increases downwind and decreases into wind and across wind.
+
+**Glide ratio (L/D)**
+: Ratio between the aircraft's lift and total drag, equivalent to the horizontal distance covered per unit of height lost in still air (a glider with an L/D of 40 covers 40 km for every kilometre of height given up).
+
+**GNSS (Global Navigation Satellite System)**
+: Generic term for satellite positioning systems (GPS, Galileo, GLONASS, BeiDou). It needs to receive at least four satellites for a three-dimensional position.
+
+**GPS (Global Positioning System)**
+: The original satellite positioning system, operated by the United States. It is the best-known constellation within GNSS.
+
+**Great circle (orthodrome)**
+: Shortest path between two points on the Earth's sphere. Its drawback is that the heading changes continuously as it crosses the meridians, unless the route follows a meridian or the equator, which are also great circles.
+
+**GS (Ground Speed)**
+: Actual speed over the ground, the result of combining TAS with the wind. It is what determines how long a leg takes.
+
+**Handrail**
+: Large, well-defined linear feature (a coast, a mountain range, a motorway) that is followed to reorientate when there is uncertainty of position.
+
+**Hypsometric tints (layer tints)**
+: System of colouring the terrain on the chart (greens for valleys, browns for mountains) that gives a quick idea of the relief.
+
+**IAS (Indicated Airspeed)**
+: Speed of the aircraft relative to the surrounding air as shown by the airspeed indicator, with no correction for temperature or density. It is the reference for all aerodynamic and structural limits (V~NE~, V~A~, stalling speeds and the polar curve). In navigation it is also the starting point of the calculation: corrected for density it gives TAS and, combined with the wind, GS; you never reason with plain IAS.
+
+**ICARO**
+: ENAIRE system, with web portal and app, for obtaining the pre-flight information bulletin (PIB) with the NOTAMs and for filing the flight plan and its messages. The alternative is the aerodrome's ARO office.
+
+**IGC logger (flight recorder)**
+: Electronic device, certified by the *International Gliding Commission*, that records the GPS trace, barometric pressure altitude and a digital signature in an `.igc` file that makes any tampering detectable, proving passage through the turning points to validate FAI records and badges.
+
+**Isogonal (isogonic line)**
+: Line on the chart joining points with the same value of magnetic variation (declination).
+
+**Knot (kt)**
+: Unit of speed equal to one nautical mile per hour (1 kt = 1.852 km/h).
+
+**Lambert projection (conformal conic)**
+: Map projection used for aeronautical charts at middle latitudes. It is “conformal” (it preserves angles and shapes), its scale is practically constant and a straight line is close to a great circle.
+
+**Latitude**
+: Coordinate measuring the angular distance north or south of the equator (latitude 0º), formed by the parallels. One minute of latitude is equivalent to one nautical mile.
+
+**Longitude**
+: Coordinate measuring the angular distance east or west of the Greenwich meridian (longitude 0º), formed by the meridians. Unlike latitude, a minute of longitude varies with latitude.
+
+**Magnetic north**
+: Point towards which compass needles point. It does not coincide with true north and moves slightly every year.
+
+**Magnetic variation (declination)**
+: Angular difference between true north and magnetic north at a given point. On the chart it is shown by isogonals. Rule of calculation: “variation west, heading best”.
+
+**Map reading (pilotage)**
+: Technique of fixing position by recognising features of the terrain (rivers, roads, villages) and comparing them with the chart.
+
+**Multipath**
+: Source of GNSS error whereby a satellite's signal reaches the receiver after bouncing off the ground or structures, slightly falsifying the distance measurement.
+
+**Nautical mile (NM)**
+: Unit of distance used in navigation, equal to 1,852 m, equivalent to one minute of arc of latitude measured along a meridian.
+
+**NOTAM (Notice to Airmen)**
+: Notice distributed by means of telecommunication containing aeronautical information whose timely knowledge is essential to flight operations.
+
+**Position fixing (lines of position)**
+: Technique of fixing position by crossing at least two lines of position (for example, a road and the alignment with a village).
+
+**P/R/D areas**
+: Areas on the chart with restrictions on the use of airspace: P (prohibited), R (restricted) and D (danger), identified by a letter and a number (e.g. LER-71). They are not classes of airspace.
+
+**RAIM (Receiver Autonomous Integrity Monitoring)**
+: Integrity monitoring carried out by the GNSS receiver itself by comparing the measurements of spare satellites. It needs at least 5 satellites to detect that one has failed and 6 to identify and exclude it.
+
+**Rhumb line (loxodrome)**
+: Path that cuts every meridian at the same angle, that is, of constant heading. It is somewhat longer than the great circle but easier to fly; it is the one we use in gliders.
+
+**Scale**
+: Ratio between a distance measured on the chart and the actual distance on the ground. On the standard 1:500,000 VFR chart, 1 cm is equivalent to 5 km.
+
+**SERA (Standardised European Rules of the Air)**
+: Common rules of the air established by Commission Implementing Regulation (EU) No 923/2012.
+
+**Squawk**
+: Four-digit code (digits 0 to 7) with which the transponder replies to secondary radar. In Spain, on entering coverage without instructions from control, 7000 is used on an uncontrolled flight and 2000 on a controlled flight. The special codes are 7700 (emergency), 7600 (radio failure) and 7500 (unlawful interference).
+
+**Sunrise**
+: Instant at which the upper edge of the sun's disc appears over the eastern horizon.
+
+**Sunset**
+: Instant at which the upper edge of the sun's disc disappears below the western horizon. It does not yet mark the start of aeronautical night (see civil twilight).
+
+**TAS (True Airspeed)**
+: Actual speed relative to the air mass. It is IAS corrected for density (it increases by about 2 % for every 300 m of altitude, some 6.5–7 % for every 1,000 m) and the vector that shows where the nose points.
+
+**TMZ (Transponder Mandatory Zone)**
+: Airspace in which it is mandatory to carry and operate a transponder with the required capabilities; on its own it imposes no radio communication or listening watch, unless it is also an RMZ or is so published.
+
+**Transponder (XPDR)**
+: On-board equipment that automatically replies to interrogations from secondary surveillance radar (SSR) by transmitting a **squawk** code and, depending on the mode, barometric altitude or extended identification data. It operates in the UHF band (1,030/1,090 MHz), independently of the voice radio. Essential for being visible to the TCAS of other traffic.
+
+**Triangle of velocities (wind triangle)**
+: Vector sum of TAS, wind and GS that underlies all dead reckoning calculations.
+
+**True north (geographic)**
+: Point through which the Earth's axis of rotation passes. It is the reference north of maps and aeronautical charts.
+
+**Turning error (UNOS: Undershoot North, Overshoot South)**
+: Compass error when turning onto north or south headings, caused by magnetic *dip*: in the Northern Hemisphere, towards north the compass lags (roll out early) and towards south it leads (let it go past). Its size is of the order of the local latitude and grows with bank.
+
+**UOP (Uncertainty of Position)**
+: Situation in which the pilot is not sure of their exact position. The procedure is to hold the heading, trust the dead reckoning, look for large features and, if it persists, secure a landing.
+
+**UTC (Coordinated Universal Time / Zulu)**
+: Single time reference of aviation, corresponding to the time on the Greenwich meridian. It avoids confusion over time zones and seasonal changes; in mainland Spain local time is UTC+1 in winter and UTC+2 in summer.
+
+**WCA (Wind Correction Angle)**
+: Angle applied to the heading, pointing the nose into wind, to compensate for drift and hold the desired track over the ground.
+
+**WGS-84 datum (World Geodetic System 1984)**
+: World geodetic reference system in which GNSS and cartography express coordinates. Setting the receiver to a different datum can shift the position shown by several hundred metres.

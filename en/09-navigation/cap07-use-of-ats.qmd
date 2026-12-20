@@ -1,0 +1,180 @@
+---
+origen: 09-navegacion/cap07-uso-de-ats.qmd
+origen-commit: 20182aa
+---
+
+# Use of ATS
+
+> Soaring tastes of freedom, but we share the sky with a great deal of other traffic. Air Traffic Services (ATS) are there to make that coexistence safe and orderly.
+>
+>
+> In this chapter you will learn:
+>
+>
+> * **ATC versus FIS**: who gives mandatory instructions and who provides information.
+> * **The transponder**: squawk codes and when it is compulsory to have it switched on.
+> * **The flight plan (FPL)**: when it is compulsory, where it is filed, its life cycle and why it must be closed on landing.
+> * **NOTAMs and official sources**: where they are really consulted, and why the applications we all use will not do for that.
+> * **Special airspace**: what it requires of you and what services you receive in each class.
+
+## ATC and FIS: who is who?
+
+The difference between “control” and “information” needs to be clear:
+
+* **ATC (Air Traffic Control)**: its job is to separate traffic by means of mandatory instructions. You will deal with them at controlled aerodromes and in class C and D airspace.
+* **FIS (Flight Information Service)**: it gives no orders, only useful information (weather, known traffic, state of aerodromes). In Spain, many of our cross-country flights are flown under the watch of a FIS centre.
+
+At uncontrolled aerodromes you may have some information service, but the PIC is directly responsible for all decisions (@fig-09-cap07-control-aereo).
+
+::: {.callout-note title="Airmanship"}
+Calling the FIS services (such as Madrid or Barcelona Information) is very good practice. Besides giving you peace of mind, if you have to land out they will know your last known position and will be able to coordinate help if necessary.
+:::
+
+## The transponder: make yourself visible
+
+The transponder replies to secondary radar with a four-digit code (*squawk*). If it transmits altitude, the controller can also see what level you are flying at.
+
+You are on a cross-country flight in class G squawking **7000** and you call Madrid Information to ask about traffic. Do you have to change to 2000? **No.** Asking for flight information does not turn your flight into a controlled one.
+
+In Spain, if you are about to enter an area with secondary radar coverage and control has given you no other instructions, select **7000 for an uncontrolled flight** or **2000 for a controlled flight**. You can also fly VFR under control, for example when crossing a class D area with a clearance.
+
+If control assigns you a code, **keep it until told otherwise**. When you say goodbye on the radio, do not go back to 7000 on your own account.^[Reglamento de Circulación Aérea (Spanish Rules of the Air, unofficial translation), section 4.6.5.3.1. While there is secondary radar coverage, the last assigned or selected code is kept unless instructed otherwise. AIP España, ENR 1.6, section 2.1, lists the same codes for entry into the Madrid, Barcelona and Canary Islands FIRs/UIRs. For other countries, consult their AIP and SERA.13005(b).]
+
+Reserve these three codes for the situations they indicate.^[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.13005(a). In an emergency, if ATC has already assigned you a code, keep it unless you have specific reasons to consider 7700 preferable. In case of unlawful interference, try to select 7500 or, if circumstances advise it, 7700.]
+
+* **7700** for a general emergency.
+* **7600** for radio communication failure.
+* **7500** for unlawful interference.
+
+Press **IDENT** only when control asks you to. That makes your return stand out on their screen so that they can identify you.^[SERA.13001(b).]
+
+::: {.callout-warning title="Safety"}
+When you turn the transponder knobs to set a code, you physically pass through intermediate codes. If you are setting, for example, an assigned 7501, on the way you may transmit **7500** (unlawful interference) for an instant and trigger a warning at the control centre. Change the code **decisively and without stopping**, or use the standby position if your equipment has one.
+:::
+
+::: {.callout-important title="Regulation"}
+If your sailplane carries a serviceable transponder, **the rules require it to be switched on for the whole flight**, in ALT mode if it transmits altitude, whether or not you are in airspace with secondary radar.^[SERA.13001(a).] The only exception is for aircraft without sufficient electrical supply, like many sailplanes: they may switch it off, but only outside the areas where it is mandatory.^[SERA.13001(c).]
+
+Where it is mandatory does not depend on the class of airspace. In Spain it is, apart from exceptions granted by the Dirección General de Aviación Civil (the Spanish civil aviation directorate), in three cases:^[AIP España, ENR 1.6.]
+
+* at **FL145 or above**, which counts on wave days;
+* inside the TMAs of Madrid, Zaragoza, Seville, Barcelona, Palma, Valencia (with their delegated airspaces) and the Canary Islands, at any level;
+* in **TMZs**.
+
+They are the same three cases as in **Book 1 — Air Law and ATC Procedures**, chapter 7. Outside them, if the battery will last the whole flight, have it on anyway: in airspace with traffic, being seen by radar and by other aircraft's collision avoidance systems is your best protection.
+:::
+
+## The flight plan (FPL)
+
+The flight plan (FPL) is your safety contract with the system. In it you state who you are, what sailplane you are flying, your route and how much endurance you have.
+
+::: {.callout-important title="Regulation"}
+Under **SERA**, an FPL must be filed^[SERA.4001(b).] if:
+
+* you are going to cross borders;
+* you are provided with air traffic control service (classes C and D, because B is not used in Spain);
+* you take off from or land at a controlled aerodrome;
+* you fly at night and leave the vicinity of the aerodrome;
+* you enter areas or routes that the authority has designated for the purpose.
+
+Beware of class E: it is controlled airspace, but VFR flights are not provided with a control service, so the class by itself does not require a flight plan, radio or clearance. A flight plan mandatory zone (FPMZ), an RMZ (radio) or a TMZ (transponder) do.
+
+And most important of all: if you filed a plan, **you must report your arrival** to close it. If you do not, search and rescue (SAR) services will be activated needlessly.
+:::
+
+### Where NOTAMs are consulted and the plan is filed
+
+A **NOTAM** is the notice that corrects what the chart and the AIP no longer say correctly: a restricted area activated that day, a closed runway, a new obstacle, a changed frequency. It is the only place where changes after the edition of your chart appear, so the pre-flight check is not optional.
+
+In Spain the official sources belong to ENAIRE and AEMET (the Spanish state meteorological agency), and each serves a purpose:
+
+* **ICARO**, from ENAIRE (web portal and app), or the aerodrome's **ARO office** (ATS reporting office): the pre-flight information bulletin (PIB), with the NOTAMs for the route and aerodromes, and the filing of the flight plan and its messages. This is what the AIP requires:^[AIP España, ENR 1.10.] [https://notampib.enaire.es](https://notampib.enaire.es)
+* **Insignia VFR**, from ENAIRE: the viewer of the AIP charts and airspace, with a NOTAM layer on top. It is for seeing the route on the map, not for filing the plan: [https://insigniavfr.enaire.es/](https://insigniavfr.enaire.es/)
+* **AEMET**, with its Autoservicio Meteorológico Aeronáutico (AMA), its aeronautical weather self-briefing service: the official aeronautical weather, studied in Book 3.
+
+::: {.callout-important title="Regulation"}
+There are several planning apps in circulation that almost everyone uses and that are very good for preparing a flight. **None of them is an official source.** They take data they process themselves, on their own update schedule, and do not answer for what they show. The check that counts, and the one you will be asked for if something goes wrong, is that of the official sources: the AIP, ICARO and AEMET. Use whatever app you like for comfortable flying; check the official one before taking off.
+:::
+
+The plan is not a piece of paper you hand in and forget. It has a life cycle with four associated messages that you send to the same unit where you filed it: **DEP** (departure), **DLA** (delay), **CHG** (change) and **CNL** (cancellation). And a fifth closes it, the arrival report (**ARR**), which you give on landing. Under the AIP, a VFR FPL must be filed a certain time before the EOBT (estimated off-block time): at least **60 minutes before** if you request control service, or before departure if you only request flight information and alerting. If you are delayed more than **30 minutes** past the EOBT on a controlled VFR flight, or more than **60** on an uncontrolled one, you must send a DLA; otherwise the plan is cancelled automatically.
+
+In Spain, only in exceptional cases can you file the plan by radio from the air (**AFIL**). The ATS unit must receive it **at least 10 minutes before** the time at which you expect to enter a control area or cross an airway.^[AIP España, ENR 1.10, and SERA.4001(d)(4). The same period applies to entry into an area with advisory service or to crossing a route with that service.]
+
+If you expect to cross the airway at 12:20 UTC, they must have your plan by **12:10 UTC**. Make your first call in good time.
+
+![An aerodrome tower does not mean it is controlled: Fuentemilanos, in Segovia, has a tower and is a soaring aerodrome with no control service](imagenes/09-cap07-atc.jpg){#fig-09-cap07-control-aereo fig-alt="Tower of Fuentemilanos aerodrome, with its name in large letters, seen behind the fin of a Grob sailplane of the Aeroclub Fuentemilanos; beside the hangars, several people are preparing to fly."}
+
+## Special airspace
+
+Not all areas of the sky are alike:
+
+* **Class G (uncontrolled airspace)**: you can fly freely under VFR with no compulsory radio (although highly recommended). You receive flight information service (FIS).
+* **Class E**: controlled, but VFR flights need **no** clearance and no compulsory radio; you receive traffic information as far as practicable.
+* **Classes C and D (controlled airspace)**: **compulsory** radio contact and prior ATC clearance to enter. In class C, control also separates your VFR flight from IFR traffic; in class D nobody separates you: you only receive traffic information, and see and avoid remains your business.
+* **Prohibited or restricted areas (P/R)**: avoid them unless you have a specific authorisation. A one-second “hop” into a prohibited area can bring serious penalties.
+
+::: {.callout-important title="Regulation"}
+Summary of services to VFR flights under **SERA**:^[SERA.6001 and Appendix 4.] in **C and D** there is ATC clearance and compulsory radio; in **E** neither clearance nor radio (only traffic information if there is any); in **G** only flight information service (B and F are not used in Spain). The 250 kt IAS limit below FL100 that SERA sets for VFR flights in all of them does not affect you: no sailplane reaches that speed. Knowing what you are going to be given, and what will be asked of you, in each class is part of planning.
+:::
+
+@tbl-09-cap07-clases-espacio puts it in the form you consult while preparing a route:
+
+| Class | Clearance to enter? | Radio? | Who separates you? | What you receive |
+| --- | --- | --- | --- | --- |
+| **A** | Not applicable: **VFR prohibited** | — | — | — |
+| **C** | Yes | Yes | ATC separates you **from IFR** | Traffic information on other VFR flights (and traffic avoidance advice if you ask) |
+| **D** | Yes | Yes | **Nobody** | Traffic information on IFR and other VFR flights (and traffic avoidance advice if you ask) |
+| **E** | No | Not compulsory | Nobody | Traffic information as far as practicable |
+| **G** | No | Not compulsory | Nobody | Flight information service (FIS) if you ask |
+: What is required of you and what you are given in each class of airspace, flying VFR in a sailplane {#tbl-09-cap07-clases-espacio}
+
+The two middle columns are the ones that shape the route (if you carry no radio, C and D are out), and the fourth is the one most often misunderstood. **Separation between VFR and IFR exists only in class C.** In class D you must request a clearance, talk on the radio and receive traffic information, and even so **nobody separates you from anything**: see and avoid is still your job. The same table is in **Book 1 — Air Law and ATC Procedures**, chapter 7, together with the RMZs and TMZs and the cases where the transponder is mandatory.
+
+::: {.ejercicio}
+**Exercise 7.1 — Which way do I go?**
+
+You are planning a 60 km leg in a straight line. The chart shows that the direct route crosses, in this order: 15 km of **class G**, then a **class D TMA** with its floor at 2,500 ft AMSL, and finally another 20 km of **class G**. You carry a serviceable transponder and a radio. The forecast cloud base is 4,000 ft AMSL. What options do you have?
+
+**Solution.** Three, and all three are legitimate:
+
+1. **Pass underneath.** The floor of the class D is at 2,500 ft AMSL, so below that level you remain in class G and need no clearance, and no radio unless the chart shows an RMZ. With the cloud base at 4,000 ft you have a working window, but a narrow one: staying below 2,500 ft AMSL severely limits thermalling and gliding range. Check the terrain elevation on the chart before counting on this option.
+2. **Request clearance and cross.** You call before reaching the boundary, request the crossing and wait for the clearance **before** entering. You will receive traffic information, but no separation. And watch the band: in class D you must keep at least 1,000 ft below cloud, 1,500 m horizontally from it and 5 km visibility. With the cloud base at 4,000 ft and the floor of the TMA at 2,500 ft, you have barely 500 ft inside it. Do not thermal above 3,000 ft, and if you lose height and drop below the floor of the TMA, you are back in class G: tell control.
+3. **Go around.** You measure the detour on the chart and decide whether the extra time is worth it. If the detour is 15 km more at a ground speed of 110 km/h (about 60 kt), it is some eight minutes.
+
+What is **not** an option is to enter without clearance and report afterwards. And the decision is taken on the ground, with the map in front of you, not when you already have the airspace boundary under your wing.
+:::
+
+::: {.ejercicio}
+**Exercise 7.2 — The flight plan clock.**
+
+It is **August** and you want to be off blocks at **11:30 mainland local time**. You are going to file an FPL requesting control service. (a) What is your EOBT in the plan? (b) If the AIP requires it to be filed **60 minutes** in advance, by what local time at the latest?
+
+**Solution.** (a) In August mainland local time is **UTC + 2**, and the flight plan is **always** filled in in UTC. To go from local to Zulu you subtract:
+
+$$
+11{:}30 - 2{:}00 = \mathbf{09{:}30 \ Z}
+$$
+
+(b) Sixty minutes before the EOBT is **08:30 Z**, which in local time is:
+
+$$
+08{:}30 + 2{:}00 = \mathbf{10{:}30 \ local}
+$$
+
+That is, one hour before moving the sailplane. And if departure is delayed after all, remember to update the plan with a **DLA** message. On this controlled VFR flight, if the delay exceeds **30 minutes** past the EOBT and you do nothing, the plan is cancelled automatically. You could take off believing you have a flight plan in force when you no longer do.
+:::
+
+::: {.postit}
+**Chapter summary: use of ATS**
+
+* **Units**: ATC (control) manages controlled aerodromes and airspace. FIS (information) helps you en route with weather and traffic. Keep in contact with FIS where possible; it is an extra layer of safety.
+* **Transponder.** In Spain, on entering secondary radar coverage without instructions from control, select **7000 on an uncontrolled flight** and **2000 on a controlled flight**. Keep an assigned code until told otherwise. Press IDENT only if asked.
+* **Special codes.** 7700 for emergency, 7600 for radio failure and 7500 for unlawful interference.
+* **Use of the equipment.** If serviceable, have it on and in ALT if it transmits altitude. If you lack electrical power, you may switch it off only outside the mandatory areas. In Spain it is mandatory from FL145 inclusive, in seven TMAs and in TMZs.
+* **Flight plan**: essential so that you are searched for if you do not arrive. It is activated on take-off and **you must report your arrival** (ARR) to the ATS unit at the destination aerodrome as soon as possible (SERA). With more than 30 minutes' delay past the EOBT (60 if the VFR flight is uncontrolled), send a DLA or the plan is cancelled automatically.
+* **AFIL.** Filing the plan from the air is exceptional. ATS must receive it **at least 10 minutes before** the expected time of entering a control area or crossing an airway. The period also applies to areas and routes with advisory service.
+* **Airspace**: know where you are. In class C or D you need clearance and radio. In class G you are free, but FIS is still there to help you.
+* **Separation for VFR**: only in **class C**, and only from IFR. In class D you request clearance, talk on the radio and receive traffic information, but **nobody separates you**.
+* **The FPL clock**: the EOBT is in **UTC**, and the filing notice is counted from it. Local to Zulu, **subtract** (−1 in winter, −2 in summer in mainland Spain).
+* **Official sources**: NOTAMs (PIB) and the flight plan, on ENAIRE's **ICARO** or at the ARO office; charts, in the AIP and on the **Insignia VFR** viewer; weather, from **AEMET** (AMA). The planning apps we all use are for comfortable flying, **not** for considering the briefing done.
+:::

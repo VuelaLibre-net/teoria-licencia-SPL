@@ -1,6 +1,6 @@
 ---
 origen: 08-aeronave-sistemas/glosario.qmd
-origen-commit: 76fe36e
+origen-commit: 928bbdc
 ---
 
 # Glossary of terms
@@ -74,7 +74,7 @@ This glossary contains the most relevant definitions and acronyms of Aircraft Ge
 : A light, thermally stable lithium battery technology with a flat discharge curve: it holds its voltage until it is almost flat, so the voltmeter does not show the remaining charge and the protection electronics (BMS) cut it off abruptly at the end. It needs its own charger and must not be charged below 0 °C.
 
 **Limit load**
-: The maximum load the structure can withstand without permanent deformation. Once it has been reached, the aircraft must return to its original shape without damage.
+: The maximum load expected in service. The structure must take it without permanent deformation.
 
 **Load factor (n)**
 : The ratio between the total aerodynamic lift and the weight of the sailplane, expressed in units of *g*. In straight and level flight: n = 1 g. In a turn at 60° of bank: n = 2 g. Load factor raises the stall speed in proportion to its square root: at 2 g, it rises by 41%. Abrupt deflections and badly coordinated manoeuvres in turbulence can exceed the limits of the V-n diagram.
@@ -137,7 +137,7 @@ This glossary contains the most relevant definitions and acronyms of Aircraft Ge
 : A secondary control surface (or an adjusting mechanism on the main surface) that relieves the pressure on the stick once the desired attitude has been set. It is not a comfort accessory: it is an essential aerodynamic control that lets you hold a constant speed without sustained effort. It must be adjusted every time the flight regime changes.
 
 **Ultimate load**
-: The limit load multiplied by the factor of safety of 1.5 (CS 22.303). The structure must withstand it for at least three seconds without failing, even if it is left permanently deformed (CS 22.305); failure comes when it is exceeded. With a limit load of +5.3 g, the ultimate load is +7.95 g.
+: The limit load multiplied by the factor of safety, generally 1.5. The structure must withstand it without failing, although it may be left deformed.
 
 **Variometer**
 : An instrument that shows the sailplane's vertical speed. It is the essential tool of gliding for finding and centring lift; in its total energy version it discounts the pilot's manoeuvres.

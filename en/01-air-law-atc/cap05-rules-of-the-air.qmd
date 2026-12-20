@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/cap05-reglas-del-aire.qmd
-origen-commit: 7ee3ea1
+origen-commit: 06a636e
 ---
 
 # Rules of the air
@@ -57,7 +57,7 @@ When two aircraft are on a collision course, who gives way, and how, depends on 
 
 * **Converging**: on crossing tracks at the same level, the one coming from the **right** has priority. Careful: if you are coming from the right under power and the other aircraft is a glider, the hierarchy wins and the glider has priority.
 * **Overtaking**: an aircraft is overtaking when it approaches another from the rear on a line forming an **angle of less than 70°** with the plane of symmetry of the aircraft ahead. The one ahead has priority and is overtaken on its **right**. There is one exception made for us: a glider overtaking another glider may pass **on the right or on the left** (useful on a ridge, where only one side is safe).
-* **On a ridge**: if two gliders meet on a collision course while ridge soaring, **the one with the hill on its right has priority**. The other must turn away from the slope to give way (@fig-01-cap05-prioridades-ladera). This rule **is not in SERA**: it is a convention that glider pilots follow everywhere. The regulation's head-on rule has *both* aircraft turn right, which is impossible for the one with the slope on that side.
+* **On a ridge**: if two gliders meet on a collision course while ridge soaring, **the one with the hill on its right has priority**. The other must turn away from the slope to give way (@fig-01-cap05-prioridades-ladera). This rule **is not in SERA**: it is a gliding convention. The regulation's head-on rule has *both* aircraft turn right, which is impossible for the one with the slope on that side.
 * **Thermalling in a group**: when several gliders share a thermal, the **first glider to enter sets the direction of turn** (left or right) and everyone joining afterwards must circle in the same direction, keeping continuous visual contact. Again, this is not a SERA article but an essential gliding safety convention.
 
 ![Right of way when ridge soaring.](imagenes/01-cap05-preferencias-paso-ladera.jpeg){#fig-01-cap05-prioridades-ladera}
@@ -87,7 +87,7 @@ SERA allows exceptions to the minimum heights by permission from the competent a
 * **Ridge soaring**: gliders flying on ridges are exempt, provided they create no risk or nuisance to persons or property on the surface.
 * **Forced landing training**: you may descend to **50 m** (the rule says “50 m (150 ft)”, although 50 m is about 164 ft), provided there is no risk or nuisance to persons or property on the surface. You must also stay at least 150 m from any person, vehicle, vessel or artificial obstacle, and comply with the operator's safety study —that of your school or club—.
 
-![Minimum safe heights. *(FIX: draw the glider on the windward side flying parallel to the ridge —not uphill with a tailwind— and measure the 150 m (500 ft) clearance from the treetop.)*](imagenes/01-cap05-alturas-minimas.jpg){#fig-01-cap05-alturas-minimas .corregir}
+![Minimum safe heights.](imagenes/01-cap05-alturas-minimas.jpg){#fig-01-cap05-alturas-minimas}
 
 ::: {.callout-tip title="Golden rule"}
 **When converging: balloon > glider > airship > powered.**

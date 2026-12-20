@@ -1,6 +1,6 @@
 ---
 origen: 02-factores-humanos/cap01-factores-humanos-conceptos-basicos.qmd
-origen-commit: 076acce
+origen-commit: b1f1123
 ---
 
 # Human factors: basic concepts
@@ -26,7 +26,7 @@ Pilots make mistakes. Perception, memory and the ability to process complex info
 
 ## The human factor in aviation accidents
 
-As aircraft have become more reliable, fewer accidents are caused by mechanical failure. Across aviation as a whole, the United States Federal Aviation Administration (FAA) attributes about **80 % of accidents** to human factors. In gliding, an analysis of some 250 glider accident reports from Germany, the United States and Austria (C. Ceipek, 2019) attributes **close to 90 % to pilot error**. These figures come from specific studies, not from a law; their value is above all teaching. Read them the other way round: the vast majority of these accidents are foreseeable, and therefore **avoidable**.
+As aircraft have become more reliable, fewer accidents are caused by mechanical failure. Across aviation as a whole, the United States Federal Aviation Administration (FAA) attributes about **80 % of accidents** to human factors. In gliding, an analysis of some 250 glider accident reports from Germany, the United States and Austria (C. Ceipek, 2019) attributes **close to 90 % to pilot error**. These figures come from specific studies, not from a law; their value is above all teaching. The vast majority of these accidents are foreseeable, and therefore **avoidable**.
 
 The same analysis breaks down the human share like this:
 
@@ -85,7 +85,7 @@ Accidents rarely have a single cause. Most come from a series of wrong decisions
 
 The practical lesson is that **breaking a single link in the chain is enough to prevent the accident**. A conservative decision, an extra check, or saying no to the flight when you have real doubts: any one of them stops the chain before it gets anywhere.
 
-![Breaking one link in the error chain saves the flight. *(FIX: on the checklist, “Wing pins secured” has a green tick; it should have a failure mark, a red cross or “Not secured!”, because that is the error the checklist catches.)*](imagenes/02-cap01-cadena-error.jpg){#fig-02-cap01-cadena-error .corregir}
+![Breaking one link in the error chain saves the flight.](imagenes/02-cap01-cadena-error.jpg){#fig-02-cap01-cadena-error}
 
 ::: {.callout-tip title="Golden rule"}
 **Breaking a single link saves the flight.** At any sign that the error chain has started (deteriorating weather, an unresolved defect, high fatigue), take the most conservative option available. Nothing else within your reach works as well.

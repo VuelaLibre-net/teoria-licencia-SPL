@@ -1,6 +1,6 @@
 ---
 origen: 08-aeronave-sistemas/cap09-aeronavegabilidad-y-mantenimiento.qmd
-origen-commit: be0d361
+origen-commit: 88b532a
 ---
 
 # Airworthiness and maintenance
@@ -90,7 +90,7 @@ When a design fault or a problem with a particular type is found, two instrument
 * **Airworthiness directive (AD)**: issued by EASA and mandatory by law. If a sailplane has an outstanding AD that is not complied with in time, it is automatically grounded (AOG, *Aircraft On Ground*).
 * **Service bulletin (SB)**: issued by the manufacturer. They are usually recommended improvements. On their own they are not legally binding; they become mandatory when an AD imposes them or when they are incorporated into the AMP. Ignoring them can affect safety and the sailplane's resale value.
 
-![The airworthiness cycle: AMP, maintenance and ARC *(FIX: “CoA” for “CofA”, show the two ARC extensions, straighten the opposing arrows in the lower left section and remove the blurred logo)*](imagenes/08-cap09-ciclo-mantenimiento.jpg){#fig-08-cap09-ciclo-mantenimiento width="50%" fig-alt="Circular diagram with the maintenance programme (AMP) in the centre and three stages linked by arrows: validity of the certificate of airworthiness, maintenance tasks and issue of the ARC." .corregir}
+![The airworthiness cycle: AMP, maintenance and ARC](imagenes/08-cap09-ciclo-mantenimiento.jpg){#fig-08-cap09-ciclo-mantenimiento width="50%" fig-alt="Circular diagram with the maintenance programme (AMP) in the centre and three stages linked by arrows: validity of the certificate of airworthiness, maintenance tasks and issue of the ARC."}
 
 ::: {.postit}
 **Chapter summary: maintenance and airworthiness**

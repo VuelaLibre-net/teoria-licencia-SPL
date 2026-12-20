@@ -1,0 +1,162 @@
+# Anki deck for en/09-navigation, chapter 4.
+#
+# Canonical source, edited by hand. Translated from
+# tools/anki/mazos/09-navegacion/cap04.yml, with the same ids:
+# an id is the card's identity in the student's collection, do NOT rename it.
+libro: en/09-navigation
+capitulo: 4
+titulo: "Dead reckoning navigation"
+tarjetas:
+  - id: triangulo-de-velocidades
+    tipo: basica
+    anverso: |
+      Which three vectors make up the **triangle of velocities**?
+    reverso: |
+      **TAS** (true speed relative to the air), **wind** and **GS** (speed relative to the ground).
+
+      With two known, the third can be worked out.
+
+  - id: ias-tas-gs
+    tipo: basica
+    anverso: |
+      Difference between **IAS**, **TAS** and **GS**.
+    reverso: |
+      **IAS**: what the airspeed indicator shows.
+      **TAS**: IAS corrected for density.
+      **GS**: TAS combined with the wind.
+
+      In navigation you always reason with TAS and GS, never with plain IAS.
+    etiquetas: [Airmanship]
+
+  - id: correccion-tas-por-altitud
+    tipo: basica
+    anverso: |
+      How much does **TAS** increase relative to IAS with altitude?
+    reverso: |
+      **About 2 % for every 300 m** (some 6.5–7 % for every 1,000 m).
+
+  - id: trayectoria-no-es-rumbo
+    tipo: basica
+    anverso: |
+      Difference between **track (TC)** and **heading (TH)**.
+    reverso: |
+      **The track is the line over the ground; the heading is where the nose points.**
+
+      With a crosswind they do not coincide.
+
+  - id: deriva-y-wca
+    tipo: basica
+    anverso: |
+      What is **drift** and how is it corrected?
+    reverso: |
+      **The angle by which the wind takes you off your heading.**
+
+      It is corrected by “putting your nose into wind”: the wind correction angle (**WCA**). Wind from the right, correction to the right.
+    etiquetas: [Golden rule]
+
+  - id: cadena-de-rumbos
+    tipo: cloze
+    texto: |
+      The chain of headings is TC ± WCA = {{c1::TH}}; TH ± VAR = {{c2::MH}}; MH ± DEV = {{c3::CH}}.
+    extra: |
+      True track → true heading → magnetic heading → compass heading.
+
+  - id: convencion-de-signos-w-e
+    tipo: basica
+    anverso: |
+      What is the sign convention for variation and deviation?
+    reverso: |
+      **(W −) / (E +)**: on the true heading, a **west** variation or deviation **adds** degrees and an **east** one **subtracts**.
+
+      The west value goes into the brackets with a minus sign and, when subtracted, ends up adding. It is equivalent to `MH = TH + VAR_W` or `MH = TH − VAR_E`. On the way back (magnetic to true) the signs are reversed.
+    etiquetas: [Golden rule]
+
+  - id: formula-deriva
+    tipo: basica
+    anverso: |
+      How do you estimate the **drift** in degrees with the 1 in 60 rule?
+    reverso: |
+      **DA ≈ (V_cross × 60) / TAS**. Use the same units for both speeds and correct into wind.
+
+      With a low TAS, a moderate wind produces a lot of drift.
+
+  - id: ejemplo-deriva-60kt
+    tipo: basica
+    anverso: |
+      At **TAS 60 kt** with a **20 kt crosswind**, how much drift is there?
+    reverso: |
+      **About 20º** by the 1 in 60 rule.
+
+      With those 20 kt on the nose, ground speed would be **40 kt**. With 20 kt on the tail, **80 kt**.
+    etiquetas: [Golden rule]
+
+  - id: coste-de-ignorar-variacion-en-ruta
+    tipo: basica
+    anverso: |
+      How far off route does an error of **5º** put you after flying 100 km?
+    reverso: |
+      **Almost 9 km (8.7).** That is why variation is not ignored where it is significant.
+    etiquetas: [Airmanship]
+
+  - id: viento-verdadero-o-magnetico
+    tipo: basica
+    anverso: |
+      Are the wind in a **METAR** and the wind given by the **tower** referred to the same north?
+    reverso: |
+      **No: written wind (METAR, TAF, wind charts) is true; spoken wind (ATIS, tower, AFIS), magnetic.**
+
+      The triangle of velocities needs the true one.
+
+  - id: regla-del-reloj
+    tipo: basica
+    anverso: |
+      What does the **clock rule** give, and what is its value for 15º, 30º, 45º and 60º?
+    reverso: |
+      **The crosswind component (it approximates the sine): 1/4, 1/2, 3/4 and the whole wind.**
+
+      For the head or tail component, the same clock with the angle left to reach 90º.
+
+  - id: tiempo-distancia-velocidad
+    tipo: basica
+    anverso: |
+      Formula for the flight time of a leg, and how to turn it into minutes.
+    reverso: |
+      **T = D / GS.**
+
+      The result comes out in decimal hours: multiply by 60 to get minutes.
+
+  - id: ete-vs-eta
+    tipo: basica
+    anverso: |
+      Difference between **ETE** and **ETA** in practice.
+    reverso: |
+      **ETE is worked out on the ground; ETA is recalculated in flight** with the actual ground speed.
+
+  - id: regla-del-60
+    tipo: basica
+    anverso: |
+      State the **1 in 60 rule**.
+    reverso: |
+      **Error (degrees) = (distance off × 60) / distance.**
+
+      To reach the destination you have to add the closing angle, worked out over the distance **to go**. “Double the error” only works halfway along the leg.
+
+  - id: computador-circular
+    tipo: basica
+    anverso: |
+      Why does the **circular flight computer** still make sense?
+    reverso: |
+      **It works without a battery, does not fade with the sun on it and forces you to see the problem for what it is: a triangle.**
+
+      Someone who knows how to use it spots at once that a result from the on-board computer is absurd, because they carry the order of magnitude in their head.
+    etiquetas: [Airmanship]
+
+  - id: reloj-desde-el-ultimo-punto
+    tipo: basica
+    anverso: |
+      What is your best ally for knowing **where you will be**?
+    reverso: |
+      **The watch running from the last known point.**
+
+      Elapsed time × estimated ground speed. That is what soaring navigation is really about.
+    etiquetas: [Airmanship]

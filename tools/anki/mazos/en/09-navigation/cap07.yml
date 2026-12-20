@@ -1,0 +1,144 @@
+# Anki deck for en/09-navigation, chapter 7.
+#
+# Canonical source, edited by hand. Translated from
+# tools/anki/mazos/09-navegacion/cap07.yml, with the same ids:
+# an id is the card's identity in the student's collection, do NOT rename it.
+libro: en/09-navigation
+capitulo: 7
+titulo: "Use of ATS"
+tarjetas:
+  - id: atc-vs-fis
+    tipo: basica
+    anverso: |
+      Difference between **ATC** and **FIS**.
+    reverso: |
+      **ATC (control) manages controlled aerodromes and airspace; FIS (information) helps you en route with weather and traffic.**
+
+      Keep in contact with FIS whenever you can: it is an extra layer of safety.
+
+  - id: por-que-llamar-a-fis
+    tipo: basica
+    anverso: |
+      What concrete advantage is there in having been talking to **FIS** if you land out?
+    reverso: |
+      **That they know your last position and can coordinate help.**
+    etiquetas: [Airmanship]
+
+  - id: codigos-transpondedor
+    tipo: cloze
+    texto: |
+      In Spain, on entering secondary radar coverage without instructions from control, select {{c1::7000}} on an uncontrolled flight and {{c1::2000}} on a controlled flight.
+
+      Emergency {{c2::7700}}, radio failure {{c3::7600}} and unlawful interference {{c4::7500}}.
+    extra: |
+      Asking for flight information does not turn your flight into a controlled one. Keep an assigned code until told otherwise.
+
+  - id: cambiar-codigo-con-decision
+    tipo: basica
+    anverso: |
+      What precaution applies when **changing the code** on a knob-operated transponder?
+    reverso: |
+      **Change it decisively and without stopping, or use the standby position.**
+
+      Turning the knobs you physically pass through intermediate codes: on the way to 7501 you may transmit 7500 for an instant and trigger a warning at the control centre.
+    etiquetas: [Safety]
+
+  - id: transpondedor-encendido-alt
+    tipo: basica
+    anverso: |
+      How and where is a fitted, serviceable transponder operated?
+    reverso: |
+      **Switched on for the whole flight** and in **ALT** mode if it transmits altitude.
+
+      Only an aircraft without sufficient electrical supply may switch it off, and only outside the mandatory areas. In Spain it is mandatory, whatever the class of airspace, at **FL145 or above**, inside **seven TMAs** (Madrid, Zaragoza, Seville, Barcelona, Palma, Valencia and the Canary Islands) and in **TMZs** (AIP, ENR 1.6).
+    etiquetas: [Regulation]
+
+  - id: cuando-es-obligatorio-el-fpl
+    tipo: basica
+    anverso: |
+      When is it compulsory to file a **flight plan**?
+    reverso: |
+      **When crossing borders, when you are provided with control service (classes C and D; B is not used in Spain) and when taking off from or landing at a controlled aerodrome.**
+
+      Beware of class E: it is controlled airspace, but VFR flights are not provided with control, so the class by itself does not require a plan, radio or clearance. An FPMZ (plan), an RMZ (radio) or a TMZ (transponder) do.
+
+      *Basis: SERA.4001(b).*
+    etiquetas: [Regulation]
+
+  - id: ident-solo-si-lo-piden
+    tipo: basica
+    anverso: |
+      When is the transponder's **IDENT** function activated?
+    reverso: |
+      **Only when control asks for it** (SERA.13001(b)).
+
+      It makes your return stand out on the screen so that you can be identified.
+    etiquetas: [Regulation]
+
+  - id: dla-umbrales-vfr
+    tipo: basica
+    anverso: |
+      When must you send a **DLA** on a VFR flight plan?
+    reverso: |
+      **With more than 30 minutes' delay past the EOBT if the flight is controlled, or more than 60 if it is not.**
+
+      If it is not sent, the plan is cancelled automatically (AIP, ENR 1.10).
+
+  - id: afil-antelacion
+    tipo: basica
+    anverso: |
+      What is an **AFIL** and when must the ATS unit receive it?
+    reverso: |
+      It is a **flight plan filed by radio from the air**. In Spain it is reserved for exceptional cases.
+
+      ATS must receive it **at least 10 minutes before** the expected time of entering a control area or crossing an airway. The period also applies to areas and routes with advisory service.
+
+  - id: cerrar-el-plan-de-vuelo
+    tipo: basica
+    anverso: |
+      What must you do on arrival if you filed a flight plan?
+    reverso: |
+      **Report your arrival (ARR) to the destination ATS unit as soon as possible, to close it.**
+
+      If not, search and rescue (SAR) services are activated needlessly.
+    etiquetas: [Regulation]
+
+  - id: eobt-en-utc
+    tipo: basica
+    anverso: |
+      In what time is the **EOBT** of the flight plan expressed?
+    reverso: |
+      **In UTC**, and the filing notice is counted from it.
+
+      Local to Zulu, subtract: −1 in winter, −2 in summer in mainland Spain.
+
+  - id: servicios-al-vfr-por-clase
+    tipo: basica
+    anverso: |
+      What does a **VFR** flight receive in each class of airspace?
+    reverso: |
+      * **C and D**: ATC clearance and compulsory radio.
+      * **E**: neither clearance nor radio; only traffic information if there is any.
+      * **G**: only flight information service.
+
+      *Basis: SERA.6001 and Appendix 4.*
+    etiquetas: [Regulation]
+
+  - id: separacion-al-vfr
+    tipo: basica
+    anverso: |
+      In which class of airspace is VFR traffic **separated**, and from whom?
+    reverso: |
+      **Only in class C, and only from IFR.**
+
+      In class D you request clearance, talk on the radio and receive traffic information, but **nobody separates you**.
+
+  - id: fuentes-oficiales
+    tipo: basica
+    anverso: |
+      What are the **official sources** for NOTAMs, the flight plan and charts?
+    reverso: |
+      **NOTAMs (PIB) and flight plan, on ENAIRE's ICARO or at the ARO office; charts, in the AIP and on the Insignia VFR viewer.** Official weather is AEMET's (AMA).
+
+      Planning apps are not an official source: they process data on their own schedule and do not answer for what they show. Use them for comfortable flying; check the official one before taking off.
+    etiquetas: [Regulation]

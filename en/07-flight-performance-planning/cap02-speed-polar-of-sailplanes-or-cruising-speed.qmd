@@ -1,6 +1,6 @@
 ---
 origen: 07-planificacion-rendimiento/cap02-polar-de-velocidades-de-planeadores-o-velocidad-de-crucero.qmd
-origen-commit: 73f6cda
+origen-commit: 57ef200
 ---
 
 # Speed polar of sailplanes or cruising speed
@@ -25,7 +25,7 @@ The polar curve plots rate of sink against airspeed. It is your glider's DNA: ev
 * **Minimum sink speed**: the highest point of the curve. At this speed you lose the fewest metres per second; it is the ideal speed for staying airborne while you wait for a thermal.
 * **Best glide speed (L/D)**: the point where the tangent from the origin touches the curve. At this speed you cover the greatest possible distance for every metre of height lost; it is your gliding speed in still air.
 
-![The polar curve and its three key speeds: stall, maximum endurance and best glide. *(FIX: move the vertical labels “Vi: pérdida”, “Vi: mín. desc.” and “Vi: máx. planeo” clear of the dashed lines running through them and of the 80 mark on the top axis, and translate the labels, which are in Spanish.)*](imagenes/07-cap02-polar-anotada.png){#fig-07-cap02-polar-anotada fig-alt="Polar curve with indicated airspeed from 0 to 200 km/h along the top and rate of sink from 0 to 3.4 m/s downwards. Three vertical lines mark the stall, at about 70 km/h, minimum sink, at about 85 km/h with 0.8 m/s, and best glide, at about 95 km/h, where the tangent drawn from the origin touches the curve; the angle between that tangent and the horizontal is the glide angle." .corregir}
+![The polar shows the relationship between airspeed and rate of sink for a given mass and configuration, in steady straight flight and in still air. It identifies three characteristic speeds: ① the stall speed, ② the minimum sink speed, which gives the longest time in the air, and ③ the best glide speed, which covers the greatest horizontal distance for the height available. The last is found by drawing from the origin of the axes a straight line tangent to the polar. The scales of the two axes are different.](imagenes/07-cap02-polar-anotada.png){#fig-07-cap02-polar-anotada fig-alt="Polar curve with indicated airspeed from 0 to 200 km/h along the top and rate of sink from 0 to 3.4 m/s downwards. Three vertical lines mark the stall, around 70 km/h, minimum sink, around 85 km/h at 0.8 m/s, and best glide, around 95 km/h, where the tangent drawn from the origin touches; the angle between that tangent and the horizontal is the glide angle."}
 
 The polar can also be read in numbers. The glide ratio at any speed is the speed divided by the rate of sink, with both in the same units:
 

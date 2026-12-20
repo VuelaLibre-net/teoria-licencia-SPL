@@ -1,6 +1,6 @@
 ---
 origen: 05-principios-vuelo/cap05-limitaciones-factor-de-carga-y-maniobras.qmd
-origen-commit: 3df7910
+origen-commit: 4963215
 ---
 
 # Limitations (load factor and manoeuvres)
@@ -15,7 +15,11 @@ origen-commit: 3df7910
 
 The V-n diagram, also known as the flight envelope, is a graph of your sailplane's structural limits. It relates the speed at which you are flying (V) to the load factor (n), in g, that the structure is bearing (@fig-05-cap05-diagrama-vn).
 
-The diagram marks out the area of safe operation. Inside it, the structure holds. Outside it, there are two thresholds worth telling apart. The **limit load** is the highest load expected in service: up to it, the structure is not left permanently deformed. The **ultimate load** is the limit load multiplied by a safety factor of 1.5, and the structure must withstand it for at least three seconds without breaking^[EASA Certification Specifications CS-22, CS 22.303 and CS 22.305.]. That margin is not there to be used: between one load and the other, the sailplane can be damaged even if it does not break. **Book 8 — Aircraft General Knowledge, Airframe, Systems and Emergency Equipment**, chapter 2, covers loads and the structure in detail.
+You may have seen the wingtips rise as you fly into a thermal. When you leave it, they go back to where they were. That flexing is an example of **elastic deformation**.
+
+The **limit load** is the highest load expected in service. The structure must support it **without permanent deformation**. While the wing flexes, the controls must go on working safely. When the load is removed, the wing must recover its shape^[EASA Certification Specifications CS-22, CS 22.301(a) and 22.305(a).].
+
+The **ultimate load** is calculated, as a general rule, by multiplying the limit load by 1.5. In a static test, the structure must withstand that load for at least three seconds without breaking, although it may be left deformed afterwards^[CS 22.303 and 22.305(b). The three-second requirement does not apply to dynamic tests that reproduce the actual loading conditions.]. That margin is there for safety. If you exceed the limit load, you can damage the sailplane even though the wing stays in one piece. Chapter 2 of **Book 8** shows how the structure carries those loads.
 
 CS-22 sets the **minimum** limit load factors a sailplane must withstand, with the airbrakes closed and the flaps in the cruise position^[CS 22.333(b) and CS 22.337.]:
 
@@ -40,21 +44,24 @@ In the sailplane of @fig-05-cap05-diagrama-vn you are flying at 200 km/h and a s
 
 ## Manoeuvring speed (V~A~)
 
-The manoeuvring speed (V~A~) is the maximum speed at which you can apply full deflection of a control without causing structural damage.
+If you pull back on the stick, what happens first? Does the wing stall, or do you exceed the load limit? Go back to @fig-05-cap05-diagrama-vn and follow the blue positive stall curve. In this example, at **140 km/h** the wing stalls at **4 g**. You are still below the +5.3 g the structure can take. At **200 km/h**, on the other hand, you can go beyond the +4.8 g you worked out in the exercise without the wing having stalled.
 
-If you are flying at or below V~A~ and apply an abrupt control deflection, the sailplane will simply **stall** before it generates enough g to exceed its structural load limit. The wing will stop flying and shed the load, protecting the sailplane.
-However, if you are flying faster than V~A~ and make an abrupt movement, the sailplane will not stall in time. Instead it pulls an extreme load factor, more than the structure can take, and the structure breaks.
+The point where the stall curve crosses the positive load limit gives you the **design manoeuvring speed** (V~A~). To calculate it you need the stall speed and the limit load factor^[CS 22.335(a).].
 
-V~A~ comes from the stall speed and the limit load factor: $V_A = V_{S1}\sqrt{n_1}$^[CS 22.335(a).]. With a stall at 70 km/h and +5.3 g, it works out at about 161 km/h. But V~A~ is calculated at **maximum mass**. If you are flying light (solo, or without water ballast), your stall speed is lower, and so is your real V~A~: at the published V~A~, a full pull can exceed the load limit before the wing stalls.
+$$V_A = V_{S1}\sqrt{n_1}$$
 
-V~A~ is a structural limit, not a marking on the airspeed indicator. The marking you see on the dial is **V~RA~**, the **rough air speed**: the green arc ends and the yellow arc begins there^[CS 22.1545.]. In many sailplanes V~A~ and V~RA~ are almost the same, but certification distinguishes them, and so should you. V~A~ protects you against full deflection of a control; V~RA~, against the gusts of turbulent air. V~NE~ is the absolute limit: the red line where the yellow arc ends. The other airspeed indicator markings (the white flap arc and the yellow approach speed triangle) are explained in **Book 8**, chapter 6.
+With a stall at 70 km/h and a limit of +5.3 g, the crossing is at about **161 km/h**. If you fly solo or dump your water ballast, the stall speed comes down and that crossing moves to the left. At the speed you calculated for maximum mass, a pull on the stick can now overload the wing.
+
+For flying, look up the **V~A~ in your sailplane's flight manual**. It may be lower than the design figure. Above it, do not move the controls abruptly or to full deflection^[CS 22.1507 and AMC 22.1581, paragraph 2.2 of the model flight manual.].
+
+And where does the green arc of the airspeed indicator end? At **V~RA~**, the rough air speed. The yellow arc starts there and ends at the red line of V~NE~^[CS 22.1517 and 22.1545.]. In many sailplanes V~A~ and V~RA~ are almost the same, but the change of colour marks V~RA~. Chapter 6 of **Book 8** explains the white flap arc and the yellow approach speed triangle.
 
 ::: {.callout-tip title="Golden rule"}
 In strong turbulence, slow down straight away to V~RA~ or below: stay in the green arc of the airspeed indicator, which ends there. If your sailplane's V~A~ is lower than V~RA~, stay below V~A~ as well, and remember that it is lower when you are flying light. The yellow arc, from V~RA~ to V~NE~, is for smooth air only.
 :::
 
 ::: {.callout-warning title="Safety"}
-V~A~ **does not protect you against simultaneous inputs on more than one axis**. The certification requirements cover full deflection of a single control at a time. If you apply full elevator and full rudder **at the same time** (even below V~A~), you can generate a structural load that exceeds the design limit. In turbulence, keep your control inputs smooth and avoid abrupt movements on several axes at once.
+The blue curve explains what happens when you **pull back on the stick**. If you push a rudder pedal fully down, the load goes on the fin and rudder^[CS 22.441.]. Do not count on the wing stalling to protect them. Even below V~A~, you can overload the structure if you combine full control deflections or move a control abruptly from one stop to the other. In turbulence, move the controls smoothly.
 :::
 
 ## The red line: never exceed speed (V~NE~)
@@ -73,17 +80,17 @@ Close to V~NE~, do not move any control more than **one third** of its travel. I
 
 ## The load factor trap and the stall
 
-Load factor also raises the stall speed. As you saw in chapter 2, in a coordinated 60° turn you bear 2 g and the stall speed rises by 41%: a sailplane that stalls at 70 km/h in straight flight stalls at almost 100 km/h in that turn. What this chapter adds is the other side of the diagram: pulling on the stick above V~A~ no longer ends in a stall that unloads the wing, but in a load factor the structure may not be able to take. Chapter 6 deals with stalling in a turn close to the ground.
+In a coordinated turn at 60° of bank, if you hold your height, you bear 2 g. The stall speed rises by 41%. The sailplane that stalled at 70 km/h in straight and level flight now does so at almost 100 km/h. At high speed the risk is a different one. As you saw on the diagram, a pull on the stick can overload the wing before it stalls. Chapter 6 shows what happens in a turn close to the ground.
 
 ::: {.postit}
 **Chapter summary: limitations and manoeuvres**
 
-* **V-n diagram**: the safety map of your structure. It shows the g you can take at each speed. CS-22 minimum limits, with airbrakes closed: category U +5.3 g / −2.65 g at V~A~, narrowing to +4.0 g / −1.5 g at V~D~; category A +7.0 g / −5.0 g. Your sailplane's limits are in its AFM.
-* **Limit load and ultimate load**: up to the limit load, the structure is not deformed; the ultimate load, 1.5 times the limit load, is what it must withstand without breaking. That margin is not for using.
+* **V-n diagram**. With airbrakes closed, the CS-22 minimums in category U are +5.3 g / −2.65 g at V~A~ and +4.0 g / −1.5 g at V~D~. In category A they are +7.0 g / −5.0 g. Look up your sailplane's limits in the AFM.
+* **Limit load**. The wing may flex, but it must recover its shape **without permanent deformation**. At the **ultimate load** (in general, 1.5 times the limit load) it must hold without breaking, although it may be left deformed.
 * **Airbrakes out**: the positive limit drops to +3.5 g. The design gusts are 15 m/s at V~B~ and 7.5 m/s at V~D~.
-* **Manoeuvring speed (V~A~)**: below it, full deflection of a single control takes you to the stall before it breaks anything. Above it, it can damage the structure. It is calculated at maximum mass and **is lower when you are flying light**. It does not protect against combined inputs on more than one axis.
+* **Manoeuvring speed (V~A~)**. On the diagram, the design V~A~ **is lower when you fly light**. Below it, pulling on the stick takes you to the stall before the positive limit. Respect the V~A~ in the manual and avoid combining full control deflections or reversing them abruptly.
 * **Strong turbulence**: stay in the green arc, below **V~RA~** (and below V~A~, if that is lower).
 * **Airspeed indicator markings**: the green arc ends at **V~RA~**, where the yellow arc begins, ending at the red line of V~NE~. V~A~ is **not** marked on the airspeed indicator.
 * **V~NE~ (never exceed speed)**: the absolute speed limit, marked by the **red line**. Going beyond it invites **flutter**, which can break the sailplane apart in seconds. It decreases with altitude. Close to it, never more than **one third** of the control travel: it is an AFM limitation.
-* **Load factor and the stall**: in a 60° turn (2 g), the stall speed rises by 41%.
+* **Stall**. In a coordinated, level turn at 60° of bank (2 g), the stall speed rises by 41%.
 :::

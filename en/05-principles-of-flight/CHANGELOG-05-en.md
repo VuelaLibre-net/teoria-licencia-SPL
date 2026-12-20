@@ -11,12 +11,22 @@ The English edition is a translation of the Spanish book `05-principios-vuelo`. 
 in its front matter the Spanish file it comes from (`origen`) and the commit of that file it was
 translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
-## [In progress]
+## [0.9.0] — 20 December 2026
 
 **What to reread:** all seven chapters, the glossary and the syllabus appendix. The changes are ported from the Spanish edition (December 2026 audit, issue #84).
 
 ### Fixed
 
+* **Figures** — the English edition now shows the same figures as the current Spanish one. Figures
+  drawn by code are regenerated with English labels; the others that had been redrawn in Spanish
+  carry Spanish labels until an English version is drawn, with their captions and descriptions
+  updated.
+* **Stall, spin and spiral dive, chapters 6 and 7** — rewritten: the flight manual takes
+  precedence, rudder centralised when autorotation stops, spin turning into a spiral dive,
+  airbrakes in the recovery. Glossary and cards follow.
+* **Limit load and manoeuvring speed, chapter 5** — limit and ultimate load, design V~A~ against
+  the flight manual V~A~, what V~A~ does not protect.
+* **Figure of turn coordination, chapter 4** — added.
 * **Glossary, *Flutter*** — it said flutter occurs «above V~NE~». It now takes the Book 8
   definition: V~NE~ is set with a margin against it, but play in the controls, altered mass balances
   or water in the control surfaces can trigger it below V~NE~.

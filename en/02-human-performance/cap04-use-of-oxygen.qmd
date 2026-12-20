@@ -1,6 +1,6 @@
 ---
 origen: 02-factores-humanos/cap04-uso-de-oxigeno.qmd
-origen-commit: b29d82b
+origen-commit: a42dc5e
 ---
 
 # Use of oxygen
@@ -56,7 +56,7 @@ One of the first symptoms, and the most dangerous, is usually **euphoria**: the 
 Euphoria is the most treacherous symptom of hypoxia: the pilot does not suspect they are in danger. If you notice blurred vision, tingling in your hands and feet, unjustified euphoria or a headache after a fast climb to high altitude, assume hypoxia. Turn your equipment up to its maximum oxygen supply and start descending immediately.
 :::
 
-![Cyanosis: a bluish colour in the extremities caused by lack of oxygen. *(FIX: redraw as a flat vector drawing on a white background, a neutral bust and an enlarged hand; no open cockpit, no clouds and no photographic shading.)*](imagenes/02-cap04-cianosis.jpg){#fig-02-cap04-cianosis .corregir}
+![Cyanosis: a bluish colour in the extremities caused by lack of oxygen.](imagenes/02-cap04-cianosis.jpg){#fig-02-cap04-cianosis}
 
 ### Time of Useful Consciousness (TUC)
 
@@ -119,12 +119,11 @@ Do not try a fine diagnosis in flight: tingling, sweating or dizziness can come 
 
 ### Treatment
 
-The aim is to bring the CO~2~ in your blood back to normal:
+To get your breathing back to its normal rhythm, make each breath out longer. Talking out loud can help. Try saying what you are checking in the cockpit. “Speed correct. Wings level. I have the field in sight.” That way you keep your mind on the flight while you get your breath back. If the hyperventilation continues, end the flight and land somewhere safe.
 
-1. **Slow your breathing down:** Breathe more slowly, making each breath out longer.
-2. **Talk out loud:** Read the *checklist* or count out loud. You cannot pant while you talk, so your breathing slows down.
-3. **In serious cases:** Cover your nose and mouth with a sick bag to breathe back in some of the CO~2~ you have exhaled and restore the balance.
-4. If the hyperventilation continues, end the flight and return to the airfield.
+**What about the paper bag?** You may have been taught to breathe into a bag when you hyperventilate. The idea was to take back in some of the CO~2~ you had just breathed out. The problem is that with each breath there is less oxygen left in the bag, and the practice is now advised against.
+
+Imagine you are climbing in wave and you start to pant. What if what is happening is that you are already short of oxygen? Breathing the air in the bag could make the hypoxia worse. The current consensus does not recommend it, and the FAA has removed this practice from the latest edition of its glider flying handbook.^[ANZCOR, Guideline 9.2.8, *First Aid Management of Rapid Breathing (including Panic Attack)*, section on rebreathing; and FAA (2024), Glider Flying Handbook, chapter 13, Human Factors.]
 
 ::: {.callout-warning title="Safety"}
 If in doubt between hypoxia and hyperventilation, treat hypoxia first: turn the oxygen on or up and check the equipment; then control your breathing rate. The first symptoms of the two are alike and they can occur together, because hypoxia also makes you breathe faster. Breathing oxygen does not make hyperventilation worse: CO~2~ is lost through your breathing rate, not through the oxygen you breathe.
@@ -190,6 +189,6 @@ Note your SpO~2~ at different altitudes on normal flights, with your oxygen syst
 * **Rules on oxygen:** Supplemental oxygen is mandatory when the pilot determines that a lack of it may impair the occupants' faculties; when they cannot determine this, the AMC's default rule is to use it whenever above **10,000 ft**. At night or at dusk it is **recommended** (not a rule) from **5,000 ft**.
 * **Oxygen systems:** Continuous flow is simple but uses more oxygen and dries the nasal passages. A cannula is only good up to about 18,000 ft; above that, a mask. The pulse-demand system (EDS) makes the cylinder last much longer but depends on batteries that can fail in the cold. Always use aviation oxygen: medical oxygen does not meet its specifications.
 * **Equipment safety:** Keep grease and creams away from oxygen connections: risk of explosive combustion. Before every flight, check that the cylinder pressure is enough for the planned flight with a reserve.
-* **Hyperventilation:** Caused mainly by stress or anxiety, although it can also come with hypoxia. Breathing out too much CO~2~ constricts the blood vessels in the brain and makes the haemoglobin release its oxygen less readily, producing symptoms similar to hypoxia (tingling, cramps, dizziness). Treatment: slow your breathing, talk out loud or breathe CO~2~ back in with a bag over your nose and mouth. If in doubt about hypoxia, oxygen first.
+* **Hyperventilation:** Stress or anxiety can cause it, and it can also come with hypoxia. Breathing out too much CO~2~ constricts the blood vessels in the brain and makes the haemoglobin release its oxygen less readily. Tingling, cramps and dizziness can be mistaken for the symptoms of hypoxia. **If in doubt, oxygen first.** To curb the panting, make each breath out longer or count out loud.
 * **Pulse oximeter:** Keep your saturation (SpO~2~) above **90 %**; below that threshold, turn on the oxygen and descend immediately. Check it at regular intervals and whenever in doubt. It is an aid, not a substitute: if you have symptoms, act even if the reading looks good.
 :::
