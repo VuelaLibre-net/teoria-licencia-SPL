@@ -56,10 +56,11 @@ tarjetas:
 
   - id: aerofrenos-en-espiral
     tipo: basica
-    anverso: Is getting close to the red line in a spiral dive enough to decide to open the airbrakes?
+    anverso: The spiral dive is taking you towards V_NE. Can you open the airbrakes?
     reverso: |
-      **No.** At high speed they can snap open and reduce the permissible load
-      during the pull-out. Follow the procedure and limits in your sailplane's
-      flight manual.
+      **Yes, if your AFM allows it: many sailplanes allow them fully open up
+      to V_NE.** Open them gradually and only as far as you need, because at
+      high speed the suction can pull them out abruptly. With them out, the
+      permissible load is lower.
     etiquetas: [Safety]
 

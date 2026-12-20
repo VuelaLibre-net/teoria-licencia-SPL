@@ -11,6 +11,20 @@ The English edition is a translation of the Spanish book `05-principios-vuelo`. 
 in its front matter the Spanish file it comes from (`origen`) and the commit of that file it was
 translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
+## [In progress]
+
+### Fixed
+
+* **Chapter 6, glossary and Anki** — ported from the Spanish: spin recovery starts with full
+  opposite rudder, and the ailerons are not touched during the recovery. Steps, summary,
+  glossary entry “Spin” and card `salida-de-barrena`. The spin recovery figure is marked for
+  redrawing, because its first panel is “Ailerons neutral” (#124, item 05-2). Technical change.
+* **Chapter 7 and Anki** — ported from the Spanish: the airbrakes are restored in spiral dive
+  recovery. Many sailplanes allow them fully open up to V~NE~; open them gradually and only as
+  far as you need, within the type's limit, and with them out the design load drops. Box
+  “And the airbrakes?”, summary and card `aerofrenos-en-espiral` (#124, item 05-3). Technical
+  change.
+
 ## [0.9.0] — 20 December 2026
 
 **What to reread:** all seven chapters, the glossary and the syllabus appendix. The changes are ported from the Spanish edition (December 2026 audit, issue #84).
