@@ -21,6 +21,10 @@ another in cap05, the bibliography and the acknowledgements.
 
 ### Fixed
 
+* **Figures** — the English edition now shows the same figures as the current Spanish one. Figures
+  drawn by code are regenerated with English labels; the others that had been redrawn in Spanish
+  carry Spanish labels until an English version is drawn, with their captions and descriptions
+  updated.
 * **Latest Spanish revision** — AFIL (exceptional in Spain, time limit), fin ballast, best glide
   speed label, and new figures with their descriptions.
 * **cap04, flight information** — the text called Madrid and Barcelona Information «Flight
