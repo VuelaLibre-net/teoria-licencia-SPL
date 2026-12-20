@@ -9,23 +9,23 @@ titulo: "Emergency parachutes"
 tarjetas:
   - id: plegado-y-vida-util
     tipo: basica
-    anverso: How often is a parachute repacked, and what is its service life?
+    anverso: Can a freshly packed parachute be about to reach the end of its service life?
     reverso: |
-      **Repacked and aired every 6–12 months depending on the manufacturer, by
-      a certified *rigger***, with a maximum service life of 15 or 20 years,
-      for example.
+      **Yes.** The repacking interval and the service life are different.
 
-      One packed a week ago opens much sooner than one packed a year ago: do
-      not stretch the periods.
+      Check the packing card and the limits in your equipment manual. Have
+      packing and inspection done by qualified staff.
     etiquetas: [Golden rule]
 
   - id: ajuste-del-arnes
     tipo: basica
-    anverso: How must the **harness** be adjusted?
+    anverso: How do you adjust the parachute harness, and which buckle do you open to get out of the sailplane in flight?
     reverso: |
-      **Snug to the body, leg straps tight and chest strap fastened.**
+      Fit the harness snugly and tighten the leg straps. If it has a chest
+      strap, check that it is properly fastened and leaves the handle clear.
 
-      A loose harness turns the opening jolt into an injury.
+      **Open the buckle of the sailplane's straps.** Keep the parachute
+      harness on.
 
   - id: enemigos-del-paracaidas
     tipo: basica
@@ -37,12 +37,14 @@ tarjetas:
 
   - id: por-que-150-m
     tipo: basica
-    anverso: Why is the decision to bail out taken at about **250-300 m AGL**, if getting out and opening use up 150-190 m?
+    anverso: Why does the opening height given by the manufacturer not tell you when to decide to bail out?
     reverso: |
-      **Because 150-190 m is what is used up with no margin at all: about
-      100 m to get out of the cockpit and 50-90 m to deploy the canopy.**
+      **Because first you have to get out of the cockpit, and you lose height
+      meanwhile.** The figure in the manual refers to specific opening
+      conditions.
 
-      About 150 m is already the critical threshold.
+      Follow the AFM and your parachute manual. There is no fixed wait before
+      pulling the handle.
     etiquetas: [Safety]
 
   - id: anclaje-linea-estatica

@@ -21,6 +21,10 @@ acknowledgements.
 
 ### Fixed
 
+* **cap02**: limit and ultimate load explained again, with glossary and card.
+* **cap13, emergency parachutes**: chapter and cards rewritten.
+* **cap14**: first-aid kit added to the survival kit.
+* Corrected figures, with their captions and descriptions.
 * **Bibliography** — added AIP España, Regulation (EU) No 748/2012 (Part 21), Implementing
   Regulations (EU) 2023/1770 and 2023/1771, CS-ETSO (ETSO-C23, parachutes), Royal Decree 141/2026,
   ICAO Doc 9432 and AESA's phraseology guide (A-ASA-FRAS-01). Annexes 4, 5 and 10 join the list of

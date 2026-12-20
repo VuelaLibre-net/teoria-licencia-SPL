@@ -1,6 +1,6 @@
 ---
 origen: 08-aeronave-sistemas/cap02-diseno-de-sistemas-cargas-y-tensiones.qmd
-origen-commit: 0f374aa
+origen-commit: 928bbdc
 ---
 
 # System design, loads and stresses
@@ -59,20 +59,19 @@ Not all sailplanes are designed for the same loads. The European rules distingui
 With the **airbrakes out**, the margin narrows: the structure is only designed to take between +3.5 g and −1.5 g, at any speed up to V~D~.^[CS 22.345(a).] Opening them while you pull hard on the stick, in a pull-out from a dive for example, brings you close to that reduced limit.
 
 ::: {.callout-important title="Regulation"}
-The limit manoeuvring load factors are +5.3 g / −2.65 g in the Utility category, at the manoeuvring speed, and +7.0 g / −5.0 g in the Aerobatic category.^[CS 22.337.] Unless otherwise specified, a factor of safety of 1.5 is applied to those limit loads to obtain the ultimate loads, as the next section explains.
+The limit manoeuvring load factors are +5.3 g / −2.65 g in the Utility category, at the manoeuvring speed, and +7.0 g / −5.0 g in the Aerobatic category.^[CS 22.337.]
 
 The actual limits for your aircraft are in its Flight Manual. Check them before flying a new type.
 :::
 
 ## Limit load and ultimate load
 
-Certification works with two key concepts:
+The **limit load** is the highest expected in service. The wing may flex, but when the load is removed it must **return to its shape**.^[CS 22.301(a) and 22.305(a). Up to the limit load, the controls must keep working safely even though the wing is flexing.]
 
-1. **Limit load**: the maximum load the sailplane can take without permanent deformation. Once it has been reached, the structure must return to its original shape without damage.
-2. **Ultimate load**: the limit load multiplied by the factor of safety of 1.5.^[CS 22.303.] The structure must withstand it for at least three seconds without failure, although it may be left permanently deformed.^[CS 22.305.] Failure comes when it is exceeded, not when it is reached. With a limit load of +5.3 g, the ultimate load is 5.3 × 1.5 = +7.95 g, about +8 g.
+The **ultimate load** is usually 1.5 times the limit load. The wing must withstand it **without failing**, although it may be left deformed.^[CS 22.303 and 22.305(b). In a static test, the structure must withstand the ultimate load for at least three seconds. That time is not required in dynamic tests that reproduce the actual loading conditions.]
 
 ::: {.callout-warning title="Safety"}
-Never use the factor of safety as a “manoeuvring margin”. That 1.5 is there to cover imperfections in the material or unexpected atmospheric conditions, not so that the pilot can fly outside the limits.
+The factor of safety **gives you no margin to tighten the turn further**. If the flight manual sets a limit of +5.3 g for that manoeuvre, respect it.^[In this example, the ultimate load factor is +5.3 × 1.5 = +7.95 g. The calculation does not tell you at what load the wing will break.]
 :::
 
 ## Fatigue and service life
@@ -94,6 +93,6 @@ It is closely tied to speed. V~NE~ (never-exceed speed) is certified with a safe
 * **Load factor (n)**: sailplanes are strong, not invincible. It grows with the angle of bank (2 g at 60° of bank). Utility category: +5.3 g / −2.65 g. Aerobatic category: +7 g / −5 g.
 * **Gusts and airbrakes**: the structure is designed for gusts of 15 m/s up to V~B~ and 7.5 m/s up to V~D~. With the airbrakes out, only +3.5 g / −1.5 g: no harsh pull-outs with them open.
 * **Fatigue**: glass fibre lasts a very long time, but it is inspected periodically (3,000 h, 6,000 h…) for fine cracks or delamination.
-* **Limit and ultimate load**: the limit load is the maximum without permanent deformation; the ultimate load, 1.5 times the limit load, is the one the structure withstands for at least 3 seconds without failure, although it may be left deformed. Above it comes failure. Stay well away from those values.
+* When the **limit load** is removed, the wing must return to its shape. It must withstand the **ultimate load** (generally 1.5 times the limit load) without failing, although it may be left deformed.
 * **Flutter**: a deadly self-excited vibration. V~NE~ is set with a margin against flutter, but play or imbalance in the controls can cause it even below that speed. Respecting V~NE~ is respecting your life.
 :::
