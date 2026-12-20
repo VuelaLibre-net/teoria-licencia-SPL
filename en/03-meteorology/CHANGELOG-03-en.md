@@ -22,6 +22,10 @@ points and cards in every chapter.
 
 ### Fixed
 
+* **Figures** — the English edition now shows the same figures as the current Spanish one. Figures
+  drawn by code are regenerated with English labels; the others that had been redrawn in Spanish
+  carry Spanish labels until an English version is drawn, with their captions and descriptions
+  updated.
 * **CAVOK and AIRMET, chapter 10** — CAVOK is explained condition by condition; AIRMETs are
   addressed to flights below FL150 in Spain, split the Madrid FIR into two areas and cover only the
   Islands subarea in the Canarias FIR. Summary, glossary and three cards follow.
