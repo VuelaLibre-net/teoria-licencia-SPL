@@ -109,9 +109,9 @@ make
 ```
 
 Los entregables van a:
-- `build/pdf/` — PDF (Typst).
+- `build/pdf/` — PDF (Typst), uno por asignatura y el manual completo.
 - `build/epub/` — EPUB 3.3 (imágenes raster convertidas a WebP, ancho máx. 1200 px). Validado con EPUBCheck 5.3.
-- `build/rag/` — Un Markdown por asignatura, pensado para RAG. Ver [Markdown para RAG](#markdown-para-rag).
+- `build/rag/` — Un Markdown por asignatura y otro del manual completo, pensados para RAG. Ver [Markdown para RAG](#markdown-para-rag).
 - `build/web/` — Paquetes `.web.tar.gz` para el lector de VuelaLibre.net.
 - `build/anki/` — Mazos `.apkg`, uno por asignatura. Ver [Mazos Anki](#mazos-anki).
 
@@ -204,7 +204,7 @@ El remoto se llama **`github`**, no `origin`. `git push origin …` falla.
 
 El tag no recompila: busca el run del CI que ya validó ese commit y publica sus entregables. Si el CI sigue en marcha, la release lo espera. Solo compila si no hay nada que reutilizar (ningún run para ese commit o artefactos caducados; la retención son 2 días). Si el CI falló, la release aborta.
 
-Con los 45 entregables (9 PDF, 9 EPUB, 9 RAG, 9 web, 9 Anki) crea una **release en borrador**. El manual completo no entra (se compila en local con `make completo`).
+Con los 48 entregables (10 PDF, 10 EPUB, 10 RAG, 9 web, 9 Anki) crea una **release en borrador**. Los tres formatos extra son del manual completo, que se compila con el resto gracias a `make` y también puede aislarse con `make completo`.
 
 Para terminar, a mano:
 

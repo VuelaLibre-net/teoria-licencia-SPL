@@ -41,7 +41,8 @@ LIBROS_EN = en/01-air-law-atc \
 # Fuentes para los reconocimientos y estado de revisores
 fuentes_revisores = recursos/estado-revisores.json tools/actualizar-reconocimientos.py
 
-# Por defecto, compilar toda la colección de libros (01 a 09)
+# Por defecto, compilar toda la colección de libros (01 a 09). El manual
+# completo se añade al final del Makefile, cuando sus variables ya existen.
 all: $(LIBROS)
 
 # La edición inglesa (piloto).
@@ -64,6 +65,7 @@ sufijo_completo = $(version_completo)-$(fecha_corta_completo)
 pdf_completo = $(PDF_OUT)/manual-completo-$(sufijo_completo).pdf
 epub_completo = $(EPUB_OUT)/manual-completo-$(sufijo_completo).epub
 rag_completo = $(RAG_OUT)/manual-completo-$(sufijo_completo).md
+
 
 # Los qmd propios del manual completo (fuente + los que genera consolidar) viven
 # en recursos-completo/, salvo index.qmd, que Quarto exige en la raíz como home
@@ -581,3 +583,7 @@ clean:
 		rm -rf $$libro/_book $$libro/.quarto; \
 	done
 	rm -f recursos-completo/_quarto-completo.yml recursos-completo/glosario.qmd recursos-completo/apendice-syllabus-completo.qmd recursos-completo/licencia.qmd recursos-completo/dedicatoria.qmd recursos-completo/reconocimientos.qmd recursos-completo/bibliografia.qmd _quarto.yml
+
+# El manual completo se añade a `all` al final, cuando SED_VERSION y el resto de
+# variables de las que dependen sus nombres ya están definidas.
+all: $(pdf_completo) $(epub_completo) $(rag_completo)

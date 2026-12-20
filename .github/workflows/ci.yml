@@ -323,7 +323,7 @@ jobs:
         rm -f estados.txt
         exit $errores
 
-    - name: Compilar los nueve manuales a PDF, EPUB, Markdown para RAG y HTML web
+    - name: Compilar los nueve manuales y el manual completo a PDF, EPUB, Markdown para RAG y HTML web
       # La salida se guarda para poder mirarla en el paso siguiente: Typst avisa
       # de las fuentes que no encuentra por stderr, pero NO falla por ello, así
       # que el aviso se pierde entre miles de líneas y `make` sale con 0.
@@ -792,11 +792,11 @@ jobs:
         mds=$(ls build/rag/*.md 2>/dev/null | wc -l)
         webs=$(ls build/web/*.web.tar.gz 2>/dev/null | wc -l)
         ankis=$(ls build/anki/*.apkg 2>/dev/null | wc -l)
-        # El manual completo se compila localmente por ahora. CI sólo publica y
-        # verifica los nueve libros individuales.
-        [ "$pdfs" -eq 9 ] || { echo "::error::Se esperaban 9 PDF y hay $pdfs"; errores=1; }
-        [ "$epubs" -eq 9 ] || { echo "::error::Se esperaban 9 EPUB y hay $epubs"; errores=1; }
-        [ "$mds" -eq 9 ] || { echo "::error::Se esperaban 9 Markdown para RAG y hay $mds"; errores=1; }
+        # Diez PDF, diez EPUB y diez Markdown: los nueve libros y el manual
+        # completo. El completo no tiene paquete web ni mazo Anki propio.
+        [ "$pdfs" -eq 10 ] || { echo "::error::Se esperaban 10 PDF y hay $pdfs"; errores=1; }
+        [ "$epubs" -eq 10 ] || { echo "::error::Se esperaban 10 EPUB y hay $epubs"; errores=1; }
+        [ "$mds" -eq 10 ] || { echo "::error::Se esperaban 10 Markdown para RAG y hay $mds"; errores=1; }
         [ "$webs" -eq 9 ] || { echo "::error::Se esperaban 9 paquetes web y hay $webs"; errores=1; }
         [ "$ankis" -eq 9 ] || { echo "::error::Se esperaban 9 mazos Anki y hay $ankis"; errores=1; }
 
