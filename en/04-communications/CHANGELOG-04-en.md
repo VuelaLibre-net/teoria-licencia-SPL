@@ -11,7 +11,11 @@ The English edition is a translation of the Spanish book `04-comunicaciones`. Ea
 in its front matter the Spanish file it comes from (`origen`) and the commit of that file it was
 translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
-## [In progress]
+## [0.9.0] — 20 December 2026
+
+**What to reread:** **cap02** (flight plan and radio mandatory zones), the transponder codes,
+frequencies and CAVOK in **cap02**, **cap04** and **cap07**, the FPL glossary entry and the syllabus
+appendix.
 
 ### Fixed
 

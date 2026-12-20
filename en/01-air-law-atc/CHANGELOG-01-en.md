@@ -11,7 +11,10 @@ The English edition is a translation of the Spanish book `01-derecho-aereo-atc`.
 records in its front matter the Spanish file it comes from (`origen`) and the commit of that file it
 was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
-## [In progress]
+## [0.9.0] — 20 December 2026
+
+**What to reread:** the whole of **cap13** and, in **cap04**, self-launch and TMG privileges; also the
+bibliography, the syllabus appendix and the redrawn figures.
 
 ### Fixed
 

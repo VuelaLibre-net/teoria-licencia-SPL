@@ -11,7 +11,7 @@ The English edition is a translation of the Spanish book `08-aeronave-sistemas`.
 records in its front matter the Spanish file it comes from (`origen`) and the commit of that file it
 was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
-## [In progress]
+## [0.9.0] — 20 December 2026
 
 **What to reread:** **the whole book**, which was corrected after the December 2026 audit of the
 Spanish book: above all cap02, cap04, cap06, cap09, cap10, cap13 and cap14 (new section on emergency

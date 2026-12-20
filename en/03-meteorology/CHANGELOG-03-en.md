@@ -11,7 +11,7 @@ The English edition is a translation of the Spanish book `03-meteorologia`. Each
 its front matter the Spanish file it comes from (`origen`) and the commit of that file it was
 translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
-## [In progress]
+## [0.9.0] — 20 December 2026
 
 **What to reread:** the whole book. The corrections from the audit of the Spanish edition
 (21 November 2026) have been ported: they change figures, thresholds and rules of thumb in every
