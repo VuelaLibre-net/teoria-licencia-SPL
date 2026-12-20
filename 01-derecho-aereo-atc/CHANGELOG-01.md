@@ -37,10 +37,19 @@ rompe la compilación.
 
 ## [En curso]
 
+### Corregido
+
+* **cap04 y Anki** — la formación en autolanzamiento pide al menos 5 lanzamientos en doble mando,
+  que pueden hacerse en un TMG, y 5 en solitario bajo supervisión. Para mantener el
+  autolanzamiento cuentan también los despegues en TMG, sin que eso dé atribuciones de TMG
+  (SFCL.155, letras a y c; #123). Se amplía la tarjeta `recencia-por-metodo-de-lanzamiento`.
+
 ### Maqueta y producción
 
 * **cap01, cap02, cap05 y cap08, títulos** — once títulos llevaban su propio número además del que
   pone Quarto («5.3.1 1. La jerarquía de maniobrabilidad»). Se quita el escrito a mano (#121).
+* **cap05, figura de las alturas mínimas** — pasa al final del apartado de alturas mínimas, antes
+  de las excepciones, para no dejar media página en blanco en el PDF (#125).
 
 ## [1.0.0-rc.1] — 17 de diciembre de 2026
 
