@@ -44,6 +44,15 @@ rompe la compilación.
 
 ## [En curso]
 
+### Maqueta y producción
+
+* **cap03, cap05, cap06, cap07 y apéndice del syllabus** — las citas de las 28 notas al pie
+  enlazan a la fuente: la CS-22 Amendment 3 y las Easy Access Rules for Sailplanes de EASA, el
+  Reglamento 2018/1976 (Part-SAO) en EUR-Lex, el AltMoC de AESA y el capítulo 10 del
+  *Instructor Manual* de la BGA. El texto de las notas no cambia.
+* **Bibliografía** — el enlace al capítulo 10 del *Instructor Manual* de la BGA daba 404: la BGA
+  ya no sirve el PDF desde esa dirección. Ahora lleva a la página del capítulo, que enlaza al PDF.
+
 ## [1.0.0-rc.2] — 21 de diciembre de 2026
 
 **Qué releer:** en cap06, la salida de barrena; en cap07, el recuadro «¿Y los aerofrenos?».

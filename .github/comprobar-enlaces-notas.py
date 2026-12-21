@@ -11,8 +11,10 @@ existe. Un 200 no basta: el BOE devuelve el texto entero aunque el ancla no
 exista, y el navegador lo abre por el principio sin avisar (el art. 33 del
 RD 1180/2018 es #a3-5, no #a33). Junto a cada ancla enseña el texto que la
 sigue, para comprobar a ojo que apunta al artículo citado. Un 202, 403 o 429
-es el filtro antirrobots de la fuente (EUR-Lex responde 202): cuenta como
-«no verificable», no como roto. La red no va en el CI porque esas respuestas
+es el filtro antirrobots de la fuente (EUR-Lex responde 202, la BGA 403), y
+también un 200 cuyo contenido es la página de desafío (EASA): cuenta como
+«no verificable», no como roto ni como bueno. Esas URL se comprueban a mano
+en un navegador. La red no va en el CI porque esas respuestas
 lo harían fallar sin que haya nada roto.
 
 Lee los .qmd con `quarto pandoc`, no con un grep: un enlace sólo está dentro
@@ -37,6 +39,10 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FUENTES = os.path.join(RAIZ, "tools", "fuentes.yml")
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
 NO_VERIFICABLE = {202, 403, 429}
+# Algunos filtros antirrobots responden 200 con una página de desafío en vez
+# del documento (EASA: «Client Challenge»). Contarla como buena sería dar por
+# comprobado lo que no se ha visto.
+DESAFIO = re.compile(r"<title>\s*(Client Challenge|Just a moment|Attention Required)", re.I)
 
 
 def texto(nodo):
@@ -145,8 +151,9 @@ def main():
                 paginas[base] = descarga(base)
             codigo, pagina = paginas[base]
             sitio = usadas[url][0]
-            if codigo in NO_VERIFICABLE:
-                print(f"  ?  {url}  (HTTP {codigo}: no verificable)")
+            if codigo in NO_VERIFICABLE or (codigo == 200 and DESAFIO.search(pagina[:5000])):
+                motivo = f"HTTP {codigo}" if codigo != 200 else "página de desafío antirrobots"
+                print(f"  ?  {url}  ({motivo}: no verificable)")
                 no_verificables += 1
             elif codigo != 200:
                 print(f"  ✗  {url}  (HTTP {codigo}) en {sitio[0]}, «{sitio[1]}»")

@@ -34,7 +34,62 @@
   url: https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-standardised-european-rules-air
   idioma: en
   anclas: Ninguna. Es la página índice; el PDF cambia de URL en cada revisión.
-  nota: Los AMC y GM sólo se publican en inglés.
+  nota: >-
+    Los AMC y GM sólo se publican en inglés. EASA responde 200 a los clientes
+    automáticos con una página «Client Challenge»: con --red cuenta como «no
+    verificable». Revisión de agosto de 2025, comprobada en navegador.
+
+- id: part-sao
+  nombre: Reglamento de Ejecución (UE) 2018/1976 (Part-SAO y Part-SFCL)
+  url: https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=es
+  idioma: es
+  anclas: >-
+    Ninguna, como en el SERA: la ELI abre el consolidado vigente y las
+    normas SAO.xxx y SFCL.xxx del anexo no tienen identificadores estables.
+
+- id: sailplane-rule-book
+  nombre: Easy Access Rules for Sailplanes (Sailplane Rule Book, EASA)
+  url: https://www.easa.europa.eu/en/document-library/easy-access-rules/sailplane-rule-book-easy-access-rules
+  idioma: en
+  anclas: Ninguna. Es la página índice; revisión de septiembre de 2020.
+  nota: >-
+    Recoge el Reglamento 2018/1976 con sus AMC y GM, incluido el programa de
+    instrucción (ejercicios). Como el resto de EASA, da «Client Challenge» a
+    los robots.
+
+- id: cs-22
+  nombre: CS-22 Amendment 3, Sailplanes and Powered Sailplanes (EASA)
+  url: https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3
+  idioma: en
+  anclas: Ninguna.
+  nota: >-
+    Contiene también los AMC 22.xxx (libro 2). Se enlaza la enmienda con la
+    que está escrito el libro, no la página de Easy Access Rules de la CS-22,
+    que se quedó en la Amendment 2. Comprobado en navegador en diciembre de
+    2026 que no hay Amendment 4.
+
+- id: altmoc-aesa
+  nombre: AESA, AltMoC FOR-EFT-DT01 (examen teórico SPL y BPL)
+  url: https://www.seguridadaerea.gob.es/sites/default/files/FOR-EFT-DT01_Alternative_Means_of_Compliance_Theoretical_knowledge_examination_for_SPL_BPL.pdf
+  idioma: en
+  anclas: "#page=N, la página física del PDF."
+  nota: Es la edición concreta que cita el libro (Ed.01), así que el PDF es la fuente.
+
+- id: bga-instructor-manual-10
+  nombre: BGA, Instructor Manual (2025), cap. 10, Spins and spiral dives
+  url: https://members.gliding.co.uk/library/2025-instructor-manual/10-spins-and-spiral-dives/
+  idioma: en
+  anclas: Ninguna. La página del capítulo enlaza al PDF.
+  nota: >-
+    El PDF ya no se sirve desde members.gliding.co.uk/wp-content (da 404),
+    sino desde un CDN; la página del capítulo es la URL estable. La BGA
+    responde 403 a los robots.
+
+- id: bga-full-spin-recovery
+  nombre: BGA, Full spin recovery and aircraft flight manuals (12 de marzo de 2026)
+  url: https://members.gliding.co.uk/2026/03/12/full-spin-recovery/
+  idioma: en
+  anclas: Ninguna.
 
 - id: rd-1180-2018
   nombre: Real Decreto 1180/2018 (Reglamento del aire y disposiciones operativas comunes)
