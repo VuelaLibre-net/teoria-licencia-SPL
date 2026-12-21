@@ -3,7 +3,7 @@
 **Si estudiaste con la publicación anterior**
 
 De la edición `1.0-rc.17` de [VuelaLibre](https://vuelalibre.net/libros/derecho-aereo-atc/)
-(21 de noviembre de 2026) a la `1.0.0-rc.1`.
+(21 de noviembre de 2026) a la `1.0.0-rc.2`.
 
 * **Incidentes en España (cap. 13).** Avisa sin demora a la autoridad de investigación incluso
   si el incidente no es grave. El plazo de 72 horas desde que conoces el suceso corresponde a la
@@ -12,7 +12,9 @@ De la edición `1.0-rc.17` de [VuelaLibre](https://vuelalibre.net/libros/derecho
   desde los 10.000 ft AMSL inclusive, o desde FL100 inclusive si la altitud de transición es menor.
 * **Licencia SPL (cap. 4).** El vuelo solo bajo supervisión de un FI(S) cuenta para las 5 horas
   de experiencia reciente en planeadores distintos de los motoveleros de turismo (TMG).
-  Repasa también la diferencia entre autolanzamiento y atribuciones de TMG.
+  Repasa también la diferencia entre autolanzamiento y atribuciones de TMG. Para mantener el
+  autolanzamiento cuentan también los despegues en TMG, y la instrucción en doble mando puede
+  hacerse en un TMG.
 * **Nuevos temas en los resúmenes.** Repasa el orden de prioridad en convergencia, que ahora
   incluye a los dirigibles (cap. 5), la diferencia entre altitud y nivel de transición (cap. 6)
   y las zonas P, R y D (cap. 7).
@@ -36,6 +38,11 @@ exige que la versión en curso tenga su entrada aquí**: subir la versión sin r
 rompe la compilación.
 
 ## [En curso]
+
+## [1.0.0-rc.2] — 21 de diciembre de 2026
+
+**Qué releer:** en cap04, la formación y la recencia de autolanzamiento (los despegues en TMG
+cuentan) y la tarjeta `recencia-por-metodo-de-lanzamiento`.
 
 ### Corregido
 

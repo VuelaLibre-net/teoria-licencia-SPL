@@ -3,7 +3,7 @@
 **Si estudiaste con la publicación anterior**
 
 De la edición `1.0-rc.17` de [VuelaLibre](https://vuelalibre.net/libros/factores-humanos/)
-(21 de noviembre de 2026) a la `1.0.0-rc.1`.
+(21 de noviembre de 2026) a la `1.0.0-rc.2`.
 
 * **Hiperventilación (caps. 2 y 4).** Descarta el antiguo consejo de respirar dentro de una
   bolsa. Puede agravar una hipoxia. Ante la duda, trata primero la hipoxia.
@@ -34,6 +34,11 @@ exige que la versión en curso tenga su entrada aquí**: subir la versión sin r
 rompe la compilación.
 
 ## [En curso]
+
+## [1.0.0-rc.2] — 21 de diciembre de 2026
+
+**Qué releer:** en cap02, la desorientación espacial: el recuadro de seguridad, el resumen y la
+tarjeta `ilusiones-sensoriales`.
 
 ### Corregido
 
