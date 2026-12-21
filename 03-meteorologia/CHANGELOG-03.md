@@ -39,6 +39,14 @@ rompe la compilación.
 
 ## [En curso]
 
+### Maqueta y producción
+
+* **Capítulos 6, 9 y 10 y apéndice del syllabus** — las citas de las 11 notas al pie enlazan a
+  la fuente oficial: el SERA y el Reglamento 2018/1976 (Part-SAO y Part-SFCL) en EUR-Lex, el
+  Real Decreto 1180/2018 en el BOE (al artículo 30), la sección GEN 3.5 del AIP España y el
+  AltMoC de AESA. El texto de las notas no cambia. Las fuentes admitidas están en
+  `tools/fuentes.yml`.
+
 ## [1.0.0-rc.1] — 17 de diciembre de 2026
 
 **Qué releer:** METAR, CAVOK y AIRMET en el cap10 y su resumen, la entrada AIRMET del glosario
