@@ -46,6 +46,16 @@ rompe la compilación.
 
 ## [En curso]
 
+### Maqueta y producción
+
+* **Todos los capítulos y apéndice del syllabus** — las citas de 51 de las 52 notas al pie
+  enlazan a la fuente oficial: el SERA y sus AMC y GM, los reglamentos 2023/1770, 2023/1771,
+  2017/373 y 2018/1976 en EUR-Lex, el Real Decreto 1180/2018, el Reglamento de Circulación Aérea
+  y el Código Penal (al artículo 561) en el BOE, las secciones del AIP España, las fichas de la
+  Guía VFR de ENAIRE y el AltMoC de AESA. El texto de las notas no cambia. Quedan sin enlace las
+  citas de la OACI y de la guía de fraseología de AESA, que hoy no tienen una URL oficial
+  estable. Las fuentes admitidas están en `tools/fuentes.yml`.
+
 ## [1.0.0-rc.1] — 18 de diciembre de 2026
 
 **Qué releer** · Repasa el cambio de frecuencia en cap02, CAVOK y VOLMET en cap04,

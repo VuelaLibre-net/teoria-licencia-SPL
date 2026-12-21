@@ -23,24 +23,24 @@ Añadir agua aumenta la **carga alar**, y eso desplaza la polar de velocidades h
 El sistema es sencillo de concepto, pero pide un mantenimiento cuidadoso:
 
 * **Tanques o bolsas**: en el interior de las alas, cerca del larguero. Pueden ser bolsas de goma o compartimentos estancos integrados en la estructura.
-* **Válvulas de descarga**: vacían el agua al exterior y se accionan desde la cabina. Cuando hay varios tanques, lo normal es que una sola palanca los vacíe a la vez^[Especificaciones de certificación CS-22 de EASA, AMC 22.895(a)(1).]; algunos sistemas compartimentados tienen una palanca para cada compartimento (@fig-08-cap11-lastre-agua).
+* **Válvulas de descarga**: vacían el agua al exterior y se accionan desde la cabina. Cuando hay varios tanques, lo normal es que una sola palanca los vacíe a la vez^[[Especificaciones de certificación CS-22 de EASA, AMC 22.895(a)(1)](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).]; algunos sistemas compartimentados tienen una palanca para cada compartimento (@fig-08-cap11-lastre-agua).
 * **Respiraderos**: orificios que dejan entrar aire mientras sale el agua. Si uno se bloquea, la succión puede dañar la estructura del ala.
 
 ![Palancas del sistema de lastre de agua compartimentado](imagenes/08-cap11-lastre-agua.jpg){#fig-08-cap11-lastre-agua fig-alt="Dos fotos de las dos palancas metálicas de las válvulas de lastre en un lateral de la cabina, junto a un símbolo de grifo: a la izquierda, cerradas; a la derecha, abiertas."}
 
 ## Llenado y vaciado
 
-El llenado se hace por unos orificios en el extradós del ala. Los dos planos tienen que cargar la misma cantidad de agua, para mantener la simetría lateral. Y se llena con poca presión: cada tanque, con sus mangueras y válvulas, sólo tiene que aguantar 0,20 bar^[CS 22.892.], y una manguera conectada a la red de agua da entre 2 y 4 bar, bastante para reventarlo o despegar el laminado del ala. Llena desde un depósito o como indique el AFM.
+El llenado se hace por unos orificios en el extradós del ala. Los dos planos tienen que cargar la misma cantidad de agua, para mantener la simetría lateral. Y se llena con poca presión: cada tanque, con sus mangueras y válvulas, sólo tiene que aguantar 0,20 bar^[[CS 22.892](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).], y una manguera conectada a la red de agua da entre 2 y 4 bar, bastante para reventarlo o despegar el laminado del ala. Llena desde un depósito o como indique el AFM.
 
 El vaciado en vuelo suele tardar entre 3 y 8 minutos, según el planeador. Al abrir las válvulas verás dos estelas de agua saliendo de las alas: la confirmación de que el sistema funciona.
 
 ::: {.callout-warning title="Seguridad"}
-Antes de un aterrizaje fuera de campo, vacía siempre el lastre de agua. En pista, haz lo que diga el AFM: muchos lo recomiendan y algunos lo exigen. El planeador está certificado para aterrizar a su masa máxima, agua incluida^[CS 22.473(a).], pero la toma es más rápida y la energía que hay que disipar crece con el cuadrado de la masa: de 370 a 500 kg, un 83 % más. La carrera se alarga mucho, el tren sufre, y cualquier irregularidad del terreno o un obstáculo hace mucho más daño.
+Antes de un aterrizaje fuera de campo, vacía siempre el lastre de agua. En pista, haz lo que diga el AFM: muchos lo recomiendan y algunos lo exigen. El planeador está certificado para aterrizar a su masa máxima, agua incluida^[[CS 22.473(a)](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).], pero la toma es más rápida y la energía que hay que disipar crece con el cuadrado de la masa: de 370 a 500 kg, un 83 % más. La carrera se alarga mucho, el tren sufre, y cualquier irregularidad del terreno o un obstáculo hace mucho más daño.
 :::
 
 ## Riesgos y limitaciones
 
-1. **Congelación**: no cargues agua si vas a volar por encima de la cota de congelación (0 °C). Al congelarse, el agua aumenta de volumen y puede reventar los tanques o bloquear las válvulas. Por eso los planeadores con lastre de agua llevan termómetro de aire exterior^[CS 22.1303(d).]: vigílalo y vacía antes de llegar a 0 °C. Sólo se pueden añadir anticongelantes si el AFM los permite, y sólo los que aprueba^[CS 22.897.].
+1. **Congelación**: no cargues agua si vas a volar por encima de la cota de congelación (0 °C). Al congelarse, el agua aumenta de volumen y puede reventar los tanques o bloquear las válvulas. Por eso los planeadores con lastre de agua llevan termómetro de aire exterior^[[CS 22.1303(d)](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).]: vigílalo y vacía antes de llegar a 0 °C. Sólo se pueden añadir anticongelantes si el AFM los permite, y sólo los que aprueba^[[CS 22.897](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).].
 2. **Asimetría**: si una válvula se bloquea y solo se vacía un ala, tendrás un desequilibrio lateral peligroso. Lo primero, cierra las válvulas, para que la diferencia no siga creciendo. Después vuela algo más rápido para conservar el control y prepárate para una toma con un ala «pesada»: mantenla alta todo lo que puedas durante la toma y la carrera.
 3. **Humedad**: vacía siempre los tanques después del vuelo y deja que se sequen, para evitar moho y corrosión en las válvulas.
 

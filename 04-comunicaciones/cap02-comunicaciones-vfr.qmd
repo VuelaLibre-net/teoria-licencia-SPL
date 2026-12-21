@@ -16,7 +16,7 @@ Dos cosas básicas:
 * **Qué dices**: Indicativo, posición, altitud e intención. *«…velero Eco Papa Eco, a 5 minutos al este del campo a 1.500 metros, notificaré entrando al circuito.»*
 
 ::: {.callout-note title="Airmanship"}
-**Metros y pies en España:** muchos planeadores llevan el altímetro graduado en **metros**, pero las cartas VAC, los límites de CTR/TMA y los servicios ATC y FIS en España trabajan sistemáticamente en **pies (ft)** y niveles de vuelo (FL)^[AIP España, GEN 2.1-1.]. En comunicaciones con Torre controlada o FIS expresa siempre tu altitud en **pies** —multiplica mentalmente los metros por `3,3` o lleva una tabla de conversión rápida en la pernera—. Si en un campo local de vuelo a vela operas en metros, enuncia siempre la unidad: confundir metros con pies introduce un error vertical de factor `3,28`.
+**Metros y pies en España:** muchos planeadores llevan el altímetro graduado en **metros**, pero las cartas VAC, los límites de CTR/TMA y los servicios ATC y FIS en España trabajan sistemáticamente en **pies (ft)** y niveles de vuelo (FL)^[[AIP España, GEN 2.1-1](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_2_1_es.pdf).]. En comunicaciones con Torre controlada o FIS expresa siempre tu altitud en **pies** —multiplica mentalmente los metros por `3,3` o lleva una tabla de conversión rápida en la pernera—. Si en un campo local de vuelo a vela operas en metros, enuncia siempre la unidad: confundir metros con pies introduce un error vertical de factor `3,28`.
 :::
 
 ::: {.callout-important title="Normativa"}
@@ -70,7 +70,7 @@ En campos con mucha actividad de vuelo a vela, el circuito de planeadores puede 
 :::
 
 ::: {.callout-important title="Normativa"}
-Conforme al reglamento europeo **SERA**^[Reglamento de Ejecución (UE) n.º 923/2012 (*Standardised European Rules of the Air*), SERA.3210 y SERA.3210(c)(2)(iv).], el orden de prioridad de paso —de mayor a menor— es: globos > planeadores > dirigibles > aeronaves con motor. Además, las aeronaves propulsadas mecánicamente ceden el paso a las que **remolquen otras aeronaves** u objetos (como un avión remolcador con velero). El planeador tiene prioridad sobre todo aerodino propulsado por motor y **cede el paso a los globos**. Esta prioridad aplica en vuelo y en las inmediaciones del aeródromo; nunca justifica descuidar la vigilancia visual activa.
+Conforme al reglamento europeo **SERA**^[[Reglamento de Ejecución (UE) n.º 923/2012 (*Standardised European Rules of the Air*), SERA.3210 y SERA.3210(c)(2)(iv)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).], el orden de prioridad de paso —de mayor a menor— es: globos > planeadores > dirigibles > aeronaves con motor. Además, las aeronaves propulsadas mecánicamente ceden el paso a las que **remolquen otras aeronaves** u objetos (como un avión remolcador con velero). El planeador tiene prioridad sobre todo aerodino propulsado por motor y **cede el paso a los globos**. Esta prioridad aplica en vuelo y en las inmediaciones del aeródromo; nunca justifica descuidar la vigilancia visual activa.
 :::
 
 ::: {.callout-note title="Airmanship"}
@@ -150,19 +150,19 @@ Una autorización para «entrar y alinear» o «entrar y mantener» en la pista 
 
 ### El plan de vuelo (FPL)
 
-Tienes que presentar un **plan de vuelo (FPL)** ante los servicios ATS en estos supuestos^[SERA.4001(b).]:
+Tienes que presentar un **plan de vuelo (FPL)** ante los servicios ATS en estos supuestos^[[SERA.4001(b)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).]:
 
 * Cuando vayas a recibir servicio de control: en espacio aéreo de clases C y D —la B no se usa en España— o en cualquier aeródromo controlado.
 * Cuando el vuelo cruce una frontera internacional.
 * En vuelo VFR nocturno que salga de las inmediaciones del aeródromo.
-* Cuando discurra por áreas o rutas que la autoridad designe para facilitar información de vuelo, alerta y salvamento: en España, las zonas de presentación obligatoria de plan de vuelo (FPMZ)^[AIP España, ENR 1.10, «Zonas de presentación obligatoria de plan de vuelo (FPMZ)».].
+* Cuando discurra por áreas o rutas que la autoridad designe para facilitar información de vuelo, alerta y salvamento: en España, las zonas de presentación obligatoria de plan de vuelo (FPMZ)^[[AIP España, ENR 1.10, «Zonas de presentación obligatoria de plan de vuelo (FPMZ)»](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_es.pdf).].
 
-El plazo general mínimo de presentación para vuelos controlados o transfronterizos es de **al menos 60 minutos** antes de la hora estimada fuera de calzos (EOBT)^[AIP España, ENR 1.10.]. La clase E es la excepción dentro del espacio controlado: al VFR no se le presta allí servicio de control, así que la clase por sí sola no le exige plan de vuelo, radio ni autorización. Otra cosa es que la zona sea además FPMZ (plan de vuelo), RMZ (radio, más abajo) o TMZ (transpondedor).
+El plazo general mínimo de presentación para vuelos controlados o transfronterizos es de **al menos 60 minutos** antes de la hora estimada fuera de calzos (EOBT)^[[AIP España, ENR 1.10](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_es.pdf).]. La clase E es la excepción dentro del espacio controlado: al VFR no se le presta allí servicio de control, así que la clase por sí sola no le exige plan de vuelo, radio ni autorización. Otra cosa es que la zona sea además FPMZ (plan de vuelo), RMZ (radio, más abajo) o TMZ (transpondedor).
 
 El planeador vuela casi siempre en Clase G, pero si necesitas cruzar un CTR o entrar donde te controlen, presenta el FPL con tiempo.
 
 ::: {.callout-note title="Airmanship"}
-Si surge la necesidad imprevista de entrar en espacio controlado sin plan de vuelo previo, es posible abrirlo en el aire (**AFIL**, *Airborne Flight Plan*) contactando por radio con la dependencia ATS y facilitando tipo de aeronave, posición, intenciones y tiempos estimados. El AFIL debe transmitirse **al menos 10 minutos antes** de la hora estimada de entrada en el área de control o de cruce de una aerovía o ruta con servicio de asesoramiento^[SERA.4001(d)(4); AIP España, ENR 1.10.]. Esta opción depende además de la disponibilidad del servicio y de la carga de trabajo del controlador.
+Si surge la necesidad imprevista de entrar en espacio controlado sin plan de vuelo previo, es posible abrirlo en el aire (**AFIL**, *Airborne Flight Plan*) contactando por radio con la dependencia ATS y facilitando tipo de aeronave, posición, intenciones y tiempos estimados. El AFIL debe transmitirse **al menos 10 minutos antes** de la hora estimada de entrada en el área de control o de cruce de una aerovía o ruta con servicio de asesoramiento^[[SERA.4001(d)(4)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es); [AIP España, ENR 1.10](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_es.pdf).]. Esta opción depende además de la disponibilidad del servicio y de la carga de trabajo del controlador.
 :::
 
 ::: {.callout-important title="Normativa"}
@@ -261,7 +261,7 @@ Cuando necesites cambiar de frecuencia, hay dos casos (@fig-04-cap02-cambio-frec
 * **Si estás bajo control ATC**: Pide permiso. *«Torre, EC-DPE, solicito abandonar frecuencia para pasar a operaciones de club en 123,400»*.
 * **Si estás con Información (FIS)**, basta con avisar. *«Madrid Información, EC-DPE, abandonamos su frecuencia para pasar con Fuentemilanos, 123,400. Buen día»*.
 
-¿Y si vas a Marugán? Entonces pasarías a 123,500 MHz, como en el ejemplo de la figura. Antes de salir, comprueba el canal en la ficha del campo^[ENAIRE, Guía VFR, fichas de Fuentemilanos (LEFM) y Air Marugán (LEIR).].
+¿Y si vas a Marugán? Entonces pasarías a 123,500 MHz, como en el ejemplo de la figura. Antes de salir, comprueba el canal en la ficha del campo^[ENAIRE, Guía VFR, fichas de [Fuentemilanos (LEFM)](https://guiavfr.enaire.es/contenido_GuiaVFR/AD/LE_guiaVFR_LEFM.pdf) y [Air Marugán (LEIR)](https://guiavfr.enaire.es/contenido_GuiaVFR/AD/LE_guiaVFR_LEIR.pdf).].
 
 ![Transición ordenada entre dependencias y frecuencias.](imagenes/04-cap02-cambio-frecuencia.jpg){#fig-04-cap02-cambio-frecuencia}
 
@@ -271,7 +271,7 @@ Vuelves a Fuentemilanos en clase G con el **7000**. Has hablado con Madrid Infor
 
 El *squawk* es el código de cuatro cifras con el que tu **transpondedor** responde al radar secundario. En España, si el control no te ha dado otras instrucciones, selecciona **7000 en vuelo no controlado** o **2000 en vuelo controlado** antes de entrar en cobertura. Puedes volar en VFR en ambos casos.
 
-¿Y si te habían asignado otro código? **Consérvalo** al cambiar de frecuencia. Mientras sigas en cobertura, mantén el último código asignado o seleccionado, salvo que el control te indique otra cosa^[Reglamento de Circulación Aérea, apartado 4.6.5.3.1.].
+¿Y si te habían asignado otro código? **Consérvalo** al cambiar de frecuencia. Mientras sigas en cobertura, mantén el último código asignado o seleccionado, salvo que el control te indique otra cosa^[[Reglamento de Circulación Aérea, apartado 4.6.5.3.1](https://www.boe.es/eli/es/rd/2002/01/18/57/con).].
 
 ::: {.callout-important title="Al cambiar de código"}
 Comprueba las cuatro cifras. El **7600** indica fallo de radio y el **7700**, emergencia general. En el capítulo 7 verás cuándo mantener el código que ya te ha asignado el control.

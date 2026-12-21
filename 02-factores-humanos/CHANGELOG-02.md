@@ -35,6 +35,15 @@ rompe la compilación.
 
 ## [En curso]
 
+### Maqueta y producción
+
+* **Todos los capítulos y apéndice del syllabus** — las citas de las 24 notas al pie enlazan a
+  la fuente oficial: la Part-MED (Reglamento 1178/2011), Part-SAO y Part-SFCL (2018/1976), el
+  SERA y el Reglamento 376/2014 en EUR-Lex, los AMC y GM de las Easy Access Rules de EASA (para
+  tripulaciones y para planeadores), la CS-22, la Ley 209/1964 en el BOE (al artículo 31), la
+  guía 9.2.8 de ANZCOR, el *Glider Flying Handbook* de la FAA y el AltMoC de AESA. El texto de
+  las notas no cambia. Las fuentes admitidas están en `tools/fuentes.yml`.
+
 ## [1.0.0-rc.2] — 21 de diciembre de 2026
 
 **Qué releer:** en cap02, la desorientación espacial: el recuadro de seguridad, el resumen y la

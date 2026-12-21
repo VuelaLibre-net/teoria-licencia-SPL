@@ -49,6 +49,15 @@ rompe la compilación.
 
 ## [En curso]
 
+### Maqueta y producción
+
+* **Todos los capítulos y apéndice del syllabus** — las citas de 19 de las 22 notas al pie
+  enlazan a la fuente oficial: el SERA y el Reglamento 2018/1976 (Part-SAO y Part-SFCL) en
+  EUR-Lex, la CS-22 de EASA, el Reglamento de Circulación Aérea en el BOE, las secciones ENR 1.6
+  y ENR 1.10 del AIP España y el AltMoC de AESA. El texto de las notas no cambia. Las otras tres
+  son aclaraciones de cálculo del cap04 y no citan fuente. Las fuentes admitidas están en
+  `tools/fuentes.yml`.
+
 ## [1.0.0-rc.1] — 18 de diciembre de 2026
 
 **Qué releer:** en cap04, el cálculo del viento y los ejercicios 4.3 y 4.6. En cap07, el

@@ -44,6 +44,14 @@ rompe la compilación.
 
 ## [En curso]
 
+### Maqueta y producción
+
+* **Todos los capítulos y apéndice del syllabus** — las citas de las 23 notas al pie enlazan a
+  la fuente oficial: la CS-22 y las Easy Access Rules for Sailplanes de EASA, el Reglamento
+  2018/1976 (Part-SAO), el SERA y el Reglamento 2017/373 en EUR-Lex, la sección ENR 1.10 del
+  AIP España y el AltMoC de AESA. El texto de las notas no cambia. Las fuentes admitidas están
+  en `tools/fuentes.yml`.
+
 ## [1.0.0-rc.1] — 18 de diciembre de 2026
 
 **Qué releer:** el repaso inicial y, en cap04, el recuadro de plazos, el apartado del

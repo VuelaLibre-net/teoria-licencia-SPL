@@ -40,6 +40,16 @@ rompe la compilación.
 
 ## [En curso]
 
+### Maqueta y producción
+
+* **Todos los capítulos y apéndice del syllabus** — las citas de 80 de las 86 notas al pie
+  enlazan a la fuente oficial: la CS-22 Amendment 3 y las Easy Access Rules for Sailplanes de
+  EASA, los reglamentos 2018/1976 (Part-SAO y Part-SFCL), 1321/2014 (Part-ML), 748/2012
+  (Parte 21) y 2023/1770 en EUR-Lex, el SIB 2019-07R1 de EASA y el AltMoC de AESA. El texto de
+  las notas no cambia. Quedan sin enlace la nota de cálculo del cap02 y las del cap13 que citan
+  manuales de fabricante (SPEKON, Softie) y la ETSO-C23. Las fuentes admitidas están en
+  `tools/fuentes.yml`.
+
 ## [1.0.0-rc.1] — 18 de diciembre de 2026
 
 **Qué releer** · Repasa el cap13, su figura, el pósit y las tarjetas Anki

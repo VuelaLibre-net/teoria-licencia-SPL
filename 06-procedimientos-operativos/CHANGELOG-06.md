@@ -48,6 +48,18 @@ rompe la compilación.
 
 ## [En curso]
 
+### Maqueta y producción
+
+* **Todos los capítulos y apéndice del syllabus** — las citas de 26 de las 36 notas al pie
+  enlazan a la fuente oficial: el Reglamento 2018/1976 (Part-SAO y Part-SFCL) y el SERA en
+  EUR-Lex, la CS-22 y las Easy Access Rules for Sailplanes de EASA, las AC 90-48E y 90-23G de la
+  FAA, la guía de la BGA sobre el salto tras una colisión y el AltMoC de AESA. El texto de las
+  notas no cambia. Quedan sin enlace las que citan el libro de Reichmann, el manual de vuelo
+  del *Junior* y los manuales de los paracaídas (SPEKON, Softie). Las fuentes admitidas están
+  en `tools/fuentes.yml`.
+* **Bibliografía** — la guía de la BGA *Parachuting after a mid-air collision* apunta a su
+  página en la biblioteca de la BGA; la URL antigua del PDF daba 404.
+
 ## [1.0.0-rc.1] — 18 de diciembre de 2026
 
 **Qué releer** · Repasa el cap08, incluida la figura de abandono, el pósit y las siete

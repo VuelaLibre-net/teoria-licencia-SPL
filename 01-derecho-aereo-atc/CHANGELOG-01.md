@@ -39,6 +39,16 @@ rompe la compilación.
 
 ## [En curso]
 
+### Maqueta y producción
+
+* **Todos los capítulos y apéndice del syllabus** — las citas de las notas al pie enlazan a la
+  fuente oficial: los reglamentos de la UE en su consolidado vigente de EUR-Lex (SERA, Part-SAO,
+  Part-SFCL, Part-MED, Part-ML, Parte 21…), las normas españolas en el BOE (al artículo citado
+  cuando la cita lo precisa), las secciones del AIP España, los AMC y GM de EASA y el AltMoC de
+  AESA. El texto de las notas no cambia. Quedan sin enlace las tres citas del Convenio de
+  Chicago, que no tiene hoy una URL oficial estable. Las fuentes admitidas están en
+  `tools/fuentes.yml`.
+
 ## [1.0.0-rc.2] — 21 de diciembre de 2026
 
 **Qué releer:** en cap04, la formación y la recencia de autolanzamiento (los despegues en TMG

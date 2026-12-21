@@ -42,7 +42,7 @@ La batería suele ir en la sección central del fuselaje, detrás del piloto, o 
 Concentra mucha masa en muy poco volumen, así que su fijación es un punto crítico de inspección. Una batería mal sujeta se convierte en un proyectil mortal en un aterrizaje brusco o un accidente.
 
 ::: {.callout-important title="Normativa"}
-La certificación exige que la estructura de soporte retenga cualquier masa que pueda lesionar a un ocupante si se suelta en un aterrizaje de emergencia^[Especificaciones de certificación CS-22 de EASA, CS 22.561(d).]. Tiene que aguantar las fuerzas de inercia últimas de ese aterrizaje: 15 g hacia delante, 9 g hacia abajo, 7,5 g hacia arriba y 6 g lateral^[CS 22.561(b)(1).]. No sujetes nunca la batería con gomas elásticas ni montajes improvisados: usa los soportes o cinchas aprobados por el fabricante y comprueba su firmeza en cada inspección prevuelo.
+La certificación exige que la estructura de soporte retenga cualquier masa que pueda lesionar a un ocupante si se suelta en un aterrizaje de emergencia^[[Especificaciones de certificación CS-22 de EASA, CS 22.561(d)](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).]. Tiene que aguantar las fuerzas de inercia últimas de ese aterrizaje: 15 g hacia delante, 9 g hacia abajo, 7,5 g hacia arriba y 6 g lateral^[[CS 22.561(b)(1)](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).]. No sujetes nunca la batería con gomas elásticas ni montajes improvisados: usa los soportes o cinchas aprobados por el fabricante y comprueba su firmeza en cada inspección prevuelo.
 :::
 
 ## Gestión de la energía en vuelo
@@ -59,14 +59,14 @@ Si vas a volar en nubes (con la habilitación correspondiente), no despegues sin
 
 Los motores eléctricos (FES y autolanzables eléctricos) llevan además un paquete de baterías de propulsión, mucho mayor, casi siempre de litio-ion o de polímero de litio. Esas químicas sí arden con facilidad si se dañan, se cargan mal o se calientan, y por eso tienen sus propias instrucciones de carga, de almacenamiento y de inspección en el AFM.
 
-Para la norma, la carga de esas baterías es como el combustible. Si piensas usar el motor, tienes que comprobar antes de salir que basta para completar el vuelo con seguridad^[Reglamento de Ejecución (UE) 2018/1976, anexo II (Part-SAO), SAO.OP.120(c).], y en vuelo debes vigilar a intervalos regulares que no baja de lo necesario para aterrizar con seguridad^[SAO.OP.145.]. Con un pasajero a bordo, no se recargan ni se cambian^[SAO.OP.125(b).].
+Para la norma, la carga de esas baterías es como el combustible. Si piensas usar el motor, tienes que comprobar antes de salir que basta para completar el vuelo con seguridad^[[Reglamento de Ejecución (UE) 2018/1976, anexo II (Part-SAO), SAO.OP.120(c)](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=es).], y en vuelo debes vigilar a intervalos regulares que no baja de lo necesario para aterrizar con seguridad^[[SAO.OP.145](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=es).]. Con un pasajero a bordo, no se recargan ni se cambian^[[SAO.OP.125(b)](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=es).].
 
 ## Protección del sistema: fusibles
 
 Todo el sistema eléctrico tiene que ir protegido para evitar incendios (@fig-08-cap12-sistema-electrico).
 
-* **Fusible principal**: lo más cerca posible del terminal positivo de la batería. El tramo de cable sin proteger, entre la batería y el primer fusible o el interruptor general, se limita normalmente a medio metro como mucho^[AMC 22.1365(c).]. Un valor típico en planeadores es de 5 amperios, aunque el correcto es siempre el que indique el esquema eléctrico de tu aeronave.
-* **Un fusible por equipo**: cada equipo lleva su propia protección, y ninguna puede proteger más de un circuito esencial para la seguridad del vuelo^[CS 22.1365(b).]. Así, un cortocircuito en la radio no te deja sin variómetro.
+* **Fusible principal**: lo más cerca posible del terminal positivo de la batería. El tramo de cable sin proteger, entre la batería y el primer fusible o el interruptor general, se limita normalmente a medio metro como mucho^[[AMC 22.1365(c)](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).]. Un valor típico en planeadores es de 5 amperios, aunque el correcto es siempre el que indique el esquema eléctrico de tu aeronave.
+* **Un fusible por equipo**: cada equipo lleva su propia protección, y ninguna puede proteger más de un circuito esencial para la seguridad del vuelo^[[CS 22.1365(b)](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).]. Así, un cortocircuito en la radio no te deja sin variómetro.
 * **Disyuntores (*breakers*)**: hacen lo mismo que los fusibles, pero se rearman con un botón, sin recambio. Son habituales en los motorizados y en los planeadores con mucha aviónica.
 
 ::: {.callout-tip title="Regla de oro"}

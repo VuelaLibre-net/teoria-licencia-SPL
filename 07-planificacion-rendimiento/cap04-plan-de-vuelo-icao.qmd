@@ -14,16 +14,16 @@
 
 ## ¿Cuándo es obligatorio?
 
-Según las reglas del aire europeas (SERA, *Standardised European Rules of the Air*)^[Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.4001(b).] y su aplicación en España, un planeador necesita plan de vuelo en estos casos:
+Según las reglas del aire europeas (SERA, *Standardised European Rules of the Air*)^[[Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.4001(b)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).] y su aplicación en España, un planeador necesita plan de vuelo en estos casos:
 
 * **Vuelos transfronterizos**: siempre que cruces una frontera internacional.
-* **Servicio de control**: el plan de vuelo es obligatorio para todo vuelo al que se preste servicio de control de tránsito aéreo —en España, **clases C y D**, porque la B no se usa— y cuando el origen o el destino sea un **aeródromo controlado**. Atención a la clase E: es espacio controlado, pero allí no se presta servicio de control al VFR, así que la clase por sí sola no le exige plan de vuelo, radio ni autorización. Otras cosas sí pueden exigírselos: una zona de radio obligatoria (RMZ) pide radio; una de transpondedor obligatorio (TMZ), transpondedor^[SERA.6005.]; y cualquiera de los demás casos de esta lista, plan de vuelo.
-* **Cuando lo requiera la autoridad ATS**: en zonas o rutas designadas, para facilitar los servicios de información, alerta y SAR o la coordinación con unidades militares. En España son las **zonas de presentación obligatoria de plan de vuelo (FPMZ)**: entre ellas, las FIZ de Huesca, Burgos y Córdoba en horario AFIS, y los despegues y aterrizajes en Mallorca/Son Bonet. Consulta la lista vigente antes de planificar^[AIP España, ENR 1.10, «Zonas de presentación obligatoria de plan de vuelo (FPMZ)».].
+* **Servicio de control**: el plan de vuelo es obligatorio para todo vuelo al que se preste servicio de control de tránsito aéreo —en España, **clases C y D**, porque la B no se usa— y cuando el origen o el destino sea un **aeródromo controlado**. Atención a la clase E: es espacio controlado, pero allí no se presta servicio de control al VFR, así que la clase por sí sola no le exige plan de vuelo, radio ni autorización. Otras cosas sí pueden exigírselos: una zona de radio obligatoria (RMZ) pide radio; una de transpondedor obligatorio (TMZ), transpondedor^[[SERA.6005](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).]; y cualquiera de los demás casos de esta lista, plan de vuelo.
+* **Cuando lo requiera la autoridad ATS**: en zonas o rutas designadas, para facilitar los servicios de información, alerta y SAR o la coordinación con unidades militares. En España son las **zonas de presentación obligatoria de plan de vuelo (FPMZ)**: entre ellas, las FIZ de Huesca, Burgos y Córdoba en horario AFIS, y los despegues y aterrizajes en Mallorca/Son Bonet. Consulta la lista vigente antes de planificar^[[AIP España, ENR 1.10, «Zonas de presentación obligatoria de plan de vuelo (FPMZ)»](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_es.pdf).].
 * **Vuelo VFR nocturno**: si el vuelo va a salir de las inmediaciones del aeródromo (caso excepcional en planeador).
 * **Vuelo de distancia**: no es obligatorio en espacio G (no controlado), pero sí muy recomendable: es lo que activa los servicios de alerta si no apareces.
 
 ::: {.callout-important title="Normativa"}
-Los plazos de presentación dependen de qué servicio pidas y de por dónde vayas a volar^[SERA.4001(c) y (d); AIP España, ENR 1.10, «Tiempo de presentación».]:
+Los plazos de presentación dependen de qué servicio pidas y de por dónde vayas a volar^[[SERA.4001(c) y (d)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es); [AIP España, ENR 1.10, «Tiempo de presentación»](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_es.pdf).]:
 
 * Si vas a recibir **servicio de control** o a **cruzar una frontera**, presenta el FPL al menos **60 minutos antes** de la salida, y no más de 120 horas antes. La norma deja que la autoridad fije un plazo más corto para los VFR domésticos, pero el AIP España vigente no recoge ninguno.
 * Si despegas de un **aeródromo no controlado** y solo quieres servicio de información y alerta, basta con presentarlo **antes de la salida**.
@@ -48,7 +48,7 @@ Rellenar un formulario de la OACI para un planeador tiene sus peculiaridades (@f
 
 ## Presentar el plan desde el aire (AFIL)
 
-Si sabes que vas a necesitar un plan de vuelo, preséntalo en tierra. ¿Y si tienes que cambiar de ruta una vez en el aire? En España, **en casos excepcionales**, puedes transmitir el plan por radio a una dependencia ATS. Es lo que se conoce como **AFIL** (*Air-Filed Flight Plan*)^[AIP España, ENR 1.10, presentación del plan de vuelo. Para el plazo de recepción, SERA.4001(d)(4).].
+Si sabes que vas a necesitar un plan de vuelo, preséntalo en tierra. ¿Y si tienes que cambiar de ruta una vez en el aire? En España, **en casos excepcionales**, puedes transmitir el plan por radio a una dependencia ATS. Es lo que se conoce como **AFIL** (*Air-Filed Flight Plan*)^[[AIP España, ENR 1.10, presentación del plan de vuelo](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_es.pdf). Para el plazo de recepción, [SERA.4001(d)(4)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).].
 
 1. Sintoniza el **servicio de información de vuelo (FIS)** de tu región. Fuera de Canarias lo presta el centro de control de área (ACC), con los indicativos **Madrid Información** (al sur del paralelo 39° N, **Sevilla Información**) o **Barcelona Información**; en Canarias, el centro de información de vuelo (FIC), **Canarias Información** (consulta la frecuencia del sector en el AIP de ENAIRE o en la carta de navegación; varía según la zona).
 2. En el primer contacto, identifícate e indica el tipo de aeronave (GLID), tu posición y altitud, la ruta y el destino. Di expresamente que quieres **presentar un plan de vuelo desde el aire**.
@@ -65,7 +65,7 @@ Si vuelas un motovelero de turismo (TMG) y haces la navegación a motor, las reg
 
 ## Demoras, cambios y cancelación
 
-Un plan presentado no es inamovible, pero cada cambio se comunica a la misma dependencia en la que lo presentaste^[AIP España, ENR 1.10, «Mensaje de demora (DLA)», «Mensaje de cancelación (CNL)».]:
+Un plan presentado no es inamovible, pero cada cambio se comunica a la misma dependencia en la que lo presentaste^[[AIP España, ENR 1.10, «Mensaje de demora (DLA)», «Mensaje de cancelación (CNL)»](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_es.pdf).]:
 
 * **Demora (DLA)**: si vas a salir más tarde de lo previsto. En un VFR no controlado, avisa si la demora pasa de 60 minutos sobre la hora de fuera de calzos; en uno controlado, de 30. Si no haces nada, pasado ese tiempo el plan se cancela solo.
 * **Cambio (CHG)**: para corregir otros datos, como la ruta o la autonomía; una autonomía o un número de personas a bordo que ya no son ciertos al salir son un cambio importante y hay que notificarlo. La identificación, los aeródromos de salida y destino y la fecha no se cambian así: se cancela el plan y se presenta otro.
@@ -76,7 +76,7 @@ Un plan presentado no es inamovible, pero cada cambio se comunica a la misma dep
 Un plan de vuelo abierto y no cerrado dispara una operación SAR: helicópteros y equipos de emergencia movilizados. Si es por un olvido, además del bochorno, las multas son severas.
 
 * **Cómo cerrar**: llama a la oficina ARO (oficina de notificación ATS), avisa a la torre de control por radio antes de aterrizar o usa una aplicación oficial como ICARO de ENAIRE.
-* **Cuándo**: lo antes posible después de aterrizar, y por el medio más rápido que tengas. Si sabes que en el destino no habrá forma de comunicar, transmite el aviso por radio justo antes de aterrizar^[SERA.4020.]. No hay plazo de cortesía: si 30 minutos después de tu hora estimada de llegada nadie sabe de ti, los servicios de tránsito aéreo declaran la fase de incertidumbre y avisan al centro de salvamento^[Reglamento de Ejecución (UE) 2017/373, anexo IV, ATS.TR.405(a)(1)(ii).]. Si aterrizas en un campo sin cobertura, avisa a alguien del club o busca un teléfono cuanto antes.
+* **Cuándo**: lo antes posible después de aterrizar, y por el medio más rápido que tengas. Si sabes que en el destino no habrá forma de comunicar, transmite el aviso por radio justo antes de aterrizar^[[SERA.4020](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).]. No hay plazo de cortesía: si 30 minutos después de tu hora estimada de llegada nadie sabe de ti, los servicios de tránsito aéreo declaran la fase de incertidumbre y avisan al centro de salvamento^[[Reglamento de Ejecución (UE) 2017/373, anexo IV, ATS.TR.405(a)(1)(ii)](https://eur-lex.europa.eu/eli/reg_impl/2017/373?locale=es).]. Si aterrizas en un campo sin cobertura, avisa a alguien del club o busca un teléfono cuanto antes.
 * **Qué decir**: el aviso de llegada lleva cinco datos: identificación, aeródromo de salida, destino previsto (sólo si has aterrizado en otro sitio), lugar de llegada y hora de llegada. En un aeródromo con servicio ATS no hace falta si la torre te ha visto aterrizar.
 
 ::: {.callout-warning title="Seguridad"}

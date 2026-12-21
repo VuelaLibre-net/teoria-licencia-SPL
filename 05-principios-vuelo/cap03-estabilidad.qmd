@@ -30,7 +30,7 @@ Según cómo evolucionen esas oscilaciones en el tiempo, hay tres comportamiento
 
 Tres modos de oscilación merecen atención especial en un planeador:
 
-* **Oscilación de corto periodo:** un cabeceo rápido, de uno o dos segundos, tras una ráfaga o un golpe de palanca. La certificación exige que esté fuertemente amortiguada^[Especificaciones de certificación CS-22 de EASA, CS 22.181.], así que se apaga casi enseguida.
+* **Oscilación de corto periodo:** un cabeceo rápido, de uno o dos segundos, tras una ráfaga o un golpe de palanca. La certificación exige que esté fuertemente amortiguada^[[Especificaciones de certificación CS-22 de EASA, CS 22.181](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).], así que se apaga casi enseguida.
 * **Modo fugoide:** una oscilación longitudinal lenta y de gran periodo (de unos 10 a 15 segundos a las velocidades habituales de un planeador). El planeador sube y baja intercambiando altitud y velocidad en ciclos suaves. Su amortiguamiento es débil, pero el ciclo es tan lento que lo corriges sin darte cuenta con los pequeños ajustes de palanca de siempre; solo aflora si sueltas los mandos un buen rato.
 * **Tendencia espiral:** una inestabilidad dinámica lateral. La mayoría de los planeadores son estáticamente estables en alabeo, pero dinámicamente tienden a una ligera **divergencia espiral**: si se les abandona con un pequeño ángulo de inclinación, el alabeo crece lentamente hasta convertirse en una espiral descendente. Nace del reparto entre dos estabilidades: una direccional fuerte, porque la deriva alinea el morro con el giro, y una lateral moderada, porque el diedro no basta para levantar el ala baja. Si el reparto fuese el contrario, con mucha estabilidad lateral y poca direccional, aparecería el **balanceo holandés**: una oscilación combinada de alabeo y guiñada, de un lado a otro. Por la tendencia espiral, vigila siempre la actitud lateral, sobre todo en nube o cuando pierdes las referencias visuales del horizonte.
 
@@ -50,7 +50,7 @@ El límite de verdad es el **punto neutro**: la posición del CG en la que el co
 * **CG demasiado atrasado:** es el caso peligroso. Si el CG queda por detrás de los límites permitidos, el planeador se vuelve inestable: ante cualquier perturbación el morro tiende a subir de forma descontrolada. Y hay algo peor: si la pérdida degenera en barrena, el CG atrasado tiende a aplanarla, y una barrena plana deja a los mandos sin autoridad para romperla.
 
 ::: {.callout-important title="Normativa"}
-La Part-SAO establece que el piloto al mando deberá^[Reglamento de Ejecución (UE) 2018/1976 (Part-SAO), SAO.GEN.130(d)(4).] «iniciar un vuelo únicamente tras cerciorarse de que […​] la masa del planeador y la ubicación de su centro de gravedad permiten efectuar el vuelo dentro de los límites definidos por el manual de vuelo de la aeronave (AFM)».
+La Part-SAO establece que el piloto al mando deberá^[[Reglamento de Ejecución (UE) 2018/1976 (Part-SAO), SAO.GEN.130(d)(4)](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=es).] «iniciar un vuelo únicamente tras cerciorarse de que […​] la masa del planeador y la ubicación de su centro de gravedad permiten efectuar el vuelo dentro de los límites definidos por el manual de vuelo de la aeronave (AFM)».
 :::
 
 ## Estabilidad lateral: el efecto diedro
