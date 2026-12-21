@@ -246,6 +246,14 @@ jobs:
       # fuera de Math es una fórmula rota.
       run: python3 .github/comprobar-tex.py
 
+    - name: Comprobar que las notas al pie enlazan sólo a fuentes registradas
+      # Una nota puede enlazar su cita a la fuente oficial, y la URL tiene que
+      # estar en tools/fuentes.yml: la versión vigente y estable, no un
+      # consolidado con fecha ni una copia. Sin red: comprobar que la página y
+      # el ancla existen se hace a mano con --red, porque EUR-Lex responde 202
+      # a los robots y el CI fallaría sin que hubiera nada roto.
+      run: python3 .github/comprobar-enlaces-notas.py
+
     - name: Comprobar que los CHANGELOG no parten sus listas
       # Una línea en blanco entre dos viñetas convierte la lista en «loose» y
       # Markdown la renderiza separada, como si la viñeta fuera de otra sección.

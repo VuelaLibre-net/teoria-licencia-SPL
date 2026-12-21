@@ -27,13 +27,27 @@ import sys
 
 CONSULTA = """
 
+// El texto de la nota, sin la estructura: con repr(), una nota que enlaza
+// su cita se enseñaba como «sequence(link(dest: …».
+#let plano(c) = {
+  if type(c) == str { c }
+  else if c.has("text") { c.text }
+  else if c.has("children") { c.children.map(plano).sum(default: "") }
+  else if c.has("body") { plano(c.body) }
+  else if c.func() == [ ].func() { " " }
+  else { "" }
+}
+
 #context {
   let malas = query(footnote.entry).filter(e => e.location().page() < e.note.location().page())
-  [#metadata(malas.map(e => (
-    llamada: e.note.location().page(),
-    nota: e.location().page(),
-    texto: repr(e.note.body).clusters().slice(0, calc.min(70, repr(e.note.body).clusters().len())).join(),
-  ))) <comprobar-notas-pie>]
+  [#metadata(malas.map(e => {
+    let t = plano(e.note.body).clusters()
+    (
+      llamada: e.note.location().page(),
+      nota: e.location().page(),
+      texto: t.slice(0, calc.min(70, t.len())).join(default: ""),
+    )
+  })) <comprobar-notas-pie>]
 }
 """
 

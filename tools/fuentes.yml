@@ -1,0 +1,45 @@
+# Fuentes oficiales a las que pueden enlazar las notas al pie de los libros.
+#
+# Una nota enlaza la propia cita, sin añadir texto:
+#
+#   ^[[Real Decreto 1180/2018, art. 33](https://www.boe.es/eli/es/rd/2018/09/21/1180/con#a3-5).]
+#
+# La URL de cada enlace, sin el ancla (#...), tiene que estar aquí: así no se
+# cuelan enlaces a copias no oficiales ni versiones fechadas que se quedan
+# viejas. Lo vigila .github/comprobar-enlaces-notas.py; con --red, además,
+# descarga cada página y comprueba que el ancla existe.
+#
+# Criterios:
+# - La URL estable de la versión vigente (ELI cuando la hay), no la de un
+#   consolidado con fecha ni la de un PDF que cambia en cada revisión.
+# - Ancla sólo si la fuente da identificadores estables. Un 200 no basta: el
+#   BOE devuelve la página entera aunque el ancla no exista (el art. 33 del
+#   RD 1180/2018 es #a3-5, no #a33).
+# - Una norma derogada no se enlaza.
+
+- id: sera
+  nombre: Reglamento de Ejecución (UE) n.º 923/2012 (SERA)
+  url: https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es
+  idioma: es
+  anclas: >-
+    Ninguna. Es la ELI de la versión actualizada: abre el consolidado vigente.
+    Las normas SERA.xxxx del anexo llevan identificadores generados (UUID) que
+    no son estables; el lector las busca en la página.
+  nota: >-
+    EUR-Lex responde 202 a los clientes automáticos (filtro antirrobots): con
+    --red cuenta como «no verificable», no como roto.
+
+- id: amc-gm-sera
+  nombre: AMC y GM del SERA (Easy Access Rules de EASA)
+  url: https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-standardised-european-rules-air
+  idioma: en
+  anclas: Ninguna. Es la página índice; el PDF cambia de URL en cada revisión.
+  nota: Los AMC y GM sólo se publican en inglés.
+
+- id: rd-1180-2018
+  nombre: Real Decreto 1180/2018 (Reglamento del aire y disposiciones operativas comunes)
+  url: https://www.boe.es/eli/es/rd/2018/09/21/1180/con
+  idioma: es
+  anclas: >-
+    Las del texto consolidado del BOE (#aN-M), que no siguen el número del
+    artículo: hay que buscarlas en la página. Art. 33 = #a3-5.

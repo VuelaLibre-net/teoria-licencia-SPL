@@ -39,6 +39,13 @@ rompe la compilación.
 
 ## [En curso]
 
+### Maqueta y producción
+
+* **cap05** — las citas de las notas al pie enlazan a la fuente oficial: el SERA vigente en
+  EUR-Lex, sus AMC en EASA y el Real Decreto 1180/2018 en el BOE, este último al artículo 33. El
+  texto de las notas no cambia. Es el piloto para el resto de la colección; las fuentes admitidas
+  están en `tools/fuentes.yml`.
+
 ## [1.0.0-rc.2] — 21 de diciembre de 2026
 
 **Qué releer:** en cap04, la formación y la recencia de autolanzamiento (los despegues en TMG
