@@ -3,7 +3,7 @@
 **Si estudiaste con la publicación anterior**
 
 De la edición `1.0-rc.11` de [VuelaLibre](https://vuelalibre.net/libros/principios-vuelo/)
-(21 de noviembre de 2026) a la `1.0.0-rc.1`.
+(21 de noviembre de 2026) a la `1.0.0-rc.2`.
 
 * **Barrena (cap. 6).** En la salida estándar, pisa a fondo el pedal contrario y adelanta
   progresivamente la palanca **sin tocar los alerones**. **Centra los pedales al cesar la
@@ -43,6 +43,12 @@ exige que la versión en curso tenga su entrada aquí**: subir la versión sin r
 rompe la compilación.
 
 ## [En curso]
+
+## [1.0.0-rc.2] — 21 de diciembre de 2026
+
+**Qué releer:** en cap06, la salida de barrena; en cap07, el recuadro «¿Y los aerofrenos?».
+Repasa también los dos resúmenes, la entrada «Barrena» del glosario y las tarjetas
+`salida-de-barrena` y `aerofrenos-en-espiral`.
 
 ### Corregido
 
