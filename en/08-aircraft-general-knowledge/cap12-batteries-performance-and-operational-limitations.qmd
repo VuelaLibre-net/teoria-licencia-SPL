@@ -47,7 +47,7 @@ The battery is usually carried in the centre section of the fuselage, behind the
 It packs a lot of mass into a very small space, so the way it is secured is a critical inspection point. A badly secured battery becomes a deadly projectile in a heavy landing or an accident.
 
 ::: {.callout-important title="Regulation"}
-Certification requires the supporting structure to restrain any item of mass that could injure an occupant if it came loose in an emergency landing.^[EASA Certification Specifications CS-22, CS 22.561(d).] It has to withstand the ultimate inertia forces of that landing: 15 g forward, 9 g downward, 7.5 g upward and 6 g sideward.^[CS 22.561(b)(1).] Never secure the battery with bungee cords or improvised mountings: use the brackets or straps approved by the manufacturer and check that they are firm at every pre-flight inspection.
+Certification requires the supporting structure to restrain any item of mass that could injure an occupant if it came loose in an emergency landing.^[[EASA Certification Specifications CS-22, CS 22.561(d)](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).] It has to withstand the ultimate inertia forces of that landing: 15 g forward, 9 g downward, 7.5 g upward and 6 g sideward.^[[CS 22.561(b)(1)](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).] Never secure the battery with bungee cords or improvised mountings: use the brackets or straps approved by the manufacturer and check that they are firm at every pre-flight inspection.
 :::
 
 ## Managing energy in flight
@@ -64,14 +64,14 @@ If you are going to fly in cloud (with the relevant rating), do not take off wit
 
 Electric motors (FES and electric self-launchers) also carry a propulsion battery pack, much bigger, almost always lithium-ion or lithium polymer. Those chemistries do catch fire easily if they are damaged, badly charged or overheated, and that is why the AFM has its own instructions for charging, storing and inspecting them.
 
-For the rules, the charge in those batteries is like fuel. If you intend to use the motor, you must check before departure that there is enough to complete the flight safely,^[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO), SAO.OP.120(c).] and in flight you must check at regular intervals that it does not fall below what you need to land safely.^[SAO.OP.145.] With a passenger on board, they are not recharged or changed.^[SAO.OP.125(b).]
+For the rules, the charge in those batteries is like fuel. If you intend to use the motor, you must check before departure that there is enough to complete the flight safely,^[[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO), SAO.OP.120(c)](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=en).] and in flight you must check at regular intervals that it does not fall below what you need to land safely.^[[SAO.OP.145](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=en).] With a passenger on board, they are not recharged or changed.^[[SAO.OP.125(b)](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=en).]
 
 ## Protecting the system: fuses
 
 The whole electrical system has to be protected to prevent fires (@fig-08-cap12-sistema-electrico).
 
-* **Main fuse**: as close as possible to the positive terminal of the battery. The unprotected length of cable, between the battery and the first fuse or the master switch, is normally limited to half a metre at most.^[AMC 22.1365(c).] A typical value in sailplanes is 5 amperes, although the correct one is always the one on your aircraft's wiring diagram.
-* **One fuse per item of equipment**: each item has its own protection, and none may protect more than one circuit essential to flight safety.^[CS 22.1365(b).] That way, a short circuit in the radio does not leave you without a variometer.
+* **Main fuse**: as close as possible to the positive terminal of the battery. The unprotected length of cable, between the battery and the first fuse or the master switch, is normally limited to half a metre at most.^[[AMC 22.1365(c)](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).] A typical value in sailplanes is 5 amperes, although the correct one is always the one on your aircraft's wiring diagram.
+* **One fuse per item of equipment**: each item has its own protection, and none may protect more than one circuit essential to flight safety.^[[CS 22.1365(b)](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).] That way, a short circuit in the radio does not leave you without a variometer.
 * **Circuit breakers**: they do the same job as fuses, but they are reset with a button, with no spare needed. They are common on powered sailplanes and on sailplanes with a lot of avionics.
 
 ::: {.callout-tip title="Golden rule"}

@@ -58,7 +58,7 @@ The face of the airspeed indicator carries colour markings that sum up the sailp
 :::
 
 ::: {.arco-verde}
-**Green arc**: normal operating range, from 1.1 times the stalling speed at maximum mass, with the flaps neutral and the undercarriage retracted, up to **V~RA~**, the rough-air speed.^[EASA Certification Specifications CS-22, CS 22.1545.] Do not confuse it with the manoeuvring speed (V~A~): that is a structural limit that is not marked on the dial (it is covered in **Book 5 — Principles of Flight**, chapter 5).
+**Green arc**: normal operating range, from 1.1 times the stalling speed at maximum mass, with the flaps neutral and the undercarriage retracted, up to **V~RA~**, the rough-air speed.^[[EASA Certification Specifications CS-22, CS 22.1545](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).] Do not confuse it with the manoeuvring speed (V~A~): that is a structural limit that is not marked on the dial (it is covered in **Book 5 — Principles of Flight**, chapter 5).
 :::
 
 ::: {.arco-amarillo}
@@ -69,7 +69,7 @@ The face of the airspeed indicator carries colour markings that sum up the sailp
 **Red radial line**: V~NE~, the never-exceed speed. An absolute limit, not a target.
 :::
 
-The **yellow triangle** found on many sailplanes is not an arc but a separate mark: the **minimum** approach speed recommended by the manufacturer, at maximum mass without water ballast. It is a floor, not a fixed speed: with wind, gusts, wind gradient or water in the wings, approach faster. Powered sailplanes also have a **blue radial line**: V~Y~, the best rate-of-climb speed under power.^[CS 22.1545(e) and (f).]
+The **yellow triangle** found on many sailplanes is not an arc but a separate mark: the **minimum** approach speed recommended by the manufacturer, at maximum mass without water ballast. It is a floor, not a fixed speed: with wind, gusts, wind gradient or water in the wings, approach faster. Powered sailplanes also have a **blue radial line**: V~Y~, the best rate-of-climb speed under power.^[[CS 22.1545(e) and (f)](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).]
 
 ![ADI2 digital airspeed indicator: besides airspeed, it shows altitude, outside air temperature and vertical speed.](imagenes/08-cap06-8-6-4-2-anemometro.png){#fig-08-cap06-8-6-4-2-anemometro fig-alt="Round digital indicator with the speed scale in km/h and its colour arcs: green, yellow and a red mark near 140, with a yellow triangle near 100. In the centre, the altitude, the outside air temperature and the vertical speed."}
 
@@ -80,15 +80,15 @@ These markings are backed up by the aerotow and winch launch speeds given on the
 Not every instrument on the panel is compulsory. The European rules set a minimum that depends on the type of flight, and require more instruments the worse the visibility conditions.
 
 ::: {.callout-important title="Regulation"}
-Every sailplane must have a means of measuring and displaying the time (in hours and minutes), pressure altitude and indicated airspeed. Powered sailplanes must also have magnetic heading.^[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO), SAO.IDE.105(a).]
+Every sailplane must have a means of measuring and displaying the time (in hours and minutes), pressure altitude and indicated airspeed. Powered sailplanes must also have magnetic heading.^[[Commission Implementing Regulation (EU) 2018/1976, Annex II (Part-SAO), SAO.IDE.105(a)](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=en).]
 
-Vertical speed, attitude or turn and slip, and magnetic heading are added in three cases:^[SAO.IDE.105(b).]
+Vertical speed, attitude or turn and slip, and magnetic heading are added in three cases:^[[SAO.IDE.105(b)](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=en).]
 
 * when you cannot maintain the desired flight path without reference to an additional instrument (for example, with no natural horizon in sight);
 * when you fly in cloud;
 * when you fly at night.
 
-At night you also need anti-collision, navigation and landing lights; lighting for the essential instruments and equipment, supplied from the sailplane's electrical system; and an independent torch for the pilot-in-command and for each crew member.^[SAO.IDE.110.]
+At night you also need anti-collision, navigation and landing lights; lighting for the essential instruments and equipment, supplied from the sailplane's electrical system; and an independent torch for the pilot-in-command and for each crew member.^[[SAO.IDE.110](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=en).]
 :::
 
 ## Total energy (TE) variometer
@@ -103,13 +103,13 @@ Modern electronic variometers add audio signals (beeps) that let you centre the 
 
 ## Avionics: communication and safety
 
-* **VHF radio**: how you coordinate at the airfield and with air traffic control. When the sailplane has to carry a radio, it must be able to tune channels spaced at 8.33 kHz^[Commission Implementing Regulation (EU) 2023/1770, AUR.COM.3005.] and use the emergency frequency, 121.5 MHz.^[AMC1 SAO.IDE.130.] Keep transmissions short to save the battery. Radio technique and regulations are in **Book 4 — Communications**, chapters 3 and 7.
-* **Transponder**: it replies to secondary radar interrogations: it receives them on 1,030 MHz and replies on 1,090 MHz. A Mode S transponder also sends the aircraft's identification and its pressure altitude. It makes the sailplane visible to controllers' radars and to the anti-collision systems (TCAS) of airliners. It is compulsory in transponder mandatory zones (TMZ).^[SAO.IDE.135 and GM1 SAO.IDE.135.]
+* **VHF radio**: how you coordinate at the airfield and with air traffic control. When the sailplane has to carry a radio, it must be able to tune channels spaced at 8.33 kHz^[[Commission Implementing Regulation (EU) 2023/1770, AUR.COM.3005](https://eur-lex.europa.eu/eli/reg_impl/2023/1770?locale=en).] and use the emergency frequency, 121.5 MHz.^[[AMC1 SAO.IDE.130](https://www.easa.europa.eu/en/document-library/easy-access-rules/sailplane-rule-book-easy-access-rules).] Keep transmissions short to save the battery. Radio technique and regulations are in **Book 4 — Communications**, chapters 3 and 7.
+* **Transponder**: it replies to secondary radar interrogations: it receives them on 1,030 MHz and replies on 1,090 MHz. A Mode S transponder also sends the aircraft's identification and its pressure altitude. It makes the sailplane visible to controllers' radars and to the anti-collision systems (TCAS) of airliners. It is compulsory in transponder mandatory zones (TMZ).^[[SAO.IDE.135](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=en) and [GM1 SAO.IDE.135](https://www.easa.europa.eu/en/document-library/easy-access-rules/sailplane-rule-book-easy-access-rules).]
 * **FLARM**: the anti-collision system built for gliding. It transmits its position and flight path on the licence-free 868 MHz band and warns of other sailplanes nearby and of possible collision courses, with visual and audio alerts (@fig-08-cap06-4-2-ver-y-evitar). But it only sees aircraft with compatible equipment: many aeroplanes and helicopters do not show up, air traffic control does not receive it, and a badly placed antenna, screened by the carbon of the fuselage, leaves it blind in some direction. It is an aid to lookout, never a substitute for looking outside; its limits are covered in **Book 6 — Operational Procedures**, chapter 6.
 
 ![FLARM detecting another sailplane below, “at eleven o'clock”](imagenes/08-cap06-4-2-ver-y-evitar.png){#fig-08-cap06-4-2-ver-y-evitar fig-alt="Photo from the cockpit of a sailplane in flight, with another sailplane circled in red below and to the left. An enlargement shows the FLARM display, with its status lights and an eight-point rose pointing to the traffic below at eleven o'clock."}
 
-Some sailplanes also carry a magnetic compass (powered sailplanes always do). Once installed, its deviation must not exceed 10° in level flight (15° with the radio transmitting or the engine running), and if it exceeds 5° on any heading, there must be a card next to it with the deviations at intervals of no more than 30°.^[CS 22.1327(b) and CS 22.1547.] And, as the cheapest and most reliable “instrument” of all, there is the yaw string taped to the canopy, which shows a sideslip better than any needle. Magnetism and the use of the compass are covered in **Book 9 — Navigation**, chapter 2; the yaw string in **Book 5 — Principles of Flight**, chapter 4.
+Some sailplanes also carry a magnetic compass (powered sailplanes always do). Once installed, its deviation must not exceed 10° in level flight (15° with the radio transmitting or the engine running), and if it exceeds 5° on any heading, there must be a card next to it with the deviations at intervals of no more than 30°.^[[CS 22.1327(b) and CS 22.1547](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).] And, as the cheapest and most reliable “instrument” of all, there is the yaw string taped to the canopy, which shows a sideslip better than any needle. Magnetism and the use of the compass are covered in **Book 9 — Navigation**, chapter 2; the yaw string in **Book 5 — Principles of Flight**, chapter 4.
 
 ::: {.postit}
 **Chapter summary: instruments**

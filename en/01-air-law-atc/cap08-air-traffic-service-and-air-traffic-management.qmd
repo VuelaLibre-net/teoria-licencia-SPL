@@ -18,7 +18,7 @@ origen-commit: 06a636e
 
 ## What is ATS for?
 
-The Air Traffic Services (**ATS**) do more than “watch”. Under SERA,^[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.7001.] their tasks are to prevent collisions (between aircraft and, on the manoeuvring area, with obstructions), to expedite and maintain an orderly flow of traffic, to provide advice and information useful for safety, and to notify and assist in emergencies.
+The Air Traffic Services (**ATS**) do more than “watch”. Under SERA,^[[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.7001](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] their tasks are to prevent collisions (between aircraft and, on the manoeuvring area, with obstructions), to expedite and maintain an orderly flow of traffic, to provide advice and information useful for safety, and to notify and assist in emergencies.
 
 For that, ATS is split into three very different services, and it makes all the difference to know which one you are getting at any given moment.
 
@@ -26,7 +26,7 @@ For that, ATS is split into three very different services, and it makes all the 
 
 The top tier. Its main task is to **separate** aircraft.
 
-Air traffic controllers (ATCOs) provide it, and they give you **clearances** and **instructions**, as well as traffic information. Whom they separate you from depends on the airspace class: in class C, VFR traffic is only separated from IFR; in class D it is separated from nobody, and you separate yourself from other VFR traffic. And in any class, avoiding a collision remains the responsibility of the pilot-in-command.^[SERA.3201.]
+Air traffic controllers (ATCOs) provide it, and they give you **clearances** and **instructions**, as well as traffic information. Whom they separate you from depends on the airspace class: in class C, VFR traffic is only separated from IFR; in class D it is separated from nobody, and you separate yourself from other VFR traffic. And in any class, avoiding a collision remains the responsibility of the pilot-in-command.^[[SERA.3201](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).]
 
 It is organised into three units, one for each phase of flight (@fig-01-cap08-dependencias-atc):
 
@@ -34,7 +34,7 @@ It is organised into three units, one for each phase of flight (@fig-01-cap08-de
 2. **Approach** (APP): controls arrivals to and departures from the airport area.
 3. **Area Control Centre** (ACC): controls flights en route.
 
-In Spain, the ACC also provides the en-route flight information service (in the Canary Islands, outside controlled airspace, the flight information centre, FIC, does it). And some uncontrolled aerodromes have an **AFIS** (aerodrome flight information service), with its flight information zone (**FIZ**): you must establish radio contact when entering a FIZ and report your position and intentions, but the AFIS officer gives you information and alerting; they neither clear you nor separate you.^[AIP España, GEN 3.3.]
+In Spain, the ACC also provides the en-route flight information service (in the Canary Islands, outside controlled airspace, the flight information centre, FIC, does it). And some uncontrolled aerodromes have an **AFIS** (aerodrome flight information service), with its flight information zone (**FIZ**): you must establish radio contact when entering a FIZ and report your position and intentions, but the AFIS officer gives you information and alerting; they neither clear you nor separate you.^[[AIP España, GEN 3.3](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_3_3_en.pdf).]
 
 ![Structure of ATC units.](imagenes/01-cap08-dependencias-atc.jpg){#fig-01-cap08-dependencias-atc}
 
@@ -62,7 +62,7 @@ This is the one that comes looking for you. It is activated when there is an eme
 2. **ALERFA (alert phase)**: concern grows. It is declared, for example, if after the uncertainty phase there is still no news of the aircraft; if, having been cleared to land, it has not landed 5 minutes after the estimated time and contact has not been re-established; or if its operating efficiency is known to be impaired, though not to the extent that a forced landing is likely.
 3. **DETRESFA (distress phase)**: there is reasonable certainty that the aircraft and its occupants are threatened by grave and imminent danger or require immediate assistance; for example, because it is known to have made, or to be about to make, a forced landing. If a distress call (*MAYDAY*) is received or an accident is confirmed, **DETRESFA is declared directly**, without going through INCERFA or ALERFA first. The rescue assets are sent out: SAR helicopters and aircraft.
 
-From the first phase, the air traffic services unit informs the rescue coordination centre (RCC), which does not wait for the alert phase to start work.^[Commission Implementing Regulation (EU) 2017/373, ATS.TR.405.]
+From the first phase, the air traffic services unit informs the rescue coordination centre (RCC), which does not wait for the alert phase to start work.^[[Commission Implementing Regulation (EU) 2017/373, ATS.TR.405](https://eur-lex.europa.eu/eli/reg_impl/2017/373?locale=en).]
 
 ![Emergency phases of the alerting service.](imagenes/01-cap08-fases-emergencia.png){#fig-01-cap08-fases-emergencia width="100%"}
 

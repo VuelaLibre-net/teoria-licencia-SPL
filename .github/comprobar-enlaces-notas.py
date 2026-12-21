@@ -120,6 +120,8 @@ def main():
     with open(FUENTES, encoding="utf-8") as f:
         fuentes = yaml.safe_load(f)
     permitidas = {fuente["url"]: fuente for fuente in fuentes if not fuente.get("prefijo")}
+    # `en`: la misma fuente en inglés, para la edición inglesa.
+    permitidas.update({fuente["en"]: fuente for fuente in fuentes if fuente.get("en")})
     # Una fuente con `prefijo: true` admite cualquier URL que empiece por la
     # suya: el AIP publica cada sección en su propia URL fija.
     prefijos = [fuente["url"] for fuente in fuentes if fuente.get("prefijo")]

@@ -17,7 +17,7 @@ It is a voice recording (usually synthetic) that plays in a continuous loop on i
 * Current **weather conditions**: wind, visibility, cloud, temperature, dew point and QNH.
 * **Operational information**: works on taxiways, wind shear warnings or bird activity.
 
-Each broadcast carries a letter of the phonetic alphabet as its **information code** (“Information Bravo” (*Información Bravo*), for example). When the conditions or the runway in use change significantly, the broadcast moves on to the next letter (“Information Charlie”, *Información Charlie*). In Spain, **ATIS and VOLMET broadcasts are transmitted in English**,^[AIP España, GEN 3.4, § 3.4.] so it pays to be familiar with their spoken structure:
+Each broadcast carries a letter of the phonetic alphabet as its **information code** (“Information Bravo” (*Información Bravo*), for example). When the conditions or the runway in use change significantly, the broadcast moves on to the next letter (“Information Charlie”, *Información Charlie*). In Spain, **ATIS and VOLMET broadcasts are transmitted in English**,^[[AIP España, GEN 3.4, § 3.4](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_3_4_en.pdf).] so it pays to be familiar with their spoken structure:
 
 > “Jerez information Bravo, time one one three zero. Runway in use zero two. Wind zero four zero degrees, one zero knots. Visibility one zero kilometres. Clouds few at four thousand five hundred feet. Temperature two two, dew point one zero. QNH one zero one eight. Advise on initial contact you have information Bravo.”
 
@@ -83,7 +83,7 @@ When you work out your final glide or the crosswind component, you need to know 
 
 ### SIGMET and AIRMET
 
-VOLMET tells you what the weather is like at the airports it covers. And what if there is turbulence over the mountains you are going to cross? In Spain, VOLMET broadcasts METARs with QNH and TREND. To find out which en-route warnings are in force, check the current **SIGMETs** and **AIRMETs** in AEMET's meteorological information before you set off^[AIP España, GEN 3.5, sections 7 and 8.].
+VOLMET tells you what the weather is like at the airports it covers. And what if there is turbulence over the mountains you are going to cross? In Spain, VOLMET broadcasts METARs with QNH and TREND. To find out which en-route warnings are in force, check the current **SIGMETs** and **AIRMETs** in AEMET's meteorological information before you set off^[[AIP España, GEN 3.5, sections 7 and 8](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_3_5_en.pdf).].
 
 * **SIGMET** (**Significant Meteorological Information**): a warning issued by meteorological watch offices for severe en-route phenomena (thunderstorms, severe icing, severe turbulence, volcanic ash). It covers large areas and is valid for up to 4 hours (6 h for volcanic ash and tropical cyclones).
 * **AIRMET** (**Airmen's Meteorological Information**): a less severe warning, aimed especially at low-level and general aviation. It covers moderate phenomena (moderate turbulence, moderate icing, reduced visibility) that do not reach the SIGMET threshold.
@@ -94,7 +94,7 @@ Look at the area, levels and validity times of the warning. Suppose an AIRMET fo
 
 The **AIREP** (**Air-Report**) is the report that you, as pilot, transmit to FIS or ATC when you meet hazardous weather en route that had not been forecast.
 
-If you run into severe turbulence, icing, a thunderstorm, hail or strong mountain waves, you make a special AIREP with your position, time and altitude,^[Commission Implementing Regulation (EU) No 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.12005 and Appendix 5.] so that ATC can warn other traffic in the area:
+If you run into severe turbulence, icing, a thunderstorm, hail or strong mountain waves, you make a special AIREP with your position, time and altitude,^[[Commission Implementing Regulation (EU) No 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.12005 and Appendix 5](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] so that ATC can warn other traffic in the area:
 
 *Example of a special AIREP by radio:*
 

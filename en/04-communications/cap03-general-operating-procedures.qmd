@@ -21,7 +21,7 @@ The initial call always goes in this order:
 *Example of a first call at a controlled aerodrome:*
 — “Sabadell Tower, Delta Kilo India Alfa Victor, holding point runway one two, ready for departure.” (*Sabadell Torre, Delta Kilo India Alfa Victor, en punto de espera pista uno dos, listo para salida.*)
 
-The controller replies. From the second exchange onwards you may abbreviate the callsign to the **first character of the registration followed by at least the last two characters**,^[Commission Implementing Regulation (EU) No 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.14050(b)(1).] just as you saw in chapter 1, but only if the ground station has done so first.
+The controller replies. From the second exchange onwards you may abbreviate the callsign to the **first character of the registration followed by at least the last two characters**,^[[Commission Implementing Regulation (EU) No 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.14050(b)(1)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] just as you saw in chapter 1, but only if the ground station has done so first.
 
 When you **read back** an instruction, the callsign goes at the end (without repeating the wind):
 
@@ -90,7 +90,7 @@ On cross-country flights in a glider, update your position with FIS whenever you
 
 ## Corrections, repetitions and termination of communications
 
-In real flight you will occasionally slip up while speaking or lose part of a message to interference. The SERA Regulation sets out the exact phrases to resolve this cleanly:^[SERA.14075(b)–(c).]
+In real flight you will occasionally slip up while speaking or lose part of a message to interference. The SERA Regulation sets out the exact phrases to resolve this cleanly:^[[SERA.14075(b)–(c)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).]
 
 * **Correcting an error on the fly:** if you make a mistake during a transmission, say **“Correction”** (*Corrección*), repeat the last correct group or phrase and continue with the correct version. If it is clearer to start again, use **“Correction, I say again…”** (*Corrección, repito…*).
 * **Requesting a partial repetition:** when only part of a longer message was missed, do not ask for the whole transmission again: say **“Say again all before…”**, **“Say again all after…”** or **“Say again between… and…”** (*Repita todo lo anterior a… / todo lo posterior a… / entre… y…*).
@@ -131,7 +131,7 @@ The cure is simple: **a visual check after every transmission** (@fig-04-cap03-l
 
 Not all messages are equal. ICAO sets a clear order of priority so that the most urgent always gets through first:
 
-1. **DISTRESS messages (MAYDAY)**: absolute priority. They indicate that the aircraft or the people on board are in grave and imminent danger (fire, structural failure, extreme medical emergency) and need immediate help. If you hear a Mayday, keep quiet. Total silence on that frequency, unless the aircraft in distress calls you or you are in a position to relay its call to a distant tower. The official phrase for imposing silence^[SERA.14095(b)(3)(i).] is **“STOP TRANSMITTING — MAYDAY”** (*«CESE DE TRANSMITIR — MAYDAY»*).
+1. **DISTRESS messages (MAYDAY)**: absolute priority. They indicate that the aircraft or the people on board are in grave and imminent danger (fire, structural failure, extreme medical emergency) and need immediate help. If you hear a Mayday, keep quiet. Total silence on that frequency, unless the aircraft in distress calls you or you are in a position to relay its call to a distant tower. The official phrase for imposing silence^[[SERA.14095(b)(3)(i)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] is **“STOP TRANSMITTING — MAYDAY”** (*«CESE DE TRANSMITIR — MAYDAY»*).
 2. **URGENCY messages (PAN PAN)**: second priority. There is a serious problem (a failing engine in a motor glider that is still flying, a critical loss of position, a passenger taken ill with no immediate threat to life) but no rescue is needed at that very second. They take priority over ordinary traffic and require others not to interfere, though without the total silence imposed by a Mayday.
 3. **Direction-finding communications (VDF)**: requests for a magnetic heading or bearing (QDM or QDR requests).
 4. **Flight safety messages**: ATC traffic warnings, separation and urgent weather information (SIGMET/AIRMET).
@@ -139,7 +139,7 @@ Not all messages are equal. ICAO sets a clear order of priority so that the most
 6. **Flight regularity communications**: closing a flight plan, position confirmations and operational coordination.
 
 ::: {.callout-important title="Regulation"}
-The malicious or false transmission of emergency signals (Mayday / Pan Pan) is no joke: in Spain, if it causes the rescue services to be mobilised, it is a criminal offence punishable by imprisonment or a fine,^[Código Penal (Spanish Criminal Code), Article 561.] quite apart from the real operational risk it creates by diverting emergency resources. Use them only when the real situation demands it.
+The malicious or false transmission of emergency signals (Mayday / Pan Pan) is no joke: in Spain, if it causes the rescue services to be mobilised, it is a criminal offence punishable by imprisonment or a fine,^[[Código Penal (Spanish Criminal Code), Article 561](https://www.boe.es/eli/es/lo/1995/11/23/10/con#a561).] quite apart from the real operational risk it creates by diverting emergency resources. Use them only when the real situation demands it.
 :::
 
 ## Microphone technique
@@ -166,7 +166,7 @@ Aeronautical VHF radios operate in the **117.975 MHz to 137.000 MHz** band, with
 
 ### Mandatory 8.33 kHz spacing
 
-The technical details and regulations on VHF channel spacing are covered in chapter 7. As a practical rule for operations: check that your equipment is **8.33 kHz compliant** before you fly, because a 25 kHz radio cannot tune most of today's European ATC frequencies.^[Commission Implementing Regulation (EU) 2023/1770, AUR.COM.3001–3005; detailed in chapter 7.] In practice, compliance is shown by the **ETSO-2C169a** marking (or its current revision **ETSO-2C169b**), the EASA European technical standard that certifies a VHF radio for 8.33 kHz channel spacing.
+The technical details and regulations on VHF channel spacing are covered in chapter 7. As a practical rule for operations: check that your equipment is **8.33 kHz compliant** before you fly, because a 25 kHz radio cannot tune most of today's European ATC frequencies.^[[Commission Implementing Regulation (EU) 2023/1770, AUR.COM.3001–3005](https://eur-lex.europa.eu/eli/reg_impl/2023/1770?locale=en); detailed in chapter 7.] In practice, compliance is shown by the **ETSO-2C169a** marking (or its current revision **ETSO-2C169b**), the EASA European technical standard that certifies a VHF radio for 8.33 kHz channel spacing.
 
 ### Operating procedure exercises
 

@@ -35,12 +35,12 @@ For decades, the aviation VHF spectrum was divided into channels 25 kHz apart. T
 
 The answer was to cut the spacing from 25 kHz to **8.33 kHz**, which tripled the number of channels in the same slice of the spectrum.
 
-Current European rules require **8.33 kHz**-capable radios.^[Commission Implementing Regulation (EU) 2023/1770, Annex I, AUR.COM.3001–3005 (repealed Regulation (EU) No 1079/2012 on 5 October 2023).] In Spain, the general VFR exemption expired on **1 January 2023**:^[AIP España, ENR 1.8-1.] since then VFR flights must carry radios compatible with **8.33 kHz**, just as IFR flights did earlier.
+Current European rules require **8.33 kHz**-capable radios.^[[Commission Implementing Regulation (EU) 2023/1770, Annex I, AUR.COM.3001–3005](https://eur-lex.europa.eu/eli/reg_impl/2023/1770?locale=en) (repealed Regulation (EU) No 1079/2012 on 5 October 2023).] In Spain, the general VFR exemption expired on **1 January 2023**:^[[AIP España, ENR 1.8-1](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_8_en.pdf).] since then VFR flights must carry radios compatible with **8.33 kHz**, just as IFR flights did earlier.
 
 ::: {.callout-important title="Regulation"}
 If your glider has an old 25 kHz radio (the kind that only shows dials ending in .000, .025, .050 or .075), the general rule in Europe is that it is no longer enough: to work with modern ATC units you need equipment capable of tuning to 8.33 kHz spacing.
 
-There is one exception in Spain: **AIP España** maintains **national 25 kHz sub-bands for air-to-air and air-to-ground communications until 31 December 2028** (`122.000–123.050`, `123.150–123.675` and `129.700–130.875 MHz`), except for frequencies used at public-use aerodromes and heliports.^[AIP España, ENR 1.8-2 and AD 1.3-1; exemptions notified to the Commission under Implementing Regulations (EU) 2023/1770 and 2023/1771.] With that legal caveat noted, the practical advice is straightforward: fit an 8.33 kHz radio without hesitation, because without one you will not be able to talk to most ATC units.
+There is one exception in Spain: **AIP España** maintains **national 25 kHz sub-bands for air-to-air and air-to-ground communications until 31 December 2028** (`122.000–123.050`, `123.150–123.675` and `129.700–130.875 MHz`), except for frequencies used at public-use aerodromes and heliports.^[[AIP España, ENR 1.8-2](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_8_en.pdf) and [AD 1.3-1](https://aip.enaire.es/AIP/contenido_AIP/AD/LE_AD_1_3_en.pdf); exemptions notified to the Commission under Implementing Regulations (EU) [2023/1770](https://eur-lex.europa.eu/eli/reg_impl/2023/1770?locale=en) and [2023/1771](https://eur-lex.europa.eu/eli/reg_impl/2023/1771/oj?locale=en).] With that legal caveat noted, the practical advice is straightforward: fit an 8.33 kHz radio without hesitation, because without one you will not be able to talk to most ATC units.
 :::
 
 ## Squelch: the noise gate
@@ -73,7 +73,7 @@ In high mountains, prepare for this with two measures:
 
 ## Common frequencies in sport aviation
 
-You leave Fuentemilanos and you are going to land at Marugán. If you leave the radio on 123.400 MHz, you may go on hearing the Fuentemilanos traffic and miss the calls from those already in the circuit at Marugán, on 123.500 MHz. Before you set off, note down the channel of every aerodrome you are going to use^[ENAIRE, VFR Guide, sheets for Fuentemilanos (LEFM) and Air Marugán (LEIR).].
+You leave Fuentemilanos and you are going to land at Marugán. If you leave the radio on 123.400 MHz, you may go on hearing the Fuentemilanos traffic and miss the calls from those already in the circuit at Marugán, on 123.500 MHz. Before you set off, note down the channel of every aerodrome you are going to use^[ENAIRE, VFR Guide, sheets for [Fuentemilanos (LEFM)](https://guiavfr.enaire.es/contenido_GuiaVFR/AD/LE_guiaVFR_LEFM.pdf) and [Air Marugán (LEIR)](https://guiavfr.enaire.es/contenido_GuiaVFR/AD/LE_guiaVFR_LEIR.pdf).].
 
 | Frequency (MHz) | Typical use | Scope and note |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ You leave Fuentemilanos and you are going to land at Marugán. If you leave the 
 | **123.500** | Self-announce at specific aerodromes | For example, Air Marugán. Check the assignment in the VFR Guide or on the aerodrome's VAC. |
 : Reference VHF frequencies for the glider pilot
 
-The **regional FIS** frequencies in Spain (Madrid, Barcelona, Sevilla, Palma de Mallorca, Gran Canaria) vary by sector and altitude. They are published in AIP España (GEN 3.3) and on the ICAO 1:500,000 aeronautical charts. Every aerodrome with a tower, AFIS or its own frequency publishes its channel in the **VFR Guide** or **VAC**. Apart from `121.500 MHz`, the frequencies in the table above fall within the national sub-bands of AIP España,^[AIP España, ENR 1.8-2.] but many are locally assigned to specific aerodromes: always check the VFR Guide before transmitting.
+The **regional FIS** frequencies in Spain (Madrid, Barcelona, Sevilla, Palma de Mallorca, Gran Canaria) vary by sector and altitude. They are published in AIP España (GEN 3.3) and on the ICAO 1:500,000 aeronautical charts. Every aerodrome with a tower, AFIS or its own frequency publishes its channel in the **VFR Guide** or **VAC**. Apart from `121.500 MHz`, the frequencies in the table above fall within the national sub-bands of AIP España,^[[AIP España, ENR 1.8-2](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_8_en.pdf).] but many are locally assigned to specific aerodromes: always check the VFR Guide before transmitting.
 
 ::: {.callout-note title="Airmanship"}
 With 8.33 kHz spacing, charts and radios show **channels**, not exact frequencies: you will see dials ending in .005, .010, .015… and sometimes a “C” suffix. It is not a tuning error; it is the channel name, which does not match the actual frequency. Tune the channel exactly as it appears on the chart.
@@ -97,15 +97,15 @@ Before every cross-country flight, write down the FIS frequencies for the sector
 
 ## The transponder: secondary identification in flight
 
-The **transponder** (*XPDR*) replies to the secondary radar with a four-digit code (*squawk*). If the controller asks you to “*Squawk ident*”, press **IDENT** so that your return stands out on their screen. Use it only when asked^[SERA.13001(b).].
+The **transponder** (*XPDR*) replies to the secondary radar with a four-digit code (*squawk*). If the controller asks you to “*Squawk ident*”, press **IDENT** so that your return stands out on their screen. Use it only when asked^[[SERA.13001(b)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).].
 
 ### Which code do I select?
 
 In Spain, before you enter secondary radar coverage, check whether control has assigned you a code. If you have had no instructions, select **7000 on an uncontrolled flight** or **2000 on a controlled flight**. Remember that you may also fly VFR under control, for example when crossing a class D zone with a clearance.
 
-While you remain in coverage, **keep the last code** you were assigned or selected, unless control tells you otherwise^[Reglamento de Circulación Aérea (Spanish Air Traffic Regulations), section 4.6.5.3.1. AIP España, ENR 1.6, section 2.1, gives the same codes for entering the Madrid, Barcelona and Canarias FIRs/UIRs. If you fly in another country, check its AIP and SERA.13005(b).].
+While you remain in coverage, **keep the last code** you were assigned or selected, unless control tells you otherwise^[[Reglamento de Circulación Aérea (Spanish Air Traffic Regulations), section 4.6.5.3.1](https://www.boe.es/eli/es/rd/2002/01/18/57/con). AIP España, ENR 1.6, section 2.1, gives the same codes for entering the Madrid, Barcelona and Canarias FIRs/UIRs. If you fly in another country, check its AIP and SERA.13005(b).].
 
-There are three special codes^[SERA.13005(a). In an emergency, if control has already assigned you a code, keep it unless you have specific reasons to prefer 7700. In a case of unlawful interference, try to select 7500 or, if circumstances make it advisable, 7700.].
+There are three special codes^[[SERA.13005(a)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en). In an emergency, if control has already assigned you a code, keep it unless you have specific reasons to prefer 7700. In a case of unlawful interference, try to select 7500 or, if circumstances make it advisable, 7700.].
 
 * **7700** for a general emergency.
 * **7600** for a radio failure.
@@ -113,13 +113,13 @@ There are three special codes^[SERA.13005(a). In an emergency, if control has al
 
 ### Where is it mandatory?
 
-In Spain, unless the Directorate General of Civil Aviation (DGAC) has granted you an exemption, you must carry and use the transponder in three cases^[AIP España, ENR 1.6, section 2.1, and SERA.6005(b). The obligation is independent of the airspace class.].
+In Spain, unless the Directorate General of Civil Aviation (DGAC) has granted you an exemption, you must carry and use the transponder in three cases^[[AIP España, ENR 1.6, section 2.1](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_6_en.pdf), and [SERA.6005(b)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en). The obligation is independent of the airspace class.].
 
 * At **FL145 or above** in the Madrid, Barcelona and Canarias FIRs/UIRs.
 * At any level in the **TMAs** of Madrid, Zaragoza, Sevilla, Barcelona, Palma de Mallorca, Valencia (including their delegated airspace) and Canarias.
 * In **TMZs** (*Transponder Mandatory Zones*). You can look them up on chart ENR 6.11 of AIP España.
 
-And outside those areas? If your glider carries a serviceable transponder, **keep it switched on for the whole flight**, in ALT mode if it reports altitude. If the electrical supply is insufficient, you may switch it off only outside the mandatory areas^[SERA.13001(a) and (c) and SERA.13010(a). Keep transmitting pressure altitude unless control tells you otherwise.].
+And outside those areas? If your glider carries a serviceable transponder, **keep it switched on for the whole flight**, in ALT mode if it reports altitude. If the electrical supply is insufficient, you may switch it off only outside the mandatory areas^[[SERA.13001(a) and (c) and SERA.13010(a)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en). Keep transmitting pressure altitude unless control tells you otherwise.].
 
 ::: {.postit}
 **Chapter summary: principles of VHF propagation**

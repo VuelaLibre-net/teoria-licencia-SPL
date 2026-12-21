@@ -11,6 +11,18 @@ The English edition is a translation of the Spanish book `02-factores-humanos`. 
 records in its front matter the Spanish file it comes from (`origen`) and the commit of that file it
 was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
+## [In progress]
+
+### Layout and production
+
+* **All chapters and the syllabus appendix** — the citations in all 24 footnotes now link to the
+  official source: Part-MED, Part-SAO, Part-SFCL, SERA and Regulation 376/2014, the EASA Easy Access
+  Rules (Aircrew and Sailplanes), CS-22, Ley 209/1964 (Article 31), ANZCOR guideline 9.2.8, the FAA
+  *Glider Flying Handbook* and the AESA AltMoC. The wording of the notes is unchanged. EU
+  regulations open their current text in English on EUR-Lex; Spanish legislation links to the BOE in
+  Spanish, as there is no official translation. The accepted sources are listed in
+  `tools/fuentes.yml`.
+
 ## [0.9.1] — 21 December 2026
 
 **What to reread:** in **cap02**, spatial disorientation: the safety box, the summary and the card

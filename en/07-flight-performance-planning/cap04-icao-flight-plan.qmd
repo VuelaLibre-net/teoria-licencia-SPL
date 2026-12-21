@@ -19,16 +19,16 @@ origen-commit: 6bb9a58
 
 ## When is it mandatory?
 
-Under the European rules of the air (SERA, *Standardised European Rules of the Air*)^[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.4001(b).] and their application in Spain, a glider needs a flight plan in these cases:
+Under the European rules of the air (SERA, *Standardised European Rules of the Air*)^[[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.4001(b)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] and their application in Spain, a glider needs a flight plan in these cases:
 
 * **Cross-border flights**: whenever you cross an international border.
-* **Air traffic control service**: a flight plan is mandatory for any flight provided with an air traffic control service (in Spain, **classes C and D**, since class B is not used) and when the departure or destination is a **controlled aerodrome**. Note class E: it is controlled airspace, but VFR traffic is not provided with a control service there, so the class on its own requires no flight plan, no radio and no clearance. Other things may require them: a radio mandatory zone (RMZ) requires a radio; a transponder mandatory zone (TMZ), a transponder;^[SERA.6005.] and any of the other cases on this list, a flight plan.
-* **When required by the ATS authority**: in designated areas or along designated routes, to facilitate information, alerting and SAR services or coordination with military units. In Spain these are the **flight plan mandatory zones (FPMZ)**: among them, the FIZs of Huesca, Burgos and Córdoba during AFIS hours, and departures and arrivals at Mallorca/Son Bonet. Check the current list before planning.^[AIP España, ENR 1.10, “Flight plan mandatory zones (FPMZ)”.]
+* **Air traffic control service**: a flight plan is mandatory for any flight provided with an air traffic control service (in Spain, **classes C and D**, since class B is not used) and when the departure or destination is a **controlled aerodrome**. Note class E: it is controlled airspace, but VFR traffic is not provided with a control service there, so the class on its own requires no flight plan, no radio and no clearance. Other things may require them: a radio mandatory zone (RMZ) requires a radio; a transponder mandatory zone (TMZ), a transponder;^[[SERA.6005](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] and any of the other cases on this list, a flight plan.
+* **When required by the ATS authority**: in designated areas or along designated routes, to facilitate information, alerting and SAR services or coordination with military units. In Spain these are the **flight plan mandatory zones (FPMZ)**: among them, the FIZs of Huesca, Burgos and Córdoba during AFIS hours, and departures and arrivals at Mallorca/Son Bonet. Check the current list before planning.^[[AIP España, ENR 1.10, “Flight plan mandatory zones (FPMZ)”](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_en.pdf).]
 * **Night VFR flight**: if the flight will leave the vicinity of the aerodrome (an exceptional case in a glider).
 * **Cross-country flight**: not mandatory in class G (uncontrolled) airspace, but highly recommended: it is what triggers the alerting services if you do not turn up.
 
 ::: {.callout-important title="Regulation"}
-The filing times depend on which service you request and where you are going to fly:^[SERA.4001(c) and (d); AIP España, ENR 1.10, “Filing time”.]
+The filing times depend on which service you request and where you are going to fly:^[[SERA.4001(c) and (d)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en); [AIP España, ENR 1.10, “Filing time”](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_en.pdf).]
 
 * If you are going to receive an **air traffic control service** or **cross a border**, file the FPL at least **60 minutes before** departure, and no more than 120 hours before. The rules let the authority set a shorter time for domestic VFR flights, but the current AIP España does not include one.
 * If you take off from an **uncontrolled aerodrome** and only want flight information and alerting services, filing it **before departure** is enough.
@@ -53,7 +53,7 @@ Filling in an ICAO form for a glider has its quirks (@fig-07-cap04-fpl-casillas)
 
 ## Filing the plan from the air (AFIL)
 
-If you know you are going to need a flight plan, file it on the ground. And what if you have to change your route once airborne? In Spain, **in exceptional cases**, you can transmit the plan by radio to an ATS unit. This is what is known as **AFIL** (*Air-Filed Flight Plan*)^[AIP España, ENR 1.10, flight plan submission. For the time of receipt, SERA.4001(d)(4).].
+If you know you are going to need a flight plan, file it on the ground. And what if you have to change your route once airborne? In Spain, **in exceptional cases**, you can transmit the plan by radio to an ATS unit. This is what is known as **AFIL** (*Air-Filed Flight Plan*)^[[AIP España, ENR 1.10, flight plan submission](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_en.pdf). For the time of receipt, [SERA.4001(d)(4)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).].
 
 1. Tune in to the **flight information service (FIS)** for your region. Outside the Canary Islands it is provided by the area control centre (ACC), with the callsigns **Madrid Information** (south of latitude 39° N, **Sevilla Information**) or **Barcelona Information**; in the Canary Islands, by the flight information centre (FIC), **Canarias Information** (check the sector frequency in ENAIRE's AIP or on the navigation chart; it varies by area).
 2. On first contact, identify yourself and give your aircraft type (GLID), your position and altitude, your route and destination. Say expressly that you want to **file a flight plan from the air**.
@@ -70,7 +70,7 @@ If you fly a touring motor glider (TMG) and fly the cross-country under power, t
 
 ## Delays, changes and cancellation
 
-A filed plan is not set in stone, but every change is reported to the same unit where you filed it:^[AIP España, ENR 1.10, “Delay message (DLA)”, “Cancellation message (CNL)”.]
+A filed plan is not set in stone, but every change is reported to the same unit where you filed it:^[[AIP España, ENR 1.10, “Delay message (DLA)”, “Cancellation message (CNL)”](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_en.pdf).]
 
 * **Delay (DLA)**: if you are going to depart later than planned. On an uncontrolled VFR flight, report it if the delay exceeds 60 minutes beyond the off-block time; on a controlled one, 30. If you do nothing, after that time the plan is cancelled automatically.
 * **Change (CHG)**: to correct other data, such as the route or the endurance; an endurance or a number of persons on board that is no longer true at departure is a significant change and must be reported. The identification, the departure and destination aerodromes and the date are not changed this way: the plan is cancelled and a new one is filed.
@@ -81,7 +81,7 @@ A filed plan is not set in stone, but every change is reported to the same unit 
 A flight plan that is opened and never closed triggers a SAR operation: helicopters and emergency teams mobilised. If you simply forgot, expect a heavy fine on top of the embarrassment.
 
 * **How to close it**: call the ARO (ATS reporting office), tell the control tower by radio before landing, or use an official app such as ENAIRE's ICARO.
-* **When**: as soon as possible after landing, and by the quickest means you have. If you know there will be no way to communicate at the destination, transmit the report by radio just before landing.^[SERA.4020.] There is no grace period: if 30 minutes after your estimated time of arrival nobody has heard from you, the air traffic services declare the uncertainty phase and notify the rescue coordination centre.^[Commission Implementing Regulation (EU) 2017/373, Annex IV, ATS.TR.405(a)(1)(ii).] If you land in a field with no coverage, let someone at the club know or find a phone as soon as possible.
+* **When**: as soon as possible after landing, and by the quickest means you have. If you know there will be no way to communicate at the destination, transmit the report by radio just before landing.^[[SERA.4020](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] There is no grace period: if 30 minutes after your estimated time of arrival nobody has heard from you, the air traffic services declare the uncertainty phase and notify the rescue coordination centre.^[[Commission Implementing Regulation (EU) 2017/373, Annex IV, ATS.TR.405(a)(1)(ii)](https://eur-lex.europa.eu/eli/reg_impl/2017/373?locale=en).] If you land in a field with no coverage, let someone at the club know or find a phone as soon as possible.
 * **What to say**: the arrival report has five items: identification, departure aerodrome, intended destination (only if you have landed somewhere else), place of arrival and time of arrival. At an aerodrome with an ATS unit it is not needed if the tower has seen you land.
 
 ::: {.callout-warning title="Safety"}

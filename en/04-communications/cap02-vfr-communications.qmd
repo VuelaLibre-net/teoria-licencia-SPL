@@ -21,7 +21,7 @@ The basics:
 * **What you say**: callsign, position, altitude and intention. “…glider Echo Papa Echo, 5 minutes east of the field at 1,500 metres, will report joining the circuit.” (*…velero Eco Papa Eco, a 5 minutos al este del campo a 1.500 metros, notificaré entrando al circuito.*)
 
 ::: {.callout-note title="Airmanship"}
-**Metres and feet in Spain:** many gliders have altimeters calibrated in **metres**, but VAC charts, CTR/TMA limits and ATC/FIS units in Spain work consistently in **feet (ft)** and flight levels (FL).^[AIP España, GEN 2.1-1.] When talking to a controlled Tower or FIS, always state your altitude in **feet** —multiply metres mentally by `3.3`, or keep a quick conversion table on your kneeboard. If you operate in metres at a local gliding site, state the unit explicitly: confusing metres and feet introduces a vertical error of a factor of `3.28`.
+**Metres and feet in Spain:** many gliders have altimeters calibrated in **metres**, but VAC charts, CTR/TMA limits and ATC/FIS units in Spain work consistently in **feet (ft)** and flight levels (FL).^[[AIP España, GEN 2.1-1](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_2_1_en.pdf).] When talking to a controlled Tower or FIS, always state your altitude in **feet** —multiply metres mentally by `3.3`, or keep a quick conversion table on your kneeboard. If you operate in metres at a local gliding site, state the unit explicitly: confusing metres and feet introduces a vertical error of a factor of `3.28`.
 :::
 
 ::: {.callout-important title="Regulation"}
@@ -75,7 +75,7 @@ At fields with a lot of gliding activity, the glider circuit may be flown on one
 :::
 
 ::: {.callout-important title="Regulation"}
-Under the European **SERA** Regulation,^[Commission Implementing Regulation (EU) No 923/2012 (*Standardised European Rules of the Air*), SERA.3210 and SERA.3210(c)(2)(iv).] the order of right of way, from highest to lowest, is: balloons > gliders > airships > power-driven aircraft. In addition, power-driven aircraft must give way to aircraft **towing other aircraft** or objects (such as a tug towing a glider). A glider has priority over every power-driven heavier-than-air aircraft and **gives way to balloons**. This priority applies in flight and around the aerodrome; it never justifies relaxing your active lookout.
+Under the European **SERA** Regulation,^[[Commission Implementing Regulation (EU) No 923/2012 (*Standardised European Rules of the Air*), SERA.3210 and SERA.3210(c)(2)(iv)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] the order of right of way, from highest to lowest, is: balloons > gliders > airships > power-driven aircraft. In addition, power-driven aircraft must give way to aircraft **towing other aircraft** or objects (such as a tug towing a glider). A glider has priority over every power-driven heavier-than-air aircraft and **gives way to balloons**. This priority applies in flight and around the aerodrome; it never justifies relaxing your active lookout.
 :::
 
 ::: {.callout-note title="Airmanship"}
@@ -155,19 +155,19 @@ A clearance to “line up” or “line up and wait” on the active runway **ne
 
 ### The flight plan (FPL)
 
-You must file a **flight plan (FPL)** with the relevant ATS units in these cases:^[SERA.4001(b).]
+You must file a **flight plan (FPL)** with the relevant ATS units in these cases:^[[SERA.4001(b)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).]
 
 * When you are to be provided with an air traffic control service: in class C and D airspace —class B is not used in Spain— or at any controlled aerodrome.
 * When crossing an international border.
 * At night VFR, when leaving the vicinity of the aerodrome.
-* When flying within areas or along routes designated by the authority to facilitate flight information, alerting and search and rescue: in Spain, the flight plan mandatory zones (FPMZ).^[AIP España, ENR 1.10, “Zonas de presentación obligatoria de plan de vuelo (FPMZ)”.]
+* When flying within areas or along routes designated by the authority to facilitate flight information, alerting and search and rescue: in Spain, the flight plan mandatory zones (FPMZ).^[[AIP España, ENR 1.10, “Zonas de presentación obligatoria de plan de vuelo (FPMZ)”](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_en.pdf).]
 
-The general minimum deadline for controlled or cross-border flights is **at least 60 minutes** before estimated off-block time (EOBT).^[AIP España, ENR 1.10.] Class E is the exception within controlled airspace: VFR flights receive no control service there, so the class on its own requires no flight plan, radio or clearance. It is another matter if the area is also an FPMZ (flight plan), an RMZ (radio, see below) or a TMZ (transponder).
+The general minimum deadline for controlled or cross-border flights is **at least 60 minutes** before estimated off-block time (EOBT).^[[AIP España, ENR 1.10](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_en.pdf).] Class E is the exception within controlled airspace: VFR flights receive no control service there, so the class on its own requires no flight plan, radio or clearance. It is another matter if the area is also an FPMZ (flight plan), an RMZ (radio, see below) or a TMZ (transponder).
 
 A glider nearly always flies in Class G, but if you need to cross a CTR or enter airspace where you will be controlled, file the FPL in good time.
 
 ::: {.callout-note title="Airmanship"}
-If you unexpectedly need to enter controlled airspace without a flight plan, you can file one in the air (**AFIL**, *Airborne Flight Plan*) by calling the ATS unit on the radio and giving the aircraft type, position, intentions and estimated times. An AFIL must be transmitted **at least 10 minutes before** the estimated time of entering the control area or crossing an airway or advisory route.^[SERA.4001(d)(4); AIP España, ENR 1.10.] This option also depends on service availability and controller workload.
+If you unexpectedly need to enter controlled airspace without a flight plan, you can file one in the air (**AFIL**, *Airborne Flight Plan*) by calling the ATS unit on the radio and giving the aircraft type, position, intentions and estimated times. An AFIL must be transmitted **at least 10 minutes before** the estimated time of entering the control area or crossing an airway or advisory route.^[[SERA.4001(d)(4)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en); [AIP España, ENR 1.10](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_en.pdf).] This option also depends on service availability and controller workload.
 :::
 
 ::: {.callout-important title="Regulation"}
@@ -266,7 +266,7 @@ When you need to change frequency, there are two cases (@fig-04-cap02-cambio-fre
 * **If you are under ATC control**: ask for permission. “Tower, EC-DPE, request to leave the frequency for club operations on 123.400” (*Torre, EC-DPE, solicito abandonar frecuencia para pasar a operaciones de club en 123.400*).
 * **If you are with Information (FIS)**, it is enough to tell them. “Madrid Information, EC-DPE, leaving your frequency for Fuentemilanos, 123.400. Good day” (*Madrid Información, EC-DPE, abandonamos su frecuencia para pasar con Fuentemilanos, 123.400. Buen día*).
 
-And if you are going to Marugán? Then you would change to 123.500 MHz, as in the example in the figure. Before you set off, check the channel on the aerodrome sheet^[ENAIRE, VFR Guide, sheets for Fuentemilanos (LEFM) and Air Marugán (LEIR).].
+And if you are going to Marugán? Then you would change to 123.500 MHz, as in the example in the figure. Before you set off, check the channel on the aerodrome sheet^[ENAIRE, VFR Guide, sheets for [Fuentemilanos (LEFM)](https://guiavfr.enaire.es/contenido_GuiaVFR/AD/LE_guiaVFR_LEFM.pdf) and [Air Marugán (LEIR)](https://guiavfr.enaire.es/contenido_GuiaVFR/AD/LE_guiaVFR_LEIR.pdf).].
 
 ![An orderly transition between units and frequencies.](imagenes/04-cap02-cambio-frecuencia.jpg){#fig-04-cap02-cambio-frecuencia}
 
@@ -276,7 +276,7 @@ You are returning to Fuentemilanos in class G airspace with **7000**. You have s
 
 The *squawk* is the four-digit code with which your **transponder** replies to the secondary radar. In Spain, if control has given you no other instructions, select **7000 on an uncontrolled flight** or **2000 on a controlled flight** before you enter radar coverage. You may fly VFR in either case.
 
-And if you had been assigned a different code? **Keep it** when you change frequency. While you remain in coverage, keep the last code assigned or selected, unless control tells you otherwise^[Reglamento de Circulación Aérea (Spanish Air Traffic Regulations), section 4.6.5.3.1.].
+And if you had been assigned a different code? **Keep it** when you change frequency. While you remain in coverage, keep the last code assigned or selected, unless control tells you otherwise^[[Reglamento de Circulación Aérea (Spanish Air Traffic Regulations), section 4.6.5.3.1](https://www.boe.es/eli/es/rd/2002/01/18/57/con).].
 
 ::: {.callout-important title="When changing code"}
 Check all four digits. **7600** means radio failure and **7700**, general emergency. In chapter 7 you will see when to keep the code control has already assigned to you.

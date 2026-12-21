@@ -11,6 +11,18 @@ The English edition is a translation of the Spanish book `08-aeronave-sistemas`.
 records in its front matter the Spanish file it comes from (`origen`) and the commit of that file it
 was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
+## [In progress]
+
+### Layout and production
+
+* **All chapters and the syllabus appendix** — the citations in 80 of the 86 footnotes now link to
+  the official source: CS-22 Amendment 3, the EASA Easy Access Rules for Sailplanes, Regulations
+  2018/1976, 1321/2014, 748/2012 and 2023/1770, EASA SIB 2019-07R1 and the AESA AltMoC. The wording
+  of the notes is unchanged. EU regulations open their current text in English on EUR-Lex; Spanish
+  legislation links to the BOE in Spanish, as there is no official translation. The accepted sources
+  are listed in `tools/fuentes.yml`. The calculation note in cap02 and the cap13 notes citing
+  parachute manufacturers' manuals (SPEKON, Softie) and ETSO-C23 stay unlinked.
+
 ## [0.9.0] — 20 December 2026
 
 **What to reread:** **the whole book**, which was corrected after the December 2026 audit of the

@@ -11,7 +11,7 @@ origen-commit: 3644bb0
 
 Radio is the main channel between you and the air traffic services. Everything that happens in controlled airspace goes through it, in real time. The rules are not left to each country: **Annex 10 to the Convention on International Civil Aviation**, issued by ICAO (*International Civil Aviation Organization*), sets the technical and procedural standards that every member State applies.
 
-Voice communications use the aeronautical VHF band (*Very High Frequency*), between **117.975 MHz and 137.000 MHz**, with amplitude modulation (AM). Voice channels run from `118.000` to `136.975 MHz` with 25 kHz spacing, and up to channel `136.990` with 8.33 kHz spacing. VHF waves do not bend round the horizon: their range depends on line of sight, so the higher you fly, the further you reach. In mountainous areas or at low height you may need a **relay**, another station that passes your message on. Channel spacing in Europe is **8.33 kHz**.^[Commission Implementing Regulation (EU) 2023/1770; technical and regulatory details are in chapter 7.]
+Voice communications use the aeronautical VHF band (*Very High Frequency*), between **117.975 MHz and 137.000 MHz**, with amplitude modulation (AM). Voice channels run from `118.000` to `136.975 MHz` with 25 kHz spacing, and up to channel `136.990` with 8.33 kHz spacing. VHF waves do not bend round the horizon: their range depends on line of sight, so the higher you fly, the further you reach. In mountainous areas or at low height you may need a **relay**, another station that passes your message on. Channel spacing in Europe is **8.33 kHz**.^[[Commission Implementing Regulation (EU) 2023/1770](https://eur-lex.europa.eu/eli/reg_impl/2023/1770?locale=en); technical and regulatory details are in chapter 7.]
 
 In ICAO and SERA vocabulary, the ground station is the **aeronautical station**. Air traffic services units take the suffix of the service they provide (*Tower*, *Approach*, *Control*, *Information*, *Ground*, *Delivery*); the suffix **“Radio”** belongs specifically to air-to-ground aeronautical stations that do not provide an ATS.^[ICAO, Annex 10, Vol. II, § 5.2.1.7.1.1.] You, in the glider, operate as an **aircraft station**.
 
@@ -25,7 +25,7 @@ Talking to ATC on the radio follows a set procedure, and its most important rule
 
 Why? Because it is the only way the air traffic controller (ATC) can know that you received the instruction correctly. Without your readback, they cannot tell whether you heard them or whether you understood something else.
 
-Under the European SERA Regulation,^[Commission Implementing Regulation (EU) No 923/2012 (*Standardised European Rules of the Air*), SERA.8015(e); aligned with ICAO Annex 11 and PANS-ATM (Doc 4444).] you **must** read back:
+Under the European SERA Regulation,^[[Commission Implementing Regulation (EU) No 923/2012 (*Standardised European Rules of the Air*), SERA.8015(e)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en); aligned with ICAO Annex 11 and PANS-ATM (Doc 4444).] you **must** read back:
 
 * All route clearances and runway-related clearances or instructions (enter, land on, take off from, hold short of, cross, taxi and backtrack on any runway).
 * Heading, speed, altitude or flight level instructions.
@@ -36,7 +36,7 @@ Under the European SERA Regulation,^[Commission Implementing Regulation (EU) No 
 * Transfers to other ATC units.
 
 ::: {.callout-important title="Regulation"}
-The pilot's duty to read back clearances and critical instructions is laid down in the European **SERA** Regulation. European rules for ATS providers^[Commission Implementing Regulation (EU) 2017/373, ATS.OR.455.] require recorded communications to be kept for at least 30 days, and longer if relevant to an investigation or claim. A wrong or missing readback is a deviation from procedure and can lead to an incident or an accident.
+The pilot's duty to read back clearances and critical instructions is laid down in the European **SERA** Regulation. European rules for ATS providers^[[Commission Implementing Regulation (EU) 2017/373, ATS.OR.455](https://eur-lex.europa.eu/eli/reg_impl/2017/373?locale=en).] require recorded communications to be kept for at least 30 days, and longer if relevant to an investigation or claim. A wrong or missing readback is a deviation from procedure and can lead to an incident or an accident.
 :::
 
 ::: {.callout-warning title="Safety"}
@@ -47,15 +47,15 @@ Failing to read back a take-off or landing clearance is one of the most frequent
 
 There is no room for colloquial language on the radio. Every word has an exact meaning, and using it wrongly creates ambiguity where there must be none. **Standard phraseology** is there to pass information with no margin for error, without blocking the frequency any longer than necessary.
 
-These are the terms you need to know from day one,^[SERA.14045, Table S14-4, and SERA.14075(c).] together with their Spanish radio equivalents:
+These are the terms you need to know from day one,^[[SERA.14045, Table S14-4, and SERA.14075(c)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] together with their Spanish radio equivalents:
 
-* **AFFIRM** (*Afirma* / *Afirmo*): “Yes”, “Permission granted” or “That is correct”. ICAO shortened it from *Affirmative* so that it could not be mistaken for *Negative* on a noisy frequency, so always avoid “Affirmative” (*Afirmativo*). The Spanish table of SERA gives **AFIRMO**, while Spanish national rules and AESA's phraseology guide standardise **AFIRMA**.^[SERA.14045(b), Table S14-4; Spanish Royal Decree 1180/2018 and AESA Guide A-ASA-FRAS-01.]
+* **AFFIRM** (*Afirma* / *Afirmo*): “Yes”, “Permission granted” or “That is correct”. ICAO shortened it from *Affirmative* so that it could not be mistaken for *Negative* on a noisy frequency, so always avoid “Affirmative” (*Afirmativo*). The Spanish table of SERA gives **AFIRMO**, while Spanish national rules and AESA's phraseology guide standardise **AFIRMA**.^[[SERA.14045(b), Table S14-4](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en); [Spanish Royal Decree 1180/2018](https://www.boe.es/eli/es/rd/2018/09/21/1180/con) and AESA Guide A-ASA-FRAS-01.]
 * **NEGATIVE** (*Negativo*): “No”, “Permission not granted” or “That is not correct”.
 * **WILCO** (*Will comply*): “Understood, I will comply”. You use it when you receive an instruction that does not require a mandatory readback.
 * **REQUEST** (*Solicito*): to ask for a clearance, a service or information. For example: “Request taxi” (*Solicito autorización de rodaje*).
 * **ROGER** (*Recibido*): “I have received your transmission”. Careful: it is not an answer to a question, and it does not replace a readback when one is mandatory.
 * **UNABLE** (*Imposible*): “I cannot comply with your request, instruction or clearance”. Essential in an unpowered glider (for instance if ATC asks you to maintain an altitude or hold that you cannot sustain), normally followed by a reason.
-* **STANDBY** (*Espere*): “Wait and I will call you”. It is neither an approval nor a denial:^[GM7 SERA.14045.] keep listening and do not carry out the requested manoeuvre yet.
+* **STANDBY** (*Espere*): “Wait and I will call you”. It is neither an approval nor a denial:^[[GM7 SERA.14045](https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-standardised-european-rules-air).] keep listening and do not carry out the requested manoeuvre yet.
 * **CORRECTION** (*Corrección*): “An error has been made in this transmission; the correct version is…”.
 * **SAY AGAIN** (*Repita*): “Repeat all, or the specified part, of your last transmission”.
 * **CONFIRM** (*Confirme*): “I request verification of…” (clearance, instruction, action or information).
@@ -75,7 +75,7 @@ A single misheard digit can change your QNH, your frequency or your flight level
 
 ### Transmitting numbers
 
-As a general rule,^[SERA.14035(a)(1).] all numbers are transmitted **digit by digit**, without grouping:
+As a general rule,^[[SERA.14035(a)(1)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] all numbers are transmitted **digit by digit**, without grouping:
 
 * 34 → “three four” (*tres cuatro*), never “thirty-four” (*treinta y cuatro*)
 * 2576 → “two five seven six” (*dos cinco siete seis*)
@@ -88,7 +88,7 @@ The following are also transmitted digit by digit, with a single round-number ex
 * **Flight levels**: always digit by digit, except whole hundreds (`FL 100` → “flight level one hundred”).
 * **Transponder codes**: always digit by digit, except whole thousands (`7000` → “seven thousand”).
 
-For other quantities —**altitudes, cloud heights, visibility and runway visual range (RVR)**— whole hundreds and whole thousands are said as units:^[SERA.14035(a)(2).]
+For other quantities —**altitudes, cloud heights, visibility and runway visual range (RVR)**— whole hundreds and whole thousands are said as units:^[[SERA.14035(a)(2)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).]
 
 * 200 → “two hundred” (*doscientos*)
 * 2000 → “two thousand” (*dos mil*)
@@ -104,7 +104,7 @@ In aviation the time is always **UTC** (*Coordinated Universal Time*), also call
 
 ### Transmitting VHF channels and frequencies
 
-To identify a VHF voice channel, all **six digits** of the numerical designator are spoken with the word **“decimal”** (*coma* in Spanish).^[SERA.14035(a)(6).] The sole exception is when both the fifth and sixth digits are zero: in that case only the **first four digits** are transmitted:
+To identify a VHF voice channel, all **six digits** of the numerical designator are spoken with the word **“decimal”** (*coma* in Spanish).^[[SERA.14035(a)(6)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] The sole exception is when both the fifth and sixth digits are zero: in that case only the **first four digits** are transmitted:
 
 * 123.500 → “one two three decimal five” (*uno dos tres coma cinco*) (4 digits: 5th and 6th are zero)
 * 124.400 → “one two four decimal four” (*uno dos cuatro coma cuatro*) (4 digits: 5th and 6th are zero)

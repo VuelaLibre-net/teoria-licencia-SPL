@@ -11,6 +11,19 @@ The English edition is a translation of the Spanish book `04-comunicaciones`. Ea
 in its front matter the Spanish file it comes from (`origen`) and the commit of that file it was
 translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
+## [In progress]
+
+### Layout and production
+
+* **All chapters and the syllabus appendix** — the citations in 51 of the 52 footnotes now link to
+  the official source: SERA and its AMC and GM, Regulations 2023/1770, 2023/1771, 2017/373 and
+  2018/1976, Real Decreto 1180/2018, the Reglamento de Circulación Aérea and the Código Penal
+  (Article 561), the AIP España sections, the ENAIRE VFR Guide sheets and the AESA AltMoC. The
+  wording of the notes is unchanged. EU regulations open their current text in English on EUR-Lex;
+  Spanish legislation links to the BOE in Spanish, as there is no official translation. The accepted
+  sources are listed in `tools/fuentes.yml`. The ICAO citations and the AESA phraseology guide stay
+  unlinked: they have no stable official URL at present.
+
 ## [0.9.0] — 20 December 2026
 
 **What to reread:** **cap02** (flight plan and radio mandatory zones), the transponder codes,

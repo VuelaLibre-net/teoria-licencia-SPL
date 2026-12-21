@@ -11,6 +11,18 @@ The English edition is a translation of the Spanish book `06-procedimientos-oper
 `.qmd` records in its front matter the Spanish file it comes from (`origen`) and the commit of that
 file it was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
+## [In progress]
+
+### Layout and production
+
+* **All chapters and the syllabus appendix** — the citations in 26 of the 36 footnotes now link to
+  the official source: Part-SAO, Part-SFCL and SERA, CS-22 and the EASA Easy Access Rules for
+  Sailplanes, FAA AC 90-48E and AC 90-23G, the BGA guide on parachuting after a mid-air collision
+  and the AESA AltMoC. The wording of the notes is unchanged. EU regulations open their current text
+  in English on EUR-Lex; Spanish legislation links to the BOE in Spanish, as there is no official
+  translation. The accepted sources are listed in `tools/fuentes.yml`. Notes citing Reichmann's
+  book, the *Junior* flight manual and the parachute manuals (SPEKON, Softie) stay unlinked.
+
 ## [0.9.0] — 20 December 2026
 
 **What to reread:** all eight chapters, the glossary, the bibliography and the syllabus appendix. The changes are ported from the Spanish edition (December 2026 audit, issue #85).
