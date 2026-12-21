@@ -3,7 +3,9 @@
 # de verdad de qué versión y qué estado tiene cada libro.
 #
 # Sólo emite lo DERIVABLE: la tabla de los nueve, el aviso de marca de agua, cómo
-# descargar y la licencia. El «qué ha cambiado» de cada versión lo escribe una
+# descargar y la licencia. La cabecera nombra los formatos que adjunta release.yml
+# (cinco por asignatura más PDF, EPUB y Markdown del manual completo): si cambia
+# lo que se adjunta, cambia también esa frase. El «qué ha cambiado» de cada versión lo escribe una
 # persona —un guión no lo puede inventar—, así que deja un hueco marcado. La
 # release se crea en borrador para que se rellene antes de publicar.
 #
@@ -36,7 +38,7 @@ estados=$(make -s estados)
 cat <<'CABECERA'
 Los 9 manuales del temario teórico de la Licencia de Piloto de Planeador (SPL), conforme al syllabus AMC1 SFCL.130 (EASA-FCL) y adaptado a los requerimientos de AESA.
 
-Cada asignatura, en cuatro formatos —PDF, EPUB, Markdown para asistentes de estudio y paquete HTML para el sitio web—, descargable directamente y sin cuenta de GitHub. El nombre de cada fichero lleva la asignatura, su versión y su fecha, así que se identifica sin abrirlo.
+Cada asignatura, en cinco formatos —PDF, EPUB, Markdown para asistentes de estudio, paquete HTML para el sitio web y mazo de tarjetas Anki—, descargable directamente y sin cuenta de GitHub. El **manual completo** reúne las nueve en un solo volumen, en PDF, EPUB y Markdown, y lleva la versión del libro menos avanzado. El nombre de cada fichero lleva la asignatura, su versión y su fecha, así que se identifica sin abrirlo.
 
 ## ⚠️ Ninguno de estos libros está terminado
 
