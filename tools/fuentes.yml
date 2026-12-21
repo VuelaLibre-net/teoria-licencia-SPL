@@ -162,6 +162,13 @@
   anclas: Ninguna.
   nota: Sin consolidado accesible por ELI; se enlaza el texto original.
 
+- id: reglamento-2023-1770
+  nombre: Reglamento de Ejecución (UE) 2023/1770 (equipos para el cielo único europeo, AUR.COM)
+  url: https://eur-lex.europa.eu/eli/reg_impl/2023/1770?locale=es
+  idioma: es
+  anclas: Ninguna para las normas AUR.xxx del anexo.
+  nota: Sin consolidado; la ELI abre el texto original.
+
 - id: reglamento-996-2010
   nombre: Reglamento (UE) n.º 996/2010 (investigación de accidentes)
   url: https://eur-lex.europa.eu/eli/reg/2010/996?locale=es
@@ -251,3 +258,15 @@
     Cada sección tiene una URL fija que no cambia con las enmiendas AIRAC:
     contenido_AIP/ENR/LE_ENR_1_7_es.pdf. Alguna sólo existe en inglés
     (ENR 5.1: LE_ENR_5_1_en.pdf).
+
+# --- Publicaciones de seguridad de EASA
+
+- id: easa-sib-ad
+  nombre: EASA, Safety Publications Tool (SIB y AD)
+  url: https://ad.easa.europa.eu/ad/
+  prefijo: true
+  idioma: en
+  anclas: Ninguna.
+  nota: >-
+    Cada SIB o AD tiene su página fija por número, con la revisión y el PDF
+    (p. ej. ad/2019-07R1, Sailplane Rigging).
