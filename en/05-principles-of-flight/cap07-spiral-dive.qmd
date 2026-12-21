@@ -1,6 +1,6 @@
 ---
 origen: 05-principios-vuelo/cap07-picado-en-espiral.qmd
-origen-commit: 3eda542
+origen-commit: cff7b86
 ---
 
 # Spiral dive
@@ -53,7 +53,9 @@ Watch the speed and the load factor throughout the recovery^[BGA, *Instructor Ma
 3. **Ease out with the wings level.** Raise the nose progressively and without delay. If you are slow, you go on gaining speed and losing height.
 
 ::: {.callout-warning title="Safety"}
-**And the airbrakes?** At high speed they can snap open and leave you less margin for the pull-out. In the example in chapter 5, at 200 km/h the positive limit goes from about +4.8 g with the airbrakes closed to +3.5 g with them out. Follow the instructions and limits in your AFM^[EASA Certification Specifications CS-22, CS 22.337 and 22.345(a). BGA, *Instructor Manual*, chapter 10, p. 10-2.].
+**And the airbrakes?** Many modern sailplanes allow the airbrakes fully open up to V~NE~. On the Astir and Twin Astir the limit is 135 kt, the same as their V~NE~. On a Duo Discus you can have them fully out at 250 km/h, and on a Glasflügel 304 S, up to its V~NE~ of 260 km/h. If the speed runs away as you recover from the spiral, they will slow you down.
+
+Opening them fully when there is no need only puts useless stress on them. Open them as far as you need, and gradually: above about 180–200 km/h, some types ask you to take about two seconds, because the suction can pull them out abruptly. With them out, the design load also drops. In the example in chapter 5, at 200 km/h, it goes from about +4.8 g to +3.5 g. Your sailplane's limit and how to use them are in its AFM^[EASA Certification Specifications CS-22, CS 22.337 and 22.345(a). BGA, *Instructor Manual*, chapter 10, p. 10-2.].
 :::
 
 If during certification tests the spin tends to turn into a spiral dive, EASA requires it to be shown that the sailplane can be recovered without using the airbrakes and without exceeding the speed and load limits. That test condition does not forbid using them in flight^[CS 22.223, *Spiral dive characteristics*.].
@@ -76,6 +78,6 @@ b) **Centralise the rudder as soon as autorotation stops.** You have gone into a
 * **Spin.** There is a stall and autorotation. The indicated speed is usually low and may fluctuate. Centralise the rudder when autorotation stops, even though the sailplane goes on turning.
 * **Spiral dive.** The wing is flying, the speed builds up fast and the controls stiffen. If you pull with the wings steeply banked, you tighten the turn and the load factor rises.
 * **Recovery.** Your sailplane's AFM takes precedence. If you are pulling, relax. Level the wings with coordinated aileron and rudder. Ease out smoothly and without delay. Watch speed and load from the start.
-* **Airbrakes.** Getting close to V~NE~ is not enough to decide to open them. With them out, the permissible load may be lower. Follow what the AFM says.
+* **Airbrakes.** On many sailplanes they can be opened fully up to V~NE~: use them to avoid exceeding it as you recover from the spiral. Open them gradually and only as far as you need. With them out, the permissible load is lower. Your type's limit is in the AFM.
 * **How it can start.** When you lose sight of the horizon or are distracted in a turn, the bank can increase without your noticing.
 :::
