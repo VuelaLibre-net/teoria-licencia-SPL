@@ -118,7 +118,14 @@ def main():
                           + glob.glob(os.path.join(RAIZ, "en", "[0-9][0-9]-*", "*.qmd")))
 
     with open(FUENTES, encoding="utf-8") as f:
-        permitidas = {fuente["url"]: fuente for fuente in yaml.safe_load(f)}
+        fuentes = yaml.safe_load(f)
+    permitidas = {fuente["url"]: fuente for fuente in fuentes if not fuente.get("prefijo")}
+    # Una fuente con `prefijo: true` admite cualquier URL que empiece por la
+    # suya: el AIP publica cada sección en su propia URL fija.
+    prefijos = [fuente["url"] for fuente in fuentes if fuente.get("prefijo")]
+
+    def admitida(base):
+        return base in permitidas or any(base.startswith(p) for p in prefijos)
 
     errores = 0
     usadas = {}  # url completa -> [(fichero, texto)]
@@ -134,7 +141,7 @@ def main():
         relativa = os.path.relpath(ruta, RAIZ)
         for etiqueta, url in enlaces:
             base, _ = urldefrag(url)
-            if base not in permitidas:
+            if not admitida(base):
                 print(f"{relativa}: «{etiqueta}» enlaza a {base}, que no está en tools/fuentes.yml")
                 errores += 1
             usadas.setdefault(url, []).append((relativa, etiqueta))

@@ -16,7 +16,7 @@ El Servicio de Búsqueda y Salvamento (**SAR**, *Search and Rescue*) es lo que q
 
 ### Organización
 
-Quien mueve los hilos es el **RCC** (Centro Coordinador de Salvamento; el AIP los llama ARCC). En España hay tres, uno por cada región de búsqueda y salvamento^[AIP España, GEN 3.6.]:
+Quien mueve los hilos es el **RCC** (Centro Coordinador de Salvamento; el AIP los llama ARCC). En España hay tres, uno por cada región de búsqueda y salvamento^[[AIP España, GEN 3.6](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_3_6_es.pdf).]:
 
 1. **ARCC Madrid** (Torrejón): la región que coincide con la FIR Madrid, es decir, el centro, el oeste, el norte y el sur de la península.
 2. **ARCC Palma**: la FIR Barcelona —el nordeste peninsular y el Levante— y Baleares, más Andorra.
@@ -38,7 +38,7 @@ El SAR no sale a buscar «porque sí»: actúa por escalones, según la gravedad
 
 La cadena de la figura empieza por la baliza. Una **ELT** (instalada en la aeronave) o una **PLB** (personal) emite en **406 MHz**, la única frecuencia que detectan los satélites del sistema Cospas-Sarsat desde 2009, y en **121,5 MHz**, que los medios SAR usan con sus radiogoniómetros para localizarte en la fase final. Regístrala: la señal de 406 MHz lleva un código que identifica la baliza y a su propietario.
 
-Part-SAO pide llevar equipos de señalización y supervivencia cuando vueles sobre zonas en las que la búsqueda y el salvamento serían especialmente difíciles, y su medio aceptable de cumplimiento concreta al menos una ELT, una PLB u otro localizador de emergencia registrado equivalente^[Reglamento de Ejecución (UE) 2018/1976 (Part-SAO), SAO.IDE.125 y AMC1 SAO.IDE.125.]. No confundas una baliza 406 MHz registrada con rastreadores comerciales o de seguimiento en vivo (como FLARM/OGN o dispositivos satelitales comerciales tipo inReach): estos ayudan mucho a que tu club o tu equipo de recogida sepan dónde estás, pero no sustituyen al sistema oficial Cospas-Sarsat.
+Part-SAO pide llevar equipos de señalización y supervivencia cuando vueles sobre zonas en las que la búsqueda y el salvamento serían especialmente difíciles, y su medio aceptable de cumplimiento concreta al menos una ELT, una PLB u otro localizador de emergencia registrado equivalente^[[Reglamento de Ejecución (UE) 2018/1976 (Part-SAO), SAO.IDE.125](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=es) y [AMC1 SAO.IDE.125](https://www.easa.europa.eu/en/document-library/easy-access-rules/sailplane-rule-book-easy-access-rules).]. No confundas una baliza 406 MHz registrada con rastreadores comerciales o de seguimiento en vivo (como FLARM/OGN o dispositivos satelitales comerciales tipo inReach): estos ayudan mucho a que tu club o tu equipo de recogida sepan dónde estás, pero no sustituyen al sistema oficial Cospas-Sarsat.
 
 Ten muy presente también cómo se dispara el SAR en la práctica del vuelo a vela: si vuelas **sin plan de vuelo**, el ATS no abrirá automáticamente las fases INCERFA, ALERFA ni DETRESFA, y la alerta dependerá de que tu club o tus contactos den el aviso. Al revés, si sí presentaste plan de vuelo y haces una toma fuera de campo, **ciérralo cuanto antes** (aviso de llegada) para no movilizar innecesariamente los medios de rescate.
 
@@ -55,7 +55,7 @@ Si estás en tierra y te busca un avión, tienes que comunicarte. Sin radio, usa
 | **→** | **Procedemos en esta dirección** | Flecha indicando rumbo. |
 : Código de señales visuales tierra-aire. {#tbl-01-cap11-senales-socorro}
 
-¿Cómo sabrás que el avión te ha entendido? De día, **alabea las alas**; de noche, hace dos destellos con los faros de aterrizaje o enciende y apaga dos veces las luces de navegación. Si no hace ninguna de esas señales, no te ha entendido^[AIP España, GEN 3.6.].
+¿Cómo sabrás que el avión te ha entendido? De día, **alabea las alas**; de noche, hace dos destellos con los faros de aterrizaje o enciende y apaga dos veces las luces de navegación. Si no hace ninguna de esas señales, no te ha entendido^[[AIP España, GEN 3.6](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_3_6_es.pdf).].
 
 ![Código de señales visuales de socorro.](imagenes/01-cap11-senales-socorro.jpg){#fig-01-cap11-senales-tierra-aire}
 

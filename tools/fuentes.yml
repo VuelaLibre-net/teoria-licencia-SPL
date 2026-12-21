@@ -15,7 +15,17 @@
 # - Ancla sólo si la fuente da identificadores estables. Un 200 no basta: el
 #   BOE devuelve la página entera aunque el ancla no exista (el art. 33 del
 #   RD 1180/2018 es #a3-5, no #a33).
-# - Una norma derogada no se enlaza.
+# - Una norma derogada no se enlaza. Tampoco los reglamentos que sólo
+#   modifican a otro (p. ej. el 2020/358): el consolidado ya los recoge.
+# - En EUR-Lex valen las anclas con nombre (#art_3, #anx_V), que siguen el
+#   número del artículo o del anexo; no las generadas (#id-…), que cambian.
+#   Sólo los consolidados recientes las traen: hay que mirar la página.
+# - Si EUR-Lex no tiene consolidado, la ELI sin /oj lleva a una página de
+#   resultados de búsqueda: entonces se enlaza el texto original (/oj).
+# - El Convenio de Chicago no se enlaza: la OACI reorganizó su web en 2026,
+#   los PDF del Doc 7300 dan 404 y no hay una URL oficial estable.
+#
+# Una fuente con `prefijo: true` admite cualquier URL que empiece por la suya.
 
 - id: sera
   nombre: Reglamento de Ejecución (UE) n.º 923/2012 (SERA)
@@ -98,3 +108,146 @@
   anclas: >-
     Las del texto consolidado del BOE (#aN-M), que no siguen el número del
     artículo: hay que buscarlas en la página. Art. 33 = #a3-5.
+
+# --- Normativa de la UE (EUR-Lex). Comprobadas en navegador en diciembre de
+# 2026: la ELI abre el consolidado vigente en español. EUR-Lex responde 202 a
+# los robots, así que --red no puede verificarlas.
+
+- id: reglamento-2018-1139
+  nombre: Reglamento (UE) 2018/1139 (Reglamento base de EASA)
+  url: https://eur-lex.europa.eu/eli/reg/2018/1139?locale=es
+  idioma: es
+  anclas: "#anx_I … #anx_X para los anexos."
+
+- id: parte-21
+  nombre: Reglamento (UE) n.º 748/2012 (Parte 21)
+  url: https://eur-lex.europa.eu/eli/reg/2012/748?locale=es
+  idioma: es
+  anclas: Ninguna para las normas 21.A.xxx del anexo.
+
+- id: part-ml
+  nombre: Reglamento (UE) n.º 1321/2014 (Part-ML en el anexo V ter)
+  url: https://eur-lex.europa.eu/eli/reg/2014/1321?locale=es
+  idioma: es
+  anclas: Ninguna para las normas ML.A.xxx del anexo.
+
+- id: part-med
+  nombre: Reglamento (UE) n.º 1178/2011 (Part-MED en el anexo IV)
+  url: https://eur-lex.europa.eu/eli/reg/2011/1178?locale=es
+  idioma: es
+  anclas: Ninguna para las normas MED.A.xxx del anexo.
+
+- id: reglamento-2017-373
+  nombre: Reglamento de Ejecución (UE) 2017/373 (proveedores de servicios de navegación aérea)
+  url: https://eur-lex.europa.eu/eli/reg_impl/2017/373?locale=es
+  idioma: es
+  anclas: Ninguna para las normas ATS.xxx de los anexos.
+
+- id: reglamento-785-2004
+  nombre: Reglamento (CE) n.º 785/2004 (seguros)
+  url: https://eur-lex.europa.eu/eli/reg/2004/785?locale=es
+  idioma: es
+  anclas: Ninguna.
+
+- id: reglamento-300-2008
+  nombre: Reglamento (CE) n.º 300/2008 (seguridad de la aviación civil)
+  url: https://eur-lex.europa.eu/eli/reg/2008/300?locale=es
+  idioma: es
+  anclas: "#art_N."
+
+- id: reglamento-2015-1998
+  nombre: Reglamento de Ejecución (UE) 2015/1998 (medidas de seguridad)
+  url: https://eur-lex.europa.eu/eli/reg_impl/2015/1998/oj?locale=es
+  idioma: es
+  anclas: Ninguna.
+  nota: Sin consolidado accesible por ELI; se enlaza el texto original.
+
+- id: reglamento-996-2010
+  nombre: Reglamento (UE) n.º 996/2010 (investigación de accidentes)
+  url: https://eur-lex.europa.eu/eli/reg/2010/996?locale=es
+  idioma: es
+  anclas: "#art_N."
+
+- id: reglamento-376-2014
+  nombre: Reglamento (UE) n.º 376/2014 (notificación de sucesos)
+  url: https://eur-lex.europa.eu/eli/reg/2014/376?locale=es
+  idioma: es
+  anclas: Ninguna. Su consolidado (2018) no trae anclas de artículo.
+
+- id: reglamento-2015-1018
+  nombre: Reglamento de Ejecución (UE) 2015/1018 (sucesos de notificación obligatoria)
+  url: https://eur-lex.europa.eu/eli/reg_impl/2015/1018/oj?locale=es
+  idioma: es
+  anclas: "#anx_I … #anx_V."
+  nota: Sin consolidado; se enlaza el texto original.
+
+# --- Normativa española (BOE, ELI del texto consolidado). Las anclas del BOE
+# no siguen el número del artículo en todas las normas (art. 30 del RD
+# 1180/2018 = #a3-2): se buscan en la página y --red las comprueba.
+
+- id: rd-1029-2025
+  nombre: Real Decreto 1029/2025 (matriculación de aeronaves civiles)
+  url: https://www.boe.es/eli/es/rd/2025/11/12/1029/con
+  idioma: es
+  anclas: "#aN."
+
+- id: orden-fom-1687-2015
+  nombre: Orden FOM/1687/2015 (marcas de nacionalidad y matrícula)
+  url: https://www.boe.es/eli/es/o/2015/07/30/fom1687/con
+  idioma: es
+  anclas: "#a5 (art. 5), #anii (anexo II)."
+
+- id: rd-1189-2011
+  nombre: Real Decreto 1189/2011 (aeródromos de uso restringido)
+  url: https://www.boe.es/eli/es/rd/2011/08/19/1189/con
+  idioma: es
+  anclas: "#aN."
+
+- id: ley-21-2003
+  nombre: Ley 21/2003, de Seguridad Aérea (LSA)
+  url: https://www.boe.es/eli/es/l/2003/07/07/21/con
+  idioma: es
+  anclas: "#aN."
+
+- id: ley-2-2024
+  nombre: Ley 2/2024 (autoridad de investigación de accidentes)
+  url: https://www.boe.es/eli/es/l/2024/08/01/2/con
+  idioma: es
+  anclas: "#aN; #da para la disposición adicional primera."
+
+- id: rd-141-2026
+  nombre: Real Decreto 141/2026 (Estatuto de la autoridad de investigación)
+  url: https://www.boe.es/eli/es/rd/2026/02/25/141/con
+  idioma: es
+  anclas: Ninguna en uso.
+
+- id: rd-1088-2020
+  nombre: Real Decreto 1088/2020 (notificación de sucesos)
+  url: https://www.boe.es/eli/es/rd/2020/12/09/1088/con
+  idioma: es
+  anclas: Ninguna en uso.
+
+- id: rd-184-2008
+  nombre: Real Decreto 184/2008 (Estatuto de AESA)
+  url: https://www.boe.es/eli/es/rd/2008/02/08/184/con
+  idioma: es
+  anclas: "#aN, los artículos del Estatuto."
+
+- id: ley-209-1964
+  nombre: Ley 209/1964, Penal y Procesal de la Navegación Aérea
+  url: https://www.boe.es/eli/es/l/1964/12/24/209/con
+  idioma: es
+  anclas: "#aN."
+
+# --- AIP España (ENAIRE)
+
+- id: aip-espana
+  nombre: AIP España, por secciones
+  url: https://aip.enaire.es/AIP/contenido_AIP/
+  prefijo: true
+  idioma: es
+  anclas: Ninguna.
+  nota: >-
+    Cada sección tiene una URL fija que no cambia con las enmiendas AIRAC:
+    contenido_AIP/ENR/LE_ENR_1_7_es.pdf. Alguna sólo existe en inglés
+    (ENR 5.1: LE_ENR_5_1_en.pdf).

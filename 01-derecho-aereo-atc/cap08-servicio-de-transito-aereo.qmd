@@ -13,7 +13,7 @@
 
 ## ¿Para qué sirve el ATS?
 
-El objetivo de los Servicios de Tránsito Aéreo (**ATS**, *Air Traffic Services*) va más allá de «vigilar». Según SERA^[Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.7001.], sus misiones son prevenir colisiones (entre aeronaves y, en el área de maniobras, con los obstáculos), acelerar y mantener ordenado el movimiento del tráfico, asesorar y dar información útil para la seguridad, y notificar y auxiliar en emergencias.
+El objetivo de los Servicios de Tránsito Aéreo (**ATS**, *Air Traffic Services*) va más allá de «vigilar». Según SERA^[[Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.7001](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).], sus misiones son prevenir colisiones (entre aeronaves y, en el área de maniobras, con los obstáculos), acelerar y mantener ordenado el movimiento del tráfico, asesorar y dar información útil para la seguridad, y notificar y auxiliar en emergencias.
 
 Para todo eso, el ATS se divide en tres servicios muy distintos, y conviene saber en cada momento cuál estás recibiendo.
 
@@ -21,7 +21,7 @@ Para todo eso, el ATS se divide en tres servicios muy distintos, y conviene sabe
 
 El servicio de primera división. Su misión principal es **separar** aeronaves.
 
-Lo prestan los controladores aéreos (ATCO), y de ellos recibes **autorizaciones** e **instrucciones**, además de información de tráfico. A quién separan depende de la clase de espacio: en clase C, al VFR solo lo separan del IFR; en clase D no lo separan de nadie, y de los otros VFR te separas tú. Y en cualquier clase, evitar la colisión sigue siendo responsabilidad del piloto al mando^[SERA.3201.].
+Lo prestan los controladores aéreos (ATCO), y de ellos recibes **autorizaciones** e **instrucciones**, además de información de tráfico. A quién separan depende de la clase de espacio: en clase C, al VFR solo lo separan del IFR; en clase D no lo separan de nadie, y de los otros VFR te separas tú. Y en cualquier clase, evitar la colisión sigue siendo responsabilidad del piloto al mando^[[SERA.3201](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).].
 
 Se organiza en tres dependencias según la fase de vuelo (@fig-01-cap08-dependencias-atc):
 
@@ -29,7 +29,7 @@ Se organiza en tres dependencias según la fase de vuelo (@fig-01-cap08-dependen
 2. **Aproximación** (APP): controla la entrada y salida de la zona del aeropuerto.
 3. **Centro de Control de Área** (ACC): controla los vuelos en ruta.
 
-En España, el ACC presta además el servicio de información de vuelo en ruta (en Canarias, fuera del espacio controlado, lo hace el centro de información de vuelo, FIC). Y en algunos aeródromos no controlados hay un **AFIS** (servicio de información de vuelo de aeródromo), con su zona de información de vuelo (**FIZ**): es obligatorio establecer comunicación por radio al entrar en una FIZ y notificar tu posición e intenciones, pero el operador AFIS te da información y alerta; ni te autoriza ni te separa^[AIP España, GEN 3.3.].
+En España, el ACC presta además el servicio de información de vuelo en ruta (en Canarias, fuera del espacio controlado, lo hace el centro de información de vuelo, FIC). Y en algunos aeródromos no controlados hay un **AFIS** (servicio de información de vuelo de aeródromo), con su zona de información de vuelo (**FIZ**): es obligatorio establecer comunicación por radio al entrar en una FIZ y notificar tu posición e intenciones, pero el operador AFIS te da información y alerta; ni te autoriza ni te separa^[[AIP España, GEN 3.3](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_3_3_es.pdf).].
 
 ![Estructura de dependencias ATC.](imagenes/01-cap08-dependencias-atc.jpg){#fig-01-cap08-dependencias-atc}
 
@@ -57,7 +57,7 @@ Es el que sale a buscarte. Se activa cuando hay una emergencia o se teme por la 
 2. **ALERFA (Fase de alerta)**: la preocupación aumenta. Se declara, por ejemplo, si tras la fase de incertidumbre sigue sin haber noticias de la aeronave; si, autorizada a aterrizar, no lo ha hecho 5 minutos después de la hora prevista y no se ha restablecido el contacto; o si se sabe que su eficiencia operativa está afectada, aunque no tanto como para que sea probable un aterrizaje forzoso.
 3. **DETRESFA (Fase de peligro)**: existe certeza razonable de que la aeronave y sus ocupantes están amenazados por un peligro grave e inminente o necesitan asistencia inmediata; por ejemplo, porque se sabe que ha realizado o va a realizar un aterrizaje forzoso. Si se recibe una llamada de socorro (*MAYDAY*) o hay confirmación de accidente, se declara **DETRESFA directamente**, sin pasar antes por INCERFA ni ALERFA. Salen los medios de rescate: helicópteros y aviones SAR.
 
-Desde la primera fase, la dependencia de tránsito aéreo informa al centro coordinador de salvamento (RCC), que no espera a la alerta para empezar a trabajar^[Reglamento de Ejecución (UE) 2017/373, ATS.TR.405.].
+Desde la primera fase, la dependencia de tránsito aéreo informa al centro coordinador de salvamento (RCC), que no espera a la alerta para empezar a trabajar^[[Reglamento de Ejecución (UE) 2017/373, ATS.TR.405](https://eur-lex.europa.eu/eli/reg_impl/2017/373?locale=es).].
 
 ![Fases de emergencia del Servicio de Alerta.](imagenes/01-cap08-fases-emergencia.png){#fig-01-cap08-fases-emergencia width="100%"}
 

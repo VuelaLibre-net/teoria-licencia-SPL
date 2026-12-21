@@ -41,10 +41,13 @@ rompe la compilación.
 
 ### Maqueta y producción
 
-* **cap05** — las citas de las notas al pie enlazan a la fuente oficial: el SERA vigente en
-  EUR-Lex, sus AMC en EASA y el Real Decreto 1180/2018 en el BOE, este último al artículo 33. El
-  texto de las notas no cambia. Es el piloto para el resto de la colección; las fuentes admitidas
-  están en `tools/fuentes.yml`.
+* **Todos los capítulos y apéndice del syllabus** — las citas de las notas al pie enlazan a la
+  fuente oficial: los reglamentos de la UE en su consolidado vigente de EUR-Lex (SERA, Part-SAO,
+  Part-SFCL, Part-MED, Part-ML, Parte 21…), las normas españolas en el BOE (al artículo citado
+  cuando la cita lo precisa), las secciones del AIP España, los AMC y GM de EASA y el AltMoC de
+  AESA. El texto de las notas no cambia. Quedan sin enlace las tres citas del Convenio de
+  Chicago, que no tiene hoy una URL oficial estable. Las fuentes admitidas están en
+  `tools/fuentes.yml`.
 
 ## [1.0.0-rc.2] — 21 de diciembre de 2026
 
