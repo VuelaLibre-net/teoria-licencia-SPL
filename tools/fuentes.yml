@@ -95,6 +95,15 @@
     sino desde un CDN; la página del capítulo es la URL estable. La BGA
     responde 403 a los robots.
 
+- id: bga-parachuting-mid-air
+  nombre: BGA, Parachuting after a Mid-Air Collision
+  url: https://members.gliding.co.uk/library/safety-briefings/parachuting-after-a-mid-air-collision/
+  idioma: en
+  anclas: Ninguna.
+  nota: >-
+    Página de la biblioteca de la BGA que enlaza el PDF vigente (versión de
+    2017). La URL antigua del PDF, en wp-content/uploads, da 404.
+
 - id: bga-full-spin-recovery
   nombre: BGA, Full spin recovery and aircraft flight manuals (12 de marzo de 2026)
   url: https://members.gliding.co.uk/2026/03/12/full-spin-recovery/
@@ -270,3 +279,16 @@
   nota: >-
     Cada SIB o AD tiene su página fija por número, con la revisión y el PDF
     (p. ej. ad/2019-07R1, Sailplane Rigging).
+
+
+# --- FAA
+
+- id: faa-advisory-circulars
+  nombre: FAA, Advisory Circulars
+  url: https://www.faa.gov/documentLibrary/media/Advisory_Circular/
+  prefijo: true
+  idioma: en
+  anclas: Ninguna.
+  nota: >-
+    Cada AC tiene un PDF fijo por número y edición (AC_90-48E.pdf). Una
+    edición nueva cambia la letra y la URL: se enlaza la edición citada.
