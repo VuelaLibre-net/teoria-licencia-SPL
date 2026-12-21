@@ -16,7 +16,7 @@ La llamada inicial va siempre en este orden:
 *Ejemplo de primera llamada en aeródromo controlado:*
 *— «Sabadell Torre, Delta Kilo India Alfa Victor, en punto de espera pista uno dos, listo para salida.»*
 
-El controlador responde. A partir del segundo intercambio puedes abreviar el indicativo al **primer carácter de la matrícula seguido de al menos las dos últimas letras**^[Reglamento de Ejecución (UE) n.º 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.14050(b)(1).], igual que viste en el capítulo 1, pero solo si la dependencia lo ha iniciado primero.
+El controlador responde. A partir del segundo intercambio puedes abreviar el indicativo al **primer carácter de la matrícula seguido de al menos las dos últimas letras**^[[Reglamento de Ejecución (UE) n.º 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.14050(b)(1)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).], igual que viste en el capítulo 1, pero solo si la dependencia lo ha iniciado primero.
 
 Al **colacionar** una instrucción, el indicativo va al final (sin repetir el viento):
 
@@ -85,7 +85,7 @@ En travesías en planeador, actualiza tu posición al FIS siempre que te apartes
 
 ## Correcciones, repeticiones y terminación de comunicaciones
 
-En vuelo real cometerás pequeños lapsus al hablar o perderás parte de un mensaje por interferencias. El reglamento SERA fija las frases exactas para resolverlo sin rodeos^[SERA.14075(b)–(c).]:
+En vuelo real cometerás pequeños lapsus al hablar o perderás parte de un mensaje por interferencias. El reglamento SERA fija las frases exactas para resolverlo sin rodeos^[[SERA.14075(b)–(c)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).]:
 
 * **Corregir un error sobre la marcha:** si te equivocas mientras transmites, di **«Corrección»**, repite el último grupo o frase correcta y continúa con la versión correcta. Si conviene rehacer todo el mensaje, usa **«Corrección, repito…»**.
 * **Pedir una repetición parcial:** cuando solo se ha perdido un tramo de un mensaje largo, no hagas repetir todo: pide **«Repita todo lo anterior a…»**, **«Repita todo lo posterior a…»** o **«Repita entre… y…»**.
@@ -126,7 +126,7 @@ El remedio es simple: **comprobación visual después de cada transmisión** (@f
 
 No todos los mensajes son iguales. La OACI establece un orden de prioridad claro para que lo más urgente siempre pase primero:
 
-1. **Mensajes de SOCORRO (MAYDAY)**: Prioridad absoluta. Indican que la aeronave o las personas a bordo están en peligro grave e inminente —fuego, rotura estructural, emergencia médica extrema— y necesitan ayuda inmediata. Si escuchas un Mayday, calla. Silencio total en esa frecuencia, salvo que la aeronave en peligro se dirija a ti o que estés en posición de retransmitir su llamada a una torre lejana. La frase reglamentaria para imponer el silencio^[SERA.14095(b)(3)(i).] es: *«CESE DE TRANSMITIR — MAYDAY»* (*«STOP TRANSMITTING — MAYDAY»*).
+1. **Mensajes de SOCORRO (MAYDAY)**: Prioridad absoluta. Indican que la aeronave o las personas a bordo están en peligro grave e inminente —fuego, rotura estructural, emergencia médica extrema— y necesitan ayuda inmediata. Si escuchas un Mayday, calla. Silencio total en esa frecuencia, salvo que la aeronave en peligro se dirija a ti o que estés en posición de retransmitir su llamada a una torre lejana. La frase reglamentaria para imponer el silencio^[[SERA.14095(b)(3)(i)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).] es: *«CESE DE TRANSMITIR — MAYDAY»* (*«STOP TRANSMITTING — MAYDAY»*).
 2. **Mensajes de URGENCIA (PAN PAN)**: Segunda prioridad. Hay un problema serio —motor fallando en un motovelero que aún vuela, pérdida de posición crítica, pasajero indispuesto sin riesgo vital inmediato— pero no se necesita salvamento en ese segundo exacto. Da prioridad sobre el tráfico ordinario y exige no interferir, aunque sin el silencio total que impone el Mayday.
 3. **Comunicaciones de radiogoniometría (VDF)**: Peticiones de rumbo, marcación o demora magnética (solicitudes de QDM o QDR).
 4. **Mensajes de seguridad de vuelo**: Avisos de tráfico ATC, separación e información meteorológica urgente (SIGMET/AIRMET).
@@ -134,7 +134,7 @@ No todos los mensajes son iguales. La OACI establece un orden de prioridad claro
 6. **Comunicaciones de regularidad del vuelo**: Cierre de plan de vuelo, confirmaciones de posición y coordinaciones operativas.
 
 ::: {.callout-important title="Normativa"}
-La transmisión maliciosa o falsa de señales de emergencia (Mayday / Pan Pan) no es una broma: en España, si hace movilizar a los servicios de salvamento, es un delito castigado con prisión o multa^[Código Penal, art. 561.], además del riesgo operacional real que genera al desviar recursos de emergencia. Utilízalas exclusivamente cuando la situación real lo requiera.
+La transmisión maliciosa o falsa de señales de emergencia (Mayday / Pan Pan) no es una broma: en España, si hace movilizar a los servicios de salvamento, es un delito castigado con prisión o multa^[[Código Penal, art. 561](https://www.boe.es/eli/es/lo/1995/11/23/10/con#a561).], además del riesgo operacional real que genera al desviar recursos de emergencia. Utilízalas exclusivamente cuando la situación real lo requiera.
 :::
 
 ## Técnica de micrófono
@@ -161,7 +161,7 @@ Las radios VHF aeronáuticas operan en la banda de **117,975 MHz a 137,000 MHz**
 
 ### Obligatoriedad del espaciado 8,33 kHz
 
-Los detalles técnicos y la normativa sobre el espaciado de canales VHF se desarrollan en el capítulo 7. Como regla práctica para la operación: comprueba que tu equipo es **compatible con 8,33 kHz** antes de volar: una radio de 25 kHz no puede sintonizar la mayoría de frecuencias modernas del ATC europeo^[Reglamento de Ejecución (UE) 2023/1770, AUR.COM.3001–3005; desarrollado en el capítulo 7.]. En la práctica, ese requisito se reconoce por el marcado **ETSO-2C169a** (o su revisión vigente **ETSO-2C169b**), el estándar técnico europeo de EASA que certifica una radio VHF para el espaciado de 8,33 kHz.
+Los detalles técnicos y la normativa sobre el espaciado de canales VHF se desarrollan en el capítulo 7. Como regla práctica para la operación: comprueba que tu equipo es **compatible con 8,33 kHz** antes de volar: una radio de 25 kHz no puede sintonizar la mayoría de frecuencias modernas del ATC europeo^[[Reglamento de Ejecución (UE) 2023/1770, AUR.COM.3001–3005](https://eur-lex.europa.eu/eli/reg_impl/2023/1770?locale=es); desarrollado en el capítulo 7.]. En la práctica, ese requisito se reconoce por el marcado **ETSO-2C169a** (o su revisión vigente **ETSO-2C169b**), el estándar técnico europeo de EASA que certifica una radio VHF para el espaciado de 8,33 kHz.
 
 ### Ejercicios de procedimientos operativos
 

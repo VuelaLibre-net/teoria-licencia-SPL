@@ -12,7 +12,7 @@ Es una grabación de voz —normalmente sintética— que suena en bucle continu
 * **Condiciones meteorológicas** actuales: viento, visibilidad, nubes, temperatura, punto de rocío y QNH.
 * **Información operativa:** obras en calles de rodaje, avisos de cizalladura o presencia de aves.
 
-Cada boletín lleva una letra del alfabeto fonético como **código de información** («Información Bravo», por ejemplo). Cuando cambian significativamente las condiciones o la pista en uso, el boletín avanza a la siguiente letra («Información Charlie»). En España, las radiodifusiones **ATIS y VOLMET se emiten en inglés**^[AIP España, GEN 3.4, § 3.4.], por lo que conviene familiarizarse con su estructura hablada:
+Cada boletín lleva una letra del alfabeto fonético como **código de información** («Información Bravo», por ejemplo). Cuando cambian significativamente las condiciones o la pista en uso, el boletín avanza a la siguiente letra («Información Charlie»). En España, las radiodifusiones **ATIS y VOLMET se emiten en inglés**^[[AIP España, GEN 3.4, § 3.4](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_3_4_es.pdf).], por lo que conviene familiarizarse con su estructura hablada:
 
 > *«Jerez information Bravo, time one one three zero. Runway in use zero two. Wind zero four zero degrees, one zero knots. Visibility one zero kilometres. Clouds few at four thousand five hundred feet. Temperature two two, dew point one zero. QNH one zero one eight. Advise on initial contact you have information Bravo.»*
 
@@ -78,7 +78,7 @@ Cuando calculas el planeo final o la componente cruzada, necesitas saber en qué
 
 ### SIGMET y AIRMET
 
-El VOLMET te permite saber qué tiempo hace en los aeropuertos que cubre. ¿Y si hay turbulencia en la sierra que vas a cruzar? En España, el VOLMET difunde los METAR con QNH y TREND. Para saber qué avisos hay en ruta, consulta los **SIGMET** y **AIRMET** vigentes en la información meteorológica de AEMET antes de salir^[AIP España, GEN 3.5, apartados 7 y 8.].
+El VOLMET te permite saber qué tiempo hace en los aeropuertos que cubre. ¿Y si hay turbulencia en la sierra que vas a cruzar? En España, el VOLMET difunde los METAR con QNH y TREND. Para saber qué avisos hay en ruta, consulta los **SIGMET** y **AIRMET** vigentes en la información meteorológica de AEMET antes de salir^[[AIP España, GEN 3.5, apartados 7 y 8](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_3_5_es.pdf).].
 
 * **SIGMET** (*Significant Meteorological Information*): aviso emitido por los centros meteorológicos de vigilancia para fenómenos severos en ruta —tormentas eléctricas, engelamiento intenso, turbulencia severa, cenizas volcánicas—. Cubre grandes áreas y tiene validez de hasta 4 horas (6 h para cenizas volcánicas y ciclones tropicales).
 * **AIRMET** (*Airmen’s Meteorological Information*): aviso de menor severidad, dirigido especialmente a la aviación de bajo nivel y la aviación general. Cubre fenómenos moderados —turbulencia moderada, engelamiento moderado, visibilidad reducida— que no alcanzan el umbral del SIGMET.
@@ -89,7 +89,7 @@ Fíjate en la zona, los niveles y las horas de validez del aviso. Imagina que un
 
 El **AIREP** (*Aircraft Report*) es el informe que tú, como piloto, transmites al FIS o al ATC cuando encuentras en ruta condiciones meteorológicas peligrosas que no estaban pronosticadas.
 
-Si te metes en turbulencia fuerte, engelamiento, tormenta, granizo u ondas orográficas intensas, emites un AIREP especial con tu posición, hora y altitud^[Reglamento de Ejecución (UE) n.º 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.12005 y Apéndice 5.]. Así el ATC puede avisar a los demás tráficos en esa zona:
+Si te metes en turbulencia fuerte, engelamiento, tormenta, granizo u ondas orográficas intensas, emites un AIREP especial con tu posición, hora y altitud^[[Reglamento de Ejecución (UE) n.º 923/2012 (*Standardised European Rules of the Air*, SERA), SERA.12005 y Apéndice 5](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).]. Así el ATC puede avisar a los demás tráficos en esa zona:
 
 *Ejemplo de AIREP especial por radio:*
 

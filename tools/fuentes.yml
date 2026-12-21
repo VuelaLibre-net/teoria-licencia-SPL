@@ -22,8 +22,10 @@
 #   Sólo los consolidados recientes las traen: hay que mirar la página.
 # - Si EUR-Lex no tiene consolidado, la ELI sin /oj lleva a una página de
 #   resultados de búsqueda: entonces se enlaza el texto original (/oj).
-# - El Convenio de Chicago no se enlaza: la OACI reorganizó su web en 2026,
-#   los PDF del Doc 7300 dan 404 y no hay una URL oficial estable.
+# - El Convenio de Chicago y los documentos de la OACI (anexos, PANS, Doc
+#   4444) no se enlazan: la OACI reorganizó su web en 2026, los PDF del Doc
+#   7300 dan 404 y no hay una URL oficial estable. Tampoco la guía de
+#   fraseología A-ASA-FRAS-01 de AESA, cuyo PDF redirige ahora a la portada.
 #
 # Una fuente con `prefijo: true` admite cualquier URL que empiece por la suya.
 
@@ -155,6 +157,13 @@
   idioma: es
   anclas: Ninguna para las normas MED.A.xxx del anexo.
 
+- id: reglamento-2023-1771
+  nombre: Reglamento de Ejecución (UE) 2023/1771 (equipos para el cielo único europeo; modifica el 2017/373)
+  url: https://eur-lex.europa.eu/eli/reg_impl/2023/1771/oj?locale=es
+  idioma: es
+  anclas: Ninguna.
+  nota: Sin consolidado accesible por ELI; se enlaza el texto original.
+
 - id: reglamento-2017-373
   nombre: Reglamento de Ejecución (UE) 2017/373 (proveedores de servicios de navegación aérea)
   url: https://eur-lex.europa.eu/eli/reg_impl/2017/373?locale=es
@@ -222,6 +231,21 @@
   idioma: es
   anclas: "#a5 (art. 5), #anii (anexo II)."
 
+- id: rca
+  nombre: Reglamento de Circulación Aérea (Real Decreto 57/2002)
+  url: https://www.boe.es/eli/es/rd/2002/01/18/57/con
+  idioma: es
+  anclas: Ninguna; los apartados del anexo no tienen ancla propia.
+  nota: >-
+    El Real Decreto 1180/2018 derogó buena parte del RCA, pero lo que
+    se cita (p. ej. 4.6.5.3.1, códigos SSR) sigue en el consolidado.
+
+- id: codigo-penal
+  nombre: Código Penal (Ley Orgánica 10/1995)
+  url: https://www.boe.es/eli/es/lo/1995/11/23/10/con
+  idioma: es
+  anclas: "#aN (art. 561 = #a561)."
+
 - id: rd-1189-2011
   nombre: Real Decreto 1189/2011 (aeródromos de uso restringido)
   url: https://www.boe.es/eli/es/rd/2011/08/19/1189/con
@@ -276,6 +300,14 @@
     Cada sección tiene una URL fija que no cambia con las enmiendas AIRAC:
     contenido_AIP/ENR/LE_ENR_1_7_es.pdf. Alguna sólo existe en inglés
     (ENR 5.1: LE_ENR_5_1_en.pdf).
+
+- id: guia-vfr-enaire
+  nombre: ENAIRE, Guía VFR (fichas de aeródromo)
+  url: https://guiavfr.enaire.es/contenido_GuiaVFR/
+  prefijo: true
+  idioma: es
+  anclas: Ninguna.
+  nota: Cada aeródromo tiene su ficha fija por indicador OACI (AD/LE_guiaVFR_LEFM.pdf).
 
 # --- Publicaciones de seguridad de EASA
 

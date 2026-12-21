@@ -30,12 +30,12 @@ Durante décadas, el espectro VHF de aviación se dividió en canales separados 
 
 La solución fue reducir el espaciado de cada canal de 25 kHz a **8,33 kHz**. Con eso, el número de canales disponibles en la misma porción del espectro se triplicó.
 
-La normativa europea vigente exige radios compatibles con **8,33 kHz**^[Reglamento de Ejecución (UE) 2023/1770, Anexo I, AUR.COM.3001–3005 (derogó el Reglamento (UE) n.º 1079/2012 el 5 de octubre de 2023).]. En España, la exención general para vuelos VFR expiró el **1 de enero de 2023**^[AIP España, ENR 1.8-1.]: desde entonces los vuelos VFR deben ir equipados con radios compatibles con **8,33 kHz**, igual que los IFR venían cumpliendo antes.
+La normativa europea vigente exige radios compatibles con **8,33 kHz**^[[Reglamento de Ejecución (UE) 2023/1770, Anexo I, AUR.COM.3001–3005](https://eur-lex.europa.eu/eli/reg_impl/2023/1770?locale=es) (derogó el Reglamento (UE) n.º 1079/2012 el 5 de octubre de 2023).]. En España, la exención general para vuelos VFR expiró el **1 de enero de 2023**^[[AIP España, ENR 1.8-1](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_8_en.pdf).]: desde entonces los vuelos VFR deben ir equipados con radios compatibles con **8,33 kHz**, igual que los IFR venían cumpliendo antes.
 
 ::: {.callout-important title="Normativa"}
 Si tu velero lleva una radio antigua de 25 kHz —la que solo marca diales acabados en .000, .025, .050 o .075—, la regla general en Europa es que ya no basta: para operar con las dependencias modernas del ATC necesitas un equipo capaz de sintonizar el espaciado de 8,33 kHz.
 
-Hay una excepción en España: el **AIP España** mantiene unas **sub-bandas nacionales en 25 kHz para comunicaciones aire-aire y aire-tierra hasta el 31-12-2028** (`122,000–123,050`, `123,150–123,675` y `129,700–130,875 MHz`), salvo en las frecuencias utilizadas en aeródromos y helipuertos de uso público^[AIP España, ENR 1.8-2 y AD 1.3-1; exenciones notificadas a la Comisión conforme a los Reglamentos de Ejecución (UE) 2023/1770 y 2023/1771.]. Con ese matiz legal sobre la mesa, la recomendación práctica es clara: equipa 8,33 kHz sin dudarlo, porque sin él no te comunicarás con la mayoría de las dependencias ATC.
+Hay una excepción en España: el **AIP España** mantiene unas **sub-bandas nacionales en 25 kHz para comunicaciones aire-aire y aire-tierra hasta el 31-12-2028** (`122,000–123,050`, `123,150–123,675` y `129,700–130,875 MHz`), salvo en las frecuencias utilizadas en aeródromos y helipuertos de uso público^[[AIP España, ENR 1.8-2](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_8_en.pdf) y [AD 1.3-1](https://aip.enaire.es/AIP/contenido_AIP/AD/LE_AD_1_3_es.pdf); exenciones notificadas a la Comisión conforme a los Reglamentos de Ejecución (UE) [2023/1770](https://eur-lex.europa.eu/eli/reg_impl/2023/1770?locale=es) y [2023/1771](https://eur-lex.europa.eu/eli/reg_impl/2023/1771/oj?locale=es).]. Con ese matiz legal sobre la mesa, la recomendación práctica es clara: equipa 8,33 kHz sin dudarlo, porque sin él no te comunicarás con la mayoría de las dependencias ATC.
 :::
 
 ## El *squelch*: la puerta del ruido
@@ -68,7 +68,7 @@ En alta montaña, anticipa esto con dos medidas:
 
 ## Frecuencias usuales en aviación deportiva
 
-Sales de Fuentemilanos y vas a tomar en Marugán. Si dejas la radio en 123,400 MHz, puedes seguir oyendo a los tráficos de Fuentemilanos y perderte las llamadas de quienes ya están en el circuito de Marugán, en 123,500 MHz. Antes de salir, anota el canal de cada campo que vayas a utilizar^[ENAIRE, Guía VFR, fichas de Fuentemilanos (LEFM) y Air Marugán (LEIR).].
+Sales de Fuentemilanos y vas a tomar en Marugán. Si dejas la radio en 123,400 MHz, puedes seguir oyendo a los tráficos de Fuentemilanos y perderte las llamadas de quienes ya están en el circuito de Marugán, en 123,500 MHz. Antes de salir, anota el canal de cada campo que vayas a utilizar^[ENAIRE, Guía VFR, fichas de [Fuentemilanos (LEFM)](https://guiavfr.enaire.es/contenido_GuiaVFR/AD/LE_guiaVFR_LEFM.pdf) y [Air Marugán (LEIR)](https://guiavfr.enaire.es/contenido_GuiaVFR/AD/LE_guiaVFR_LEIR.pdf).].
 
 | Frecuencia (MHz) | Uso habitual | Ámbito y advertencia |
 | --- | --- | --- |
@@ -80,7 +80,7 @@ Sales de Fuentemilanos y vas a tomar en Marugán. Si dejas la radio en 123,400 M
 | **123,500** | Autoinformación en campos concretos | Por ejemplo, Air Marugán. Comprueba la asignación en la Guía VFR o en la carta VAC del aeródromo. |
 : Frecuencias VHF de referencia para el piloto de planeador
 
-Las frecuencias de **FIS regionales** de España (Madrid, Barcelona, Sevilla, Palma de Mallorca, Gran Canaria) varían por sector y altitud. Se publican en el AIP España (GEN 3.3) y en las cartas de navegación OACI 1:500.000. Cada aeródromo con torre, AFIS o frecuencia propia publica su canal en la **Guía VFR** o carta **VAC** correspondiente. Salvo `121,500 MHz`, las frecuencias de la tabla superior pertenecen a las sub-bandas nacionales del AIP España^[AIP España, ENR 1.8-2.], pero muchas están asignadas localmente a aeródromos concretos: consulta siempre la Guía VFR antes de transmitir.
+Las frecuencias de **FIS regionales** de España (Madrid, Barcelona, Sevilla, Palma de Mallorca, Gran Canaria) varían por sector y altitud. Se publican en el AIP España (GEN 3.3) y en las cartas de navegación OACI 1:500.000. Cada aeródromo con torre, AFIS o frecuencia propia publica su canal en la **Guía VFR** o carta **VAC** correspondiente. Salvo `121,500 MHz`, las frecuencias de la tabla superior pertenecen a las sub-bandas nacionales del AIP España^[[AIP España, ENR 1.8-2](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_8_en.pdf).], pero muchas están asignadas localmente a aeródromos concretos: consulta siempre la Guía VFR antes de transmitir.
 
 ::: {.callout-note title="Airmanship"}
 Con el espaciado de 8,33 kHz, las cartas y las radios muestran **canales**, no frecuencias exactas: verás diales acabados en .005, .010, .015… y a veces un sufijo «C». No es un error de sintonía; es la nomenclatura del canal, que no coincide con la frecuencia real. Sintoniza el canal tal como figura en la carta.
@@ -92,15 +92,15 @@ Antes de cada travesía, anota las frecuencias de FIS de los sectores que atrave
 
 ## El transpondedor: identificación secundaria en vuelo
 
-El **transpondedor** (*XPDR*) responde al radar secundario con un código de cuatro cifras (*squawk*). Si el controlador te pide «*Squawk ident*», pulsa **IDENT** para que tu eco destaque en su pantalla. Úsalo sólo cuando te lo pida^[SERA.13001(b).].
+El **transpondedor** (*XPDR*) responde al radar secundario con un código de cuatro cifras (*squawk*). Si el controlador te pide «*Squawk ident*», pulsa **IDENT** para que tu eco destaque en su pantalla. Úsalo sólo cuando te lo pida^[[SERA.13001(b)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).].
 
 ### ¿Qué código selecciono?
 
 En España, antes de entrar en cobertura de radar secundario, comprueba si el control te ha asignado un código. Si no has recibido instrucciones, selecciona **7000 en vuelo no controlado** o **2000 en vuelo controlado**. Recuerda que también puedes volar en VFR bajo control, por ejemplo, al cruzar una zona de clase D con autorización.
 
-Mientras sigas en cobertura, **mantén el último código** que te hayan asignado o que hayas seleccionado, salvo que el control te indique otra cosa^[Reglamento de Circulación Aérea, apartado 4.6.5.3.1. El AIP España, ENR 1.6, apartado 2.1, recoge las mismas claves para la entrada en las FIR/UIR de Madrid, Barcelona y Canarias. Si vuelas en otro país, consulta su AIP y SERA.13005(b).].
+Mientras sigas en cobertura, **mantén el último código** que te hayan asignado o que hayas seleccionado, salvo que el control te indique otra cosa^[[Reglamento de Circulación Aérea, apartado 4.6.5.3.1](https://www.boe.es/eli/es/rd/2002/01/18/57/con). El AIP España, ENR 1.6, apartado 2.1, recoge las mismas claves para la entrada en las FIR/UIR de Madrid, Barcelona y Canarias. Si vuelas en otro país, consulta su AIP y SERA.13005(b).].
 
-Hay tres códigos especiales^[SERA.13005(a). En caso de emergencia, si el control ya te ha asignado un código, mantenlo salvo que tengas motivos concretos para preferir el 7700. En caso de interferencia ilícita, intenta seleccionar el 7500 o, si las circunstancias lo aconsejan, el 7700.].
+Hay tres códigos especiales^[[SERA.13005(a)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es). En caso de emergencia, si el control ya te ha asignado un código, mantenlo salvo que tengas motivos concretos para preferir el 7700. En caso de interferencia ilícita, intenta seleccionar el 7500 o, si las circunstancias lo aconsejan, el 7700.].
 
 * **7700** para una emergencia general.
 * **7600** para un fallo de radio.
@@ -108,13 +108,13 @@ Hay tres códigos especiales^[SERA.13005(a). En caso de emergencia, si el contro
 
 ### ¿Dónde es obligatorio?
 
-En España, salvo que la Dirección General de Aviación Civil te haya concedido una exención, tienes que llevar y usar el transpondedor en tres casos^[AIP España, ENR 1.6, apartado 2.1, y SERA.6005(b). La obligación es independiente de la clase de espacio aéreo.].
+En España, salvo que la Dirección General de Aviación Civil te haya concedido una exención, tienes que llevar y usar el transpondedor en tres casos^[[AIP España, ENR 1.6, apartado 2.1](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_6_es.pdf), y [SERA.6005(b)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es). La obligación es independiente de la clase de espacio aéreo.].
 
 * A **FL145 o superior** en las FIR/UIR de Madrid, Barcelona y Canarias.
 * A cualquier nivel en los **TMA** de Madrid, Zaragoza, Sevilla, Barcelona, Palma de Mallorca, Valencia (incluidos sus espacios delegados) y Canarias.
 * En las **TMZ** (*Transponder Mandatory Zone*). Puedes consultarlas en la carta ENR 6.11 del AIP España.
 
-¿Y fuera de esas zonas? Si tu planeador lleva un transpondedor operativo, **llévalo encendido durante todo el vuelo**, en modo ALT si transmite altitud. Si el suministro eléctrico es insuficiente, puedes apagarlo sólo fuera de las zonas de uso obligatorio^[SERA.13001(a) y (c) y SERA.13010(a). Mantén la transmisión de la altitud de presión salvo que el control te indique lo contrario.].
+¿Y fuera de esas zonas? Si tu planeador lleva un transpondedor operativo, **llévalo encendido durante todo el vuelo**, en modo ALT si transmite altitud. Si el suministro eléctrico es insuficiente, puedes apagarlo sólo fuera de las zonas de uso obligatorio^[[SERA.13001(a) y (c) y SERA.13010(a)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es). Mantén la transmisión de la altitud de presión salvo que el control te indique lo contrario.].
 
 ::: {.postit}
 **Resumen del capítulo: principios de propagación VHF**

@@ -8,7 +8,7 @@
 
 La radio es el canal principal entre tú y los servicios de tránsito aéreo. Todo lo que ocurre en el espacio aéreo controlado pasa por ahí, en tiempo real. La regulación no es cosa de cada país: el **Anexo 10 al Convenio sobre Aviación Civil Internacional** de la OACI (*International Civil Aviation Organization*) fija los estándares técnicos y procedimentales que todos los Estados miembro aplican.
 
-Las comunicaciones de voz van en la banda aeronáutica de VHF (*Very High Frequency*), entre **117,975 MHz y 137,000 MHz**, con modulación de amplitud (AM). Los canales de voz van de `118,000` a `136,975 MHz` con separación de 25 kHz, y hasta el canal `136,990` con 8,33 kHz. Las ondas VHF no doblan el horizonte: su alcance depende de la línea de visión (*line of sight*), así que cuanto más alto vueles, más lejos llegas. En zonas montañosas o a baja altura puede que necesites un *relay*, otra estación que retransmita tu mensaje. El espaciado de canales en Europa es **8,33 kHz**^[Reglamento de Ejecución (UE) 2023/1770; la parte técnica y el detalle normativo están en el capítulo 7.].
+Las comunicaciones de voz van en la banda aeronáutica de VHF (*Very High Frequency*), entre **117,975 MHz y 137,000 MHz**, con modulación de amplitud (AM). Los canales de voz van de `118,000` a `136,975 MHz` con separación de 25 kHz, y hasta el canal `136,990` con 8,33 kHz. Las ondas VHF no doblan el horizonte: su alcance depende de la línea de visión (*line of sight*), así que cuanto más alto vueles, más lejos llegas. En zonas montañosas o a baja altura puede que necesites un *relay*, otra estación que retransmita tu mensaje. El espaciado de canales en Europa es **8,33 kHz**^[[Reglamento de Ejecución (UE) 2023/1770](https://eur-lex.europa.eu/eli/reg_impl/2023/1770?locale=es); la parte técnica y el detalle normativo están en el capítulo 7.].
 
 En el vocabulario OACI y SERA, la estación en tierra es la **estación aeronáutica** (*aeronautical station*). Las dependencias de tránsito aéreo se identifican con el sufijo del servicio que prestan (*Torre*, *Aproximación*, *Control*, *Información*, *Rodadura*, *Autorizaciones*); el sufijo **«Radio»** corresponde específicamente a estaciones aeronáuticas aire-tierra que no prestan servicio ATS^[OACI, Anexo 10, Vol. II, § 5.2.1.7.1.1.]. Tú, desde el planeador, operas como **estación de aeronave** (*aircraft station*).
 
@@ -22,7 +22,7 @@ Hablar por radio con el ATC sigue un procedimiento concreto, y su regla más imp
 
 ¿Por qué? Porque es la única forma que tiene el controlador de tránsito aéreo (*Air Traffic Controller*, ATC) de saber que recibiste la instrucción correctamente. Si no escucha tu colación, no sabe si le has oído o si entendiste otra cosa.
 
-Conforme al reglamento europeo SERA^[Reglamento de Ejecución (UE) n.º 923/2012 (*Standardised European Rules of the Air*), SERA.8015(e); coherente con OACI, Anexo 11 y PANS-ATM (Doc 4444).], es **obligatorio** colacionar:
+Conforme al reglamento europeo SERA^[[Reglamento de Ejecución (UE) n.º 923/2012 (*Standardised European Rules of the Air*), SERA.8015(e)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es); coherente con OACI, Anexo 11 y PANS-ATM (Doc 4444).], es **obligatorio** colacionar:
 
 * Todas las autorizaciones de ruta y los permisos o instrucciones relativos a pista (entrar, aterrizar, despegar, mantenerse en espera a distancia, cruzar, rodar o retroceder en cualquier pista).
 * Instrucciones de rumbo, velocidad, altitud o nivel de vuelo.
@@ -33,7 +33,7 @@ Conforme al reglamento europeo SERA^[Reglamento de Ejecución (UE) n.º 923/2012
 * Las transferencias a otras dependencias ATC.
 
 ::: {.callout-important title="Normativa"}
-La obligación de colacionar autorizaciones e instrucciones críticas está fijada en el reglamento europeo **SERA**. Por su parte, la normativa europea de proveedores ATS^[Reglamento de Ejecución (UE) 2017/373, ATS.OR.455.] obliga a conservar las comunicaciones grabadas un mínimo de 30 días —y durante más tiempo si son relevantes para una investigación o reclamación—. Omitir una colación o hacerla mal es una desviación de procedimiento que puede acabar en incidente o accidente.
+La obligación de colacionar autorizaciones e instrucciones críticas está fijada en el reglamento europeo **SERA**. Por su parte, la normativa europea de proveedores ATS^[[Reglamento de Ejecución (UE) 2017/373, ATS.OR.455](https://eur-lex.europa.eu/eli/reg_impl/2017/373?locale=es).] obliga a conservar las comunicaciones grabadas un mínimo de 30 días —y durante más tiempo si son relevantes para una investigación o reclamación—. Omitir una colación o hacerla mal es una desviación de procedimiento que puede acabar en incidente o accidente.
 :::
 
 ::: {.callout-warning title="Seguridad"}
@@ -42,17 +42,17 @@ No colacionar una autorización de despegue o aterrizaje es una de las causas m�
 
 ## Fraseología estándar
 
-En la radio no hay sitio para el lenguaje coloquial. Cada palabra tiene un significado exacto, y usarla mal crea ambigüedad donde no puede haberla. La **fraseología estándar**^[SERA.14045, Tabla S14-4, y SERA.14075(c).] existe precisamente para eso: transmitir información sin margen de error y sin bloquear la frecuencia más de lo necesario.
+En la radio no hay sitio para el lenguaje coloquial. Cada palabra tiene un significado exacto, y usarla mal crea ambigüedad donde no puede haberla. La **fraseología estándar**^[[SERA.14045, Tabla S14-4, y SERA.14075(c)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).] existe precisamente para eso: transmitir información sin margen de error y sin bloquear la frecuencia más de lo necesario.
 
 Los términos que tienes que conocer desde el primer día:
 
-* **Afirma** (*Affirm*): «Sí», «El permiso ha sido concedido» o «Es correcto». La OACI lo acortó desde *Affirmative* para evitar confusiones con *Negative* cuando hay ruido en la frecuencia, así que «Afirmativo» se evita siempre. En la tabla oficial en español de SERA figura como **AFIRMO** (*AFFIRM*), mientras que la normativa española y la guía de fraseología de AESA^[SERA.14045(b), Tabla S14-4; Real Decreto 1180/2018 y Guía A-ASA-FRAS-01 de AESA.] normalizan **AFIRMA**.
+* **Afirma** (*Affirm*): «Sí», «El permiso ha sido concedido» o «Es correcto». La OACI lo acortó desde *Affirmative* para evitar confusiones con *Negative* cuando hay ruido en la frecuencia, así que «Afirmativo» se evita siempre. En la tabla oficial en español de SERA figura como **AFIRMO** (*AFFIRM*), mientras que la normativa española y la guía de fraseología de AESA^[[SERA.14045(b), Tabla S14-4](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es); [Real Decreto 1180/2018](https://www.boe.es/eli/es/rd/2018/09/21/1180/con) y Guía A-ASA-FRAS-01 de AESA.] normalizan **AFIRMA**.
 * **Negativo** (*Negative*): «No», «El permiso no ha sido concedido» o «Incorrecto».
 * **Wilco** (*Will comply*): «Entendido, actuaré en consecuencia». Lo usas cuando recibes una instrucción que no exige colación obligatoria.
 * **Solicito** (*Request*): Para pedir una autorización, un servicio o información. Por ejemplo: «Solicito autorización de rodaje».
 * **Recibido** (*Roger*): «He recibido tu transmisión». Ojo: no es una respuesta a una pregunta, y no sustituye a una colación cuando esta es obligatoria.
 * **Imposible** (*Unable*): «No puedo cumplir su solicitud, instrucción o autorización». Es imprescindible en planeador sin motor —por ejemplo, si el ATC pide mantener una altitud o una espera que no puedes sostener— y suele acompañarse del motivo.
-* **Espere** (*Standby*): «Espere y le llamaré». No equivale ni a aprobación ni a denegación^[GM7 SERA.14045.]: mantente a la escucha y no ejecutes todavía la maniobra solicitada.
+* **Espere** (*Standby*): «Espere y le llamaré». No equivale ni a aprobación ni a denegación^[[GM7 SERA.14045](https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-standardised-european-rules-air).]: mantente a la escucha y no ejecutes todavía la maniobra solicitada.
 * **Corrección** (*Correction*): «Ha habido un error en esta transmisión; la versión correcta es…».
 * **Repita** (*Say again*): «Repítame todo o parte de su última transmisión».
 * **Confirme** (*Confirm*): «Solicito verificación de…» (autorización, instrucción, medida o información).
@@ -72,7 +72,7 @@ Un dígito mal entendido puede cambiarte el QNH, la frecuencia o el nivel de vue
 
 ### Transmisión de números
 
-Por norma general^[SERA.14035(a)(1).], todos los números se transmiten **dígito a dígito**, sin agrupar:
+Por norma general^[[SERA.14035(a)(1)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).], todos los números se transmiten **dígito a dígito**, sin agrupar:
 
 * «34» → «*tres cuatro*» (nunca «treinta y cuatro»)
 * «2576» → «*dos cinco siete seis*»
@@ -85,7 +85,7 @@ También van dígito a dígito, salvo una única forma redonda en cada caso:
 * **Niveles de vuelo**: siempre dígito a dígito, salvo centenas redondas (`FL 100` → «*nivel de vuelo cien*»).
 * **Códigos de transpondedor**: siempre dígito a dígito, salvo millares redondos (`7000` → «*siete mil*»).
 
-En las demás magnitudes —**altitudes, alturas de nubes, visibilidad y alcance visual en pista (RVR)**—, las centenas y los millares redondos sí se dicen como unidades^[SERA.14035(a)(2).]:
+En las demás magnitudes —**altitudes, alturas de nubes, visibilidad y alcance visual en pista (RVR)**—, las centenas y los millares redondos sí se dicen como unidades^[[SERA.14035(a)(2)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).]:
 
 * «200» → «*doscientos*»
 * «2000» → «*dos mil*»
@@ -101,7 +101,7 @@ En aviación la hora es siempre **UTC** (*Coordinated Universal Time*), también
 
 ### Transmisión de canales y frecuencias VHF
 
-Para identificar un canal de voz VHF se pronuncian los **seis dígitos** del designador con la palabra **«coma»** para el decimal^[SERA.14035(a)(6).]. La única excepción son los canales cuyos dígitos 5.º y 6.º son cero: en ese caso se transmiten solo los **cuatro primeros dígitos**:
+Para identificar un canal de voz VHF se pronuncian los **seis dígitos** del designador con la palabra **«coma»** para el decimal^[[SERA.14035(a)(6)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).]. La única excepción son los canales cuyos dígitos 5.º y 6.º son cero: en ese caso se transmiten solo los **cuatro primeros dígitos**:
 
 * 123,500 → «*uno dos tres coma cinco*» (4 dígitos: 5.º y 6.º son cero)
 * 124,400 → «*uno dos cuatro coma cuatro*» (4 dígitos: 5.º y 6.º son cero)
