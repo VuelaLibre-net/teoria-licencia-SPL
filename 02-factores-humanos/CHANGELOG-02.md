@@ -43,6 +43,8 @@ rompe la compilación.
   tripulaciones y para planeadores), la CS-22, la Ley 209/1964 en el BOE (al artículo 31), la
   guía 9.2.8 de ANZCOR, el *Glider Flying Handbook* de la FAA y el AltMoC de AESA. El texto de
   las notas no cambia. Las fuentes admitidas están en `tools/fuentes.yml`.
+* **Cap. 4, nota de la reinhalación** — un «&» separaba las dos fuentes (ANZCOR y FAA); ahora
+  las separa un punto y coma, como en el resto de notas.
 
 ## [1.0.0-rc.2] — 21 de diciembre de 2026
 
