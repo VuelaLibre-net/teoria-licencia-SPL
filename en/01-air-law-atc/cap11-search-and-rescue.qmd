@@ -21,7 +21,7 @@ The Search and Rescue service (**SAR**) is your final safety net. In Spain it is
 
 ### Organisation
 
-The **RCC** (Rescue Coordination Centre; the AIP calls them ARCCs) pulls the strings. Spain has three, one for each search and rescue region:^[AIP España, GEN 3.6.]
+The **RCC** (Rescue Coordination Centre; the AIP calls them ARCCs) pulls the strings. Spain has three, one for each search and rescue region:^[[AIP España, GEN 3.6](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_3_6_en.pdf).]
 
 1. **ARCC Madrid** (Torrejón): the region that coincides with the Madrid FIR, that is, the centre, west, north and south of the peninsula.
 2. **ARCC Palma**: the Barcelona FIR (the north-east of the peninsula and the Levante, the east coast) and the Balearic Islands, plus Andorra.
@@ -43,7 +43,7 @@ SAR does not go out searching “just because”. It acts in stages that match t
 
 The chain in the figure starts with the beacon. An **ELT** (installed in the aircraft) or a **PLB** (personal) transmits on **406 MHz**, the only frequency the Cospas-Sarsat satellites have detected since 2009, and on **121.5 MHz**, which SAR assets use with their direction finders to locate you in the final phase. Register it: the 406 MHz signal carries a code that identifies the beacon and its owner.
 
-Part-SAO requires you to carry life-saving and signalling equipment when you fly over areas in which search and rescue would be especially difficult, and its acceptable means of compliance specifies at least one ELT, one PLB or one equivalent registered emergency locator.^[Commission Implementing Regulation (EU) 2018/1976 (Part-SAO), SAO.IDE.125 and AMC1 SAO.IDE.125.] Do not confuse a registered 406 MHz beacon with commercial or live-tracking devices (such as FLARM/OGN or commercial satellite trackers like inReach): they are very helpful for your club or retrieve crew to follow you, but they do not replace the official Cospas-Sarsat system.
+Part-SAO requires you to carry life-saving and signalling equipment when you fly over areas in which search and rescue would be especially difficult, and its acceptable means of compliance specifies at least one ELT, one PLB or one equivalent registered emergency locator.^[[Commission Implementing Regulation (EU) 2018/1976 (Part-SAO), SAO.IDE.125](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=en) and [AMC1 SAO.IDE.125](https://www.easa.europa.eu/en/document-library/easy-access-rules/sailplane-rule-book-easy-access-rules).] Do not confuse a registered 406 MHz beacon with commercial or live-tracking devices (such as FLARM/OGN or commercial satellite trackers like inReach): they are very helpful for your club or retrieve crew to follow you, but they do not replace the official Cospas-Sarsat system.
 
 Keep in mind how SAR is triggered in everyday gliding: if you fly **without a flight plan**, ATS will not automatically open INCERFA, ALERFA or DETRESFA, and raising the alarm depends on your club or your contacts. Conversely, if you did file a flight plan and make a field landing, **close it as soon as possible** (arrival report) so that rescue assets are not launched unnecessarily.
 
@@ -60,7 +60,7 @@ If you are on the ground and an aircraft is looking for you, you have to tell it
 | **→** | **Proceeding in this direction** | An arrow showing the heading. |
 : Ground-to-air visual signals code. {#tbl-01-cap11-senales-socorro}
 
-How will you know the aircraft has understood you? By day, it **rocks its wings**; by night, it flashes its landing lights twice or switches its navigation lights on and off twice. If it makes none of these signals, it has not understood you.^[AIP España, GEN 3.6.]
+How will you know the aircraft has understood you? By day, it **rocks its wings**; by night, it flashes its landing lights twice or switches its navigation lights on and off twice. If it makes none of these signals, it has not understood you.^[[AIP España, GEN 3.6](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_3_6_en.pdf).]
 
 ![Visual distress signals code.](imagenes/01-cap11-senales-socorro.jpg){#fig-01-cap11-senales-tierra-aire}
 

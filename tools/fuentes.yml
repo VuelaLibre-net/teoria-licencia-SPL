@@ -20,18 +20,25 @@
 # - En EUR-Lex valen las anclas con nombre (#art_3, #anx_V), que siguen el
 #   número del artículo o del anexo; no las generadas (#id-…), que cambian.
 #   Sólo los consolidados recientes las traen: hay que mirar la página.
-# - Si EUR-Lex no tiene consolidado, la ELI sin /oj lleva a una página de
-#   resultados de búsqueda: entonces se enlaza el texto original (/oj).
+# - Si la ELI sin /oj lleva a una página de resultados de búsqueda, se enlaza
+#   el texto original (/oj). Ojo: esa página sale también cuando EUR-Lex
+#   falla («Service temporarily not available»), no sólo cuando no hay
+#   consolidado; se comprueba en la ficha del acto (legal-content/…/TXT).
 # - El Convenio de Chicago y los documentos de la OACI (anexos, PANS, Doc
 #   4444) no se enlazan: la OACI reorganizó su web en 2026, los PDF del Doc
 #   7300 dan 404 y no hay una URL oficial estable. Tampoco la guía de
 #   fraseología A-ASA-FRAS-01 de AESA, cuyo PDF redirige ahora a la portada.
+#
+# La edición inglesa (en/) enlaza las mismas fuentes en inglés cuando existen:
+# EUR-Lex con ?locale=en (campo `en`) y las secciones del AIP en su PDF _en.
+# El BOE no tiene traducción oficial: se enlaza el texto español.
 #
 # Una fuente con `prefijo: true` admite cualquier URL que empiece por la suya.
 
 - id: sera
   nombre: Reglamento de Ejecución (UE) n.º 923/2012 (SERA)
   url: https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es
+  en: https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en
   idioma: es
   anclas: >-
     Ninguna. Es la ELI de la versión actualizada: abre el consolidado vigente.
@@ -54,6 +61,7 @@
 - id: part-sao
   nombre: Reglamento de Ejecución (UE) 2018/1976 (Part-SAO y Part-SFCL)
   url: https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=es
+  en: https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=en
   idioma: es
   anclas: >-
     Ninguna, como en el SERA: la ELI abre el consolidado vigente y las
@@ -136,30 +144,35 @@
 - id: reglamento-2018-1139
   nombre: Reglamento (UE) 2018/1139 (Reglamento base de EASA)
   url: https://eur-lex.europa.eu/eli/reg/2018/1139?locale=es
+  en: https://eur-lex.europa.eu/eli/reg/2018/1139?locale=en
   idioma: es
   anclas: "#anx_I … #anx_X para los anexos."
 
 - id: parte-21
   nombre: Reglamento (UE) n.º 748/2012 (Parte 21)
   url: https://eur-lex.europa.eu/eli/reg/2012/748?locale=es
+  en: https://eur-lex.europa.eu/eli/reg/2012/748?locale=en
   idioma: es
   anclas: Ninguna para las normas 21.A.xxx del anexo.
 
 - id: part-ml
   nombre: Reglamento (UE) n.º 1321/2014 (Part-ML en el anexo V ter)
   url: https://eur-lex.europa.eu/eli/reg/2014/1321?locale=es
+  en: https://eur-lex.europa.eu/eli/reg/2014/1321?locale=en
   idioma: es
   anclas: Ninguna para las normas ML.A.xxx del anexo.
 
 - id: part-med
   nombre: Reglamento (UE) n.º 1178/2011 (Part-MED en el anexo IV)
   url: https://eur-lex.europa.eu/eli/reg/2011/1178?locale=es
+  en: https://eur-lex.europa.eu/eli/reg/2011/1178?locale=en
   idioma: es
   anclas: Ninguna para las normas MED.A.xxx del anexo.
 
 - id: reglamento-2023-1771
   nombre: Reglamento de Ejecución (UE) 2023/1771 (equipos para el cielo único europeo; modifica el 2017/373)
   url: https://eur-lex.europa.eu/eli/reg_impl/2023/1771/oj?locale=es
+  en: https://eur-lex.europa.eu/eli/reg_impl/2023/1771/oj?locale=en
   idioma: es
   anclas: Ninguna.
   nota: Sin consolidado accesible por ELI; se enlaza el texto original.
@@ -167,31 +180,40 @@
 - id: reglamento-2017-373
   nombre: Reglamento de Ejecución (UE) 2017/373 (proveedores de servicios de navegación aérea)
   url: https://eur-lex.europa.eu/eli/reg_impl/2017/373?locale=es
+  en: https://eur-lex.europa.eu/eli/reg_impl/2017/373?locale=en
   idioma: es
   anclas: Ninguna para las normas ATS.xxx de los anexos.
 
 - id: reglamento-785-2004
   nombre: Reglamento (CE) n.º 785/2004 (seguros)
   url: https://eur-lex.europa.eu/eli/reg/2004/785?locale=es
+  en: https://eur-lex.europa.eu/eli/reg/2004/785?locale=en
   idioma: es
   anclas: Ninguna.
 
 - id: reglamento-300-2008
   nombre: Reglamento (CE) n.º 300/2008 (seguridad de la aviación civil)
   url: https://eur-lex.europa.eu/eli/reg/2008/300?locale=es
+  en: https://eur-lex.europa.eu/eli/reg/2008/300?locale=en
   idioma: es
   anclas: "#art_N."
 
 - id: reglamento-2015-1998
   nombre: Reglamento de Ejecución (UE) 2015/1998 (medidas de seguridad)
   url: https://eur-lex.europa.eu/eli/reg_impl/2015/1998/oj?locale=es
+  en: https://eur-lex.europa.eu/eli/reg_impl/2015/1998/oj?locale=en
   idioma: es
   anclas: Ninguna.
-  nota: Sin consolidado accesible por ELI; se enlaza el texto original.
+  nota: >-
+    Tiene consolidado (1-10-2026), pero la ELI de la versión vigente no
+    resolvió al comprobarla (diciembre de 2026): se enlaza el original, cuya
+    página lleva a la versión consolidada vigente. Revisar si la ELI sin /oj
+    funciona.
 
 - id: reglamento-2023-1770
   nombre: Reglamento de Ejecución (UE) 2023/1770 (equipos para el cielo único europeo, AUR.COM)
   url: https://eur-lex.europa.eu/eli/reg_impl/2023/1770?locale=es
+  en: https://eur-lex.europa.eu/eli/reg_impl/2023/1770?locale=en
   idioma: es
   anclas: Ninguna para las normas AUR.xxx del anexo.
   nota: Sin consolidado; la ELI abre el texto original.
@@ -199,21 +221,28 @@
 - id: reglamento-996-2010
   nombre: Reglamento (UE) n.º 996/2010 (investigación de accidentes)
   url: https://eur-lex.europa.eu/eli/reg/2010/996?locale=es
+  en: https://eur-lex.europa.eu/eli/reg/2010/996?locale=en
   idioma: es
   anclas: "#art_N."
 
 - id: reglamento-376-2014
   nombre: Reglamento (UE) n.º 376/2014 (notificación de sucesos)
   url: https://eur-lex.europa.eu/eli/reg/2014/376?locale=es
+  en: https://eur-lex.europa.eu/eli/reg/2014/376?locale=en
   idioma: es
   anclas: Ninguna. Su consolidado (2018) no trae anclas de artículo.
 
 - id: reglamento-2015-1018
   nombre: Reglamento de Ejecución (UE) 2015/1018 (sucesos de notificación obligatoria)
   url: https://eur-lex.europa.eu/eli/reg_impl/2015/1018/oj?locale=es
+  en: https://eur-lex.europa.eu/eli/reg_impl/2015/1018/oj?locale=en
   idioma: es
   anclas: "#anx_I … #anx_V."
-  nota: Sin consolidado; se enlaza el texto original.
+  nota: >-
+    Tiene consolidado (17-8-2026), pero la ELI de la versión vigente no
+    resolvió al comprobarla (diciembre de 2026): se enlaza el original, cuya
+    página lleva a la versión consolidada vigente. Revisar si la ELI sin /oj
+    funciona.
 
 # --- Normativa española (BOE, ELI del texto consolidado). Las anclas del BOE
 # no siguen el número del artículo en todas las normas (art. 30 del RD

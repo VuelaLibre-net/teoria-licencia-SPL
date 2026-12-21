@@ -35,7 +35,7 @@ Depending on how those oscillations develop over time, the behaviour falls into 
 
 Three oscillation modes deserve special attention in a sailplane:
 
-* **Short-period oscillation:** a quick pitching motion, lasting a second or two, after a gust or a jab on the stick. Certification requires it to be heavily damped^[EASA Certification Specifications CS-22, CS 22.181.], so it dies away almost at once.
+* **Short-period oscillation:** a quick pitching motion, lasting a second or two, after a gust or a jab on the stick. Certification requires it to be heavily damped^[[EASA Certification Specifications CS-22, CS 22.181](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).], so it dies away almost at once.
 * **Phugoid mode:** a slow, long-period longitudinal oscillation (about 10 to 15 seconds at normal sailplane speeds). The sailplane rises and falls, trading height for speed in gentle cycles. Its damping is weak, but the cycle is so slow that your usual small stick movements correct it without your noticing. It only shows up if you let go of the controls for a good while.
 * **Spiral instability:** a lateral dynamic instability. Most sailplanes are statically stable in roll, but dynamically they tend towards a slight **spiral divergence**: if left alone with a small angle of bank, the bank slowly increases until it becomes a descending spiral. It comes from the balance between two kinds of stability: strong directional stability, because the fin lines the nose up with the turn, and moderate lateral stability, because the dihedral is not enough to raise the lower wing. If the balance were the other way round, with a lot of lateral stability and little directional stability, **Dutch roll** would appear instead: a combined rolling and yawing oscillation from side to side. So always watch the lateral attitude, especially in cloud or when visual references to the horizon are lost.
 
@@ -55,7 +55,7 @@ The real limit is the **neutral point**: the CG position at which the wing and t
 * **CG too far aft:** this is the critical, dangerous condition. If the CG is behind the permitted limits, the sailplane becomes unstable: after any disturbance the nose tends to rise uncontrollably. Worse still: if the stall develops into a spin, the aft CG tends to flatten it, and a flat spin leaves the controls with no authority to stop it.
 
 ::: {.callout-important title="Regulation"}
-Part-SAO requires the pilot-in-command to^[Commission Implementing Regulation (EU) 2018/1976 (Part-SAO), SAO.GEN.130(d)(4).] “only commence a flight if he or she is satisfied that […] the mass of the sailplane and the centre of gravity location are such that the flight can be conducted within the limits defined by the aircraft flight manual (AFM)”.
+Part-SAO requires the pilot-in-command to^[[Commission Implementing Regulation (EU) 2018/1976 (Part-SAO), SAO.GEN.130(d)(4)](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=en).] “only commence a flight if he or she is satisfied that […] the mass of the sailplane and the centre of gravity location are such that the flight can be conducted within the limits defined by the aircraft flight manual (AFM)”.
 :::
 
 ## Lateral stability: the dihedral effect

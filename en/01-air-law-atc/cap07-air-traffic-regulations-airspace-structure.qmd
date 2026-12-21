@@ -26,7 +26,7 @@ This is the main split. In **controlled** airspace there is an ATC unit that giv
 
 ### Airspace classes
 
-ICAO and SERA define 7 classes,^[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.6001.] but in Spain we mainly use classes **A, C, D and E** (controlled) and **G** (uncontrolled) (@fig-01-cap07-clases-espacio).
+ICAO and SERA define 7 classes,^[[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.6001](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] but in Spain we mainly use classes **A, C, D and E** (controlled) and **G** (uncontrolled) (@fig-01-cap07-clases-espacio).
 
 | Class | Type | Requirements for VFR (gliders) |
 | --- | --- | --- |
@@ -37,12 +37,12 @@ ICAO and SERA define 7 classes,^[Commission Implementing Regulation (EU) No 923/
 | **G** | **Uncontrolled** | **Free**: you fly under your own responsibility. **Service**: flight information (FIS) only, if you request it. |
 : Airspace classes and VFR requirements for gliders. {#tbl-01-cap07-clases}
 
-Be careful with clearances too: an ATC clearance or instruction does not relieve you of the responsibility to avoid a collision.^[SERA.3201.] If you cannot comply with it safely, say so at once and ask for another.
+Be careful with clearances too: an ATC clearance or instruction does not relieve you of the responsibility to avoid a collision.^[[SERA.3201](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] If you cannot comply with it safely, say so at once and ask for another.
 
-The **transponder** does not depend on the airspace class. In Spain it is mandatory, except for exemptions granted by the Dirección General de Aviación Civil (Spanish Directorate General of Civil Aviation), in three cases: at **FL145 or above** (this matters on wave days), inside the Madrid, Zaragoza, Sevilla, Barcelona, Palma, Valencia —together with their delegated airspace— and Canarias TMAs at any level, and in **TMZs**.^[AIP España, ENR 1.6.]
+The **transponder** does not depend on the airspace class. In Spain it is mandatory, except for exemptions granted by the Dirección General de Aviación Civil (Spanish Directorate General of Civil Aviation), in three cases: at **FL145 or above** (this matters on wave days), inside the Madrid, Zaragoza, Sevilla, Barcelona, Palma, Valencia —together with their delegated airspace— and Canarias TMAs at any level, and in **TMZs**.^[[AIP España, ENR 1.6](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_6_en.pdf).]
 
 ::: {.callout-note title="Airmanship"}
-ICAO rules define classes **B** and **F**, but in practice they are not used for general aviation or training in Spain. Below FL195 and outside TMAs, CTRs and airways, Spanish airspace is mostly class G; classes A, C, D and E are found on routes and around airports. Above FL195 everything is class C,^[SERA.6001(b).] but VFR flight above FL195 is prohibited as a general rule, except in airspace reserved for the purpose (such as wave windows) or up to and including FL285 with an ATS clearance under the procedures published in the AIP.^[SERA.5005(d)(2).]
+ICAO rules define classes **B** and **F**, but in practice they are not used for general aviation or training in Spain. Below FL195 and outside TMAs, CTRs and airways, Spanish airspace is mostly class G; classes A, C, D and E are found on routes and around airports. Above FL195 everything is class C,^[[SERA.6001(b)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] but VFR flight above FL195 is prohibited as a general rule, except in airspace reserved for the purpose (such as wave windows) or up to and including FL285 with an ATS clearance under the procedures published in the AIP.^[[SERA.5005(d)(2)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).]
 :::
 
 ![Visual summary of the airspace classes used in Spain (A, C, D, E, G).](imagenes/01-cap07-clases-espacio-aereo.jpg){#fig-01-cap07-clases-espacio}
@@ -61,7 +61,7 @@ Classes A–G tell you which rules apply inside a volume, while on the VFR chart
 
 Sometimes the airspace is class G, and free, but the authority wants a little order without controlling everything. These two arrangements do that:
 
-* **RMZ** (*Radio Mandatory Zone*): a zone, usually in class E, F or G airspace, where it is **mandatory to carry a radio and communicate**. Before entering you must make an initial call: who you are (call sign and type), where you are (position and level) and what you intend to do.^[SERA.6005(a).]
+* **RMZ** (*Radio Mandatory Zone*): a zone, usually in class E, F or G airspace, where it is **mandatory to carry a radio and communicate**. Before entering you must make an initial call: who you are (call sign and type), where you are (position and level) and what you intend to do.^[[SERA.6005(a)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).]
 * **TMZ** (*Transponder Mandatory Zone*): you must carry and operate a **transponder** with the required capabilities. A listening watch or radio contact is only mandatory if the zone is also an RMZ or the publication says so.
 
 ::: {.callout-tip title="Golden rule"}
@@ -73,7 +73,7 @@ If you see an RMZ on the chart, do not enter silently. Call the frequency shown 
 Some airspace is “locked” for safety or defence reasons and marked with codes such as LER71. On ENAIRE's VFR chart these areas are drawn in **magenta**, and next to each code sits its **vertical fraction ceiling / base**: the upper figure gives the top limit and the lower figure gives the floor (SFC means from the surface). Thus FL090 / SFC runs from the ground up to FL090, 6000 ft ALT / SFC reaches up to 6,000 ft altitude and FL240 / 2000 ft AGL leaves the airspace below 2,000 ft above ground clear:
 
 * **P** (*Prohibited*): never enter. Think of the Royal Palace or nuclear power stations.
-* **R** (*Restricted*): entry is subject to conditions published in the AIP España for each area.^[AIP España, ENR 5.1.] Some are only active at certain times; others are permanent and prohibit overflight except in specific cases, such as **LER170**, the Monfragüe National Park, from the surface up to FL090.
+* **R** (*Restricted*): entry is subject to conditions published in the AIP España for each area.^[[AIP España, ENR 5.1](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_5_1_en.pdf).] Some are only active at certain times; others are permanent and prohibit overflight except in specific cases, such as **LER170**, the Monfragüe National Park, from the surface up to FL090.
 * **D** (*Danger*): there are activities dangerous to flight (testing, air exercises, firing). Read the remarks in the AIP before entering: some require prior coordination, such as **LED125**, which asks you to coordinate with Talavera Air Base. In any case, you are better off avoiding them (@fig-01-cap07-zonas-prd).
 
 ![ENAIRE VFR aeronautical chart showing P, R and D areas (drawn in magenta; red circles highlight four examples): LEP141 (prohibited, Almaraz nuclear power station), LER170 and LER71C (restricted) and LED125 (danger), with limits shown as ceiling/base. Data checked against the AIP España in force on 1 October 2026; the chart changes, so always use the current edition.](imagenes/01-cap07-zonas-prd.png){#fig-01-cap07-zonas-prd}
@@ -87,7 +87,7 @@ Along your track lies a class D TMA sector with limits FL145 / 4500 ft ALT and, 
 :::
 
 ::: {.callout-warning title="Safety"}
-Infringing an active P or R area can bring serious sanctions, and even interception by military aircraft. Plan your flight and check the NOTAMs to see whether the R areas are active. Interception signals and the response procedure^[SERA.11015.] are covered in **Book 4 — Communications**, chapter 6.
+Infringing an active P or R area can bring serious sanctions, and even interception by military aircraft. Plan your flight and check the NOTAMs to see whether the R areas are active. Interception signals and the response procedure^[[SERA.11015](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] are covered in **Book 4 — Communications**, chapter 6.
 :::
 
 ::: {.postit}

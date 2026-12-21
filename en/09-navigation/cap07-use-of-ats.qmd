@@ -38,24 +38,24 @@ You are on a cross-country flight in class G squawking **7000** and you call Mad
 
 In Spain, if you are about to enter an area with secondary radar coverage and control has given you no other instructions, select **7000 for an uncontrolled flight** or **2000 for a controlled flight**. You can also fly VFR under control, for example when crossing a class D area with a clearance.
 
-If control assigns you a code, **keep it until told otherwise**. When you say goodbye on the radio, do not go back to 7000 on your own account.^[Reglamento de Circulación Aérea (Spanish Rules of the Air, unofficial translation), section 4.6.5.3.1. While there is secondary radar coverage, the last assigned or selected code is kept unless instructed otherwise. AIP España, ENR 1.6, section 2.1, lists the same codes for entry into the Madrid, Barcelona and Canary Islands FIRs/UIRs. For other countries, consult their AIP and SERA.13005(b).]
+If control assigns you a code, **keep it until told otherwise**. When you say goodbye on the radio, do not go back to 7000 on your own account.^[[Reglamento de Circulación Aérea (Spanish Rules of the Air, unofficial translation), section 4.6.5.3.1](https://www.boe.es/eli/es/rd/2002/01/18/57/con). While there is secondary radar coverage, the last assigned or selected code is kept unless instructed otherwise. AIP España, ENR 1.6, section 2.1, lists the same codes for entry into the Madrid, Barcelona and Canary Islands FIRs/UIRs. For other countries, consult their AIP and SERA.13005(b).]
 
-Reserve these three codes for the situations they indicate.^[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.13005(a). In an emergency, if ATC has already assigned you a code, keep it unless you have specific reasons to consider 7700 preferable. In case of unlawful interference, try to select 7500 or, if circumstances advise it, 7700.]
+Reserve these three codes for the situations they indicate.^[[Commission Implementing Regulation (EU) No 923/2012 (SERA), SERA.13005(a)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en). In an emergency, if ATC has already assigned you a code, keep it unless you have specific reasons to consider 7700 preferable. In case of unlawful interference, try to select 7500 or, if circumstances advise it, 7700.]
 
 * **7700** for a general emergency.
 * **7600** for radio communication failure.
 * **7500** for unlawful interference.
 
-Press **IDENT** only when control asks you to. That makes your return stand out on their screen so that they can identify you.^[SERA.13001(b).]
+Press **IDENT** only when control asks you to. That makes your return stand out on their screen so that they can identify you.^[[SERA.13001(b)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).]
 
 ::: {.callout-warning title="Safety"}
 When you turn the transponder knobs to set a code, you physically pass through intermediate codes. If you are setting, for example, an assigned 7501, on the way you may transmit **7500** (unlawful interference) for an instant and trigger a warning at the control centre. Change the code **decisively and without stopping**, or use the standby position if your equipment has one.
 :::
 
 ::: {.callout-important title="Regulation"}
-If your sailplane carries a serviceable transponder, **the rules require it to be switched on for the whole flight**, in ALT mode if it transmits altitude, whether or not you are in airspace with secondary radar.^[SERA.13001(a).] The only exception is for aircraft without sufficient electrical supply, like many sailplanes: they may switch it off, but only outside the areas where it is mandatory.^[SERA.13001(c).]
+If your sailplane carries a serviceable transponder, **the rules require it to be switched on for the whole flight**, in ALT mode if it transmits altitude, whether or not you are in airspace with secondary radar.^[[SERA.13001(a)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] The only exception is for aircraft without sufficient electrical supply, like many sailplanes: they may switch it off, but only outside the areas where it is mandatory.^[[SERA.13001(c)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).]
 
-Where it is mandatory does not depend on the class of airspace. In Spain it is, apart from exceptions granted by the Dirección General de Aviación Civil (the Spanish civil aviation directorate), in three cases:^[AIP España, ENR 1.6.]
+Where it is mandatory does not depend on the class of airspace. In Spain it is, apart from exceptions granted by the Dirección General de Aviación Civil (the Spanish civil aviation directorate), in three cases:^[[AIP España, ENR 1.6](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_6_en.pdf).]
 
 * at **FL145 or above**, which counts on wave days;
 * inside the TMAs of Madrid, Zaragoza, Seville, Barcelona, Palma, Valencia (with their delegated airspaces) and the Canary Islands, at any level;
@@ -69,7 +69,7 @@ They are the same three cases as in **Book 1 — Air Law and ATC Procedures**, c
 The flight plan (FPL) is your safety contract with the system. In it you state who you are, what sailplane you are flying, your route and how much endurance you have.
 
 ::: {.callout-important title="Regulation"}
-Under **SERA**, an FPL must be filed^[SERA.4001(b).] if:
+Under **SERA**, an FPL must be filed^[[SERA.4001(b)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] if:
 
 * you are going to cross borders;
 * you are provided with air traffic control service (classes C and D, because B is not used in Spain);
@@ -88,7 +88,7 @@ A **NOTAM** is the notice that corrects what the chart and the AIP no longer say
 
 In Spain the official sources belong to ENAIRE and AEMET (the Spanish state meteorological agency), and each serves a purpose:
 
-* **ICARO**, from ENAIRE (web portal and app), or the aerodrome's **ARO office** (ATS reporting office): the pre-flight information bulletin (PIB), with the NOTAMs for the route and aerodromes, and the filing of the flight plan and its messages. This is what the AIP requires:^[AIP España, ENR 1.10.] [https://notampib.enaire.es](https://notampib.enaire.es)
+* **ICARO**, from ENAIRE (web portal and app), or the aerodrome's **ARO office** (ATS reporting office): the pre-flight information bulletin (PIB), with the NOTAMs for the route and aerodromes, and the filing of the flight plan and its messages. This is what the AIP requires:^[[AIP España, ENR 1.10](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_en.pdf).] [https://notampib.enaire.es](https://notampib.enaire.es)
 * **Insignia VFR**, from ENAIRE: the viewer of the AIP charts and airspace, with a NOTAM layer on top. It is for seeing the route on the map, not for filing the plan: [https://insigniavfr.enaire.es/](https://insigniavfr.enaire.es/)
 * **AEMET**, with its Autoservicio Meteorológico Aeronáutico (AMA), its aeronautical weather self-briefing service: the official aeronautical weather, studied in Book 3.
 
@@ -98,7 +98,7 @@ There are several planning apps in circulation that almost everyone uses and tha
 
 The plan is not a piece of paper you hand in and forget. It has a life cycle with four associated messages that you send to the same unit where you filed it: **DEP** (departure), **DLA** (delay), **CHG** (change) and **CNL** (cancellation). And a fifth closes it, the arrival report (**ARR**), which you give on landing. Under the AIP, a VFR FPL must be filed a certain time before the EOBT (estimated off-block time): at least **60 minutes before** if you request control service, or before departure if you only request flight information and alerting. If you are delayed more than **30 minutes** past the EOBT on a controlled VFR flight, or more than **60** on an uncontrolled one, you must send a DLA; otherwise the plan is cancelled automatically.
 
-In Spain, only in exceptional cases can you file the plan by radio from the air (**AFIL**). The ATS unit must receive it **at least 10 minutes before** the time at which you expect to enter a control area or cross an airway.^[AIP España, ENR 1.10, and SERA.4001(d)(4). The same period applies to entry into an area with advisory service or to crossing a route with that service.]
+In Spain, only in exceptional cases can you file the plan by radio from the air (**AFIL**). The ATS unit must receive it **at least 10 minutes before** the time at which you expect to enter a control area or cross an airway.^[[AIP España, ENR 1.10](https://aip.enaire.es/AIP/contenido_AIP/ENR/LE_ENR_1_10_en.pdf), and [SERA.4001(d)(4)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en). The same period applies to entry into an area with advisory service or to crossing a route with that service.]
 
 If you expect to cross the airway at 12:20 UTC, they must have your plan by **12:10 UTC**. Make your first call in good time.
 
@@ -114,7 +114,7 @@ Not all areas of the sky are alike:
 * **Prohibited or restricted areas (P/R)**: avoid them unless you have a specific authorisation. A one-second “hop” into a prohibited area can bring serious penalties.
 
 ::: {.callout-important title="Regulation"}
-Summary of services to VFR flights under **SERA**:^[SERA.6001 and Appendix 4.] in **C and D** there is ATC clearance and compulsory radio; in **E** neither clearance nor radio (only traffic information if there is any); in **G** only flight information service (B and F are not used in Spain). The 250 kt IAS limit below FL100 that SERA sets for VFR flights in all of them does not affect you: no sailplane reaches that speed. Knowing what you are going to be given, and what will be asked of you, in each class is part of planning.
+Summary of services to VFR flights under **SERA**:^[[SERA.6001 and Appendix 4](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] in **C and D** there is ATC clearance and compulsory radio; in **E** neither clearance nor radio (only traffic information if there is any); in **G** only flight information service (B and F are not used in Spain). The 250 kt IAS limit below FL100 that SERA sets for VFR flights in all of them does not affect you: no sailplane reaches that speed. Knowing what you are going to be given, and what will be asked of you, in each class is part of planning.
 :::
 
 @tbl-09-cap07-clases-espacio puts it in the form you consult while preparing a route:

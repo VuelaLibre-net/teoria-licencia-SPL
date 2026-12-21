@@ -23,11 +23,11 @@ origen-commit: 88b532a
 
 For a sailplane to take off legally, it needs two documents:
 
-1. **Certificate of airworthiness (CofA)**: the aircraft's technical identity card. It certifies that **that particular sailplane** conforms to its approved design and is in a condition for safe operation; the model is approved by a different document, the type certificate. It is issued for an unlimited duration and remains valid as long as the sailplane remains airworthy, keeps its registration, the type certificate remains valid and it is not revoked or surrendered.^[Commission Regulation (EU) No 748/2012, Annex I (Part 21), 21.A.181(a).]
-2. **Airworthiness review certificate (ARC)**: the periodic validation of the CofA, valid for one year, after the aircraft and its records have been reviewed. It is issued by the competent authority or by a CAMO or CAO with that privilege. It may also be issued, when carrying out the annual inspection of the maintenance programme, by a CAO or a Part-145 organisation with that privilege, or by independent certifying staff if the sailplane is not used in declared commercial operations.^[Commission Regulation (EU) No 1321/2014, Annex Vb (Part-ML), ML.A.901(c).] It plays the part that the periodic roadworthiness test (the Spanish ITV) plays for a car.
+1. **Certificate of airworthiness (CofA)**: the aircraft's technical identity card. It certifies that **that particular sailplane** conforms to its approved design and is in a condition for safe operation; the model is approved by a different document, the type certificate. It is issued for an unlimited duration and remains valid as long as the sailplane remains airworthy, keeps its registration, the type certificate remains valid and it is not revoked or surrendered.^[[Commission Regulation (EU) No 748/2012, Annex I (Part 21), 21.A.181(a)](https://eur-lex.europa.eu/eli/reg/2012/748?locale=en).]
+2. **Airworthiness review certificate (ARC)**: the periodic validation of the CofA, valid for one year, after the aircraft and its records have been reviewed. It is issued by the competent authority or by a CAMO or CAO with that privilege. It may also be issued, when carrying out the annual inspection of the maintenance programme, by a CAO or a Part-145 organisation with that privilege, or by independent certifying staff if the sailplane is not used in declared commercial operations.^[[Commission Regulation (EU) No 1321/2014, Annex Vb (Part-ML), ML.A.901(c)](https://eur-lex.europa.eu/eli/reg/2014/1321?locale=en).] It plays the part that the periodic roadworthiness test (the Spanish ITV) plays for a car.
 
 ::: {.callout-important title="Regulation"}
-The ARC is valid for one year and can be extended twice in succession, one year each time, without a full review.^[ML.A.902(a).] Only the CAMO or CAO that manages the continuing airworthiness can extend it, and only if three conditions are met:^[ML.A.902(b).]
+The ARC is valid for one year and can be extended twice in succession, one year each time, without a full review.^[[ML.A.902(a)](https://eur-lex.europa.eu/eli/reg/2014/1321?locale=en).] Only the CAMO or CAO that manages the continuing airworthiness can extend it, and only if three conditions are met:^[[ML.A.902(b)](https://eur-lex.europa.eu/eli/reg/2014/1321?locale=en).]
 
 * it has managed it without interruption since the ARC was issued;
 * the maintenance has been carried out by approved organisations;
@@ -35,7 +35,7 @@ The ARC is valid for one year and can be extended twice in succession, one year 
 
 Pilot-owner tasks do not break that chain. After those two extensions a full airworthiness review is due (@fig-08-cap09-ciclo-mantenimiento).
 
-The deadlines have some margin: the review can be carried out up to 90 days before the ARC expires, and the extension up to 30 days before, without losing the usual expiry date.^[ML.A.901(f) and ML.A.902(a)(1).]
+The deadlines have some margin: the review can be carried out up to 90 days before the ARC expires, and the extension up to 30 days before, without losing the usual expiry date.^[[ML.A.901(f) and ML.A.902(a)(1)](https://eur-lex.europa.eu/eli/reg/2014/1321?locale=en).]
 :::
 
 This chapter covers the technical side of the CofA and the ARC in full. The legal side (which documents are compulsory on board, and your legal responsibility for flying with them valid) is covered in **Book 1 — Air Law and ATC Procedures**, chapter 2.
@@ -44,14 +44,14 @@ This chapter covers the technical side of the CofA and the ARC in full. The lega
 
 Light aviation has simplified rules, which cut the red tape without lowering safety:
 
-* **Part-ML**: the specific rules for sailplanes and light aeroplanes. It allows the Aircraft Maintenance Programme (AMP) to be declared by the owner when no CAMO or CAO has been contracted, and the owner then takes on more responsibility for their sailplane.^[ML.A.302(b).]
+* **Part-ML**: the specific rules for sailplanes and light aeroplanes. It allows the Aircraft Maintenance Programme (AMP) to be declared by the owner when no CAMO or CAO has been contracted, and the owner then takes on more responsibility for their sailplane.^[[ML.A.302(b)](https://eur-lex.europa.eu/eli/reg/2014/1321?locale=en).]
 * **Part-CAO**: regulates the organisations approved to carry out maintenance and manage airworthiness in combination.
 
-When the AMP is based on the **Minimum Inspection Programme (MIP)** set out in Part-ML itself, the MIP sets a regulatory floor: for a sailplane or a powered sailplane, an inspection at least **every year**, with no hours limit and a tolerance of one month; only the touring motor glider (TMG) has it **every year or every 100 flying hours, whichever comes first**, with a tolerance of one month or 10 hours.^[ML.A.302(d).] The AMP can be stricter, if the manufacturer calls for it, but never less than that minimum.
+When the AMP is based on the **Minimum Inspection Programme (MIP)** set out in Part-ML itself, the MIP sets a regulatory floor: for a sailplane or a powered sailplane, an inspection at least **every year**, with no hours limit and a tolerance of one month; only the touring motor glider (TMG) has it **every year or every 100 flying hours, whichever comes first**, with a tolerance of one month or 10 hours.^[[ML.A.302(d)](https://eur-lex.europa.eu/eli/reg/2014/1321?locale=en).] The AMP can be stricter, if the manufacturer calls for it, but never less than that minimum.
 
 ## Pilot-owner maintenance
 
-Part-ML allows you, as pilot-owner, to carry out and certify simple maintenance tasks without going to a workshop: visual inspections and simple operations, such as changing a tyre, lubricating or cleaning a filter. Those examples come from EASA guidance material and from your aircraft's maintenance programme. What the rule sets is not a list of permitted tasks but a list of what you may not do.^[Part-ML, Appendix II.] Among other things, it excludes:
+Part-ML allows you, as pilot-owner, to carry out and certify simple maintenance tasks without going to a workshop: visual inspections and simple operations, such as changing a tyre, lubricating or cleaning a filter. Those examples come from EASA guidance material and from your aircraft's maintenance programme. What the rule sets is not a list of permitted tasks but a list of what you may not do.^[[Part-ML, Appendix II](https://eur-lex.europa.eu/eli/reg/2014/1321?locale=en).] Among other things, it excludes:
 
 * a critical or complex task;
 * one that requires removing major components or using calibrated special tools or test equipment;
@@ -62,14 +62,14 @@ Part-ML allows you, as pilot-owner, to carry out and certify simple maintenance 
 Rigging the wings or carrying out the pre-flight inspection does not count as maintenance: no certificate is needed.
 
 ::: {.callout-important title="Regulation"}
-You are a pilot-owner if you hold a valid pilot licence for the class or type of the aircraft and you own it, alone or with others. When the owner or operator is a flying club or another non-profit recreational body, a member who takes part in its decisions and whom the body designates for that maintenance is one too.^[ML.A.803(a).] It does not apply to sailplanes used in declared commercial operations (subpart DEC of Part-SAO).^[ML.A.803(b).]
+You are a pilot-owner if you hold a valid pilot licence for the class or type of the aircraft and you own it, alone or with others. When the owner or operator is a flying club or another non-profit recreational body, a member who takes part in its decisions and whom the body designates for that maintenance is one too.^[[ML.A.803(a)](https://eur-lex.europa.eu/eli/reg/2014/1321?locale=en).] It does not apply to sailplanes used in declared commercial operations (subpart DEC of Part-SAO).^[[ML.A.803(b)](https://eur-lex.europa.eu/eli/reg/2014/1321?locale=en).]
 
-Each task is closed with a **certificate of release to service** (CRS) in the aircraft records: what was done, with which maintenance data, the date, your identity, your signature and your licence number.^[ML.A.803(c).] If a CAMO or CAO has been contracted, you must inform it within 30 days at most.^[Part-ML, Appendix II, point (c).]
+Each task is closed with a **certificate of release to service** (CRS) in the aircraft records: what was done, with which maintenance data, the date, your identity, your signature and your licence number.^[[ML.A.803(c)](https://eur-lex.europa.eu/eli/reg/2014/1321?locale=en).] If a CAMO or CAO has been contracted, you must inform it within 30 days at most.^[[Part-ML, Appendix II, point (c)](https://eur-lex.europa.eu/eli/reg/2014/1321?locale=en).]
 :::
 
 ## Pre-flight inspection and defects
 
-The **daily inspection** or pre-flight inspection is the responsibility of the pilot-in-command. It is carried out by the pilot or another qualified person, with no workshop and no certificate,^[ML.A.201(d).] following the AFM list: tyre pressures, towhook, control hinges and connections, pitot and static sources, canopy and general condition of the surface.
+The **daily inspection** or pre-flight inspection is the responsibility of the pilot-in-command. It is carried out by the pilot or another qualified person, with no workshop and no certificate,^[[ML.A.201(d)](https://eur-lex.europa.eu/eli/reg/2014/1321?locale=en).] following the AFM list: tyre pressures, towhook, control hinges and connections, pitot and static sources, canopy and general condition of the surface.
 
 If you find a defect that seriously endangers safety, it must be rectified before flight. Others can be deferred, and who decides depends on the case:
 
@@ -77,11 +77,11 @@ If you find a defect that seriously endangers safety, it must be rectified befor
 * other defects, on a sailplane not used in declared commercial operations: the pilot, with the agreement of the owner or of the CAMO or CAO;
 * in all other cases: certifying staff.
 
-Every defect that is not rectified before flight is recorded in the maintenance records, where the next pilot can see it.^[ML.A.403.] That is why anything odd is recorded even if it seems small: the next pilot may not see it, and a frayed rudder cable gives no second chances.
+Every defect that is not rectified before flight is recorded in the maintenance records, where the next pilot can see it.^[[ML.A.403](https://eur-lex.europa.eu/eli/reg/2014/1321?locale=en).] That is why anything odd is recorded even if it seems small: the next pilot may not see it, and a frayed rudder cable gives no second chances.
 
 ## Who certifies maintenance
 
-Apart from pilot-owner tasks, maintenance is carried out and certified by an approved organisation (CAO or Part-145) or by independent certifying staff holding a Part-66 maintenance licence in category L, the one for light aircraft. Each job is closed with its **certificate of release to service** (CRS).^[ML.A.801.] Without it, the sailplane is not fit to fly.
+Apart from pilot-owner tasks, maintenance is carried out and certified by an approved organisation (CAO or Part-145) or by independent certifying staff holding a Part-66 maintenance licence in category L, the one for light aircraft. Each job is closed with its **certificate of release to service** (CRS).^[[ML.A.801](https://eur-lex.europa.eu/eli/reg/2014/1321?locale=en).] Without it, the sailplane is not fit to fly.
 
 ## ADs and SBs: directives and bulletins
 

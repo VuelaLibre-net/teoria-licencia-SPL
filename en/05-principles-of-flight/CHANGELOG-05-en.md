@@ -11,6 +11,17 @@ The English edition is a translation of the Spanish book `05-principios-vuelo`. 
 in its front matter the Spanish file it comes from (`origen`) and the commit of that file it was
 translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
+## [In progress]
+
+### Layout and production
+
+* **All chapters and the syllabus appendix** — the citations in all 28 footnotes now link to the
+  official source: CS-22, Part-SAO, the EASA Easy Access Rules for Sailplanes, the BGA *Instructor
+  Manual* and spin-recovery note and the AESA AltMoC. The wording of the notes is unchanged. EU
+  regulations open their current text in English on EUR-Lex; Spanish legislation links to the BOE in
+  Spanish, as there is no official translation. The accepted sources are listed in
+  `tools/fuentes.yml`.
+
 ## [0.9.1] — 21 December 2026
 
 **What to reread:** in **cap06**, spin recovery; in **cap07**, the box “And the airbrakes?”. Also the two

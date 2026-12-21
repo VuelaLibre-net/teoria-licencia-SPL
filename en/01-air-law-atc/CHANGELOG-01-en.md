@@ -11,6 +11,19 @@ The English edition is a translation of the Spanish book `01-derecho-aereo-atc`.
 records in its front matter the Spanish file it comes from (`origen`) and the commit of that file it
 was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
+## [In progress]
+
+### Layout and production
+
+* **All chapters and the syllabus appendix** — the citations in 111 of the 114 footnotes now link to
+  the official source: SERA, Part-SAO, Part-SFCL, Part-MED, Part-ML, Part 21 and the other EU
+  regulations, the Spanish laws and royal decrees (to the article cited where the note gives one),
+  the AIP España sections, EASA AMC and GM and the AESA AltMoC. The wording of the notes is
+  unchanged. EU regulations open their current text in English on EUR-Lex; Spanish legislation links
+  to the BOE in Spanish, as there is no official translation. The accepted sources are listed in
+  `tools/fuentes.yml`. The three Chicago Convention notes stay unlinked: ICAO has no stable official
+  URL for it at present.
+
 ## [0.9.1] — 21 December 2026
 
 **What to reread:** in **cap04**, self-launch training and recency (TMG take-offs count) and the card

@@ -11,6 +11,16 @@ The English edition is a translation of the Spanish book `03-meteorologia`. Each
 its front matter the Spanish file it comes from (`origen`) and the commit of that file it was
 translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
+## [In progress]
+
+### Layout and production
+
+* **All chapters and the syllabus appendix** — the citations in all 11 footnotes now link to the
+  official source: SERA and Regulation 2018/1976, Real Decreto 1180/2018 (Article 30), AIP España
+  GEN 3.5 and the AESA AltMoC. The wording of the notes is unchanged. EU regulations open their
+  current text in English on EUR-Lex; Spanish legislation links to the BOE in Spanish, as there is
+  no official translation. The accepted sources are listed in `tools/fuentes.yml`.
+
 ## [0.9.0] — 20 December 2026
 
 **What to reread:** the whole book. The corrections from the audit of the Spanish edition
