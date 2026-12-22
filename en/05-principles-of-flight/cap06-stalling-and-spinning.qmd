@@ -1,6 +1,6 @@
 ---
 origen: 05-principios-vuelo/cap06-perdida-de-sustentacion-y-autorrotacion.qmd
-origen-commit: cff7b86
+origen-commit: a329188
 ---
 
 # Stalling and spinning
@@ -77,11 +77,11 @@ In certification tests, EASA distinguishes configurations approved for intention
 
 @fig-05-cap06-recuperacion-barrena shows the standard recovery from a **developed spin**. In a powered sailplane with the engine running, close the throttle first^[EASA, [AMC 22.221(c) to (f), *Spinning*](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3). The BGA sets out the use of full rudder and the transition to a spiral dive in the [*Instructor Manual*, chapter 10, p. 10-3](https://members.gliding.co.uk/library/2025-instructor-manual/10-spins-and-spiral-dives/).].
 
-1. **Apply full rudder against the rotation.** This checks the yaw that keeps the spin going.
-2. **Move the stick progressively forward, without touching the ailerons,** until autorotation stops. Even though you see the ground ahead of the nose, the wing is still stalled: you have to reduce the angle of attack.
+1. **With the ailerons neutral, apply full rudder against the rotation.** This checks the yaw that keeps the spin going.
+2. **Move the stick progressively forward, keeping the ailerons neutral,** until autorotation stops. Do not try to lift the wing with the ailerons. Even though you see the ground ahead of the nose, the wing is still stalled: you have to reduce the angle of attack.
 3. **Centralise the rudder as soon as autorotation stops.** With the wings level, pull out smoothly and without delay. A sharp pull can overstress the structure or cause a second stall.
 
-![Standard recovery from a spin to the right. In this example the opposite rudder is the left one. *(FIX: the sequence starts with the rudder; the ailerons are not touched.)*](imagenes/05-cap06-recuperacion-barrena.png){#fig-05-cap06-recuperacion-barrena .corregir fig-alt="Five panels of a spin to the right. Ailerons neutral, full left rudder, stick progressively forward until the autorotation stops, rudder central and wings level, and a smooth pull-out. Your sailplane's flight manual takes precedence."}
+![Standard recovery from a spin to the right. In this example the opposite rudder is the left one.](imagenes/05-cap06-recuperacion-barrena.png){#fig-05-cap06-recuperacion-barrena fig-alt="Four panels of a spin to the right. Ailerons neutral and full left rudder, stick progressively forward until the autorotation stops, rudder central and wings level, and a smooth pull-out. Your sailplane's flight manual takes precedence."}
 
 ::: {.callout-warning title="Safety"}
 **And if the sailplane goes on turning?** A spin can turn into a spiral dive. The speed builds up fast and the controls stiffen. Centralise the rudder as soon as autorotation stops, even though the horizon is still going round. Holding full rudder at that speed can overload the fin. If you are in a spiral dive, apply the recovery in chapter 7.
@@ -95,5 +95,5 @@ In certification tests, EASA distinguishes configurations approved for intention
 * **Accelerated stall.** In a coordinated, level 60° turn (2 g), the stall speed rises by 41%. In the base-to-final turn you can stall with the nose in an apparently normal attitude and very little height to recover.
 * **At the first sign of the stall**, move the stick forward as far as necessary to reduce the angle of attack. If a wing drops, trying to lift it with aileron can make the stall worse.
 * In a **spin** there is an asymmetric stall and autorotation. It can go from the incipient phase to the developed one. During recovery you go on losing height until you are out of the dive.
-* **Recovery from a developed spin.** Your sailplane's AFM takes precedence. In the standard sequence, close the throttle if applicable, apply full opposite rudder and move the stick progressively forward without touching the ailerons. **Centralise the rudder when autorotation stops**, even if you go into a spiral dive. Level the wings before pulling out smoothly.
+* **Recovery from a developed spin.** Your sailplane's AFM takes precedence. In the standard sequence, close the throttle if applicable and, with the ailerons neutral, apply full opposite rudder and move the stick progressively forward. **Centralise the rudder when autorotation stops**, even if you go into a spiral dive. Level the wings before pulling out smoothly.
 :::

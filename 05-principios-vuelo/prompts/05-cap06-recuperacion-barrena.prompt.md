@@ -13,7 +13,7 @@ fuentes:
   - referencia: "BGA, Instructor Manual, 5.ª edición, cap. 10, pág. 10-3"
     licencia: "© British Gliding Association. Referencia técnica."
 restricciones:
-  - "Orden del capítulo: primero el pedal contrario a fondo; los alerones no se tocan en ningún momento (#124, punto 05-2)."
+  - "Orden del capítulo: primero el pedal contrario a fondo, con los alerones centrados desde el principio y durante toda la salida (#124, punto 05-2, precisado el 22 de diciembre de 2026)."
   - la recogida del picado se dibuja con las alas niveladas
   - evitar una cifra fija de altura perdida por vuelta
   - indicar que prevalece el manual de vuelo del planeador
@@ -27,12 +27,12 @@ master_editable: ""
 
 **Qué enseña.** La secuencia estándar de salida de barrena. Texto en `cap06-perdida-de-sustentacion-y-autorrotacion.qmd`, «Recuperación de la barrena».
 
-**Estado.** La imagen del 16 de diciembre sustituyó a la que se marcó para corregir en la auditoría (TEC-06). Vuelve a estar marcada `.corregir` (21 de diciembre de 2026, #124, punto 05-2): su viñeta 1, «Alerones al centro», ya no coincide con el texto, que empieza por el pedal contrario y no toca los alerones.
+**Estado.** La imagen del 16 de diciembre sustituyó a la que se marcó para corregir en la auditoría (TEC-06). El 22 de diciembre de 2026 se fundieron sus viñetas 1 y 2 y se retiró la marca `.corregir`. Orden actual, en cuatro viñetas: alerones centrados y pedal izquierdo a fondo; palanca adelante hasta que cese la rotación; pedal al centro y alas niveladas; recogida suave.
 
-## Problemas de la imagen del 16 de diciembre
+## Problemas de la imagen del 16 de diciembre (antes de la fusión)
 
-* La viñeta 1 es «Alerones al centro». El texto empieza por el pedal contrario a fondo, y los alerones no se tocan durante la salida.
-* Basta con cuatro viñetas: pedal contrario a fondo; palanca progresivamente adelante sin tocar los alerones; pedales al centro y alas niveladas; recogida suave del picado.
+* La viñeta 1 es «Alerones al centro». En el texto, la primera acción es el pedal contrario a fondo, con los alerones ya centrados.
+* Basta con cuatro viñetas: pedal contrario a fondo con los alerones centrados; palanca progresivamente adelante con los alerones centrados; pedales al centro y alas niveladas; recogida suave del picado.
 
 ## Procedencia
 
@@ -60,9 +60,9 @@ resaltada.
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
 
 Tipo de figura: diagrama operativo en cuatro viñetas numeradas, de izquierda a derecha y en dos filas (dos arriba, dos abajo), unidas por flechas.
-Objetivo didáctico: el orden estándar de salida de una barrena a la derecha: pedal contrario a fondo, palanca adelante sin tocar los alerones hasta que cese la rotación, pedales al centro con las alas niveladas y recogida suave del picado.
-Composición: en cada viñeta, el planeador visto en tres cuartos desde arriba y, debajo, un pictograma sencillo de la palanca (vista lateral y frontal) y de los dos pedales, con el mando que se mueve resaltado en rojo. Viñeta 1: planeador girando en barrena a la derecha (flecha curva de rotación), pedal izquierdo a fondo resaltado. Viñeta 2: palanca adelante resaltada, sin desplazamiento lateral; la flecha de rotación se acorta hasta detenerse. Viñeta 3: pedales centrados resaltados; planeador en picado sin girar y con las alas niveladas. Viñeta 4: planeador saliendo del picado con las alas niveladas, palanca atrás suave. Debajo de toda la secuencia, una banda de aviso.
-Etiquetas visibles exactas: «1. Pedal izquierdo a fondo», «2. Palanca progresivamente adelante, sin alerones, hasta que cese la autorrotación», «3. Pedales al centro, alas niveladas», «4. Recogida suave del picado». Banda inferior «Sigue siempre el manual de vuelo de tu planeador».
+Objetivo didáctico: el orden estándar de salida de una barrena a la derecha: pedal contrario a fondo con los alerones centrados, palanca adelante sin moverla a los lados hasta que cese la rotación, pedales al centro con las alas niveladas y recogida suave del picado.
+Composición: en cada viñeta, el planeador visto en tres cuartos desde arriba y, debajo, un pictograma sencillo de la palanca (vista lateral y frontal) y de los dos pedales, con el mando que se mueve resaltado en rojo. Viñeta 1: planeador girando en barrena a la derecha (flecha curva de rotación), pedal izquierdo a fondo resaltado y palanca centrada lateralmente. Viñeta 2: palanca adelante resaltada, sin desplazamiento lateral; la flecha de rotación se acorta hasta detenerse. Viñeta 3: pedales centrados resaltados; planeador en picado sin girar y con las alas niveladas. Viñeta 4: planeador saliendo del picado con las alas niveladas, palanca atrás suave. Debajo de toda la secuencia, una banda de aviso.
+Etiquetas visibles exactas: «1. Alerones centrados y pedal izquierdo a fondo», «2. Palanca progresivamente adelante, alerones centrados, hasta que cese la autorrotación», «3. Pedales al centro, alas niveladas», «4. Recogida suave del picado». Banda inferior «Sigue siempre el manual de vuelo de tu planeador».
 
 Estilo: ilustración técnica vectorial plana sobre fondo blanco puro #FFFFFF. Líneas
 limpias y uniformes; estructura, ejes y líneas guía en azul navy #003366; etiquetas
@@ -79,9 +79,15 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 
 ## Edición inglesa
 
-«1. Full left rudder», «2. Stick progressively forward, no aileron, until autorotation stops», «3. Rudder central, wings level», «4. Ease out of the dive». Banda «Always follow your sailplane's flight manual».
+«1. Ailerons neutral, full left rudder», «2. Stick progressively forward, ailerons neutral, until autorotation stops», «3. Rudder central, wings level», «4. Ease out of the dive». Banda «Always follow your sailplane's flight manual».
 
 
 ## Sustitución del 2026-12-16
 
 Imagen importada en el taller; pendiente de revisión técnica.
+
+## Fusión de viñetas del 2026-12-22
+
+Hecha sobre el PNG del 16 de diciembre, sin máster editable. La viñeta 1 conserva su paisaje y lleva dos pictogramas: palanca centrada, arriba, y pedal izquierdo a fondo, abajo. Se retiró el paisaje de la antigua viñeta 2 y se renumeraron las demás. El rótulo nuevo va en Lato Bold.
+
+La edición inglesa usa la misma imagen, todavía con los rótulos en español.

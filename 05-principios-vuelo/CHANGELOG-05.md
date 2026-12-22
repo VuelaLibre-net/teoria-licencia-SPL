@@ -5,8 +5,8 @@
 De la edición `1.0-rc.11` de [VuelaLibre](https://vuelalibre.net/libros/principios-vuelo/)
 (21 de noviembre de 2026) a la `1.0.0-rc.2`.
 
-* **Barrena (cap. 6).** En la salida estándar, pisa a fondo el pedal contrario y adelanta
-  progresivamente la palanca **sin tocar los alerones**. **Centra los pedales al cesar la
+* **Barrena (cap. 6).** En la salida estándar, **con los alerones centrados**, pisa a fondo el
+  pedal contrario y adelanta progresivamente la palanca. **Centra los pedales al cesar la
   autorrotación**, aunque sigas virando. La altura perdida no es fija (no des por buenos
   50–100 m por vuelta): depende del planeador, del centrado y del desarrollo de la
   barrena, y sigues perdiendo altura al recoger.
@@ -43,6 +43,19 @@ exige que la versión en curso tenga su entrada aquí**: subir la versión sin r
 rompe la compilación.
 
 ## [En curso]
+
+**Qué releer:** en cap06, los pasos 1 y 2 de la salida de barrena y su resumen. También la entrada
+«Barrena» del glosario y la tarjeta `salida-de-barrena`.
+
+### Corregido
+
+* **cap06, glosario y Anki** — la salida de barrena sigue empezando por el pedal contrario a fondo,
+  pero ahora dice que los alerones deben estar centrados desde el principio. «Sin tocar los
+  alerones» podía entenderse como dejarlos donde estuvieran. El paso 2 añade que no intentes
+  levantar el ala con ellos. Cambio técnico.
+* **cap06, figura de la salida de barrena** — pasa de cinco viñetas a cuatro. Las dos primeras se
+  funden en «Alerones centrados y pedal izquierdo a fondo», como en el paso 1 del texto. La figura
+  deja de estar marcada para corregir.
 
 ### Maqueta y producción
 
