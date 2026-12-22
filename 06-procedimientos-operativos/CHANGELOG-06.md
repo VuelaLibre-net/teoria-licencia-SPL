@@ -3,7 +3,7 @@
 **Si estudiaste con la publicación anterior**
 
 De la edición `1.0-rc.6` de [VuelaLibre](https://vuelalibre.net/libros/procedimientos-operativos/)
-(21 de noviembre de 2026) a la `1.0.0-rc.1`.
+(21 de noviembre de 2026) a la `1.0.0-rc.2`.
 
 * **Antes de volar (cap. 1).** El resumen anterior decía que un solo «sí» en la lista
   IMSAFE bastaba para quedarse en tierra, pero en preguntas como descanso o alimentación
@@ -47,6 +47,10 @@ exige que la versión en curso tenga su entrada aquí**: subir la versión sin r
 rompe la compilación.
 
 ## [En curso]
+
+## [1.0.0-rc.2] — 22 de diciembre de 2026
+
+**Qué releer:** nada; sólo cambian enlaces, no el texto.
 
 ### Maqueta y producción
 

@@ -44,18 +44,25 @@ rompe la compilación.
 
 ## [En curso]
 
-**Qué releer:** en cap06, los pasos 1 y 2 de la salida de barrena y su resumen. También la entrada
-«Barrena» del glosario y la tarjeta `salida-de-barrena`.
+## [1.0.0-rc.2] — 22 de diciembre de 2026
+
+**Qué releer:** en cap06, los pasos 1 y 2 de la salida de barrena y su resumen; en cap07, el
+recuadro «¿Y los aerofrenos?» y el resumen. Repasa también la entrada «Barrena» del glosario y las
+tarjetas `salida-de-barrena` y `aerofrenos-en-espiral`.
 
 ### Corregido
 
-* **cap06, glosario y Anki** — la salida de barrena sigue empezando por el pedal contrario a fondo,
-  pero ahora dice que los alerones deben estar centrados desde el principio. «Sin tocar los
-  alerones» podía entenderse como dejarlos donde estuvieran. El paso 2 añade que no intentes
-  levantar el ala con ellos. Cambio técnico.
+* **cap06, glosario y Anki** — la salida de barrena empieza por el pedal contrario a fondo, con
+  los alerones centrados desde el principio; el paso 2 añade que no intentes levantar el ala con
+  ellos. Afecta a los pasos, al resumen, a la entrada «Barrena» del glosario y a la tarjeta
+  `salida-de-barrena`. Cambio técnico (#124, punto 05-2).
 * **cap06, figura de la salida de barrena** — pasa de cinco viñetas a cuatro. Las dos primeras se
   funden en «Alerones centrados y pedal izquierdo a fondo», como en el paso 1 del texto. La figura
   deja de estar marcada para corregir.
+* **cap07 y Anki** — se recuperan los aerofrenos en la salida de la espiral. Muchos planeadores
+  los admiten abiertos del todo hasta la V<sub>NE</sub>; se usan poco a poco y lo justo, dentro
+  del límite del modelo, y con ellos fuera baja la carga de cálculo. Afecta al recuadro
+  «¿Y los aerofrenos?», al resumen y a la tarjeta `aerofrenos-en-espiral` (#124, punto 05-3).
 
 ### Maqueta y producción
 
@@ -65,23 +72,6 @@ rompe la compilación.
   *Instructor Manual* de la BGA. El texto de las notas no cambia.
 * **Bibliografía** — el enlace al capítulo 10 del *Instructor Manual* de la BGA daba 404: la BGA
   ya no sirve el PDF desde esa dirección. Ahora lleva a la página del capítulo, que enlaza al PDF.
-
-## [1.0.0-rc.2] — 21 de diciembre de 2026
-
-**Qué releer:** en cap06, la salida de barrena; en cap07, el recuadro «¿Y los aerofrenos?».
-Repasa también los dos resúmenes, la entrada «Barrena» del glosario y las tarjetas
-`salida-de-barrena` y `aerofrenos-en-espiral`.
-
-### Corregido
-
-* **cap06, glosario y Anki** — la salida de barrena empieza por el pedal contrario a fondo, y
-  los alerones no se tocan durante la salida. Afecta a los pasos, al resumen, a la entrada
-  «Barrena» del glosario y a la tarjeta `salida-de-barrena`. La figura de la salida de barrena
-  queda marcada para rehacer, porque su primera viñeta es «Alerones al centro» (#124, punto 05-2).
-* **cap07 y Anki** — se recuperan los aerofrenos en la salida de la espiral. Muchos planeadores
-  los admiten abiertos del todo hasta la V<sub>NE</sub>; se usan poco a poco y lo justo, dentro
-  del límite del modelo, y con ellos fuera baja la carga de cálculo. Afecta al recuadro
-  «¿Y los aerofrenos?», al resumen y a la tarjeta `aerofrenos-en-espiral` (#124, punto 05-3).
 
 ## [1.0.0-rc.1] — 18 de diciembre de 2026
 

@@ -35,18 +35,7 @@ rompe la compilación.
 
 ## [En curso]
 
-### Maqueta y producción
-
-* **Todos los capítulos y apéndice del syllabus** — las citas de las 24 notas al pie enlazan a
-  la fuente oficial: la Part-MED (Reglamento 1178/2011), Part-SAO y Part-SFCL (2018/1976), el
-  SERA y el Reglamento 376/2014 en EUR-Lex, los AMC y GM de las Easy Access Rules de EASA (para
-  tripulaciones y para planeadores), la CS-22, la Ley 209/1964 en el BOE (al artículo 31), la
-  guía 9.2.8 de ANZCOR, el *Glider Flying Handbook* de la FAA y el AltMoC de AESA. El texto de
-  las notas no cambia. Las fuentes admitidas están en `tools/fuentes.yml`.
-* **Cap. 4, nota de la reinhalación** — un «&» separaba las dos fuentes (ANZCOR y FAA); ahora
-  las separa un punto y coma, como en el resto de notas.
-
-## [1.0.0-rc.2] — 21 de diciembre de 2026
+## [1.0.0-rc.2] — 22 de diciembre de 2026
 
 **Qué releer:** en cap02, la desorientación espacial: el recuadro de seguridad, el resumen y la
 tarjeta `ilusiones-sensoriales`.
@@ -57,6 +46,17 @@ tarjeta `ilusiones-sensoriales`.
   visual, con los instrumentos que lleve el planeador y la habilitación de vuelo en nube
   (`SFCL.215`) como contexto; sin ella, se sale de inmediato a condiciones visuales. Afecta al
   recuadro de seguridad, al resumen y a la tarjeta `ilusiones-sensoriales` (#124, punto 02-2).
+
+### Maqueta y producción
+
+* **Todos los capítulos y apéndice del syllabus** — las citas de las 24 notas al pie enlazan a
+  la fuente oficial: la Part-MED (Reglamento 1178/2011), Part-SAO y Part-SFCL (2018/1976), el
+  SERA y el Reglamento 376/2014 en EUR-Lex, los AMC y GM de las Easy Access Rules de EASA (para
+  tripulaciones y para planeadores), la CS-22, la Ley 209/1964 en el BOE (al artículo 31), la
+  guía 9.2.8 de ANZCOR, el *Glider Flying Handbook* de la FAA y el AltMoC de AESA. El texto de
+  las notas no cambia. Las fuentes admitidas están en `tools/fuentes.yml`.
+* **Cap. 4, nota de la reinhalación** — un «&» separaba las dos fuentes (ANZCOR y FAA); ahora
+  las separa un punto y coma, como en el resto de notas.
 
 ## [1.0.0-rc.1] — 17 de diciembre de 2026
 
