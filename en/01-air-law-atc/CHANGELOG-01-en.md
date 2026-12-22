@@ -13,6 +13,14 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
+### Figures
+
+* **cap01, cap03, cap05 and cap07 to cap12** — eleven figures that still carried Spanish labels are
+  now lettered in English: freedoms of the air, registration marks, minimum heights, right of way on
+  a ridge, airspace classes, ATC units, AIP structure, traffic circuit, survival chain,
+  ground-to-air signals and dangerous goods labels. The drawings are unchanged. Real aeronautical
+  charts keep their original text.
+
 ### Layout and production
 
 * **All chapters and the syllabus appendix** — the citations in 111 of the 114 footnotes now link to
