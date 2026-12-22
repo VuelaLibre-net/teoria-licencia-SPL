@@ -37,7 +37,7 @@ LIBROS_EN = en/01-air-law-atc \
             en/08-aircraft-general-knowledge \
             en/09-navigation
 
-.PHONY: all en help clean rag epub web anki reconocimientos $(LIBROS) $(LIBROS_EN) completo completo-pdf completo-epub completo-rag
+.PHONY: all en help clean prune rag epub web anki reconocimientos $(LIBROS) $(LIBROS_EN) completo completo-pdf completo-epub completo-rag
 
 # Fuentes para los reconocimientos y estado de revisores
 fuentes_revisores = recursos/estado-revisores.json tools/actualizar-reconocimientos.py
@@ -56,9 +56,12 @@ libros-en:
 	@for libro in $(LIBROS_EN); do echo "$$libro"; done
 
 # --- AUTO-CONSOLIDACIÓN Y VARIABLES DEL MANUAL COMPLETO ---
+# La limpieza sólo necesita los nombres de build/; evita reescribir los preliminares.
+ifneq ($(MAKECMDGOALS),prune)
 _ := $(shell python3 tools/consolidar-completo.py)
 
 version_completo = $(shell $(SED_VERSION) recursos-completo/_quarto-completo.yml | head -1)
+endif
 fecha_corta_completo = $(shell iso=$$(git log -1 --format=%cs 2>/dev/null); \
 	[ -n "$$iso" ] || iso=$$(date +%F); echo "$${iso#??}" | tr -d -)
 sufijo_completo = $(version_completo)-$(fecha_corta_completo)
@@ -162,6 +165,14 @@ fecha_corta_anki_de = $(shell iso=$$($(GIT_FECHA_ISO) $(1)/ tools/anki/mazos/$(1
 fecha_iso_anki_de = $(shell iso=$$($(GIT_FECHA_ISO) $(1)/ tools/anki/mazos/$(1)/ 2>/dev/null); \
 	[ -n "$$iso" ] || iso=$$(date +%F); echo "$$iso")
 anki_de = $(ANKI_OUT)/$(notdir $(1))-$(call version_de,$(1))-$(call fecha_corta_anki_de,$(1)).apkg
+
+# Sólo se retiran versiones anteriores cuando la receta termina con éxito.
+# Cada receta limita la limpieza a su propio entregable, también con make -j.
+prune_cmd = python3 tools/prune.py "$(BUILD_DIR)" $(notdir $(LIBROS) $(LIBROS_EN))
+prune_generado = $(prune_cmd) --generado "$@"
+
+prune:
+	@$(prune_cmd) $(if $(filter 1,$(DRY_RUN)),--simular)
 
 # El número de tema sale del prefijo del directorio (04-comunicaciones -> 4).
 numero_de = $(shell echo $(notdir $(1)) | cut -d- -f1 | sed 's/^0//')
@@ -307,6 +318,7 @@ $(call pdf_de,$(1)): $(call fuentes_texto_de,$(1)) $(call fuentes_imagen_de,$(1)
 	  --metadata estado="$$(call estado_visible,$(1))" \
 	  --metadata estado-nota="$$(call nota_libro,$(1))"
 	@mv $(1)/_book/*.pdf $$@
+	@$$(prune_generado)
 	@echo "✓ PDF generado en $$@"
 
 $(call epub_de,$(1)): $(call fuentes_texto_de,$(1)) $(call fuentes_imagen_de,$(1)) $(fuentes_epub) $(fuentes_revisores)
@@ -319,6 +331,7 @@ $(call epub_de,$(1)): $(call fuentes_texto_de,$(1)) $(call fuentes_imagen_de,$(1
 	  --metadata estado-nota="$$(call nota_libro,$(1))"
 	@mv $(1)/_book/*.epub $$@
 	@python3 tools/epub/optimizar_imagenes.py $$@
+	@$$(prune_generado)
 	@echo "✓ EPUB generado en $$@"
 
 # El entregable para RAG no pasa por Quarto: no soporta formatos de texto en
@@ -335,6 +348,7 @@ $(call rag_de,$(1)): $(call fuentes_texto_de,$(1)) tools/rag/construir.sh tools/
 	  "$$(call estado_visible,$(1))" \
 	  "$(call numero_de,$(1))" \
 	  $$@
+	@$$(prune_generado)
 	@echo "✓ Markdown para RAG generado en $$@"
 
 $(call web_de,$(1)): $(call fuentes_texto_de,$(1)) $(call fuentes_imagen_de,$(1)) $(fuentes_web) $(fuentes_revisores)
@@ -346,6 +360,7 @@ $(call web_de,$(1)): $(call fuentes_texto_de,$(1)) $(call fuentes_imagen_de,$(1)
 	  "$$(call estado_visible,$(1))" \
 	  "$$(call nota_libro,$(1))" \
 	  $$@
+	@$$(prune_generado)
 	@echo "✓ Paquete web generado en $$@"
 
 # El mazo Anki. Como el RAG, no pasa por Quarto: las tarjetas son fuente
@@ -358,6 +373,7 @@ $(call anki_de,$(1)): $(call fuentes_texto_de,$(1)) $(call mazos_de,$(1)) $(fuen
 	  "$(call fecha_iso_anki_de,$(1))" \
 	  "$$(call estado_visible,$(1))" \
 	  $$@
+	@$$(prune_generado)
 
 .PHONY: $(1)
 $(1): $(call pdf_de,$(1)) $(call epub_de,$(1)) $(call rag_de,$(1)) $(call web_de,$(1)) $(call anki_de,$(1))
@@ -404,6 +420,7 @@ $(pdf_completo): $(fuentes_completo) $(fuentes_cover_completo) $(fuentes_typst) 
 	  --metadata estado-nota="$(call nota_libro,recursos-completo)"
 	@rm -f _quarto.yml
 	@mv _book/*.pdf $@
+	@$(prune_generado)
 	@echo "✓ PDF del Manual Completo generado en $@"
 
 $(epub_completo): $(fuentes_completo) $(fuentes_cover_completo) $(fuentes_epub) recursos-completo/_quarto-completo.yml
@@ -422,6 +439,7 @@ $(epub_completo): $(fuentes_completo) $(fuentes_cover_completo) $(fuentes_epub) 
 	@mv _book/*.epub $@
 	@python3 tools/epub/optimizar_imagenes.py $@
 	@python3 tools/epub/renumerar_completo.py $@
+	@$(prune_generado)
 	@echo "✓ EPUB del Manual Completo generado en $@"
 
 $(rag_completo): $(fuentes_completo) tools/rag/construir.sh tools/rag/rag.lua recursos-completo/_quarto-completo.yml
@@ -435,6 +453,7 @@ $(rag_completo): $(fuentes_completo) tools/rag/construir.sh tools/rag/rag.lua re
 	  "$(call estado_libro,recursos-completo)" \
 	  "completo" \
 	  $@
+	@$(prune_generado)
 	@echo "✓ Markdown para RAG de Manual Completo generado en $@"
 
 # --- AUDIOLIBRO ---
@@ -546,6 +565,7 @@ help:
 	@printf '  make %-35s %s\n' 'anki' 'Sólo los 9 mazos Anki (.apkg), y los valida.'
 	@printf '  make %-35s %s\n' 'estados' 'Muestra libro, versión y estado editorial.'
 	@printf '  make %-35s %s\n' 'espejo' 'Copia los .qmd como .md fuera del repo, para indexar.'
+	@printf '  make %-35s %s\n' 'prune [DRY_RUN=1]' 'Borra versiones antiguas de cada entregable. DRY_RUN=1 solo las lista.'
 	@printf '  make %-35s %s\n' 'clean' 'Borra build/, _book/, cachés y archivos unificados en raíz.'
 	@printf '  make %-35s %s\n' 'en' 'Compila la edición inglesa (piloto).'
 	@printf '  make %-35s %s\n' 'audio NN [capNN ...]' 'Audiolibro: MP3 del capítulo, o MP3 y M4B del libro.'
