@@ -24,7 +24,7 @@ entry “Spin” and the card `salida-de-barrena`.
   not try to lift the wing with them. Technical change.
 * **Chapter 6, spin recovery figure** — goes from five panels to four. The first two are merged into
   one, ailerons neutral and full left rudder, as in step 1 of the text. The figure is no longer
-  marked for correction. Its labels are still in Spanish.
+  marked for correction. Its labels are now in English.
 
 ### Layout and production
 

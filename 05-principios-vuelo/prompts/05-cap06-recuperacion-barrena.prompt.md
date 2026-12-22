@@ -79,7 +79,7 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 
 ## Edición inglesa
 
-«1. Ailerons neutral, full left rudder», «2. Stick progressively forward, ailerons neutral, until autorotation stops», «3. Rudder central, wings level», «4. Ease out of the dive». Banda «Always follow your sailplane's flight manual».
+Rótulos de la imagen: título «Recovery from a spin to the right»; «Ailerons neutral and full left rudder»; «Stick forward until rotation stops»; «When rotation stops, rudder central and wings level»; «Ease out of the dive with the wings level». Banda «Always follow your sailplane's flight manual».
 
 
 ## Sustitución del 2026-12-16
@@ -90,4 +90,4 @@ Imagen importada en el taller; pendiente de revisión técnica.
 
 Hecha sobre el PNG del 16 de diciembre, sin máster editable. La viñeta 1 conserva su paisaje y lleva dos pictogramas: palanca centrada, arriba, y pedal izquierdo a fondo, abajo. Se retiró el paisaje de la antigua viñeta 2 y se renumeraron las demás. El rótulo nuevo va en Lato Bold.
 
-La edición inglesa usa la misma imagen, todavía con los rótulos en español.
+La edición inglesa tiene su propia copia, con los rótulos en inglés: mismo dibujo, texto recompuesto en Lato Bold.
