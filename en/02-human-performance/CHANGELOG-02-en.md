@@ -13,6 +13,11 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
+### Figures
+
+* **cap01 and cap04** — the error chain and cyanosis figures are now lettered in English. The
+  drawings are unchanged.
+
 ### Layout and production
 
 * **All chapters and the syllabus appendix** — the citations in all 24 footnotes now link to the

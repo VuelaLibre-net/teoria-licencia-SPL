@@ -13,6 +13,13 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
+### Figures
+
+* **cap01 to cap14** — the figures with Spanish labels are now lettered in English: cockpit,
+  sandwich structure, undercarriage, control surfaces, FLARM, total energy system, control
+  connectors, legal documents, maintenance cycle, water ballast valves, electrical system,
+  bail-out, satellite messenger, survival kit and oxygen system. The drawings are unchanged.
+
 ### Layout and production
 
 * **All chapters and the syllabus appendix** — the citations in 80 of the 86 footnotes now link to

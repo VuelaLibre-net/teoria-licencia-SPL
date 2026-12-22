@@ -13,6 +13,11 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
+### Figures
+
+* **cap06** — the interception figure is now lettered in English. The approach chart in cap02 is a
+  real AIP chart and keeps its original text.
+
 ### Layout and production
 
 * **All chapters and the syllabus appendix** — the citations in 51 of the 52 footnotes now link to

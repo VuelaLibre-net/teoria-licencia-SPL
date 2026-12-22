@@ -13,6 +13,14 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
+### Figures
+
+* **cap02, cap03, cap04, cap05, cap09 and cap10** — the meteorology diagrams that still carried
+  Spanish labels are now lettered in English: sea breeze, anabatic and katabatic winds,
+  topographic convergence, foehn, ridge lift, thermal life cycle, stability, mountain wave,
+  microburst (two figures) and the condensation level note on the sounding screenshot. The
+  drawings are unchanged.
+
 ### Layout and production
 
 * **All chapters and the syllabus appendix** — the citations in all 11 footnotes now link to the
