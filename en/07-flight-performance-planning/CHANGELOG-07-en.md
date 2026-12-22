@@ -13,6 +13,12 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
+### Figures
+
+* **cap01, cap02 and cap05** — the figures with Spanish labels are now lettered in English:
+  datum and moments, centre of gravity limits, both polar curves and the glide cone. The drawings
+  are unchanged; numbers now use the decimal point.
+
 ### Layout and production
 
 * **All chapters and the syllabus appendix** — the citations in all 23 footnotes now link to the
