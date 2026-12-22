@@ -13,6 +13,13 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
+### Figures
+
+* **cap01 to cap04 and cap07** — the remaining figures with Spanish labels are now lettered in
+  English: boundary layer, ground effect, wingtip vortices, both polar curves, weathercock effect,
+  dynamic stability, dihedral, turn coordination, adverse yaw, yaw string and spiral dive. The
+  drawings are unchanged; polar axes now use the decimal point.
+
 **What to reread:** in **cap06**, steps 1 and 2 of the spin recovery and the summary. Also the glossary
 entry “Spin” and the card `salida-de-barrena`.
 
