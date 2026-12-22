@@ -13,6 +13,10 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
+## [0.9.2] — 22 December 2026
+
+**What to reread:** nothing; only figure labels and links change, not the text.
+
 ### Figures
 
 * **cap01 and cap04** — the error chain and cyanosis figures are now lettered in English. The

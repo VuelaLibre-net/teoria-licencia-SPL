@@ -13,6 +13,8 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
+## [0.9.2] — 22 December 2026
+
 ### Figures
 
 * **cap01 to cap04 and cap07** — the remaining figures with Spanish labels are now lettered in

@@ -13,6 +13,10 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
+## [0.9.1] — 22 December 2026
+
+**What to reread:** nothing; only links change, not the text.
+
 ### Layout and production
 
 * **All chapters and the syllabus appendix** — the citations in 19 of the 22 footnotes now link to

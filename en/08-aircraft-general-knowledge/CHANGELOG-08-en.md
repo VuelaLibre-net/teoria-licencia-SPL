@@ -13,6 +13,10 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
+## [0.9.1] — 22 December 2026
+
+**What to reread:** nothing; only figure labels and links change, not the text.
+
 ### Figures
 
 * **cap01 to cap14** — the figures with Spanish labels are now lettered in English: cockpit,
