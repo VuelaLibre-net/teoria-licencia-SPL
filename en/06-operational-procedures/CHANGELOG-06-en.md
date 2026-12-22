@@ -13,6 +13,14 @@ file it was translated from (`origen-commit`). Terminology follows `en/terminolo
 
 ## [In progress]
 
+### Figures
+
+* **cap01 to cap08** — the figures with Spanish labels are now lettered in English: pre-flight
+  route, tow positions, winch phases, thermal centring, wave, airbrakes, circuit, pilot-induced
+  oscillation, outlanding, scan cycle, crosswind, asymmetric ballast, bail-out and parachute
+  landing. The drawings are unchanged. The ASK 21 flight manual checklist page is reproduced as
+  printed, in Spanish.
+
 ### Layout and production
 
 * **All chapters and the syllabus appendix** — the citations in 26 of the 36 footnotes now link to
