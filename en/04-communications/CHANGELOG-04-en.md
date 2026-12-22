@@ -13,6 +13,10 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
+## [0.9.1] — 22 December 2026
+
+**What to reread:** nothing; only figure labels and links change, not the text.
+
 ### Figures
 
 * **cap06** — the interception figure is now lettered in English. The approach chart in cap02 is a

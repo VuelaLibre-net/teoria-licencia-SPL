@@ -13,6 +13,10 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
+## [0.9.1] — 22 December 2026
+
+**What to reread:** nothing; only figure labels and links change, not the text.
+
 ### Figures
 
 * **cap02, cap03, cap04, cap05, cap09 and cap10** — the meteorology diagrams that still carried
