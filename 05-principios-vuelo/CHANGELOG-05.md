@@ -72,6 +72,8 @@ tarjetas `salida-de-barrena` y `aerofrenos-en-espiral`.
   *Instructor Manual* de la BGA. El texto de las notas no cambia.
 * **Bibliografía** — el enlace al capítulo 10 del *Instructor Manual* de la BGA daba 404: la BGA
   ya no sirve el PDF desde esa dirección. Ahora lleva a la página del capítulo, que enlaza al PDF.
+* **cap01, figura de los vórtices de punta de ala** — se corrige el rótulo «Sustentación vertical», mal
+  escrito y superpuesto al perfil.
 
 ## [1.0.0-rc.1] — 18 de diciembre de 2026
 
