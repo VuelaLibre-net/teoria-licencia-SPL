@@ -3,7 +3,7 @@
 **Si estudiaste con la publicación anterior**
 
 De la edición `1.0-rc.6` de [VuelaLibre](https://vuelalibre.net/libros/planificacion-rendimiento/)
-(21 de noviembre de 2026) a la `1.0.0-rc.1`.
+(21 de noviembre de 2026) a la `1.0.0-rc.2`.
 
 * **Viento de cola (cap. 2).** El pósit anterior aconsejaba mantener la velocidad de
   máximo planeo en calma. Para llegar lo más lejos posible sobre el suelo, vuela algo
@@ -43,6 +43,10 @@ exige que la versión en curso tenga su entrada aquí**: subir la versión sin r
 rompe la compilación.
 
 ## [En curso]
+
+## [1.0.0-rc.2] — 22 de diciembre de 2026
+
+**Qué releer:** nada; sólo cambian enlaces, no el texto.
 
 ### Maqueta y producción
 

@@ -39,17 +39,7 @@ rompe la compilación.
 
 ## [En curso]
 
-### Maqueta y producción
-
-* **Todos los capítulos y apéndice del syllabus** — las citas de las notas al pie enlazan a la
-  fuente oficial: los reglamentos de la UE en su consolidado vigente de EUR-Lex (SERA, Part-SAO,
-  Part-SFCL, Part-MED, Part-ML, Parte 21…), las normas españolas en el BOE (al artículo citado
-  cuando la cita lo precisa), las secciones del AIP España, los AMC y GM de EASA y el AltMoC de
-  AESA. El texto de las notas no cambia. Quedan sin enlace las tres citas del Convenio de
-  Chicago, que no tiene hoy una URL oficial estable. Las fuentes admitidas están en
-  `tools/fuentes.yml`.
-
-## [1.0.0-rc.2] — 21 de diciembre de 2026
+## [1.0.0-rc.2] — 22 de diciembre de 2026
 
 **Qué releer:** en cap04, la formación y la recencia de autolanzamiento (los despegues en TMG
 cuentan) y la tarjeta `recencia-por-metodo-de-lanzamiento`.
@@ -67,6 +57,13 @@ cuentan) y la tarjeta `recencia-por-metodo-de-lanzamiento`.
   pone Quarto («5.3.1 1. La jerarquía de maniobrabilidad»). Se quita el escrito a mano (#121).
 * **cap05, figura de las alturas mínimas** — pasa al final del apartado de alturas mínimas, antes
   de las excepciones, para no dejar media página en blanco en el PDF (#125).
+* **Todos los capítulos y apéndice del syllabus** — las citas de las notas al pie enlazan a la
+  fuente oficial: los reglamentos de la UE en su consolidado vigente de EUR-Lex (SERA, Part-SAO,
+  Part-SFCL, Part-MED, Part-ML, Parte 21…), las normas españolas en el BOE (al artículo citado
+  cuando la cita lo precisa), las secciones del AIP España, los AMC y GM de EASA y el AltMoC de
+  AESA. El texto de las notas no cambia. Quedan sin enlace las tres citas del Convenio de
+  Chicago, que no tiene hoy una URL oficial estable. Las fuentes admitidas están en
+  `tools/fuentes.yml`.
 
 ## [1.0.0-rc.1] — 17 de diciembre de 2026
 
