@@ -13,6 +13,19 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
+**What to reread:** in **cap06**, steps 1 and 2 of the spin recovery and the summary. Also the glossary
+entry “Spin” and the card `salida-de-barrena`.
+
+### Fixed
+
+* **Chapter 6, glossary and Anki** — ported from the Spanish: spin recovery still starts with full
+  opposite rudder, but it now says that the ailerons must be neutral from the start. “Without
+  touching the ailerons” could be read as leaving them wherever they were. Step 2 adds that you should
+  not try to lift the wing with them. Technical change.
+* **Chapter 6, spin recovery figure** — goes from five panels to four. The first two are merged into
+  one, ailerons neutral and full left rudder, as in step 1 of the text. The figure is no longer
+  marked for correction. Its labels are still in Spanish.
+
 ### Layout and production
 
 * **All chapters and the syllabus appendix** — the citations in all 28 footnotes now link to the
