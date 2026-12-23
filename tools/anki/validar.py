@@ -25,6 +25,8 @@ Lo que comprueba, y por qué cada cosa:
   temario.
 * **Los nombres de mazo respetan el árbol** `SPL::NN Asignatura::NN Capítulo`: el
   nombre es la identidad del mazo en la colección del alumno.
+* **Cada mazo declara su licencia** en la descripción: el .apkg circula suelto y
+  es donde el alumno puede ver de quién es y cómo citarlo.
 * **El anverso no se apoya en el número de una norma.** Es la convención de
   `examenes/REGLAS.md` §57: el examen no debería preguntar nunca por el número de un
   artículo, reglamento, anexo, ley o sección, porque saberse esos números no es
@@ -98,14 +100,23 @@ def abrir(apkg: Path) -> sqlite3.Connection:
         return memoria
 
 
-def nombres(col: sqlite3.Connection) -> tuple[list[str], dict[int, str]]:
-    """Mazos y modelos, del esquema viejo (JSON en `col`) o del nuevo (tablas)."""
+def nombres(col: sqlite3.Connection) -> tuple[dict[str, str | None], dict[int, str]]:
+    """Mazos y modelos, del esquema viejo (JSON en `col`) o del nuevo (tablas).
+
+    Cada mazo va con su descripción, o con `None` en el esquema nuevo, que la
+    guarda codificada; genanki escribe el viejo.
+    """
     fila = col.execute("select models, decks from col").fetchone()
     if fila and fila[0]:
-        mazos = [d["name"].replace("\x1f", "::") for d in json.loads(fila[1]).values()]
+        mazos = {
+            d["name"].replace("\x1f", "::"): d.get("desc", "")
+            for d in json.loads(fila[1]).values()
+        }
         modelos = {int(k): v["name"] for k, v in json.loads(fila[0]).items()}
     else:
-        mazos = [r[0].replace("\x1f", "::") for r in col.execute("select name from decks")]
+        mazos = {
+            r[0].replace("\x1f", "::"): None for r in col.execute("select name from decks")
+        }
         modelos = {r[0]: r[1] for r in col.execute("select id, name from notetypes")}
     return mazos, modelos
 
@@ -115,11 +126,13 @@ def validar(apkg: Path) -> list[str]:
     col = abrir(apkg)
     mazos, modelos = nombres(col)
 
-    for mazo in mazos:
+    for mazo, descripcion in mazos.items():
         if mazo == "Default":
             continue  # genanki lo incluye siempre; Anki no lo muestra si va vacío
         if not RE_MAZO.match(mazo):
             fallos.append(f"nombre de mazo fuera del árbol SPL: {mazo!r}")
+        if descripcion is not None and "CC BY-SA 4.0" not in descripcion:
+            fallos.append(f"mazo sin licencia en la descripción: {mazo!r}")
 
     notas = list(col.execute("select id, guid, mid, flds, tags from notes"))
     if not notas:

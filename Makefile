@@ -287,6 +287,10 @@ estado_visible_en = $$(case "$(call estado_libro,$(1))" in \
 	"En desarrollo") echo "In development" ;; \
 	*) echo "" ;; esac)
 
+# Autoría y licencia en los metadatos del fichero: en el EPUB, `dc:rights`. Va aquí
+# y no en cada _quarto.yml porque un commit dentro del libro movería su fecha.
+derechos = © 2026 VuelaLibre.net. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+
 # Las reglas se generan una por libro, y no como regla de patrón, porque el
 # nombre del entregable ya no se deduce del nombre del libro: lleva la versión y
 # la fecha, que hay que resolver leyendo el _quarto.yml y git.
@@ -316,6 +320,7 @@ $(call pdf_de,$(1)): $(call fuentes_texto_de,$(1)) $(call fuentes_imagen_de,$(1)
 	  --metadata fecha-actualizacion="$$(call fecha_libro,$(1))" \
 	  --metadata version-quarto="$$(call version_quarto)" \
 	  --metadata estado="$$(call estado_visible,$(1))" \
+	  --metadata rights="$$(derechos)" \
 	  --metadata estado-nota="$$(call nota_libro,$(1))"
 	@mv $(1)/_book/*.pdf $$@
 	@$$(prune_generado)
@@ -328,6 +333,7 @@ $(call epub_de,$(1)): $(call fuentes_texto_de,$(1)) $(call fuentes_imagen_de,$(1
 	  --metadata fecha-actualizacion="$$(call fecha_libro,$(1))" \
 	  --metadata version-quarto="$$(call version_quarto)" \
 	  --metadata estado="$$(call estado_visible,$(1))" \
+	  --metadata rights="$$(derechos)" \
 	  --metadata estado-nota="$$(call nota_libro,$(1))"
 	@mv $(1)/_book/*.epub $$@
 	@python3 tools/epub/optimizar_imagenes.py $$@
@@ -417,6 +423,7 @@ $(pdf_completo): $(fuentes_completo) $(fuentes_cover_completo) $(fuentes_typst) 
 	    echo "$$(expr $$d + 0) de $$1 de $$y")" \
 	  --metadata version-quarto="$(call version_quarto)" \
 	  --metadata estado="$(call estado_libro,recursos-completo)" \
+	  --metadata rights="$(derechos)" \
 	  --metadata estado-nota="$(call nota_libro,recursos-completo)"
 	@rm -f _quarto.yml
 	@mv _book/*.pdf $@
@@ -434,6 +441,7 @@ $(epub_completo): $(fuentes_completo) $(fuentes_cover_completo) $(fuentes_epub) 
 	    echo "$$(expr $$d + 0) de $$1 de $$y")" \
 	  --metadata version-quarto="$(call version_quarto)" \
 	  --metadata estado="$(call estado_libro,recursos-completo)" \
+	  --metadata rights="$(derechos)" \
 	  --metadata estado-nota="$(call nota_libro,recursos-completo)"
 	@rm -f _quarto.yml
 	@mv _book/*.epub $@

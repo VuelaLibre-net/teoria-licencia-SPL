@@ -66,6 +66,7 @@ if [ "$idioma" = en ]; then
   echo "- **Subject:** $numero of 9."
   echo "- **Version:** $version — updated $fecha."
   echo "- **Editorial status:** ${estado:-Complete}."
+  echo "- **Licence:** © 2026 VuelaLibre.net, CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/deed.en>. Credit VuelaLibre.net <https://vuelalibre.net> and share adaptations under the same licence."
   [ -n "$repo" ] && echo "- **Source:** $repo"
   echo
   echo "Document generated from the book for indexing by retrieval tools. It"
@@ -82,6 +83,7 @@ else
   echo "- **Asignatura:** tema $numero de 9."
   echo "- **Versión:** $version — actualizado el $fecha."
   echo "- **Estado editorial:** ${estado:-Completado}."
+  echo "- **Licencia:** © 2026 VuelaLibre.net, CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0/deed.es>. Cita a VuelaLibre.net <https://vuelalibre.net> y comparte las adaptaciones con la misma licencia."
   [ -n "$repo" ] && echo "- **Origen:** $repo"
   echo
   echo "Documento generado a partir del libro para su indexado por herramientas de"
