@@ -50,6 +50,9 @@ TEXTOS = {
                  "contenido puede cambiar. Contrasta con el manual antes de dar por "
                  "buena una tarjeta que te choque.",
         "generado": "Generado el",
+        "licencia": '© 2026 <a href="https://vuelalibre.net">VuelaLibre.net</a>. Licencia '
+                    '<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>: '
+                    "cita a VuelaLibre.net y comparte las adaptaciones con la misma licencia.",
     },
     "en": {
         "raiz": "SPL (EN)",
@@ -58,6 +61,9 @@ TEXTOS = {
         "aviso": "The book these cards come from is not final yet; its content may "
                  "change. Check the manual before trusting a card that surprises you.",
         "generado": "Generated on",
+        "licencia": '© 2026 <a href="https://vuelalibre.net">VuelaLibre.net</a>. Licence '
+                    '<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>: '
+                    "credit VuelaLibre.net and share adaptations under the same licence.",
     },
 }
 
@@ -145,7 +151,8 @@ def construir(libro: str, version: str, fecha: str, estado: str, salida: pathlib
 
         nombre_mazo = f"{raiz}::{capitulo:02d} {titulo_cap}"
         mazo = mazos.setdefault(
-            nombre_mazo, genanki.Deck(id_estable(nombre_mazo), nombre_mazo)
+            nombre_mazo,
+            genanki.Deck(id_estable(nombre_mazo), nombre_mazo, textos["licencia"]),
         )
         fuente = f"{nombre_libro} · {textos['cap']} {capitulo} — {titulo_cap} · v{version}"
 
@@ -178,7 +185,9 @@ def construir(libro: str, version: str, fecha: str, estado: str, salida: pathlib
     # cambiarlo al pasar de «En revisión» a completado le crearía un árbol nuevo
     # y le dejaría el viejo al lado, con las tarjetas duplicadas.
     if estado:
-        aviso = mazos.setdefault(raiz, genanki.Deck(id_estable(raiz), raiz))
+        aviso = mazos.setdefault(
+            raiz, genanki.Deck(id_estable(raiz), raiz, textos["licencia"])
+        )
         aviso.add_note(
             genanki.Note(
                 model=modelos["basica"],
