@@ -4,8 +4,7 @@
 
 ## Blurb corto (redes sociales / catálogo)
 
-> En una térmica cerca de un TMA, con la tarde cerrándose, la aerodinámica, la meteorología, la radio y tus propios límites te piden cuentas a la vez.
-
+> El Manual Completo son los nueve libros de la SPL juntos en un solo archivo. No trae temario nuevo: si ya tienes los nueve, ya lo tienes todo.
 El **Manual Completo de formación teórica SPL** reúne las nueve asignaturas del programa oficial EASA (`AMC1 SFCL.130`) adaptadas a la operación y al examen de AESA en España. Setenta y seis capítulos, 162 figuras, 44 ejercicios resueltos y un glosario consolidado en un solo volumen de descarga libre (CC BY-SA 4.0).
 
 ---

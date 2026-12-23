@@ -178,7 +178,18 @@ Hay dos tipos: pregunta-respuesta y hueco (cloze), con hoja de estilo propia y m
 
 ### Limpiar
 
-Elimina `build/`, `_book/` y cachés de Quarto. No toca los `.qmd`, `_quarto.yml` ni las `imagenes/`:
+Al generar la edición más reciente de un entregable, `make` elimina las anteriores de ese libro, idioma y formato. Se conserva la versión más alta y, si coincide, la fecha más reciente del nombre. El manual completo se trata por separado.
+
+Para limpiar también los entregables que ya estaban en `build/` sin recompilarlos:
+
+```bash
+make prune DRY_RUN=1  # muestra qué ficheros borraría
+make prune            # elimina las versiones antiguas de PDF, EPUB, RAG, web y Anki
+```
+
+El audio y las cachés de Quarto quedan fuera de `make prune`.
+
+Para eliminar `build/`, `_book/` y las cachés de Quarto:
 
 ```bash
 make clean
