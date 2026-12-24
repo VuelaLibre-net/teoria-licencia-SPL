@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap10-circuito-transito.jpg
+figura: 01-cap10-circuito-transito.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-24'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Texto del cap10 y Libro 6, capítulo 4 (criterios de instrucción del circuito)"
     licencia: "cita y referencia"
@@ -17,7 +17,7 @@ restricciones:
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap10-circuito-transito
@@ -27,11 +27,24 @@ incorporación a 45° al de viento en cola. Texto en
 `cap10-aerodromos-y-campos-de-despegue-externos.qmd`, «El circuito de tránsito (Traffic Pattern)» y
 «Fases clave para el planeador».
 
-**Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, PED-01 y ED-02e)
-para corregir «Final: frenos fuera» → «Final: senda controlada con frenos», soldar «preaterrizaje» y
-retirar la flecha `N` innecesaria. Pendiente de rehacer en Lote 1 de ilustraciones (issue #90).
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. La manga es la misma de
+`01-cap10-manga-viento`, roja y blanca. El viento va con flecha hueca. Sigue en `borrador`: falta la
+revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `circuito_transito()`, en `tools/figuras/01_derecho_aereo.py`,
+que es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap10-circuito-transito
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Procedencia de la versión anterior
 
 Generada con ChatGPT (chatgpt.com) el 20-11-2026 con el prompt de esta ficha, sin retoques posteriores.
 La edición inglesa es la española aceptada, editada en la misma herramienta para sustituir
@@ -44,7 +57,7 @@ documentada.
 * Introduce el punto inicial (IP) y el «tramo de entrada», que el texto no explica.
 * Repite el circuito en planta y en perspectiva, con montañas de fondo; basta la planta.
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.

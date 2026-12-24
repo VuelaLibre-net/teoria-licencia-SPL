@@ -24,7 +24,7 @@ El **Certificado de Aeronavegabilidad** (CofA) es el documento que emite la auto
 
 El CofA de las aeronaves EASA tiene validez **ilimitada**: no caduca mientras la aeronave cumpla su diseño de tipo y su mantenimiento de la aeronavegabilidad, conserve la misma matrícula, mantenga vigente su certificado de tipo y nadie revoque el CofA ni renuncie a él (@fig-01-cap02-cofa-example)^[[Parte 21, 21.A.181](https://eur-lex.europa.eu/eli/reg/2012/748?locale=es).]. Eso sí, para ser válido debe ir siempre acompañado de un ARC en vigor. Sin ARC, el CofA es papel mojado.
 
-![Modelo de certificado de aeronavegabilidad de un planeador (formulario EASA 25, Parte 21, apéndice VI), sin validez. El formulario pide llevarlo a bordo, pero en planeadores puede quedarse en el aeródromo o lugar de operación (SAO.GEN.155(c)).](imagenes/01-cap02-certificado-aeronavegabilidad.png){#fig-01-cap02-cofa-example width="100%"}
+![Modelo de certificado de aeronavegabilidad de un planeador (formulario EASA 25, Parte 21, apéndice VI), sin validez. El formulario pide llevarlo a bordo, pero en planeadores puede quedarse en el aeródromo o lugar de operación (SAO.GEN.155(c)).](imagenes/01-cap02-certificado-aeronavegabilidad.svg){#fig-01-cap02-cofa-example width="100%" fig-alt="Formulario con la marca EJEMPLO. Casillas: nacionalidad y matrícula (EC-ABC), fabricante y designación, número de serie, categorías, texto legal con limitaciones, fecha de expedición y firma, y condiciones de validez, que piden adjuntar un certificado de revisión de la aeronavegabilidad en vigor."}
 
 ## La «ITV» anual: certificado de revisión de aeronavegabilidad (ARC)
 
@@ -36,7 +36,7 @@ Su validez es de **un año**, así que toca renovarlo o prorrogarlo anualmente. 
 Nunca vueles si el ARC está caducado. Es ilegal y, sobre todo, quiere decir que en el último año nadie ha certificado que el avión pueda volar con seguridad. Además, tu aseguradora puede negarse a cubrirte o repetir contra ti si ocurre algo: muchas pólizas condicionan la cobertura a que la aeronave sea aeronavegable. Lee la tuya.
 :::
 
-![Ciclo de vida del ARC y sus prórrogas.](imagenes/01-cap02-ciclo-arc.png){#fig-01-cap02-arc-process width="100%"}
+![Ciclo de vida del ARC y sus prórrogas.](imagenes/01-cap02-ciclo-arc.svg){#fig-01-cap02-arc-process width="100%" fig-alt="Línea de tiempo de tres años. En el año 0 una revisión de la aeronavegabilidad expide el ARC, válido un año. Se prorroga en el año 1 y en el año 2. En el año 3 hace falta otra revisión; sin ella, caduca."}
 
 ## Mantenimiento de planeadores: Part-ML
 

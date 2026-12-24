@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap08-dependencias-atc.jpg
+figura: 01-cap08-dependencias-atc.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-24'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "AIP España, GEN 3.3 (recursos/fuentes/aip/aip-espana-GEN_3_3_es.pdf)"
     licencia: "cita y referencia"
@@ -17,7 +17,7 @@ restricciones:
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap08-dependencias-atc
@@ -25,11 +25,24 @@ master_editable: ""
 **Qué enseña.** Las tres dependencias del servicio de control y la fase de vuelo de cada una. Texto
 en `cap08-servicio-de-transito-aereo.qmd`, «Servicio de control (ATC)».
 
-**Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, ED-02h) para
-eliminar el doble dos puntos del panel inferior TWR («Torre (TWR): aeródromo y circuito (despegues,
-aterrizajes y rodaje)»). Retoque menor en Lote 2 de ilustraciones.
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. El avión del circuito vuela en
+el sentido de las flechas. Se añaden «Salida» y «Llegada». Sigue en `borrador`: falta la revisión
+técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `dependencias_atc()`, en `tools/figuras/01_derecho_aereo.py`, que
+es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap08-dependencias-atc
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Procedencia de la versión anterior
 
 Generada con ChatGPT (chatgpt.com) el 20-11-2026 con el prompt de esta ficha y la figura anterior adjunta, sin retoques posteriores.
 La edición inglesa es la española aceptada, editada en la misma herramienta para sustituir
@@ -43,7 +56,7 @@ documentada.
 * Rotula la torre «TWR - Suelo» y «gestión de pista y rodaje». La torre controla el aeródromo y el
   circuito: despegues, aterrizajes, rodaje y el tránsito del circuito.
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL, a partir de la imagen adjunta.

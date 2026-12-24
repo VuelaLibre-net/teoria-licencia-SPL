@@ -1,25 +1,25 @@
 ---
 schema: 1
-figura: 01-cap05-alturas-minimas.jpg
+figura: 01-cap05-alturas-minimas.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-16'
+fecha: '2026-12-24'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Reglamento de Ejecución (UE) 923/2012 (SERA), SERA.5005 f) (recursos/fuentes/ue/reg-923-2012-sera-consol-2025-05-01.pdf)"
     licencia: "texto normativo"
   - referencia: "Real Decreto 1180/2018, art. 33 (recursos/fuentes/espana/rd-1180-2018-reglamento-del-aire.pdf)"
     licencia: "texto normativo"
 restricciones:
-  - los 300 m se miden desde el obstáculo más alto en un radio de 600 m
+  - los 300 m se miden desde el obstáculo más alto en un radio de 600 m desde la aeronave
   - el planeador de ladera, a barlovento
   - sin rascacielos reconocibles ni logotipos
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap05-alturas-minimas
@@ -28,12 +28,26 @@ master_editable: ""
 excepción española del vuelo de ladera. Texto en `cap05-reglas-del-aire.qmd`, «Alturas mínimas de
 vuelo» y «Excepciones para el vuelo a vela».
 
-**Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, PED-02): en la
-mitad inferior el planeador a barlovento apunta cuesta arriba hacia la cresta con viento en cola (debe
-volar paralelo a la cresta), y en el panel derecho la cota de 150 m (500 ft) debe medirse desde la
-copa del árbol y no desde el suelo. Pendiente de rehacer en Lote 1 de ilustraciones (issue #90).
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. El radio de 600 m o de 150 m
+sale del planeador, como dice SERA.5005 f) («desde la aeronave»), y una banda marca el círculo visto
+de perfil. Un edificio y un árbol más altos fuera de la banda llevan «no cuenta». Se rotula el
+sotavento. Cada panel guarda la proporción entre altura y radio; los edificios no están a escala.
+Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `alturas_minimas()`, en `tools/figuras/01_derecho_aereo.py`, que
+es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap05-alturas-minimas
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Procedencia de la versión anterior
 
 Generada con ChatGPT (chatgpt.com) el 20-11-2026 con el prompt de esta ficha, sin retoques posteriores.
 La edición inglesa es la española aceptada, editada en la misma herramienta para sustituir
@@ -54,7 +68,7 @@ sotavento, se pide en la misma conversación.
   en un radio de 600 m.
 * En campo abierto falta «o sobre el obstáculo más alto en un radio de 150 m».
 
-## Prompt
+## Prompt de la versión anterior
 
 Si el generador no coloca las cotas donde se piden, se dibuja por código: es un perfil con tres
 cotas.

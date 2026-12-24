@@ -10,7 +10,7 @@ import yaml
 from PIL import Image, UnidentifiedImageError
 
 
-FORMATOS = {".png": "PNG", ".jpg": "JPEG", ".jpeg": "JPEG", ".webp": "WEBP"}
+FORMATOS = {".png": "PNG", ".jpg": "JPEG", ".jpeg": "JPEG", ".webp": "WEBP", ".svg": "SVG"}
 FIGURA = re.compile(
     r"!\[(?P<pie>(?:\\.|[^\[\]\\]|\[[^\[\]]*\])*)\]"
     r"\((?P<ruta>[^()\s]+)\)(?P<atributos>\{(?:\"(?:\\.|[^\"\\])*\"|[^\"{}\n])*\})?"
@@ -224,7 +224,8 @@ class Libro:
             with Image.open(ruta) as imagen:
                 formato, dimensiones = imagen.format, list(imagen.size)
         except (UnidentifiedImageError, OSError, Image.DecompressionBombError):
-            formato, dimensiones = "", []
+            # Un SVG no lo abre Pillow: se muestra, pero no tiene píxeles que medir.
+            formato, dimensiones = "SVG" if ruta.suffix.lower() == ".svg" else "", []
         return {
             "id": clave, "nombre": Path(clave).name,
             "destino": ruta.relative_to(self.raiz).as_posix(),

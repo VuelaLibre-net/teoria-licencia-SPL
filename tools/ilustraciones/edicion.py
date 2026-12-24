@@ -209,6 +209,8 @@ def guardar(libro, clave, ruta, payload, datos):
     if tocados:
         acciones.append("se actualizan el pie, el texto alternativo o la marca de revisión")
     nueva = payload.get("imagen")
+    if nueva and ruta.suffix.lower() == ".svg":
+        raise ValueError("Esta figura se dibuja por código: cambia su máster y regenérala.")
     if nueva:
         archivos[ruta] = raster(nueva, FORMATOS[ruta.suffix.lower()])
         acciones.append("se sustituye la imagen")

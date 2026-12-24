@@ -69,6 +69,30 @@ vectorial.
 otra en silencio (ver `CLAUDE.md`). Una fuente nueva se vendoriza en `recursos/fonts/`
 o no se usa.
 
+### Estilo pictográfico (libro 01)
+
+Los diagramas del libro 01 siguen desde diciembre de 2026 un estilo propio: siluetas planas y
+rellenas sobre fondo crema. Los otros ocho libros conservan la identidad anterior. Las
+convenciones de trayectoria, viento, tipografía y tamaño mínimo de texto son las mismas.
+
+| Elemento | Color |
+| --- | --- |
+| Fondo, uniforme y sin textura | Crema `#F7F3EB` |
+| Estructura, títulos y siluetas | Navy `#18315F` |
+| Preferencia, permitido o vegetación | Verde azulado `#157B6F` |
+| Elementos secundarios y viento | Acero `#45698D` |
+| Rellenos y separadores | Azul claro `#B7C9DB` y azul pálido `#DBE7ED` |
+| Flechas y rellenos de atención | Naranja `#E75D03` |
+| Texto en naranja | `#B84A00` |
+
+- El naranja `#E75D03` tiene un contraste de 3,2:1 sobre el crema: no se usa en texto pequeño.
+- **El color reglamentario manda sobre la paleta**: señales de aeródromo, etiquetas de
+  mercancías peligrosas, banderas y mangas llevan el suyo.
+- Se dibujan por código en `tools/figuras/01_derecho_aereo.py`, con las siluetas de
+  `tools/figuras/piezas.py` y `guardar_svg()` de `tools/figuras/estilo.py`. Las dos ediciones
+  salen del mismo script.
+- Una figura nueva se enseña con `--salida DIR` antes de escribirla en `imagenes/`.
+
 ## Tipos de figura
 
 ### Diagramas conceptuales
@@ -77,20 +101,18 @@ Explican geometría, flujos, procedimientos, instrumentos o relaciones cualitati
 Su máster preferido es SVG editable; se exporta PNG solo si SVG no es viable para el
 destino. Usan la identidad gráfica anterior y etiquetas breves.
 
-⚠️ **El SVG aún no se ha usado en la colección: las 143 figuras actuales son PNG o
-JPEG.** La primera figura SVG es un piloto y se revisa en los cuatro entregables antes
-de generalizar el formato, porque hay dos incógnitas conocidas:
+El SVG se usa desde diciembre de 2026 en 27 figuras del libro 01, en las dos ediciones.
+Lo que hay que respetar para que funcione en todos los entregables:
 
-- Typst rasteriza el SVG con **resvg**, que no admite `@font-face`, tiene soporte
-  limitado de `<style>` y CSS y no aplica filtros. El texto se compone con las fuentes
-  del sistema; si la familia no está, cae a otra sin avisar. Libertinus Sans sí está
-  (la instala el CI), cualquier otra no.
-- `tools/epub/optimizar_imagenes.py` y `tools/web/imagenes.py` filtran por
-  `{".jpg", ".jpeg", ".png"}`: un SVG pasa sin `srcset`, sin AVIF/WebP y sin el `alt`
-  que sintetiza el pipeline web. Hay que comprobar que se ve bien igualmente.
-
-Si el piloto falla en algún entregable, el diagrama se entrega como PNG y el SVG se
-conserva como máster editable junto a la ficha.
+- El texto va convertido a trazados (`svg.fonttype: path`). Typst compone el SVG con
+  **resvg**, que no admite `@font-face` y cae a otra fuente sin avisar; los lectores de EPUB
+  tampoco garantizan la tipografía.
+- `guardar_svg()` quita el DOCTYPE y los metadatos, da un `d` válido a los trazados vacíos,
+  que EPUBCheck rechaza, y fija el ancho del lienzo para que el cuerpo del texto no varíe.
+- `tools/epub/optimizar_imagenes.py` y `tools/web/imagenes.py` sólo tratan `.jpg`, `.jpeg` y
+  `.png`: el SVG pasa tal cual, sin `srcset`. Por eso **lleva siempre `fig-alt`** en el
+  `.qmd`, además de `width="100%"`.
+- El sitio que publica el paquete web tiene que aceptar SVG: se comprueba antes de publicar.
 
 ### Gráficos cuantitativos
 
@@ -139,9 +161,7 @@ bibliografía o en la ficha de procedencia.
 
 - Los nombres nuevos usan `XX-capYY-descripcion.ext`, en minúsculas ASCII y
   kebab-case; por ejemplo, `05-cap04-guinada-adversa.svg`.
-- No se añaden nuevos archivos `.jpeg`; se usa `.jpg`. Queda uno heredado,
-  `01-derecho-aereo-atc/imagenes/01-cap05-preferencias-paso-ladera.jpeg`, que se
-  renombra cuando se toque esa figura.
+- No se añaden nuevos archivos `.jpeg`; se usa `.jpg`.
 - Un SVG debe contener vectores reales, no encapsular un PNG o JPEG salvo que sea un
   caso excepcional justificado.
 - Se eliminan EXIF y otros metadatos personales de los raster publicados.
@@ -194,7 +214,7 @@ informativo, un identificador estable y un texto alternativo independiente:
 - No se renombra un ID ya publicado sin revisar sus referencias internas y externas.
 
 ⚠️ La regla anterior **no es retroactiva**: 33 de las 143 figuras actuales tienen un ID
-que no coincide con su archivo (`01-cap02-certificado-aeronavegabilidad.jpg` va con
+que no coincide con su archivo (`01-cap02-certificado-aeronavegabilidad.svg` va con
 `#fig-01-cap02-cofa-example`), y unos quince conservan el ID en inglés de la migración
 desde AsciiDoc. Se corrigen al sustituir esas figuras, no antes: un ID publicado se
 renombra con sus referencias, no por higiene. El caso raro es
@@ -207,7 +227,7 @@ Una figura publicada con un error no se retira mientras se rehace: se marca. Lle
 clase `.corregir` y, al final del pie y en cursiva, qué está mal:
 
 ```markdown
-![Alturas mínimas de seguridad. *(CORREGIR: en la viñeta del vuelo de ladera, el planeador debe estar a barlovento.)*](imagenes/01-cap05-alturas-minimas.jpg){#fig-01-cap05-alturas-minimas .corregir}
+![Alturas mínimas de seguridad. *(CORREGIR: en la viñeta del vuelo de ladera, el planeador debe estar a barlovento.)*](imagenes/01-cap05-alturas-minimas.svg){#fig-01-cap05-alturas-minimas .corregir}
 ```
 
 El filtro `_extensions/orange-book-es/figura-corregir.lua` superpone a la imagen la marca
@@ -224,10 +244,8 @@ pida; si los lleva, se usa `width` relativo (`70%`, `90%` o `100%`) y
 `fig-align="center"`. Fijar uno solo por costumbre deja la colección con dos criterios
 de maqueta.
 
-La compatibilidad de `fig-alt` se comprueba al incorporar la primera figura que lo
-use en PDF, EPUB y paquete web —ninguna de las 143 lo lleva todavía—. Hasta entonces
-no se reescriben solo para añadirlo. Al comprobarlo, verificar que no choca con el
-`alt` que `tools/web/imagenes.py` sintetiza por su cuenta.
+`fig-alt` funciona en PDF, EPUB y paquete web: lo llevan las figuras SVG del libro 01. Las
+demás no se reescriben solo para añadirlo.
 
 ## Prompts, fuentes editables y estados
 

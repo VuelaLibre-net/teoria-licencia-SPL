@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap06-regla-semicircular.png
+figura: 01-cap06-regla-semicircular.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-11-20"
+fecha: '2026-12-24'
 herramienta:
-  nombre: "matplotlib"
-  version: "3.10.9"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Real Decreto 1180/2018, art. 6 y anexo I (recursos/fuentes/espana/rd-1180-2018-reglamento-del-aire.pdf)"
     licencia: "texto normativo"
@@ -19,7 +19,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: "tools/figuras/01_derecho_aereo.py"
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap06-regla-semicircular
@@ -28,12 +28,23 @@ master_editable: "tools/figuras/01_derecho_aereo.py"
 `cap06-procedimientos-para-navegacion-aerea-operaciones-de-aeronaves.qmd`, «Regla semicircular de
 niveles de crucero», con la regla mnemotécnica «Norte Par / Sur Impar».
 
-**Estado.** Sustituida el 20 de noviembre de 2026 (issue #58) por una versión dibujada por código,
-en las dos ediciones; se quitan la clase `.corregir` y la nota del pie, y la figura pasa de `.jpg`
-a `.png`. Estuvo marcada desde el 1 de octubre de 2026 (COH-01) y es una de las tres prioritarias:
-llegó a retirarse. Sigue en `borrador`: falta la revisión técnica de la figura nueva.
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. Mismos datos y rótulos; sólo
+cambia el estilo. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `regla_semicircular()`, en `tools/figuras/01_derecho_aereo.py`,
+que es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap06-regla-semicircular
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Procedencia de la versión anterior
 
 Dibujada con matplotlib 3.10.9 por `regla_semicircular()`, en
 `tools/figuras/01_derecho_aereo.py`. Se regenera con:

@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/cap01-derecho-internacional-convenios-acuerdos-y-organizaciones.qmd
-origen-commit: 06a636e
+origen-commit: 2874850
 ---
 
 # International law: conventions, agreements and organisations
@@ -26,7 +26,7 @@ ICAO sets the minimum standards its 193 member States must meet, grouped into **
 
 To make international flights possible, Article 5 of the Chicago Convention recognises the right of aircraft on **non-scheduled flights** —such as a glider on a cross-border cross-country— to overfly or make a technical stop in another State without prior commercial permission, subject to the rules of the air and each State's flight-plan and border requirements.^[Convention on International Civil Aviation (Chicago Convention, 1944), Article 5.] The Chicago conference also laid the foundations of the **freedoms of the air** (@fig-01-cap01-chicago-freedoms): agreements that allow the aircraft of one State to enter or overfly the airspace of another. Five freedoms were defined in agreements annexed to the Convention (overflight, technical stops and the basic commercial rights), and air law has since evolved to recognise nine.
 
-![The freedoms of the air under the Chicago Convention.](imagenes/01-cap01-libertades-chicago.jpg){#fig-01-cap01-chicago-freedoms}
+![The first five freedoms of the air.](imagenes/01-cap01-libertades-chicago.svg){#fig-01-cap01-chicago-freedoms width="100%" fig-alt="Five rows with maps and aircraft. 1: overflying a foreign country without landing. 2: technical stop for non-commercial purposes. 3: carriage from the home country to a foreign country. 4: carriage from a foreign country to the home country. 5: carriage between two foreign countries on a flight starting or ending in the home country."}
 
 ## The authority in Europe: EASA, EUROCONTROL and the common system
 
@@ -59,7 +59,7 @@ These are documents that help you comply with the law without being law themselv
 * **GM** (*Guidance Material*): explanations, interpretations and examples to help you understand the requirements. It does not oblige; it helps.
 * **CS** (*Certification Specifications*): technical standards for certifying aircraft and products. The one that matters to us is CS-22, for sailplanes and powered sailplanes.
 
-![EASA regulatory structure: binding rules vs non-binding standards.](imagenes/01-cap01-estructura-normativa-easa.png){#fig-01-cap01-hard-soft-law width="100%"}
+![EASA regulatory structure: binding rules vs non-binding standards.](imagenes/01-cap01-estructura-normativa-easa.svg){#fig-01-cap01-hard-soft-law width="100%" fig-alt="Two blocks ordered by legal force. At the top, binding rules: the Basic Regulation (EU) 2018/1139 and the implementing regulations, such as 2018/1976. Below, non-binding standards: AMC and GM, which help to comply with the regulations, and CS, for design certification."}
 
 ::: {.callout-tip title="Golden rule"}
 * **Binding rules (Regulations)** = **WHAT** you must comply with (mandatory).

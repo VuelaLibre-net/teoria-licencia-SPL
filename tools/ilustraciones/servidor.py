@@ -24,7 +24,7 @@ PUERTO = 8765
 MAX_PETICION = MAX_IMAGEN * 4 // 3 + 1024 * 1024
 CARPETA = Path(__file__).resolve().parent
 REPO = CARPETA.parents[1]
-MIME = {"PNG": "image/png", "JPEG": "image/jpeg", "WEBP": "image/webp"}
+MIME = {"PNG": "image/png", "JPEG": "image/jpeg", "WEBP": "image/webp", "SVG": "image/svg+xml"}
 
 
 @lru_cache(maxsize=256)
@@ -154,7 +154,7 @@ class PeticionTaller(BaseHTTPRequestHandler):
             archivo = imagen_de(self.server.raiz, self.server.raiz / nombre, consulta.get("imagen", ""))
             if not archivo:
                 raise FileNotFoundError
-            if consulta.get("mini") == "1":
+            if consulta.get("mini") == "1" and archivo.suffix.lower() != ".svg":
                 self.responder(miniatura(archivo, archivo.stat().st_mtime_ns), "image/webp")
             else:
                 self.responder(archivo.read_bytes(), MIME[FORMATOS[archivo.suffix.lower()]])

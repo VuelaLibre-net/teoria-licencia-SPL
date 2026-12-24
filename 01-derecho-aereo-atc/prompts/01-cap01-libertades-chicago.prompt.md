@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap01-libertades-chicago.jpg
+figura: 01-cap01-libertades-chicago.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-24'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "OACI, Doc 7300/9, Convenio sobre Aviación Civil Internacional, y acuerdos anejos de tránsito y de transporte (recursos/fuentes/oaci/oaci-doc-7300-9-convenio-chicago.pdf)"
     licencia: "cita y referencia"
@@ -17,7 +17,7 @@ restricciones:
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap01-libertades-chicago
@@ -26,11 +26,25 @@ master_editable: ""
 Chicago. Texto en `cap01-derecho-internacional-convenios-acuerdos-y-organizaciones.qmd`, «El origen
 de las normas: Convenio de Chicago y OACI».
 
-**Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, PED-02): en la
-viñeta 1 la flecha debe cruzar el país extranjero hacia un tercero, y en la viñeta 2 deben verse las
-fronteras y el país extranjero. Pendiente de rehacer en Lote 2 de ilustraciones.
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. Desaparece la línea final que
+atribuía las libertades al Convenio: se definieron en acuerdos anejos. El pie cambia igual. La
+flecha 1 cruza el país extranjero hacia un tercero y la escala técnica muestra la frontera. Sigue en
+`borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `libertades_aire()`, en `tools/figuras/01_derecho_aereo.py`, que
+es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap01-libertades-chicago
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Procedencia de la versión anterior
 
 Generada con ChatGPT (chatgpt.com) el 20-11-2026 con el prompt de esta ficha y la figura anterior adjunta, sin retoques posteriores.
 La edición inglesa es la española aceptada, editada en la misma herramienta para sustituir
@@ -46,7 +60,7 @@ documentada.
 * El título dice «5 libertades… Convenio de Chicago»; el texto explica que hoy se reconocen nueve y
   que Chicago definió las cinco primeras.
 
-## Prompt
+## Prompt de la versión anterior
 
 Se adjunta la figura actual y se pide conservar la composición: cinco bandas numeradas, una por
 libertad.

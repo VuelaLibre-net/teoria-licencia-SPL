@@ -39,6 +39,32 @@ rompe la compilación.
 
 ## [En curso]
 
+**Qué releer:** en cap05, «Alturas mínimas de vuelo», su resumen y la tarjeta
+`alturas-minimas-sera-5005`. Mira también las figuras de cap01 (libertades del aire), cap03
+(matrícula), cap05 (alturas mínimas), cap07 (clases de espacio aéreo), cap08 (dependencias ATC) y
+cap12 (mercancías peligrosas).
+
+### Corregido
+
+* **cap05 y Anki, alturas mínimas** — se precisa que los radios de 600 m y de 150 m se miden
+  **desde la aeronave** (SERA.5005 f). La figura lo muestra: el radio sale del planeador, y un
+  obstáculo más alto que queda fuera no cuenta. El resumen da ahora el radio de 600 m.
+* **cap01, libertades del aire** — la figura y su pie las atribuían al Convenio de Chicago. Se
+  definieron en acuerdos anejos, como dice el texto.
+* **cap03, ubicación de la matrícula** — «Nacionalidad» señala el prefijo EC, no la bandera. La
+  figura añade los 50 cm del ala izquierda y los 30 cm del fuselaje o la cola.
+* **cap07, clases de espacio aéreo** — la clase A, prohibida al VFR, y la D, que se puede autorizar,
+  llevan colores y tramas distintos.
+* **cap08, dependencias ATC** — el avión del circuito vuela en el sentido de las flechas.
+* **cap12, mercancías peligrosas** — sólo la cifra 9 va subrayada; el 6 ya no.
+
+### Maqueta y producción
+
+* **Todos los capítulos, figuras** — los 27 diagramas del libro estrenan estilo, con fondo crema y
+  siluetas planas. Son vectoriales, así que se ven nítidos a cualquier tamaño y pesan menos. Cada
+  uno lleva un texto alternativo que lo describe para quien usa lector de pantalla. La placa
+  ignífuga y la carta de ENAIRE no cambian.
+
 ## [1.0.0-rc.2] — 22 de diciembre de 2026
 
 **Qué releer:** en cap04, la formación y la recencia de autolanzamiento (los despegues en TMG

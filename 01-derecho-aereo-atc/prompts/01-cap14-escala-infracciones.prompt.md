@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap14-escala-infracciones.png
+figura: 01-cap14-escala-infracciones.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-24'
 herramienta:
-  nombre: "matplotlib"
-  version: "3.10.9"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Ley 21/2003, de Seguridad Aérea, arts. 44, 50, 55.1 y 56 (recursos/fuentes/espana/ley-21-2003-seguridad-aerea.pdf)"
     licencia: "texto normativo"
@@ -17,7 +17,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: "tools/figuras/01_derecho_aereo.py"
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap14-escala-infracciones
@@ -26,11 +26,23 @@ master_editable: "tools/figuras/01_derecho_aereo.py"
 según lo que provoca, y cuánto puede costar. Texto en `cap14-derecho-nacional.qmd`, «Infracciones y
 sanciones».
 
-**Estado.** Regenerada el 13 de diciembre de 2026 (auditoría dic. 2026, ED-02h) en ES y EN para
-desambiguar la redacción de la caja superior («Incumples alguna obligación de seguridad (tener
-título válido…)`»). Sigue en `borrador`: falta la revisión técnica humana final.
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. Mismos datos y rótulos; sólo
+cambia el estilo. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `escala_infracciones()`, en `tools/figuras/01_derecho_aereo.py`,
+que es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap14-escala-infracciones
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Procedencia de la versión anterior
 
 Dibujada con matplotlib 3.10.9 por `escala_infracciones()`, en
 `tools/figuras/01_derecho_aereo.py`. Se regenera con:

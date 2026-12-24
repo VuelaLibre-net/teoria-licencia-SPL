@@ -46,7 +46,7 @@ Ojo: esta jerarquía solo decide en convergencia. De frente y en alcance no cuen
 
 Cuando dos aeronaves van en rumbo de colisión, quién cede el paso y cómo lo hace depende de la forma en que se encuentran (@fig-01-cap05-prioridades). La aeronave que tiene prioridad debe **mantener su rumbo y velocidad** —para que la otra pueda predecir su trayectoria—, y quien cede el paso evitará pasar por encima, por debajo o por delante de la otra, salvo que lo haga a buena distancia^[[SERA.3210(c)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).].
 
-![Reglas de prioridad de paso: tres encuentros entre planeadores con su maniobra de separación.](imagenes/01-cap05-prioridades-paso.jpg){#fig-01-cap05-prioridades}
+![Reglas de prioridad de paso: tres encuentros entre planeadores con su maniobra de separación.](imagenes/01-cap05-prioridades-paso.svg){#fig-01-cap05-prioridades width="100%" fig-alt="Tres encuentros vistos desde arriba. De frente: los dos planeadores viran a su derecha. Convergencia: cede el que tiene al otro a su derecha y pasa por detrás. Alcance: el que alcanza se aparta por la derecha del que va delante, que mantiene rumbo y velocidad."}
 
 * **De frente** (*head-on*): ambos viran a su **derecha**.
 
@@ -55,7 +55,7 @@ Cuando dos aeronaves van en rumbo de colisión, quién cede el paso y cómo lo h
 * **En ladera**: si dos planeadores se encuentran en rumbo de colisión volando una ladera, **tiene prioridad el que lleva la montaña a su derecha**. El otro debe separarse de la ladera para dejar paso (@fig-01-cap05-prioridades-ladera). Esta regla **no está en SERA**: es una convención del vuelo a vela. La del reglamento para el encuentro de frente obliga a virar a la derecha a *las dos* aeronaves, cosa imposible para quien tiene la ladera justo a ese lado.
 * **En térmica en grupo**: cuando varios planeadores comparten una térmica, el **primero que entra fija el sentido de giro** (a izquierda o a derecha) y todos los que se incorporan después deben girar en el mismo sentido, manteniendo contacto visual continuo. Tampoco es un artículo de SERA, sino una convención básica de seguridad en vuelo a vela.
 
-![Preferencia de paso en vuelo de ladera.](imagenes/01-cap05-preferencias-paso-ladera.jpeg){#fig-01-cap05-prioridades-ladera}
+![Preferencia de paso en vuelo de ladera.](imagenes/01-cap05-preferencias-paso-ladera.svg){#fig-01-cap05-prioridades-ladera width="100%" fig-alt="Dos planeadores se encuentran de frente junto a una ladera, vistos desde arriba. El que lleva la ladera a su derecha sigue recto, con preferencia. El otro cede el paso y se separa de la ladera, hacia el lado de donde viene el viento."}
 
 * **Aterrizaje**: el velero más bajo tiene prioridad para aterrizar (pero no vale picar para colarse). Además, los planeadores en final y aterrizaje tienen preferencia sobre las aeronaves de motor, salvo si la aeronave de motor está en emergencia u obligada a aterrizar^[[SERA.3210(c)(4)(iii)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).].
 
@@ -72,10 +72,10 @@ Aunque los planeadores operan habitualmente de día, SERA establece reglas gener
 
 Para proteger a las personas y bienes en tierra, SERA fija alturas mínimas^[[SERA.5005(f)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=es).]. Salvo para despegar o aterrizar, no puedes volar por debajo de:
 
-1. **300 m (1.000 ft)** sobre el obstáculo más alto en un radio de 600 m, cuando sobrevuelas aglomeraciones (ciudades, pueblos, gente reunida).
-2. **150 m (500 ft)** sobre tierra o agua, o sobre el obstáculo más alto en un radio de 150 m, en cualquier otra parte (@fig-01-cap05-alturas-minimas).
+1. **300 m (1.000 ft)** sobre el obstáculo más alto en un radio de 600 m desde la aeronave, cuando sobrevuelas aglomeraciones (ciudades, pueblos, gente reunida).
+2. **150 m (500 ft)** sobre tierra o agua, o sobre el obstáculo más alto en un radio de 150 m desde la aeronave, en cualquier otra parte (@fig-01-cap05-alturas-minimas).
 
-![Alturas mínimas de seguridad.](imagenes/01-cap05-alturas-minimas.jpg){#fig-01-cap05-alturas-minimas}
+![Alturas mínimas de seguridad.](imagenes/01-cap05-alturas-minimas.svg){#fig-01-cap05-alturas-minimas width="100%" fig-alt="Sobre una población, el planeador vuela 300 m por encima del edificio más alto situado a menos de 600 m de él; una torre más alta fuera de ese radio no cuenta. En campo abierto, 150 m por encima del suelo o del obstáculo más alto a menos de 150 m del planeador. Debajo, la excepción: un planeador vuela paralelo a la ladera, a barlovento, donde el aire sube."}
 
 ### Excepciones para el vuelo a vela
 
@@ -97,5 +97,5 @@ El reglamento **SERA** es el código de circulación del cielo:
 
 * **VFR**: volamos viendo y siendo vistos. Ojos fuera.
 * **Prioridad de paso**: en convergencia, globos > planeadores > dirigibles > motor (cede quien más maniobra tiene) y, entre iguales, paso para el que viene por la derecha; quien tiene prioridad mantiene rumbo y velocidad. De frente, ambos a la derecha; quien alcanza (sector menor de 70°) se aparta, sea cual sea su categoría. En aterrizaje, el velero más bajo manda, y los planeadores tienen preferencia sobre los aviones a motor (salvo emergencia de estos). En ladera (prioridad para quien lleva la montaña a su derecha) y en térmica (todos giran en el sentido del primero) rigen convenciones del vuelo a vela, no reglas de SERA.
-* **Alturas mínimas (SERA.5005 f)**: 150 m sobre el terreno o el obstáculo más alto en un radio de 150 m; 300 m sobre zonas pobladas. En España, el Real Decreto 1180/2018 (art. 33) exceptúa de los 150 m a los planeadores en ladera, siempre que no entrañen riesgo ni molestias a personas o bienes, y permite bajar hasta 50 m entrenando aterrizajes forzosos, a 150 m de cualquier persona, vehículo o embarcación y de todo obstáculo artificial, y con el estudio de seguridad del operador.
+* **Alturas mínimas (SERA.5005 f)**: 150 m sobre el terreno o el obstáculo más alto en un radio de 150 m; 300 m sobre el obstáculo más alto en un radio de 600 m en zonas pobladas. Los dos radios se miden desde la aeronave. En España, el Real Decreto 1180/2018 (art. 33) exceptúa de los 150 m a los planeadores en ladera, siempre que no entrañen riesgo ni molestias a personas o bienes, y permite bajar hasta 50 m entrenando aterrizajes forzosos, a 150 m de cualquier persona, vehículo o embarcación y de todo obstáculo artificial, y con el estudio de seguridad del operador.
 :::

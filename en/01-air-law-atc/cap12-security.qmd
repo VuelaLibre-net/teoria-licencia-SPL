@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/cap12-seguridad.qmd
-origen-commit: 7ee3ea1
+origen-commit: 2874850
 ---
 
 # Security
@@ -22,7 +22,7 @@ Spanish uses a single word, *seguridad*, for both, but in aviation they are two 
 1. **Safety** (operational safety): preventing unintended **accidents**: not stalling, no collisions, maintenance done properly. In short, “flying safely”.
 2. **Security** (aviation security): protecting against intentional **unlawful acts**: nobody stealing your aircraft, nobody planting a bomb, no hijacks. In short, physical protection.
 
-![The difference between safety and security.](imagenes/01-cap12-safety-security.jpg){#fig-01-cap12-safety-vs-security}
+![The difference between safety and security.](imagenes/01-cap12-safety-security.svg){#fig-01-cap12-safety-vs-security width="100%" fig-alt="Two columns. Safety, avoiding unintended accidents: pre-flight inspection, maintenance, see and avoid, and reporting occurrences. Security, protection against unlawful acts: access control, glider and hangar locked, checking whether anyone has tampered with it, and prohibited articles."}
 
 *Security* has its own rules. Internationally, ICAO **Annex 17**; in the European Union, the common framework regulation and its detailed implementing regulation;^[[Regulation (EC) No 300/2008](https://eur-lex.europa.eu/eli/reg/2008/300?locale=en) and [Commission Implementing Regulation (EU) 2015/1998](https://eur-lex.europa.eu/eli/reg_impl/2015/1998/oj?locale=en).] and in Spain, the **National Civil Aviation Security Programme** (*Programa Nacional de Seguridad para la Aviación Civil*) provided for in the Ley de Seguridad Aérea (LSA, the Spanish Aviation Safety Act).^[[Ley 21/2003, de Seguridad Aérea (LSA), Article 3](https://www.boe.es/eli/es/l/2003/07/07/21/con#a3).] Almost all of these measures apply at airports with commercial traffic: passenger and baggage screening, access control and the **restricted areas**.
 
@@ -43,7 +43,7 @@ Be careful not to confuse two things. **Prohibited articles** are a *security* m
 
 In a glider, the rule is yours as pilot-in-command: **you shall not permit any person to carry dangerous goods on board**.^[[Commission Implementing Regulation (EU) 2018/1976 (Part-SAO), SAO.GEN.150(a)](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=en).] In gliding this is not abstract: it covers everyday items such as **lithium batteries** (Class 9 in @fig-01-cap12-mercancias-peligrosas), pressurised **oxygen cylinders**, signal flares or fuel in motor gliders. The only exception is reasonable quantities of articles used to facilitate flight safety, which it is advisable to have to hand in the cockpit: these are considered authorised, with no approval needed.^[[SAO.GEN.150(b)](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=en).] Exactly what falls within that exception depends on the article; if in doubt, ask your school or the equipment manufacturer.
 
-![Dangerous goods labelling. Learn to recognise these labels: anything that carries them must not go on board the glider, except under the SAO.GEN.150 exception.](imagenes/01-cap12-mercancias-peligrosas.jpg){#fig-01-cap12-mercancias-peligrosas}
+![Dangerous goods labelling. Learn to recognise these labels: anything that carries them must not go on board the glider, except under the SAO.GEN.150 exception.](imagenes/01-cap12-mercancias-peligrosas.svg){#fig-01-cap12-mercancias-peligrosas width="100%" fig-alt="Four diamond-shaped labels. Class 3, flammable liquid: white flame on red. Class 6, toxic: black skull and crossbones on white. Class 8, corrosive: liquid dripping onto metal and a hand, with a black lower half. Class 9, miscellaneous: seven black vertical stripes in the upper half and the 9 underlined."}
 
 ::: {.callout-warning title="Safety"}
 If you see someone loitering around the hangars, tampering with other people's aircraft or behaving suspiciously at the aerodrome, **report it immediately** to the person in charge of the airfield or to the police.

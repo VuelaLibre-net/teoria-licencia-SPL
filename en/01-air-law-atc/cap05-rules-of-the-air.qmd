@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/cap05-reglas-del-aire.qmd
-origen-commit: f457853
+origen-commit: 2874850
 ---
 
 # Rules of the air
@@ -51,7 +51,7 @@ Careful: this hierarchy only decides when converging. Head-on and when overtakin
 
 When two aircraft are on a collision course, who gives way, and how, depends on the way they meet (@fig-01-cap05-prioridades). The aircraft that has right of way must **maintain its heading and speed** —so that the other can predict its path—, and the aircraft giving way must avoid passing over, under or in front of the other unless it passes well clear.^[[SERA.3210(c)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).]
 
-![Right-of-way rules: three encounters between gliders, each with its avoiding manoeuvre.](imagenes/01-cap05-prioridades-paso.jpg){#fig-01-cap05-prioridades}
+![Right-of-way rules: three encounters between gliders, each with its avoiding manoeuvre.](imagenes/01-cap05-prioridades-paso.svg){#fig-01-cap05-prioridades width="100%" fig-alt="Three encounters seen from above. Head-on: both gliders turn to their right. Converging: the one with the other on its right gives way and passes behind. Overtaking: the overtaking glider keeps clear to the right of the one ahead, which holds its heading and speed."}
 
 * **Head-on**: both turn to their **right**.
 
@@ -60,7 +60,7 @@ When two aircraft are on a collision course, who gives way, and how, depends on 
 * **On a ridge**: if two gliders meet on a collision course while ridge soaring, **the one with the hill on its right has priority**. The other must turn away from the slope to give way (@fig-01-cap05-prioridades-ladera). This rule **is not in SERA**: it is a gliding convention. The regulation's head-on rule has *both* aircraft turn right, which is impossible for the one with the slope on that side.
 * **Thermalling in a group**: when several gliders share a thermal, the **first glider to enter sets the direction of turn** (left or right) and everyone joining afterwards must circle in the same direction, keeping continuous visual contact. Again, this is not a SERA article but an essential gliding safety convention.
 
-![Right of way when ridge soaring.](imagenes/01-cap05-preferencias-paso-ladera.jpeg){#fig-01-cap05-prioridades-ladera}
+![Right of way when ridge soaring.](imagenes/01-cap05-preferencias-paso-ladera.svg){#fig-01-cap05-prioridades-ladera width="100%" fig-alt="Two gliders meet head-on beside a slope, seen from above. The one with the slope on its right carries straight on, with right of way. The other gives way and moves away from the slope, towards the side the wind comes from."}
 
 * **Landing**: the lowest glider has priority to land (but you may not dive to cut in). Gliders on final and landing also have priority over powered aircraft, unless the powered aircraft is in an emergency or compelled to land.^[[SERA.3210(c)(4)(iii)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).]
 
@@ -77,10 +77,10 @@ Although gliders normally fly by day, SERA sets general rules of conduct that al
 
 SERA sets minimum heights to protect people and property on the ground.^[[SERA.5005(f)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] Except when taking off or landing, you may not fly below:
 
-1. **300 m (1,000 ft)** above the highest obstacle within a radius of 600 m, when flying over congested areas (cities, towns, gatherings of people).
-2. **150 m (500 ft)** above ground or water, or above the highest obstacle within a radius of 150 m, anywhere else (@fig-01-cap05-alturas-minimas).
+1. **300 m (1,000 ft)** above the highest obstacle within a radius of 600 m from the aircraft, when flying over congested areas (cities, towns, gatherings of people).
+2. **150 m (500 ft)** above ground or water, or above the highest obstacle within a radius of 150 m from the aircraft, anywhere else (@fig-01-cap05-alturas-minimas).
 
-![Minimum safe heights.](imagenes/01-cap05-alturas-minimas.jpg){#fig-01-cap05-alturas-minimas}
+![Minimum safe heights.](imagenes/01-cap05-alturas-minimas.svg){#fig-01-cap05-alturas-minimas width="100%" fig-alt="Over a town, the glider flies 300 m above the tallest building within 600 m of it; a taller tower outside that radius does not count. In open country, 150 m above the ground or the highest obstacle within 150 m of the glider. Below, the exception: a glider flies parallel to the slope on the windward side, where the air rises."}
 
 ### Exceptions for gliding
 
@@ -102,5 +102,5 @@ The **SERA** regulation is the highway code of the sky:
 
 * **VFR**: we fly to see and be seen. Eyes outside.
 * **Right of way**: when converging, balloons > gliders > airships > powered (the one that can manoeuvre most gives way) and, between equals, the one coming from the right has priority; the aircraft with right of way maintains heading and speed. Head-on, both turn right; the overtaking aircraft (sector less than 70°) keeps clear, whatever its category. When landing, the lowest glider goes first, and gliders have priority over powered aircraft (unless the powered aircraft is in an emergency). On a ridge (priority to the glider with the hill on its right) and when thermalling (everyone turns in the direction set by the first glider), gliding conventions apply, not SERA rules.
-* **Minimum heights (SERA.5005(f))**: 150 m above the ground or the highest obstacle within a radius of 150 m; 300 m over populated areas. In Spain, Real Decreto 1180/2018 (art. 33) exempts gliders on a ridge from the 150 m, provided there is no risk or nuisance to persons or property, and allows descent to 50 m when practising forced landings, 150 m from any person, vehicle or vessel and from any artificial obstacle, and in line with the operator's safety study.
+* **Minimum heights (SERA.5005(f))**: 150 m above the ground or the highest obstacle within a radius of 150 m; 300 m above the highest obstacle within a radius of 600 m over populated areas. Both radii are measured from the aircraft. In Spain, Real Decreto 1180/2018 (art. 33) exempts gliders on a ridge from the 150 m, provided there is no risk or nuisance to persons or property, and allows descent to 50 m when practising forced landings, 150 m from any person, vehicle or vessel and from any artificial obstacle, and in line with the operator's safety study.
 :::

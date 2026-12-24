@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap05-prioridades-paso.jpg
+figura: 01-cap05-prioridades-paso.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-11-20"
+fecha: '2026-12-24'
 herramienta:
-  nombre: "ChatGPT (chatgpt.com)"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Reglamento de Ejecución (UE) 923/2012 (SERA), SERA.3210 (recursos/fuentes/ue/reg-923-2012-sera-consol-2025-05-01.pdf)"
     licencia: "texto normativo"
@@ -17,7 +17,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap05-prioridades-paso
@@ -25,12 +25,24 @@ master_editable: ""
 **Qué enseña.** Quién cede el paso y cómo, en los tres encuentros entre planeadores: de frente,
 convergencia y alcance. Texto en `cap05-reglas-del-aire.qmd`, «Situaciones de conflicto».
 
-**Estado.** Sustituida el 20 de noviembre de 2026 (issue #58) por una versión generada con
-ChatGPT, en las dos ediciones; se quitan la clase `.corregir` y la nota del pie. Estuvo marcada
-desde el 1 de octubre de 2026 (COH-08). Sigue en `borrador`: falta la revisión técnica de la
-figura nueva.
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. Quien cede va en naranja, con
+la leyenda «Naranja», y quien tiene prioridad, en verde azulado. Trayectorias continuas. Sigue en
+`borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `prioridades_paso()`, en `tools/figuras/01_derecho_aereo.py`, que
+es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap05-prioridades-paso
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Procedencia de la versión anterior
 
 Generada con ChatGPT (chatgpt.com) el 20-11-2026 con el prompt de esta ficha, sin retoques posteriores.
 La edición inglesa es la española aceptada, editada en la misma herramienta para sustituir
@@ -44,7 +56,7 @@ documentada.
   la flecha va en otro.
 * El fondo de campos y ríos resta legibilidad y va contra la guía.
 
-## Prompt
+## Prompt de la versión anterior
 
 Si el generador no respeta los rumbos, se dibuja por código como las demás: es una vista en planta
 con tres pares de siluetas y flechas.

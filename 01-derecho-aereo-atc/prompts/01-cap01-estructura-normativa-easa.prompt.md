@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap01-estructura-normativa-easa.png
+figura: 01-cap01-estructura-normativa-easa.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-24'
 herramienta:
-  nombre: "matplotlib"
-  version: "3.10.9"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Reglamento (UE) 2018/1139, art. 76 (recursos/fuentes/ue/reg-2018-1139-basico-easa-consol-2026-08-02.pdf)"
     licencia: "texto normativo"
@@ -16,7 +16,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: "tools/figuras/01_derecho_aereo.py"
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap01-estructura-normativa-easa
@@ -25,11 +25,23 @@ master_editable: "tools/figuras/01_derecho_aereo.py"
 ayuda a cumplir. Texto en `cap01-derecho-internacional-convenios-acuerdos-y-organizaciones.qmd`,
 «Estructura normativa: normativa vinculante y estándares no vinculantes», y su «Regla de oro».
 
-**Estado.** Regenerada el 13 de diciembre de 2026 (auditoría dic. 2026, PED-02) en ES y EN: flecha
-«Fuerza legal» orientada hacia arriba con extremos explícitos «Mayor» / «Menor», y rótulo de CS
-pulido a «certificación de diseño». Sigue en `borrador`: falta la revisión técnica humana final.
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. Mismos datos y rótulos; sólo
+cambia el estilo. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `estructura_normativa_easa()`, en
+`tools/figuras/01_derecho_aereo.py`, que es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap01-estructura-normativa-easa
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Procedencia de la versión anterior
 
 Dibujada con matplotlib 3.10.9 por `estructura_normativa_easa()`, en
 `tools/figuras/01_derecho_aereo.py`. Se regenera con:
@@ -66,7 +78,7 @@ vinculante en navy lleno con texto blanco; el no vinculante, con contorno navy.
 **Datos verificados.** Los del texto: no añadir reglamentos delegados ni otras capas que el
 capítulo no explica.
 
-**Formato.** PNG, insertado con `width="100%"`.
+**Formato.** SVG, insertado con `width="100%"`.
 
 ## Edición inglesa
 

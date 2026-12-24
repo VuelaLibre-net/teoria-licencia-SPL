@@ -33,6 +33,10 @@ cuando el foco está fuera de un campo de texto.
 Para gráficos cuantitativos, documentos y fotografías, consulta el máster o la fuente
 original en la ficha.
 
+Las figuras SVG se dibujan por código (`tools/figuras/`). El taller las muestra y deja
+editar su pie y su texto alternativo, pero no sustituir la imagen: se cambia el script y
+se regenera.
+
 ## Qué se guarda
 
 - Los pies y textos alternativos se editan en cada aparición de la figura. Las

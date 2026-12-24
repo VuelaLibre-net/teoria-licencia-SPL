@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/cap11-busqueda-y-salvamento.qmd
-origen-commit: 610f46d
+origen-commit: 2874850
 ---
 
 # Search and rescue
@@ -37,7 +37,7 @@ SAR does not go out searching “just because”. It acts in stages that match t
 2. **ALERFA (alert phase)**: there is concern for the safety of the aircraft and its occupants. The SAR teams get ready.
 3. **DETRESFA (distress phase)**: there is reasonable certainty of grave and imminent danger or that immediate assistance is needed. The assets take off: aircraft and helicopters (@fig-01-cap11-actuacion-accidente).
 
-![Chain of survival after an accident.](imagenes/01-cap11-actuacion-accidente.jpg){#fig-01-cap11-actuacion-accidente}
+![Chain of survival after an accident.](imagenes/01-cap11-actuacion-accidente.svg){#fig-01-cap11-actuacion-accidente width="100%" fig-alt="Chain of five steps: accident or forced landing, PLB beacon activated, reception by satellite, alert to the RCC and take-off of the SAR units. Below, the path without a beacon: no news, INCERFA, ALERFA and DETRESFA, which leads to the same take-off."}
 
 ### Emergency beacons: ELT and PLB
 
@@ -62,7 +62,7 @@ If you are on the ground and an aircraft is looking for you, you have to tell it
 
 How will you know the aircraft has understood you? By day, it **rocks its wings**; by night, it flashes its landing lights twice or switches its navigation lights on and off twice. If it makes none of these signals, it has not understood you.^[[AIP España, GEN 3.6](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_3_6_en.pdf).]
 
-![Visual distress signals code.](imagenes/01-cap11-senales-socorro.jpg){#fig-01-cap11-senales-tierra-aire}
+![Visual distress signals code.](imagenes/01-cap11-senales-socorro.svg){#fig-01-cap11-senales-tierra-aire width="100%" fig-alt="A forest clearing seen from the air, with five signals made of white strips: V, I need help; X, medical help; N, no; Y, yes; and an arrow, proceeding in this direction."}
 
 ::: {.callout-warning title="Safety"}
 If you pick up a distress signal in flight (visual or on 121.5 MHz):

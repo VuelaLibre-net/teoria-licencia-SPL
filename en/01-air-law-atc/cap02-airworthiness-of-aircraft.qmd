@@ -1,6 +1,6 @@
 ---
 origen: 01-derecho-aereo-atc/cap02-aeronavegabilidad.qmd
-origen-commit: 06a636e
+origen-commit: 2874850
 ---
 
 # Airworthiness of aircraft
@@ -29,7 +29,7 @@ The **Certificate of Airworthiness** (CofA) is issued by the authority of the St
 
 The CofA of EASA aircraft is valid **indefinitely**: it does not expire while the aircraft complies with its type design and continuing airworthiness requirements, stays on the same register, keeps a valid type certificate and nobody revokes or surrenders the CofA (@fig-01-cap02-cofa-example).^[[Part 21, 21.A.181](https://eur-lex.europa.eu/eli/reg/2012/748?locale=en).] But it is only valid together with a valid ARC. Without an ARC, the CofA is worthless.
 
-![Model Certificate of Airworthiness for a glider (EASA Form 25, Part 21, Appendix VI), with no validity. The form says it must be carried on board, but for gliders it may be kept at the aerodrome or operating site (SAO.GEN.155(c)).](imagenes/01-cap02-certificado-aeronavegabilidad.png){#fig-01-cap02-cofa-example width="100%"}
+![Model Certificate of Airworthiness for a glider (EASA Form 25, Part 21, Appendix VI), with no validity. The form says it must be carried on board, but for gliders it may be kept at the aerodrome or operating site (SAO.GEN.155(c)).](imagenes/01-cap02-certificado-aeronavegabilidad.svg){#fig-01-cap02-cofa-example width="100%" fig-alt="Form marked EXAMPLE. Boxes: nationality and registration (EC-ABC), manufacturer and designation, serial number, categories, legal text with limitations, date of issue and signature, and validity conditions, which require a current airworthiness review certificate to be attached."}
 
 ## The annual “MOT”: the Airworthiness Review Certificate (ARC)
 
@@ -41,7 +41,7 @@ It is valid for **one year**, so it has to be renewed or extended every year. It
 Never fly with an expired ARC. It is illegal and, more importantly, it means nobody has officially certified in the last year that the aircraft is safe to fly. Your insurer may also refuse to cover you, or seek to recover from you what it has paid out, if anything happens: many policies make cover conditional on the aircraft being airworthy. Read yours.
 :::
 
-![ARC life cycle and its extensions.](imagenes/01-cap02-ciclo-arc.png){#fig-01-cap02-arc-process width="100%"}
+![ARC life cycle and its extensions.](imagenes/01-cap02-ciclo-arc.svg){#fig-01-cap02-arc-process width="100%" fig-alt="Three-year timeline. In year 0 an airworthiness review issues the ARC, valid for one year. It is extended in year 1 and in year 2. In year 3 another review is needed; without it, the ARC expires."}
 
 ## Glider maintenance: Part-ML
 

@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap13-piramide-sucesos.png
+figura: 01-cap13-piramide-sucesos.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-11-20"
+fecha: '2026-12-24'
 herramienta:
-  nombre: "matplotlib"
-  version: "3.10.9"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Reglamento (UE) 996/2010, art. 2 (recursos/fuentes/ue/reg-996-2010-investigacion-accidentes-consol-2024-05-19.pdf)"
     licencia: "texto normativo"
@@ -19,7 +19,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: "tools/figuras/01_derecho_aereo.py"
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap13-piramide-sucesos
@@ -28,12 +28,23 @@ master_editable: "tools/figuras/01_derecho_aereo.py"
 gravedad, y la idea de que los leves son mucho más frecuentes que los graves. Texto en
 `cap13-notificacion-de-accidentes.qmd`, «Definiciones clave».
 
-**Estado.** Sustituida el 20 de noviembre de 2026 (issue #58) por una versión dibujada por código,
-en las dos ediciones; se quitan la clase `.corregir` y la nota del pie, y la figura pasa de `.jpg` a
-`.png`. Estuvo marcada desde el 1 de octubre de 2026 (TEC-15). Sigue en `borrador`: falta la
-revisión técnica de la figura nueva.
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. Mismos datos y rótulos; sólo
+cambia el estilo. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `piramide_sucesos()`, en `tools/figuras/01_derecho_aereo.py`, que
+es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap13-piramide-sucesos
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Procedencia de la versión anterior
 
 Dibujada con matplotlib 3.10.9 por `piramide_sucesos()`, en
 `tools/figuras/01_derecho_aereo.py`. Se regenera con:
@@ -65,7 +76,7 @@ grave, 29 leves y 300 sucesos sin lesión».
 
 Pisos en un solo tono navy que se oscurece hacia la cima, con el nombre escrito.
 
-**Formato.** PNG, insertado con `width="100%"`.
+**Formato.** SVG, insertado con `width="100%"`.
 
 ## Al sustituirla
 

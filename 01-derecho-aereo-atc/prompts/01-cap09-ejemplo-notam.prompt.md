@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap09-ejemplo-notam.png
+figura: 01-cap09-ejemplo-notam.svg
 tipo: documento
 estado: borrador
-fecha: "2026-11-20"
+fecha: '2026-12-24'
 herramienta:
-  nombre: "matplotlib"
-  version: "3.10.9"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "AIP España, AD 2 LEZG, designadores de pista 12L/30R y 12R/30L (recursos/fuentes/aip/aip-espana-AD_2_LEZG_es.pdf)"
     licencia: "cita y referencia"
@@ -19,7 +19,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: "tools/figuras/01_derecho_aereo.py"
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap09-ejemplo-notam
@@ -28,12 +28,23 @@ master_editable: "tools/figuras/01_derecho_aereo.py"
 texto. Texto en `cap09-servicios-de-informacion-aeronautica-ais.qmd`, «Noticias urgentes: NOTAM»,
 que usa este mismo ejemplo (2310250800 = 25 de octubre de 2023 a las 08:00 UTC).
 
-**Estado.** Sustituida el 20 de noviembre de 2026 (issue #58) por una versión dibujada por código,
-en las dos ediciones; se quitan la clase `.corregir` y la nota del pie, y la figura pasa de `.jpg` a
-`.png`. Estuvo marcada desde el 1 de octubre de 2026 (PED-11). Sigue en `borrador`: falta la
-revisión técnica de la figura nueva.
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. Mismos datos y rótulos; sólo
+cambia el estilo. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `ejemplo_notam()`, en `tools/figuras/01_derecho_aereo.py`, que es
+el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap09-ejemplo-notam
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Procedencia de la versión anterior
 
 Dibujada con matplotlib 3.10.9 por `ejemplo_notam()`, en
 `tools/figuras/01_derecho_aereo.py`. Se regenera con:
@@ -74,7 +85,7 @@ Título: «Extracto de un NOTAM (ejemplo)».
 Si el AIP en vigor cambia las pistas, hay que cambiar la figura. La fecha es la del texto; si se
 cambia, cambiar las dos.
 
-**Formato.** PNG, insertado con `width="100%"`.
+**Formato.** SVG, insertado con `width="100%"`.
 
 ## Edición inglesa
 

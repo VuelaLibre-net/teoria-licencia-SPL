@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap07-clases-espacio-aereo.jpg
+figura: 01-cap07-clases-espacio-aereo.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-24'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Reglamento de Ejecución (UE) n.º 923/2012 (SERA), SERA.6001, SERA.5005(d)(2) y Apéndice 4; AIP España ENR 2.1"
     licencia: "texto normativo"
@@ -19,16 +19,31 @@ restricciones:
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap07-clases-espacio-aereo
 
 **Qué enseña.** Cómo se distribuyen verticalmente los volúmenes y las clases de espacio aéreo usadas en España (A, C, D, E y G) desde el suelo (SFC) hasta por encima de FL195, con especial énfasis en el contraste táctico entre CTR (desde el suelo) y TMA escalonado (bajo el cual un planeador puede volar en Clase G). Texto en `cap07-reglamentacion-de-transito-aereo-estructura-del-espacio-aereo.qmd`.
 
-**Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, PED-02 y SYL-02). Pendiente de rehacer en Lote 1 de ilustraciones (issue #90).
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. La clase A va en rojo con
+trama y la D en ocre, para no confundir lo prohibido con lo autorizable. Sigue en `borrador`: falta
+la revisión técnica final.
 
-## Prompt
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `clases_espacio_aereo()`, en `tools/figuras/01_derecho_aereo.py`,
+que es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap07-clases-espacio-aereo
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.

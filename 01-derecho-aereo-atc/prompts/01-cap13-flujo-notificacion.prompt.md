@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap13-flujo-notificacion.png
+figura: 01-cap13-flujo-notificacion.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-16"
+fecha: '2026-12-24'
 herramienta:
-  nombre: "matplotlib"
-  version: "3.10.9"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Reglamento (UE) 996/2010, art. 9 (recursos/fuentes/ue/reg-996-2010-investigacion-accidentes-consol-2024-05-19.pdf)"
     licencia: "texto normativo"
@@ -23,7 +23,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: "tools/figuras/01_derecho_aereo.py"
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap13-flujo-notificacion
@@ -31,11 +31,23 @@ master_editable: "tools/figuras/01_derecho_aereo.py"
 **Qué enseña.** Qué sucesos hay que notificar, a quién, en qué plazo y cuándo hace falta avisar por
 ambas vías. Véase «¿A quién avisas y cuándo?» en `cap13-notificacion-de-accidentes.qmd`.
 
-**Estado.** La versión de noviembre de 2026 omitía el aviso de incidentes no graves a la
-autoridad de investigación. La revisión de diciembre incorpora la obligación española del
-artículo 9.1, letra c), de la Ley 2/2024. Queda pendiente la revisión técnica de la figura.
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. Mismos datos y rótulos; sólo
+cambia el estilo. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `flujo_notificacion()`, en `tools/figuras/01_derecho_aereo.py`,
+que es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap13-flujo-notificacion
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Procedencia de la versión anterior
 
 Dibujada con matplotlib 3.10.9 por `flujo_notificacion()`, en
 `tools/figuras/01_derecho_aereo.py`. Se regenera con:

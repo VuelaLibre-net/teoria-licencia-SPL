@@ -14,7 +14,7 @@ from edicion import Conflicto, escribir, guardar
 
 RAIZ = Path(__file__).resolve().parents[2]
 LIBRO = "01-derecho-aereo-atc"
-IMAGEN = "imagenes/01-cap05-alturas-minimas.jpg"
+IMAGEN = "imagenes/01-cap03-placa-ignifuga.jpg"
 
 
 class EdicionTest(unittest.TestCase):
@@ -31,14 +31,14 @@ class EdicionTest(unittest.TestCase):
         ))
         # Las pruebas necesitan una figura en revisión, con marca y nota: se la pone aquí para no
         # depender de que el libro tenga alguna marcada.
-        pagina = self.directorio / "cap05-reglas-del-aire.qmd"
+        pagina = self.directorio / "cap03-marcas-de-nacionalidad-y-matricula-de-aeronaves.qmd"
         texto = pagina.read_text()
-        self.assertIn("{#fig-01-cap05-alturas-minimas}", texto)
+        self.assertIn("{#fig-01-cap03-placa-ignifuga}", texto)
         pagina.write_text(texto.replace(
-            "![Alturas mínimas de seguridad.](imagenes/01-cap05-alturas-minimas.jpg)"
-            "{#fig-01-cap05-alturas-minimas}",
-            "![Alturas mínimas de seguridad. *(CORREGIR: rótulo de prueba.)*]"
-            "(imagenes/01-cap05-alturas-minimas.jpg){#fig-01-cap05-alturas-minimas .corregir}",
+            "![Ejemplo de placa ignífuga de fabricante (ASK 21) con espacio reservado para grabar la matrícula.](imagenes/01-cap03-placa-ignifuga.jpg)"
+            "{#fig-01-cap03-placa-ignifuga}",
+            "![Ejemplo de placa ignífuga de fabricante (ASK 21) con espacio reservado para grabar la matrícula. *(CORREGIR: rótulo de prueba.)*]"
+            "(imagenes/01-cap03-placa-ignifuga.jpg){#fig-01-cap03-placa-ignifuga .corregir}",
         ))
         self.libro = Libro(self.raiz, LIBRO)
         self.ruta = self.libro.imagen(IMAGEN)
@@ -64,7 +64,7 @@ class EdicionTest(unittest.TestCase):
         nuevo = Libro(self.raiz, LIBRO).detalle(IMAGEN, self.ruta)
         self.assertEqual(nuevo["formato"], "JPEG")
         self.assertEqual(nuevo["dimensiones"], [320, 260])
-        self.assertEqual(nuevo["usos"][0]["identificador"], "fig-01-cap05-alturas-minimas")
+        self.assertEqual(nuevo["usos"][0]["identificador"], "fig-01-cap03-placa-ignifuga")
         self.assertEqual(nuevo["usos"][0]["pie"], "Pie corregido con *cursiva*.")
         self.assertEqual(nuevo["usos"][0]["alternativo"], 'Un rótulo entre "comillas".')
         self.assertTrue(nuevo["usos"][0]["revision"])
@@ -110,6 +110,18 @@ class EdicionTest(unittest.TestCase):
         guardar(libro, "cover/frente.jpg", destino, self.payload, self.copias)
         self.assertTrue(cubierta.is_symlink())
         self.assertEqual(Libro(self.raiz, LIBRO).ficha("cover/frente.jpg")["datos"]["pie_de_galeria"], "Portada nueva")
+
+    def test_un_svg_se_lista_pero_no_se_sustituye(self):
+        clave = "imagenes/01-cap05-alturas-minimas.svg"
+        ruta = self.libro.imagen(clave)
+        self.assertIn(clave, [figura["id"] for figura in self.libro.inventario()])
+        detalle = self.libro.detalle(clave, ruta)
+        self.assertEqual(detalle["formato"], "SVG")
+        self.assertIn("01_derecho_aereo.py", detalle["prompts"]["metodo"])
+        self.adjuntar()
+        self.payload.update({"huella": detalle["huella"], "usos": detalle["usos"]})
+        with self.assertRaisesRegex(ValueError, "por código"):
+            guardar(self.libro, clave, ruta, self.payload, self.copias)
 
 
 if __name__ == "__main__":
