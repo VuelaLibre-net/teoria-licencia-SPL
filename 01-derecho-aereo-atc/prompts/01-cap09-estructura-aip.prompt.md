@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap09-estructura-aip.jpg
+figura: 01-cap09-estructura-aip.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-16'
+fecha: '2026-12-24'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "AIP España, GEN 3.1 (ENAIRE)"
     licencia: "documento operacional oficial"
@@ -17,16 +17,30 @@ restricciones:
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap09-estructura-aip
 
 **Qué enseña.** La estructura en tres partes del AIP España (GEN, ENR y AD) y qué consulta un piloto de planeador en cada una. Texto en `cap09-servicios-de-informacion-aeronautica-ais.qmd`.
 
-**Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, PED-02). Pendiente de rehacer en Lote 2 de ilustraciones.
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. Mismos datos y rótulos; sólo
+cambia el estilo. Sigue en `borrador`: falta la revisión técnica final.
 
-## Prompt
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `estructura_aip()`, en `tools/figuras/01_derecho_aereo.py`, que
+es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap09-estructura-aip
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.

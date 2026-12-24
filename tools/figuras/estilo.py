@@ -17,6 +17,7 @@ figuras se insertan a ~15 cm de ancho, se dibujan a esa medida en pulgadas y se
 exporta a 220 ppp: lo que aquí se declara en puntos es lo que se lee en el papel.
 """
 
+import re
 from pathlib import Path
 
 import matplotlib
@@ -44,6 +45,23 @@ ATENCION = "#B26A00"
 # El viento se dibuja en azul o con flecha hueca; aquí, azul.
 VIENTO = SUSTENTACION
 
+# Tema pictográfico (GUIA_ILUSTRACIONES.md, «Estilo pictográfico»): fondo crema,
+# siluetas rellenas y pocos colores planos. Hoy sólo lo usa el libro 01.
+#
+# ⚠️ El naranja da 3,2:1 sobre la crema: vale para flechas y rellenos, no para
+# texto pequeño. Para una etiqueta naranja está `NARANJA_TEXTO` (4,7:1). Y la
+# paleta no manda sobre un color reglamentario: una señal, una etiqueta de
+# mercancías o una bandera llevan el suyo.
+CREMA = "#F7F3EB"
+MARINO = "#18315F"
+VERDE_AZULADO = "#157B6F"
+ACERO = "#45698D"
+PIZARRA = "#5C7F92"
+AZUL_CLARO = "#B7C9DB"
+AZUL_PALIDO = "#DBE7ED"
+NARANJA = "#E75D03"
+NARANJA_TEXTO = "#B84A00"
+
 # Ancho de caja de la colección: A4 menos 2,5 cm de margen a cada lado = 16 cm.
 # Las figuras se insertan con `width="100%"`, así que ése es su ancho impreso.
 #
@@ -67,7 +85,7 @@ CUERPO = 10
 MENOR = 9
 
 
-def usar_estilo():
+def usar_estilo(fondo=FONDO, estructura=ESTRUCTURA):
     """Registra Libertinus Sans y fija los valores por defecto de matplotlib."""
     caras = sorted(FUENTES.glob("LibertinusSans-*.otf"))
     if not caras:
@@ -83,12 +101,12 @@ def usar_estilo():
         "font.size": CUERPO,
         "text.color": TEXTO,
         "axes.labelcolor": TEXTO,
-        "axes.edgecolor": ESTRUCTURA,
+        "axes.edgecolor": estructura,
         "xtick.color": TEXTO,
         "ytick.color": TEXTO,
-        "figure.facecolor": FONDO,
-        "axes.facecolor": FONDO,
-        "savefig.facecolor": FONDO,
+        "figure.facecolor": fondo,
+        "axes.facecolor": fondo,
+        "savefig.facecolor": fondo,
         "figure.dpi": PPP,
         "savefig.dpi": PPP,
         # Plano: ni sombras, ni degradados, ni texturas.
@@ -158,3 +176,62 @@ def guardar(fig, destino):
             lienzo_fijo.paste(im.convert("RGB"), ((objetivo - ancho) // 2, 0))
             lienzo_fijo.save(destino, format="png", optimize=True)
     return destino
+
+
+# Margen que rodea al dibujo en las figuras SVG. Con fondo de color, un dibujo
+# pegado al borde se ve cortado.
+MARGEN_SVG = 0.08
+
+
+def guardar_svg(fig, destino):
+    """Escribe el SVG a un ancho de lienzo fijo, reproducible byte a byte.
+
+    El texto se guarda como trazos (`svg.fonttype: path`): un SVG insertado como
+    imagen no puede cargar fuentes, así que con texto vivo cada lector de EPUB y
+    cada navegador pondría la suya, y las etiquetas se saldrían de sus cajas.
+
+    El ancho es el mismo en todas, por la razón que explica `guardar()`: si no,
+    cada figura se ampliaría en una proporción distinta al ajustarse a la caja.
+    """
+    from matplotlib.transforms import Bbox
+
+    destino = Path(destino)
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    fig.canvas.draw()
+    justo = fig.get_tightbbox(fig.canvas.get_renderer())
+    if justo.width > ANCHO_PULGADAS + 0.02:
+        raise SystemExit(
+            f"{destino.name}: el dibujo mide {justo.width:.2f} pulgadas y el "
+            f"máximo son {ANCHO_PULGADAS:.2f}. Algo se sale de los límites de los "
+            "ejes: el lienzo es fijo y quedaría cortado."
+        )
+    centro = (justo.x0 + justo.x1) / 2
+    medio = ANCHO_PULGADAS / 2 + MARGEN_SVG
+    caja = Bbox.from_extents(centro - medio, justo.y0 - MARGEN_SVG,
+                             centro + medio, justo.y1 + MARGEN_SVG)
+    with plt.rc_context({"svg.fonttype": "path", "svg.hashsalt": destino.stem}):
+        fig.savefig(destino, format="svg", bbox_inches=caja,
+                    metadata={"Date": None, "Creator": None})
+    plt.close(fig)
+    destino.write_text(_adelgazar(destino.read_text(encoding="utf-8")), encoding="utf-8")
+    return destino
+
+
+def _adelgazar(svg):
+    """Quita del SVG de matplotlib lo que no se ve.
+
+    Las coordenadas van en puntos y con seis decimales; con dos, el error es de
+    unas milésimas de milímetro. El DOCTYPE apunta a una DTD externa, que en un
+    EPUB sobra: ningún lector debe ir a la red para pintar una figura.
+    """
+    svg = re.sub(r"<!DOCTYPE[^>]*>\s*", "", svg)
+    svg = re.sub(r"\s*<metadata>.*?</metadata>", "", svg, flags=re.S)
+    # El espacio es un glifo sin trazo: matplotlib lo escribe sin «d» y EPUBCheck lo rechaza.
+    svg = re.sub(r"<path (?![^>]*\bd=)", '<path d="M0 0" ', svg)
+
+    def redondear(atributo):
+        return re.sub(r"-?\d+\.\d{3,}",
+                      lambda n: f"{float(n[0]):.2f}".rstrip("0").rstrip("."), atributo[0])
+
+    svg = re.sub(r'\s(?:d|x|y|width|height)="[^"]*"', redondear, svg)
+    return re.sub(r"\n\s*", "\n", svg)

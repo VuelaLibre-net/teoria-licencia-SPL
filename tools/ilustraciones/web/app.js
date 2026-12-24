@@ -272,6 +272,7 @@ async function importar(archivo, nombre = archivo?.name) {
   if (!archivo || !dialogo.open || guardando) return;
   const destino = detalle;
   try {
+    if (detalle.formato === "SVG") throw new Error("Esta figura se dibuja por código: cambia su máster y regenérala.");
     if (!formatosImagen.has(archivo.type) || archivo.size > 16 * 1024 * 1024) {
       throw new Error("Elige un archivo PNG, JPEG o WebP de hasta 16 MiB.");
     }

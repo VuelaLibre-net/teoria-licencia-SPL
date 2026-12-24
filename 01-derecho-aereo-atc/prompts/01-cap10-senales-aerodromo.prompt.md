@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap10-senales-aerodromo.png
+figura: 01-cap10-senales-aerodromo.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-11-20"
+fecha: '2026-12-24'
 herramienta:
-  nombre: "matplotlib"
-  version: "3.10.9"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Reglamento de Ejecución (UE) 923/2012 (SERA), apéndice 1, 3.2 y figuras A1-1 a A1-11; págs. 96-97 del consolidado (recursos/fuentes/ue/reg-923-2012-sera-consol-2025-05-01.pdf)"
     licencia: "texto normativo"
@@ -16,7 +16,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: "tools/figuras/01_derecho_aereo.py"
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap10-senales-aerodromo
@@ -25,12 +25,24 @@ master_editable: "tools/figuras/01_derecho_aereo.py"
 `cap10-aerodromos-y-campos-de-despegue-externos.qmd`, tabla «Señales visuales de aeródromo
 (SERA, apéndice 1, 3.2)».
 
-**Estado.** Sustituida el 20 de noviembre de 2026 (issue #58) por una versión dibujada por código,
-en las dos ediciones; se quitan la clase `.corregir` y la nota del pie, y la figura conserva su
-nombre. Estuvo marcada desde el 1 de octubre de 2026 (TEC-06). Sigue en `borrador`: falta la
-revisión técnica de la figura nueva.
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. Colores reglamentarios: rojo y
+amarillo puros en los paneles y T blanca, que no siguen la paleta. Sigue en `borrador`: falta la
+revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `senales_aerodromo()`, en `tools/figuras/01_derecho_aereo.py`,
+que es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap10-senales-aerodromo
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Procedencia de la versión anterior
 
 Dibujada con matplotlib 3.10.9 por `senales_aerodromo()`, en
 `tools/figuras/01_derecho_aereo.py`. Se regenera con:
@@ -77,7 +89,7 @@ aterrizaje ayuda a leerla.
 **Datos verificados.** Los de SERA, apéndice 1, 3.2, en el PDF archivado; coinciden con la tabla
 del cap10.
 
-**Formato.** PNG, insertado con `width="100%"`. El significado más pequeño mide 9,3 pt impreso.
+**Formato.** SVG, insertado con `width="100%"`. El significado más pequeño mide 9,3 pt impreso.
 
 ## Edición inglesa
 

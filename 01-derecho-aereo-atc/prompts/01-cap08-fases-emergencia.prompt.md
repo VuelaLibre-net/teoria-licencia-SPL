@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap08-fases-emergencia.png
+figura: 01-cap08-fases-emergencia.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-11-20"
+fecha: '2026-12-24'
 herramienta:
-  nombre: "matplotlib"
-  version: "3.10.9"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Reglamento de Ejecución (UE) 2017/373, ATS.TR.400 y ATS.TR.405 (recursos/fuentes/ue/reg-2017-373-ats-ais-met-consol-2026-02-22.pdf)"
     licencia: "texto normativo"
@@ -18,7 +18,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: "tools/figuras/01_derecho_aereo.py"
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap08-fases-emergencia
@@ -27,12 +27,23 @@ master_editable: "tools/figuras/01_derecho_aereo.py"
 medios de búsqueda y salvamento. Texto en `cap08-servicio-de-transito-aereo.qmd`, «3. Servicio de
 alerta (ALRS)».
 
-**Estado.** Sustituida el 20 de noviembre de 2026 (issue #58) por una versión dibujada por código,
-en las dos ediciones; se quitan la clase `.corregir` y la nota del pie, y la figura pasa de `.jpg` a
-`.png`. Estuvo marcada desde el 1 de octubre de 2026 (NOR-12, PED-10). Sigue en `borrador`: falta la
-revisión técnica de la figura nueva.
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. Mismos datos y rótulos; sólo
+cambia el estilo. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `fases_emergencia()`, en `tools/figuras/01_derecho_aereo.py`, que
+es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap08-fases-emergencia
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Procedencia de la versión anterior
 
 Dibujada con matplotlib 3.10.9 por `fases_emergencia()`, en
 `tools/figuras/01_derecho_aereo.py`. Se regenera con:
@@ -70,7 +81,7 @@ con el número de fase escrito.
 
 **Datos verificados.** Los del texto corregido (NOR-12), que sigue ATS.TR.405.
 
-**Formato.** PNG, insertado con `width="100%"`.
+**Formato.** SVG, insertado con `width="100%"`.
 
 ## Edición inglesa
 

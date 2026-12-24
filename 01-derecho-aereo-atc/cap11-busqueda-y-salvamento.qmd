@@ -32,7 +32,7 @@ El SAR no sale a buscar «porque sí»: actúa por escalones, según la gravedad
 2. **ALERFA (Fase de alerta)**: existe preocupación por la seguridad de la aeronave y sus ocupantes. Se preparan los equipos SAR.
 3. **DETRESFA (Fase de peligro)**: existe certeza razonable de peligro grave e inminente o de que se necesita ayuda inmediata. Despegan los medios: aviones y helicópteros (@fig-01-cap11-actuacion-accidente).
 
-![Cadena de supervivencia en caso de accidente.](imagenes/01-cap11-actuacion-accidente.jpg){#fig-01-cap11-actuacion-accidente}
+![Cadena de supervivencia en caso de accidente.](imagenes/01-cap11-actuacion-accidente.svg){#fig-01-cap11-actuacion-accidente width="100%" fig-alt="Cadena de cinco pasos: accidente o aterrizaje forzoso, activación de la baliza PLB, recepción por satélite, alerta al RCC y despegue de los medios SAR. Debajo, la vía sin baliza: sin noticias, INCERFA, ALERFA y DETRESFA, que lleva al mismo despegue."}
 
 ### Balizas de emergencia: ELT y PLB
 
@@ -57,7 +57,7 @@ Si estás en tierra y te busca un avión, tienes que comunicarte. Sin radio, usa
 
 ¿Cómo sabrás que el avión te ha entendido? De día, **alabea las alas**; de noche, hace dos destellos con los faros de aterrizaje o enciende y apaga dos veces las luces de navegación. Si no hace ninguna de esas señales, no te ha entendido^[[AIP España, GEN 3.6](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_3_6_es.pdf).].
 
-![Código de señales visuales de socorro.](imagenes/01-cap11-senales-socorro.jpg){#fig-01-cap11-senales-tierra-aire}
+![Código de señales visuales de socorro.](imagenes/01-cap11-senales-socorro.svg){#fig-01-cap11-senales-tierra-aire width="100%" fig-alt="Un claro del bosque visto desde el aire, con cinco señales hechas de tiras blancas: V, necesito ayuda; X, ayuda médica; N, no; Y, sí; y una flecha, procedemos en esta dirección."}
 
 ::: {.callout-warning title="Seguridad"}
 Si volando interceptas una señal de socorro (visual o en 121,5 MHz):

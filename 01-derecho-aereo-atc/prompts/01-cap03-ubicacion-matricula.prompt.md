@@ -1,24 +1,24 @@
 ---
 schema: 1
-figura: 01-cap03-ubicacion-matricula.jpg
+figura: 01-cap03-ubicacion-matricula.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-24'
 herramienta:
-  nombre: ChatGPT (chatgpt.com)
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Orden FOM/1687/2015, arts. 4-5 y anexo II (recursos/fuentes/espana/orden-fom-1687-2015-marcas-aeronaves.pdf)"
     licencia: "texto normativo"
 restricciones:
   - marcas del ala en el intradós del ala izquierda
   - la marca de nacionalidad es EC; la bandera o la franja son aparte
-  - sin distintivo de competición
+  - el indicativo de competición no es la matrícula y lleva su propio rótulo
   - sin logotipos ni marcas de fabricantes
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap03-ubicacion-matricula
@@ -27,11 +27,24 @@ master_editable: ""
 colores de España. Texto en `cap03-marcas-de-nacionalidad-y-matricula-de-aeronaves.qmd`, «Ubicación
 y dimensiones de las marcas» y «La bandera de España».
 
-**Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, PED-02): la
-ubicación de la matrícula en el intradós del ala izquierda ya es correcta, pero falta apuntar el
-rótulo «NACIONALIDAD» al prefijo `EC` (no a la bandera) y retirar o corregir «CÓDIGO DE COMPETENCIA»
-por «indicativo de competición» identificando al planeador en competición. Pendiente en Lote 2 de
-ilustraciones; el prompt de abajo sigue vigente si se rehace completa.
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. «NACIONALIDAD» señala el
+prefijo EC, no la bandera, y «MATRÍCULA», las letras. Se añaden las alturas mínimas (50 cm en el
+intradós del ala izquierda, 30 cm en fuselaje o cola) con las letras a esa escala en un biplaza de
+8,35 m de largo. El indicativo de competición se conserva, con su significado. Sigue en `borrador`:
+falta la revisión técnica final.
+
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `ubicacion_matricula()`, en `tools/figuras/01_derecho_aereo.py`,
+que es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap03-ubicacion-matricula
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
 
 ## Observaciones de la auditoría
 
@@ -43,7 +56,7 @@ ilustraciones; el prompt de abajo sigue vigente si se rehace completa.
   de competición no es eso, y el texto no lo trata: se quita.
 * No da las alturas mínimas (50 cm en el ala, 30 cm en el fuselaje o la deriva).
 
-## Prompt para rehacerla
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.

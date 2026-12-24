@@ -13,6 +13,32 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
+**What to reread:** in cap05, “Minimum flight heights”, its summary and the card
+`alturas-minimas-sera-5005`. Look also at the figures in cap01 (freedoms of the air), cap03
+(registration), cap05 (minimum heights), cap07 (airspace classes), cap08 (ATC units) and cap12
+(dangerous goods).
+
+### Fixed
+
+* **cap05 and Anki, minimum heights** — it now states that the 600 m and 150 m radii are measured
+  **from the aircraft** (SERA.5005(f)). The figure shows it: the radius starts at the glider, and a
+  taller obstacle outside it does not count. The summary now gives the 600 m radius.
+* **cap01, freedoms of the air** — the figure and its caption attributed them to the Chicago
+  Convention. They were defined in accompanying agreements, as the text says.
+* **cap03, location of the registration** — “Nationality” points to the EC prefix, not the flag. The
+  figure adds the 50 cm on the left wing and the 30 cm on the fuselage or tail.
+* **cap07, airspace classes** — Class A, closed to VFR, and Class D, which can be cleared, now have
+  different colours and patterns.
+* **cap08, ATC units** — the aircraft in the circuit flies in the direction of the arrows.
+* **cap12, dangerous goods** — only the figure 9 is underlined; the 6 no longer is.
+
+### Layout and production
+
+* **All chapters, figures** — the book's 27 diagrams have a new style, with a cream background and
+  flat silhouettes. They are vector drawings, so they stay sharp at any size and weigh less. Each
+  one carries alternative text describing it for screen reader users. The fireproof plate and the
+  ENAIRE chart are unchanged.
+
 ## [0.9.2] — 22 December 2026
 
 **What to reread:** nothing; only figure labels and links change, not the text.

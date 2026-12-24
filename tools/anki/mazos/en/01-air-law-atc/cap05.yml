@@ -46,8 +46,9 @@ tarjetas:
     anverso: What are the **minimum flight heights** in VFR?
     reverso: |
       **150 m above the ground or the highest obstacle within a radius of
-      150 m, and 300 m above the highest obstacle within 600 m when flying
-      over populated areas.**
+      150 m, and 300 m above the highest obstacle within a radius of 600 m
+      when flying over populated areas.** Both radii are measured **from the
+      aircraft**.
 
       *Basis: SERA.5005(f).*
 

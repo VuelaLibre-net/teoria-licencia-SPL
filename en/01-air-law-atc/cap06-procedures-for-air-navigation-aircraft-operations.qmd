@@ -37,7 +37,7 @@ Watch out for an exception you will often see quoted: in uncontrolled airspace, 
 
 To take off, land or enter the aerodrome traffic zone or traffic pattern within a control zone (**CTR**), the general VFR rule also requires a **cloud ceiling of at least 1,500 ft (450 m)** and a **ground visibility of at least 5 km**.^[[SERA.5005(a)](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).] If the weather falls below those values inside a CTR, you may only operate with a specific **special VFR (SVFR)** clearance from ATC, remaining clear of cloud and in sight of the surface under the reduced minima laid down in the regulation.^[[SERA.5010](https://eur-lex.europa.eu/eli/reg_impl/2012/923?locale=en).]
 
-![VMC (*Visual Meteorological Conditions*) minima for visual flight (VFR).](imagenes/01-cap06-minimos-vmc.png){#fig-01-cap06-vmc-minima width="100%"}
+![VMC (*Visual Meteorological Conditions*) minima for visual flight (VFR).](imagenes/01-cap06-minimos-vmc.svg){#fig-01-cap06-vmc-minima width="100%" fig-alt="Three altitude bands. At and above 10,000 ft AMSL: 8 km visibility and 1,500 m horizontally and 1,000 ft vertically from cloud. Below that: 5 km and the same distances. At and below 3,000 ft AMSL or 1,000 ft AGL, whichever is higher: the same in Classes B to E; in F and G, 5 km, clear of cloud and with the surface in sight."}
 
 ## Semicircular rule for cruising levels
 
@@ -54,7 +54,7 @@ Heading **north** → **even** levels.
 Heading **south** → **odd** levels.
 :::
 
-![Semicircular rule for VFR cruising levels.](imagenes/01-cap06-regla-semicircular.png){#fig-01-cap06-semicircular width="100%"}
+![Semicircular rule for VFR cruising levels.](imagenes/01-cap06-regla-semicircular.svg){#fig-01-cap06-semicircular width="100%" fig-alt="Compass rose split into two halves. Magnetic tracks from 270° to 089°: even levels plus 500 ft, such as 4,500 ft or FL 65. Tracks from 090° to 269°: odd levels plus 500 ft, such as 3,500 ft or FL 75. It applies in VFR above 3,000 ft AGL."}
 
 ## Altimeter setting: QNH, QFE and QNE
 

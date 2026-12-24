@@ -24,13 +24,13 @@ Para ordenar el tráfico, todos volamos un rectángulo imaginario alrededor de l
 2. **Tramo base**: viras 90° hacia la pista y haces el último ajuste de altura y velocidad. Referencia habitual para iniciarlo: unos 150 m (es un criterio de instrucción, no un mínimo legal; ver el Libro 6, capítulo 4).
 3. **Final**: enfilado a pista, controlando la senda con los frenos aerodinámicos (en una apertura intermedia de referencia que deje margen tanto para corregir por alto como por bajo).
 
-![Circuito de tránsito estándar (virajes a la izquierda).](imagenes/01-cap10-circuito-transito.jpg){#fig-01-cap10-circuito-transito}
+![Circuito de tránsito estándar (virajes a la izquierda).](imagenes/01-cap10-circuito-transito.svg){#fig-01-cap10-circuito-transito width="100%" fig-alt="Circuito visto desde arriba, con todos los virajes a la izquierda. Incorporación a 45° al tramo de viento en cola, donde va el chequeo preaterrizaje; base, para ajustar altura y velocidad; y final, con la senda controlada con frenos y el viento de cara."}
 
 ## El área de señales
 
 Si no tienes radio (o te falla), el suelo te habla. Las **señales luminosas** que la torre puede dirigirte con lámpara se estudian en el **Libro 4 — Comunicaciones**, capítulo 5 (fallo de comunicaciones); las visuales del suelo las tienes en @tbl-01-cap10-senales y en @fig-01-cap10-area-senales. Antes incluso de buscar el cuadrado del área de señales, la referencia más inmediata es la **manga de viento** (@fig-01-cap10-manga-viento, regulada en el Anexo 14 de la OACI), que te muestra de un vistazo de dónde viene el viento y su intensidad aproximada.
 
-![Manga de viento.](imagenes/01-cap10-manga-viento.png){#fig-01-cap10-manga-viento width="100%"}
+![Manga de viento.](imagenes/01-cap10-manga-viento.svg){#fig-01-cap10-manga-viento width="100%" fig-alt="Cinco mangas rojas y blancas de cinco franjas. Con una franja llena, unos 3 kt; con dos, 6; con tres, 9; con cuatro, 12; y con las cinco llenas y la manga horizontal, 15 kt o más. La manga apunta hacia donde va el viento."}
 
 En el **área de señales** —un cuadrado bordeado de blanco cerca de la torre o la pista— se colocan los paneles principales; otras señales de la tabla (las cruces de pista cerrada, los números de pista en la torre o la letra C en la oficina de notificación) van situadas directamente en la pista, la torre o el edificio de ARO:
 
@@ -49,7 +49,7 @@ En el **área de señales** —un cuadrado bordeado de blanco cerca de la torre 
 | **Letra C** *(en edificio ARO)* | (Negra sobre fondo amarillo). Oficina de notificación de los servicios de tránsito aéreo. |
 : Señales visuales de aeródromo (SERA, apéndice 1, § 3.2 y Anexo 14 para la manga de viento). {#tbl-01-cap10-senales}
 
-![El lenguaje del suelo: señales del área de señales y otras señales visuales situadas en pista, torre o edificio ARO.](imagenes/01-cap10-senales-aerodromo.png){#fig-01-cap10-area-senales width="100%"}
+![El lenguaje del suelo: señales del área de señales y otras señales visuales situadas en pista, torre o edificio ARO.](imagenes/01-cap10-senales-aerodromo.svg){#fig-01-cap10-area-senales width="100%" fig-alt="Nueve señales. Cuadrado rojo con aspa amarilla, prohibido aterrizar; con una diagonal, precaución. T blanca, dirección de aterrizaje. Pesas blancas, sólo pistas y calles; con barras negras, aterrizar y despegar sólo en pistas. Cruces, zona no utilizable. Flecha acodada, virajes a la derecha. C negra sobre amarillo, oficina de notificación ATS. Doble cruz blanca, planeadores en vuelo."}
 
 ::: {.callout-tip title="Regla de oro"}
 Antes de despegar o al llegar a un campo nuevo, **busca siempre el área de señales**. Te dará información (pista en uso y sentido de giro) de un solo vistazo, incluso sin radio.

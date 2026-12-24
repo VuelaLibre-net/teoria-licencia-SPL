@@ -29,7 +29,7 @@ The **AIP** holds the permanent information you need to navigate, organised in t
 2. **ENR (En-route)**: airspace structure (airways, prohibited and restricted areas), radio navigation aids, navigation warnings.
 3. **AD (Aerodromes)**: detailed data for each airport: runways, frequencies, hours, approach and taxi charts.
 
-![Structure of AIP España.](imagenes/01-cap09-estructura-aip.jpg){#fig-01-cap09-estructura-aip}
+![Structure of AIP España.](imagenes/01-cap09-estructura-aip.svg){#fig-01-cap09-estructura-aip width="100%" fig-alt="Three stacked volumes. GEN, general, with a book and a sun. ENR, en-route, with a route chart. AD, aerodromes, with a windsock, a runway and a tower."}
 
 ### AIP Amendments (AIP AMDT) and the AIRAC cycle
 
@@ -45,7 +45,7 @@ Some things cannot wait for the AIRAC cycle: a crane on the runway final, an uns
 
 Each NOTAM has its fields (@fig-01-cap09-ejemplo-notam). The ones you will look at most are **A**, the aerodrome or region affected; **B** and **C**, the start and end of validity, as year, month, day, hours and minutes in UTC (2310250800 is 25 October 2023 at 08:00 UTC); **D**, the active schedule if it is not continuous; **E**, the text of the notice; and, for airspace restrictions or air activities, **F** and **G**, which give the lower and upper vertical limits (key on cross-country flights to know whether you can fly under or over them).
 
-![Basic decoding of a NOTAM.](imagenes/01-cap09-ejemplo-notam.png){#fig-01-cap09-ejemplo-notam width="100%"}
+![Basic decoding of a NOTAM.](imagenes/01-cap09-ejemplo-notam.svg){#fig-01-cap09-ejemplo-notam width="100%" fig-alt="Extract from a NOTAM with its fields. A) LEZG: Zaragoza airport. B) 2310250800: starts on 25-10-2023 at 08:00 UTC. C) 2310252000: ends that day at 20:00 UTC. E) RWY 12R/30L CLSD: runway 12R/30L closed."}
 
 Before **every** flight you must check the NOTAMs for your departure aerodrome, destination, alternates and route. In practice you do not read them one by one: you request them grouped in a **pre-flight information bulletin** (**PIB**) for your route and aerodromes, which is what ICARO gives you.
 

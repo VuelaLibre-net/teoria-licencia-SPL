@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap06-minimos-vmc.png
+figura: 01-cap06-minimos-vmc.svg
 tipo: grafico-cuantitativo
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-24'
 herramienta:
-  nombre: "matplotlib"
-  version: "3.10.9"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Reglamento de Ejecución (UE) 923/2012 (SERA), SERA.5001 y su tabla S5-1 (recursos/fuentes/ue/reg-923-2012-sera-consol-2025-05-01.pdf)"
     licencia: "texto normativo"
@@ -19,7 +19,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: "tools/figuras/01_derecho_aereo.py"
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap06-minimos-vmc
@@ -28,12 +28,23 @@ master_editable: "tools/figuras/01_derecho_aereo.py"
 espacio aéreo. Texto en `cap06-procedimientos-para-navegacion-aerea-operaciones-de-aeronaves.qmd`,
 «Mínimos VFR: visibilidad y distancia a nubes».
 
-**Estado.** Regenerada el 13 de diciembre de 2026 (auditoría dic. 2026, NOR-03) en ES y EN para
-corregir la frontera de 8 km conforme a `SERA.5001` Tabla S5-1 («A y por encima de 10.000 ft AMSL»
-y separador «10.000 ft AMSL (o FL 100 si la TA < 10.000 ft)»). Sigue en `borrador`: falta la
-revisión técnica humana final.
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. Mismos datos y rótulos; sólo
+cambia el estilo. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `minimos_vmc()`, en `tools/figuras/01_derecho_aereo.py`, que es
+el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap06-minimos-vmc
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Procedencia de la versión anterior
 
 Dibujada con matplotlib 3.10.9 por `minimos_vmc()`, en
 `tools/figuras/01_derecho_aereo.py`. Se regenera con:
@@ -75,7 +86,7 @@ la mitad F-G, una nota: «En España, también 5 km para planeadores (RD 1180/20
 **Datos verificados.** Los del texto, que siguen SERA.5001 (tabla S5-1) y el RD 1180/2018, art. 30.
 La clase A no admite VFR y no aparece.
 
-**Formato.** PNG, insertado con `width="100%"`.
+**Formato.** SVG, insertado con `width="100%"`.
 
 ## Edición inglesa
 

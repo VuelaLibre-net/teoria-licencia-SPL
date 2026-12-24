@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 01-cap10-manga-viento.png
+figura: 01-cap10-manga-viento.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-11-24"
+fecha: '2026-12-24'
 herramienta:
-  nombre: "Imagen proporcionada por Ramón; herramienta de creación no comunicada"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Imagen adjunta elegida por Ramón para el issue #77"
     licencia: "Autoría y licencia de origen pendientes de documentar"
@@ -18,7 +18,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: tools/figuras/01_derecho_aereo.py
 ---
 
 # 01-cap10-manga-viento
@@ -27,12 +27,24 @@ master_editable: ""
 llenan, y hacia dónde sopla. Texto en `cap10-aerodromos-y-campos-de-despegue-externos.qmd`, tabla
 «Señales visuales de aeródromo», fila «Manga de Viento».
 
-**Estado.** Sustituida el 24 de noviembre de 2026 en la edición española por la imagen
-proporcionada y elegida por Ramón (issue #77). Se conservan nombre, pie e identificador.
-Sigue en `borrador`: quedan pendientes la revisión técnica y la documentación de autoría
-y licencia de origen.
+**Estado.** Redibujada el 24 de diciembre de 2026 en SVG, en ES y EN. Las dos ediciones vuelven a
+salir del mismo script, con el dibujo curvado de la imagen que eligió Ramón en noviembre de 2026.
+Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `manga_viento()`, en `tools/figuras/01_derecho_aereo.py`, que es
+el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/01_derecho_aereo.py [--lang en] 01-cap10-manga-viento
+```
+
+Sigue el «Estilo pictográfico (libro 01)» de `GUIA_ILUSTRACIONES.md`. El modelo visual es una
+propuesta de Ramón hecha con Gemini en diciembre de 2026: sirvió de referencia de estilo y no se ha
+copiado ningún trazo. SVG insertado con `width="100%"`.
+
+## Procedencia de la versión anterior
 
 Archivo raster proporcionado por Ramón, incorporado sin redibujar, reescalar ni
 alterar sus rótulos. No se ha comunicado la herramienta, versión, prompt ni máster
@@ -40,8 +52,7 @@ editable de esta imagen. La elección para el libro no acredita por sí sola su 
 
 La versión anterior se dibujó con matplotlib 3.10.9 mediante `manga_viento()`, en
 `tools/figuras/01_derecho_aereo.py`, el 20 de noviembre de 2026 (issue #58).
-Ese script **ya no es el máster de la imagen española**: ejecutarlo sin `--lang en`
-sobrescribiría la imagen elegida con el diseño descartado.
+Entre noviembre y diciembre de 2026 ese script no fue el máster de la imagen española.
 
 La figura anterior no tenía la procedencia documentada.
 
@@ -72,7 +83,7 @@ orientativa: unos 3 kt por franja llena, no una norma».
 **Datos verificados.** Calculados aquí: 3 kt = 5,556 km/h = 1,543 m/s; 6 kt = 11,11 / 3,087; 9 kt =
 16,67 / 4,630; 12 kt = 22,22 / 6,173; 15 kt = 27,78 / 7,716.
 
-**Formato.** PNG, insertado con `width="100%"`.
+**Formato.** SVG, insertado con `width="100%"`.
 
 ## Al sustituirla
 

@@ -31,7 +31,7 @@ Se organiza en tres dependencias según la fase de vuelo (@fig-01-cap08-dependen
 
 En España, el ACC presta además el servicio de información de vuelo en ruta (en Canarias, fuera del espacio controlado, lo hace el centro de información de vuelo, FIC). Y en algunos aeródromos no controlados hay un **AFIS** (servicio de información de vuelo de aeródromo), con su zona de información de vuelo (**FIZ**): es obligatorio establecer comunicación por radio al entrar en una FIZ y notificar tu posición e intenciones, pero el operador AFIS te da información y alerta; ni te autoriza ni te separa^[[AIP España, GEN 3.3](https://aip.enaire.es/AIP/contenido_AIP/GEN/LE_GEN_3_3_es.pdf).].
 
-![Estructura de dependencias ATC.](imagenes/01-cap08-dependencias-atc.jpg){#fig-01-cap08-dependencias-atc}
+![Estructura de dependencias ATC.](imagenes/01-cap08-dependencias-atc.svg){#fig-01-cap08-dependencias-atc width="100%" fig-alt="Tres escenas. El ACC, en un edificio con pantallas y antena, comunica con aviones en ruta. El APP ordena las salidas y las llegadas alrededor del aeropuerto. La torre comunica con un avión en el circuito de tránsito, otro que despega y otro que rueda."}
 
 ## Servicio de información de vuelo (FIS)
 
@@ -59,7 +59,7 @@ Es el que sale a buscarte. Se activa cuando hay una emergencia o se teme por la 
 
 Desde la primera fase, la dependencia de tránsito aéreo informa al centro coordinador de salvamento (RCC), que no espera a la alerta para empezar a trabajar^[[Reglamento de Ejecución (UE) 2017/373, ATS.TR.405](https://eur-lex.europa.eu/eli/reg_impl/2017/373?locale=es).].
 
-![Fases de emergencia del Servicio de Alerta.](imagenes/01-cap08-fases-emergencia.png){#fig-01-cap08-fases-emergencia width="100%"}
+![Fases de emergencia del Servicio de Alerta.](imagenes/01-cap08-fases-emergencia.svg){#fig-01-cap08-fases-emergencia width="100%" fig-alt="Tres fases seguidas. INCERFA: sin comunicación o sin llegar 30 minutos después de lo previsto; se recaba información. ALERFA: siguen sin noticias, no aterriza 5 minutos después de lo previsto tras ser autorizada o su eficiencia operativa está afectada. DETRESFA: peligro grave e inminente; salen los medios de búsqueda. Desde INCERFA se informa al RCC."}
 
 ::: {.callout-warning title="Seguridad"}
 Si tienes una emergencia real y **NO** has presentado Plan de Vuelo ni estás en contacto radio, el Servicio de Alerta tardará mucho más en activarse (solo cuando tu familia avise de que no has vuelto). Usa la radio y presenta el plan de vuelo.
