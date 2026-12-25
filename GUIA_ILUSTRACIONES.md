@@ -58,8 +58,8 @@ Las convenciones siguientes son fijas:
 - Un diagrama de maniobra incluye una indicación pequeña de palanca y pedales cuando
   la posición de mandos sea relevante para entenderla.
 
-Para rotulación de diagramas se usa Libertinus Sans, salvo en los libros con el
-«Estilo pictográfico» (01 a 08), que llevan Roboto Condensed. Las dos están vendorizadas
+Para rotulación de diagramas se usa Libertinus Sans, salvo en las figuras con el
+«Estilo pictográfico» (01 a 09), que llevan Roboto Condensed. Las dos están vendorizadas
 en `recursos/fonts/`. El texto debe medir al menos 9 pt **al tamaño final en PDF, es
 decir, después de aplicar el `width` de inserción**: un diagrama insertado al 90 %
 encoge su tipografía en la misma proporción, así que 9 pt en el máster no son 9 pt en
@@ -72,9 +72,9 @@ o no se usa.
 
 ### Estilo pictográfico
 
-Los diagramas de los libros 01 a 08 siguen desde diciembre de 2026 un estilo propio: siluetas
-planas y rellenas sobre fondo crema. El libro 09 conserva la identidad anterior. Las
-convenciones de trayectoria, viento y tamaño mínimo de texto son las mismas.
+Los diagramas de los nueve libros siguen desde diciembre de 2026 un estilo propio: siluetas
+planas y rellenas sobre fondo crema. Las convenciones de trayectoria, viento y tamaño mínimo
+de texto son las de antes.
 
 | Elemento | Color |
 | --- | --- |
@@ -124,6 +124,12 @@ convenciones de trayectoria, viento y tamaño mínimo de texto son las mismas.
   secuencia de salto son los de los libros 05 y 06 y salen de sus scripts: si cambia uno, se
   regeneran los dos. Una foto que tiene lámina pasa a dibujo. En el conector L'Hotellier mal cerrado
   la rótula se dibuja en su sitio; lo que lo delata es que no asoma el pistón.
+- El libro 09 se dibuja entero por código en `09_navegacion.py`: sus láminas son el modelo, pero las
+  figuras son gráficas con datos. Sólo se calcan, con `modelos_09.py`, las cifras manuscritas de la
+  tablilla de desvíos. La carta de ENAIRE y las fotos del GNSS y de la torre no se redibujan.
+- **Un mapa o un globo no se calca**: las costas se proyectan desde sus coordenadas, que están en
+  `tools/figuras/datos/costas.json` (Natural Earth, dominio público). En un globo calcado, el
+  paralelo de 41° N acabó cruzando las islas Británicas.
 - Una figura que se publica a menos del 100 % del ancho agranda su letra en la misma proporción. El
   script del libro 08 lo hace solo, con los anchos de `ANCHOS`: si cambia el `width` del capítulo,
   se cambia ahí también.
@@ -163,7 +169,7 @@ destino. Usan la identidad gráfica anterior y etiquetas breves.
 
 El SVG se usa desde diciembre de 2026 en 27 figuras del libro 01, en las 15 del libro 02, en 23
 del libro 03, en 11 del libro 04, en las 16 del libro 05, en 16 del libro 06, en las 10 del
-libro 07 y en las 21 del libro 08, en las dos ediciones.
+libro 07, en las 21 del libro 08 y en 11 del libro 09, en las dos ediciones.
 Lo que hay que respetar para que funcione en todos los entregables:
 
 - El texto va convertido a trazados (`svg.fonttype: path`). Typst compone el SVG con
@@ -306,7 +312,7 @@ añade salvo que su composición lo pida; si los lleva, se usa `width` relativo 
 de maqueta.
 
 `fig-alt` funciona en PDF, EPUB y paquete web: lo llevan las figuras SVG de los libros 01
-a 08. Las demás no se reescriben solo para añadirlo.
+a 09. Las demás no se reescriben solo para añadirlo.
 
 ## Prompts, fuentes editables y estados
 

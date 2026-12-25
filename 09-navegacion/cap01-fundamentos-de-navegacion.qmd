@@ -25,7 +25,7 @@ Esta red de paralelos y meridianos (@fig-09-cap01-coordenadas) nos permite situa
 Recuerda siempre esta equivalencia fundamental: **1 minuto de latitud equivale a 1 milla náutica**. No es una casualidad: la milla náutica se definió precisamente como la longitud del minuto de arco de meridiano, y hoy vale 1.852 m exactos. Esto te permite calcular distancias directamente sobre los meridianos de una carta aeronáutica.
 :::
 
-![La red de paralelos y meridianos: los paralelos miden la latitud desde el ecuador y los meridianos la longitud desde Greenwich](imagenes/09-cap01-coordenadas.png){#fig-09-cap01-coordenadas width="100%" fig-alt="Esfera terrestre con su red de paralelos y meridianos: el ecuador resaltado en verde como latitud 0º, el meridiano de Greenwich en rojo como longitud 0º, y rótulos que indican que los paralelos miden la latitud de 0º a 90º N o S y los meridianos la longitud de 0º a 180º E o W. Ejemplo de posición: 41º 06' 30'' N, 004º 33' 45'' W."}
+![La red de paralelos y meridianos: los paralelos miden la latitud desde el ecuador y los meridianos la longitud desde Greenwich](imagenes/09-cap01-coordenadas.svg){#fig-09-cap01-coordenadas width="100%" fig-alt="Esfera terrestre con su red de paralelos y meridianos: el ecuador resaltado en verde como latitud 0º, el meridiano de Greenwich en naranja como longitud 0º, y rótulos que indican que los paralelos miden la latitud de 0º a 90º N o S y los meridianos la longitud de 0º a 180º E o W. Ejemplo de posición: 41º 06' 30'' N, 004º 33' 45'' W."}
 
 ### Cómo se escriben y se leen
 
@@ -38,7 +38,7 @@ Pasar de uno a otro es dividir los segundos entre 60: 30" son 0,50'; 45" son 0,7
 
 La equivalencia entre el minuto de latitud y la milla náutica no es un truco de memoria: sale de la propia definición de la unidad (@fig-09-cap01-minuto-de-latitud). Y por eso mismo **no se traslada a la longitud**, cuyos meridianos convergen hacia los polos.
 
-![El minuto de arco de meridiano define la milla náutica. Sobre un paralelo la equivalencia no vale: a 41º de latitud, un minuto de longitud son 0,75 NM](imagenes/09-cap01-minuto-de-latitud.png){#fig-09-cap01-minuto-de-latitud width="100%" fig-alt="Corte de la Tierra por un meridiano: un ángulo de un minuto en el centro abarca en la superficie un arco de una milla náutica, que es un minuto de latitud. Una línea discontinua roja marca el paralelo de 41º N, más corto que el ecuador, sobre el que un minuto de longitud vale sólo 0,75 NM."}
+![El minuto de arco de meridiano define la milla náutica. Sobre un paralelo la equivalencia no vale: a 41º de latitud, un minuto de longitud son 0,75 NM](imagenes/09-cap01-minuto-de-latitud.svg){#fig-09-cap01-minuto-de-latitud width="100%" fig-alt="Globo terrestre visto desde el ecuador: un ángulo de un minuto en el centro, dibujado mucho mayor de lo que es, abarca en la superficie un arco de una milla náutica, que es un minuto de latitud. Una línea discontinua naranja marca el paralelo de 41º N, más corto que el ecuador, sobre el que un minuto de longitud vale sólo 0,75 NM."}
 
 ::: {.ejercicio}
 **Ejercicio 1.1 — Distancia sobre un meridiano.**

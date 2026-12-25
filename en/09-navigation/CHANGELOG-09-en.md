@@ -13,6 +13,30 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
+**What to reread:** in cap05, the figures of the glide cone and the deliberate error, and the sentence
+that introduces this technique; in the Glossary, the entry “Deliberate error”.
+
+### Content
+
+* **cap05 and Glossary, deliberate error** — the linear feature may pass **through the target or beside
+  it**. It used to say only “through it”.
+
+### Figures
+
+* **cap05, deliberate error** — it is now a view from high above: the feature is a river and the target,
+  a church on its bank. In the previous one, turning along the feature did not lead to the target.
+* **cap05, glide cone** — the triangle that explains the 28.3 km across wind is added: the radius is still
+  30 km, but from a centre shifted 10 km. The circle moves; it does not change shape.
+* **cap01, minute of latitude and coordinates** — the globes have real coastlines, projected from their
+  coordinates. The first one warns that the angle is greatly exaggerated.
+* **cap02, deviation card** — the photo becomes a drawing, with the same corrections.
+
+### Layout and production
+
+* **cap01, cap02, cap04, cap05 and cap06** — 11 figures have a new style, with a cream background and
+  flat drawing. They are vector drawings, so they stay sharp at any size, and together they weigh less
+  than half as much. The ENAIRE chart and the photos of the GNSS and the tower do not change.
+
 ## [0.9.1] — 22 December 2026
 
 **What to reread:** nothing; only links change, not the text.

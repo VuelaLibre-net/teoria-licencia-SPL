@@ -49,6 +49,30 @@ rompe la compilación.
 
 ## [En curso]
 
+**Qué releer:** en cap05, las figuras del cono de alcance y del error deliberado, y la frase que
+presenta esta técnica; en el Glosario, la entrada «Error deliberado».
+
+### Contenido
+
+* **cap05 y Glosario, error deliberado** — la referencia lineal puede pasar **por el objetivo o junto a
+  él**. Antes sólo decía «por él».
+
+### Figuras
+
+* **cap05, error deliberado** — ahora es una vista desde muy arriba: la referencia es un río y el
+  objetivo, una iglesia en su orilla. En la anterior, girar por la referencia no llevaba al objetivo.
+* **cap05, cono de alcance** — se añade el triángulo que explica los 28,3 km de costado: el radio sigue
+  siendo de 30 km, pero desde un centro desplazado 10 km. El círculo se traslada, no se deforma.
+* **cap01, minuto de latitud y coordenadas** — los globos llevan costas reales, proyectadas desde sus
+  coordenadas. El primero avisa de que el ángulo está muy exagerado.
+* **cap02, tablilla de desvíos** — la foto pasa a dibujo, con las mismas correcciones.
+
+### Maqueta y producción
+
+* **cap01, cap02, cap04, cap05 y cap06** — 11 figuras estrenan estilo, con fondo crema y dibujo plano.
+  Son vectoriales, así que se ven nítidas a cualquier tamaño, y en conjunto pesan menos de la mitad.
+  La carta de ENAIRE y las fotos del GNSS y de la torre no cambian.
+
 ## [1.0.0-rc.2] — 22 de diciembre de 2026
 
 **Qué releer:** nada; sólo cambian enlaces, no el texto.

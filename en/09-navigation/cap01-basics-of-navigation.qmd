@@ -30,7 +30,7 @@ This grid of parallels and meridians (@fig-09-cap01-coordenadas) lets us pin dow
 Always remember this fundamental equivalence: **1 minute of latitude equals 1 nautical mile**. It is no coincidence: the nautical mile was defined precisely as the length of one minute of arc of a meridian, and today it is exactly 1,852 m. This lets you measure distances directly on the meridians of an aeronautical chart.
 :::
 
-![The grid of parallels and meridians: parallels measure latitude from the equator and meridians measure longitude from Greenwich](imagenes/09-cap01-coordenadas.png){#fig-09-cap01-coordenadas width="100%" fig-alt="Globe with its grid of parallels and meridians: the equator highlighted in green as latitude 0º, the Greenwich meridian in red as longitude 0º, and labels showing that parallels measure latitude from 0º to 90º N or S and meridians measure longitude from 0º to 180º E or W. Example position: 41º 06' 30'' N, 004º 33' 45'' W."}
+![The grid of parallels and meridians: parallels measure latitude from the equator and meridians measure longitude from Greenwich](imagenes/09-cap01-coordenadas.svg){#fig-09-cap01-coordenadas width="100%" fig-alt="Globe with its grid of parallels and meridians: the equator highlighted in green as latitude 0º, the Greenwich meridian in orange as longitude 0º, and labels showing that parallels measure latitude from 0º to 90º N or S and meridians measure longitude from 0º to 180º E or W. Example position: 41º 06' 30'' N, 004º 33' 45'' W."}
 
 ### How they are written and read
 
@@ -43,7 +43,7 @@ To go from one to the other, divide the seconds by 60: 30" are 0.50'; 45" are 0.
 
 The equivalence between the minute of latitude and the nautical mile is not a memory trick: it comes from the very definition of the unit (@fig-09-cap01-minuto-de-latitud). And for that very reason **it does not carry over to longitude**, whose meridians converge towards the poles.
 
-![One minute of arc of a meridian defines the nautical mile. Along a parallel the equivalence does not hold: at latitude 41º, one minute of longitude is 0.75 NM](imagenes/09-cap01-minuto-de-latitud.png){#fig-09-cap01-minuto-de-latitud width="100%" fig-alt="Section of the Earth along a meridian: an angle of one minute at the centre spans on the surface an arc of one nautical mile, which is one minute of latitude. A red dashed line marks the parallel of 41º N, shorter than the equator, along which one minute of longitude is only 0.75 NM."}
+![One minute of arc of a meridian defines the nautical mile. Along a parallel the equivalence does not hold: at latitude 41º, one minute of longitude is 0.75 NM](imagenes/09-cap01-minuto-de-latitud.svg){#fig-09-cap01-minuto-de-latitud width="100%" fig-alt="Globe seen from above the equator: an angle of one minute at the centre, drawn much larger than it is, spans on the surface an arc of one nautical mile, which is one minute of latitude. An orange dashed line marks the parallel of 41º N, shorter than the equator, along which one minute of longitude is only 0.75 NM."}
 
 ::: {.ejercicio}
 **Exercise 1.1 — Distance along a meridian.**

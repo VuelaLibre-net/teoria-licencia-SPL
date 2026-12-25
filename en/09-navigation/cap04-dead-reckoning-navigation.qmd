@@ -35,7 +35,7 @@ Before calculating anything, separate two words that are confused all the time. 
 Do not confuse the three speeds that come into play: **IAS** (indicated) is what the airspeed indicator shows; **TAS** (true) is IAS corrected for density, and increases by about **2 % for every 300 m** of altitude (some 6.5–7 % for every 1,000 m); and **GS** (ground) is TAS combined with the wind. In navigation we always reason with **TAS** and **GS**, never with plain IAS. (**Book 7 — Flight Performance and Planning** uses this same rule in its “2 % per 300 m” form.)
 :::
 
-![The triangle of velocities to scale: heading and TAS, wind, and the track and ground speed that result from adding them](imagenes/09-cap04-triangulo-velocidades.png){#fig-09-cap04-triangulo-velocidades width="100%" fig-alt="Triangle of velocities to scale: the heading and TAS vector of 100 km/h points 13º left of the desired track; the wind from 040º at 30 km/h pushes it towards the track, and the result is a path along the track at a ground speed of 78 km/h."}
+![The triangle of velocities to scale: heading and TAS, wind, and the track and ground speed that result from adding them](imagenes/09-cap04-triangulo-velocidades.svg){#fig-09-cap04-triangulo-velocidades width="100%" fig-alt="Triangle of velocities to scale: the heading and TAS vector of 100 km/h points 13º left of the desired track; the wind from 040º at 30 km/h pushes it towards the track, and the result is a path along the track at a ground speed of 78 km/h."}
 
 ## Drift and wind correction angle (WCA)
 
@@ -173,7 +173,7 @@ All the calculations above can be done with a pencil, a calculator or in your he
 4. Slide the card until the wind mark falls on **the arc of your TAS**.
 5. Read both results: the **ground speed** on the arc under the eyelet, and the **wind correction angle** on the drift line through the mark. If the mark is left of the axis, the WCA is subtracted from the track; if it is to the right, it is added.
 
-![The wind side of the circular computer, with the data of the triangle of velocities: the wind mark falls on the TAS arc and the 13º drift line, and the ground speed is read under the eyelet](imagenes/09-cap04-computador-cara-viento.png){#fig-09-cap04-computador-cara-viento width="100%" fig-alt="Diagram of the wind side: a rectangular slide with speed arcs from 70 to 140 and drift lines every 5 degrees, under a rotating graduated disc with 090 at the top index. From the central eyelet the 30 km/h wind mark goes up and to the left, falling on the 100 arc and the 13-degree left drift line. The eyelet sits over 78 km/h."}
+![The wind side of the circular computer, with the data of the triangle of velocities: the wind mark falls on the TAS arc and the 13º drift line, and the ground speed is read under the eyelet](imagenes/09-cap04-computador-cara-viento.svg){#fig-09-cap04-computador-cara-viento width="100%" fig-alt="Diagram of the wind side: a rectangular slide with speed arcs from 70 to 140 and drift lines every 5 degrees, under a rotating graduated disc with 090 at the top index. From the central eyelet the 30 km/h wind mark goes up and to the left, falling on the 100 arc and the 13-degree left drift line. The eyelet sits over 78 km/h."}
 
 ::: {.callout-note title="Airmanship"}
 The circular computer is not nostalgia. It works without a battery, does not fade with the sun on it and forces you to see the problem for what it is: a triangle. Someone who knows how to use it spots at once that a result from the on-board computer is absurd, because they carry the order of magnitude in their head.
@@ -233,7 +233,7 @@ $$
 
 The total correction is the sum of the two (@fig-09-cap04-regla-1-en-60). Hence the popular rule “double the error”: **it only works if you have flown exactly half the leg**, because then the distance flown and the distance to go are equal. Otherwise, doubling the error takes you somewhere else.
 
-![The 1 in 60 rule: the error made is worked out over the distance flown and the closing angle over the distance to go; the correction is the sum of the two](imagenes/09-cap04-regla-1-en-60.png){#fig-09-cap04-regla-1-en-60 width="100%" fig-alt="Leg of 40 NM between departure and destination. After 20 NM, the actual position is 2 NM right of the route: the error is 6º and the closing angle to the destination, over the remaining 20 NM, another 6º; the total correction is 12º to the left."}
+![The 1 in 60 rule: the error made is worked out over the distance flown and the closing angle over the distance to go; the correction is the sum of the two](imagenes/09-cap04-regla-1-en-60.svg){#fig-09-cap04-regla-1-en-60 width="100%" fig-alt="Leg of 40 NM between departure and destination. After 20 NM, the actual position is 2 NM right of the route: the error is 6º and the closing angle to the destination, over the remaining 20 NM, another 6º; the total correction is 12º to the left."}
 
 ::: {.ejercicio}
 **Exercise 4.5 — Correcting as you go.**

@@ -6,7 +6,7 @@ fondo blanco y plano, estructura en azul navy, texto en gris, y la paleta
 técnica cerrada (sustentación, resistencia, peso, tracción, zona segura,
 atención).
 
-⚠️ La tipografía es **Libertinus Sans**, salvo en los libros 01 a 08, que
+⚠️ La tipografía es **Libertinus Sans**, salvo en los libros 01 a 09, que
 llevan **Roboto Condensed**. Las dos se cargan desde `recursos/fonts/`. No se usa la
 instalada en el sistema: matplotlib, igual que Typst, cae a otra fuente en silencio
 si no la encuentra, y así el fallo sería invisible hasta ver el PDF publicado. `usar_estilo()` aborta si los ficheros no
@@ -46,7 +46,7 @@ ATENCION = "#B26A00"
 VIENTO = SUSTENTACION
 
 # Tema pictográfico (GUIA_ILUSTRACIONES.md, «Estilo pictográfico»): fondo crema,
-# siluetas rellenas y pocos colores planos. Lo usan los libros 01 a 08.
+# siluetas rellenas y pocos colores planos. Lo usan los libros 01 a 09.
 #
 # ⚠️ El naranja da 3,2:1 sobre la crema: vale para flechas y rellenos, no para
 # texto pequeño. Para una etiqueta naranja está `NARANJA_TEXTO` (4,7:1). Y la
