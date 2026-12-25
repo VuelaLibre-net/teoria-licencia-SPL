@@ -1,34 +1,53 @@
 ---
 schema: 1
-figura: 04-cap02-cambio-frecuencia.jpg
+figura: 04-cap02-cambio-frecuencia.svg
 tipo: diagrama-operativo
-estado: revisada
-fecha: "2026-12-13"
+estado: borrador
+fecha: '2026-12-25'
 herramienta:
-  nombre: "edición o ilustración vectorial"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "cap02:246-251"
     licencia: "documentación oficial / contenido propio del manual"
 hallazgo: "TEC-05"
 revision:
-  persona: "Ramón"
-  fecha: "2026-12-13"
-master_editable: ""
+  persona: ''
+  fecha: ''
+master_editable: tools/figuras/04_comunicaciones.py
 ---
 
 # 04-cap02-cambio-frecuencia
 
 **Qué enseña.** Transición ordenada entre dependencias (pedir permiso bajo ATC, avisar en FIS y colacionar la nueva frecuencia antes de cambiar el dial).
 
-**Estado.** Revisada y aceptada en ES (sin cambios relevantes necesarios) y sustituida en EN (Lote 2, #83 / #90); retirada la marca `.corregir`.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. El controlador da una frecuencia
+concreta, 123,500, sin el corchete de plantilla, y se escribe «autoinformación». Sigue en
+`borrador`: falta la revisión técnica final.
 
-## Qué falla en la figura original
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/04-cap02-cambio-frecuencia.svg` y lo
+produce `tools/figuras/modelos_04.py`. Los textos, los relojes, las pantallas y lo que tiene que ser
+exacto los pone `cambio_frecuencia()`, en `tools/figuras/04_comunicaciones.py`, con matplotlib
+3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/04_comunicaciones.py [--lang en] 04-cap02-cambio-frecuencia
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Qué fallaba antes de diciembre de 2026
 
 * Contiene texto de plantilla sin rellenar `[123.500 / la que corresponda en la zona]`.
 * Guion impropio en `auto-información` (debe ser `autoinformación`).
 
-## Prompt / Especificación
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -48,6 +67,6 @@ palabras como MOCKUP o ToDo, ni referencias a archivos. Deja espacio suficiente 
 que las etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 Localise labels to English: «Request frequency change (ATC)», «Report leaving frequency (FIS)», «Read back 123.500 before switching», «Blind broadcast on 123.500».

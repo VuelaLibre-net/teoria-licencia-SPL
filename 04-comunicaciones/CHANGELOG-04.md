@@ -46,6 +46,29 @@ rompe la compilación.
 
 ## [En curso]
 
+**Qué releer:** tres figuras: la del cambio de frecuencia (cap02), la de la luz TX (cap03) y la del
+ATIS (cap04). El texto de los capítulos no cambia.
+
+### Figuras
+
+* **cap02, cambio de frecuencia** — el controlador da la frecuencia de autoinformación, 123,500, sin el
+  corchete «la que corresponda en la zona».
+* **cap03, luz TX** — la flecha va de la radio que emite a la misma radio con el PTT suelto; estaba al
+  revés. La frecuencia pasa de 123.450, que es la de aire-aire, a 123.500. El texto te tutea.
+* **cap04, ATIS** — la radio dice «ATIS» en vez de 118.905, una frecuencia que el capítulo no da para
+  Jerez.
+
+### Maqueta y producción
+
+* **Todos los capítulos** — 11 figuras estrenan estilo, con fondo crema y dibujo plano. Son
+  vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos. Cada una lleva un texto
+  alternativo que la describe para quien usa lector de pantalla. La carta de puntos de notificación
+  de ENAIRE no cambia.
+* **cap01, micrófono y PTT** — los relojes van sin cifras y la radio, sin los rótulos corruptos. TX
+  encendido es naranja, como en el cap03.
+* **cap06, llamada de emergencia** — mismo orden, con el paso 3, «Qué pasa», destacado.
+* **cap07, bloqueo por montaña** — leyenda más corta.
+
 ## [1.0.0-rc.2] — 22 de diciembre de 2026
 
 **Qué releer:** nada; sólo cambian enlaces, no el texto.

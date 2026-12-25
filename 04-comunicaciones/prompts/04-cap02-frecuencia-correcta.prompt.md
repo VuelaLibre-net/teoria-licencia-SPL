@@ -1,35 +1,54 @@
 ---
 schema: 1
-figura: 04-cap02-frecuencia-correcta.jpg
+figura: 04-cap02-frecuencia-correcta.svg
 tipo: diagrama-operativo
-estado: sustituida
-fecha: "2026-12-13"
+estado: borrador
+fecha: '2026-12-25'
 herramienta:
-  nombre: "ilustración vectorial o generador revisado"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "cap01:116-123, cap02:38-64, cap07:69-70"
     licencia: "documentación oficial / contenido propio del manual"
 hallazgo: "TEC-03"
 revision:
-  persona: "Ramón"
-  fecha: "2026-12-13"
-master_editable: ""
+  persona: ''
+  fecha: ''
+master_editable: tools/figuras/04_comunicaciones.py
 ---
 
 # 04-cap02-frecuencia-correcta
 
 **Qué enseña.** Cómo escuchar la frecuencia del aeródromo 10 minutos antes permite reconstruir mentalmente la pista en uso, el viento y la secuencia de tráfico en circuito (`cap02-comunicaciones-vfr.qmd`).
 
-**Estado.** Sustituida en ES y EN (Lote 1, #83 / #90); retirada la marca `.corregir`.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismas llamadas y misma geometría
+del circuito. Los bocadillos y la franja inferior son mayores, para llegar a 9 pt, y la pista la
+dibuja el código, con el 27 en su umbral. Sigue en `borrador`: falta la revisión técnica final.
 
-## Qué falla en la figura original
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/04-cap02-frecuencia-correcta.svg` y lo
+produce `tools/figuras/modelos_04.py`. Los textos, los relojes, las pantallas y lo que tiene que ser
+exacto los pone `frecuencia_correcta()`, en `tools/figuras/04_comunicaciones.py`, con matplotlib
+3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/04_comunicaciones.py [--lang en] 04-cap02-frecuencia-correcta
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Qué fallaba antes de diciembre de 2026
 
 * Muestra `123.45` (2 decimales, frecuencia aire-aire) en vez de una frecuencia de campo no controlado a 3 decimales (`123,500` o `123,400`).
 * Geometría del circuito pista 27 incoherente: tráficos en final y despegue volando en sentido contrario y planeador puro ascendiendo sin remolcador.
 * Indicativos no reglamentarios (`VELERO ALFA/BRAVO/CHARLIE/DELTA`) en lugar de matrículas `EC-…`.
 
-## Prompt / Especificación
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -51,6 +70,6 @@ palabras como MOCKUP o ToDo, ni referencias a archivos. Deja espacio suficiente 
 que las etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 «123.500», «RX», «Aerotow departing, runway 27.», «Glider EC-ABC, left downwind, runway 27.», «Glider EC-JKL, final runway 27, wind 260° / 10 kt.», «RUNWAY IN USE: 27», «Calls tell you which runway is active.», «WIND: 260° / 10 kt», «Confirmed by radio and windsock.», «TRAFFIC DENSITY», «Aerotow and circuit before you arrive.».

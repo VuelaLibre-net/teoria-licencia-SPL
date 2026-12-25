@@ -1,34 +1,51 @@
 ---
 schema: 1
-figura: 04-cap07-bloqueo-montana.jpg
+figura: 04-cap07-bloqueo-montana.svg
 tipo: diagrama-tecnico
-estado: sustituida
-fecha: "2026-12-13"
+estado: borrador
+fecha: '2026-12-25'
 herramienta:
-  nombre: "ilustración vectorial o matplotlib"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "cap07:9-13,46-57"
     licencia: "documentación oficial / contenido propio del manual"
 hallazgo: "TEC-04"
 revision:
-  persona: "Ramón"
-  fecha: "2026-12-13"
-master_editable: ""
+  persona: ''
+  fecha: ''
+master_editable: tools/figuras/04_comunicaciones.py
 ---
 
 # 04-cap07-bloqueo-montana
 
 **Qué enseña.** Propagación estrictamente rectilínea de las ondas VHF, bloqueo orográfico detrás de una sierra y relé aéreo mediante dos segmentos rectos a través de una aeronave puente (`cap07`).
 
-**Estado.** Sustituida en ES y EN (Lote 1, #83 / #90); retirada la marca `.corregir`.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Se quita el título, que repetía
+el pie, y se acortan los textos de la leyenda. Sigue en `borrador`: falta la revisión técnica final.
 
-## Qué falla en la figura original
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/04-cap07-bloqueo-montana.svg` y lo produce
+`tools/figuras/modelos_04.py`. Los textos, los relojes, las pantallas y lo que tiene que ser exacto
+los pone `bloqueo_montana()`, en `tools/figuras/04_comunicaciones.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/04_comunicaciones.py [--lang en] 04-cap07-bloqueo-montana
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Qué fallaba antes de diciembre de 2026
 
 * Dibuja ondas VHF como arcos curvos que rodean la cima, contradiciendo la propagación en línea recta.
 * Añade dos antenas flotando en el aire, acota la torre de control en `800 m`, rotula `SE BLO` en el planeador e inventa `122.5 / 130.0 MHz`.
 
-## Prompt / Especificación
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -50,6 +67,6 @@ palabras como MOCKUP o ToDo, ni referencias a archivos. Deja espacio suficiente 
 que las etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 «Direct VHF link blocked by terrain (line of sight)», «Relay aircraft (high altitude)», «Straight-line VHF relay», «Glider EC-DPE in valley», «Ground station / FIS».

@@ -13,6 +13,26 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
+**What to reread:** two figures: the TX light (cap03) and the ATIS (cap04). The text of the chapters
+does not change.
+
+### Figures
+
+* **cap03, TX light** — the arrow now runs from the radio that is transmitting to the same radio with
+  the PTT released; it was the wrong way round.
+* **cap04, ATIS** — the radio shows “ATIS” instead of 118.905, a frequency the chapter does not give for
+  Jerez. Four labels that were still in Spanish are now in English.
+
+### Layout and production
+
+* **All chapters** — 11 figures have a new style, with a cream background and flat drawing. They are
+  vector drawings, so they stay sharp at any size and weigh less. Each one carries alternative text
+  describing it for screen reader users. The ENAIRE reporting points chart is unchanged.
+* **cap01, microphone and PTT** — the dials have no figures and the radio has lost its garbled labels.
+  TX lit is orange, as in cap03.
+* **cap06, emergency call** — same order, with step 3, “What”, highlighted.
+* **cap07, terrain blocking** — shorter key.
+
 ## [0.9.1] — 22 December 2026
 
 **What to reread:** nothing; only figure labels and links change, not the text.

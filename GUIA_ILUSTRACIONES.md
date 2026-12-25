@@ -59,7 +59,7 @@ Las convenciones siguientes son fijas:
   la posición de mandos sea relevante para entenderla.
 
 Para rotulación de diagramas se usa Libertinus Sans, salvo en los libros con el
-«Estilo pictográfico» (01, 02 y 03), que llevan Roboto Condensed. Las dos están vendorizadas
+«Estilo pictográfico» (01 a 04), que llevan Roboto Condensed. Las dos están vendorizadas
 en `recursos/fonts/`. El texto debe medir al menos 9 pt **al tamaño final en PDF, es
 decir, después de aplicar el `width` de inserción**: un diagrama insertado al 90 %
 encoge su tipografía en la misma proporción, así que 9 pt en el máster no son 9 pt en
@@ -72,8 +72,8 @@ o no se usa.
 
 ### Estilo pictográfico
 
-Los diagramas de los libros 01, 02 y 03 siguen desde diciembre de 2026 un estilo propio: siluetas
-planas y rellenas sobre fondo crema. Los otros seis libros conservan la identidad anterior. Las
+Los diagramas de los libros 01 a 04 siguen desde diciembre de 2026 un estilo propio: siluetas
+planas y rellenas sobre fondo crema. Los otros cinco libros conservan la identidad anterior. Las
 convenciones de trayectoria, viento y tamaño mínimo de texto son las mismas.
 
 | Elemento | Color |
@@ -105,6 +105,12 @@ convenciones de trayectoria, viento y tamaño mínimo de texto son las mismas.
 - El libro 03 sigue el mismo método con `modelos_03.py` y `03_meteorologia.py`. Las gráficas de
   datos (atmósfera ISA, isobaras, calles de nubes y base de los cúmulos) no se calcan. La carta
   SIGWX es la oficial de AEMET, incrustada sin tocar; sólo son nuestras las marcas y la clave.
+- El libro 04 también, con `modelos_04.py` y `04_comunicaciones.py`. La llamada de emergencia y el
+  viento magnético y geográfico se dibujan enteros por código. La carta de puntos de notificación
+  es la oficial de ENAIRE y sigue en PNG.
+- Un reloj del panel en el que no caben cifras de 9 pt va sin ellas, sólo con marcas y aguja. La
+  pantalla de una radio lleva una frecuencia que esté en el capítulo o el nombre de la dependencia
+  («ATIS», «TWR»), nunca una inventada.
 - Si en una lámina dos tonos claros se confunden al calcar, como el interior de una nube y el
   cielo, `vectoriza.py` rellena antes la zona con `inundar=`.
 
@@ -132,8 +138,8 @@ Explican geometría, flujos, procedimientos, instrumentos o relaciones cualitati
 Su máster preferido es SVG editable; se exporta PNG solo si SVG no es viable para el
 destino. Usan la identidad gráfica anterior y etiquetas breves.
 
-El SVG se usa desde diciembre de 2026 en 27 figuras del libro 01, en las 15 del libro 02 y en 23
-del libro 03, en las dos ediciones.
+El SVG se usa desde diciembre de 2026 en 27 figuras del libro 01, en las 15 del libro 02, en 23
+del libro 03 y en 11 del libro 04, en las dos ediciones.
 Lo que hay que respetar para que funcione en todos los entregables:
 
 - El texto va convertido a trazados (`svg.fonttype: path`). Typst compone el SVG con
@@ -276,8 +282,8 @@ añade salvo que su composición lo pida; si los lleva, se usa `width` relativo 
 `fig-align="center"`. Fijar uno solo por costumbre deja la colección con dos criterios
 de maqueta.
 
-`fig-alt` funciona en PDF, EPUB y paquete web: lo llevan las figuras SVG de los libros 01,
-02 y 03. Las demás no se reescriben solo para añadirlo.
+`fig-alt` funciona en PDF, EPUB y paquete web: lo llevan las figuras SVG de los libros 01
+a 04. Las demás no se reescriben solo para añadirlo.
 
 ## Prompts, fuentes editables y estados
 

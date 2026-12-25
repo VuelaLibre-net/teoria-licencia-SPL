@@ -27,7 +27,7 @@ Each broadcast carries a letter of the phonetic alphabet as its **information co
 Listen to the whole ATIS **before** calling the Tower. Then include the code in your first call: “Jerez Tower, glider EC-DPE, 10 miles north, with information Bravo, request…” (*Jerez Torre, velero EC-DPE, a 10 millas al norte, con información Bravo, solicito…*). The controller knows you already have all the data and can get straight to the point.
 :::
 
-![The sequence of listening to the ATIS before contacting the Tower.](imagenes/04-cap04-atis-escucha.jpg){#fig-04-cap04-atis-escucha}
+![The sequence of listening to the ATIS before contacting the Tower.](imagenes/04-cap04-atis-escucha.svg){#fig-04-cap04-atis-escucha width="100%" fig-alt="Two panels. 1, the pilot listens to the ATIS and writes down runway 02, wind 040° at 10 kt, QNH 1018 and information Bravo. 2, the pilot changes to the Tower and makes a single call: “Jerez Tower, glider EC-DPE, 10 miles north, with information Bravo, request…”."}
 
 ## VOLMET: weather information for aircraft in flight
 
@@ -70,7 +70,7 @@ A glider's altimeter is a barometer: it needs a reference pressure in its window
 * **QNH** is the atmospheric pressure reduced to mean sea level. Set it on the altimeter and it will give you **your actual altitude** above sea level. It is the setting you use en route and to respect the vertical limits of airspace (CTR ceilings are given as QNH altitudes).
 * **QFE** is the pressure at aerodrome elevation. With QFE set, the altimeter reads **zero feet** on the ground: it shows height above the field, not altitude. It is hardly used in gliders any more, except for very local operations or aerobatics over the aerodrome. QNH is the reference setting in ATS communications (@fig-04-cap04-qnh-qfe).
 
-![The altimeter with QNH and with QFE set.](imagenes/04-cap04-qnh-qfe.png){#fig-04-cap04-qnh-qfe}
+![The altimeter with QNH and with QFE set.](imagenes/04-cap04-qnh-qfe.svg){#fig-04-cap04-qnh-qfe width="100%" fig-alt="Glider parked at an aerodrome 2,000 ft above mean sea level and two altimeters. With QNH 1013 hPa it reads 2,000 ft, the aerodrome elevation. With QFE 942 hPa it reads 0 ft, the height above the aerodrome."}
 
 ### Two kinds of wind: magnetic and true
 
@@ -79,7 +79,7 @@ When you work out your final glide or the crosswind component, you need to know 
 * **Wind given by radio (Tower / ATIS):** the wind direction for approach and take-off operations is given relative to **magnetic north** (“Wind 240 degrees, 15 knots” (*Viento 240 grados, 15 nudos*)). That makes sense: both the cockpit compass and the runway numbers use magnetic variation, so you can compare the runway direction with the wind directly, without corrections.
 * **Written wind (weather charts / METAR in text / VOLMET):** if you look up the wind on a weather website, on an upper-wind chart (GRIB) or in a METAR/TAF in text form (including the one broadcast by VOLMET), the direction is given relative to **true (geographic) north**. VOLMET rebroadcasts METARs, so its wind is also **true**, different from the operational wind the Tower gives you.
 
-![The difference between magnetic wind (radio) and true wind (charts)](imagenes/04-cap04-viento-mag-geo.png){#fig-04-cap04-viento-magnetico-geografico width="100%"}
+![The difference between magnetic wind (radio) and true wind (charts)](imagenes/04-cap04-viento-mag-geo.svg){#fig-04-cap04-viento-magnetico-geografico width="100%" fig-alt="Compass rose with true north (TN) and magnetic north (MN), separated by an exaggerated variation of 12° W. The same wind is measured in two ways. By radio, Tower and ATIS give it from magnetic north: 240°. In writing, METAR, VOLMET and charts give it from true north: 228°."}
 
 ### SIGMET and AIRMET
 

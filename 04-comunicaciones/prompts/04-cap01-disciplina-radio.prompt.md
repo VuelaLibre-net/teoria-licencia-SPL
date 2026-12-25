@@ -1,34 +1,53 @@
 ---
 schema: 1
-figura: 04-cap01-disciplina-radio.jpg
+figura: 04-cap01-disciplina-radio.svg
 tipo: diagrama-operativo
-estado: revisada
-fecha: "2026-12-13"
+estado: borrador
+fecha: '2026-12-25'
 herramienta:
-  nombre: "ilustración vectorial"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "cap01:59,105, cap03:133-135"
     licencia: "documentación oficial / contenido propio del manual"
 hallazgo: "TEC-05"
 revision:
-  persona: "Ramón"
-  fecha: "2026-12-13"
-master_editable: ""
+  persona: ''
+  fecha: ''
+master_editable: tools/figuras/04_comunicaciones.py
 ---
 
 # 04-cap01-disciplina-radio
 
 **Qué enseña.** Uso correcto del PTT (pulsar, contar uno, hablar, soltar y verificar que se apaga TX) y posición lateral del micrófono a ~1 cm de la comisura (`cap01` y `cap03`).
 
-**Estado.** Revisada y aceptada en ES (sin cambios relevantes necesarios) y sustituida en EN (Lote 2, #83 / #90); retirada la marca `.corregir`.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Los relojes van sin cifras y la
+radio sólo lleva los mandos VOL y SQL: en la lámina salían cifras repetidas y rótulos sin sentido.
+El indicador TX es naranja, como en la figura de la luz TX, y su explicación va fuera de la radio
+para llegar a 9 pt. Sigue en `borrador`: falta la revisión técnica final.
 
-## Qué falla en la figura original
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/04-cap01-disciplina-radio.svg` y lo produce
+`tools/figuras/modelos_04.py`. Los textos, los relojes, las pantallas y lo que tiene que ser exacto
+los pone `disciplina_radio()`, en `tools/figuras/04_comunicaciones.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/04_comunicaciones.py [--lang en] 04-cap01-disciplina-radio
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Qué fallaba antes de diciembre de 2026
 
 * Rótulos IA corruptos en la radio (`OPR/IMP SOL`, `PUSH SOL`, `SOL` en lugar de `SQL`).
 * Micrófono dibujado de frente a la boca en lugar de ligeramente ladeado en la comisura (`cap03:134`).
 
-## Prompt / Especificación
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -49,6 +68,6 @@ palabras como MOCKUP o ToDo, ni referencias a archivos. Deja espacio suficiente 
 que las etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 «1. Press PTT and count one», «2. Normal volume, mic to the side (~1 cm)», «3. Release PTT and check TX goes out».

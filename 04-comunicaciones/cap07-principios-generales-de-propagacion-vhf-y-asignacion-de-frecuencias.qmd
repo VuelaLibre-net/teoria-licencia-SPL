@@ -53,7 +53,7 @@ El **squelch** es un circuito electrónico que actúa como una puerta de ruido. 
 No subas el squelch más allá del punto donde cesa el ruido. Si lo dejas «al máximo», las señales débiles de planeadores lejanos o de un ATC distante no tendrán fuerza suficiente para abrir la puerta. Creerás que la frecuencia está en silencio cuando en realidad alguien te está llamando.
 :::
 
-![Bloqueo orográfico de la señal VHF y relé aéreo en línea recta.](imagenes/04-cap07-bloqueo-montana.jpg){#fig-04-cap07-bloqueo-montana}
+![Bloqueo orográfico de la señal VHF y relé aéreo en línea recta.](imagenes/04-cap07-bloqueo-montana.svg){#fig-04-cap07-bloqueo-montana width="100%" fig-alt="Corte del terreno con un valle, una sierra y una llanura. El enlace directo del planeador EC-DPE, en el valle, con la estación terrestre choca con la sierra y queda bloqueado. Una aeronave puente, por encima de la sierra, recibe la señal y la reenvía en dos tramos rectos con línea de vista."}
 
 ## Bloqueo en montaña y relé de radio (*relay*)
 

@@ -37,7 +37,7 @@ Tres cosas que no puedes olvidar:
 Un error fatal es iniciar un viraje (por ejemplo, de tramo base a final) confiando únicamente en que «nadie ha cantado posición por la radio». Asegúrate siempre visualmente de que la pista y la aproximación final están libres de tráfico antes de virar.
 :::
 
-![Escucha activa de la frecuencia antes de la llegada: las llamadas de otros tráficos (1, 2 y 3) permiten reconstruir la pista en uso, el viento y la densidad de tráfico.](imagenes/04-cap02-frecuencia-correcta.jpg){#fig-04-cap02-escucha-previa}
+![Escucha activa de la frecuencia antes de la llegada: las llamadas de otros tráficos (1, 2 y 3) permiten reconstruir la pista en uso, el viento y la densidad de tráfico.](imagenes/04-cap02-frecuencia-correcta.svg){#fig-04-cap02-escucha-previa width="100%" fig-alt="Desde la cabina, con la radio en 123.500 recibiendo, el piloto ve el aeródromo y oye tres llamadas: 1, un remolque despega de la pista 27; 2, el velero EC-ABC está en viento en cola izquierda; 3, el velero EC-JKL está en final, con viento de 260° y 10 kt. De ellas deduce la pista en uso, el viento, que confirma la manga, y la densidad de tráfico."}
 
 ### La frecuencia correcta y el momento adecuado
 
@@ -263,7 +263,7 @@ Cuando necesites cambiar de frecuencia, hay dos casos (@fig-04-cap02-cambio-frec
 
 ¿Y si vas a Marugán? Entonces pasarías a 123,500 MHz, como en el ejemplo de la figura. Antes de salir, comprueba el canal en la ficha del campo^[ENAIRE, Guía VFR, fichas de [Fuentemilanos (LEFM)](https://guiavfr.enaire.es/contenido_GuiaVFR/AD/LE_guiaVFR_LEFM.pdf) y [Air Marugán (LEIR)](https://guiavfr.enaire.es/contenido_GuiaVFR/AD/LE_guiaVFR_LEIR.pdf).].
 
-![Transición ordenada entre dependencias y frecuencias.](imagenes/04-cap02-cambio-frecuencia.jpg){#fig-04-cap02-cambio-frecuencia}
+![Transición ordenada entre dependencias y frecuencias.](imagenes/04-cap02-cambio-frecuencia.svg){#fig-04-cap02-cambio-frecuencia width="100%" fig-alt="Un planeador pasa del espacio aéreo controlado, sector de Ávila, al no controlado. Debajo, tres mensajes en orden. 1, el piloto avisa de que abandona el espacio aéreo controlado y solicita cambio de frecuencia. 2, el controlador le dice que cambie a la frecuencia de autoinformación 123,500. 3, el piloto colaciona: «Cambiando a 123,500, muchas gracias y buen día, EC-DPE»."}
 
 ### El transpondedor en ruta: código *squawk*
 

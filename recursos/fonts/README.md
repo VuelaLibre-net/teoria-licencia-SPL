@@ -40,10 +40,11 @@ Y el CI falla si Typst avisa de cualquier fuente ausente, no sólo de ésta.
 
 ## Roboto Condensed: sólo para dibujar figuras
 
-`RobotoCondensed-Regular.ttf` y `RobotoCondensed-Bold.ttf` rotulan las figuras de los libros 01, 02
-y 03 (`tools/figuras/01_derecho_aereo.py`, `02_factores_humanos.py` y `03_meteorologia.py`). Typst no las necesita y el CI no las
-instala: en los SVG el texto va convertido a trazos. No traen los signos «→» ni «≡»; la figura de
-señales de socorro y la carta SIGWX los toman de DejaVu Sans, que viene con matplotlib.
+`RobotoCondensed-Regular.ttf` y `RobotoCondensed-Bold.ttf` rotulan las figuras de los libros 01 a
+04 (`tools/figuras/01_derecho_aereo.py`, `02_factores_humanos.py`, `03_meteorologia.py` y
+`04_comunicaciones.py`). Typst no las necesita y el CI no las instala: en los SVG el texto va
+convertido a trazos. No traen los signos «→» ni «≡»; las figuras de señales de socorro y de viento
+magnético y geográfico, y la carta SIGWX, los toman de DejaVu Sans, que viene con matplotlib.
 
 ## Procedencia y licencia
 

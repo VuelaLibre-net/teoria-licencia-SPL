@@ -1,34 +1,52 @@
 ---
 schema: 1
-figura: 04-cap04-qnh-qfe.png
+figura: 04-cap04-qnh-qfe.svg
 tipo: diagrama-tecnico
-estado: sustituida
-fecha: "2026-12-13"
+estado: borrador
+fecha: '2026-12-25'
 herramienta:
-  nombre: "ilustración vectorial o matplotlib"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "cap04:45-50"
     licencia: "documentación oficial / contenido propio del manual"
 hallazgo: "TEC-05"
 revision:
-  persona: "Ramón"
-  fecha: "2026-12-13"
-master_editable: ""
+  persona: ''
+  fecha: ''
+master_editable: tools/figuras/04_comunicaciones.py
 ---
 
 # 04-cap04-qnh-qfe
 
 **Qué enseña.** Diferencia entre altímetro calado a QNH (indica elevación del campo en tierra y altitud AMSL en vuelo) y a QFE (indica 0 pies en tierra y altura sobre el campo) (`cap04`).
 
-**Estado.** Sustituida en ES y EN (Lote 2, #83 / #90); retirada la marca `.corregir`.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Las esferas las dibuja el código,
+con 50 divisiones y las agujas en su sitio: 2.000 ft con QNH y cero con QFE. Sigue en `borrador`:
+falta la revisión técnica final.
 
-## Qué falla en la figura original
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/04-cap04-qnh-qfe.svg` y lo produce
+`tools/figuras/modelos_04.py`. Los textos, los relojes, las pantallas y lo que tiene que ser exacto
+los pone `qnh_qfe()`, en `tools/figuras/04_comunicaciones.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/04_comunicaciones.py [--lang en] 04-cap04-qnh-qfe
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Qué fallaba antes de diciembre de 2026
 
 * Dibuja el avión en vuelo mientras el altímetro QFE rotula «AGUJA APUNTANDO A CERO».
 * Aguja corta del QFE apuntando al 6, mar y pista al mismo nivel horizontal, y falta la ventanilla Kollsman.
 
-## Prompt / Especificación
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -49,6 +67,6 @@ palabras como MOCKUP o ToDo, ni referencias a archivos. Deja espacio suficiente 
 que las etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 «Mean sea level (0 ft MSL)», «Aerodrome elevation: 2,000 ft», «QNH 1013 hPa → reads 2,000 ft (altitude AMSL)», «QFE 942 hPa → reads 0 ft on the ground (height AGL)».

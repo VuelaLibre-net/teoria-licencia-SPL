@@ -1,34 +1,51 @@
 ---
 schema: 1
-figura: 04-cap06-estructura-emergencia.jpg
+figura: 04-cap06-estructura-emergencia.svg
 tipo: diagrama-operativo
-estado: sustituida
-fecha: "2026-12-13"
+estado: borrador
+fecha: '2026-12-25'
 herramienta:
-  nombre: "ilustración vectorial"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "SERA.14095(b)(1)(ii) y (c)(1)(ii); cap06:39-52"
     licencia: "documentación oficial / contenido propio del manual"
 hallazgo: "TEC-05, NOR-11"
 revision:
-  persona: "Ramón"
-  fecha: "2026-12-13"
-master_editable: ""
+  persona: ''
+  fecha: ''
+master_editable: tools/figuras/04_comunicaciones.py
 ---
 
 # 04-cap06-estructura-emergencia
 
 **Qué enseña.** Secuencia oficial preferente de una llamada de socorro (MAYDAY ×3) o urgencia (PAN PAN ×3) conforme a `SERA.14095(b)(1)(ii)` (`cap06`).
 
-**Estado.** Sustituida en ES y EN (Lote 2, #83 / #90); retirada la marca `.corregir`.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismo orden, el de
+SERA.14095(b)(1)(ii). «Datos útiles» e «Información complementaria» se unen en «otra información
+útil». Sigue en `borrador`: falta la revisión técnica final.
 
-## Qué falla en la figura original
+## Procedencia actual
+
+Dibujada entera con matplotlib 3.10.9 por `estructura_emergencia()`, en
+`tools/figuras/04_comunicaciones.py`, con el aspecto de la lámina que hizo Ramón con el generador de
+imágenes de Google en diciembre de 2026.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/04_comunicaciones.py [--lang en] 04-cap06-estructura-emergencia
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Qué fallaba antes de diciembre de 2026
 
 * Usa anglicismos (`e.g.` tres veces) y la palabra inventada `Llamativo` en lugar de *Indicativo*.
 * Invierte el orden oficial SERA (pone posición antes que naturaleza e intenciones), omite `Personas a bordo (POB)` y dibuja flechas de retorno sin sentido.
 
-## Prompt / Especificación
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -49,6 +66,6 @@ palabras como MOCKUP o ToDo, ni referencias a archivos. Deja espacio suficiente 
 que las etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 «MAYDAY ×3 (Distress) / PAN PAN ×3 (Urgency)», «1. WHOM (ATS unit)», «2. WHO (Callsign & type)», «3. WHAT (Nature of condition)», «4. INTENTIONS (Pilot intentions & help)», «5. WHERE (Position, altitude/FL, heading)», «6. POB & OTHER (Persons on board & useful data)».
