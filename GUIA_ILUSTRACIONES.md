@@ -58,9 +58,9 @@ Las convenciones siguientes son fijas:
 - Un diagrama de maniobra incluye una indicación pequeña de palanca y pedales cuando
   la posición de mandos sea relevante para entenderla.
 
-Para rotulación de diagramas se usa Libertinus Sans, salvo en el libro 02, que lleva Roboto
-Condensed, la letra más cercana a la de sus láminas. Las dos están vendorizadas en
-`recursos/fonts/`. El texto debe medir al menos 9 pt **al tamaño final en PDF, es
+Para rotulación de diagramas se usa Libertinus Sans, salvo en los libros con el
+«Estilo pictográfico» (01 y 02), que llevan Roboto Condensed. Las dos están vendorizadas
+en `recursos/fonts/`. El texto debe medir al menos 9 pt **al tamaño final en PDF, es
 decir, después de aplicar el `width` de inserción**: un diagrama insertado al 90 %
 encoge su tipografía en la misma proporción, así que 9 pt en el máster no son 9 pt en
 la página. No se crea texto convertido a píxeles si puede conservarse como texto

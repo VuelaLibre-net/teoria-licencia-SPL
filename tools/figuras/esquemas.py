@@ -18,6 +18,16 @@ ESTRUCTURA = MARINO
 BLANCO = "#FFFFFF"       # interior de las cajas y blanco reglamentario
 
 
+def fijar_cuerpos(cuerpo, menor):
+    """Cambia los cuerpos por defecto de cajas, cotas y rótulos en este libro.
+
+    Los de `estilo.py` están medidos para Libertinus Sans; una letra más estrecha
+    admite más cuerpo en el mismo sitio.
+    """
+    global CUERPO, MENOR
+    CUERPO, MENOR = cuerpo, menor
+
+
 def lienzo_cajas(alto_relativo):
     """Lienzo de 100 unidades de ancho para diagramas de cajas.
 
@@ -54,12 +64,13 @@ def rotulo(ax, x, y, texto, ancho=None, **kw):
 
 
 def caja(ax, cx, cy, ancho, alto, texto, borde=ESTRUCTURA, relleno=BLANCO,
-         color_texto=TEXTO, tam=CUERPO, negrita=False, trazo=1.4, estilo="-",
+         color_texto=TEXTO, tam=None, negrita=False, trazo=1.4, estilo="-",
          titulo=None):
     """Caja de esquinas redondeadas centrada en (cx, cy), con su texto.
 
     Con `titulo`, una primera línea en negrita encima del texto.
     """
+    tam = tam or CUERPO
     ax.add_patch(mpatches.FancyBboxPatch(
         (cx - ancho / 2, cy - alto / 2), ancho, alto,
         boxstyle="round,pad=0,rounding_size=1.6",

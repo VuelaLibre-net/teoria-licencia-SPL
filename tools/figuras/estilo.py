@@ -6,10 +6,10 @@ fondo blanco y plano, estructura en azul navy, texto en gris, y la paleta
 técnica cerrada (sustentación, resistencia, peso, tracción, zona segura,
 atención).
 
-⚠️ La tipografía es **Libertinus Sans**, salvo en el libro 02, que lleva **Roboto
-Condensed**. Las dos se cargan desde `recursos/fonts/`. No se usa la instalada en el sistema: matplotlib, igual que
-Typst, cae a otra fuente en silencio si no la encuentra, y así el fallo sería
-invisible hasta ver el PDF publicado. `usar_estilo()` aborta si los ficheros no
+⚠️ La tipografía es **Libertinus Sans**, salvo en los libros 01 y 02, que
+llevan **Roboto Condensed**. Las dos se cargan desde `recursos/fonts/`. No se usa la
+instalada en el sistema: matplotlib, igual que Typst, cae a otra fuente en silencio
+si no la encuentra, y así el fallo sería invisible hasta ver el PDF publicado. `usar_estilo()` aborta si los ficheros no
 están donde deben.
 
 ⚠️ El tamaño mínimo de texto es 9 pt **al tamaño final impreso**. Como estas

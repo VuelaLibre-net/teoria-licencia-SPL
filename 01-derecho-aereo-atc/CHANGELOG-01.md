@@ -60,10 +60,10 @@ cap12 (mercancías peligrosas).
 
 ### Maqueta y producción
 
-* **Todos los capítulos, figuras** — los 27 diagramas del libro estrenan estilo, con fondo crema y
-  siluetas planas. Son vectoriales, así que se ven nítidos a cualquier tamaño y pesan menos. Cada
-  uno lleva un texto alternativo que lo describe para quien usa lector de pantalla. La placa
-  ignífuga y la carta de ENAIRE no cambian.
+* **Todos los capítulos, figuras** — los 27 diagramas del libro estrenan estilo, con fondo crema,
+  siluetas planas y letra Roboto Condensed. Son vectoriales, así que se ven nítidos a cualquier
+  tamaño y pesan menos. Cada uno lleva un texto alternativo que lo describe para quien usa lector
+  de pantalla. La placa ignífuga y la carta de ENAIRE no cambian.
 
 ## [1.0.0-rc.2] — 22 de diciembre de 2026
 

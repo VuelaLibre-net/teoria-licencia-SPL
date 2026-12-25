@@ -34,10 +34,10 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ### Layout and production
 
-* **All chapters, figures** — the book's 27 diagrams have a new style, with a cream background and
-  flat silhouettes. They are vector drawings, so they stay sharp at any size and weigh less. Each
-  one carries alternative text describing it for screen reader users. The fireproof plate and the
-  ENAIRE chart are unchanged.
+* **All chapters, figures** — the book's 27 diagrams have a new style, with a cream background,
+  flat silhouettes and Roboto Condensed lettering. They are vector drawings, so they stay sharp at
+  any size and weigh less. Each one carries alternative text describing it for screen reader users.
+  The fireproof plate and the ENAIRE chart are unchanged.
 
 ## [0.9.2] — 22 December 2026
 

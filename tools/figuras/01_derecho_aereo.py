@@ -31,6 +31,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import matplotlib.patches as mpatches
+import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.font_manager import FontProperties
 from matplotlib.path import Path as Trazo
@@ -38,9 +39,9 @@ from matplotlib.textpath import TextPath
 from matplotlib.transforms import Affine2D
 
 import piezas
-from esquemas import BLANCO, caja, codo, cota, flecha, lienzo_cajas, rotulo
+from esquemas import BLANCO, caja, codo, cota, fijar_cuerpos, flecha, lienzo_cajas, rotulo
 from estilo import (
-    ACERO, AZUL_CLARO, AZUL_PALIDO, CREMA, CUERPO, MARINO, MENOR,
+    ACERO, AZUL_CLARO, AZUL_PALIDO, CREMA, MARINO,
     NARANJA, NARANJA_TEXTO, PIZARRA, RESISTENCIA, TEXTO,
     VERDE_AZULADO, guardar_svg, lienzo, usar_estilo,
 )
@@ -48,6 +49,9 @@ from estilo import (
 # Este libro usa el tema pictográfico: crema de fondo y navy en la estructura.
 FONDO = CREMA
 ESTRUCTURA = MARINO
+FAMILIA = "Roboto Condensed"
+CUERPO, MENOR = 10.5, 9.5   # la letra es estrecha: cabe algo más de cuerpo que con Libertinus Sans
+fijar_cuerpos(CUERPO, MENOR)
 
 # Tonos de un solo color para escalas de gravedad o de validez: se oscurecen a
 # la vez que crece lo que miden, y siempre van con su rótulo escrito.
@@ -112,7 +116,7 @@ def regla_semicircular():
                 [r * np.sin(a), (r - largo) * np.sin(a)],
                 color=ESTRUCTURA, lw=1.2 if rumbo % 30 == 0 else 0.8, zorder=4)
         if rumbo % 30 == 0 and rumbo not in (90, 270):
-            ax.text(1.1 * r * np.cos(a), 1.1 * r * np.sin(a), f"{rumbo:03d}°",
+            ax.text(1.13 * r * np.cos(a), 1.1 * r * np.sin(a), f"{rumbo:03d}°",
                     ha="center", va="center", fontsize=MENOR, color=TEXTO, zorder=4)
 
     # Los cuatro puntos cardinales, por fuera de los grados.
@@ -126,7 +130,7 @@ def regla_semicircular():
     # La divisoria Este-Oeste, con el rumbo de cada lado: así se ve que 090° ya
     # es del sur y 270°, del norte.
     ax.plot([-1.32, 1.32], [0, 0], color=ESTRUCTURA, lw=2.0, zorder=5)
-    for x, arriba, abajo in ((1.12, "089°", "090°"), (-1.12, "270°", "269°")):
+    for x, arriba, abajo in ((1.14, "089°", "090°"), (-1.14, "270°", "269°")):
         ax.text(x, 0.06, arriba, ha="center", va="bottom", fontsize=MENOR,
                 color=TEXTO, fontweight="bold", zorder=5)
         ax.text(x, -0.06, abajo, ha="center", va="top", fontsize=MENOR,
@@ -362,7 +366,7 @@ def minimos_vmc():
     piezas.nube(ax, 26, 22.5, 3.2)
     piezas.nube(ax, 26, 4, 3.2)
     piezas.nube(ax, 45, 13.5, 3.0)
-    acota( (26, 15.6), (26, 19.6), mil_pies, dx=1.2, dy=0, ha="left", va="center")
+    acota( (26, 15.6), (26, 19.6), mil_pies, dx=1.2, dy=0.6, ha="left", va="center")
     acota( (26, 11.6), (26, 7.0), mil_pies, dx=1.2, dy=0, ha="left", va="center")
     acota( (32.5, 13), (41, 13), mil_quinientos)
     acota( (2, 13), (19.5, 13), t("Visibilidad 5 km", "Visibility 5 km"))
@@ -557,7 +561,7 @@ def manga_viento():
         rotulo(ax, xc, 8.4, conversion, 19, ha="center", va="top")
     rotulo(ax, 50, 1.2, t("Referencia orientativa: unos 3 kt por franja llena, no una norma",
                           "Rough guide: about 3 kt per filled band, not a rule"),
-           98, ha="center", style="italic")
+           98, ha="center")
     return guardar_svg(fig, destino("01-cap10-manga-viento.svg"))
 
 
@@ -609,9 +613,9 @@ def piramide_sucesos():
 
     ax.text(50, 3.2, t("Heinrich (1931), en accidentes laborales: por cada lesión grave, "
                        "29 leves y 300 sucesos sin lesión",
-                       "Heinrich (1931), on industrial accidents: for every serious injury, "
+                       "Heinrich (1931), on industrial accidents:\nfor every serious injury, "
                        "29 minor ones and 300 occurrences without injury"),
-            ha="center", va="center", fontsize=MENOR, color=TEXTO, style="italic")
+            ha="center", va="center", fontsize=MENOR, color=TEXTO)
     return guardar_svg(fig, destino("01-cap13-piramide-sucesos.svg"))
 
 
@@ -684,7 +688,7 @@ def recencia_requisitos():
          color_texto=VERDE_AZULADO, tam=CUERPO + 2, negrita=True, trazo=2.4)
     ax.text(1, 3, t("Planeadores; los TMG tienen su propia recencia (SFCL.160 b)).",
                     "Sailplanes; TMGs have their own recency rules (SFCL.160(b))."),
-            ha="left", va="center", fontsize=MENOR, color=TEXTO, style="italic")
+            ha="left", va="center", fontsize=MENOR, color=TEXTO)
     return guardar_svg(fig, destino("01-cap04-recencia-requisitos.svg"))
 
 
@@ -712,8 +716,8 @@ def fases_emergencia():
            "expected arrival time"),
          t("Se recaba información", "Information is gathered")),
         ("2", "ALERFA", t("Alerta", "Alert"), TONO_MEDIO, FONDO,
-         t("Siguen sin noticias; o no\naterriza 5 min después de\nlo previsto tras ser "
-           "autorizada;\no su eficiencia operativa\nestá afectada",
+         t("Siguen sin noticias; o no\naterriza 5 min después de\nlo previsto tras ser\n"
+           "autorizada; o su eficiencia\noperativa está afectada",
            "Still no news; or not landed\n5 min after the expected\ntime once cleared; or its\n"
            "operating efficiency\nis impaired"),
          t("Aumenta la preocupación", "Concern grows")),
@@ -807,9 +811,9 @@ def estructura_normativa_easa():
                                "specifications for\ncertifying aircraft\n(e.g. CS-22)"),
          estilo=(0, (4, 2)), titulo="CS")
     ax.text(39, 21.5, t("ayudan a cumplir los IR", "help you comply with the IR"),
-            ha="center", va="center", fontsize=MENOR, color=TEXTO, style="italic")
+            ha="center", va="center", fontsize=MENOR, color=TEXTO)
     ax.text(82, 21.5, t("certificación de diseño", "design certification"),
-            ha="center", va="center", fontsize=MENOR, color=TEXTO, style="italic")
+            ha="center", va="center", fontsize=MENOR, color=TEXTO)
     return guardar_svg(fig, destino("01-cap01-estructura-normativa-easa.svg"))
 
 
@@ -825,7 +829,7 @@ def ejemplo_notam():
     «cerrada» se abrevia CLSD (OACI, Doc 8400).
 
     ⚠️ El NOTAM va en DejaVu Sans Mono, la monoespaciada que trae matplotlib: así
-    se lee como un NOTAM impreso. Es la única excepción a Libertinus Sans, y no
+    se lee como un NOTAM impreso. Es la única excepción a Roboto Condensed, y no
     depende de las fuentes del sistema.
     """
     alto = 0.46
@@ -875,7 +879,7 @@ def certificado_aeronavegabilidad():
     alto = 0.78
     fig, ax = lienzo_cajas(alto)
     ax.set_ylim(-6, -6 + 100 * alto)
-    ancho_linea = 92
+    ancho_linea = 104
 
     def marco(x0, y0, x1, y1):
         ax.add_patch(mpatches.Rectangle((x0, y0), x1 - x0, y1 - y0, fill=False,
@@ -948,7 +952,7 @@ def certificado_aeronavegabilidad():
     ax.text(50, -2.5, t("El presente certificado de aeronavegabilidad deberá llevarse a bordo durante "
                         "todos los vuelos.",
                         "This Certificate of Airworthiness shall be carried on board during all flights."),
-            ha="center", va="center", fontsize=MENOR, color=TEXTO, style="italic")
+            ha="center", va="center", fontsize=MENOR, color=TEXTO)
 
     ax.text(50, 30, t("EJEMPLO", "EXAMPLE"), ha="center", va="center", fontsize=64,
             fontweight="bold", color=ESTRUCTURA, alpha=0.13, rotation=22, zorder=1)
@@ -1557,7 +1561,7 @@ def ubicacion_matricula():
     def marcas(x, y, altura):
         """«EC-ABC» con las mayúsculas de `altura` unidades, desde (x, y), que
         es su esquina inferior izquierda. Devuelve los límites de EC y de ABC."""
-        letra = FontProperties(family="Libertinus Sans", weight="bold")
+        letra = FontProperties(family=FAMILIA, weight="bold")
         ref = TextPath((0, 0), "E", size=10, prop=letra).get_extents().height
         cuerpo = 10 * altura / ref
         def ancho_de(cadena):
@@ -1744,7 +1748,7 @@ def alturas_minimas():
     bloque(11.6, 5.0, 9.6, ESTRUCTURA, 3)
     regla(24.0, 22.0, 14.1, suelo + 9.6, 11.0, "300 m (1.000 ft)" if IDIOMA == "es" else "300 m (1,000 ft)", "600 m")
     bloque(48.6, 4.6, 13.0, PIZARRA, 3, antena=2.4)
-    rotulo(ax, 52.4, suelo + 21.6, t("Más alto,\npero fuera\ndel radio:\nno cuenta", "Taller, but\noutside the\nradius: does\nnot count"), 16, ha="center")
+    rotulo(ax, 52.4, suelo + 21.6, t("Más alto,\npero fuera\ndel radio:\nno cuenta", "Taller, but\noutside the\nradius: not\ncounted"), 16, ha="center")
 
     xs = np.linspace(61, 100, 60)
     ys = suelo + 0.5 * np.sin((xs - 61) / 5.0)
@@ -1960,7 +1964,7 @@ def estructura_aip():
         ((48.5, 17.2), VERDE_AZULADO, t("ENR - En Ruta", "ENR - En-route")),
         ((46.5, 31.9), ESTRUCTURA, t("GEN - Generalidades", "GEN - General")),
     )
-    letra = FontProperties(family="Libertinus Sans", weight="bold")
+    letra = FontProperties(family=FAMILIA, weight="bold")
     for k, (f, color, texto) in enumerate(tomos):
         z = 2 + k * 3
         f = np.array(f)
@@ -2187,9 +2191,11 @@ def senales_socorro():
           t("Respuesta o\ncondición negativa", "Negative answer\nor condition"), ESTRUCTURA)
     senal(50, 33.5, 12, [[(-d, v), (0, 0), (d, v)], [(0, 0), (0, -v)]], t("Y – Sí / afirmativo", "Y – Yes / affirmative"),
           t("Respuesta o\ncondición afirmativa", "Affirmative answer\nor condition"), ESTRUCTURA)
-    senal(79.5, 33.5, 12, [[(-0.45, 0), (0.42, 0)], [(0.14, 0.26), (0.42, 0), (0.14, -0.26)]],
-          t("→ – Procedemos\nen esta dirección", "→ – Proceeding\nin this direction"),
-          t("Flecha indicando\nrumbo", "Arrow showing\nheading"), ESTRUCTURA)
+    # Roboto Condensed no trae el signo «→»: sólo ese sale de DejaVu Sans.
+    with plt.rc_context({"font.family": [FAMILIA, "DejaVu Sans"]}):
+        senal(79.5, 33.5, 12, [[(-0.45, 0), (0.42, 0)], [(0.14, 0.26), (0.42, 0), (0.14, -0.26)]],
+              t("→ – Procedemos\nen esta dirección", "→ – Proceeding\nin this direction"),
+              t("Flecha indicando\nrumbo", "Arrow showing\nheading"), ESTRUCTURA)
     return guardar_svg(fig, destino("01-cap11-senales-socorro.svg"))
 
 
@@ -2452,7 +2458,7 @@ def main(argv):
     if IDIOMA not in DESTINOS:
         raise SystemExit(f"Idioma desconocido «{IDIOMA}». Disponibles: {', '.join(DESTINOS)}")
     DESTINOS[IDIOMA].mkdir(parents=True, exist_ok=True)
-    usar_estilo(FONDO, ESTRUCTURA)
+    usar_estilo(FONDO, ESTRUCTURA, FAMILIA)
     for nombre in (argv or list(FIGURAS)):
         if nombre not in FIGURAS:
             raise SystemExit(f"No conozco «{nombre}». Disponibles: {', '.join(FIGURAS)}")
