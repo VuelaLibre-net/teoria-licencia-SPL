@@ -50,6 +50,7 @@ DIRECTORIOS_EN = [
     ("en/06-operational-procedures", 6),
     ("en/07-flight-performance-planning", 7),
     ("en/08-aircraft-general-knowledge", 8),
+    ("en/09-navigation", 9),
 ]
 
 HEADER_EN = """# Acknowledgements {.unnumbered}
