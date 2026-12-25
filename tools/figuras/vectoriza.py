@@ -15,6 +15,8 @@ El modelo se describe en un diccionario:
               un punto, hasta el contorno oscuro que las cierra
     lineas    colores del modelo que forman líneas finas: se admiten sin zona maciza
     orden     colores de salida que se pintan los últimos, encima de los demás
+    mediana   lado, en píxeles, del filtro que alisa el modelo antes de calcarlo: quita
+              líneas finas y motas de un paisaje recargado
 
 Las coordenadas son píxeles del modelo, con el origen arriba a la izquierda.
 """
@@ -25,7 +27,7 @@ from pathlib import Path
 
 import contourpy
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 
 AUMENTO = 3          # la clasificación se hace a este múltiplo de la resolución
 TOLERANCIA = 0.32    # desviación máxima de la curva, en píxeles del modelo
@@ -222,9 +224,11 @@ def _area(p):
 
 # --------------------------------------------------------------------------
 def vectoriza(origen, destino, paleta, borrar=(), pintar=(), inundar=(), lineas=(), orden=(),
-              minimo=MINIMO, tolerancia=TOLERANCIA):
+              minimo=MINIMO, tolerancia=TOLERANCIA, mediana=0):
     """Escribe en `destino` el SVG de manchas planas del modelo `origen`."""
     imagen = tapa(Image.open(origen).convert("RGB"), borrar, pintar, inundar)
+    if mediana:
+        imagen = imagen.filter(ImageFilter.MedianFilter(mediana))
     ancho, alto = imagen.size
     grande = imagen.resize((ancho * AUMENTO, alto * AUMENTO), Image.LANCZOS)
     entrada, salida = list(paleta), list(paleta.values())

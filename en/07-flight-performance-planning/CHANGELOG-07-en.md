@@ -13,6 +13,27 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
+**What to reread:** three figures: the annotated polar and the headwind polar (cap02) and the glide cone
+(cap05). The text of the chapters does not change.
+
+### Figures
+
+* **cap02, annotated polar** — the curve passes through the points the text reads: about 0.8 m/s at
+  95 km/h and **2 m/s at 140 km/h**. The figure showed about 1.7 m/s at 140 km/h.
+* **cap02, headwind polar** — the still-air tangent is added, so that the two speeds can be compared.
+  With a 40 km/h headwind, best glide speed goes from about **99 to about 113 km/h**; the figure showed
+  it at about 107. The vertical axis jumped from 5.5 to 6.5 m/s.
+* **cap05, glide cone** — a box notes that the height is greatly exaggerated: to scale, the cone would be
+  almost flat.
+
+### Layout and production
+
+* **All chapters with figures** — all 10 figures have a new style, with a cream background and flat
+  drawing. They are vector drawings, so they stay sharp at any size and weigh less.
+* **cap01, two-seater limits** — the labels are inside the graph, which is printed wider.
+* **cap01, loading envelope, and cap05, the three points** — labels crossed by a line have moved.
+* **cap02, ballast polar** — airspeed runs along the top, as in the other two polars.
+
 ## [0.9.1] — 22 December 2026
 
 **What to reread:** nothing; only figure labels and links change, not the text.

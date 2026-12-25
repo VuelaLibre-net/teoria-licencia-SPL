@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 07-cap04-fpl-casillas.png
+figura: 07-cap04-fpl-casillas.svg
 tipo: documento
 estado: borrador
-fecha: "2026-12-16"
+fecha: '2026-12-25'
 herramienta:
   nombre: matplotlib
-  version: "3.11.2"
+  version: 3.10.9
 fuentes:
   - referencia: "texto de cap04-plan-de-vuelo-icao.qmd, «Casillas clave para planeadores»; formulario de plan de vuelo (Doc 4444, apéndice 2)"
     licencia: misma que la obra
@@ -15,8 +15,8 @@ restricciones:
   - todos los valores coherentes con el texto del capítulo
   - sin datos personales reales
 revision:
-  persona:
-  fecha:
+  persona: ''
+  fecha: ''
 master_editable: tools/figuras/07_planificacion.py
 ---
 
@@ -24,7 +24,24 @@ master_editable: tools/figuras/07_planificacion.py
 
 **Qué enseña.** Un plan de vuelo OACI rellenado para un vuelo de distancia en planeador, con las casillas que explica el texto y la 19 completa. Texto en `cap04-plan-de-vuelo-icao.qmd`, «Casillas clave para planeadores».
 
-**Estado.** Rehecha por código el 16 de diciembre de 2026 (auditoría dic. 2026, TEC-03). Sustituye al esquema importado en el taller, al que le faltaban R/, S/, J/, D/ y N/, que explicaba E/ como autonomía de combustible y partía las casillas 13, 15 y 16. Queda en `borrador` hasta su revisión técnica.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismas casillas, mismos valores y
+mismas llamadas. Sólo cambia el estilo. Está en `borrador`: falta la revisión técnica final.
+
+## Procedencia actual
+
+Dibujada entera con matplotlib 3.10.9 por `fpl_casillas()`, en `tools/figuras/07_planificacion.py`,
+con el aspecto de una lámina que hizo Ramón con el generador de imágenes de Google en diciembre de
+2026. Las cifras salen del capítulo y están anotadas en el docstring de la función. Si el texto
+cambia un número, hay que cambiarlo ahí y regenerar: ningún guardián detecta la divergencia.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/07_planificacion.py [--lang en] 07-cap04-fpl-casillas
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
 
 ## El ejemplo
 
@@ -42,18 +59,6 @@ Tres valores no salen del texto y se calculan en el código:
 
 No lleva `DOF/` en la casilla 18: el texto no lo explica y sólo hace falta cuando el plan se presenta con más de 24 horas de antelación.
 
-## Cómo se genera
-
-No se ha usado ningún generador de imágenes. La dibuja `tools/figuras/07_planificacion.py` con matplotlib:
-
-```bash
-python3 tools/figuras/07_planificacion.py 07-cap04-fpl-casillas
-```
-
-Los puntos, la media, la hora de salida y la puesta de sol son constantes `FPL_*` al principio de la función; la EET y la autonomía se calculan a partir de ellas. Si el texto cambia un ejemplo, hay que cambiarlo allí y regenerar: no hay guardián que detecte la divergencia.
-
-El estilo —paleta, Libertinus Sans y mínimo de 9 pt al tamaño final— vive en `tools/figuras/estilo.py`.
-
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 Los rótulos van en los dos idiomas con `t()`; los valores del formulario son los mismos. Se genera con `--lang en`.

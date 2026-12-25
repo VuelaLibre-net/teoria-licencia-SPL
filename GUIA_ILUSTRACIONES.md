@@ -59,7 +59,7 @@ Las convenciones siguientes son fijas:
   la posición de mandos sea relevante para entenderla.
 
 Para rotulación de diagramas se usa Libertinus Sans, salvo en los libros con el
-«Estilo pictográfico» (01 a 06), que llevan Roboto Condensed. Las dos están vendorizadas
+«Estilo pictográfico» (01 a 07), que llevan Roboto Condensed. Las dos están vendorizadas
 en `recursos/fonts/`. El texto debe medir al menos 9 pt **al tamaño final en PDF, es
 decir, después de aplicar el `width` de inserción**: un diagrama insertado al 90 %
 encoge su tipografía en la misma proporción, así que 9 pt en el máster no son 9 pt en
@@ -72,8 +72,8 @@ o no se usa.
 
 ### Estilo pictográfico
 
-Los diagramas de los libros 01 a 06 siguen desde diciembre de 2026 un estilo propio: siluetas
-planas y rellenas sobre fondo crema. Los otros tres libros conservan la identidad anterior. Las
+Los diagramas de los libros 01 a 07 siguen desde diciembre de 2026 un estilo propio: siluetas
+planas y rellenas sobre fondo crema. Los otros dos libros conservan la identidad anterior. Las
 convenciones de trayectoria, viento y tamaño mínimo de texto son las mismas.
 
 | Elemento | Color |
@@ -116,7 +116,11 @@ convenciones de trayectoria, viento y tamaño mínimo de texto son las mismas.
   de modo que su actitud y su trayectoria formen el ángulo que dice el rótulo. En el viento cruzado,
   el código calcula la corrección de rumbo y la velocidad sobre el suelo. La foto de los fusibles,
   la página del manual y el anillo MacCready no se redibujan.
-- Un ángulo o una pendiente exagerados para que se vean se avisan en la figura.
+- El libro 07 también, con `modelos_07.py` y `07_planificacion.py`. Sólo se calcan el perfil del
+  planeador y el paisaje del cono de alcance; las gráficas y el plan de vuelo se dibujan enteros.
+  Un paisaje recargado se alisa antes de calcarlo con la opción `mediana` de `vectoriza.py`. La
+  polar con viento de cara es la misma que en el libro 05: si cambia una, se cambia la otra.
+- Un ángulo, una pendiente o una altura exagerados para que se vean se avisan en la figura.
 - Un error se marca con el marco y el número en rojo, no con un aspa que tape el dibujo.
 - Un reloj del panel en el que no caben cifras de 9 pt va sin ellas, sólo con marcas y aguja. La
   pantalla de una radio lleva una frecuencia que esté en el capítulo o el nombre de la dependencia
@@ -149,8 +153,8 @@ Su máster preferido es SVG editable; se exporta PNG solo si SVG no es viable pa
 destino. Usan la identidad gráfica anterior y etiquetas breves.
 
 El SVG se usa desde diciembre de 2026 en 27 figuras del libro 01, en las 15 del libro 02, en 23
-del libro 03, en 11 del libro 04, en las 16 del libro 05 y en 16 del libro 06, en las dos
-ediciones.
+del libro 03, en 11 del libro 04, en las 16 del libro 05, en 16 del libro 06 y en las 10 del
+libro 07, en las dos ediciones.
 Lo que hay que respetar para que funcione en todos los entregables:
 
 - El texto va convertido a trazados (`svg.fonttype: path`). Typst compone el SVG con
@@ -239,8 +243,8 @@ eso se ocupan los dos scripts.
 
 El peso normal de un SVG no supera 500 KB y el de una imagen raster no supera 2 MB.
 Una carta o documento muy detallado puede excederlo si la legibilidad lo requiere.
-Hoy lo superan seis figuras —`01-cap07-zonas-prd.png`, `06-cap03-el-anillo-maccready.png`,
-`07-cap05-cono-alcance.png`, `08-cap01-planeador.png`, `08-cap05-8-5-3-1-el-aerofreno.png` y
+Hoy lo superan cinco figuras —`01-cap07-zonas-prd.png`, `06-cap03-el-anillo-maccready.png`,
+`08-cap01-planeador.png`, `08-cap05-8-5-3-1-el-aerofreno.png` y
 `08-cap05-8-5-3-2-el-compensador-trim-tab-en-ingle.png`, entre 2,4 y 3,6 MB—, que se
 normalizan cuando se revisen.
 
@@ -295,7 +299,7 @@ añade salvo que su composición lo pida; si los lleva, se usa `width` relativo 
 de maqueta.
 
 `fig-alt` funciona en PDF, EPUB y paquete web: lo llevan las figuras SVG de los libros 01
-a 06. Las demás no se reescriben solo para añadirlo.
+a 07. Las demás no se reescriben solo para añadirlo.
 
 ## Prompts, fuentes editables y estados
 
