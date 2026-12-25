@@ -1,6 +1,6 @@
 ---
 origen: 05-principios-vuelo/cap03-estabilidad.qmd
-origen-commit: 19fb957
+origen-commit: 1498d7e
 ---
 
 # Stability
@@ -31,7 +31,7 @@ Depending on how those oscillations develop over time, the behaviour falls into 
 * **Neutral:** the oscillations keep the same amplitude, neither growing nor shrinking. The sailplane never returns exactly to equilibrium, but it does not get worse either.
 * **Divergent (negative):** the oscillations grow in amplitude with each cycle. A small disturbance turns into an ever-larger motion until control is lost.
 
-![Dynamic response of an aircraft: neutral, positive and negative oscillation](imagenes/05-cap03-estabilidad-dinamica.png){#fig-05-cap03-estabilidad-dinamica fig-alt="Three graphs of attitude against time after a disturbance: an oscillation that stays the same (neutral), one that dies away (positive) and one that grows with each cycle (negative)."}
+![Dynamic response of an aircraft: neutral, positive and negative oscillation](imagenes/05-cap03-estabilidad-dinamica.svg){#fig-05-cap03-estabilidad-dinamica width="100%" fig-alt="Three graphs of attitude against time after a disturbance: an oscillation that stays the same (neutral), one that dies away (positive) and one that grows with each cycle (negative)."}
 
 Three oscillation modes deserve special attention in a sailplane:
 
@@ -68,7 +68,7 @@ When a gust drops one wing (the left, say), the sailplane starts to slip sideway
 
 The position of the wing also matters. A high wing, with the fuselage hanging below it, provides an effect similar to dihedral on its own; a mid or low wing provides less and needs more dihedral to achieve the same lateral stability.
 
-![Positive dihedral: seen from the front, the wings form a very open “V”. The self-levelling effect, with the sailplane banked and slipping, is explained in the text.](imagenes/05-cap03-efecto-diedro.jpg){#fig-05-cap03-efecto-diedro fig-alt="Sailplane seen from the front with the wings angled upwards from the horizontal, forming an open V; the dihedral angle is marked."}
+![Positive dihedral: seen from the front, the wings form a very open “V”. The self-levelling effect, with the sailplane banked and slipping, is explained in the text.](imagenes/05-cap03-efecto-diedro.svg){#fig-05-cap03-efecto-diedro width="100%" fig-alt="Sailplane seen from the front with the wings angled upwards from the horizontal, forming an open V; the dihedral angle is marked."}
 
 ## Directional stability: weathercock stability
 
@@ -76,7 +76,7 @@ Directional stability keeps the sailplane flying aligned with the relative airfl
 
 The fin works exactly like a weathervane. Because it sits a long way behind the centre of gravity, any unwanted yaw exposes the side of the tail to the relative airflow. The air pressure on the fin produces a force that pushes the tail back, automatically aligning the sailplane's nose with its direction of travel (@fig-05-cap03-efecto-veleta).
 
-![Weathercock stability: the fin aligns the nose with the relative airflow.](imagenes/05-cap03-efecto-veleta.png){#fig-05-cap03-efecto-veleta fig-alt="Two plan views of a sailplane in flight. In the first, after a yaw, the relative airflow arrives obliquely and pushes the fin sideways; that force acts on an arm about the centre of gravity. In the second, the restoring moment has brought the nose back into the relative airflow."}
+![Weathercock stability: the fin aligns the nose with the relative airflow.](imagenes/05-cap03-efecto-veleta.svg){#fig-05-cap03-efecto-veleta width="100%" fig-alt="Two plan views of a sailplane in flight. In the first, after a yaw, the relative airflow arrives obliquely and pushes the fin sideways; that force acts on an arm about the centre of gravity. In the second, the restoring moment has brought the nose back into the relative airflow."}
 
 ::: {.postit}
 **Chapter summary: stability**

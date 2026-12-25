@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 05-cap01-efecto-suelo.jpg
+figura: 05-cap01-efecto-suelo.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-25'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "FAA, Glider Flying Handbook, FAA-H-8083-13B, 2024 (recursos/fuentes/faa/faa-h-8083-13b-glider-flying-handbook-2024.pdf), cap. 3, «Ground Effect», p. 3-5"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -19,20 +19,38 @@ restricciones:
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/05_principios_vuelo.py
 ---
 
 # 05-cap01-efecto-suelo
 
 **Qué enseña.** Cerca del suelo, a menos de una envergadura, el terreno limita el flujo descendente y los torbellinos de punta de ala, y la resistencia inducida baja. Texto en `cap01-aerodinamica-flujo-de-aire.qmd`, «El efecto suelo».
 
-**Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, TEC-01, hallazgo alto). Pendiente de rehacer en el lote de ilustraciones (issue #90).
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Sin matrícula, bandera ni modelo.
+Se quita «Amortiguación del aire», que el libro no usa, y la frase final, que repetía el pie. Una
+nota explica qué son h y b. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/05-cap01-efecto-suelo.svg` y lo produce
+`tools/figuras/modelos_05.py`. Los textos, las fuerzas, las cotas y lo que tiene que ser exacto los
+pone `efecto_suelo()`, en `tools/figuras/05_principios_vuelo.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/05_principios_vuelo.py [--lang en] 05-cap01-efecto-suelo
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 La figura actual entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada. Por su estilo, parece generada con IA.
 
-## Qué falla en la figura actual
+## Qué fallaba antes de diciembre de 2026
 
 * El planeador vuela hacia la derecha, pero las líneas de corriente que pasan bajo el fuselaje
   llevan la punta de flecha **hacia delante**. En el panel superior, además, las de la cola apuntan
@@ -46,14 +64,14 @@ La figura actual entró en la migración a Quarto del 15 de julio de 2026 sin pr
 * «AMORTIGUACIÓN DE AIRE» no es un término del texto.
 * Lleva matrícula y nombre de modelo inventados («EC-GLD», «AGUILA 15»).
 
-## Cómo rehacerla
+## Cómo se pidió rehacerla
 
 Conservar los dos paneles apilados con el mismo planeador visto de lado, sin perspectiva de las
 alas. Todas las líneas de corriente, de derecha a izquierda (el planeador vuela hacia la
 derecha). Cotar la altura sobre el suelo con la envergadura: arriba h > b; abajo h < b, con una
 nota de que el efecto crece por debajo de b/2.
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -77,7 +95,7 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 Panel superior «OUT OF GROUND EFFECT (h > b)», «Large wingtip vortices», «Strong downwash», «High induced drag». Panel inferior «IN GROUND EFFECT (h < b)», «Weakened vortices», «Reduced downwash», «Low induced drag», «Stronger below b/2». Nota «b = wingspan».
 

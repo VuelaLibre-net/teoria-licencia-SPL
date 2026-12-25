@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 05-cap03-efecto-diedro.jpg
+figura: 05-cap03-efecto-diedro.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-25'
 herramienta:
-  nombre: ""
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "FAA, Glider Flying Handbook, FAA-H-8083-13B, 2024 (recursos/fuentes/faa/faa-h-8083-13b-glider-flying-handbook-2024.pdf), cap. 3, figuras 3-13 «Lateral stability» y 3-14 «Dihedral angle»"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -14,36 +14,54 @@ restricciones:
   - si se añade el segundo panel, el ala baja recibe más ángulo de ataque al resbalar
   - el ángulo se acota con un arco, no con flechas verticales
 revision:
-  persona: ""
-  fecha: ""
-master_editable: ""
+  persona: ''
+  fecha: ''
+master_editable: tools/figuras/05_principios_vuelo.py
 ---
 
 # 05-cap03-efecto-diedro
 
 **Qué enseña.** El ángulo diedro y su efecto autonivelador. Texto en `cap03-estabilidad.qmd`, «Estabilidad lateral».
 
-**Estado.** Sin marca `.corregir`: la geometría es correcta y el pie se ajustó el 13 de diciembre de 2026 (auditoría dic. 2026, TEC-10) para no prometer el efecto autonivelador, que se explica en el texto. Mejora opcional para el lote de ilustraciones (issue #90).
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. El ángulo se acota con un arco
+entre la horizontal y el ala, no con flechas verticales. Sigue en `borrador`: falta la revisión
+técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/05-cap03-efecto-diedro.svg` y lo produce
+`tools/figuras/modelos_05.py`. Los textos, las fuerzas, las cotas y lo que tiene que ser exacto los
+pone `efecto_diedro()`, en `tools/figuras/05_principios_vuelo.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/05_principios_vuelo.py [--lang en] 05-cap03-efecto-diedro
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 La figura actual entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada. Recuerda a la figura 3-14 del GFH.
 
-## Qué falla en la figura actual
+## Qué fallaba antes de diciembre de 2026
 
 * Sólo muestra la geometría estática en vuelo nivelado, no el efecto: alabeo, resbale hacia el
   ala baja y más ángulo de ataque en esa ala.
 * El ángulo se señala con dos flechas verticales en las puntas, no con un arco entre la
   horizontal y el ala.
 
-## Cómo rehacerla
+## Cómo se pidió rehacerla
 
 Añadir un segundo panel a la derecha con el planeador alabeado unos 20°, una flecha de resbale
 hacia el ala baja y el viento relativo lateral que llega a las dos alas: el ala baja lo recibe con
 más ángulo de ataque y da más sustentación, y el par resultante nivela. En el primer panel, acotar
 el ángulo con un arco.
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL, a partir de la imagen adjunta.
@@ -67,6 +85,6 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 Panel izquierdo «Dihedral angle»; panel derecho «Sideslip», «Higher angle of attack: more lift», «Lower angle of attack», «Restoring moment».

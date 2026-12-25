@@ -44,6 +44,33 @@ rompe la compilación.
 
 ## [En curso]
 
+**Qué releer:** cuatro figuras: los vórtices de punta de ala (cap01), la polar con viento de cara
+(cap02), el hilo de lana (cap04) y la espiral con su pie (cap07). El texto de los capítulos no cambia.
+
+### Figuras
+
+* **cap01, vórtices de punta de ala** — en el intradós, el aire de alta presión va hacia las puntas;
+  iba hacia el fuselaje. La sustentación total es perpendicular al viento relativo medio.
+* **cap02, polar con viento de cara** — el eje de velocidad es regular; el tramo de 0 a 40 km/h
+  llevaba otro paso. La tangente en calma acompaña a la de viento de cara, para compararlas. El
+  punto de contacto está calculado.
+* **cap04, hilo de lana** — hay una sola bola y se mueve al lado contrario del hilo. La figura tenía
+  además otra siempre centrada.
+* **cap07, espiral** — las viñetas del error llevan un marco rojo en lugar de un aspa, y el pie lo
+  dice así.
+
+### Maqueta y producción
+
+* **Todos los capítulos** — las 16 figuras estrenan estilo, con fondo crema y dibujo plano. Son
+  vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos.
+* **cap01, efecto suelo** — se quitan la matrícula, el modelo y «amortiguación del aire», que el libro
+  no usa.
+* **cap02, curva polar** — mismos puntos, los que lee el ejercicio 2.1. Los rótulos van en horizontal.
+* **cap03, estabilidad dinámica** — un color por caso y los ejes rotulados.
+* **cap03, diedro** — el ángulo se acota con un arco desde la horizontal.
+* **cap04, guiñada adversa** — el texto alternativo describía un alabeo a la izquierda; el dibujo es a
+  la derecha.
+
 ## [1.0.0-rc.2] — 22 de diciembre de 2026
 
 **Qué releer:** en cap06, los pasos 1 y 2 de la salida de barrena y su resumen; en cap07, el

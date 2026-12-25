@@ -13,6 +13,34 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
+**What to reread:** four figures: the wingtip vortices (cap01), the polar with a headwind (cap02), the
+yaw string (cap04) and the spiral dive with its caption (cap07). The text of the chapters does not
+change.
+
+### Figures
+
+* **cap01, wingtip vortices** — on the lower surface, the high-pressure air flows towards the wingtips;
+  it was flowing towards the fuselage. Total lift is perpendicular to the mean relative airflow.
+* **cap02, polar with a headwind** — the speed axis is regular; the stretch from 0 to 40 km/h had a
+  different spacing. The still air tangent is drawn next to the headwind one, for comparison. The
+  point of contact is calculated.
+* **cap04, yaw string** — there is a single ball and it moves to the opposite side from the string.
+  The figure also had another one that was always centred.
+* **cap07, spiral dive** — the panels showing the error have a red frame instead of a cross, and the
+  caption says so.
+
+### Layout and production
+
+* **All chapters** — the 16 figures have a new style, with a cream background and flat drawing. They
+  are vector drawings, so they stay sharp at any size and weigh less.
+* **cap01, ground effect** — the registration, the sailplane model and “air cushioning”, a term the book
+  does not use, are gone.
+* **cap02, polar curve** — same points, the ones exercise 2.1 reads. The labels are horizontal.
+* **cap03, dynamic stability** — one colour per case, and the axes are labelled.
+* **cap03, dihedral** — the angle is marked with an arc from the horizontal.
+* **cap04, adverse yaw** — the alternative text described a roll to the left; the drawing shows a roll to
+  the right.
+
 ## [0.9.2] — 22 December 2026
 
 ### Figures

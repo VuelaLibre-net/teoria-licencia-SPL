@@ -1,6 +1,6 @@
 ---
 origen: 05-principios-vuelo/cap02-mecanica-de-vuelo.qmd
-origen-commit: 19fb957
+origen-commit: 1498d7e
 ---
 
 # Flight mechanics
@@ -26,7 +26,7 @@ The polar curve is your sailplane's performance ID card. It shows the relationsh
 * **Minimum sink speed (V~min\ sink~):** at the top of the curve (the point closest to zero on the Y axis). At this speed you lose the least height per unit of time, so it is the speed that keeps you in the air longest. It is your reference when turning steeply in the core of a thermal or when holding.
 * **Best glide speed (V~best\ glide~, also called the speed for best L/D):** found by drawing a tangent from the origin (0,0) to touch the curve. It gives the best ratio of distance covered to height lost. It is the speed for clean glides between thermals and for covering the greatest possible distance over the ground.
 
-![The speed polar of a sailplane: 1 stall; 2 maximum time in the air; 3 maximum distance.](imagenes/05-cap02-curva-polar.jpg){#fig-05-cap02-curva-polar fig-alt="Polar curve of a sailplane: speed on the horizontal axis and rate of sink on the vertical one. It marks three points: the stall speed, the minimum sink speed at the top of the curve and the best glide speed, where the tangent drawn from the origin touches it."}
+![The speed polar of a sailplane: 1 stall; 2 maximum time in the air; 3 maximum distance.](imagenes/05-cap02-curva-polar.svg){#fig-05-cap02-curva-polar width="100%" fig-alt="Polar curve of a sailplane: speed on the horizontal axis and rate of sink on the vertical one. It marks three points: the stall speed, the minimum sink speed at the top of the curve and the best glide speed, where the tangent drawn from the origin touches it."}
 
 ## Efficiency and glide ratio (L/D)
 
@@ -36,7 +36,7 @@ In real air, the figures in the manual are only theory: wind and moving air mass
 
 * **Headwind:** into wind, your progress over the ground falls even if you hold the same airspeed. Fly faster than V~best\ glide~: as a rule of thumb, add 50% of the headwind component to your cruising speed (@fig-05-cap02-curva-polar-viento-de-cara).
 
-![The speed polar of a sailplane with a headwind.](imagenes/05-cap02-curva-polar-viento-de-cara.png){#fig-05-cap02-curva-polar-viento-de-cara fig-alt="Polar curve with the starting point of the tangent moved to the right by as many kilometres per hour as the headwind. The new tangent touches the curve at a higher speed than in still air."}
+![The speed polar of a sailplane with a headwind.](imagenes/05-cap02-curva-polar-viento-de-cara.svg){#fig-05-cap02-curva-polar-viento-de-cara width="100%" fig-alt="Polar curve with two tangents. The dashed one starts at the origin and touches the curve at the best glide in still air. The solid one starts at 40 km/h, the speed of the headwind, and touches the curve at a higher speed."}
 
 * **Tailwind:** with the wind behind you, the ground passes faster than the polar suggests. You can fly a little slower than the still-air V~best\ glide~, but never below V~min\ sink~. It is not a large adjustment; the margin above the stall always comes first.
 * **Sinking air:** when you fly through a descending air mass, your actual rate of sink increases by the same amount. The best speed to fly rises above V~best\ glide~: fly faster to get out of that area as soon as possible and limit the height you lose in it.
@@ -72,7 +72,7 @@ $$n = \frac{1}{\cos\varphi}$$
 
 At 60° of bank, the structure (and the pilot) bears 2 g: the wing has to produce twice as much lift. At 75° the load reaches almost 4 g (@fig-05-cap02-factor-de-carga-alabeo). The formula holds for a steady turn: if you bank to 60° without pulling on the stick, you do not reach 2 g, because the nose drops and the sailplane speeds up; and a sharp pull with less bank can exceed it.
 
-![Load factor as a function of bank angle in a steady coordinated turn, with the increase in stall speed at each point.](imagenes/05-cap02-factor-de-carga-alabeo.png){#fig-05-cap02-factor-de-carga-alabeo fig-alt="Graph of load factor against bank angle. The curve starts at 1 g at 0 degrees, passes through 1.15 g at 30, 1.41 g at 45, 2 g at 60 and 3.86 g at 75, and shoots up towards a vertical asymptote at 90 degrees. Each point shows how much the stall speed rises: 7, 19, 41 and 97 per cent."}
+![Load factor as a function of bank angle in a steady coordinated turn, with the increase in stall speed at each point.](imagenes/05-cap02-factor-de-carga-alabeo.svg){#fig-05-cap02-factor-de-carga-alabeo width="100%" fig-alt="Graph of load factor against bank angle. The curve starts at 1 g at 0 degrees, passes through 1.15 g at 30, 1.41 g at 45, 2 g at 60 and 3.86 g at 75, and shoots up towards a vertical asymptote at 90 degrees. Each point shows how much the stall speed rises: 7, 19, 41 and 97 per cent."}
 
 The horizontal component of lift also sets the **turn radius**:
 
