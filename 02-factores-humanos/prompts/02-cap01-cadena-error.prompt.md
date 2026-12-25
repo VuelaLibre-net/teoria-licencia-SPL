@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 02-cap01-cadena-error.jpg
+figura: 02-cap01-cadena-error.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-25'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "OACI, Doc 9683, § 2.4.3 (fallos activos y latentes)"
     licencia: "cita y referencia"
@@ -17,7 +17,7 @@ restricciones:
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/02_factores_humanos.py
 ---
 
 # 02-cap01-cadena-error
@@ -27,12 +27,27 @@ un eslabón —la lista de chequeo descubre el fallo y el piloto rechaza el vuel
 accidente. Texto en `cap01-factores-humanos-conceptos-basicos.qmd`, sección «Prevención y
 mitigación del error».
 
-**Estado.** Sustituida el 9 de octubre de 2026 (issue #60) por una versión generada con el encargo
-de esta ficha. La auditoría de diciembre de 2026 (COH-01) encontró un error en esa versión, y desde
-el 13 de diciembre de 2026 vuelve a llevar la clase `.corregir` y la nota *(CORREGIR: …)* en el
-pie, en las dos ediciones. La rehace Ramón con el prompt de abajo, ya corregido.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Conserva el aspa de fallo en la
+comprobación de los pernos, que resolvió COH-01. Los ejemplos van debajo de los eslabones para que
+se lean a 9 pt. Sigue en `borrador`: falta la revisión técnica final.
 
-## Qué falla en la figura actual (auditoría de diciembre de 2026, COH-01)
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/02-cap01-cadena-error.svg` y lo produce
+`tools/figuras/modelos_02.py`. Los textos, cajas, escalas y agujas los pone `cadena_error()`, en
+`tools/figuras/02_factores_humanos.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/02_factores_humanos.py [--lang en] 02-cap01-cadena-error
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Qué fallaba en la versión de octubre de 2026 (auditoría de diciembre de 2026, COH-01)
 
 * En la lista de chequeo, el renglón «Pernos de las alas asegurados» lleva una **casilla con un
   visto verde**, que significa comprobación superada. Contradice el error activo que la figura
@@ -40,7 +55,7 @@ pie, en las dos ediciones. La rehace Ramón con el prompt de abajo, ya corregido
   comprobación **no** se supera. Debe llevar una marca de fallo: un aspa roja (#CC0000) o la
   casilla vacía con el aviso «¡Sin asegurar!».
 
-## Procedencia
+## Procedencia de la versión anterior
 
 Generada con ChatGPT (chatgpt.com) el 09-10-2026 con el prompt de esta ficha, sin retoques
 posteriores. La figura anterior no tenía la procedencia documentada.
@@ -54,7 +69,7 @@ posteriores. La figura anterior no tenía la procedencia documentada.
   repetido, «Consígnas»).
 * Los eslabones «Siguiente paso» y «Fallo inminente» no dicen nada que el alumno pueda reconocer.
 
-## Prompt para rehacerla
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -80,7 +95,7 @@ Entrega una composición apaisada, con espacio suficiente para que las etiquetas
 lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 `en/02-human-performance/imagenes/` lleva desde el 20 de octubre de 2026 la figura española con los
 textos traducidos al inglés, editada con ChatGPT a partir de ella (issue #60); la traducción sigue

@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 02-cap03-memoria-tipos.jpg
+figura: 02-cap03-memoria-tipos.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-10-09"
+fecha: '2026-12-25'
 herramienta:
-  nombre: "ChatGPT (chatgpt.com)"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Elaboración propia a partir del texto del capítulo"
     licencia: "misma que la obra"
@@ -17,7 +17,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: tools/figuras/02_factores_humanos.py
 ---
 
 # 02-cap03-memoria-tipos
@@ -26,11 +26,26 @@ master_editable: ""
 largo plazo, y la división de esta en declarativa y procedimental. Texto en
 `cap03-psicologia-aeronautica-basica.qmd`.
 
-**Estado.** Rehecha el 9 de octubre de 2026 (issue #60) con el encargo de abajo, que recoge las tres
-observaciones de la revisión técnica. Vuelve a `borrador`: falta la revisión técnica de la figura
-nueva y su versión inglesa, que sigue siendo la anterior.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismo recorrido y mismos datos
+que el texto del capítulo. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/02-cap03-memoria-tipos.svg` y lo produce
+`tools/figuras/modelos_02.py`. Los textos, cajas, escalas y agujas los pone `tipos_memoria()`, en
+`tools/figuras/02_factores_humanos.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/02_factores_humanos.py [--lang en] 02-cap03-memoria-tipos
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 Generada con ChatGPT (chatgpt.com) el 09-10-2026 con el prompt de esta ficha, sin retoques
 posteriores. La figura anterior no tenía la procedencia documentada.
@@ -42,7 +57,7 @@ posteriores. La figura anterior no tenía la procedencia documentada.
 * «Amarrarse los zapatos»: en el español de España, «atarse».
 * El rótulo «Información» aparece dos veces a la entrada.
 
-## Prompt usado
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -68,7 +83,7 @@ Entrega una composición apaisada, con espacio suficiente para que las etiquetas
 lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 `en/02-human-performance/imagenes/` lleva desde el 20 de octubre de 2026 la figura española con los
 textos traducidos al inglés, editada con ChatGPT a partir de ella (issue #60); la traducción sigue

@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 02-cap02-curva-estres.png
+figura: 02-cap02-curva-estres.svg
 tipo: grafico-cualitativo
 estado: borrador
-fecha: "2026-10-20"
+fecha: '2026-12-25'
 herramienta:
-  nombre: "ChatGPT (chatgpt.com)"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Yerkes, R. M. y Dodson, J. D. (1908). «The relation of strength of stimulus to rapidity of habit-formation». *Journal of Comparative Neurology and Psychology*, 18, 459-482"
     licencia: "cita y referencia"
@@ -17,7 +17,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: tools/figuras/02_factores_humanos.py
 ---
 
 # 02-cap02-curva-estres
@@ -27,12 +27,26 @@ activación da un piloto apático, demasiada uno bloqueado, y el máximo está e
 Texto en `cap02-fisiologia-aeronautica-basica-y-mantenimiento-de-salud.qmd`, «Estrés fisiológico y
 sus efectos», que separa este marco del síndrome general de adaptación de Selye.
 
-**Estado.** Sustituida el 9 de octubre de 2026 (issue #60) por una versión generada con el encargo
-de esta ficha, no dibujada por código; en la edición española se quitan la clase `.corregir` y la
-nota del pie. Vuelve a `borrador`: falta la revisión técnica de la figura nueva. La versión
-inglesa está traducida del todo desde el 20 de noviembre de 2026.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismas tres zonas y mismos
+rótulos. Es una curva cualitativa, sin escala. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/02-cap02-curva-estres.svg` y lo produce
+`tools/figuras/modelos_02.py`. Los textos, cajas, escalas y agujas los pone `curva_estres()`, en
+`tools/figuras/02_factores_humanos.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/02_factores_humanos.py [--lang en] 02-cap02-curva-estres
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 Generada con ChatGPT (chatgpt.com) el 09-10-2026 y regenerada el 20-10-2026 con el prompt de esta
 ficha, sin retoques posteriores. La figura anterior no tenía la procedencia documentada.
@@ -45,7 +59,7 @@ ficha, sin retoques posteriores. La figura anterior no tenía la procedencia doc
 * El eje horizontal se llama «Nivel de Estrés»; el pie y el texto hablan de nivel de activación.
 * El degradado arcoíris es decorativo, y el color es la única señal de las zonas.
 
-## Cómo rehacerla
+## Cómo se rehízo la versión anterior
 
 Mejor por código, como las figuras de los libros 07 y 09 (`tools/figuras/`), aunque no lleve
 cifras: la curva es cualitativa, sin escala, y lo que importa es que los tres rótulos caigan en su
@@ -75,7 +89,7 @@ Entrega una composición apaisada, con espacio suficiente para que las etiquetas
 lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 `en/02-human-performance/imagenes/` lleva desde el 20 de octubre de 2026 la figura española con los
 textos traducidos al inglés, editada con ChatGPT a partir de ella (issue #60); la traducción sigue

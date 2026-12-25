@@ -1,6 +1,6 @@
 ---
 origen: 02-factores-humanos/cap02-fisiologia-aeronautica-basica-y-mantenimiento-de-salud.qmd
-origen-commit: c2c77a3
+origen-commit: 8262ca1
 ---
 
 # Basic aviation physiology and health maintenance
@@ -27,7 +27,7 @@ You must not exercise the privileges of your licence —or, as a student, fly so
 
 To check yourself systematically before you get into the cockpit, the FAA promotes a personal checklist with the mnemonic **IMSAFE** (“I am safe”). It matters as much as the pre-flight inspection of the glider (@fig-02-cap02-imsafe-checklist):
 
-![The pilot's self-assessment before flight.](imagenes/02-cap02-imsafe.jpg){#fig-02-cap02-imsafe-checklist}
+![The pilot's self-assessment before flight.](imagenes/02-cap02-imsafe.svg){#fig-02-cap02-imsafe-checklist width="100%" fig-alt="Checklist with six boxes. I, illness: am I free of illness and symptoms? M, medication: am I free of the effects of medicines? S, stress: am I free of worries that could distract me? A, alcohol: has it been at least 8 h since my last drink? F, fatigue: am I rested and alert? E, eating: have I eaten and drunk enough? If any answer is no, do not fly."}
 
 * **I - *Illness*:** Do you have any symptoms right now? Even a cold can get worse with the pressure changes in flight (dysbarism), and it wears down your attention. Do not fly with a fever or a viral infection.
 * **M - *Medication*:** Are you taking any medicine, prescription or not? Many over-the-counter drugs, such as antihistamines for allergies, cause drowsiness and impair cognitive and motor performance.
@@ -75,7 +75,7 @@ To scan the sky effectively, use the clock method (@fig-02-cap02-escaneo-visual)
 
 A clear blue sky, with no clouds or terrain, has another trap: with nothing to focus on, the resting eye focuses a few metres ahead of the cockpit, and a distant glider goes unnoticed even when it is in your field of view. This is **empty-field myopia** (*empty-field myopia*). Before each round of scanning, focus on a distant point —a cloud, a mountain, the horizon—. And remember that, when you look up from the panel, the eye takes 1 or 2 seconds to refocus at a distance (FAA, AC 90-48E).
 
-![The scan cycle: look outside, attitude and instruments](imagenes/02-cap02-escaneo-visual.jpg){#fig-02-cap02-escaneo-visual}
+![The scan cycle: look outside, attitude and instruments](imagenes/02-cap02-escaneo-visual.svg){#fig-02-cap02-escaneo-visual width="100%" fig-alt="On the left, a glider seen from above inside a clock face, with the nose at 12. The lookout covers five sectors: it starts behind on the left, continues across the front and ends behind on the right; you also look above. On the right, a cycle of three steps: look outside, attitude and instruments."}
 
 ::: {.callout-note title="Airmanship"}
 Before starting a turn, clear the sector you are turning into first: ahead, above and below, and as far back as you can see. Then also take a look at the opposite side and behind, where traffic can close in from the blind spot. Only then bank.
@@ -120,7 +120,7 @@ Our senses evolved for moving over the ground in two dimensions under constant g
 * **Vestibular illusions:** A long, steady turn in a thermal can fool the semicircular canals into sensing that the glider is level or barely turning (an illusion of stability). Conversely, severe turbulence can make you pull sharply on the stick when the glider is actually in a normal attitude. (@fig-02-cap02-ilusiones-opticas)
 * **Visual illusions:** A sloping approach perspective, a lack of texture on the ground (snow, water) or a runway much wider or narrower than usual can distort your estimate of height over the threshold.
 
-![Vestibular illusion in a prolonged turn: the pilot believes the glider is level while the attitude indicator shows the bank](imagenes/02-cap02-ilusiones-opticas.png){#fig-02-cap02-ilusiones-opticas}
+![Vestibular illusion in a prolonged turn: the pilot believes the glider is level while the attitude indicator shows the bank](imagenes/02-cap02-ilusiones-opticas.svg){#fig-02-cap02-ilusiones-opticas width="100%" fig-alt="A glider seen from the front, banked in a left turn above cloud. A thought bubble shows what the pilot believes: that the glider is level. Beside it, the attitude indicator shows the actual bank."}
 
 ::: {.callout-warning title="Safety"}
 In a glider, the defence against spatial disorientation is **never to lose the outside visual reference**. The SPL does not allow you to fly in cloud: that needs the cloud flying rating^[[SFCL.215](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=en).] and a sailplane with the instruments Part-SAO requires for it^[[SAO.IDE.105](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=en).], and most school and club gliders have no artificial horizon. In visual flight (VFR), do not get so close to a cloud base or to fog that you lose the horizon.
@@ -146,7 +146,7 @@ A typical case: the pilot is circling steadily in a thermal and looks down to pr
 Motion sickness can affect even seasoned pilots, especially after a spell without flying or in severe turbulence. There is nothing to be ashamed of. Accept it, and always keep sick bags within reach.
 :::
 
-![Fixing your eyes on the outside horizon prevents motion sickness.](imagenes/02-cap02-cinetosis-fijacion.jpg){#fig-02-cap02-cinetosis-fijacion}
+![Fixing your eyes on the outside horizon prevents motion sickness.](imagenes/02-cap02-cinetosis-fijacion.svg){#fig-02-cap02-cinetosis-fijacion width="100%" fig-alt="Two cockpit scenes. Correct: the pilot keeps looking at a distant point on the horizon. Avoid, crossed out: the pilot has the head down over the screen."}
 
 To prevent and manage airsickness, make these habits second nature (@fig-02-cap02-cinetosis-fijacion):
 
@@ -191,7 +191,7 @@ Stress in the cockpit is not always the enemy. Some tension (the feeling just be
 
 Two frameworks help here, and they describe different things. The first, the **Yerkes-Dodson curve**, relates arousal to performance. It has the shape of an inverted U: too little tension gives you an apathetic pilot and too much a pilot who freezes, with the peak in the middle (@fig-02-cap02-curva-estres).
 
-![Arousal and pilot performance (the Yerkes-Dodson curve).](imagenes/02-cap02-curva-estres.png){#fig-02-cap02-curva-estres}
+![Arousal and pilot performance (the Yerkes-Dodson curve).](imagenes/02-cap02-curva-estres.svg){#fig-02-cap02-curva-estres width="100%" fig-alt="Bell-shaped curve of performance against level of arousal. With under-arousal (apathy, distraction) performance is low; with optimal arousal (alertness) it reaches its maximum; with over-arousal (anxiety, panic) it falls again."}
 
 The second, Hans Selye's **General Adaptation Syndrome**, describes how the body responds when tension goes on for a long time, in three stages:
 

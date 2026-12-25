@@ -38,6 +38,7 @@ from matplotlib.textpath import TextPath
 from matplotlib.transforms import Affine2D
 
 import piezas
+from esquemas import BLANCO, caja, codo, cota, flecha, lienzo_cajas, rotulo
 from estilo import (
     ACERO, AZUL_CLARO, AZUL_PALIDO, CREMA, CUERPO, MARINO, MENOR,
     NARANJA, NARANJA_TEXTO, PIZARRA, RESISTENCIA, TEXTO,
@@ -54,7 +55,6 @@ TONO_CLARO = AZUL_CLARO
 TONO_MEDIO = ACERO
 BANDA = AZUL_PALIDO      # fondo de notas y bandas al pie
 SUELO = AZUL_PALIDO      # el terreno sobre el que se pintan las señales
-BLANCO = "#FFFFFF"       # interior de las cajas y blanco reglamentario
 
 RAIZ = Path(__file__).resolve().parent.parent.parent
 DESTINOS = {
@@ -73,96 +73,9 @@ def destino(nombre):
     return DESTINOS[IDIOMA] / nombre
 
 
-def rotulo(ax, x, y, texto, ancho=None, **kw):
-    """Texto que aborta si no cabe en `ancho` unidades del lienzo.
-
-    Los rótulos ingleses miden distinto que los españoles y un texto que invade
-    la caja de al lado no da ningún aviso: aquí se mide al dibujarlo.
-    """
-    kw = {"ha": "left", "va": "center", "fontsize": MENOR, "color": TEXTO,
-          "linespacing": 1.2, "zorder": 8, **kw}
-    marca = ax.text(x, y, texto, **kw)
-    if ancho is not None:
-        medida = marca.get_window_extent(ax.figure.canvas.get_renderer())
-        real = medida.transformed(ax.transData.inverted()).width
-        if real > ancho:
-            raise SystemExit(f"[{IDIOMA}] «{texto}» mide {real:.1f} y caben {ancho:.1f}")
-    return marca
-
-
 # --------------------------------------------------------------------------
 # Piezas comunes de los diagramas de cajas
 # --------------------------------------------------------------------------
-def caja(ax, cx, cy, ancho, alto, texto, borde=ESTRUCTURA, relleno=BLANCO,
-         color_texto=TEXTO, tam=CUERPO, negrita=False, trazo=1.4, estilo="-",
-         titulo=None):
-    """Caja de esquinas redondeadas centrada en (cx, cy), con su texto.
-
-    Con `titulo`, una primera línea en negrita encima del texto.
-    """
-    ax.add_patch(mpatches.FancyBboxPatch(
-        (cx - ancho / 2, cy - alto / 2), ancho, alto,
-        boxstyle="round,pad=0,rounding_size=1.6",
-        facecolor=relleno, edgecolor=borde, lw=trazo, ls=estilo, zorder=2))
-    if titulo:
-        # Un renglón, en unidades del lienzo: 100 unidades son el ancho del dibujo.
-        renglon = tam * 1.25 * 100 / (72 * ax.figure.get_figwidth())
-        ax.text(cx, cy + renglon * (texto.count("\n") + 1) / 2, titulo, ha="center",
-                va="center", fontsize=tam, color=color_texto, fontweight="bold", zorder=3)
-        cy -= renglon / 2
-    ax.text(cx, cy, texto, ha="center", va="center", fontsize=tam,
-            color=color_texto, fontweight="bold" if negrita else "normal",
-            linespacing=1.25, zorder=3)
-
-
-def flecha(ax, origen, fin, color=ESTRUCTURA, etiqueta=None, lado="left",
-           desplazamiento=(1.2, 0)):
-    """Flecha recta con punta clara y, si hace falta, su rótulo («Sí», «No»)."""
-    ax.annotate("", xy=fin, xytext=origen, zorder=1,
-                arrowprops=dict(arrowstyle="-|>,head_length=0.55,head_width=0.3",
-                                color=color, lw=1.6, shrinkA=0, shrinkB=0))
-    if etiqueta:
-        mx, my = (origen[0] + fin[0]) / 2, (origen[1] + fin[1]) / 2
-        dx, dy = desplazamiento
-        ax.text(mx + dx, my + dy, etiqueta, ha=lado, va="center", fontsize=MENOR,
-                color=NARANJA_TEXTO if color == NARANJA else color,
-                fontweight="bold", zorder=3)
-
-
-def codo(ax, puntos, color=ESTRUCTURA):
-    """Línea quebrada que acaba en flecha: para conectores que doblan."""
-    xs, ys = zip(*puntos[:-1])
-    ax.plot(xs, ys, color=color, lw=1.6, solid_capstyle="butt", zorder=1)
-    flecha(ax, puntos[-2], puntos[-1], color=color)
-
-
-def cota(ax, p1, p2, texto, dx=0, dy=1.2, ha="center", va="bottom", color=ESTRUCTURA):
-    """Cota con flecha en los dos extremos y su valor."""
-    ax.annotate("", xy=p2, xytext=p1, zorder=4,
-                arrowprops=dict(arrowstyle="<|-|>,head_length=0.45,head_width=0.22",
-                                color=color, lw=1.3, shrinkA=0, shrinkB=0))
-    mx, my = (p1[0] + p2[0]) / 2, (p1[1] + p2[1]) / 2
-    ax.text(mx + dx, my + dy, texto, ha=ha, va=va, fontsize=MENOR, color=TEXTO, zorder=5)
-
-
-def lienzo_cajas(alto_relativo):
-    """Lienzo de 100 unidades de ancho para diagramas de cajas.
-
-    Las coordenadas van de 0 a 100 en horizontal y de 0 a 100·alto_relativo en
-    vertical, así que una unidad mide lo mismo en los dos ejes y las cajas no se
-    deforman al cambiar la proporción del lienzo.
-
-    ⚠️ Los ejes ocupan el lienzo entero. Con los márgenes por defecto de
-    matplotlib se quedan en el 77 % del ancho: las cajas encogen con ellos, pero
-    el texto, que se mide en puntos, no, y se sale de las cajas.
-    """
-    fig, ax = lienzo(alto_relativo)
-    fig.subplots_adjust(left=0, right=1, bottom=0, top=1)
-    ax.set_xlim(0, 100)
-    ax.set_ylim(0, 100 * alto_relativo)
-    return fig, ax
-
-
 # --------------------------------------------------------------------------
 # cap06 — La regla semicircular española
 # --------------------------------------------------------------------------

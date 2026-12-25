@@ -51,7 +51,7 @@ Uno de los primeros síntomas, y el más peligroso, suele ser la **euforia**: el
 La euforia es el síntoma más traicionero de la hipoxia: el piloto no sospecha que está en peligro. Si notas visión borrosa, hormigueo en las extremidades, euforia injustificada o dolor de cabeza tras un ascenso rápido a gran altitud, da por hecho que es hipoxia. Lleva al máximo el aporte de oxígeno de tu equipo e inicia el descenso de inmediato.
 :::
 
-![Cianosis: coloración azulada en extremidades por falta de oxígeno.](imagenes/02-cap04-cianosis.jpg){#fig-02-cap04-cianosis}
+![Cianosis: coloración azulada en extremidades por falta de oxígeno.](imagenes/02-cap04-cianosis.svg){#fig-02-cap04-cianosis width="100%" fig-alt="Dibujo esquemático de la cara y la mano de un piloto. Los labios y las uñas se ven azulados por falta de oxígeno."}
 
 ### Tiempo útil de conciencia (*Time of Useful Consciousness*, TUC)
 
@@ -59,7 +59,7 @@ El TUC es el intervalo que transcurre desde que se interrumpe el suministro de o
 
 Los valores de referencia de la FAA son: a 20.000 ft, 30 minutos o más; a 22.000 ft, de 5 a 10 minutos; a 25.000 ft, de 3 a 5 minutos; a 28.000 ft, de 2½ a 3 minutos; a 30.000 ft, de 1 a 2 minutos, y a 35.000 ft, de 30 a 60 segundos (@fig-02-cap04-hipoxia-tiempo-conciencia). Son valores medios: varían mucho de una persona a otra y se acortan con el esfuerzo físico, y otras tablas, como la de la OACI, dan cifras algo menores.
 
-![Tiempo útil de conciencia (*Time of Useful Consciousness*) según la altitud, con los valores de la FAA. Los dos ejes están a escala; el del tiempo es logarítmico.](imagenes/02-cap04-hipoxia-tiempo-conciencia.png){#fig-02-cap04-hipoxia-tiempo-conciencia width="100%"}
+![Tiempo útil de conciencia (*Time of Useful Consciousness*) según la altitud, con los valores de la FAA. Los dos ejes están a escala; el del tiempo es logarítmico.](imagenes/02-cap04-hipoxia-tiempo-conciencia.svg){#fig-02-cap04-hipoxia-tiempo-conciencia width="100%" fig-alt="Gráfico del tiempo útil de conciencia. A 20.000 ft, 30 minutos o más; a 22.000, de 5 a 10; a 25.000, de 3 a 5; a 28.000, de 2½ a 3; a 30.000, de 1 a 2 minutos; y a 35.000, de 30 a 60 segundos. Una flecha marca que bajar de 7.000 a 3.000 m a 5 m/s lleva unos 13,3 minutos. Una línea a 10.000 ft indica desde dónde se usa oxígeno por defecto."}
 
 Un descenso desde 7.000 m hasta 3.000 m a 5 m/s de tasa de descenso tarda más de 13 minutos, tiempo con frecuencia superior al TUC disponible a esa altitud. Iniciar el descenso sin oxígeno puede ser demasiado tarde.
 
@@ -163,7 +163,7 @@ Antes de cada vuelo en altitud, revisa visualmente la botella, las conexiones y 
 
 El pulsioxímetro es un dispositivo no invasivo que mide la saturación de oxígeno en sangre (SpO~2~) y la frecuencia cardíaca en tiempo real (@fig-02-cap04-pulsioximetro). Es una ayuda muy útil para detectar la hipoxia antes de que los síntomas sean evidentes para el propio piloto, pero no un sustituto de la atención a los síntomas. Tiene límites importantes: con **monóxido de carbono** marca valores normales aunque haya hipoxia, porque confunde la hemoglobina ocupada por el CO con la saturada de oxígeno; y con los dedos fríos, el movimiento o el sol directo da lecturas bajas o inestables. Ante síntomas, actúa aunque la lectura sea buena.
 
-![Pulsioxímetro de dedo mostrando lectura de saturación de oxígeno y frecuencia cardíaca.](imagenes/02-cap04-pulsioximetro.jpg){#fig-02-cap04-pulsioximetro}
+![Pulsioxímetro de dedo mostrando lectura de saturación de oxígeno y frecuencia cardíaca.](imagenes/02-cap04-pulsioximetro.svg){#fig-02-cap04-pulsioximetro width="100%" fig-alt="Pulsioxímetro en forma de pinza colocado en el dedo índice. La pantalla marca una saturación de oxígeno, SpO₂, del 97 % y un pulso de 72 latidos por minuto."}
 
 Llévalo a mano desde el despegue, sujeto donde no estorbe a la palanca, los aerofrenos, el compensador ni la suelta, y póntelo para comprobar la saturación a intervalos regulares, al cambiar de nivel en onda y ante cualquier duda. Una pinza en el dedo durante horas estorba al pilotar, y el movimiento y la presión sobre el mando alteran la lectura. En onda, puedes fijarlo con velcro en la cabina o usar un guante adaptado que permita ponértelo y leerlo sin quitarte el equipo de frío.
 

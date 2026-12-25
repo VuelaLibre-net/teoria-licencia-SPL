@@ -1,6 +1,6 @@
-# Libertinus Sans 7.040
+# Fuentes vendorizadas: Libertinus Sans 7.040 y Roboto Condensed 2.138
 
-Estos tres `.otf` están aquí porque **Typst no los trae y el runner del CI no los tiene**.
+Los tres `LibertinusSans-*.otf` están aquí porque **Typst no los trae y el runner del CI no los tiene**.
 
 Typst 0.15 empotra cuatro fuentes: DejaVu Sans Mono, Libertinus **Serif**, New Computer Modern y New
 Computer Modern Math. Libertinus **Sans** no está entre ellas. Compruébalo:
@@ -38,6 +38,12 @@ pdffonts build/pdf/01-*.pdf | grep LibertinusSans   # tres líneas: Regular, Bol
 
 Y el CI falla si Typst avisa de cualquier fuente ausente, no sólo de ésta.
 
+## Roboto Condensed: sólo para dibujar figuras
+
+`RobotoCondensed-Regular.ttf` y `RobotoCondensed-Bold.ttf` rotulan las figuras del libro 02
+(`tools/figuras/02_factores_humanos.py`). Typst no las necesita y el CI no las instala: en los SVG el
+texto va convertido a trazos.
+
 ## Procedencia y licencia
 
 - **Libertinus 7.040**, de <https://github.com/alerque/libertinus>.
@@ -45,3 +51,5 @@ Y el CI falla si Typst avisa de cualquier fuente ausente, no sólo de ésta.
   exige. Copyright © 2012-2021 The Libertinus Project Authors.
 - `OFL.txt` es el del tag `v7.040`, no el de `master`: el de master declara 2012-2024 y no
   correspondería a estos ficheros.
+- **Roboto Condensed 2.138** (2017), de <https://github.com/googlefonts/roboto>, con licencia **Apache
+  2.0**, cuyo texto está en `LICENSE-Roboto.txt`.

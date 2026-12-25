@@ -1,6 +1,6 @@
 ---
 origen: 02-factores-humanos/cap01-factores-humanos-conceptos-basicos.qmd
-origen-commit: b1f1123
+origen-commit: 8262ca1
 ---
 
 # Human factors: basic concepts
@@ -53,7 +53,7 @@ Gliding does not happen in a vacuum: the pilot is always interacting with their 
 * **Liveware (L, other people):** The people you deal with during the flight, such as your instructor, the ground crew, controllers or other pilots.
 * **Liveware (L, the central self):** You, the pilot-in-command (**Pilot in Command**). It refers to your physical and cognitive abilities, your level of training and experience, and your state of fatigue or stress.
 
-![The SHELL model of human factors](imagenes/02-cap01-modelo-shell.png){#fig-02-cap01-modelo-shell}
+![The SHELL model of human factors](imagenes/02-cap01-modelo-shell.svg){#fig-02-cap01-modelo-shell width="100%" fig-alt="Five jigsaw pieces in a cross. In the centre, L, Liveware, the pilot. Fitting into it: above, S, Software (procedures, checklists, rules); on the left, H, Hardware (the glider and its instruments); on the right, E, Environment (the surroundings); and below, another L, Liveware (other people). The four joints with the pilot are marked as interfaces that need attention."}
 
 Safety depends on where your “central self” meets the other blocks. When the pieces do not fit (say the **Liveware-Environment** interface is poor because radio interference makes communication difficult), human error gets its opening.
 
@@ -63,7 +63,7 @@ According to James Reason, human error occurs when a **planned** sequence of phy
 
 James Reason illustrated this process with the **Swiss cheese model**: each layer of the safety system (training, procedures, checklists, supervision) acts as a barrier with holes in it. When the holes in every layer line up, the accident happens (@fig-02-cap01-queso-suizo).
 
-![James Reason's Swiss cheese model.](imagenes/02-cap01-queso-suizo.png){#fig-02-cap01-queso-suizo}
+![James Reason's Swiss cheese model.](imagenes/02-cap01-queso-suizo.svg){#fig-02-cap01-queso-suizo width="100%" fig-alt="Four slices of cheese with holes: training, procedures, checklists and supervision. Below each one, an example of a failure. One hazard arrow passes through aligned holes in all four and ends in an accident or incident. Another crosses the first two and is stopped at the third by a barrier that works."}
 
 Pilot failures fall into two categories, depending on intent:
 
@@ -85,7 +85,7 @@ Accidents rarely have a single cause. Most come from a series of wrong decisions
 
 The practical lesson is that **breaking a single link in the chain is enough to prevent the accident**. A conservative decision, an extra check, or saying no to the flight when you have real doubts: any one of them stops the chain before it gets anywhere.
 
-![Breaking one link in the error chain saves the flight.](imagenes/02-cap01-cadena-error.jpg){#fig-02-cap01-cadena-error}
+![Breaking one link in the error chain saves the flight.](imagenes/02-cap01-cadena-error.svg){#fig-02-cap01-cadena-error width="100%" fig-alt="Chain of links: latent error, incomplete rigging instructions; preconditions, fatigue, haste and anxiety; poor decision, rushed rigging; and active error, main pin not secured. Pliers cut this last link, and the accident link is left separate and faded. Below, the checklist catches that the wing pins are not secured and the flight is rejected."}
 
 ::: {.callout-tip title="Golden rule"}
 **Breaking a single link saves the flight.** At any sign that the error chain has started (deteriorating weather, an unresolved defect, high fatigue), take the most conservative option available. Nothing else within your reach works as well.
@@ -117,7 +117,7 @@ When the drive to reach a goal (beating a personal best, winning a competition) 
 
 The practical conclusion: the lower levels —physiological and safety needs— must be met before you pursue higher goals, and no achievement justifies sacrificing them (@fig-02-cap01-piramide-maslow).
 
-![Maslow's pyramid applied to a glider pilot.](imagenes/02-cap01-piramide-maslow.png){#fig-02-cap01-piramide-maslow}
+![Maslow's pyramid applied to a glider pilot.](imagenes/02-cap01-piramide-maslow.svg){#fig-02-cap01-piramide-maslow width="100%" fig-alt="Pyramid with five levels, from base to top. 1, physiological: hydration, food, rest, health and temperature. 2, safety: feeling safe, physical integrity and stability. 3, belonging: the club, teamwork and the gliding community. 4, esteem: flying skill, achievements and respect from fellow pilots. 5, self-actualisation: mastery of flight, wave and cross-country flights."}
 
 ::: {.postit}
 **Chapter summary: basic concepts of human factors**

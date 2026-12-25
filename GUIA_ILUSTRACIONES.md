@@ -58,7 +58,8 @@ Las convenciones siguientes son fijas:
 - Un diagrama de maniobra incluye una indicación pequeña de palanca y pedales cuando
   la posición de mandos sea relevante para entenderla.
 
-Para rotulación de diagramas se usa Libertinus Sans, que está vendorizada en
+Para rotulación de diagramas se usa Libertinus Sans, salvo en el libro 02, que lleva Roboto
+Condensed, la letra más cercana a la de sus láminas. Las dos están vendorizadas en
 `recursos/fonts/`. El texto debe medir al menos 9 pt **al tamaño final en PDF, es
 decir, después de aplicar el `width` de inserción**: un diagrama insertado al 90 %
 encoge su tipografía en la misma proporción, así que 9 pt en el máster no son 9 pt en
@@ -69,11 +70,11 @@ vectorial.
 otra en silencio (ver `CLAUDE.md`). Una fuente nueva se vendoriza en `recursos/fonts/`
 o no se usa.
 
-### Estilo pictográfico (libro 01)
+### Estilo pictográfico
 
-Los diagramas del libro 01 siguen desde diciembre de 2026 un estilo propio: siluetas planas y
-rellenas sobre fondo crema. Los otros ocho libros conservan la identidad anterior. Las
-convenciones de trayectoria, viento, tipografía y tamaño mínimo de texto son las mismas.
+Los diagramas de los libros 01 y 02 siguen desde diciembre de 2026 un estilo propio: siluetas
+planas y rellenas sobre fondo crema. Los otros siete libros conservan la identidad anterior. Las
+convenciones de trayectoria, viento y tamaño mínimo de texto son las mismas.
 
 | Elemento | Color |
 | --- | --- |
@@ -88,10 +89,35 @@ convenciones de trayectoria, viento, tipografía y tamaño mínimo de texto son 
 - El naranja `#E75D03` tiene un contraste de 3,2:1 sobre el crema: no se usa en texto pequeño.
 - **El color reglamentario manda sobre la paleta**: señales de aeródromo, etiquetas de
   mercancías peligrosas, banderas y mangas llevan el suyo.
-- Se dibujan por código en `tools/figuras/01_derecho_aereo.py`, con las siluetas de
-  `tools/figuras/piezas.py` y `guardar_svg()` de `tools/figuras/estilo.py`. Las dos ediciones
-  salen del mismo script.
-- Una figura nueva se enseña con `--salida DIR` antes de escribirla en `imagenes/`.
+- Lo mismo vale para el color real de las cosas: el queso es amarillo, y en la cianosis sólo
+  los labios y las uñas son azules.
+- Las personas son esquemáticas y sin rasgos reconocibles. Un síntoma se dibuja; nunca se
+  imita la foto de un caso real.
+- Las dos ediciones salen del mismo script, con cada rótulo escrito como `t(español, inglés)`.
+  Las cajas, flechas y rótulos están en `esquemas.py`; la paleta y `guardar_svg()`, en
+  `estilo.py`.
+- El libro 01 se dibuja entero por código en `tools/figuras/01_derecho_aereo.py`, con las
+  siluetas de `piezas.py`.
+- El libro 02 parte de una lámina aprobada para cada figura. `modelos_02.py` calca su dibujo, sin
+  textos, con `vectoriza.py` y lo deja en `tools/figuras/arte/`. `02_factores_humanos.py` pone
+  encima los rótulos, las escalas y las agujas. La gráfica del tiempo útil de conciencia no se
+  calca: se dibuja con sus datos.
+
+Para pasar otro libro a este estilo:
+
+1. Se separan los documentos reales —fotografías, placas, cartas y capturas—, que no se
+   redibujan. El resto se rehace como vector.
+   Si hay lámina aprobada, el SVG es fiel a ella y sólo se aparta para corregir un error.
+   Del calco se borran siempre los textos, las cifras y las escalas, que los pone el código:
+   calcados heredarían las erratas y no tendrían versión inglesa. También se borra y se
+   redibuja cualquier detalle técnicamente falso.
+2. Cada rótulo y cada cifra se contrasta con el capítulo y su fuente, no con la figura vieja. La
+   función lleva en su comentario de dónde sale lo que dibuja.
+3. Se dibuja en los dos idiomas. `rotulo(..., ancho=)` detiene el script si un texto no cabe.
+4. Se genera con `--salida DIR` y se revisa junto a la figura actual antes de escribir en
+   `imagenes/`.
+5. Si se toca `piezas.py`, `esquemas.py` o `estilo.py`, se regeneran los libros que ya usan el
+   estilo y se comprueba que sus SVG no cambian.
 
 ## Tipos de figura
 
@@ -101,7 +127,8 @@ Explican geometría, flujos, procedimientos, instrumentos o relaciones cualitati
 Su máster preferido es SVG editable; se exporta PNG solo si SVG no es viable para el
 destino. Usan la identidad gráfica anterior y etiquetas breves.
 
-El SVG se usa desde diciembre de 2026 en 27 figuras del libro 01, en las dos ediciones.
+El SVG se usa desde diciembre de 2026 en 27 figuras del libro 01 y en las 15 del libro 02, en las
+dos ediciones.
 Lo que hay que respetar para que funcione en todos los entregables:
 
 - El texto va convertido a trazados (`svg.fonttype: path`). Typst compone el SVG con
@@ -238,14 +265,14 @@ marcadas, con `filters:` (`path: _extensions/orange-book-es/figura-corregir.lua`
 `at: post-quarto`); sin esa línea, la clase no hace nada. Al sustituir la figura se
 quitan la clase y la nota.
 
-Las 143 figuras actuales se insertan **sin `width` ni `fig-align`** y se maquetan bien
-con el valor por omisión. Una figura nueva no los añade salvo que su composición lo
-pida; si los lleva, se usa `width` relativo (`70%`, `90%` o `100%`) y
+Las figuras raster se insertan **sin `width` ni `fig-align`** y se maquetan bien con el valor
+por omisión; las dibujadas por código llevan `width="100%"`. Una figura raster nueva no los
+añade salvo que su composición lo pida; si los lleva, se usa `width` relativo (`70%`, `90%` o `100%`) y
 `fig-align="center"`. Fijar uno solo por costumbre deja la colección con dos criterios
 de maqueta.
 
-`fig-alt` funciona en PDF, EPUB y paquete web: lo llevan las figuras SVG del libro 01. Las
-demás no se reescriben solo para añadirlo.
+`fig-alt` funciona en PDF, EPUB y paquete web: lo llevan las figuras SVG de los libros 01 y
+02. Las demás no se reescriben solo para añadirlo.
 
 ## Prompts, fuentes editables y estados
 
