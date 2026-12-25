@@ -13,10 +13,32 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
-**What to reread:** nothing; the bibliography gains three entries and the text does not change.
+**What to reread:** how to recognise an L'Hotellier connector that is not properly closed (cap07, the
+paragraph and its figure), the undercarriage sheet (cap03) and the electrical system (cap12).
+
+### Content
+
+* **cap07, L'Hotellier connectors** — the text says what to look for: when the ball has gone fully in, **the
+  piston shows beside it**. In a connector that is not properly closed the ball looks in place, but the
+  piston does not show and the sleeve has stayed up.
+
+### Figures
+
+* **cap03, undercarriage** — the tailwheel of the bottom sailplane is a **breakaway tailwheel**; the figure
+  called it “frangible”. The front skid of the classic sailplane is labelled “Nose skid”.
+* **cap12, electrical system** — the negative terminal of the battery is drawn to earth, and the screens
+  show no frequencies or altitudes.
+* **cap06, total energy variometer** — the instruments are labelled with their full names and the dial has
+  a scale of 0, ±5 and ±10 m/s.
+* **cap06, FLARM** — the dials on the panel have no figures; those in the photo made no sense.
 
 ### Layout and production
 
+* **All chapters with figures** — all 21 figures have a new style, with a cream background and flat
+  drawing, including those that were photos. They are vector drawings, so they stay sharp at any size, and
+  together they weigh much less.
+* **cap01, cap05, cap09 and cap14** — seven small figures are printed wider.
+* **cap08, documents, and cap09, maintenance cycle** — recomposed, without a title and with larger lettering.
 * **Bibliography** — added the three emergency parachute manuals the Spanish edition already listed:
   SPEKON RE-5L, SPEKON RE-5L series 5+ and Softie.
 

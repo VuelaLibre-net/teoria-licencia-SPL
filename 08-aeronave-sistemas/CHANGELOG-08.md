@@ -40,6 +40,33 @@ rompe la compilación.
 
 ## [En curso]
 
+**Qué releer:** cómo se reconoce un conector L'Hotellier mal cerrado (cap07, el párrafo y su figura),
+la lámina del tren (cap03) y el esquema eléctrico (cap12).
+
+### Contenido
+
+* **cap07, conectores L'Hotellier** — el texto dice en qué fijarse: si la rótula ha entrado del todo, **el
+  pistón asoma junto a ella**. En el conector mal cerrado la rótula parece en su sitio, pero el pistón no
+  asoma y el manguito se ha quedado arriba.
+
+### Figuras
+
+* **cap03, tren** — la rueda de cola del velero de abajo es una **rueda de cola de giro libre**; la figura
+  la llamaba «fusible». El patín delantero del planeador clásico se rotula «Patín de morro».
+* **cap12, sistema eléctrico** — se dibuja el borne negativo de la batería a masa y las pantallas van sin
+  frecuencias ni altitudes.
+* **cap06, variómetro de energía total** — los instrumentos llevan su nombre en español y la esfera, una
+  escala de 0, ±5 y ±10 m/s.
+* **cap06, FLARM** — los relojes del panel van sin cifras; las de la foto no tenían sentido.
+
+### Maqueta y producción
+
+* **Todos los capítulos con figuras** — las 21 figuras estrenan estilo, con fondo crema y dibujo plano.
+  También las que eran fotos. Son vectoriales, así que se ven nítidas a cualquier tamaño, y en conjunto
+  pesan mucho menos.
+* **cap01, cap05, cap09 y cap14** — siete figuras pequeñas se imprimen más anchas.
+* **cap08, documentos, y cap09, ciclo de mantenimiento** — recompuestas, sin título y con letra mayor.
+
 ## [1.0.0-rc.2] — 22 de diciembre de 2026
 
 **Qué releer:** nada; sólo cambian enlaces, no el texto.
