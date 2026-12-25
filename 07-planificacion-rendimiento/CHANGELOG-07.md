@@ -44,10 +44,17 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.2] — 22 de diciembre de 2026
+
+### Reimpresión del 25 de diciembre de 2026
+
+Unifica el estilo de las ilustraciones y corrige las que tenían errores. La versión no cambia; la
+fecha del libro, sí.
+
 **Qué releer:** tres figuras: la polar anotada y la polar con viento de cara (cap02) y el cono de
 alcance (cap05). El texto de los capítulos no cambia.
 
-### Figuras
+#### Figuras
 
 * **cap02, polar anotada** — la curva pasa por los puntos que lee el texto: unos 0,8 m/s a 95 km/h y
   **2 m/s a 140 km/h**. La figura marcaba unos 1,7 m/s a 140 km/h.
@@ -57,7 +64,7 @@ alcance (cap05). El texto de los capítulos no cambia.
 * **cap05, cono de alcance** — un recuadro avisa de que la altura está muy exagerada: a escala, el cono
   sería casi plano.
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **Todos los capítulos con figuras** — las 10 figuras estrenan estilo, con fondo blanco y dibujo plano.
   Son vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos.
@@ -65,11 +72,11 @@ alcance (cap05). El texto de los capítulos no cambia.
 * **cap01, envolvente, y cap05, los tres puntos** — se recolocan los rótulos que cruzaba una línea.
 * **cap02, polar con lastre** — la velocidad va arriba, como en las otras dos polares.
 
-## [1.0.0-rc.2] — 22 de diciembre de 2026
+### Primera impresión, del 22 de diciembre de 2026
 
 **Qué releer:** nada; sólo cambian enlaces, no el texto.
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **Todos los capítulos y apéndice del syllabus** — las citas de las 23 notas al pie enlazan a
   la fuente oficial: la CS-22 y las Easy Access Rules for Sailplanes de EASA, el Reglamento

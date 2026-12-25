@@ -35,10 +35,17 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.2] — 22 de diciembre de 2026
+
+### Reimpresión del 25 de diciembre de 2026
+
+Unifica el estilo de las ilustraciones y corrige las que tenían errores. La versión no cambia; la
+fecha del libro, sí.
+
 **Qué releer:** el texto no cambia. Mira las figuras de cap01 (queso suizo), cap02 (ilusión
 vestibular), cap03 (visión de túnel) y cap04 (cianosis).
 
-### Corregido
+#### Corregido
 
 * **cap01, queso suizo** — «Barrera que funciona» señala la barrera, no la flecha, y «Peligro» abarca
   las dos flechas.
@@ -47,25 +54,25 @@ vestibular), cap03 (visión de túnel) y cap04 (cianosis).
 * **cap03, visión de túnel** — el variómetro tiene la escala regular y marca −4 m/s.
 * **cap04, cianosis** — el texto de la figura dice «en labios y uñas», no «en extremidades».
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **Todos los capítulos, figuras** — las 15 figuras del libro estrenan estilo, con fondo blanco y
   dibujo plano. Son vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos. Cada una
   lleva un texto alternativo que la describe para quien usa lector de pantalla.
 
-## [1.0.0-rc.2] — 22 de diciembre de 2026
+### Primera impresión, del 22 de diciembre de 2026
 
 **Qué releer:** en cap02, la desorientación espacial: el recuadro de seguridad, el resumen y la
 tarjeta `ilusiones-sensoriales`.
 
-### Corregido
+#### Corregido
 
 * **cap02 y Anki** — se recupera «confía ciegamente en los instrumentos» si se pierde la referencia
   visual, con los instrumentos que lleve el planeador y la habilitación de vuelo en nube
   (`SFCL.215`) como contexto; sin ella, se sale de inmediato a condiciones visuales. Afecta al
   recuadro de seguridad, al resumen y a la tarjeta `ilusiones-sensoriales` (#124, punto 02-2).
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **Todos los capítulos y apéndice del syllabus** — las citas de las 24 notas al pie enlazan a
   la fuente oficial: la Part-MED (Reglamento 1178/2011), Part-SAO y Part-SFCL (2018/1976), el

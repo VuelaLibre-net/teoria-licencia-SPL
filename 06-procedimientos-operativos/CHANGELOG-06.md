@@ -48,11 +48,18 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.2] — 22 de diciembre de 2026
+
+### Reimpresión del 25 de diciembre de 2026
+
+Unifica el estilo de las ilustraciones y corrige las que tenían errores. La versión no cambia; la
+fecha del libro, sí.
+
 **Qué releer:** seis figuras: el rodeo de la estela (cap02), el centrado de la térmica y la onda
 (cap03), los aerofrenos (cap04), las 7 S (cap05) y el viento cruzado (cap06). El texto de los
 capítulos no cambia.
 
-### Figuras
+#### Figuras
 
 * **cap02, rodeo de la estela** — la posición baja (B) queda por debajo de la estela; la figura
   dibujaba al planeador dentro de ella. El recorrido lleva flechas con el sentido que da el texto.
@@ -68,7 +75,7 @@ capítulos no cambia.
   sobre el suelo es de **93 km/h** con el viento a 30° (ponía 94). A 90°, la corrección es de unos
   **10°** y la velocidad, de **108 km/h** (ponía 9,5° y 109).
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **Todos los capítulos** — 16 figuras estrenan estilo, con fondo blanco y dibujo plano. Son
   vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos. La foto de los fusibles, la
@@ -79,11 +86,11 @@ capítulos no cambia.
 * **cap06, escaneo visual** — textos más cortos y sin abreviaturas.
 * **cap07, lastre asimétrico** — se rotula «Vista desde atrás».
 
-## [1.0.0-rc.2] — 22 de diciembre de 2026
+### Primera impresión, del 22 de diciembre de 2026
 
 **Qué releer:** nada; sólo cambian enlaces, no el texto.
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **Todos los capítulos y apéndice del syllabus** — las citas de 26 de las 36 notas al pie
   enlazan a la fuente oficial: el Reglamento 2018/1976 (Part-SAO y Part-SFCL) y el SERA en

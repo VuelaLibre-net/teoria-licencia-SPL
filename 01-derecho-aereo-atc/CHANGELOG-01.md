@@ -39,12 +39,19 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.2] — 22 de diciembre de 2026
+
+### Reimpresión del 25 de diciembre de 2026
+
+Unifica el estilo de las ilustraciones y corrige las que tenían errores. La versión no cambia; la
+fecha del libro, sí.
+
 **Qué releer:** en cap05, «Alturas mínimas de vuelo», su resumen y la tarjeta
 `alturas-minimas-sera-5005`. Mira también las figuras de cap01 (libertades del aire), cap03
 (matrícula), cap05 (alturas mínimas), cap07 (clases de espacio aéreo), cap08 (dependencias ATC) y
 cap12 (mercancías peligrosas).
 
-### Corregido
+#### Corregido
 
 * **cap05 y Anki, alturas mínimas** — se precisa que los radios de 600 m y de 150 m se miden
   **desde la aeronave** (SERA.5005 f). La figura lo muestra: el radio sale del planeador, y un
@@ -58,26 +65,26 @@ cap12 (mercancías peligrosas).
 * **cap08, dependencias ATC** — el avión del circuito vuela en el sentido de las flechas.
 * **cap12, mercancías peligrosas** — sólo la cifra 9 va subrayada; el 6 ya no.
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **Todos los capítulos, figuras** — los 27 diagramas del libro estrenan estilo, con fondo blanco,
   siluetas planas y letra Roboto Condensed. Son vectoriales, así que se ven nítidos a cualquier
   tamaño y pesan menos. Cada uno lleva un texto alternativo que lo describe para quien usa lector
   de pantalla. La placa ignífuga y la carta de ENAIRE no cambian.
 
-## [1.0.0-rc.2] — 22 de diciembre de 2026
+### Primera impresión, del 22 de diciembre de 2026
 
 **Qué releer:** en cap04, la formación y la recencia de autolanzamiento (los despegues en TMG
 cuentan) y la tarjeta `recencia-por-metodo-de-lanzamiento`.
 
-### Corregido
+#### Corregido
 
 * **cap04 y Anki** — la formación en autolanzamiento pide al menos 5 lanzamientos en doble mando,
   que pueden hacerse en un TMG, y 5 en solitario bajo supervisión. Para mantener el
   autolanzamiento cuentan también los despegues en TMG, aunque no dan atribuciones de TMG
   (SFCL.155, letras a y c; #123). Se amplía la tarjeta `recencia-por-metodo-de-lanzamiento`.
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **cap01, cap02, cap05 y cap08, títulos** — once títulos llevaban su propio número además del que
   pone Quarto («5.3.1 1. La jerarquía de maniobrabilidad»). Se quita el escrito a mano (#121).
