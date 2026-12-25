@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 05-cap06-recuperacion-barrena.png
+figura: 05-cap06-recuperacion-barrena.svg
 tipo: diagrama-operativo
 estado: borrador
-fecha: '2026-12-16'
+fecha: '2026-12-25'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "EASA, CS-22 Amendment 3, AMC 22.221(c) a (f), pág. 32"
     licencia: "texto normativo"
@@ -20,21 +20,41 @@ restricciones:
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/05_principios_vuelo.py
 ---
 
 # 05-cap06-recuperacion-barrena
 
 **Qué enseña.** La secuencia estándar de salida de barrena. Texto en `cap06-perdida-de-sustentacion-y-autorrotacion.qmd`, «Recuperación de la barrena».
 
-**Estado.** La imagen del 16 de diciembre sustituyó a la que se marcó para corregir en la auditoría (TEC-06). El 22 de diciembre de 2026 se fundieron sus viñetas 1 y 2 y se retiró la marca `.corregir`. Orden actual, en cuatro viñetas: alerones centrados y pedal izquierdo a fondo; palanca adelante hasta que cese la rotación; pedal al centro y alas niveladas; recogida suave.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismo orden, en cuatro viñetas:
+alerones centrados y pedal izquierdo a fondo; palanca adelante hasta que cese la rotación; pedal al
+centro y alas niveladas; recogida suave. Se quita el título, que repetía el pie, y los relojes van
+sin cifras. Sigue en `borrador`: falta la revisión técnica final.
+
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/05-cap06-recuperacion-barrena.svg` y lo
+produce `tools/figuras/modelos_05.py`. Los textos, las fuerzas, las cotas y lo que tiene que ser
+exacto los pone `recuperacion_barrena()`, en `tools/figuras/05_principios_vuelo.py`, con matplotlib
+3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/05_principios_vuelo.py [--lang en] 05-cap06-recuperacion-barrena
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
 
 ## Problemas de la imagen del 16 de diciembre (antes de la fusión)
 
 * La viñeta 1 es «Alerones al centro». En el texto, la primera acción es el pedal contrario a fondo, con los alerones ya centrados.
 * Basta con cuatro viñetas: pedal contrario a fondo con los alerones centrados; palanca progresivamente adelante con los alerones centrados; pedales al centro y alas niveladas; recogida suave del picado.
 
-## Procedencia
+## Procedencia de la versión anterior
 
 La figura original entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada.
 
@@ -48,13 +68,13 @@ La figura original entró en la migración a Quarto del 15 de julio de 2026 sin 
 * Daba una cifra fija de altura por vuelta sin especificar el planeador ni la configuración.
 * Falta el paso previo de alerones al centro.
 
-## Cómo rehacerla
+## Cómo se pidió rehacerla
 
 Rehacerla entera como secuencia vectorial de cinco viñetas, sin fondos fotográficos. Cada viñeta,
 con el planeador visto en tres cuartos y un pictograma de mandos (palanca y pedales) con la acción
 resaltada.
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -77,7 +97,7 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 Rótulos de la imagen: título «Recovery from a spin to the right»; «Ailerons neutral and full left rudder»; «Stick forward until rotation stops»; «When rotation stops, rudder central and wings level»; «Ease out of the dive with the wings level». Banda «Always follow your sailplane's flight manual».
 

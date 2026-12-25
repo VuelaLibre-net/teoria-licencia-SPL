@@ -38,7 +38,7 @@ Because of their long span, sailplanes suffer badly from adverse yaw, an aerodyn
 
 When you move the stick sideways to start a turn, the aileron on the outer wing goes down to increase lift and raise that side. The problem is that, in creating more lift, it also generates a large amount of **induced drag**. That drag holds back the rising wing and pulls it backwards, yawing the sailplane's nose away from the intended turn (@fig-05-cap04-guinada-adversa).
 
-![Adverse yaw: the nose yaws away from the turn](imagenes/05-cap04-guinada-adversa.png){#fig-05-cap04-guinada-adversa fig-alt="Sailplane seen from above rolling to the left: the right aileron goes down, that wing produces more drag and the nose yaws to the right, away from the turn."}
+![Adverse yaw: the nose yaws away from the turn](imagenes/05-cap04-guinada-adversa.svg){#fig-05-cap04-guinada-adversa width="100%" fig-alt="Sailplane seen from above and to one side, rolling to the right: the left aileron goes down, that wing produces more drag and the nose yaws to the left, away from the turn."}
 
 ::: {.callout-tip title="Golden rule"}
 The answer to adverse yaw is **hand and foot coordination**. Apply stick and rudder pedal to the same side at the same time. The rudder counters the sudden braking of the outer wing and makes the nose follow the turn smoothly, without slipping: in coordinated flight.
@@ -58,9 +58,9 @@ String straight: coordinated flight. When it moves off centre, the string swings
 
 The skid is the one to avoid: the inner wing is flying more slowly and can reach the critical angle of attack without warning, starting an asymmetric stall. The slip looks more dramatic (the fuselage causes more drag and the turn is inefficient), but it is rarely dangerous in itself. @fig-05-cap04-hilo-lana-estados sums up the three states of the string and how to read them. @fig-05-cap04-coordinacion-viraje draws them in plan view, with the ball and the position of the controls in each case.
 
-![The three states of the yaw string in a left turn, from left to right: slip, coordinated and skid.](imagenes/05-cap04-hilo-lana-estados.png){#fig-05-cap04-hilo-lana-estados fig-alt="Three canopies in a left turn: with the string blown towards the outside of the turn, a slip; with the string straight, coordinated flight; with the string towards the inside, a skid."}
+![The three states of the yaw string in a left turn, from left to right: slip, coordinated and skid.](imagenes/05-cap04-hilo-lana-estados.svg){#fig-05-cap04-hilo-lana-estados width="100%" fig-alt="Three canopies in a left turn: with the string blown towards the outside of the turn, a slip; with the string straight, coordinated flight; with the string towards the inside, a skid."}
 
-![Skidding, coordinated and slipping turns seen from above, with the yaw string, the ball and the position of the controls in each case.](imagenes/05-cap04-coordinacion-viraje.png){#fig-05-cap04-coordinacion-viraje fig-alt="Three sailplanes seen from above in a left turn: skidding, coordinated and slipping. Under each, the yaw string against the horizon, the ball, the stick and the rudder pedals. In the skid the string goes towards the inside of the turn and the ball towards the outside; in the slip, the other way round. The correction is to step on the pedal on the ball side."}
+![Skidding, coordinated and slipping turns seen from above, with the yaw string, the ball and the position of the controls in each case.](imagenes/05-cap04-coordinacion-viraje.svg){#fig-05-cap04-coordinacion-viraje width="100%" fig-alt="Three sailplanes seen from above in a left turn: skidding, coordinated and slipping. Under each, the yaw string against the horizon, the ball, the stick and the rudder pedals. In the skid the string goes towards the inside of the turn and the ball towards the outside; in the slip, the other way round. The correction is to step on the pedal on the ball side."}
 
 ::: {.callout-tip title="Golden rule"}
 Fly with the string straight. If it moves, correct it with the pedal. And if the string is off centre and the controls feel soft at the same time, act: you are about to stall.

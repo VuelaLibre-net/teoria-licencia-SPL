@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 05-cap01-vortices-punta-ala.png
+figura: 05-cap01-vortices-punta-ala.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-16'
+fecha: '2026-12-25'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "FAA, Glider Flying Handbook, FAA-H-8083-13B, 2024 (recursos/fuentes/faa/faa-h-8083-13b-glider-flying-handbook-2024.pdf), cap. 3, figura 3-6 «Induced drag from the production of lift», p. 3-4"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -16,20 +16,41 @@ restricciones:
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/05_principios_vuelo.py
 ---
 
 # 05-cap01-vortices-punta-ala
 
 **Qué enseña.** La sustentación del ala de envergadura finita genera torbellinos de punta y flujo descendente; el viento relativo medio se inclina y la sustentación también, y su componente hacia atrás es la resistencia inducida. Texto en `cap01-aerodinamica-flujo-de-aire.qmd`, «Tipos de resistencia y curva de resistencias».
 
-**Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, TEC-10, hallazgo medio). Pendiente de rehacer en el lote de ilustraciones (issue #90).
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. En el panel 1, el aire de alta
+presión va hacia las puntas y el de baja, hacia el fuselaje: en el intradós iba al revés. En el
+panel 4, la sustentación total es perpendicular al viento relativo medio. Los dos los dibuja el
+código, según la figura 3-6 del *Glider Flying Handbook* de la FAA (FAA-H-8083-13B). Sigue en
+`borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/05-cap01-vortices-punta-ala.svg` y lo
+produce `tools/figuras/modelos_05.py`. Los textos, las fuerzas, las cotas y lo que tiene que ser
+exacto los pone `vortices_punta_ala()`, en `tools/figuras/05_principios_vuelo.py`, con matplotlib
+3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/05_principios_vuelo.py [--lang en] 05-cap01-vortices-punta-ala
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 La figura actual entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada. Es una versión redibujada en español, probablemente con IA, de la figura 3-6 del GFH (dominio público).
 
-## Qué falla en la figura actual
+## Qué fallaba antes de diciembre de 2026
 
 * En el panel 3, el flujo descendente que sale de detrás del ala está rotulado «Presión
   atmosférica». En el original de la FAA, «Atmospheric pressure» rotula el aire de alrededor del
@@ -38,13 +59,13 @@ La figura actual entró en la migración a Quarto del 15 de julio de 2026 sin pr
 * El panel 2 repite el triángulo de fuerzas del panel 4, sin rotular el viento relativo, y adelanta
   una idea que el panel 4 explica mejor.
 
-## Cómo rehacerla
+## Cómo se pidió rehacerla
 
 Conservar los cuatro paneles y su texto. Panel 1, sin el rótulo vertical del margen. Panel 2,
 sólo la vista en planta con los torbellinos, sin el perfil ni el triángulo de fuerzas. Panel 3,
 rotular la estela «Flujo descendente (*downwash*)». Panel 4, sin cambios.
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL, a partir de la imagen adjunta.
@@ -68,7 +89,7 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 Panel 1 «High-pressure air flows around the wingtip towards the low-pressure side», «Low pressure», «High pressure»; panel 2 «Wingtip vortices form»; panel 3 «Behind the wing, the air moves down», «Downwash»; panel 4 «Vertical lift», «Total lift», «Induced drag», «Flight path relative wind», «Average relative wind».
 

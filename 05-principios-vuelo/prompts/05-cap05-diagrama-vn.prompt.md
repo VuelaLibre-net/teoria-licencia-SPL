@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 05-cap05-diagrama-vn.png
+figura: 05-cap05-diagrama-vn.svg
 tipo: grafico-cuantitativo
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-25'
 herramienta:
-  nombre: "matplotlib"
-  version: "3.10.9"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "EASA, Easy Access Rules for Sailplanes, nov. 2022, cap. 3, CS-22 (recursos/fuentes/easa/easa-easy-access-rules-sailplanes-2022-11.pdf), CS 22.333(b) figura 1, CS 22.335 y CS 22.337"
     licencia: "texto normativo"
@@ -16,24 +16,34 @@ restricciones:
   - velocidades de un planeador de ejemplo, no de un modelo real
   - en km/h; sin la sigla V_G, que en el glosario es la velocidad de mejor planeo
 revision:
-  persona: ""
-  fecha: ""
-master_editable: "tools/figuras/05_principios_vuelo.py"
+  persona: ''
+  fecha: ''
+master_editable: tools/figuras/05_principios_vuelo.py
 ---
 
 # 05-cap05-diagrama-vn
 
 **Qué enseña.** La envolvente de maniobra de un planeador CS-22 de categoría utilitaria, con sus velocidades características y las líneas de ráfaga. Texto en `cap05-limitaciones-factor-de-carga-y-maniobras.qmd`, «El diagrama V-n».
 
-**Estado.** Dibujada por código el 13 de diciembre de 2026 (auditoría dic. 2026, TEC-05) en ES y EN. Sigue en `borrador`: falta la revisión técnica humana final.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismos datos. La leyenda de las
+ráfagas ya no toca la línea de V_S1. El libro 08 conserva, en `08-cap02-diagrama-vn.png`, el dibujo
+anterior con los mismos datos: si cambia uno, hay que cambiar el otro. Sigue en `borrador`: falta la
+revisión técnica final.
 
-## Procedencia
+## Procedencia actual
 
-Dibujada con matplotlib 3.10.9 por `diagrama_vn()`, en `tools/figuras/05_principios_vuelo.py`. Se regenera con:
+Dibujada entera con matplotlib 3.10.9 por `diagrama_vn()`, en
+`tools/figuras/05_principios_vuelo.py`, con el aspecto de la lámina que hizo Ramón con el generador
+de imágenes de Google en diciembre de 2026.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
 
 ```bash
 python3 tools/figuras/05_principios_vuelo.py [--lang en] 05-cap05-diagrama-vn
 ```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
 
 ## Qué fallaba en la figura anterior
 
