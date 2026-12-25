@@ -13,6 +13,24 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
+**What to reread:** the text does not change. Look at the figures in cap01 (Swiss cheese), cap02
+(vestibular illusion), cap03 (tunnel vision) and cap04 (cyanosis).
+
+### Fixed
+
+* **cap01, Swiss cheese** — “Barrier that works” points to the barrier, not to the arrow, and
+  “Hazard” covers both arrows.
+* **cap02, vestibular illusion** — the glider no longer has a propeller hub on the nose, and the
+  attitude indicator shows the same bank as the drawing.
+* **cap03, tunnel vision** — the variometer has an even scale and reads −4 m/s.
+* **cap04, cyanosis** — the text in the figure says “lips and nails”, not “extremities”.
+
+### Layout and production
+
+* **All chapters, figures** — the book's 15 figures have a new style, with a cream background and
+  flat drawing. They are vector drawings, so they stay sharp at any size and weigh less. Each one
+  carries alternative text describing it for screen reader users.
+
 ## [0.9.2] — 22 December 2026
 
 **What to reread:** nothing; only figure labels and links change, not the text.

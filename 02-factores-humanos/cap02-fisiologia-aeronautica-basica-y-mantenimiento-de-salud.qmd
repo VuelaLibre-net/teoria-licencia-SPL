@@ -22,7 +22,7 @@ No se pueden ejercer las atribuciones de la licencia —ni, siendo alumno, volar
 
 Para ayudar a evaluar sistemáticamente la condición individual antes de acceder a la cabina, la FAA difunde una lista de chequeo personal conocida por el acrónimo mnemotécnico **IMSAFE** (del inglés «I am safe» - **Estoy a salvo**). Esta revisión importa tanto como la inspección prevuelo del planeador (@fig-02-cap02-imsafe-checklist):
 
-![Evaluación personal del piloto antes del vuelo.](imagenes/02-cap02-imsafe.jpg){#fig-02-cap02-imsafe-checklist}
+![Evaluación personal del piloto antes del vuelo.](imagenes/02-cap02-imsafe.svg){#fig-02-cap02-imsafe-checklist width="100%" fig-alt="Lista con seis casillas. I, enfermedad: ¿estoy libre de enfermedad y de síntomas? M, medicación: ¿estoy libre de efectos de medicamentos? S, estrés: ¿estoy libre de preocupaciones que me distraigan? A, alcohol: ¿llevo al menos 8 h sin beber? F, fatiga: ¿estoy descansado y alerta? E, alimentación: ¿he comido y bebido lo suficiente? Si alguna respuesta es no, no vueles."}
 
 * **I - *Illness* (Enfermedad):** ¿Tienes algún síntoma? Incluso un resfriado puede agravarse con los cambios de presión en vuelo (disbarismos) y mermar la capacidad de atención. No vueles si tienes fiebre o un proceso vírico.
 * **M - *Medication* (Medicación):** ¿Estás tomando algún fármaco, con o sin receta? Muchos medicamentos de venta libre, como los antihistamínicos para la alergia, producen somnolencia y alteran el rendimiento cognitivo y motor.
@@ -70,7 +70,7 @@ Para escanear el cielo de forma eficaz, utiliza el método del reloj (@fig-02-ca
 
 Un cielo azul, sin nubes ni relieve, tiene otra trampa: sin nada en que fijarse, el ojo en reposo enfoca a pocos metros por delante de la cabina, y un planeador lejano pasa inadvertido aunque esté en el campo visual. Es la **miopía de campo vacío** (*empty-field myopia*). Antes de cada vuelta de escaneo, enfoca un punto lejano —una nube, una montaña, el horizonte—. Y cuenta con que, al levantar la vista del panel, el ojo tarda 1 o 2 segundos en volver a enfocar de lejos (FAA, AC 90-48E).
 
-![Ciclo de escaneo: mirar fuera, actitud e instrumentos](imagenes/02-cap02-escaneo-visual.jpg){#fig-02-cap02-escaneo-visual}
+![Ciclo de escaneo: mirar fuera, actitud e instrumentos](imagenes/02-cap02-escaneo-visual.svg){#fig-02-cap02-escaneo-visual width="100%" fig-alt="A la izquierda, un planeador visto desde arriba dentro de un reloj, con el morro a las 12. La vigilancia recorre cinco sectores: empieza atrás por la izquierda, sigue por delante y acaba atrás por la derecha; también se mira por encima. A la derecha, un ciclo de tres pasos: mirar fuera, actitud e instrumentos."}
 
 ::: {.callout-note title="Airmanship"}
 Antes de iniciar un viraje, despeja primero el sector hacia el que vas a virar: por delante, por encima y por debajo, y hasta donde alcance la vista hacia atrás. Después echa también un vistazo al lado opuesto y por detrás, donde puede acercarse tráfico por el ángulo muerto. Sólo entonces inclina las alas.
@@ -115,7 +115,7 @@ Los sentidos evolucionaron para movernos sobre el suelo, con la gravedad siempre
 * **Ilusiones vestibulares:** Un viraje prolongado y estable en térmica puede engañar a los canales semicirculares, induciendo la percepción de que el planeador está nivelado o virando apenas (ilusión de estabilidad). En sentido contrario, la turbulencia severa puede impulsar al piloto a tirar bruscamente de la palanca cuando el planeador se mantiene de hecho en actitud normal. (@fig-02-cap02-ilusiones-opticas)
 * **Ilusiones ópticas:** Una perspectiva de aproximación inclinada, la falta de texturas en el suelo (nieve, agua) o una pista significativamente más ancha o estrecha que la habitual pueden producir sesgos perceptivos en la estimación de la altitud sobre el umbral.
 
-![Ilusión vestibular en un viraje prolongado: el piloto cree volar nivelado mientras el indicador de actitud muestra el alabeo](imagenes/02-cap02-ilusiones-opticas.png){#fig-02-cap02-ilusiones-opticas}
+![Ilusión vestibular en un viraje prolongado: el piloto cree volar nivelado mientras el indicador de actitud muestra el alabeo](imagenes/02-cap02-ilusiones-opticas.svg){#fig-02-cap02-ilusiones-opticas width="100%" fig-alt="Un planeador visto de frente, alabeado en un viraje a la izquierda sobre las nubes. Un globo de pensamiento muestra lo que cree el piloto: que vuela nivelado. Al lado, el indicador de actitud marca el alabeo real."}
 
 ::: {.callout-warning title="Seguridad"}
 En planeador, la defensa contra la desorientación espacial es **no perder nunca la referencia visual exterior**. La SPL no habilita para volar en nube: hace falta la habilitación de vuelo en nube^[[SFCL.215](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=es).] y un planeador con los instrumentos que exige la Part-SAO para ello^[[SAO.IDE.105](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=es).], y la mayoría de los planeadores de escuela y de club no llevan horizonte artificial. En vuelo visual (VFR), no te acerques a la base de una nube ni a la niebla hasta perder el horizonte.
@@ -141,7 +141,7 @@ Un caso típico: el piloto vira sostenidamente en una térmica y agacha la cabez
 El mareo puede afectar incluso a pilotos curtidos, especialmente tras períodos de inactividad o en condiciones de turbulencia severa. No es motivo de vergüenza: asúmelo con naturalidad y lleva siempre a bordo, al alcance de la mano, bolsas de mareo.
 :::
 
-![La fijación visual en el horizonte exterior previene la cinetosis (el mareo)](imagenes/02-cap02-cinetosis-fijacion.jpg){#fig-02-cap02-cinetosis-fijacion}
+![La fijación visual en el horizonte exterior previene la cinetosis (el mareo)](imagenes/02-cap02-cinetosis-fijacion.svg){#fig-02-cap02-cinetosis-fijacion width="100%" fig-alt="Dos escenas en cabina. Correcto: el piloto mantiene la mirada fija en un punto lejano del horizonte. Evitar, tachada con un aspa: el piloto lleva la cabeza agachada sobre la pantalla."}
 
 Para prevenir el mareo y manejarlo si aparece (@fig-02-cap02-cinetosis-fijacion):
 
@@ -186,7 +186,7 @@ No todo el estrés en la cabina es malo. En su justa medida, un nivel moderado d
 
 Conviene distinguir dos marcos complementarios, porque describen cosas distintas. El primero, la **curva de Yerkes-Dodson**, relaciona el nivel de activación con el rendimiento: en forma de U invertida, muy poca tensión da un piloto apático y demasiada, uno bloqueado; el máximo está en el punto medio (@fig-02-cap02-curva-estres).
 
-![Relación entre el nivel de activación y el rendimiento del piloto (curva de Yerkes-Dodson).](imagenes/02-cap02-curva-estres.png){#fig-02-cap02-curva-estres}
+![Relación entre el nivel de activación y el rendimiento del piloto (curva de Yerkes-Dodson).](imagenes/02-cap02-curva-estres.svg){#fig-02-cap02-curva-estres width="100%" fig-alt="Curva en forma de campana del rendimiento según el nivel de activación. Con infraactivación (apatía, distracción) el rendimiento es bajo; con activación óptima (alerta) llega al máximo; con sobreactivación (ansiedad, pánico) vuelve a caer."}
 
 El segundo marco, el **Síndrome General de Adaptación** de Hans Selye, describe cómo responde el organismo cuando la tensión se prolonga, atravesando tres fases consecutivas:
 

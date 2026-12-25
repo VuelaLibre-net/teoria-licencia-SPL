@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 02-cap04-hipoxia-tiempo-conciencia.png
+figura: 02-cap04-hipoxia-tiempo-conciencia.svg
 tipo: grafico-cuantitativo
 estado: borrador
-fecha: "2026-12-13"
+fecha: '2026-12-25'
 herramienta:
-  nombre: "matplotlib (tools/figuras/02_factores_humanos.py)"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "FAA, *Pilot's Handbook of Aeronautical Knowledge*, FAA-H-8083-25C (2023), cap. 17, tabla del tiempo útil de conciencia"
     licencia: "dominio público (EE. UU.)"
@@ -24,7 +24,7 @@ revision:
   persona: ""
   fecha: ""
 hallazgo: "TEC-01"
-master_editable: "tools/figuras/02_factores_humanos.py"
+master_editable: tools/figuras/02_factores_humanos.py
 ---
 
 # 02-cap04-hipoxia-tiempo-conciencia
@@ -33,11 +33,25 @@ master_editable: "tools/figuras/02_factores_humanos.py"
 que un descenso largo puede durar más que ese tiempo. Texto en `cap04-uso-de-oxigeno.qmd`,
 «Tiempo útil de conciencia», con los mismos valores de la FAA.
 
-**Estado.** Rehecha por código el 13 de diciembre de 2026 (auditoría de diciembre de 2026,
-TEC-01) con `python3 tools/figuras/02_factores_humanos.py` (y `--lang en` para la edición
-inglesa), con `width="100%"`. Sigue en `borrador` hasta la revisión técnica humana.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismos datos, escalas y rótulos;
+sólo cambia el estilo. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `hipoxia_tiempo_conciencia()`, en
+`tools/figuras/02_factores_humanos.py`, a partir de sus datos, con el aspecto de la lámina que hizo
+Ramón con el generador de imágenes de Google en diciembre de 2026.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/02_factores_humanos.py [--lang en] 02-cap04-hipoxia-tiempo-conciencia
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 Dibujada con matplotlib desde la tabla de la FAA, con el estilo común de `tools/figuras/estilo.py`.
 La versión del 9 de octubre de 2026 la había generado ChatGPT con el prompt que se conserva al
@@ -129,7 +143,7 @@ Entrega una composición apaisada, con espacio suficiente para que las etiquetas
 lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 La misma función dibuja la figura inglesa con `--lang en`, en
 `en/02-human-performance/imagenes/`, con la traducción de `en/terminologia.yml`.

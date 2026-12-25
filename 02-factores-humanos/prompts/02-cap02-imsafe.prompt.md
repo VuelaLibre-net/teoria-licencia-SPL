@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 02-cap02-imsafe.jpg
+figura: 02-cap02-imsafe.svg
 tipo: infografia
 estado: borrador
-fecha: "2026-10-20"
+fecha: '2026-12-25'
 herramienta:
-  nombre: "ChatGPT (chatgpt.com)"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "AMC1 SAO.GEN.130(f) & SAO.GEN.135(b), ED Decision 2019/001/R (8 h sin alcohol)"
     licencia: "texto oficial de la UE; cita"
@@ -19,7 +19,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: tools/figuras/02_factores_humanos.py
 ---
 
 # 02-cap02-imsafe
@@ -28,12 +28,27 @@ master_editable: ""
 `cap02-fisiologia-aeronautica-basica-y-mantenimiento-de-salud.qmd`: el libro usa la E de
 *Eating* (alimentación) y avisa de que la FAA usa *Emotion*.
 
-**Estado.** Sustituida el 9 de octubre de 2026 (issue #60) por una versión generada con el encargo
-de esta ficha; en la edición española se quitan la clase `.corregir` y la nota del pie. Vuelve a
-`borrador`: falta la revisión técnica de la figura nueva y su versión inglesa, que sigue siendo la
-anterior.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismas seis preguntas. El aviso
+final pasa a «no vueles», de tú, como el resto del libro. Sigue en `borrador`: falta la revisión
+técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/02-cap02-imsafe.svg` y lo produce
+`tools/figuras/modelos_02.py`. Los textos, cajas, escalas y agujas los pone `imsafe()`, en
+`tools/figuras/02_factores_humanos.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/02_factores_humanos.py [--lang en] 02-cap02-imsafe
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 Generada con ChatGPT (chatgpt.com) el 09-10-2026 y regenerada el 20-10-2026 con el prompt de esta
 ficha, sin retoques posteriores. La figura anterior no tenía la procedencia documentada.
@@ -46,7 +61,7 @@ ficha, sin retoques posteriores. La figura anterior no tenía la procedencia doc
   positivo: la S («¿Tengo preocupaciones…?») y la A («¿He consumido alcohol?»). Con ellas, responder
   «no» es justo lo que permite volar.
 
-## Prompt para rehacerla
+## Prompt de la versión anterior
 
 Las seis preguntas van con la misma polaridad: «sí» es favorable, y la regla final funciona en
 todas.
@@ -75,7 +90,7 @@ Entrega una composición apaisada, con espacio suficiente para que las etiquetas
 lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 `en/02-human-performance/imagenes/` lleva desde el 20 de octubre de 2026 la figura española con los
 textos traducidos al inglés, editada con ChatGPT a partir de ella (issue #60); la traducción sigue

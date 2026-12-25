@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 02-cap01-modelo-shell.png
+figura: 02-cap01-modelo-shell.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-10-09"
+fecha: '2026-12-25'
 herramienta:
-  nombre: "ChatGPT (chatgpt.com)"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "OACI, Doc 9683, *Human Factors Training Manual*, cap. 2 (modelo SHELL)"
     licencia: "cita y referencia; no se reproduce el diagrama de la OACI"
@@ -17,7 +17,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: tools/figuras/02_factores_humanos.py
 ---
 
 # 02-cap01-modelo-shell
@@ -26,11 +26,27 @@ master_editable: ""
 piloto (Liveware) en el centro. La cita `@fig-02-cap01-modelo-shell` está en
 `cap01-factores-humanos-conceptos-basicos.qmd`.
 
-**Estado.** Rehecha el 9 de octubre de 2026 (issue #60) con el encargo de abajo: plana, sin relieve,
-y con la glosa española de las cinco piezas. Vuelve a `borrador`: falta la revisión técnica de la
-figura nueva y su versión inglesa, que sigue siendo la anterior.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Las cuatro uniones con el piloto
+llevan el rótulo «Interfaz: zona de atención», que en la lámina salía con las palabras al revés.
+Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/02-cap01-modelo-shell.svg` y lo produce
+`tools/figuras/modelos_02.py`. Los textos, cajas, escalas y agujas los pone `modelo_shell()`, en
+`tools/figuras/02_factores_humanos.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/02_factores_humanos.py [--lang en] 02-cap01-modelo-shell
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 Generada con ChatGPT (chatgpt.com) el 09-10-2026 con el prompt de esta ficha, sin retoques
 posteriores. La figura anterior no tenía la procedencia documentada.
@@ -43,7 +59,7 @@ posteriores. La figura anterior no tenía la procedencia documentada.
 * El relieve 3D y las sombras se apartan de la identidad gráfica (`GUIA_ILUSTRACIONES.md`): se
   normaliza cuando se rehaga, no sólo por eso.
 
-## Prompt usado
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -69,7 +85,7 @@ Entrega una composición apaisada, con espacio suficiente para que las etiquetas
 lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 `en/02-human-performance/imagenes/` lleva desde el 20 de octubre de 2026 la figura española con los
 textos traducidos al inglés, editada con ChatGPT a partir de ella (issue #60); la traducción sigue

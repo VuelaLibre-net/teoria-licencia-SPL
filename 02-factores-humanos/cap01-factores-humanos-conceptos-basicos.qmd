@@ -48,7 +48,7 @@ En vuelo, el piloto está siempre en relación con lo que le rodea. Para estudia
 * **Liveware (L - otras personas):** Las personas con las que interactúas en el desarrollo del vuelo, como tu instructor, personal de pista, controladores u otros pilotos.
 * **Liveware (L - yo central):** Tú, el piloto al mando (**Pilot in Command**). Se refiere a tus capacidades físicas y cognitivas, nivel de entrenamiento, experiencia, así como tu estado de fatiga o estrés.
 
-![El Modelo SHELL de factores humanos](imagenes/02-cap01-modelo-shell.png){#fig-02-cap01-modelo-shell}
+![El Modelo SHELL de factores humanos](imagenes/02-cap01-modelo-shell.svg){#fig-02-cap01-modelo-shell width="100%" fig-alt="Cinco piezas de rompecabezas en cruz. En el centro, L, Liveware, el piloto. Encajan con ella: arriba, S, Software (procedimientos, listas, normas); a la izquierda, H, Hardware (el planeador y sus instrumentos); a la derecha, E, Environment (el entorno); y abajo, otra L, Liveware (otras personas). Las cuatro uniones con el piloto están marcadas como interfaz: zona de atención."}
 
 Los problemas aparecen en las juntas, en las interfaces entre tu «yo central» y cada uno de los demás bloques. Si una pieza no encaja (por ejemplo, si la interfaz **Liveware-Environment** es deficiente debido a interferencias de radio que dificultan la comunicación), aparece la ocasión para el error humano.
 
@@ -58,7 +58,7 @@ Según James Reason, hay error humano cuando una secuencia **planificada** de ac
 
 James Reason ilustró este proceso con el **modelo del queso suizo**: cada capa del sistema de seguridad (instrucción, procedimientos, listas de verificación, supervisión) actúa como una barrera con agujeros. Cuando los agujeros de todas las capas se alinean, el accidente se produce (@fig-02-cap01-queso-suizo).
 
-![El modelo del queso suizo de James Reason.](imagenes/02-cap01-queso-suizo.png){#fig-02-cap01-queso-suizo}
+![El modelo del queso suizo de James Reason.](imagenes/02-cap01-queso-suizo.svg){#fig-02-cap01-queso-suizo width="100%" fig-alt="Cuatro lonchas de queso con agujeros: instrucción, procedimientos, listas de verificación y supervisión. Debajo de cada una, un fallo de ejemplo. Una flecha de peligro pasa por agujeros alineados en las cuatro y acaba en accidente o incidente. Otra cruza las dos primeras y se detiene en la tercera, en una barrera que funciona."}
 
 Los fallos del piloto se clasifican en dos categorías según la intención del acto:
 
@@ -80,7 +80,7 @@ Los accidentes rara vez tienen una causa única. La mayoría resultan de una suc
 
 La consecuencia práctica más importante es que **basta con interrumpir un solo eslabón de la cadena para prevenir el accidente**. Una decisión conservadora, una verificación adicional o rechazar el vuelo ante una duda razonable son suficientes para detener el proceso antes de que derive en consecuencias.
 
-![Romper un eslabón de la cadena del error salva el vuelo.](imagenes/02-cap01-cadena-error.jpg){#fig-02-cap01-cadena-error}
+![Romper un eslabón de la cadena del error salva el vuelo.](imagenes/02-cap01-cadena-error.svg){#fig-02-cap01-cadena-error width="100%" fig-alt="Cadena de eslabones: error latente, instrucciones de montaje incompletas; condiciones previas, fatiga, prisa y ansiedad; decisión errónea, montar deprisa; y error activo, perno principal sin asegurar. Unas tenazas cortan este último, y el eslabón del accidente queda separado y atenuado. Debajo, la lista de chequeo detecta que los pernos no están asegurados y el vuelo se rechaza."}
 
 ::: {.callout-tip title="Regla de oro"}
 **Romper un solo eslabón salva el vuelo.** Ante cualquier señal de que la cadena del error ha comenzado —condiciones meteorológicas que se deterioran, una avería sin resolver, fatiga elevada— adopta la medida más conservadora disponible. Es la acción más eficaz a tu alcance.
@@ -112,7 +112,7 @@ Cuando la motivación por alcanzar un objetivo —batir una marca personal, gana
 
 La conclusión práctica: las necesidades de los niveles inferiores —las fisiológicas y las de seguridad— tienen que estar cubiertas antes de perseguir objetivos de orden superior, y ningún logro justifica sacrificarlas (@fig-02-cap01-piramide-maslow).
 
-![La pirámide de Maslow aplicada a un piloto de planeadores.](imagenes/02-cap01-piramide-maslow.png){#fig-02-cap01-piramide-maslow}
+![La pirámide de Maslow aplicada a un piloto de planeadores.](imagenes/02-cap01-piramide-maslow.svg){#fig-02-cap01-piramide-maslow width="100%" fig-alt="Pirámide de cinco niveles, de la base a la cima. 1, fisiológicas: hidratación, alimentación, descanso, salud y temperatura. 2, seguridad: sentirse a salvo, integridad física y estabilidad. 3, pertenencia: el club, el trabajo en equipo y la comunidad de pilotos. 4, estima: habilidad de pilotaje, logros y respeto de los compañeros. 5, autorrealización: dominio del vuelo, vuelos de onda y travesía."}
 
 ::: {.postit}
 **Resumen del capítulo: conceptos básicos de factores humanos**

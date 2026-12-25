@@ -35,6 +35,24 @@ rompe la compilación.
 
 ## [En curso]
 
+**Qué releer:** el texto no cambia. Mira las figuras de cap01 (queso suizo), cap02 (ilusión
+vestibular), cap03 (visión de túnel) y cap04 (cianosis).
+
+### Corregido
+
+* **cap01, queso suizo** — «Barrera que funciona» señala la barrera, no la flecha, y «Peligro» abarca
+  las dos flechas.
+* **cap02, ilusión vestibular** — el planeador ya no lleva buje de hélice en el morro, y el indicador
+  de actitud marca el mismo alabeo que el dibujo.
+* **cap03, visión de túnel** — el variómetro tiene la escala regular y marca −4 m/s.
+* **cap04, cianosis** — el texto de la figura dice «en labios y uñas», no «en extremidades».
+
+### Maqueta y producción
+
+* **Todos los capítulos, figuras** — las 15 figuras del libro estrenan estilo, con fondo crema y
+  dibujo plano. Son vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos. Cada una
+  lleva un texto alternativo que la describe para quien usa lector de pantalla.
+
 ## [1.0.0-rc.2] — 22 de diciembre de 2026
 
 **Qué releer:** en cap02, la desorientación espacial: el recuadro de seguridad, el resumen y la

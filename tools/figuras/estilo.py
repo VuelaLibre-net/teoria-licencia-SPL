@@ -6,8 +6,8 @@ fondo blanco y plano, estructura en azul navy, texto en gris, y la paleta
 técnica cerrada (sustentación, resistencia, peso, tracción, zona segura,
 atención).
 
-⚠️ La tipografía es **Libertinus Sans y sólo Libertinus Sans**, cargada desde
-`recursos/fonts/`. No se usa la instalada en el sistema: matplotlib, igual que
+⚠️ La tipografía es **Libertinus Sans**, salvo en el libro 02, que lleva **Roboto
+Condensed**. Las dos se cargan desde `recursos/fonts/`. No se usa la instalada en el sistema: matplotlib, igual que
 Typst, cae a otra fuente en silencio si no la encuentra, y así el fallo sería
 invisible hasta ver el PDF publicado. `usar_estilo()` aborta si los ficheros no
 están donde deben.
@@ -85,19 +85,22 @@ CUERPO = 10
 MENOR = 9
 
 
-def usar_estilo(fondo=FONDO, estructura=ESTRUCTURA):
-    """Registra Libertinus Sans y fija los valores por defecto de matplotlib."""
-    caras = sorted(FUENTES.glob("LibertinusSans-*.otf"))
+def usar_estilo(fondo=FONDO, estructura=ESTRUCTURA, familia="Libertinus Sans"):
+    """Registra la letra de `recursos/fonts/` y fija los valores por defecto de matplotlib."""
+    caras = sorted(FUENTES.glob(familia.replace(" ", "") + "-*.[ot]tf"))
     if not caras:
         raise SystemExit(
-            f"No hay ninguna Libertinus Sans en {FUENTES}. "
+            f"No hay ninguna {familia} en {FUENTES}. "
             "Sin ella la figura saldría en otra fuente sin avisar."
         )
+    # Fuera las copias instaladas en el sistema: podrían ser de otra versión.
+    font_manager.fontManager.ttflist[:] = [
+        f for f in font_manager.fontManager.ttflist if f.name != familia]
     for cara in caras:
         font_manager.fontManager.addfont(str(cara))
 
     plt.rcParams.update({
-        "font.family": "Libertinus Sans",
+        "font.family": familia,
         "font.size": CUERPO,
         "text.color": TEXTO,
         "axes.labelcolor": TEXTO,
@@ -183,7 +186,7 @@ def guardar(fig, destino):
 MARGEN_SVG = 0.08
 
 
-def guardar_svg(fig, destino):
+def guardar_svg(fig, destino, decimales=2):
     """Escribe el SVG a un ancho de lienzo fijo, reproducible byte a byte.
 
     El texto se guarda como trazos (`svg.fonttype: path`): un SVG insertado como
@@ -213,15 +216,15 @@ def guardar_svg(fig, destino):
         fig.savefig(destino, format="svg", bbox_inches=caja,
                     metadata={"Date": None, "Creator": None})
     plt.close(fig)
-    destino.write_text(_adelgazar(destino.read_text(encoding="utf-8")), encoding="utf-8")
+    destino.write_text(_adelgazar(destino.read_text(encoding="utf-8"), decimales), encoding="utf-8")
     return destino
 
 
-def _adelgazar(svg):
+def _adelgazar(svg, decimales=2):
     """Quita del SVG de matplotlib lo que no se ve.
 
     Las coordenadas van en puntos y con seis decimales; con dos, el error es de
-    unas milésimas de milímetro. El DOCTYPE apunta a una DTD externa, que en un
+    unas milésimas de milímetro. En un dibujo calcado basta con uno. El DOCTYPE apunta a una DTD externa, que en un
     EPUB sobra: ningún lector debe ir a la red para pintar una figura.
     """
     svg = re.sub(r"<!DOCTYPE[^>]*>\s*", "", svg)
@@ -231,7 +234,7 @@ def _adelgazar(svg):
 
     def redondear(atributo):
         return re.sub(r"-?\d+\.\d{3,}",
-                      lambda n: f"{float(n[0]):.2f}".rstrip("0").rstrip("."), atributo[0])
+                      lambda n: f"{float(n[0]):.{decimales}f}".rstrip("0").rstrip("."), atributo[0])
 
     svg = re.sub(r'\s(?:d|x|y|width|height)="[^"]*"', redondear, svg)
     return re.sub(r"\n\s*", "\n", svg)

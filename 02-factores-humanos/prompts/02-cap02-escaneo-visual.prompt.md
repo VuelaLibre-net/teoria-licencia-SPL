@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 02-cap02-escaneo-visual.jpg
+figura: 02-cap02-escaneo-visual.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-10-09"
+fecha: '2026-12-25'
 herramienta:
-  nombre: "ChatGPT (chatgpt.com)"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "Sin identificar: hay que confirmar si está adaptada de material ajeno y con qué licencia"
     licencia: "por confirmar"
@@ -17,7 +17,7 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: tools/figuras/02_factores_humanos.py
 ---
 
 # 02-cap02-escaneo-visual
@@ -27,13 +27,26 @@ horizonte como zona prioritaria, y que en viraje se vigila a lo largo del horizo
 ala. Texto en `cap02-fisiologia-aeronautica-basica-y-mantenimiento-de-salud.qmd`, «Técnicas de
 escaneo visual».
 
-**Estado.** Rehecha el 9 de octubre de 2026 (issue #60) desde cero, con el método del reloj del
-texto y el encargo de abajo, sin partir de la figura anterior; la duda de procedencia de aquella
-deja de aplicarse. Dibuja también el ciclo «mirar fuera, actitud, instrumentos» que promete el pie.
-Vuelve a `borrador`: falta la revisión técnica de la figura nueva y su versión inglesa, que sigue
-siendo la anterior.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Conserva el método del reloj y el
+ciclo «mirar fuera, actitud, instrumentos». Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/02-cap02-escaneo-visual.svg` y lo produce
+`tools/figuras/modelos_02.py`. Los textos, cajas, escalas y agujas los pone `escaneo_visual()`, en
+`tools/figuras/02_factores_humanos.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/02_factores_humanos.py [--lang en] 02-cap02-escaneo-visual
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 Generada con ChatGPT (chatgpt.com) el 09-10-2026 con el prompt de esta ficha, sin retoques
 posteriores. La figura anterior no tenía la procedencia documentada.
@@ -48,7 +61,7 @@ posteriores. La figura anterior no tenía la procedencia documentada.
   texto (12 en punto en el morro, barridos de atrás por la izquierda a atrás por la derecha, y por
   encima).
 
-## Prompt usado
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -74,7 +87,7 @@ Entrega una composición apaisada, con espacio suficiente para que las etiquetas
 lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 `en/02-human-performance/imagenes/` lleva desde el 20 de octubre de 2026 la figura española con los
 textos traducidos al inglés, editada con ChatGPT a partir de ella (issue #60); la traducción sigue
