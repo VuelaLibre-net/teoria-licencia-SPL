@@ -46,10 +46,17 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.2] — 22 de diciembre de 2026
+
+### Reimpresión del 25 de diciembre de 2026
+
+Unifica el estilo de las ilustraciones y corrige las que tenían errores. La versión no cambia; la
+fecha del libro, sí.
+
 **Qué releer:** tres figuras: la del cambio de frecuencia (cap02), la de la luz TX (cap03) y la del
 ATIS (cap04). El texto de los capítulos no cambia.
 
-### Figuras
+#### Figuras
 
 * **cap02, cambio de frecuencia** — el controlador da la frecuencia de autoinformación, 123,500, sin el
   corchete «la que corresponda en la zona».
@@ -58,7 +65,7 @@ ATIS (cap04). El texto de los capítulos no cambia.
 * **cap04, ATIS** — la radio dice «ATIS» en vez de 118.905, una frecuencia que el capítulo no da para
   Jerez.
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **Todos los capítulos** — 11 figuras estrenan estilo, con fondo blanco y dibujo plano. Son
   vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos. Cada una lleva un texto
@@ -70,11 +77,11 @@ ATIS (cap04). El texto de los capítulos no cambia.
 * **cap06, llamada de emergencia** — mismo orden, con el paso 3, «Qué pasa», destacado.
 * **cap07, bloqueo por montaña** — leyenda más corta.
 
-## [1.0.0-rc.2] — 22 de diciembre de 2026
+### Primera impresión, del 22 de diciembre de 2026
 
 **Qué releer:** nada; sólo cambian enlaces, no el texto.
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **Todos los capítulos y apéndice del syllabus** — las citas de 51 de las 52 notas al pie
   enlazan a la fuente oficial: el SERA y sus AMC y GM, los reglamentos 2023/1770, 2023/1771,

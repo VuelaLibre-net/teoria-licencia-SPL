@@ -226,6 +226,8 @@ Es borrador a propósito: compilar y verificar se automatiza, pero decidir que l
 
 El **número del tag** sale de la versión del libro menos maduro. Si ya está etiquetada, se sube el último dígito. El prefijo `v` es obligatorio: distingue el tag de la versión literal de los libros (`05-principios-vuelo-0.9.1-260802.pdf`).
 
+Una **reimpresión** publica los mismos libros con la misma versión y fecha nueva. En cada CHANGELOG, lo que estaba en `[En curso]` pasa a un apartado «Reimpresión del …» dentro de la entrada de esa versión, y el tag añade un dígito: tras `v1.0.0-rc.2`, `v1.0.0-rc.2.1`.
+
 Si el borrador sale mal, se borra y se vuelve a empezar:
 
 ```bash

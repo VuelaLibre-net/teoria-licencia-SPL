@@ -49,15 +49,22 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.2] — 22 de diciembre de 2026
+
+### Reimpresión del 25 de diciembre de 2026
+
+Unifica el estilo de las ilustraciones y corrige las que tenían errores. La versión no cambia; la
+fecha del libro, sí.
+
 **Qué releer:** en cap05, las figuras del cono de alcance y del error deliberado, y la frase que
 presenta esta técnica; en el Glosario, la entrada «Error deliberado».
 
-### Contenido
+#### Contenido
 
 * **cap05 y Glosario, error deliberado** — la referencia lineal puede pasar **por el objetivo o junto a
   él**. Antes sólo decía «por él».
 
-### Figuras
+#### Figuras
 
 * **cap05, error deliberado** — ahora es una vista desde muy arriba: la referencia es un río y el
   objetivo, una iglesia en su orilla. En la anterior, girar por la referencia no llevaba al objetivo.
@@ -67,17 +74,17 @@ presenta esta técnica; en el Glosario, la entrada «Error deliberado».
   coordenadas. El primero avisa de que el ángulo está muy exagerado.
 * **cap02, tablilla de desvíos** — la foto pasa a dibujo, con las mismas correcciones.
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **cap01, cap02, cap04, cap05 y cap06** — 11 figuras estrenan estilo, con fondo blanco y dibujo plano.
   Son vectoriales, así que se ven nítidas a cualquier tamaño, y en conjunto pesan menos de la mitad.
   La carta de ENAIRE y las fotos del GNSS y de la torre no cambian.
 
-## [1.0.0-rc.2] — 22 de diciembre de 2026
+### Primera impresión, del 22 de diciembre de 2026
 
 **Qué releer:** nada; sólo cambian enlaces, no el texto.
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **Todos los capítulos y apéndice del syllabus** — las citas de 19 de las 22 notas al pie
   enlazan a la fuente oficial: el SERA y el Reglamento 2018/1976 (Part-SAO y Part-SFCL) en

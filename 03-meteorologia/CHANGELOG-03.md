@@ -39,11 +39,17 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.2] — 22 de diciembre de 2026
+
+### Reimpresión del 25 de diciembre de 2026
+
+Unifica el estilo de las ilustraciones. La versión no cambia; la fecha del libro, sí.
+
 **Qué releer:** sólo el pie de la figura de estabilidad (cap03), que ahora deja claro que es la burbuja,
 y no el ambiente, la que queda más caliente. El resto del texto no cambia y las figuras conservan sus
 datos.
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **Todos los capítulos con figuras** — 23 figuras estrenan estilo, con fondo blanco y dibujo plano.
   Son vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos. Cada una lleva un texto
@@ -59,11 +65,11 @@ datos.
 * **cap10, mapa SIGWX** — es la misma carta oficial de AEMET; sólo cambia el aspecto de las marcas
   A–F y de su clave.
 
-## [1.0.0-rc.2] — 22 de diciembre de 2026
+### Primera impresión, del 22 de diciembre de 2026
 
 **Qué releer:** nada; sólo cambian enlaces, no el texto.
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **Capítulos 6, 9 y 10 y apéndice del syllabus** — las citas de las 11 notas al pie enlazan a
   la fuente oficial: el SERA y el Reglamento 2018/1976 (Part-SAO y Part-SFCL) en EUR-Lex, el

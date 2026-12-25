@@ -44,10 +44,17 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.2] — 22 de diciembre de 2026
+
+### Reimpresión del 25 de diciembre de 2026
+
+Unifica el estilo de las ilustraciones y corrige las que tenían errores. La versión no cambia; la
+fecha del libro, sí.
+
 **Qué releer:** cuatro figuras: los vórtices de punta de ala (cap01), la polar con viento de cara
 (cap02), el hilo de lana (cap04) y la espiral con su pie (cap07). El texto de los capítulos no cambia.
 
-### Figuras
+#### Figuras
 
 * **cap01, vórtices de punta de ala** — en el intradós, el aire de alta presión va hacia las puntas;
   iba hacia el fuselaje. La sustentación total es perpendicular al viento relativo medio.
@@ -59,7 +66,7 @@ rompe la compilación.
 * **cap07, espiral** — las viñetas del error llevan un marco rojo en lugar de un aspa, y el pie lo
   dice así.
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **Todos los capítulos** — las 16 figuras estrenan estilo, con fondo blanco y dibujo plano. Son
   vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos.
@@ -71,13 +78,13 @@ rompe la compilación.
 * **cap04, guiñada adversa** — el texto alternativo describía un alabeo a la izquierda; el dibujo es a
   la derecha.
 
-## [1.0.0-rc.2] — 22 de diciembre de 2026
+### Primera impresión, del 22 de diciembre de 2026
 
 **Qué releer:** en cap06, los pasos 1 y 2 de la salida de barrena y su resumen; en cap07, el
 recuadro «¿Y los aerofrenos?» y el resumen. Repasa también la entrada «Barrena» del glosario y las
 tarjetas `salida-de-barrena` y `aerofrenos-en-espiral`.
 
-### Corregido
+#### Corregido
 
 * **cap06, glosario y Anki** — la salida de barrena empieza por el pedal contrario a fondo, con
   los alerones centrados desde el principio; el paso 2 añade que no intentes levantar el ala con
@@ -91,7 +98,7 @@ tarjetas `salida-de-barrena` y `aerofrenos-en-espiral`.
   del límite del modelo, y con ellos fuera baja la carga de cálculo. Afecta al recuadro
   «¿Y los aerofrenos?», al resumen y a la tarjeta `aerofrenos-en-espiral` (#124, punto 05-3).
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **cap03, cap05, cap06, cap07 y apéndice del syllabus** — las citas de las 28 notas al pie
   enlazan a la fuente: la CS-22 Amendment 3 y las Easy Access Rules for Sailplanes de EASA, el

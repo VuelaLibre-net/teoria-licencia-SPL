@@ -40,16 +40,23 @@ rompe la compilación.
 
 ## [En curso]
 
+## [1.0.0-rc.2] — 22 de diciembre de 2026
+
+### Reimpresión del 25 de diciembre de 2026
+
+Unifica el estilo de las ilustraciones y corrige las que tenían errores. La versión no cambia; la
+fecha del libro, sí.
+
 **Qué releer:** cómo se reconoce un conector L'Hotellier mal cerrado (cap07, el párrafo y su figura),
 la lámina del tren (cap03) y el esquema eléctrico (cap12).
 
-### Contenido
+#### Contenido
 
 * **cap07, conectores L'Hotellier** — el texto dice en qué fijarse: si la rótula ha entrado del todo, **el
   pistón asoma junto a ella**. En el conector mal cerrado la rótula parece en su sitio, pero el pistón no
   asoma y el manguito se ha quedado arriba.
 
-### Figuras
+#### Figuras
 
 * **cap03, tren** — la rueda de cola del velero de abajo es una **rueda de cola de giro libre**; la figura
   la llamaba «fusible». El patín delantero del planeador clásico se rotula «Patín de morro».
@@ -59,7 +66,7 @@ la lámina del tren (cap03) y el esquema eléctrico (cap12).
   escala de 0, ±5 y ±10 m/s.
 * **cap06, FLARM** — los relojes del panel van sin cifras; las de la foto no tenían sentido.
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **Todos los capítulos con figuras** — las 21 figuras estrenan estilo, con fondo blanco y dibujo plano.
   También las que eran fotos. Son vectoriales, así que se ven nítidas a cualquier tamaño, y en conjunto
@@ -69,11 +76,11 @@ la lámina del tren (cap03) y el esquema eléctrico (cap12).
 * **cap01, cap05, cap09 y cap14** — siete figuras pequeñas se imprimen más anchas.
 * **cap08, documentos, y cap09, ciclo de mantenimiento** — recompuestas, sin título y con letra mayor.
 
-## [1.0.0-rc.2] — 22 de diciembre de 2026
+### Primera impresión, del 22 de diciembre de 2026
 
 **Qué releer:** nada; sólo cambian enlaces, no el texto.
 
-### Maqueta y producción
+#### Maqueta y producción
 
 * **Todos los capítulos y apéndice del syllabus** — las citas de 80 de las 86 notas al pie
   enlazan a la fuente oficial: la CS-22 Amendment 3 y las Easy Access Rules for Sailplanes de
