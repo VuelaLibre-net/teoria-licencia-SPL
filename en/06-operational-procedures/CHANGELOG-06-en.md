@@ -13,6 +13,14 @@ file it was translated from (`origen-commit`). Terminology follows `en/terminolo
 
 ## [In progress]
 
+**What to reread:** nothing; the bibliography gains five entries and the text does not change.
+
+### Layout and production
+
+* **Bibliography** — added the five sources the Spanish edition already listed: the BGA guide on
+  parachuting after a mid-air collision, the SZD-51-1 *Junior* flight manual and the emergency
+  parachute manuals (SPEKON RE-5L, RE-5L series 5+ and Softie).
+
 ## [0.9.1] — 22 December 2026
 
 **What to reread:** nothing; only figure labels and links change, not the text.
