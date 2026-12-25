@@ -1,15 +1,17 @@
 ---
 schema: 1
-figura: 09-cap01-coordenadas.png
+figura: 09-cap01-coordenadas.svg
 tipo: diagrama conceptual
-estado: revision-tecnica
-fecha:
+estado: borrador
+fecha: '2026-12-25'
 herramienta:
   nombre: matplotlib
   version: "3.10.9"
 fuentes:
   - referencia: elaboración propia a partir del texto del capítulo
     licencia: misma que la obra
+  - referencia: "costas: Natural Earth, 1:110m Land, https://www.naturalearthdata.com/"
+    licencia: dominio público
 restricciones: sin logotipos, marcas ni reproducción de documentos oficiales
 revision:
   persona:
@@ -23,27 +25,27 @@ master_editable: tools/figuras/09_navegacion.py
 
 **Por qué existe.** Sustituye a la ilustración provisional homónima (tarea 9.3 del PLAN-ACCION de la auditoría de julio de 2026), que no llevaba ni un rótulo.
 
-## Cómo se genera
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Las costas se proyectan desde las
+coordenadas de Natural Earth, no se dibujan a ojo: en la lámina, Brasil y África iban desplazados
+unos 10°. El meridiano de Greenwich es naranja, no rojo. Está en `borrador`: falta la revisión
+técnica final.
 
-No se ha usado ningún generador de imágenes. La figura se construye por código con
-matplotlib, desde `tools/figuras/09_navegacion.py`, función correspondiente a este
-nombre. La regeneración es reproducible:
+## Procedencia actual
+
+El modelo es una lámina que hizo Ramón con el generador de imágenes de OpenAI en diciembre de 2026.
+No se calca: la figura se dibuja entera, desde sus datos, con `coordenadas()`, en
+`tools/figuras/09_navegacion.py`, y matplotlib 3.10.9. Las costas están en
+`tools/figuras/datos/costas.json`, reducidas a una décima de grado.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
 
 ```bash
-python3 tools/figuras/09_navegacion.py 09-cap01-coordenadas
+python3 tools/figuras/09_navegacion.py [--lang en] 09-cap01-coordenadas
 ```
 
-`GUIA_ILUSTRACIONES.md` reserva la generación por IA para los diagramas conceptuales y
-la prohíbe en los gráficos cuantitativos, que «se construyen desde datos verificables».
-Aquí se ha elegido el código para **todas**, por dos razones:
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
 
-* Las cotas son cifras exactas que el propio capítulo calcula. Un generador no garantiza
-  que el número dibujado coincida con el del texto, y ese desajuste no lo detecta ningún
-  guardián del CI.
-* La geometría es el contenido. En el triángulo de velocidades, en el cono de alcance o
-  en la regla del 1 en 60, la figura sólo enseña algo si los ángulos y las longitudes
-  salen del mismo cálculo que el texto.
+## Procedencia de la versión anterior
 
-El estilo —paleta, tipografía Libertinus Sans y tamaño mínimo de 9 pt al tamaño final—
-está centralizado en `tools/figuras/estilo.py`, que aborta si la fuente no está en
-`recursos/fonts/`.
+PNG dibujado por código con el mismo script, sobre fondo blanco y con Libertinus Sans.

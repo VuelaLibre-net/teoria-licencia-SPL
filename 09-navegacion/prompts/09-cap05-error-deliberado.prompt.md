@@ -1,9 +1,9 @@
 ---
 schema: 1
-figura: 09-cap05-error-deliberado.png
+figura: 09-cap05-error-deliberado.svg
 tipo: diagrama conceptual
-estado: revision-tecnica
-fecha:
+estado: borrador
+fecha: '2026-12-25'
 herramienta:
   nombre: matplotlib
   version: "3.10.9"
@@ -19,31 +19,32 @@ master_editable: tools/figuras/09_navegacion.py
 
 # 09-cap05-error-deliberado
 
-**Qué enseña.** Ruta directa frente a ruta con error deliberado hacia una referencia lineal que pasa por el objetivo.
+**Qué enseña.** Ruta directa frente a ruta con error deliberado hacia una referencia lineal, un río que pasa junto al objetivo.
 
 **Por qué existe.** Figura nueva, para la técnica que se incorpora en esta versión.
 
-## Cómo se genera
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Pasa a vista cenital, por
+decisión de Ramón (25 de diciembre de 2026): la referencia lineal es un río y el objetivo, una
+iglesia en su orilla izquierda. En la versión anterior la referencia pasaba por debajo del objetivo
+y girar por ella no llevaba a él. El punto de corte se calcula sobre el eje del río con 15° de
+error, el máximo de los «diez o quince grados» del texto. El capítulo y el glosario dicen ahora «que
+pase por él o junto a él». Está en `borrador`: falta la revisión técnica final.
 
-No se ha usado ningún generador de imágenes. La figura se construye por código con
-matplotlib, desde `tools/figuras/09_navegacion.py`, función correspondiente a este
-nombre. La regeneración es reproducible:
+## Procedencia actual
+
+El modelo es una lámina que hizo Ramón con el generador de imágenes de OpenAI en diciembre de 2026.
+No se calca: la figura se dibuja entera, desde sus datos, con `error_deliberado()`, en
+`tools/figuras/09_navegacion.py`, y matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
 
 ```bash
-python3 tools/figuras/09_navegacion.py 09-cap05-error-deliberado
+python3 tools/figuras/09_navegacion.py [--lang en] 09-cap05-error-deliberado
 ```
 
-`GUIA_ILUSTRACIONES.md` reserva la generación por IA para los diagramas conceptuales y
-la prohíbe en los gráficos cuantitativos, que «se construyen desde datos verificables».
-Aquí se ha elegido el código para **todas**, por dos razones:
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
 
-* Las cotas son cifras exactas que el propio capítulo calcula. Un generador no garantiza
-  que el número dibujado coincida con el del texto, y ese desajuste no lo detecta ningún
-  guardián del CI.
-* La geometría es el contenido. En el triángulo de velocidades, en el cono de alcance o
-  en la regla del 1 en 60, la figura sólo enseña algo si los ángulos y las longitudes
-  salen del mismo cálculo que el texto.
+## Procedencia de la versión anterior
 
-El estilo —paleta, tipografía Libertinus Sans y tamaño mínimo de 9 pt al tamaño final—
-está centralizado en `tools/figuras/estilo.py`, que aborta si la fuente no está en
-`recursos/fonts/`.
+PNG dibujado por código con el mismo script, sobre fondo blanco y con Libertinus Sans.

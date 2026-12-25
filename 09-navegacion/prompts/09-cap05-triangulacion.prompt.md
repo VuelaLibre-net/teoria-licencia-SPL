@@ -1,9 +1,9 @@
 ---
 schema: 1
-figura: 09-cap05-triangulacion.png
+figura: 09-cap05-triangulacion.svg
 tipo: diagrama conceptual
-estado: revision-tecnica
-fecha: 2026-12-15
+estado: borrador
+fecha: '2026-12-25'
 herramienta:
   nombre: matplotlib
   version: "3.10.9"
@@ -23,29 +23,28 @@ master_editable: tools/figuras/09_navegacion.py
 
 **Por qué existe.** Sustituye a la ilustración provisional homónima (tarea 9.3) y añade lo que aquélla no decía: que el ángulo de corte determina la calidad del punto.
 
-**Estado.** Regenerada el 15 de diciembre de 2026 (auditoría dic. 2026, COH-02): rótulos fuera de la línea del río y «corte muy agudo» en lugar de «muy abierto».
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismos cortes, de 80° y 22°. Las
+elipses de incertidumbre se calculan con el mismo error σ en las dos líneas: sus semiejes valen
+σ/(√2·sen(θ/2)) y σ/(√2·cos(θ/2)). Está en `borrador`: falta la revisión técnica final.
 
-## Cómo se genera
+## Procedencia actual
 
-No se ha usado ningún generador de imágenes. La figura se construye por código con
-matplotlib, desde `tools/figuras/09_navegacion.py`, función correspondiente a este
-nombre. La regeneración es reproducible:
+El modelo es una lámina que hizo Ramón con el generador de imágenes de OpenAI en diciembre de 2026.
+No se calca: la figura se dibuja entera, desde sus datos, con `triangulacion()`, en
+`tools/figuras/09_navegacion.py`, y matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
 
 ```bash
-python3 tools/figuras/09_navegacion.py 09-cap05-triangulacion
+python3 tools/figuras/09_navegacion.py [--lang en] 09-cap05-triangulacion
 ```
 
-`GUIA_ILUSTRACIONES.md` reserva la generación por IA para los diagramas conceptuales y
-la prohíbe en los gráficos cuantitativos, que «se construyen desde datos verificables».
-Aquí se ha elegido el código para **todas**, por dos razones:
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
 
-* Las cotas son cifras exactas que el propio capítulo calcula. Un generador no garantiza
-  que el número dibujado coincida con el del texto, y ese desajuste no lo detecta ningún
-  guardián del CI.
-* La geometría es el contenido. En el triángulo de velocidades, en el cono de alcance o
-  en la regla del 1 en 60, la figura sólo enseña algo si los ángulos y las longitudes
-  salen del mismo cálculo que el texto.
+## Procedencia de la versión anterior
 
-El estilo —paleta, tipografía Libertinus Sans y tamaño mínimo de 9 pt al tamaño final—
-está centralizado en `tools/figuras/estilo.py`, que aborta si la fuente no está en
-`recursos/fonts/`.
+PNG dibujado por código con el mismo script, sobre fondo blanco y con Libertinus Sans.
+
+Regenerada el 15 de diciembre de 2026 (auditoría dic. 2026, COH-02): rótulos fuera de la línea del
+río y «corte muy agudo» en lugar de «muy abierto».

@@ -30,7 +30,7 @@ Antes de calcular nada, separa dos palabras que se confunden a todas horas. La *
 No confundas las tres velocidades que entran en juego: la **IAS** (indicada) es la que marca el anemómetro; la **TAS** (verdadera) es la IAS corregida por densidad, y crece aproximadamente un **2 % por cada 300 m** de altitud (unos 6,5-7 % por cada 1.000 m); y la **GS** (suelo) es la TAS combinada con el viento. En navegación siempre razonamos con **TAS** y **GS**, nunca con la IAS a secas. (El **Libro 7 — Planificación y Rendimiento de Vuelo** usa esta misma regla en su forma «2 % por 300 m».)
 :::
 
-![El triángulo de velocidades acotado: rumbo y TAS, viento, y la ruta y velocidad suelo que resultan de sumarlos](imagenes/09-cap04-triangulo-velocidades.png){#fig-09-cap04-triangulo-velocidades width="100%" fig-alt="Triángulo de velocidades a escala: el vector rumbo y TAS de 100 km/h apunta 13º a la izquierda de la trayectoria deseada; el viento de 040º a 30 km/h lo empuja hacia ella, y el resultado es la ruta sobre la trayectoria con una velocidad suelo de 78 km/h."}
+![El triángulo de velocidades acotado: rumbo y TAS, viento, y la ruta y velocidad suelo que resultan de sumarlos](imagenes/09-cap04-triangulo-velocidades.svg){#fig-09-cap04-triangulo-velocidades width="100%" fig-alt="Triángulo de velocidades a escala: el vector rumbo y TAS de 100 km/h apunta 13º a la izquierda de la trayectoria deseada; el viento de 040º a 30 km/h lo empuja hacia ella, y el resultado es la ruta sobre la trayectoria con una velocidad suelo de 78 km/h."}
 
 ## Deriva y ángulo de corrección (WCA)
 
@@ -168,7 +168,7 @@ Todos los cálculos anteriores se pueden hacer con lápiz, con una calculadora o
 4. Desliza la regleta hasta que la marca del viento caiga sobre **el arco de tu TAS**.
 5. Lee los dos resultados: la **velocidad suelo** en el arco que queda bajo el ojal, y el **ángulo de corrección de deriva** en la radial de deriva por la que pasa la marca. Si la marca queda a la izquierda del eje, el WCA se resta de la trayectoria; si queda a la derecha, se suma.
 
-![La cara del viento del computador circular, con los datos del triángulo de velocidades: la marca del viento cae sobre el arco de la TAS y la radial de 13º, y bajo el ojal se lee la velocidad suelo](imagenes/09-cap04-computador-cara-viento.png){#fig-09-cap04-computador-cara-viento width="100%" fig-alt="Esquema de la cara del viento: una regleta rectangular con arcos de velocidad de 70 a 140 y radiales de deriva de 5 en 5 grados, bajo un disco giratorio graduado con 090 en el índice superior. Desde el ojal central sale hacia arriba a la izquierda la marca del viento de 30 km/h, que cae sobre el arco 100 y la radial de 13 grados a la izquierda. El ojal queda sobre 78 km/h."}
+![La cara del viento del computador circular, con los datos del triángulo de velocidades: la marca del viento cae sobre el arco de la TAS y la radial de 13º, y bajo el ojal se lee la velocidad suelo](imagenes/09-cap04-computador-cara-viento.svg){#fig-09-cap04-computador-cara-viento width="100%" fig-alt="Esquema de la cara del viento: una regleta rectangular con arcos de velocidad de 70 a 140 y radiales de deriva de 5 en 5 grados, bajo un disco giratorio graduado con 090 en el índice superior. Desde el ojal central sale hacia arriba a la izquierda la marca del viento de 30 km/h, que cae sobre el arco 100 y la radial de 13 grados a la izquierda. El ojal queda sobre 78 km/h."}
 
 ::: {.callout-note title="Airmanship"}
 El computador circular no es nostalgia. Funciona sin batería, no se apaga con el sol de frente y obliga a ver el problema como lo que es: un triángulo. Quien sabe usarlo detecta al instante que un resultado del ordenador de a bordo es absurdo, porque lleva el orden de magnitud en la cabeza.
@@ -228,7 +228,7 @@ $$
 
 La corrección total es la suma de las dos (@fig-09-cap04-regla-1-en-60). De ahí viene la regla popular de «dobla el error»: **sólo vale si has recorrido justo la mitad del tramo**, porque entonces lo recorrido y lo que queda son iguales. Fuera de ese caso, doblar el error te lleva a otro sitio.
 
-![La regla del 1 en 60: el error cometido se calcula sobre lo recorrido y el ángulo de cierre sobre lo que queda; la corrección es la suma de los dos](imagenes/09-cap04-regla-1-en-60.png){#fig-09-cap04-regla-1-en-60 width="100%" fig-alt="Tramo de 40 NM entre salida y destino. Tras recorrer 20 NM, la posición real está 2 NM a la derecha de la ruta: el error es de 6º y el ángulo de cierre hasta el destino, por las 20 NM restantes, otros 6º; la corrección total es de 12º a la izquierda."}
+![La regla del 1 en 60: el error cometido se calcula sobre lo recorrido y el ángulo de cierre sobre lo que queda; la corrección es la suma de los dos](imagenes/09-cap04-regla-1-en-60.svg){#fig-09-cap04-regla-1-en-60 width="100%" fig-alt="Tramo de 40 NM entre salida y destino. Tras recorrer 20 NM, la posición real está 2 NM a la derecha de la ruta: el error es de 6º y el ángulo de cierre hasta el destino, por las 20 NM restantes, otros 6º; la corrección total es de 12º a la izquierda."}
 
 ::: {.ejercicio}
 **Ejercicio 4.5 — Corregir sobre la marcha.**

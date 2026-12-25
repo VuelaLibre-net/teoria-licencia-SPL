@@ -1,6 +1,6 @@
 ---
 origen: 09-navegacion/cap05-navegacion-en-vuelo.qmd
-origen-commit: 20182aa
+origen-commit: d3fee00
 ---
 
 # In-flight navigation
@@ -64,7 +64,7 @@ $$
 
 With that same theoretical range of 30 km, flying at 90 km/h TAS, the glide lasts 20 minutes, and a 30 km/h wind carries the air 10 km in that time. Into wind it leaves you at 20 km; downwind it takes you to 40 km; and across wind you get 28.3 km, because part of your speed is spent correcting for drift. You only gain range downwind (@fig-09-cap05-cono-de-alcance). If you also adapt your speed to the wind, as seen in Book 7, the figure is no longer an exact circle, but across wind it still does not exceed the 30 km of still air.
 
-![The glide cone with wind: at constant TAS, the still-air circle keeps its radius and shifts downwind by the distance the air travels during the glide](imagenes/09-cap05-cono-de-alcance.png){#fig-09-cap05-cono-de-alcance width="100%" fig-alt="Two circles of 30 km radius. The still-air one, dashed, is centred on the sailplane's position; the wind one, green, is shifted 10 km downwind of a 30 km/h wind. From the position, the green circle is 20 km away into wind, 40 km downwind and 28.3 km across wind."}
+![The glide cone with wind: at constant TAS, the still-air circle keeps its radius and shifts downwind by the distance the air travels during the glide](imagenes/09-cap05-cono-de-alcance.svg){#fig-09-cap05-cono-de-alcance width="100%" fig-alt="Two circles of 30 km radius. The still-air one, dashed, is centred on the sailplane's position; the wind one, green, is shifted 10 km downwind of a 30 km/h wind. From the position, the green circle is 20 km away into wind, 40 km downwind and 28.3 km across wind. A dashed 30 km line joins the shifted centre to that crosswind point: with the 10 km shift it forms a right-angled triangle."}
 
 ::: {.callout-warning title="Safety"}
 The handbook glide ratio is measured in still air and in steady straight flight. The real air between thermals is **sinking**, and that sink adds to yours. Always plan with a degraded glide ratio (many pilots use half the nominal figure) and **arrive with height to spare**: 300 m above the field is a reasonable minimum to have time to organise the circuit.
@@ -151,15 +151,15 @@ The crossing of those two lines of position fixes your position with reasonable 
 
 The two lines should cross as close to **perpendicular** as possible (@fig-09-cap05-triangulacion). Two nearly parallel references cross at a very acute angle and the point of intersection becomes imprecise: a small error in either shifts the position several kilometres along the line.
 
-![Two lines of position fix a point, but the quality of the fix depends on the angle at which they cross: the more acute, the more the uncertainty stretches along the line](imagenes/09-cap05-triangulacion.png){#fig-09-cap05-triangulacion width="100%" fig-alt="Two crossings of lines of position. On the left, a road and a river crossing almost at right angles, with a small area of uncertainty: reliable position. On the right, two lines crossing at a very narrow angle, with an area of uncertainty elongated along them: imprecise position."}
+![Two lines of position fix a point, but the quality of the fix depends on the angle at which they cross: the more acute, the more the uncertainty stretches along the line](imagenes/09-cap05-triangulacion.svg){#fig-09-cap05-triangulacion width="100%" fig-alt="Two crossings of lines of position. On the left, a road and a river crossing almost at right angles, with a small area of uncertainty: reliable position. On the right, two lines crossing at a very narrow angle, with an area of uncertainty elongated along them: imprecise position."}
 
 ## The deliberate error
 
 Looking for a small point by flying exactly at it has a problem: when you get to the area and do not see it, you do not know whether it is to your left or to your right. And with an even chance of being wrong, you spend height searching on the wrong side.
 
-The classic solution is called **deliberate error** (*dog-leg*, or *aiming off*): instead of aiming at the point, you aim **clearly to one side** (ten or fifteen degrees are enough) towards a linear feature that passes through it: a road, a river, a railway. When you reach that line there is no doubt which way to turn, because you know for certain which side you are on (@fig-09-cap05-error-deliberado). You fly a little further and arrive for sure.
+The classic solution is called **deliberate error** (*dog-leg*, or *aiming off*): instead of aiming at the point, you aim **clearly to one side** (ten or fifteen degrees are enough) towards a linear feature that passes through it or beside it: a road, a river, a railway. When you reach that line there is no doubt which way to turn, because you know for certain which side you are on (@fig-09-cap05-error-deliberado). You fly a little further and arrive for sure.
 
-![The deliberate error: by aiming to one side on purpose, when you cross the linear feature you know for certain which way to turn](imagenes/09-cap05-error-deliberado.png){#fig-09-cap05-error-deliberado width="100%" fig-alt="From the departure point, the direct route to a small target beside a linear feature leaves doubt about which way to turn on arrival. The route with deliberate error aims on purpose to one side of the target, crosses the feature and turns along it towards the target without hesitation."}
+![The deliberate error: by aiming to one side on purpose, when you cross the linear feature you know for certain which way to turn](imagenes/09-cap05-error-deliberado.svg){#fig-09-cap05-error-deliberado width="100%" fig-alt="View from high above of fields crossed by a winding river. On its left bank is the small target, a church. The direct route from the departure point leaves doubt about which way to turn on arrival. The route with deliberate error aims on purpose to one side, crosses the river and turns left, beside it, to the church."}
 
 ::: {.callout-tip title="Golden rule"}
 The deliberate error swaps **a doubt for a detour**. It is almost always a good deal, above all when the point you are looking for is a small aerodrome, the terrain is monotonous and you have little height left for exploring.
