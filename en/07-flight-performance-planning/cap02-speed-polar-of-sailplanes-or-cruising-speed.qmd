@@ -1,6 +1,6 @@
 ---
 origen: 07-planificacion-rendimiento/cap02-polar-de-velocidades-de-planeadores-o-velocidad-de-crucero.qmd
-origen-commit: 0c89f90
+origen-commit: 5e39c4d
 ---
 
 # Speed polar of sailplanes or cruising speed
@@ -25,7 +25,7 @@ The polar curve plots rate of sink against airspeed. It is your glider's DNA: ev
 * **Minimum sink speed**: the highest point of the curve. At this speed you lose the fewest metres per second; it is the ideal speed for staying airborne while you wait for a thermal.
 * **Best glide speed (L/D)**: the point where the tangent from the origin touches the curve. At this speed you cover the greatest possible distance for every metre of height lost; it is your gliding speed in still air.
 
-![The polar shows the relationship between airspeed and rate of sink for a given mass and configuration, in steady straight flight and in still air. It identifies three characteristic speeds: ① the stall speed, ② the minimum sink speed, which gives the longest time in the air, and ③ the best glide speed, which covers the greatest horizontal distance for the height available. The last is found by drawing from the origin of the axes a straight line tangent to the polar. The scales of the two axes are different.](imagenes/07-cap02-polar-anotada.png){#fig-07-cap02-polar-anotada fig-alt="Polar curve with indicated airspeed from 0 to 200 km/h along the top and rate of sink from 0 to 3.4 m/s downwards. Three vertical lines mark the stall, around 70 km/h, minimum sink, around 85 km/h at 0.8 m/s, and best glide, around 95 km/h, where the tangent drawn from the origin touches; the angle between that tangent and the horizontal is the glide angle."}
+![The polar shows the relationship between airspeed and rate of sink for a given mass and configuration, in steady straight flight and in still air. It identifies three characteristic speeds: ① the stall speed, ② the minimum sink speed, which gives the longest time in the air, and ③ the best glide speed, which covers the greatest horizontal distance for the height available. The last is found by drawing from the origin of the axes a straight line tangent to the polar. The scales of the two axes are different.](imagenes/07-cap02-polar-anotada.svg){#fig-07-cap02-polar-anotada width="100%" fig-alt="Polar curve with airspeed from 0 to 200 km/h along the top and rate of sink from 0 to 3.6 m/s downwards. Three numbered points mark the stall, at 70 km/h; minimum sink, at 84 km/h and 0.8 m/s; and best glide, at 95 km/h, where the curve touches the tangent drawn from the origin. At 140 km/h the curve passes through 2 m/s."}
 
 The polar can also be read in numbers. The glide ratio at any speed is the speed divided by the rate of sink, with both in the same units:
 
@@ -49,7 +49,7 @@ Remember the water ballast from the previous chapter? This is why it works, show
 
 The polar in the manual, moreover, is that of a clean, dry glider. Squashed insects on the leading edge and raindrops break up the laminar flow over the aerofoil: the rate of sink rises at every speed, and the stall speed may rise too. Fly with a margin when the wing is dirty or wet, and clean it between flights. In gliders with flaps, each setting has its own polar: negative flap for running, positive for slow turns in a thermal. The flight manual states which setting goes with each speed range.
 
-![Shift of the polar curve with weight: with water ballast, the polar slides along the same tangent from the origin. The best glide ratio is still 40, but it is reached at 110 km/h instead of 95, and minimum sink gets worse](imagenes/07-cap02-polar-peso.png){#fig-07-cap02-polar-peso fig-alt="Two polar curves, dry and with water ballast, with indicated airspeed on the horizontal axis and rate of sink downwards. The same tangent from the origin, a glide ratio of 40, touches the dry polar at 95 km/h and the ballasted one at 110 km/h; the minimum sink point moves from about 75 to about 87 km/h and drops."}
+![Shift of the polar curve with weight: with water ballast, the polar slides along the same tangent from the origin. The best glide ratio is still 40, but it is reached at 110 km/h instead of 95, and minimum sink gets worse](imagenes/07-cap02-polar-peso.svg){#fig-07-cap02-polar-peso width="100%" fig-alt="Two polar curves, dry and with water ballast, with indicated airspeed along the top and rate of sink downwards. The same tangent from the origin, a glide ratio of 40, touches the dry polar at 95 km/h and the ballasted one at 110 km/h; the minimum sink point moves from about 75 to about 87 km/h and drops."}
 
 ## MacCready theory: matching speed to the day
 
@@ -71,7 +71,7 @@ The polar in the flight manual is drawn for still air. In the real world the air
 * **Tailwind**: fly a little slower than best glide speed, but not below minimum sink speed: you stay airborne longer and the wind pushes you for longer.
 * **Sinking air (sink)**: speed up. The sooner you get out of the area that is pushing you down, the less total height you lose.
 
-![Effect of a headwind on the optimum speed: the tangent starts 40 km/h to the right of the origin and touches the polar at a higher speed](imagenes/07-cap02-polar-viento.png){#fig-07-cap02-polar-viento fig-alt="Polar curve with indicated airspeed from 40 to 240 km/h and rate of sink down to 6.5 m/s. On the speed axis, a yellow band from 0 to 40 stands for a 40 km/h headwind; the tangent starts from that point and touches the polar at about 107 km/h, labelled as best glide speed. The labels are in Spanish."}
+![Effect of a headwind on the optimum speed: the tangent starts 40 km/h to the right of the origin and touches the polar at a higher speed](imagenes/07-cap02-polar-viento.svg){#fig-07-cap02-polar-viento width="100%" fig-alt="Polar curve with indicated airspeed from 0 to 220 km/h along the top and rate of sink from 0 to 5 m/s downwards. An orange band from 0 to 40 km/h stands for the headwind. The still-air tangent, dashed, starts at the origin and touches the polar at about 99 km/h; the headwind tangent starts at 40 km/h and touches it at about 113 km/h."}
 
 ## IAS and TAS: when the airspeed indicator “lies”
 
@@ -85,7 +85,7 @@ Why does this matter to you in Spain? Because many of the gliding aerodromes on 
 
 @fig-07-cap02-ias-tas-altitud puts figures on that gap: taking off from an aerodrome on the meseta you are already flying 7 % faster than the instrument shows, and at the top of a wave, 27 %.
 
-![What separates TAS from IAS as you climb, with the rule of 2 % for every 300 m: for an indicated 100 km/h, the real speed grows by 7 % over the meseta and by 27 % at the wave ceiling. The dashed curve is the standard atmosphere: the rule overshoots a little](imagenes/07-cap02-ias-tas-altitud.png){#fig-07-cap02-ias-tas-altitud fig-alt="Graph of speed against altitude, from 0 to 4,000 m, for an IAS of 100 km/h, shown as a vertical dashed line. The TAS line with the 2 % rule reaches 107 km/h at 1,000 m (+7 %) and 127 km/h at 4,000 m (+27 %); the dashed standard atmosphere curve lies to its left, at about 122 km/h at 4,000 m." width="100%"}
+![What separates TAS from IAS as you climb, with the rule of 2 % for every 300 m: for an indicated 100 km/h, the real speed grows by 7 % over the meseta and by 27 % at the wave ceiling. The dashed curve is the standard atmosphere: the rule overshoots a little](imagenes/07-cap02-ias-tas-altitud.svg){#fig-07-cap02-ias-tas-altitud fig-alt="Graph of speed against altitude, from 0 to 4,000 m, for an IAS of 100 km/h, shown as a vertical dashed line. The TAS line with the 2 % rule reaches 107 km/h at 1,000 m (+7 %) and 127 km/h at 4,000 m (+27 %); the dashed standard atmosphere curve lies to its left, at about 122 km/h at 4,000 m." width="100%"}
 
 ::: {.callout-important title="Regulation"}
 Your glider's speed limitations appear in the **approved flight manual (AFM)** and derive from the European certification specification **CS-22**: V~NE~ (never exceed speed), V~A~ (manoeuvring speed) and V~RA~ (rough air speed, where the green arc of the airspeed indicator ends).^[[EASA Certification Specifications CS-22, CS 22.1505, CS 22.1507 and CS 22.1517](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).] V~A~ and V~RA~ are different speeds, even though in many types they have the same value.

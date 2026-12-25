@@ -1,6 +1,6 @@
 ---
 origen: 07-planificacion-rendimiento/cap05-monitoreo-del-vuelo-y-replanificacion-en-vuelo.qmd
-origen-commit: 0c89f90
+origen-commit: 5e39c4d
 ---
 
 # Flight monitoring and in-flight re-planning
@@ -24,7 +24,7 @@ Imagine a cone reaching down from your glider to the ground, with its tip at you
 * **The shape of the cone**: in still air, its base is a circle centred below you. With wind, if you hold your speed, the circle is displaced downwind; if you adapt it (faster into wind, slower downwind), it becomes an oval, short into wind and long downwind.
 * **The decision horizon**: do not wait until your destination is on the edge of the cone. If the goal is beyond your visual or instrument reach, it is time to re-plan.
 
-![The glide cone for a glide ratio of 1:30 from a height of 1,000 m](imagenes/07-cap05-cono-alcance.png){#fig-07-cap05-cono-alcance fig-alt="Aerial view of a landscape of fields, rivers and hills with a glider 1,000 m above the ground. A blue cone reaches down from it to a circle with a 30 km radius; a box gives the glide ratio 1:30 and the sum 1,000 m × 30 = 30 km. The labels are in Spanish."}
+![The glide cone for a glide ratio of 1:30 from a height of 1,000 m](imagenes/07-cap05-cono-alcance.svg){#fig-07-cap05-cono-alcance width="100%" fig-alt="Aerial view of a landscape of fields, rivers and hills with a glider 1,000 m above the ground. A blue cone reaches down from it to a circle with a 30 km radius, with the height greatly exaggerated. Boxes give the glide ratio 1:30, the theoretical range in still air and the sum 1,000 m × 30 = 30 km."}
 
 ## Mental arithmetic: quick rules in the cockpit
 
@@ -48,7 +48,7 @@ Working out the final glide once and flying it on blind faith is betting the tas
 
 The strength of the method lies in the trend: one reading tells you where you are; two readings compared tell you where you are going. Steady sink of 0.5 m/s gets lost in the variometer's noise, but it stands out when you compare the margin at the starting point with the one at the midpoint (@fig-07-cap05-metodo-tres-puntos).
 
-![The two traces of the final glide: the margin that holds at +300 m and the one that drops to +150 m at the midpoint and keeps falling. What decides is not the value, it is the slope](imagenes/07-cap05-metodo-tres-puntos.png){#fig-07-cap05-metodo-tres-puntos fig-alt="Graph of the planned arrival margin against the distance flown on a 20 km final glide, with three vertical lines: at the start, at the midpoint and 5 km from the destination. The green trace holds at +300 m; the red one drops to +150 m at the midpoint and reaches zero at the destination." width="100%"}
+![The two traces of the final glide: the margin that holds at +300 m and the one that drops to +150 m at the midpoint and keeps falling. What decides is not the value, it is the slope](imagenes/07-cap05-metodo-tres-puntos.svg){#fig-07-cap05-metodo-tres-puntos fig-alt="Graph of the planned arrival margin against the distance flown on a 20 km final glide, with three vertical lines: at the start, at the midpoint and 5 km from the destination. The green trace holds at +300 m; the orange one drops to +150 m at the midpoint and reaches zero at the destination." width="100%"}
 
 * **Safety box**: throughout the final glide, keep at least one alternate aerodrome or known field inside the glide cone with a minimum arrival height of 300 m AGL. The day the midpoint margin collapses, you will be glad to have the alternative already chosen.
 

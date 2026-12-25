@@ -1,39 +1,53 @@
 #!/usr/bin/env python3
-"""Figuras técnicas del libro 07 — Planificación y Rendimiento de Vuelo.
+"""Figuras del libro 07 — Planificación y Rendimiento de Vuelo.
 
-⚠️ **Todas las cifras salen del propio capítulo.** No hay ni un dato inventado
-ni redondeado a ojo: los cuatro casos de centrado son los que el cap01 calcula,
-la regla del 2 % por 300 m, la fineza 40 y el máximo planeo a 95 y 110 km/h son
-los que enuncia el cap02 y los márgenes de +300 m
-y +150 m son los del método de los tres puntos del cap05. Si el texto cambia una
-cifra, hay que cambiarla aquí y regenerar; por eso van juntas en un solo fichero
-y con la fuente anotada en cada función.
+⚠️ **Todas las cifras salen del propio capítulo.** Los casos de centrado son los que
+calcula el cap01; la regla del 2 % por cada 300 m, la fineza 40 y las velocidades de
+las polares, los del cap02; los márgenes de +300 m y +150 m, los del método de los
+tres puntos del cap05. Si el texto cambia una cifra, hay que cambiarla aquí y
+regenerar; por eso cada función anota su fuente. Las tangentes a las polares **se
+calculan**: el punto que marcan es el de contacto de verdad.
 
-Es también la razón de dibujarlas por código y no con un generador de imágenes:
-`GUIA_ILUSTRACIONES.md` reserva la IA para los diagramas conceptuales y la
-prohíbe en los gráficos cuantitativos, que «se construyen desde datos
-verificables». Estos cuatro lo son.
+Dos figuras llevan un dibujo de fondo sin rótulos, `arte/07-*.svg`, que calca
+`modelos_07.py`; el resto se dibuja entero aquí.
 
-Los rótulos van en los dos idiomas, cada uno con `t(español, inglés)`: la
-edición inglesa (en/) comparte las cifras y sólo cambia el texto y el formato
-de los números. Al tocar un rótulo, tócalo en los dos.
+Los rótulos van en los dos idiomas con `t(español, inglés)`; uno que no cabe en su
+sitio detiene el script. Al tocar un rótulo, tócalo en los dos.
 
 Uso:
-    python3 tools/figuras/07_planificacion.py [--lang en] [nombre ...]
+    python3 tools/figuras/07_planificacion.py [--lang en] [--salida DIR] [nombre ...]
+
+Con `--salida` escribe en `DIR/es` o `DIR/en` en lugar de en `imagenes/`, para
+revisar antes de publicar.
 """
 
 import sys
+from math import acos, atan2, cos, pi, sin
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import matplotlib.patches as mpatches
+import matplotlib.pyplot as plt
 import numpy as np
 
+from esquemas import BLANCO, disco, lienzo_pixeles, linea, pegar_arte, poligono
+from esquemas import rotulo as rotulo_comun
 from estilo import (
-    ATENCION, ESTRUCTURA, MENOR, RESISTENCIA, SEGURA, SUSTENTACION, TEXTO,
-    guardar, lienzo, usar_estilo,
+    ANCHO_PULGADAS, CREMA, MARINO, NARANJA, NARANJA_TEXTO, TEXTO, VERDE_AZULADO,
+    guardar_svg, lienzo, usar_estilo,
 )
+
+FONDO = CREMA
+ESTRUCTURA = MARINO
+CUERPO, MENOR = 11, 9.5
+AZUL = "#2767A8"
+AIRE = "#437A9C"
+AIRE_CLARO = "#D7E7EA"
+NARANJA_CLARO = "#FBE3CF"
+GRIS = "#5C7F92"
+REJILLA = "#D5DDE0"
+SIN_LINEA = dict(fc=FONDO, ec="none", pad=1.5)      # fondo de un rótulo de gráfica
 
 RAIZ = Path(__file__).resolve().parent.parent.parent
 DESTINOS = {
@@ -48,8 +62,165 @@ def t(es, en):
     return en if IDIOMA == "en" else es
 
 
+def num(valor, decimales=2):
+    """Número con la coma decimal del español o el punto del inglés."""
+    texto = f"{valor:.{decimales}f}"
+    return texto if IDIOMA == "en" else texto.replace(".", ",")
+
+
 def destino(nombre):
     return DESTINOS[IDIOMA] / nombre
+
+
+# --------------------------------------------------------------------------
+# Trazos comunes
+# --------------------------------------------------------------------------
+def rotulo(ax, x, y, texto, ancho=None, **kw):
+    return rotulo_comun(ax, x, y, texto, ancho, **{"fontsize": MENOR, "ha": "center", **kw})
+
+
+def negrita(ax, x, y, texto, ancho=None, **kw):
+    return rotulo(ax, x, y, texto, ancho, **{"fontweight": "bold", "color": ESTRUCTURA, **kw})
+
+
+def punto(ax):
+    """Unidades del lienzo que mide un punto de imprenta."""
+    x0, x1 = ax.get_xlim()
+    return abs(x1 - x0) / (72 * ANCHO_PULGADAS)
+
+
+def flecha(ax, puntos, color=ESTRUCTURA, lw=2.0, punta=7.0, z=6, halo=None, **kw):
+    """Línea con punta maciza al final; grosor y punta, en puntos de imprenta."""
+    e = punto(ax)
+    p = [np.array(q, float) for q in puntos]
+    u = (p[-1] - p[-2]) / np.hypot(*(p[-1] - p[-2]))
+    n = np.array([-u[1], u[0]]) * punta * 0.42 * e
+    base = p[-1] - u * punta * e
+    if halo:
+        poligono(ax, [p[-1], base + n, base - n], halo, z - .02, borde=halo, lw=3)
+    poligono(ax, [p[-1], base + n, base - n], color, z + .1)
+    p[-1] = p[-1] - u * punta * e * 0.85
+    linea(ax, p, color, lw, z, halo=halo, **{"solid_capstyle": "butt", **kw})
+
+
+def caja(ax, x0, y0, x1, y1, relleno=FONDO, borde=ESTRUCTURA, lw=1.6, z=5, radio=12):
+    ax.add_patch(mpatches.FancyBboxPatch(
+        (x0, y0), x1 - x0, y1 - y0, boxstyle=f"round,pad=0,rounding_size={radio}",
+        facecolor=relleno, edgecolor=borde, lw=lw, zorder=z))
+
+
+def insignia(ax, x, y, texto, r=25, tam=CUERPO + 3, relleno=ESTRUCTURA, z=7):
+    disco(ax, x, y, r, relleno, z=z)
+    rotulo(ax, x, y + r * .04, texto, fontsize=tam, fontweight="bold", color=BLANCO, zorder=z + 1)
+
+
+def ejes(ax, izquierda=.09, abajo=.11, derecha=.985, arriba=.985):
+    """Ejes de gráfica sobre todo el ancho del lienzo."""
+    ax.set_axis_on()
+    ax.set_aspect("auto")
+    ax.figure.subplots_adjust(left=izquierda, right=derecha, bottom=abajo, top=arriba)
+    for lado in ("top", "right"):
+        ax.spines[lado].set_visible(False)
+    for lado in ("bottom", "left"):
+        ax.spines[lado].set_linewidth(1.2)
+    ax.tick_params(labelsize=MENOR, width=1.0)
+
+
+def texto(ax, x, y, cadena, color=TEXTO, **kw):
+    """Rótulo de gráfica, con fondo que lo separa de las líneas."""
+    return ax.text(x, y, cadena, **{"color": color, "fontsize": MENOR, "ha": "center", "va": "center",
+                                    "zorder": 8, "linespacing": 1.15, **kw})
+
+
+def senala(ax, cadena, xy, xytext, color=TEXTO, **kw):
+    """Rótulo de gráfica con línea guía."""
+    return ax.annotate(cadena, xy=xy, xytext=xytext, zorder=8, **{
+        "fontsize": MENOR, "color": color, "ha": "center", "va": "center", "linespacing": 1.15,
+        "arrowprops": dict(arrowstyle="-", color=color, lw=.9, shrinkA=1, shrinkB=0), **kw})
+
+
+def cota(ax, x0, x1, y, cadena, color, ancho, dy=-22):
+    """Cota horizontal con punta en los dos extremos y su valor encima."""
+    m = (x0 + x1) / 2
+    flecha(ax, [(m, y), (x0, y)], color, 1.6)
+    flecha(ax, [(m, y), (x1, y)], color, 1.6)
+    negrita(ax, m, y + dy, cadena, ancho, color=NARANJA_TEXTO if color == NARANJA else color)
+
+
+# --------------------------------------------------------------------------
+# cap01 — Datum, brazo y momento
+# --------------------------------------------------------------------------
+def datum_momento():
+    """El planeador de perfil, a escala en horizontal: 176 píxeles por metro.
+
+    Fuente (cap01…qmd, «Cálculo de masa y centrado»): el datum en el borde de ataque
+    del ala, en el encastre; brazo negativo hacia el morro y positivo hacia la cola.
+    Los pesos son un ejemplo propio de la figura, y la suma se hace aquí.
+    """
+    datum, metro = 457, 176
+    pesos = (  # nombre, kg, brazo, altura del punto, centro del rótulo
+        (t("Lastre de morro", "Nose ballast"), 5, -2.0, 331, 118),
+        (t("Piloto", "Pilot"), 80, -.8, 313, 300),
+        (t("Planeador vacío", "Empty glider"), 300, .6, 303, 722),
+        (t("Lastre de cola", "Fin ballast"), 5, 4.5, 307, 1010))
+    masa = sum(p[1] for p in pesos)
+    momento = sum(p[1] * p[2] for p in pesos)
+    cg = momento / masa
+
+    def signo(v, dec):
+        return ("+" if v > 0 else "−") + num(abs(v), dec)
+
+    fig, ax = lienzo_pixeles((20, -26, 1388, 704))
+    pegar_arte(ax, "07-cap01-datum-momento", z=2)
+    rotulo(ax, 1376, -4, t("Ejemplo didáctico · Datos ficticios", "Teaching example · Fictitious data"), 420,
+           ha="right", color=GRIS)
+    linea(ax, [(datum, 172), (datum, 556)], MARINO, 1.8, 5, ls=(0, (4, 2.5)))
+    negrita(ax, datum + 12, 60, "DATUM · 0 m", 180)
+    rotulo(ax, datum + 12, 112, t("borde de ataque\nen el encastre", "leading edge\nat the root"), 200)
+    for nombre, kg, brazo, y, x in pesos:
+        color = NARANJA if brazo < 0 else VERDE_AZULADO
+        tinta = NARANJA_TEXTO if brazo < 0 else VERDE_AZULADO
+        px = datum + brazo * metro
+        negrita(ax, x, 60, nombre, 210)
+        negrita(ax, x, 98, f"{kg} kg", 150, color=tinta, fontsize=CUERPO + 3)
+        m = kg * brazo
+        rotulo(ax, x, 138, signo(m, 0 if m == round(m) else 1) + " kg·m", 190, color=tinta)
+        codo = [(x, 160), (px, 190)] if brazo < 0 else [(x, 160), (x, 184), (px, 262)] if kg > 5 else \
+            [(x, 160), (x, 196)]
+        linea(ax, [*codo, (px, y)], color, 1.5, 6)
+        linea(ax, [(px, y), (px, 452 if abs(brazo) < 1 else 540)], color, 1.3, 5, ls=(0, (3, 2.5)))
+        disco(ax, px, y, 10, color, FONDO, 1, 7)
+    for brazo, y in ((-.8, 443), (.6, 443), (-2.0, 530), (4.5, 530)):
+        x0, x1 = sorted((datum, datum + brazo * metro))
+        # El valor de la cota corta no cabe entre sus dos líneas: va al lado.
+        corta = brazo == .6
+        cota(ax, x0, x1, y, "" if corta else signo(brazo, 2) + " m", NARANJA if brazo < 0 else VERDE_AZULADO, 200)
+        if corta:
+            negrita(ax, x1 + 10, y, signo(brazo, 2) + " m", 130, ha="left", color=VERDE_AZULADO)
+    # El centro de gravedad, con su símbolo.
+    x, y, r = datum + cg * metro, 341, 13
+    disco(ax, x, y, r, BLANCO, z=8)
+    for a in (90, 270):
+        ax.add_patch(mpatches.Wedge((x, y), r, a, a + 90, facecolor=MARINO, lw=0, zorder=8.1))
+    ax.add_patch(mpatches.Circle((x, y), r, facecolor="none", edgecolor=MARINO, lw=1.4, zorder=8.2))
+    linea(ax, [(x + 16, y + 5), (690, 398), (722, 398)], MARINO, 1.4, 7)
+    negrita(ax, 734, 398, t("CG con piloto y lastres", "CG with pilot and ballast"), 420, ha="left")
+    negrita(ax, 734, 442, t(f"{signo(cg, 2)} m, detrás del datum", f"{signo(cg, 2)} m, aft of the datum"), 480, ha="left",
+            color=NARANJA_TEXTO, fontsize=CUERPO + 2)
+    # Las cuentas.
+    caja(ax, 30, 578, 1378, 694, AIRE_CLARO, MARINO, 1.4, 4, 14)
+    negrita(ax, 52, 618, t("Momento = masa × brazo", "Moment = mass × arm"), 340, ha="left")
+    rotulo(ax, 52, 658, "kg·m = kg × m", 340, ha="left")
+    linea(ax, [(404, 596), (404, 676)], MARINO, 1.2, 5)
+    negrita(ax, 460, 637, "CG =", 80, fontsize=CUERPO)
+    for cx, ancho, arriba, abajo in ((656, 290, t("suma de los momentos", "sum of the moments"), t("masa total", "total mass")),
+                                     (928, 160, num(momento, 1) + " kg·m", f"{masa} kg")):
+        rotulo(ax, cx, 612, arriba, ancho)
+        linea(ax, [(cx - ancho / 2, 637), (cx + ancho / 2, 637)], MARINO, 1.2, 5)
+        rotulo(ax, cx, 663, abajo, ancho)
+    negrita(ax, 818, 637, "=", fontsize=CUERPO)
+    negrita(ax, 1190, 637, f"≈ {signo(cg, 2)} m", 260, color=NARANJA_TEXTO, fontsize=CUERPO + 4)
+    return guardar_svg(fig, destino("07-cap01-datum-momento.svg"), decimales=1)
 
 
 # --------------------------------------------------------------------------
@@ -65,112 +236,148 @@ def envolvente_centrado():
       * Ejercicio 1, sin lastre de cola: 460 kg y CG +0,335 m.
       * Ejercicio 1, con 5 litros en la cola: 465 kg y CG +0,373 m.
     """
-    limite_adelante, limite_atras = 0.25, 0.38
-    # Cada caso lleva su propio desplazamiento de rótulo: los cuatro puntos
-    # caen en dos parejas muy juntas y, colocados todos igual, se pisan.
+    delante, detras = .25, .38
     casos = [
-        (0.31, 350, t("piloto 85 kg", "85 kg pilot"), SEGURA, (0, 8), "center", "bottom"),
-        (0.37, 325, t("piloto 60 kg", "60 kg pilot"), ATENCION, (0, -8), "center", "top"),
-        (0.335, 460, t("alas con agua,\nsin lastre de cola", "wing water,\nno fin ballast"), SEGURA, (0, -9), "center", "top"),
-        (0.373, 465, t("con 5 L en la cola", "with 5 L in the fin"), ATENCION, (0.003, 9), "right", "bottom"),
-    ]
-
-    fig, ax = lienzo(0.62)
-    ax.set_axis_on()
-    ax.set_aspect("auto")
-
-    # El rango se dibuja abierto por arriba: el capítulo no da cifra de MTOW
-    # para este planeador, y un techo sin rótulo parecería un límite más.
-    y0, y1 = 300, 490
-    ax.add_patch(mpatches.Rectangle(
-        (limite_adelante, y0), limite_atras - limite_adelante, y1 + 34 - y0,
-        facecolor=SEGURA, alpha=0.10, edgecolor=SEGURA, lw=1.6, zorder=1))
-    for x, etq in ((limite_adelante, t("límite\nadelantado", "forward\nlimit")), (limite_atras, t("límite\natrasado", "aft\nlimit"))):
-        ax.axvline(x, color=SEGURA, lw=1.6, zorder=2)
-        ax.text(x, y1 + 4, etq, fontsize=MENOR - 1, color=SEGURA, fontweight="bold",
-                ha="center", va="bottom", zorder=3,
-                bbox=dict(facecolor="white", edgecolor="none", pad=1.5))
-
+        (.31, 350, t("piloto 85 kg", "85 kg pilot"), VERDE_AZULADO, (0, 9), "center", "bottom"),
+        (.37, 325, t("piloto 60 kg", "60 kg pilot"), NARANJA, (-.003, -7), "right", "top"),
+        (.335, 460, t("alas con agua,\nsin lastre de cola", "wing water,\nno fin ballast"), VERDE_AZULADO, (0, -9), "center", "top"),
+        (.373, 465, t("con 5 L en la cola", "with 5 L in the fin"), NARANJA, (.002, 9), "right", "bottom")]
+    fig, ax = lienzo(.6)
+    ejes(ax, .095, .13)
+    # El rango se dibuja abierto por arriba: el capítulo no da cifra de MTOW para este
+    # planeador, y un techo sin rótulo parecería un límite más.
+    y0, y1 = 300, 520
+    ax.axvspan(delante, detras, color=AIRE_CLARO, lw=0, zorder=0)
+    for x, etq in ((delante, t("límite\nadelantado", "forward\nlimit")), (detras, t("límite\natrasado", "aft\nlimit"))):
+        ax.axvline(x, color=VERDE_AZULADO, lw=2.2, zorder=2)
+        texto(ax, x, 505, etq, VERDE_AZULADO, fontweight="bold", bbox=SIN_LINEA)
     for x, y, etq, color, (dx, dy), ha, va in casos:
-        ax.plot(x, y, "o", ms=9, color=color, zorder=5)
-        ax.text(x + dx, y + dy, etq, fontsize=MENOR, color=color, fontweight="bold",
-                ha=ha, va=va, zorder=6)
-
+        ax.plot(x, y, "o", ms=10, color=color, mec=FONDO, mew=1, zorder=5)
+        texto(ax, x + dx, y + dy, etq, NARANJA_TEXTO if color == NARANJA else color, fontweight="bold", ha=ha, va=va)
     # Las dos parejas se unen para que se vea el sentido del movimiento.
     for a, b in ((0, 1), (2, 3)):
-        ax.annotate("", xy=(casos[b][0], casos[b][1]), xytext=(casos[a][0], casos[a][1]),
-                    arrowprops=dict(arrowstyle="->", color=TEXTO, lw=1.1,
-                                    ls=(0, (3, 2))), zorder=4)
-
-    ax.set_xlabel(t("posición del centro de gravedad tras el datum (m)", "centre of gravity position aft of datum (m)"))
-    ax.set_ylabel(t("masa total (kg)", "total mass (kg)"))
-    ax.set_xlim(0.225, 0.405)
-    ax.set_ylim(y0, y1 + 34)
-    ax.set_xticks([0.25, 0.28, 0.31, 0.34, 0.37, 0.40])
-    ax.set_xticklabels(t(["0,25", "0,28", "0,31", "0,34", "0,37", "0,40"],
-                         ["0.25", "0.28", "0.31", "0.34", "0.37", "0.40"]))
-    for lado in ("top", "right"):
-        ax.spines[lado].set_visible(False)
-
-    return guardar(fig, destino("07-cap01-envolvente-centrado.png"))
+        ax.annotate("", xy=casos[b][:2], xytext=casos[a][:2], zorder=4,
+                    arrowprops=dict(arrowstyle="-|>,head_length=.55,head_width=.25", color=MARINO, lw=1.5,
+                                    ls=(0, (4, 2.5)), shrinkA=5, shrinkB=6))
+    ax.set_xlabel(t("posición del centro de gravedad tras el datum (m)", "centre of gravity position aft of datum (m)"),
+                  fontsize=CUERPO)
+    ax.set_ylabel(t("masa total (kg)", "total mass (kg)"), fontsize=CUERPO)
+    ax.set_xlim(.225, .405)
+    ax.set_ylim(y0, y1)
+    ax.set_xticks([.25, .28, .31, .34, .37, .40])
+    ax.set_xticklabels([num(x) for x in ax.get_xticks()])
+    ax.set_yticks(range(300, 501, 25))
+    return guardar_svg(fig, destino("07-cap01-envolvente-centrado.svg"))
 
 
 # --------------------------------------------------------------------------
-# cap02 — Lo que separa la IAS de la TAS al subir
+# cap01 — El diagrama de carga del biplaza
 # --------------------------------------------------------------------------
-def ias_tas_altitud():
-    """La regla del 2 % por cada 300 m, dibujada.
+def limites_cg():
+    """Qué pesos, delante y detrás, dejan un biplaza dentro de límites.
 
-    Fuente (cap02…qmd, «IAS y TAS: cuando el anemómetro te miente»): «la TAS
-    supera a la IAS en un 2 % por cada 300 m de altitud», y el capítulo sitúa los
-    aeródromos de la meseta en torno a 1.000 m y el vuelo de térmica o de onda
-    entre 2.000 y 4.000 m. El capítulo añade que la regla peca por exceso frente a
-    la atmósfera estándar (≈22 % a 4.000 m): la curva ISA discontinua es
-    TAS = IAS·√(ρ0/ρ), con ρ/ρ0 = (1 − 2,25577·10⁻⁵·h)^4,2559 (troposfera ISA).
+    Fuente (cap01…qmd, «Centrado en biplaza»): al menos 70 kg delante, o 60 kg con
+    70 kg o más detrás; 110 kg como máximo por asiento, y 100 kg detrás con 110
+    delante. Se imprime al 70 % del ancho de caja: los cuerpos van divididos por .7.
     """
-    ias = 100.0                      # km/h indicados, valor de referencia
-    alturas = np.linspace(0, 4000, 200)
-    tas = ias * (1 + 0.02 * alturas / 300)
-    tas_isa = ias / np.sqrt((1 - 2.25577e-5 * alturas) ** 4.2559)
-
-    fig, ax = lienzo(0.62)
-    ax.set_axis_on()
-    ax.set_aspect("auto")
-
-    ax.plot(tas, alturas, lw=2.4, color=SUSTENTACION, zorder=4)
-    ax.plot(tas_isa, alturas, lw=1.4, ls=(0, (4, 3)), color=SUSTENTACION, alpha=0.75, zorder=3)
-    h_isa = 3100
-    ax.text(float(np.interp(h_isa, alturas, tas_isa)) - 2.2, h_isa,
-            t("TAS en la\natmósfera\nestándar (ISA)", "TAS in the\nstandard\natmosphere (ISA)"),
-            fontsize=MENOR - 1, color=SUSTENTACION, ha="right", va="center")
-    ax.axvline(ias, lw=1.6, ls=(0, (5, 4)), color=ESTRUCTURA, zorder=3)
-    ax.text(ias - 1.6, 2150, t("IAS\nlo que marca\nel anemómetro", "IAS\nwhat the\nASI shows"),
-            fontsize=MENOR, color=ESTRUCTURA, fontweight="bold", ha="right", va="center")
-    ax.text(tas[-1] + 1.2, 2150, t("TAS\ncon la regla\ndel 2 %", "TAS\nby the\n2 % rule"),
-            fontsize=MENOR, color=SUSTENTACION, fontweight="bold", ha="left", va="center")
-
-    for h, etq, dy in ((1000, t("meseta española:\naeródromos a ~1.000 m", "Spanish meseta:\naerodromes at ~1,000 m"), -230),
-                       (4000, t("techo de onda", "wave ceiling"), -230)):
-        v = ias * (1 + 0.02 * h / 300)
-        ax.plot([ias, v], [h, h], lw=1.2, color=ATENCION, zorder=5)
-        ax.plot(v, h, "o", ms=7, color=ATENCION, zorder=6)
-        ax.text(v + 0.9, h + dy, f"+{v - ias:.0f} %  {etq}", fontsize=MENOR - 1,
-                color=ATENCION, fontweight="bold", ha="left", va="top")
-
-    ax.set_xlabel(t("velocidad (km/h) para una IAS de 100 km/h", "speed (km/h) for an IAS of 100 km/h"), labelpad=8)
-    ax.set_ylabel(t("altitud (m)", "altitude (m)"))
-    ax.set_xlim(88, 136)
-    ax.set_xticks([95, 100, 105, 110, 115, 120, 125, 130, 135])
-    ax.set_ylim(0, 4300)
-    for lado in ("top", "right"):
-        ax.spines[lado].set_visible(False)
-
-    return guardar(fig, destino("07-cap02-ias-tas-altitud.png"))
+    k = 1 / .7
+    fig, ax = lienzo(.9)
+    ejes(ax, .155, .135, .98, .98)
+    ax.tick_params(labelsize=MENOR * k, width=1.2, length=6)
+    ax.set_facecolor(AIRE_CLARO)
+    ax.grid(True, color=FONDO, lw=1.6)
+    ax.set_axisbelow(True)
+    zona = [(60, 70), (60, 110), (90, 110), (110, 100), (110, 50), (70, 50), (70, 70)]
+    ax.add_patch(mpatches.Polygon(zona, closed=True, facecolor="#B9DDCB", edgecolor=VERDE_AZULADO, lw=3.2,
+                                  joinstyle="miter", zorder=3))
+    ax.plot([50, 96, 96], [84, 84, 50], color=MARINO, lw=1.6, ls=(0, (4, 3)), zorder=4)
+    ax.plot(96, 84, "o", ms=14, color=NARANJA, mec=FONDO, mew=1.4, zorder=6)
+    grande = dict(fontsize=MENOR * k)
+    texto(ax, 86, 97, t("dentro de límites", "within limits"), VERDE_AZULADO, fontweight="bold", fontsize=CUERPO * k)
+    texto(ax, 59.5, 59, t("fuera de\nlímites", "outside\nlimits"), MARINO, fontweight="bold", fontsize=CUERPO * k)
+    texto(ax, 94, 77, t("96 kg delante\n84 kg detrás", "96 kg in front\n84 kg behind"), NARANJA_TEXTO, ha="right",
+          fontweight="bold", **grande)
+    ax.set_xlim(50, 113)
+    ax.set_ylim(50, 113)
+    ax.set_xticks(range(50, 111, 10))
+    ax.set_yticks(range(50, 111, 10))
+    ax.set_xlabel(t("peso en el asiento delantero (kg)", "weight in the front seat (kg)"), fontsize=CUERPO * k)
+    ax.set_ylabel(t("peso en el asiento trasero (kg)", "weight in the rear seat (kg)"), fontsize=CUERPO * k)
+    return guardar_svg(fig, destino("07-cap01-limites-cg.svg"))
 
 
 # --------------------------------------------------------------------------
-# cap02 — La polar se desplaza con el peso
+# cap02 — Las polares
 # --------------------------------------------------------------------------
+def _marco_polar(ax, xs, ys, dec, abajo=.03, arriba=.86):
+    """Velocidad arriba y descenso hacia abajo, como en los manuales de vuelo."""
+    ejes(ax, .095, abajo, .985, arriba)
+    ax.set_xlim(xs[0], xs[-1])
+    ax.set_ylim(ys[-1], ys[0])
+    ax.xaxis.tick_top()
+    ax.xaxis.set_label_position("top")
+    ax.set_xticks(xs)
+    ax.set_yticks(ys)
+    ax.set_yticklabels([num(y, dec) if y else "0" for y in ys])
+    ax.grid(True, color=REJILLA, lw=.8)
+    ax.set_axisbelow(True)
+    for lado in ax.spines.values():
+        lado.set_visible(True)
+        lado.set_linewidth(1.2)
+    ax.set_ylabel(t("tasa de descenso (m/s)", "rate of sink (m/s)"), fontsize=CUERPO)
+
+
+def _con_perdida(v, w, desde, hasta, caida):
+    """Hunde el extremo lento de la polar: cerca de la pérdida el descenso se dispara."""
+    return w + caida * (np.clip(hasta - v, 0, None) / (hasta - desde)) ** 2.5
+
+
+def polar_anotada():
+    """Las tres velocidades que se leen en la polar.
+
+    Fuente (cap02…qmd, «La polar: tu curva de rendimiento»): a 95 km/h la curva marca
+    unos 0,8 m/s (fineza ≈ 33) y a 140 km/h, unos 2 m/s (fineza ≈ 19). Hasta 95 km/h,
+    w = 0,8 + a |v − 84|^p, con la pendiente de la recta desde el origen en 95; desde
+    ahí, una parábola con la misma pendiente que pasa por 2 m/s a 140 km/h.
+    """
+    vs, vz, wz, vm, wm = 70.0, 84.0, .8, 95.0, .84
+    m = wm / vm
+    p = m * (vm - vz) / (wm - wz)
+    a = (wm - wz) / (vm - vz) ** p
+    c = (2.0 - wm - m * (140 - vm)) / (140 - vm) ** 2
+    v = np.linspace(vs, 166, 600)
+    w = np.where(v < vm, wz + a * np.abs(v - vz) ** p, wm + m * (v - vm) + c * (v - vm) ** 2)
+    w = _con_perdida(v, w, vs, 77, .14)
+    fig, ax = lienzo(.66)
+    _marco_polar(ax, range(0, 201, 20), [i * .4 for i in range(10)], 1, .15, .87)
+    ax.set_xlabel(t("velocidad de vuelo (km/h)", "airspeed (km/h)"), fontsize=CUERPO, labelpad=6)
+    puntos = ((vs, w[0], MARINO), (vz, wz, VERDE_AZULADO), (vm, wm, NARANJA))
+    for x, y, color in puntos:
+        ax.plot([x, x], [0, y], color=color, lw=1.3, ls=(0, (4, 3)), zorder=2)
+    ax.plot([0, vz], [wz, wz], color=VERDE_AZULADO, lw=1.3, ls=(0, (4, 3)), zorder=2)
+    ax.plot([0, 190], [0, 190 * m], color=NARANJA, lw=2.2, zorder=4)
+    ax.plot(v, w, color=MARINO, lw=3, zorder=5)
+    for n, ((x, y, color), dx, dy) in enumerate(zip(puntos, (-3, 0, 2), (.27, .31, .33)), 1):
+        ax.plot([x, x + dx], [y, y + dy], color=color, lw=1.3, zorder=5)
+        ax.plot(x, y, "o", ms=7, color=color, mec=FONDO, mew=1, zorder=6)
+        ax.plot(x + dx, y + dy, "o", ms=15, color=color, zorder=6)
+        texto(ax, x + dx, y + dy + .005, str(n), BLANCO, fontweight="bold", zorder=9)
+    texto(ax, 3, .92, t("mínimo descenso: 0,8 m/s", "minimum sink: 0.8 m/s"), VERDE_AZULADO, ha="left",
+          fontweight="bold", bbox=SIN_LINEA)
+    senala(ax, t("tangente desde el origen", "tangent from the origin"), (150, 150 * m), (168, .72), NARANJA_TEXTO,
+           fontweight="bold", bbox=SIN_LINEA)
+    for x, n, color, nombre, dato in (
+            (.02, 1, MARINO, t("Velocidad de pérdida", "Stall speed"), "70 km/h"),
+            (.33, 2, VERDE_AZULADO, t("Mínimo descenso", "Minimum sink"), t("84 km/h · máxima permanencia", "84 km/h · longest endurance")),
+            (.69, 3, NARANJA, t("Máximo planeo", "Best glide"), t("95 km/h · máximo alcance", "95 km/h · longest range"))):
+        fig.text(x + .012, .063, str(n), color=BLANCO, fontsize=CUERPO, fontweight="bold", ha="center", va="center",
+                 bbox=dict(boxstyle="circle,pad=.25", fc=color, ec="none"))
+        fig.text(x + .042, .083, nombre, color=NARANJA_TEXTO if color == NARANJA else color, fontsize=CUERPO,
+                 fontweight="bold", va="center")
+        fig.text(x + .042, .038, dato, color=TEXTO, fontsize=MENOR, va="center")
+    return guardar_svg(fig, destino("07-cap02-polar-anotada.svg"))
+
+
 def polar_peso():
     """Polar en seco y con lastre de agua, con la tangente común desde el origen.
 
@@ -193,54 +400,176 @@ def polar_peso():
     def polar(v, escala):
         return escala * (a * (v / escala - v0) ** 2 + w_min)
 
-    fig, ax = lienzo(0.62)
-    ax.set_axis_on()
-    ax.set_aspect("auto")
-
-    curvas = (
-        (1.0, t("en seco", "dry"), SUSTENTACION, (152, 1.78), "right"),
-        (k, t("con lastre\nde agua", "with water\nballast"), RESISTENCIA, (152, 1.12), "left"),
-    )
-    for escala, etq, color, (xe, ye), ha in curvas:
-        v = np.linspace(65 * escala, 175, 300)
+    fig, ax = lienzo(.62)
+    _marco_polar(ax, range(0, 181, 20), [i * .4 for i in range(6)], 1)
+    ax.set_xlabel(t("velocidad indicada (km/h)", "indicated airspeed (km/h)"), fontsize=CUERPO, labelpad=6)
+    ax.set_ylim(2.2, 0)
+    for escala, etq, color, (xe, ye), ha in (
+            (1.0, t("en seco", "dry"), MARINO, (149, 1.85), "right"),
+            (k, t("con lastre\nde agua", "with water\nballast"), NARANJA, (155, 1.1), "left")):
+        v = np.linspace(65 * escala, 178, 300)
         w = polar(v, escala)
-        ax.plot(v, w, lw=2.4, color=color, zorder=4)
-        ax.text(xe, ye, etq, fontsize=MENOR, color=color,
-                fontweight="bold", ha=ha, va="center")
-        # Mínimo descenso y máximo planeo de cada curva.
-        vm, wm = v0 * escala, w_min * escala
-        ax.plot(vm, wm, "o", ms=7, color=color, zorder=6)
-        vp = v_mp * escala
-        ax.plot(vp, float(polar(vp, escala)), "o", ms=7, color=color, zorder=6)
+        ok = w <= 2.2
+        ax.plot(v[ok], w[ok], lw=3, color=color, zorder=4)
+        texto(ax, xe, ye, etq, NARANJA_TEXTO if color == NARANJA else color, fontsize=CUERPO, fontweight="bold", ha=ha,
+              bbox=SIN_LINEA)
+        for x in (v0 * escala, v_mp * escala):
+            ax.plot(x, polar(x, escala), "o", ms=8, color=color, mec=FONDO, mew=1, zorder=6)
+    ax.plot([0, 150], [0, 150 / (3.6 * fineza)], lw=1.8, ls=(0, (5, 3)), color=VERDE_AZULADO, zorder=3)
+    senala(ax, t("la misma tangente:\nfineza 40 en los dos casos", "the same tangent:\nglide ratio 40 in both cases"),
+           (40, 40 / 144), (31, .72), VERDE_AZULADO, fontweight="bold", bbox=SIN_LINEA)
+    senala(ax, t("máximo planeo:\nde 95 a 110 km/h", "best glide:\nfrom 95 to 110 km/h"), (95, w_mp - .03), (122, .28),
+           fontweight="bold", bbox=SIN_LINEA)
+    ax.plot([114, 110], [.36, w_mp * k - .03], color=TEXTO, lw=.9, zorder=7)
+    senala(ax, t("el mínimo descenso\nempeora", "minimum sink\ngets worse"), (v0, w_min + .03), (75, 1.12), fontweight="bold",
+           bbox=SIN_LINEA)
+    ax.plot([80, v0 * k], [1.04, w_min * k + .03], color=TEXTO, lw=.9, zorder=7)
+    return guardar_svg(fig, destino("07-cap02-polar-peso.svg"))
 
-    vt = np.linspace(0, 140, 10)
-    ax.plot(vt, vt / (3.6 * fineza), lw=1.3, ls=(0, (5, 4)), color=TEXTO, zorder=3)
-    ax.text(40, 0.04,
-            t("la misma tangente desde el origen:\nfineza 40 en los dos casos",
-              "the same tangent from the origin:\nglide ratio 40 in both cases"),
-            fontsize=MENOR - 1, color=TEXTO, ha="left", va="top")
 
-    ax.annotate("", xy=(v_mp * k, float(polar(v_mp * k, k))), xytext=(v_mp, float(polar(v_mp, 1))),
-                arrowprops=dict(arrowstyle="->", color=ATENCION, lw=1.3), zorder=5)
-    ax.text(112, 0.42,
-            t("máximo planeo:\n95 → 110 km/h", "best glide:\n95 → 110 km/h"),
-            fontsize=MENOR - 1, color=ATENCION, fontweight="bold", ha="left", va="top")
-    ax.annotate("", xy=(v0 * k, w_min * k), xytext=(v0, w_min),
-                arrowprops=dict(arrowstyle="->", color=ATENCION, lw=1.3), zorder=5)
-    ax.text(70, 0.80,
-            t("el mínimo\ndescenso empeora", "minimum sink\ngets worse"),
-            fontsize=MENOR - 1, color=ATENCION, fontweight="bold", ha="right", va="top")
+def polar_viento():
+    """La tangente parte de la velocidad del viento de cara, no del origen.
 
-    ax.set_xlabel(t("velocidad indicada (km/h)", "indicated airspeed (km/h)"))
-    ax.set_ylabel(t("tasa de descenso (m/s)", "sink rate (m/s)"))
-    ax.set_xlim(0, 180)
-    ax.set_ylim(2.2, 0)              # el descenso crece hacia abajo, como en el manual
-    ax.set_xticks([0, 20, 40, 60, 80, 100, 120, 140, 160, 180])
-    ax.set_yticks([0, 0.5, 1.0, 1.5, 2.0])
-    ax.set_yticklabels(t(["0", "0,5", "1,0", "1,5", "2,0"], ["0", "0.5", "1.0", "1.5", "2.0"]))
-    for lado in ("top", "right"):
-        ax.spines[lado].set_visible(False)
-    return guardar(fig, destino("07-cap02-polar-peso.png"))
+    Es la polar de ejemplo de la figura equivalente del libro 05: w = A v³ + B/v, con
+    mínimo descenso de 0,9 m/s a 75 km/h. Los puntos de contacto se resuelven.
+    """
+    vz, wz, viento = 75.0, .9, 40.0
+    A = wz / (4 * vz ** 3)
+    B = 3 * A * vz ** 4
+
+    def polar(v):
+        return A * v ** 3 + B / v
+
+    def tangente(origen):
+        v = np.linspace(vz, 200, 200001)
+        return v[np.argmin(polar(v) / (v - origen))]
+    calma, cara = tangente(0), tangente(viento)
+    v = np.linspace(50, 218, 500)
+    w = _con_perdida(v, polar(v), 50, 63, 1.3)
+    ok = w <= 5
+    fig, ax = lienzo(.56)
+    _marco_polar(ax, range(0, 221, 20), [i * .5 for i in range(11)], 1, .03, .79)
+    ax.set_xlabel(t("velocidad indicada (km/h)", "indicated airspeed (km/h)"), fontsize=CUERPO, labelpad=4)
+    ax.axvspan(0, viento, color=NARANJA_CLARO, lw=0, zorder=0)
+    ax.add_patch(mpatches.Rectangle((0, 0), viento, .1, facecolor=NARANJA, lw=0, zorder=2))
+    texto(ax, viento / 2, 1.5, t("viento de cara:\n40 km/h", "headwind:\n40 km/h"), NARANJA_TEXTO, fontweight="bold")
+    ax.plot([0, 218], [0, 218 * polar(calma) / calma], color=GRIS, lw=1.6, ls=(0, (5, 3)), zorder=3)
+    m = polar(cara) / (cara - viento)
+    ax.plot([viento, 218], [0, m * (218 - viento)], color=NARANJA, lw=2.4, zorder=4)
+    ax.plot(v[ok], w[ok], color=MARINO, lw=3, zorder=5)
+    for x, color in ((calma, GRIS), (cara, NARANJA)):
+        ax.plot(x, polar(x), "o", ms=9, color=color, mec=FONDO, mew=1.2, zorder=6)
+    senala(ax, t("mejor planeo\nen calma", "best glide\nin still air"), (calma, polar(calma) + .1), (86, 2.4), GRIS,
+           fontweight="bold", bbox=SIN_LINEA)
+    senala(ax, t("mejor planeo con\nviento de cara", "best glide\ninto the headwind"), (cara, polar(cara) + .1), (120, 3.3),
+           NARANJA_TEXTO, fontweight="bold", bbox=SIN_LINEA)
+    return guardar_svg(fig, destino("07-cap02-polar-viento.svg"))
+
+
+# --------------------------------------------------------------------------
+# cap02 — Lo que separa la IAS de la TAS al subir
+# --------------------------------------------------------------------------
+def ias_tas_altitud():
+    """La regla del 2 % por cada 300 m, dibujada.
+
+    Fuente (cap02…qmd, «IAS y TAS: cuando el anemómetro te miente»): «la TAS
+    supera a la IAS en un 2 % por cada 300 m de altitud», y el capítulo sitúa los
+    aeródromos de la meseta en torno a 1.000 m y el vuelo de térmica o de onda
+    entre 2.000 y 4.000 m. El capítulo añade que la regla peca por exceso frente a
+    la atmósfera estándar (≈22 % a 4.000 m): la curva ISA discontinua es
+    TAS = IAS·√(ρ0/ρ), con ρ/ρ0 = (1 − 2,25577·10⁻⁵·h)^4,2559 (troposfera ISA).
+    """
+    ias = 100.0                      # km/h indicados, valor de referencia
+    h = np.linspace(0, 4000, 200)
+    tas = ias * (1 + .02 * h / 300)
+    isa = ias / np.sqrt((1 - 2.25577e-5 * h) ** 4.2559)
+    fig, ax = lienzo(.62)
+    ejes(ax, .105, .125)
+    ax.plot(tas, h, lw=3, color=MARINO, zorder=4)
+    ax.plot(isa, h, lw=1.8, ls=(0, (4, 3)), color=AIRE, zorder=3)
+    texto(ax, float(np.interp(3050, h, isa)) - 1.6, 3150, t("TAS en la\natmósfera\nestándar (ISA)", "TAS in the\nstandard\natmosphere (ISA)"),
+          AIRE, ha="right", fontweight="bold")
+    ax.plot([ias, ias], [0, 4300], lw=2, ls=(0, (5, 3)), color=GRIS, zorder=3)
+    texto(ax, ias - 1.2, 2150, t("IAS:\nlo que marca\nel anemómetro", "IAS:\nwhat the\nASI shows"), GRIS, ha="right", fontweight="bold")
+    texto(ax, 118.5, 2150, t("TAS con la\nregla del 2 %", "TAS by the\n2% rule"), MARINO, ha="left", fontweight="bold")
+    for alt, etq in ((1000, t("meseta española:\naeródromos a unos 1.000 m", "Spanish meseta:\naerodromes at about 1,000 m")),
+                     (4000, t("techo de onda", "wave ceiling"))):
+        v = ias * (1 + .02 * alt / 300)
+        ax.plot([ias, v], [alt, alt], lw=2, color=NARANJA, zorder=5)
+        ax.plot(v, alt, "o", ms=9, color=NARANJA, mec=FONDO, mew=1, zorder=6)
+        ax.text(v + .8, alt - 130, f"+{v - ias:.0f}" + t(" % ", "% ") + etq, fontsize=MENOR, color=NARANJA_TEXTO,
+                fontweight="bold", ha="left", va="top", linespacing=1.15, zorder=8)
+    ax.set_xlabel(t("velocidad (km/h) para una IAS de 100 km/h", "speed (km/h) for an IAS of 100 km/h"), fontsize=CUERPO)
+    ax.set_ylabel(t("altitud (m)", "altitude (m)"), fontsize=CUERPO)
+    ax.set_xlim(90, 138)
+    ax.set_xticks(range(90, 136, 5))
+    ax.set_ylim(0, 4300)
+    ax.set_yticks(range(0, 4001, 500))
+    ax.set_yticklabels([f"{y:,}".replace(",", t(".", ",")) for y in range(0, 4001, 500)])
+    return guardar_svg(fig, destino("07-cap02-ias-tas-altitud.svg"))
+
+
+# --------------------------------------------------------------------------
+# cap05 — El cono de alcance
+# --------------------------------------------------------------------------
+def cono_alcance():
+    """El cono visto en perspectiva, con la altura muy exagerada.
+
+    Fuente (cap05…qmd, «El cono de alcance: tu burbuja de seguridad»): fineza 1:30
+    desde 1.000 m, 30 km de radio en aire en calma. Las generatrices son tangentes
+    a la elipse de la base.
+    """
+    ax0, ay0, cx, cy, a, b = 553, 306, 551, 560, 412, 153.5
+    pie = (553, 535)
+    fig, ax = lienzo_pixeles((0, 34, 1152, 864))
+    pegar_arte(ax, "07-cap05-cono-alcance", z=1)
+    # Puntos de tangencia: en coordenadas de la elipse, a acos(1/d) del vértice.
+    ux, uy = (ax0 - cx) / a, (ay0 - cy) / b
+    eje, giro = atan2(uy, ux), acos(1 / np.hypot(ux, uy))
+    s = np.linspace(eje + giro, eje - giro + 2 * pi, 120)       # el arco de delante
+    ax.add_patch(mpatches.Polygon([(ax0, ay0), *zip(cx + a * np.cos(s), cy + b * np.sin(s))], closed=True,
+                                  facecolor="#7FB4D6", alpha=.22, lw=0, zorder=2))
+    ax.add_patch(mpatches.Ellipse((cx, cy), 2 * a, 2 * b, facecolor="none", edgecolor=FONDO, lw=4.4, zorder=3))
+    ax.add_patch(mpatches.Ellipse((cx, cy), 2 * a, 2 * b, facecolor="none", edgecolor=MARINO, lw=2.4, zorder=3.1))
+    for g in (eje + giro, eje - giro):
+        linea(ax, [(ax0, ay0), (cx + a * cos(g), cy + b * sin(g))], MARINO, 1.8, 4, halo=FONDO)
+    linea(ax, [(ax0, ay0), pie], MARINO, 2.2, 5, halo=FONDO)
+    g = .25
+    flecha(ax, [pie, (cx + (a - 6) * cos(g), cy + (b - 3) * sin(g))], NARANJA, 2.4, 9, halo=FONDO)
+    disco(ax, *pie, 8, NARANJA, FONDO, 1.2, 7)
+    disco(ax, ax0, ay0, 7, MARINO, FONDO, 1, 7)
+    pegar_arte(ax, "07-cap05-planeador", z=6)
+
+    def etiqueta(x0, y0, x1, y1, cadena, relleno=MARINO, borde="none", color=BLANCO, **kw):
+        caja(ax, x0, y0, x1, y1, relleno, borde, 1.4 if borde != "none" else 0, 7, 8)
+        negrita(ax, (x0 + x1) / 2, (y0 + y1) / 2 + 1, cadena, x1 - x0 - 8, color=color, zorder=9, **kw)
+    etiqueta(584, 303, 732, 339, t("1.000 m AGL", "1,000 m AGL"))
+    etiqueta(690, 502, 780, 540, "30 km", NARANJA_TEXTO)
+    linea(ax, [(330, 282), (440, 388)], MARINO, 1.4, 6, halo=FONDO)
+    disco(ax, 440, 388, 5, MARINO, FONDO, 1, 7)
+    etiqueta(150, 240, 364, 286, t("Cono de alcance", "Glide cone"), FONDO, MARINO, MARINO, fontsize=CUERPO)
+    # La fineza, en un triángulo.
+    caja(ax, 866, 52, 1134, 250, FONDO, MARINO, 1.4, 6, 12)
+    negrita(ax, 1000, 80, t("Fineza 1:30", "Glide ratio 1:30"), 250, fontsize=CUERPO + 1)
+    pegar_arte(ax, "07-cap05-planeador", (465, 260, 665, 300), (886, 104), .62, 7)
+    linea(ax, [(910, 142), (910, 200)], MARINO, 1.4, 7)
+    flecha(ax, [(910, 200), (1112, 200)], MARINO, 1.4, 7)
+    linea(ax, [(910, 142), (1106, 197)], MARINO, 1.2, 7, ls=(0, (3, 2.5)))
+    rotulo(ax, 894, 172, "1")
+    rotulo(ax, 968, 224, "30")
+    rotulo(ax, 1122, 224, t("sin escala", "not to scale"), 130, ha="right", color=GRIS)
+    # El alcance.
+    caja(ax, 862, 262, 1134, 382, MARINO, "none", 0, 6, 12)
+    rotulo(ax, 998, 304, t("Alcance teórico\nen aire en calma:", "Theoretical range\nin still air:"), 250, color=BLANCO, zorder=8)
+    negrita(ax, 998, 356, "30 km", 200, color=BLANCO, fontsize=CUERPO + 5, zorder=8)
+    caja(ax, 862, 394, 1134, 434, FONDO, MARINO, 1.4, 6, 10)
+    rotulo(ax, 998, 415, t("1.000 m × 30 = 30 km", "1,000 m × 30 = 30 km"), 262, zorder=8)
+    caja(ax, 230, 746, 820, 842, FONDO, MARINO, 1.4, 6, 12)
+    insignia(ax, 270, 794, "i", 21, CUERPO + 2)
+    rotulo(ax, 306, 795, t("La altura está muy exagerada: a escala, el cono\nsería casi plano, 1 m de bajada por cada 30 m.",
+                           "The height is greatly exaggerated: to scale, the\ncone would be almost flat, 1 m down every 30 m."),
+           504, ha="left", zorder=8)
+    return guardar_svg(fig, destino("07-cap05-cono-alcance.svg"), decimales=1)
 
 
 # --------------------------------------------------------------------------
@@ -258,47 +587,35 @@ def metodo_tres_puntos():
     20 km hace que la caída a +150 m en el punto medio cuadre con esa cifra.
     """
     tramo = 20.0                     # km; a 120 km/h y 0,5 m/s, 150 m cada 10 km
-    x = np.linspace(0, tramo, 200)
-    sana = 300 + 0 * x
-    degradada = 300 - 150 * (x / (tramo / 2))          # 300 → 150 en el punto medio
-    degradada = np.where(x <= tramo / 2, degradada, 150 - 150 * (x - tramo / 2) / (tramo / 2))
 
-    fig, ax = lienzo(0.58)
-    ax.set_axis_on()
-    ax.set_aspect("auto")
-
-    ax.axhspan(0, 300, color=ATENCION, alpha=0.08, zorder=0)
-    ax.axhline(300, lw=1.4, ls=(0, (5, 4)), color=SEGURA, zorder=2)
-    ax.text(0.4, 312, t("margen de llegada previsto: +300 m", "planned arrival margin: +300 m"), fontsize=MENOR,
-            color=SEGURA, fontweight="bold", ha="left", va="bottom")
-
-    ax.plot(x, sana, lw=2.6, color=SEGURA, zorder=4)
-    ax.plot(x, degradada, lw=2.6, color=RESISTENCIA, zorder=4)
-
-    for xp, etq in ((0, t("1. al iniciar\nel planeo final", "1. at the start of\nthe final glide")),
-                    (tramo / 2, t("2. en el punto medio", "2. at the midpoint")),
-                    (tramo - 5, t("3. a 5 km\ndel destino", "3. 5 km from\nthe destination"))):
-        ax.axvline(xp, lw=1.0, ls=(0, (2, 3)), color=ESTRUCTURA, alpha=0.6, zorder=1)
-        ax.text(xp + 0.25, 412, etq, fontsize=MENOR - 1, color=ESTRUCTURA,
-                ha="left", va="top")
-    for xp in (0, tramo / 2, tramo - 5):
-        ax.plot(xp, 300, "o", ms=7, color=SEGURA, zorder=6)
-        ax.plot(xp, float(np.interp(xp, x, degradada)), "o", ms=7, color=RESISTENCIA, zorder=6)
-
-    ax.text(tramo * 0.60, 322, t("el margen aguanta:\nsigues adelante", "margin holds:\ncarry on"), fontsize=MENOR,
-            color=SEGURA, fontweight="bold", ha="left", va="bottom")
-    ax.text(tramo / 2 + 0.5, 150, t("+150 m y cayendo:\nbusca alternativa ya", "+150 m and falling:\nfind an alternative now"),
-            fontsize=MENOR, color=RESISTENCIA, fontweight="bold", ha="left", va="bottom")
-
-    ax.set_xlabel(t("distancia recorrida del planeo final (km)", "distance flown on the final glide (km)"), labelpad=8)
-    ax.set_ylabel(t("margen de llegada previsto (m)", "planned arrival margin (m)"))
+    def degradada(x):
+        return 300 - 300 * x / tramo
+    fig, ax = lienzo(.6)
+    ejes(ax, .095, .13)
+    ax.axhspan(0, 300, color="#FBEEE2", lw=0, zorder=0)
+    ax.plot([0, tramo], [300, 300], lw=3, color=VERDE_AZULADO, zorder=4, clip_on=False)
+    ax.plot([0, tramo], [300, 0], lw=3, color=NARANJA, zorder=4, clip_on=False)
+    for n, (x, etq) in enumerate(((0, t("al iniciar\nel planeo final", "at the start of\nthe final glide")),
+                                  (tramo / 2, t("en el\npunto medio", "at the\nmidpoint")),
+                                  (tramo - 5, t("a 5 km\ndel destino", "5 km from\nthe destination"))), 1):
+        ax.plot([x, x], [0, 440], lw=1.2, ls=(0, (2, 2.5)), color=GRIS, zorder=1)
+        ax.plot(x + .5, 418, "o", ms=15, color=MARINO, zorder=6)
+        texto(ax, x + .5, 418.5, str(n), BLANCO, fontweight="bold", zorder=9)
+        texto(ax, x + 1.05, 418, etq, MARINO, ha="left", bbox=SIN_LINEA)
+        for y, color in ((300, VERDE_AZULADO), (degradada(x), NARANJA)):
+            if x or color == VERDE_AZULADO:
+                ax.plot(x, y, "o", ms=9, color=color, mec=FONDO, mew=1, zorder=6, clip_on=False)
+    texto(ax, 5, 332, t("el margen aguanta: sigues adelante", "margin holds: carry on"), VERDE_AZULADO, fontweight="bold")
+    texto(ax, 9.6, 118, t("+150 m y cayendo:\nbusca alternativa ya", "+150 m and falling:\nfind an alternative now"), NARANJA_TEXTO,
+          ha="right", fontweight="bold")
+    ax.set_xlabel(t("distancia recorrida del planeo final (km)", "distance flown on the final glide (km)"), fontsize=CUERPO)
+    ax.set_ylabel(t("margen de llegada previsto (m)", "planned arrival margin (m)"), fontsize=CUERPO)
     ax.set_xlim(0, tramo)
-    ax.set_ylim(-60, 420)
+    ax.set_ylim(0, 450)
     ax.set_xticks([0, 5, 10, 15, 20])
-    for lado in ("top", "right"):
-        ax.spines[lado].set_visible(False)
-
-    return guardar(fig, destino("07-cap05-metodo-tres-puntos.png"))
+    ax.set_yticks([0, 100, 200, 300, 400])
+    ax.set_yticklabels(["0", "+100", "+200", "+300", "+400"])
+    return guardar_svg(fig, destino("07-cap05-metodo-tres-puntos.svg"))
 
 
 # --------------------------------------------------------------------------
@@ -348,9 +665,8 @@ def fpl_casillas():
     salida = f"{FPL_SALIDA[0]:02d}{FPL_SALIDA[1]:02d}"
 
     mono = "DejaVu Sans Mono"
-    tinta = SUSTENTACION              # azul bolígrafo: lo que escribe el piloto
-    tachado = RESISTENCIA
-    fondo_form = "#F4F7FB"
+    tinta = AZUL                      # azul bolígrafo: lo que escribe el piloto
+    tachado = NARANJA
 
     W, H = 150, 186                   # en milímetros del ancho impreso
     fig, ax = lienzo(H / W)
@@ -360,36 +676,36 @@ def fpl_casillas():
 
     FX0, FX1 = 1, 98                  # formulario a la izquierda; llamadas a la derecha
     L, R = 5, 52                      # columnas del formulario
-    ax.add_patch(mpatches.Rectangle((FX0, 1), FX1 - FX0, H - 2, facecolor=fondo_form,
+    ax.add_patch(mpatches.Rectangle((FX0, 1), FX1 - FX0, H - 2, facecolor=FONDO,
                                     edgecolor=ESTRUCTURA, lw=1.0))
     ax.text((FX0 + FX1) / 2, H - 7, t("PLAN DE VUELO", "FLIGHT PLAN"), ha="center",
             va="center", fontsize=12, fontweight="bold", color=ESTRUCTURA)
 
-    def rotulo(x, y, txt):
-        ax.text(x, y + 8, txt, fontsize=MENOR, color=ESTRUCTURA, va="bottom", ha="left")
+    def titulo(x, y, txt):
+        ax.text(x, y + 7.9, txt, fontsize=MENOR, color=ESTRUCTURA, va="bottom", ha="left")
 
     def casilla(x, y, w, valor="", rot=None, h=7, cuerpo=10.5):
-        ax.add_patch(mpatches.Rectangle((x, y), w, h, facecolor="white",
+        ax.add_patch(mpatches.Rectangle((x, y), w, h, facecolor=BLANCO,
                                         edgecolor=ESTRUCTURA, lw=0.8))
         if valor:
             ax.text(x + 1.5, y + h / 2, valor, fontsize=cuerpo, family=mono, color=tinta,
                     va="center", ha="left", fontweight="bold")
         if rot:
-            rotulo(x, y + h - 7, rot)
+            titulo(x, y + h - 7, rot)
 
     def numero(x, y, n):
-        ax.text(x, y, f"{n}", fontsize=MENOR, fontweight="bold", color="white",
+        ax.text(x, y, f"{n}", fontsize=MENOR, fontweight="bold", color=BLANCO,
                 ha="center", va="center", zorder=5,
-                bbox=dict(boxstyle="circle,pad=0.22", facecolor=ATENCION, edgecolor="none"))
+                bbox=dict(boxstyle="circle,pad=0.22", facecolor=NARANJA_TEXTO, edgecolor="none"))
 
     def letras(x, y, prefijo, celdas, rot):
         """Letras impresas del formulario; las tachadas, con un trazo de bolígrafo."""
-        rotulo(x, y, rot)
+        titulo(x, y, rot)
         ax.text(x, y + 3.5, prefijo, fontsize=10.5, family=mono, color=ESTRUCTURA,
                 fontweight="bold", va="center")
         cx = x + 8
         for letra, tachar in celdas:
-            ax.add_patch(mpatches.Rectangle((cx, y), 6.5, 7, facecolor="white",
+            ax.add_patch(mpatches.Rectangle((cx, y), 6.5, 7, facecolor=BLANCO,
                                             edgecolor=ESTRUCTURA, lw=0.7))
             ax.text(cx + 3.25, y + 3.5, letra, fontsize=10.5, family=mono, color=ESTRUCTURA,
                     ha="center", va="center", fontweight="bold")
@@ -398,7 +714,7 @@ def fpl_casillas():
             cx += 7.5
         return cx
 
-    paso = 15.5
+    paso = 15.3
     y = H - 24
     casilla(L, y, 36, "ECABC", t("7  IDENTIFICACIÓN", "7  IDENTIFICATION"))
     casilla(R, y, 14, "V", t("8  REGLAS", "8  RULES"))
@@ -421,7 +737,7 @@ def fpl_casillas():
 
     y -= paso + 11
     casilla(L, y, 88, h=15)
-    rotulo(L, y + 8, t("18  OTROS DATOS", "18  OTHER INFORMATION"))
+    titulo(L, y + 8, t("18  OTROS DATOS", "18  OTHER INFORMATION"))
     for dy, txt in ((11, "DEP/CAMPO DE SANTOS 4035N00407W"),
                     (4, "DEST/CAMPO DE SANTOS 4035N00407W")):
         ax.text(L + 1.5, y + dy, txt, fontsize=10, family=mono, color=tinta,
@@ -429,16 +745,16 @@ def fpl_casillas():
     numero(L + 88, y + 15, 1)
 
     y -= 10
-    ax.add_patch(mpatches.Rectangle((FX0, y), FX1 - FX0, 6.5, facecolor="#DCE6F2",
+    ax.add_patch(mpatches.Rectangle((FX0, y), FX1 - FX0, 6.5, facecolor=MARINO,
                                     edgecolor=ESTRUCTURA, lw=0.8))
     ax.text((FX0 + FX1) / 2, y + 3.25,
             t("19  INFORMACIÓN SUPLEMENTARIA (no se transmite)",
               "19  SUPPLEMENTARY INFORMATION (not transmitted)"),
-            ha="center", va="center", fontsize=MENOR, fontweight="bold", color=ESTRUCTURA)
+            ha="center", va="center", fontsize=MENOR, fontweight="bold", color=BLANCO)
 
     y -= paso
-    casilla(L, y, 24, autonomia, t("E/  AUTONOMÍA", "E/  ENDURANCE"))
-    numero(L + 24, y + 7, 4)
+    casilla(L, y, 28, autonomia, t("E/  AUTONOMÍA", "E/  ENDURANCE"))
+    numero(L + 28, y + 7, 4)
     casilla(R, y, 20, "001", t("P/  PERSONAS", "P/  PERSONS"))
 
     y -= paso
@@ -451,10 +767,10 @@ def fpl_casillas():
     y -= paso
     letras(L, y, "J/", [("L", True), ("F", True), ("U", True), ("V", True)],
            t("CHALECOS", "JACKETS"))
-    rotulo(R, y, t("BOTES", "DINGHIES"))
+    titulo(R, y, t("BOTES", "DINGHIES"))
     ax.text(R, y + 3.5, "D/", fontsize=10.5, family=mono, color=ESTRUCTURA,
             fontweight="bold", va="center")
-    ax.add_patch(mpatches.Rectangle((R + 8, y), 30, 7, facecolor="white",
+    ax.add_patch(mpatches.Rectangle((R + 8, y), 30, 7, facecolor=BLANCO,
                                     edgecolor=ESTRUCTURA, lw=0.7))
     ax.plot([R + 8.8, R + 37.2], [y + 1.2, y + 5.8], color=tachado, lw=1.8)
 
@@ -488,14 +804,19 @@ def fpl_casillas():
         ax.text(108, yy, txt, fontsize=MENOR, color=TEXTO, va="top", ha="left", linespacing=1.2)
         yy -= 6 + 4.3 * txt.count("\n") + 8
 
-    return guardar(fig, destino("07-cap04-fpl-casillas.png"))
+    return guardar_svg(fig, destino("07-cap04-fpl-casillas.svg"), decimales=1)
 
 
 FIGURAS = {
+    "07-cap01-datum-momento": datum_momento,
     "07-cap01-envolvente-centrado": envolvente_centrado,
-    "07-cap02-ias-tas-altitud": ias_tas_altitud,
+    "07-cap01-limites-cg": limites_cg,
+    "07-cap02-polar-anotada": polar_anotada,
     "07-cap02-polar-peso": polar_peso,
+    "07-cap02-polar-viento": polar_viento,
+    "07-cap02-ias-tas-altitud": ias_tas_altitud,
     "07-cap04-fpl-casillas": fpl_casillas,
+    "07-cap05-cono-alcance": cono_alcance,
     "07-cap05-metodo-tres-puntos": metodo_tres_puntos,
 }
 
@@ -503,13 +824,21 @@ FIGURAS = {
 def main(argv):
     global IDIOMA
     argv = list(argv[1:])
-    if argv[:1] == ["--lang"]:
-        IDIOMA = argv[1] if len(argv) > 1 else ""
+    while argv[:1] in (["--lang"], ["--salida"]):
+        opcion, valor = argv[0], argv[1] if len(argv) > 1 else ""
         argv = argv[2:]
+        if opcion == "--lang":
+            IDIOMA = valor
+        else:
+            DESTINOS.update({idioma: Path(valor) / idioma for idioma in DESTINOS})
     if IDIOMA not in DESTINOS:
         raise SystemExit(f"Idioma desconocido «{IDIOMA}». Disponibles: {', '.join(DESTINOS)}")
     DESTINOS[IDIOMA].mkdir(parents=True, exist_ok=True)
-    usar_estilo()
+    usar_estilo(FONDO, ESTRUCTURA, "Roboto Condensed")
+    # Las fórmulas ($V_A$, $C_L$), en la misma letra que el resto: con el juego de
+    # mathtext por defecto saldrían en DejaVu.
+    plt.rcParams.update({"mathtext.fontset": "custom", "mathtext.rm": "Roboto Condensed",
+                         "mathtext.it": "Roboto Condensed", "mathtext.bf": "Roboto Condensed:bold"})
     for nombre in (argv or list(FIGURAS)):
         if nombre not in FIGURAS:
             raise SystemExit(f"No conozco «{nombre}». Disponibles: {', '.join(FIGURAS)}")

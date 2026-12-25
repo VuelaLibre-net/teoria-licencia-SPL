@@ -19,7 +19,7 @@ Imagina un cono que baja desde tu planeador hasta el suelo, con el vértice en t
 * **La forma del cono**: en aire en calma, su base es un círculo centrado bajo ti. Con viento, si mantienes la velocidad, el círculo se desplaza a favor del viento; si la adaptas (más deprisa contra el viento, más despacio con él), se convierte en un óvalo, corto hacia el viento y largo a favor de él.
 * **El horizonte de decisión**: no esperes a que tu destino esté en el borde del cono. Si el objetivo queda fuera de tu alcance visual o instrumental, toca replanificar.
 
-![El cono de alcance para una fineza de 1:30 desde 1.000 m de altura](imagenes/07-cap05-cono-alcance.png){#fig-07-cap05-cono-alcance fig-alt="Vista aérea de un paisaje de campos, ríos y montes con un planeador a 1.000 m sobre el terreno. Desde él baja un cono azul hasta un círculo de 30 km de radio; un recuadro da la fineza 1:30 y la cuenta 1.000 m × 30 = 30 km."}
+![El cono de alcance para una fineza de 1:30 desde 1.000 m de altura](imagenes/07-cap05-cono-alcance.svg){#fig-07-cap05-cono-alcance width="100%" fig-alt="Vista aérea de un paisaje de campos, ríos y montes con un planeador a 1.000 m sobre el terreno. Desde él baja un cono azul hasta un círculo de 30 km de radio, con la altura muy exagerada. Unos recuadros dan la fineza 1:30, el alcance teórico en aire en calma y la cuenta 1.000 m × 30 = 30 km."}
 
 ## Cálculo mental: reglas rápidas en cabina
 
@@ -43,7 +43,7 @@ Calcular el planeo final una sola vez y volarlo a fe ciega es apostar la tarea �
 
 La fuerza del método está en la tendencia: una lectura te dice dónde estás; dos lecturas comparadas te dicen hacia dónde vas. Una descendencia continua de 0,5 m/s se pierde entre el ruido del variómetro, pero salta a la vista al comparar el margen del punto inicial con el del punto medio (@fig-07-cap05-metodo-tres-puntos).
 
-![Las dos trazas del planeo final: el margen que aguanta en +300 m y el que cae a +150 m en el punto medio y sigue bajando. Lo que decide no es el valor, es la pendiente](imagenes/07-cap05-metodo-tres-puntos.png){#fig-07-cap05-metodo-tres-puntos fig-alt="Gráfica del margen de llegada previsto frente a la distancia recorrida en un planeo final de 20 km, con tres líneas verticales: al iniciar, en el punto medio y a 5 km del destino. La traza verde se mantiene en +300 m; la roja cae a +150 m en el punto medio y llega a cero en el destino." width="100%"}
+![Las dos trazas del planeo final: el margen que aguanta en +300 m y el que cae a +150 m en el punto medio y sigue bajando. Lo que decide no es el valor, es la pendiente](imagenes/07-cap05-metodo-tres-puntos.svg){#fig-07-cap05-metodo-tres-puntos fig-alt="Gráfica del margen de llegada previsto frente a la distancia recorrida en un planeo final de 20 km, con tres líneas verticales: al iniciar, en el punto medio y a 5 km del destino. La traza verde se mantiene en +300 m; la naranja cae a +150 m en el punto medio y llega a cero en el destino." width="100%"}
 
 * **Caja de seguridad**: durante todo el planeo final, mantén al menos un aeródromo alternativo o un campo conocido dentro del cono de alcance con una llegada mínima de 300 m AGL. El día que el margen del punto medio se desplome, agradecerás tener la alternativa ya elegida.
 

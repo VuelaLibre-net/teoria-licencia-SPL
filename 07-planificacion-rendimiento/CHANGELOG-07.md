@@ -44,6 +44,27 @@ rompe la compilación.
 
 ## [En curso]
 
+**Qué releer:** tres figuras: la polar anotada y la polar con viento de cara (cap02) y el cono de
+alcance (cap05). El texto de los capítulos no cambia.
+
+### Figuras
+
+* **cap02, polar anotada** — la curva pasa por los puntos que lee el texto: unos 0,8 m/s a 95 km/h y
+  **2 m/s a 140 km/h**. La figura marcaba unos 1,7 m/s a 140 km/h.
+* **cap02, polar con viento de cara** — se añade la tangente en calma, para comparar las dos
+  velocidades. Con 40 km/h de viento de cara, el mejor planeo pasa de unos **99 a unos 113 km/h**; la
+  figura lo marcaba hacia 107. El eje vertical saltaba de 5,5 a 6,5 m/s.
+* **cap05, cono de alcance** — un recuadro avisa de que la altura está muy exagerada: a escala, el cono
+  sería casi plano.
+
+### Maqueta y producción
+
+* **Todos los capítulos con figuras** — las 10 figuras estrenan estilo, con fondo crema y dibujo plano.
+  Son vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos.
+* **cap01, límites del biplaza** — los rótulos van dentro de la gráfica y se imprime más ancha.
+* **cap01, envolvente, y cap05, los tres puntos** — se recolocan los rótulos que cruzaba una línea.
+* **cap02, polar con lastre** — la velocidad va arriba, como en las otras dos polares.
+
 ## [1.0.0-rc.2] — 22 de diciembre de 2026
 
 **Qué releer:** nada; sólo cambian enlaces, no el texto.
