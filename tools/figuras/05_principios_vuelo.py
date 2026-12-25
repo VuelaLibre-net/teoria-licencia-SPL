@@ -28,8 +28,8 @@ Siguen el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`. Hay dos clases:
 * Las polares son de dos planeadores de ejemplo. Las tangentes **se calculan**: el
   punto que marcan es el de contacto de verdad (ver `polar` y `polar_viento`).
 
-El libro 08 usa el mismo V-n (`08-cap02-diagrama-vn.png`), todavía con el estilo
-anterior. Si cambia un dato aquí, hay que rehacer también esa figura.
+El libro 08 usa el mismo V-n (`08-cap02-diagrama-vn.svg`), que sale de esta función. Si
+cambia un dato aquí, hay que regenerar también esa figura con `08_conocimiento_aeronave.py`.
 
 Los rótulos van en los dos idiomas con `t(español, inglés)`; uno que no cabe en su
 sitio detiene el script.
@@ -761,7 +761,7 @@ def coordinacion_viraje():
 # --------------------------------------------------------------------------
 # cap05 — El diagrama V-n de CS-22, categoría U
 # --------------------------------------------------------------------------
-def diagrama_vn():
+def diagrama_vn(archivo="05-cap05-diagrama-vn.svg"):
     """Envolvente de maniobra CS-22 (cat. U) con líneas de ráfaga esquemáticas."""
     n1, n2, n3, n4 = 5.3, 4.0, -1.5, -2.65
     vs1 = 70.0
@@ -817,7 +817,7 @@ def diagrama_vn():
     ax.set_yticklabels([f"{v}".replace("-", "−") for v in range(-3, 7)])
     ax.set_xlabel(t("velocidad (km/h)", "airspeed (km/h)"), fontsize=CUERPO)
     ax.set_ylabel(t("factor de carga n (g)", "load factor n (g)"), fontsize=CUERPO)
-    return guardar_svg(fig, destino("05-cap05-diagrama-vn.svg"))
+    return guardar_svg(fig, destino(archivo))
 
 
 # --------------------------------------------------------------------------

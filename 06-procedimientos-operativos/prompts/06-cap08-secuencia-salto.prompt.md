@@ -48,16 +48,13 @@ python3 tools/figuras/06_procedimientos.py [--lang en] 06-cap08-secuencia-salto
 Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
 `width="100%"`.
 
-## Versión anterior, que conserva el libro 08
+El libro 08 lleva la misma figura, en `08-cap13-secuencia-salto.svg`: si cambia ésta, hay que
+regenerar también aquélla con `tools/figuras/08_conocimiento_aeronave.py`.
 
-El esquema del 18 de diciembre de 2026 sigue en `06-cap08-secuencia-salto.svg`, en esta carpeta. Es
-el máster de `08-cap13-secuencia-salto.png`, que tiene los mismos pasos y textos: si cambia una
-figura, hay que cambiar la otra. Con Libertinus Sans instalada, se exporta a PNG de 2160 × 1440
-desde la raíz de la colección:
+## Versión anterior
 
-```sh
-rsvg-convert 06-procedimientos-operativos/prompts/06-cap08-secuencia-salto.svg -o 08-aeronave-sistemas/imagenes/08-cap13-secuencia-salto.png
-```
+El esquema del 18 de diciembre de 2026 sigue en `06-cap08-secuencia-salto.svg`, en esta carpeta. Ya
+no lo usa ningún libro.
 
 Ese esquema sustituyó a una lámina, adaptada en diciembre de 2026 de una ilustración de Ramón, que
 destacaba una espera de tres segundos.

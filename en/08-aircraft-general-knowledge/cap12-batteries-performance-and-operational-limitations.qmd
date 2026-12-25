@@ -1,6 +1,6 @@
 ---
 origen: 08-aeronave-sistemas/cap12-baterias.qmd
-origen-commit: bd0b7e2
+origen-commit: faafe00
 ---
 
 # Batteries (performance and operational limitations)
@@ -78,7 +78,7 @@ The whole electrical system has to be protected to prevent fires (@fig-08-cap12-
 Always carry spare fuses in the cockpit pocket. If one blows in flight, switch the equipment off and replace it once, with another of the same rating, never higher. If it blows again, disconnect the equipment concerned: you have a serious short circuit that can end in an electrical fire.
 :::
 
-![Basic electrical system and battery location](imagenes/08-cap12-sistema-electrico.jpg){#fig-08-cap12-sistema-electrico fig-alt="Wiring diagram: battery, main fuse and master switch feed a distribution bus with one fuse per item of equipment to the variometer, the GPS and the radio. Below, a cutaway sailplane with the battery behind the seat and the wiring loom running to the panel."}
+![Basic electrical system and battery location](imagenes/08-cap12-sistema-electrico.svg){#fig-08-cap12-sistema-electrico width="100%" fig-alt="Wiring diagram: battery, main fuse and master switch feed a distribution bus with one fuse per item of equipment to the variometer, the GPS and the radio. Below, a cutaway sailplane with the battery behind the seat and the wiring loom running to the panel."}
 
 ::: {.postit}
 **Chapter summary: batteries and electrical system**

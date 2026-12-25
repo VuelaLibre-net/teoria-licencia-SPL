@@ -1,6 +1,6 @@
 ---
 origen: 08-aeronave-sistemas/cap01-estructura.qmd
-origen-commit: bd0b7e2
+origen-commit: faafe00
 ---
 
 # Airframe
@@ -61,7 +61,7 @@ Many areas of the wing and fuselage use **sandwich construction**: two thin, sti
 
 This gives large surfaces with enormous stiffness and minimal weight. The price is fragility against point impacts: a knock against the edge of a hangar door can delaminate the inside while leaving hardly a mark outside.
 
-![Composite sandwich panel: two skins bonded to a light core](imagenes/08-cap01-estructura-ala.jpg){#fig-08-cap01-estructura-ala width="50%" fig-alt="Cross-section of a sandwich panel. An upper and a lower skin are separated by a honeycomb core and bonded to it with an adhesive film."}
+![Composite sandwich panel: two skins bonded to a light core](imagenes/08-cap01-estructura-ala.svg){#fig-08-cap01-estructura-ala width="70%" fig-alt="Cross-section of a sandwich panel. An upper and a lower skin are separated by a honeycomb core and bonded to it with an adhesive film." fig-align="center"}
 
 ## The canopy
 
@@ -74,7 +74,7 @@ The Perspex canopy is, together with your eyes, your main defence against collis
 
 @fig-08-cap01-8-1-2-1-cabina-de-un-planeador shows one particular configuration. The numbers 16 and 3 belong to this drawing only: **they are not a valid sequence for every sailplane**. In the aircraft you are going to fly, the AFM and the markings on its own handles are what count.
 
-![Example of a cockpit with two red handles for emergency opening](imagenes/08-cap01-8-1-2-1-cabina-de-un-planeador.png){#fig-08-cap01-8-1-2-1-cabina-de-un-planeador fig-alt="Drawing of a cockpit with numbered controls. A warning highlights handles 16 and 3 as part of one particular emergency opening configuration, not as a general procedure."}
+![Example of a cockpit with two red handles for emergency opening](imagenes/08-cap01-8-1-2-1-cabina-de-un-planeador.svg){#fig-08-cap01-8-1-2-1-cabina-de-un-planeador width="100%" fig-alt="Drawing of a cockpit with numbered controls. A warning highlights handles 16 and 3 as part of one particular emergency opening configuration, not as a general procedure."}
 
 ## The towhook
 
@@ -87,7 +87,7 @@ The hook used for the winch must have an automatic release (*back-release*), as 
 
 Many training sailplanes have both. The usual arrangement is nose for aerotow and CG for winch. The rule that matters, though, is this one: **use the hook that the AFM and the sailplane's placards authorise for that launch method**. Some types allow aerotow from a hook close to the CG; on those, follow the specific procedure in the manual.
 
-![Towhook fitted under the fuselage, near the centre of gravity](imagenes/08-cap01-planeador.png){#fig-08-cap01-planeador width="50%" fig-alt="View from below of a sailplane next to the main wheel. A red circle marks the towhook under the fuselage."}
+![Towhook fitted under the fuselage, near the centre of gravity](imagenes/08-cap01-planeador.svg){#fig-08-cap01-planeador width="70%" fig-alt="View from below of a sailplane next to the main wheel. An orange circle marks the towhook under the fuselage." fig-align="center"}
 
 ::: {.callout-warning title="Safety"}
 For a winch launch, use only the hook that the AFM authorises and that has an automatic release (*back-release*). A standard Tost E 85 nose hook does not have one and cannot be used for the winch. Do not try to work out compatibility from the position or appearance of the hook: check the manual and the placards before the cable is attached.

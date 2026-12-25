@@ -862,7 +862,7 @@ def paracaidas():
 # --------------------------------------------------------------------------
 # cap08 — La secuencia de salto
 # --------------------------------------------------------------------------
-def secuencia_salto():
+def secuencia_salto(archivo="06-cap08-secuencia-salto.svg"):
     fig, ax = lienzo_pixeles((4, 4, 1130, 828))
     pegar_arte(ax, "06-cap08-secuencia-salto")
     pasos = (
@@ -884,7 +884,7 @@ def secuencia_salto():
         rotulo(ax, 374, y + 26, texto, 740, ha="left", fontsize=CUERPO + 1)
         if n:
             linea(ax, [(98, y - 83), (1122, y - 83)], ACERO, 1.0)
-    return guardar_svg(fig, destino("06-cap08-secuencia-salto.svg"), decimales=1)
+    return guardar_svg(fig, destino(archivo), decimales=1)
 
 
 FIGURAS = {

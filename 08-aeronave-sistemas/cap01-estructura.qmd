@@ -57,7 +57,7 @@ En muchas zonas del ala y del fuselaje se usa la **estructura tipo sándwich**: 
 
 Así se consiguen grandes superficies con una rigidez enorme y un peso mínimo. El precio es la fragilidad frente a los golpes puntuales: un topetazo con el borde de un hangar puede delaminar el interior sin dejar apenas marca por fuera.
 
-![Panel sándwich de materiales compuestos: dos revestimientos unidos a un núcleo ligero](imagenes/08-cap01-estructura-ala.jpg){#fig-08-cap01-estructura-ala width="50%" fig-alt="Corte de un panel sándwich. Un revestimiento superior y otro inferior quedan separados por un núcleo de nido de abeja y unidos mediante una película adhesiva."}
+![Panel sándwich de materiales compuestos: dos revestimientos unidos a un núcleo ligero](imagenes/08-cap01-estructura-ala.svg){#fig-08-cap01-estructura-ala width="70%" fig-alt="Corte de un panel sándwich. Un revestimiento superior y otro inferior quedan separados por un núcleo de nido de abeja y unidos mediante una película adhesiva." fig-align="center"}
 
 ## La cúpula
 
@@ -70,7 +70,7 @@ La cúpula de plexiglás es, junto con tus ojos, tu principal defensa anticolisi
 
 La @fig-08-cap01-8-1-2-1-cabina-de-un-planeador representa una configuración concreta. Los números 16 y 3 solo sirven para leer este esquema: **no son una secuencia válida para cualquier planeador**. En la aeronave que vayas a volar, manda el AFM y el marcado de sus propios mandos.
 
-![Ejemplo de una cabina con dos mandos rojos para la apertura de emergencia](imagenes/08-cap01-8-1-2-1-cabina-de-un-planeador.png){#fig-08-cap01-8-1-2-1-cabina-de-un-planeador fig-alt="Esquema de una cabina con los mandos numerados. Una advertencia destaca los mandos 16 y 3 como parte de una configuración concreta de apertura de emergencia, no como procedimiento general."}
+![Ejemplo de una cabina con dos mandos rojos para la apertura de emergencia](imagenes/08-cap01-8-1-2-1-cabina-de-un-planeador.svg){#fig-08-cap01-8-1-2-1-cabina-de-un-planeador width="100%" fig-alt="Esquema de una cabina con los mandos numerados. Una advertencia destaca los mandos 16 y 3 como parte de una configuración concreta de apertura de emergencia, no como procedimiento general."}
 
 ## El gancho de remolque
 
@@ -83,7 +83,7 @@ El gancho destinado al torno debe incorporar una suelta automática (*back-relea
 
 Muchos planeadores de escuela montan ambos. La disposición típica es morro para avión y CG para torno, pero la regla que importa es otra: **usa el gancho que autoricen el AFM y las placas del planeador para ese método de lanzamiento**. Algunos modelos admiten el remolque por avión desde un gancho próximo al CG; en ellos hay que aplicar el procedimiento específico del manual.
 
-![Gancho de remolque instalado bajo el fuselaje, cerca del centro de gravedad](imagenes/08-cap01-planeador.png){#fig-08-cap01-planeador width="50%" fig-alt="Vista inferior de un planeador junto a la rueda principal. Un círculo rojo señala el gancho de remolque situado bajo el fuselaje."}
+![Gancho de remolque instalado bajo el fuselaje, cerca del centro de gravedad](imagenes/08-cap01-planeador.svg){#fig-08-cap01-planeador width="70%" fig-alt="Vista inferior de un planeador junto a la rueda principal. Un círculo naranja señala el gancho de remolque situado bajo el fuselaje." fig-align="center"}
 
 ::: {.callout-warning title="Seguridad"}
 En un lanzamiento por torno, usa únicamente el gancho que autorice el AFM y que disponga de suelta automática (*back-release*). Un gancho de morro Tost E 85 normal no la tiene y no sirve para torno. No intentes deducir la compatibilidad por la posición o el aspecto del gancho: comprueba el manual y las placas antes de conectar el cable.

@@ -26,9 +26,9 @@ master_editable: tools/figuras/05_principios_vuelo.py
 **Qué enseña.** La envolvente de maniobra de un planeador CS-22 de categoría utilitaria, con sus velocidades características y las líneas de ráfaga. Texto en `cap05-limitaciones-factor-de-carga-y-maniobras.qmd`, «El diagrama V-n».
 
 **Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismos datos. La leyenda de las
-ráfagas ya no toca la línea de V_S1. El libro 08 conserva, en `08-cap02-diagrama-vn.png`, el dibujo
-anterior con los mismos datos: si cambia uno, hay que cambiar el otro. Sigue en `borrador`: falta la
-revisión técnica final.
+ráfagas ya no toca la línea de V_S1. El libro 08 lleva la misma figura, en
+`08-cap02-diagrama-vn.svg`: si cambia ésta, hay que regenerar también aquélla con
+`tools/figuras/08_conocimiento_aeronave.py`. Sigue en `borrador`: falta la revisión técnica final.
 
 ## Procedencia actual
 

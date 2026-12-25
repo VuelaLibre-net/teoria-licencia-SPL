@@ -1,6 +1,6 @@
 ---
 origen: 08-aeronave-sistemas/cap06-instrumentos.qmd
-origen-commit: bd0b7e2
+origen-commit: faafe00
 ---
 
 # Instruments
@@ -71,7 +71,7 @@ The face of the airspeed indicator carries colour markings that sum up the sailp
 
 The **yellow triangle** found on many sailplanes is not an arc but a separate mark: the **minimum** approach speed recommended by the manufacturer, at maximum mass without water ballast. It is a floor, not a fixed speed: with wind, gusts, wind gradient or water in the wings, approach faster. Powered sailplanes also have a **blue radial line**: V~Y~, the best rate-of-climb speed under power.^[[CS 22.1545(e) and (f)](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).]
 
-![ADI2 digital airspeed indicator: besides airspeed, it shows altitude, outside air temperature and vertical speed.](imagenes/08-cap06-8-6-4-2-anemometro.png){#fig-08-cap06-8-6-4-2-anemometro fig-alt="Round digital indicator with the speed scale in km/h and its colour arcs: green, yellow and a red mark near 140, with a yellow triangle near 100. In the centre, the altitude, the outside air temperature and the vertical speed."}
+![ADI2 digital airspeed indicator: besides airspeed, it shows altitude, outside air temperature and vertical speed.](imagenes/08-cap06-8-6-4-2-anemometro.svg){#fig-08-cap06-8-6-4-2-anemometro width="70%" fig-alt="Round digital indicator with the speed scale in km/h and its colour arcs: white, green and yellow, with a red mark at 250 and a yellow triangle near 100. A red pointer reads about 130. In the centre, the altitude, the outside air temperature and the vertical speed." fig-align="center"}
 
 These markings are backed up by the aerotow and winch launch speeds given on the limitations placard and in the Flight Manual. And take care in high-altitude wave flying: the **indicated** V~NE~ decreases; the reason is explained in **Book 5 — Principles of Flight**, chapter 5.
 
@@ -99,7 +99,7 @@ To do that it is not connected to the static source but to a **total energy prob
 
 Modern electronic variometers add audio signals (beeps) that let you centre the thermal without taking your eyes off the sky, which also improves your lookout for traffic.
 
-![Installation of a total energy variometer: the pitot and the static source feed the airspeed indicator and the altimeter, and the variometer, with its capacity bottle, is connected by a tube to the total energy probe on the fin.](imagenes/08-cap06-un-sistema-de-variometro-de-energia-tota.png){#fig-08-cap06-un-sistema-de-variometro-de-energia-tota fig-alt="Drawing of a sailplane with the nose cut away. In the nose, the pitot tube and a static source connected to the airspeed indicator and the altimeter; behind them, the variometer with its audio unit and the capacity bottle. A long tube runs along the fuselage to the total energy probe at the top of the fin. An enlargement shows the variometer dial with green figures above and red ones below."}
+![Installation of a total energy variometer: the pitot and the static source feed the airspeed indicator and the altimeter, and the variometer, with its capacity bottle, is connected by a tube to the total energy probe on the fin.](imagenes/08-cap06-un-sistema-de-variometro-de-energia-tota.svg){#fig-08-cap06-un-sistema-de-variometro-de-energia-tota width="100%" fig-alt="Drawing of a sailplane with the nose cut away. In the nose, the pitot tube and a static source connected to the airspeed indicator and the altimeter; behind them, the variometer with its audio unit and the capacity bottle. A long tube runs along the fuselage to the total energy probe at the top of the fin. An enlargement shows the variometer dial with green figures above and orange ones below."}
 
 ## Avionics: communication and safety
 
@@ -107,7 +107,7 @@ Modern electronic variometers add audio signals (beeps) that let you centre the 
 * **Transponder**: it replies to secondary radar interrogations: it receives them on 1,030 MHz and replies on 1,090 MHz. A Mode S transponder also sends the aircraft's identification and its pressure altitude. It makes the sailplane visible to controllers' radars and to the anti-collision systems (TCAS) of airliners. It is compulsory in transponder mandatory zones (TMZ).^[[SAO.IDE.135](https://eur-lex.europa.eu/eli/reg_impl/2018/1976?locale=en) and [GM1 SAO.IDE.135](https://www.easa.europa.eu/en/document-library/easy-access-rules/sailplane-rule-book-easy-access-rules).]
 * **FLARM**: the anti-collision system built for gliding. It transmits its position and flight path on the licence-free 868 MHz band and warns of other sailplanes nearby and of possible collision courses, with visual and audio alerts (@fig-08-cap06-4-2-ver-y-evitar). But it only sees aircraft with compatible equipment: many aeroplanes and helicopters do not show up, air traffic control does not receive it, and a badly placed antenna, screened by the carbon of the fuselage, leaves it blind in some direction. It is an aid to lookout, never a substitute for looking outside; its limits are covered in **Book 6 — Operational Procedures**, chapter 6.
 
-![FLARM detecting another sailplane below, “at eleven o'clock”](imagenes/08-cap06-4-2-ver-y-evitar.png){#fig-08-cap06-4-2-ver-y-evitar fig-alt="Photo from the cockpit of a sailplane in flight, with another sailplane circled in red below and to the left. An enlargement shows the FLARM display, with its status lights and an eight-point rose pointing to the traffic below at eleven o'clock."}
+![FLARM detecting another sailplane below, “at eleven o'clock”](imagenes/08-cap06-4-2-ver-y-evitar.svg){#fig-08-cap06-4-2-ver-y-evitar width="100%" fig-alt="Drawing from the cockpit of a sailplane in flight, with another sailplane circled in red below and to the left. An enlargement shows the FLARM display, with its status lights and an eight-point rose pointing to the traffic below at eleven o'clock."}
 
 Some sailplanes also carry a magnetic compass (powered sailplanes always do). Once installed, its deviation must not exceed 10° in level flight (15° with the radio transmitting or the engine running), and if it exceeds 5° on any heading, there must be a card next to it with the deviations at intervals of no more than 30°.^[[CS 22.1327(b) and CS 22.1547](https://www.easa.europa.eu/en/document-library/certification-specifications/cs-22-amendment-3).] And, as the cheapest and most reliable “instrument” of all, there is the yaw string taped to the canopy, which shows a sideslip better than any needle. Magnetism and the use of the compass are covered in **Book 9 — Navigation**, chapter 2; the yaw string in **Book 5 — Principles of Flight**, chapter 4.
 
