@@ -33,7 +33,7 @@ that introduces this technique; in the Glossary, the entry “Deliberate error�
 
 ### Layout and production
 
-* **cap01, cap02, cap04, cap05 and cap06** — 11 figures have a new style, with a cream background and
+* **cap01, cap02, cap04, cap05 and cap06** — 11 figures have a new style, with a white background and
   flat drawing. They are vector drawings, so they stay sharp at any size, and together they weigh less
   than half as much. The ENAIRE chart and the photos of the GNSS and the tower do not change.
 

@@ -12,7 +12,7 @@ import matplotlib.patches as mpatches
 import numpy as np
 from matplotlib.path import Path as Trazado
 
-from estilo import CUERPO, MARINO, MENOR, NARANJA, NARANJA_TEXTO, TEXTO, lienzo
+from estilo import CUERPO, HOJA, MARINO, MENOR, NARANJA, NARANJA_TEXTO, TEXTO, lienzo
 
 ESTRUCTURA = MARINO
 BLANCO = "#FFFFFF"       # interior de las cajas y blanco reglamentario
@@ -117,12 +117,28 @@ def cota(ax, p1, p2, texto, dx=0, dy=1.2, ha="center", va="bottom", color=ESTRUC
 
 
 def linea(ax, puntos, color=ESTRUCTURA, lw=1.5, z=4, halo=None, **kw):
-    """Línea quebrada; con `halo`, un borde crema que la separa del dibujo."""
+    """Línea quebrada; con `halo`, un borde del color de la hoja que la separa del dibujo."""
     if halo:
         ax.plot(*zip(*puntos), color=halo, lw=lw + 2.2, zorder=z - .01,
                 solid_capstyle="butt", solid_joinstyle="round")
     ax.plot(*zip(*puntos), color=color, lw=lw, zorder=z,
             **{"solid_capstyle": "round", "solid_joinstyle": "round", **kw})
+
+
+def filete(ax, x0, y0, x1, y1, parte=1.0, tapa=0):
+    """Recuadro gris fino para una escena que el borde de la figura corta.
+
+    Sobre página blanca, un fuselaje o un ala blancos que llegan al borde no se
+    distinguen del papel. `parte` es la del ancho de caja que ocupa la figura en
+    el libro, para que el trazo impreso mida lo mismo en todas. `tapa` borra esa
+    franja por fuera, para un calco cuyo borde es irregular.
+    """
+    if tapa:
+        for a, b, c, d in ((x0 - tapa, y0 - tapa, x1 + tapa, y0), (x0 - tapa, y1, x1 + tapa, y1 + tapa),
+                           (x0 - tapa, y0, x0, y1), (x1, y0, x1 + tapa, y1)):
+            ax.add_patch(mpatches.Rectangle((a, b), c - a, d - b, facecolor=HOJA, edgecolor="none", lw=0, zorder=19))
+    ax.add_patch(mpatches.Rectangle((x0, y0), x1 - x0, y1 - y0, facecolor="none", edgecolor="#A9B4C0",
+                                    lw=0.7 / parte, joinstyle="miter", zorder=20, clip_on=False))
 
 
 def disco(ax, x, y, r, relleno=ESTRUCTURA, borde="none", lw=0, z=4):

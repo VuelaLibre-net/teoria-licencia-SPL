@@ -18,7 +18,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from estilo import CREMA, MARINO
+from estilo import HOJA, MARINO
 from vectoriza import calca_modelos, disco, rect
 
 F = "#FCF6ED"
@@ -38,7 +38,7 @@ def salvo(ancho, alto, zona, color="#FAF6EA"):
 MODELOS = {
     "07-cap01-datum-momento": ("03871953", dict(
         # Donde una línea de referencia cruza el contorno, su color pasa a marino.
-        paleta={F: CREMA, B: B, SOMBRA: "#CDDDE6", VIDRIO: "#C9E4EF", "#546F81": "#546F81",
+        paleta={F: HOJA, B: B, SOMBRA: "#CDDDE6", VIDRIO: "#C9E4EF", "#546F81": "#546F81",
                 "#1D375A": MARINO, "#CF7037": MARINO, "#2D7D5A": MARINO},
         lineas=(F, B, "#1D375A", "#CF7037", "#2D7D5A"), minimo=4.0,
         pintar=[rect(0, 0, 1408, 149, F), rect(0, 149, 1140, 227, F), rect(0, 404, 1408, 704, F), rect(700, 370, 1140, 404, F),
@@ -68,7 +68,7 @@ MODELOS = {
     # Sólo el paisaje, alisado: el cono, la base y las cotas los dibuja el script encima
     # de sus propias líneas.
     "07-cap05-cono-alcance": ("76402d58", dict(
-        paleta={"#FAF6EA": CREMA, "#E8F1F3": CREMA, "#C7DBD0": "#C7DBD0", "#AEC6A3": "#B2CBA5",
+        paleta={"#FAF6EA": HOJA, "#E8F1F3": HOJA, "#C7DBD0": "#C7DBD0", "#AEC6A3": "#B2CBA5",
                 "#C3D5B3": "#C3D5B3", "#8FAF86": "#9AB78F", "#9EBA91": "#9AB78F", "#7CA280": "#7CA280",
                 "#6D9475": "#6D9475", "#8FB0A2": "#8FB0A2", "#9DC2BD": "#A7CCD1", "#A7CCD1": "#A7CCD1",
                 "#C6DDE8": "#C6DDE8", "#86B1C6": "#86B1C6", "#A08572": "#B5937A", "#B5B3AC": "#C9C2B4",
@@ -82,7 +82,7 @@ MODELOS = {
                 ([(364, 330), (380, 330), (412, 360), (405, 378), (385, 372)], "#C7DBD0"),
                 rect(275, 744, 775, 843, "#8FAF86"), rect(676, 512, 760, 552, "#9EBA91")])),
     "07-cap05-planeador": ("76402d58", dict(
-        paleta={"#FAF6EA": CREMA, "#C6DDE8": "#C6DDE8", "#1D3B60": MARINO},
+        paleta={"#FAF6EA": HOJA, "#C6DDE8": "#C6DDE8", "#1D3B60": MARINO},
         lineas=("#FAF6EA", "#1D3B60"), minimo=3.0, pintar=salvo(1152, 864, (470, 262, 662, 299)))),
 }
 

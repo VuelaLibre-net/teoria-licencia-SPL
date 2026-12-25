@@ -34,7 +34,7 @@ import numpy as np
 
 from esquemas import disco, lienzo_pixeles, linea, pegar_arte, poligono
 from estilo import (
-    ACERO, ANCHO_PULGADAS, CREMA, MARINO, NARANJA, NARANJA_TEXTO, TEXTO, VERDE_AZULADO,
+    ACERO, ANCHO_PULGADAS, HOJA, MARINO, NARANJA, NARANJA_TEXTO, TEXTO, VERDE_AZULADO,
     guardar_svg, lienzo, usar_estilo,
 )
 
@@ -386,7 +386,7 @@ def minuto_de_latitud():
     arco = np.radians(np.linspace(lat0, lat1, 40))
     linea(ax, list(zip(np.cos(arco), np.sin(arco))), VERDE_AZULADO, 5.0, 8, solid_capstyle="butt")
     for lat in np.radians((lat0, lat1)):
-        linea(ax, [(0, 0), (np.cos(lat), np.sin(lat))], MARINO, 1.8, 7, halo=CREMA)
+        linea(ax, [(0, 0), (np.cos(lat), np.sin(lat))], MARINO, 1.8, 7, halo=HOJA)
         disco(ax, np.cos(lat), np.sin(lat), 0.032, VERDE_AZULADO, z=9)
     disco(ax, 0, 0, 0.026, MARINO, z=9)
 
@@ -394,7 +394,7 @@ def minuto_de_latitud():
     linea(ax, [(1.10, 0.92), (np.cos(medio), np.sin(medio))], VERDE_AZULADO, 1.3, 7)
     etiqueta(ax, (1.13, 0.92), t("1′ de latitud = 1 NM", "1′ of latitude = 1 NM"), VERDE_AZULADO, ha="left")
     dentro = 0.52 * np.array([np.cos(medio), np.sin(medio)])
-    linea(ax, [(1.10, 0.40), dentro], MARINO, 1.3, 7, halo=CREMA)
+    linea(ax, [(1.10, 0.40), dentro], MARINO, 1.3, 7, halo=HOJA)
     etiqueta(ax, (1.13, 0.40), t("1′ de ángulo en\nel centro (muy\nexagerado)", "1′ of angle at\nthe centre (greatly\nexaggerated)"),
              MARINO, ha="left")
 
@@ -545,7 +545,7 @@ def cono_de_alcance():
              t("posición actual,\n1.000 m sobre el campo", "present position,\n1,000 m above the field"))):
         linea(ax, [sale, llega], color, 1.3, 6)
         etiqueta(ax, (x, y), texto, color, ha=ha)
-    disco(ax, 0, 0, 2.2, MARINO, CREMA, 1.0, 8)
+    disco(ax, 0, 0, 2.2, MARINO, HOJA, 1.0, 8)
 
     parrafo(ax, -60, -41,
             t("Fineza 30 a 90 km/h de TAS: el planeo dura 20 min, y en ese tiempo el aire se desplaza\n"
@@ -643,7 +643,7 @@ def error_deliberado():
     linea(ax, [salida, corte], VERDE_AZULADO, 3.2, 4, solid_capstyle="round")
     llega = (objetivo - corte) / np.hypot(*(objetivo - corte))
     maciza(ax, corte, objetivo - 0.52 * llega, VERDE_AZULADO, 3.2, 13, 5)
-    disco(ax, *salida, 0.15, MARINO, CREMA, 1.0, 8)
+    disco(ax, *salida, 0.15, MARINO, HOJA, 1.0, 8)
 
     etiqueta(ax, (8.55, 2.95), t("referencia lineal\n(aquí, un río)", "linear feature\n(here, a river)"), "#2C5A7D", ha="right")
     etiqueta(ax, (5.95, 2.08), t("objetivo pequeño\n(una iglesia)", "small target\n(a church)"), MARINO, ha="right")
@@ -681,8 +681,8 @@ def dilucion_precision():
         for a in angulos:
             p = np.array([cx, 0]) + r * rumbo(90 - a)
             linea(ax, [(cx, 0), p], color, 1.6, 3, ls=(0, (2, 2)))
-            disco(ax, *p, 0.17, color, CREMA, 1.0, 5)
-        disco(ax, cx, 0, 0.17, MARINO, CREMA, 1.0, 6)
+            disco(ax, *p, 0.17, color, HOJA, 1.0, 5)
+        disco(ax, cx, 0, 0.17, MARINO, HOJA, 1.0, 6)
         etiqueta(ax, (cx, r + 0.52), titulo, tono, LETRA + 1)
         cifra = lambda v: t(f"{v:g}".replace(".", ","), f"{v:g}")
         etiqueta(ax, (cx - 0.55, -0.55), f"DOP ≈ {cifra(dop)}", tono, ha="right")
@@ -730,8 +730,8 @@ def coordenadas():
             ((-40, 0), (1.12, -0.72), t("meridiano de\nGreenwich:\nlongitud 0°", "Greenwich\nmeridian:\nlongitude 0°"),
              NARANJA, NARANJA_TEXTO, "left")):
         p = ver([sitio])[0]
-        linea(ax, [donde, p], color, 1.3, 8, halo=CREMA)
-        disco(ax, *p, 0.035, color, borde=CREMA, lw=1.0, z=9)
+        linea(ax, [donde, p], color, 1.3, 8, halo=HOJA)
+        disco(ax, *p, 0.035, color, borde=HOJA, lw=1.0, z=9)
         etiqueta(ax, (donde[0] + (-.03 if ha == "right" else .03), donde[1]), nombre, tono, ha=ha)
 
     parrafo(ax, -1.88, -1.13,
@@ -765,7 +765,7 @@ def triangulacion():
         ax.add_patch(mpatches.Ellipse((cx, 0), math.sqrt(2) * sigma / math.sin(medio),
                                       math.sqrt(2) * sigma / math.cos(medio), angle=corte / 2,
                                       fc=relleno, ec=color, lw=1.4, zorder=2))
-        disco(ax, cx, 0, 0.19, color, CREMA, 1.0, 6)
+        disco(ax, cx, 0, 0.19, color, HOJA, 1.0, 6)
         etiqueta(ax, (cx, 3.05), titulo, tono, LETRA + 1)
         etiqueta(ax, (cx, -2.95), nota, tono)
 
@@ -814,7 +814,7 @@ def main(argv):
     if IDIOMA not in DESTINOS:
         raise SystemExit(f"Idioma desconocido «{IDIOMA}». Disponibles: {', '.join(DESTINOS)}")
     DESTINOS[IDIOMA].mkdir(parents=True, exist_ok=True)
-    usar_estilo(CREMA, MARINO, "Roboto Condensed")
+    usar_estilo(HOJA, MARINO, "Roboto Condensed")
     for nombre in (argv or list(FIGURAS)):
         if nombre not in FIGURAS:
             raise SystemExit(f"No conozco la figura «{nombre}». "

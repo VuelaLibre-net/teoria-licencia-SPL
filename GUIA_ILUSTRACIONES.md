@@ -73,12 +73,12 @@ o no se usa.
 ### Estilo pictográfico
 
 Los diagramas de los nueve libros siguen desde diciembre de 2026 un estilo propio: siluetas
-planas y rellenas sobre fondo crema. Las convenciones de trayectoria, viento y tamaño mínimo
+planas y rellenas sobre fondo blanco. Las convenciones de trayectoria, viento y tamaño mínimo
 de texto son las de antes.
 
 | Elemento | Color |
 | --- | --- |
-| Fondo, uniforme y sin textura | Crema `#F7F3EB` |
+| Fondo, opaco, uniforme y sin textura | Blanco `#FFFFFF` |
 | Estructura, títulos y siluetas | Navy `#18315F` |
 | Preferencia, permitido o vegetación | Verde azulado `#157B6F` |
 | Elementos secundarios y viento | Acero `#45698D` |
@@ -86,7 +86,13 @@ de texto son las de antes.
 | Flechas y rellenos de atención | Naranja `#E75D03` |
 | Texto en naranja | `#B84A00` |
 
-- El naranja `#E75D03` tiene un contraste de 3,2:1 sobre el crema: no se usa en texto pequeño.
+- El naranja `#E75D03` tiene un contraste de 3,5:1 sobre el blanco: no se usa en texto pequeño.
+- El fondo es blanco opaco, nunca transparente: en modo oscuro, los rótulos navy se perderían. Sale
+  de una sola constante, `HOJA`, en `estilo.py`.
+- Si el borde de la figura corta la escena y ésta es blanca en ese borde, lleva un filete gris
+  (`filete()`, en `esquemas.py`) que la separa de la página. Lo llevan siete: disciplina de radio y
+  frecuencia correcta, en el libro 04, y gancho, aerofreno, compensador, variómetro de energía total
+  y motor retráctil, en el 08. Los esquemas y las gráficas no lo necesitan.
 - **El color reglamentario manda sobre la paleta**: señales de aeródromo, etiquetas de
   mercancías peligrosas, banderas, mangas y símbolos de los frentes llevan el suyo.
 - Lo mismo vale para el color real de las cosas: el queso es amarillo, y en la cianosis sólo

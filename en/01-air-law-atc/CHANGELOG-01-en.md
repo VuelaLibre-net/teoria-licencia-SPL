@@ -36,7 +36,7 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 * **cap10, footnote on the *aeródromo eventual*** — Article 3 of Real Decreto 1189/2011 now has its own
   link to the BOE.
-* **All chapters, figures** — the book's 27 diagrams have a new style, with a cream background,
+* **All chapters, figures** — the book's 27 diagrams have a new style, with a white background,
   flat silhouettes and Roboto Condensed lettering. They are vector drawings, so they stay sharp at
   any size and weigh less. Each one carries alternative text describing it for screen reader users.
   The fireproof plate and the ENAIRE chart are unchanged.

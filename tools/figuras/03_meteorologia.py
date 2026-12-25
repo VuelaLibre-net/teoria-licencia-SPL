@@ -37,11 +37,11 @@ import numpy as np
 from esquemas import BLANCO, disco, lienzo_pixeles, linea, pegar_arte, poligono
 from esquemas import rotulo as rotulo_comun
 from estilo import (
-    ANCHO_PULGADAS, CREMA, MARINO, NARANJA, NARANJA_TEXTO, TEXTO,
+    ANCHO_PULGADAS, HOJA, MARINO, NARANJA, NARANJA_TEXTO, TEXTO,
     VERDE_AZULADO, guardar_svg, lienzo, usar_estilo,
 )
 
-FONDO = CREMA
+FONDO = HOJA
 ESTRUCTURA = MARINO
 CUERPO, MENOR = 11, 9.5
 REJILLA = "#C3D1DC"

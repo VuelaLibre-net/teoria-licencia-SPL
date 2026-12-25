@@ -45,7 +45,7 @@ datos.
 
 ### Maqueta y producción
 
-* **Todos los capítulos con figuras** — 23 figuras estrenan estilo, con fondo crema y dibujo plano.
+* **Todos los capítulos con figuras** — 23 figuras estrenan estilo, con fondo blanco y dibujo plano.
   Son vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos. Cada una lleva un texto
   alternativo que la describe para quien usa lector de pantalla. Las dos fotografías y la captura del
   sondeo no cambian.

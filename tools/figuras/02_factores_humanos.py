@@ -37,11 +37,11 @@ from matplotlib.ticker import FixedLocator, NullLocator
 from esquemas import BLANCO, disco, lienzo_pixeles, linea, pegar_arte, poligono
 from esquemas import rotulo as rotulo_comun
 from estilo import (
-    ACERO, ANCHO_PULGADAS, CREMA, MARINO, NARANJA, NARANJA_TEXTO,
+    ACERO, ANCHO_PULGADAS, HOJA, MARINO, NARANJA, NARANJA_TEXTO,
     RESISTENCIA, TEXTO, VERDE_AZULADO, guardar_svg, usar_estilo,
 )
 
-FONDO = CREMA
+FONDO = HOJA
 ESTRUCTURA = MARINO
 CUERPO, MENOR = 11, 9.5   # Roboto Condensed es estrecha: cabe más cuerpo que en los otros libros
 CIELO = "#D4E1E8"

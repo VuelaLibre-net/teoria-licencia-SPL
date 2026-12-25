@@ -34,9 +34,11 @@ paragraph and its figure), the undercarriage sheet (cap03) and the electrical sy
 
 ### Layout and production
 
-* **All chapters with figures** — all 21 figures have a new style, with a cream background and flat
+* **All chapters with figures** — all 21 figures have a new style, with a white background and flat
   drawing, including those that were photos. They are vector drawings, so they stay sharp at any size, and
   together they weigh much less.
+* **cap01, tow hook; cap05, airbrake and trim tab; cap06, total energy, and cap10, retractable engine** —
+  a thin grey frame surrounds the scene.
 * **cap01, cap05, cap09 and cap14** — seven small figures are printed wider.
 * **cap08, documents, and cap09, maintenance cycle** — recomposed, without a title and with larger lettering.
 * **Bibliography** — added the three emergency parachute manuals the Spanish edition already listed:

@@ -70,7 +70,7 @@ capítulos no cambia.
 
 ### Maqueta y producción
 
-* **Todos los capítulos** — 16 figuras estrenan estilo, con fondo crema y dibujo plano. Son
+* **Todos los capítulos** — 16 figuras estrenan estilo, con fondo blanco y dibujo plano. Son
   vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos. La foto de los fusibles, la
   lista de inspecciones del ASK 21 y el anillo MacCready no cambian.
 * **cap01, prevuelo** — la ruta lleva flechas. El texto alternativo confundía las alas: la parada 2 es

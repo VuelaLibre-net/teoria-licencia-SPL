@@ -19,11 +19,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from estilo import CREMA, MARINO, NARANJA, VERDE_AZULADO
+from estilo import HOJA, MARINO, NARANJA, VERDE_AZULADO
 from vectoriza import calca_modelos, disco, rect
 
 F = "#F9F6EC"
-FONDO = {F: CREMA}
+FONDO = {F: HOJA}
 ESTELA = "#ABCBDF"
 
 
@@ -61,18 +61,18 @@ MODELOS = {
                 rect(396, 194, 494, 236, ESTELA), rect(396, 510, 494, 552, ESTELA)])),
     "06-cap02-boxing-wake": ("fa670033", dict(
         paleta={**FONDO, "#3E7FA3": "#3E7FA3", "#CDDFE9": "#CDDFE9", "#9BBAD1": "#9BBAD1",
-                "#C9743F": CREMA, "#1F3A58": MARINO},
+                "#C9743F": HOJA, "#1F3A58": MARINO},
         lineas=(F, "#1F3A58", "#CDDFE9", "#C9743F"), minimo=4.0,
         pintar=[rect(0, 0, 1651, 74, F), rect(0, 512, 1651, 608, F), rect(585, 402, 1118, 608, F)])),
     # El planeador visto desde atrás, suelto, para la posición B.
     "06-cap02-velero-detras": ("fa670033", dict(
-        paleta={**FONDO, "#CDDFE9": "#CDDFE9", "#C9743F": CREMA, "#1F3A58": MARINO},
+        paleta={**FONDO, "#CDDFE9": "#CDDFE9", "#C9743F": HOJA, "#1F3A58": MARINO},
         lineas=(F, "#1F3A58", "#CDDFE9", "#C9743F"), minimo=4.0,
         pintar=salvo(1651, 608, (596, 90, 1100, 152)))),
     "06-cap03-centrado-termica": ("0acb2573", dict(
         paleta={**FONDO, "#81C18F": "#81C18F", "#387FA6": "#387FA6", "#65AACE": "#65AACE",
                 "#1A365C": MARINO, "#45AD85": "#81C18F", "#1A7A50": "#81C18F",
-                "#EE953F": CREMA, "#C8662A": CREMA},
+                "#EE953F": HOJA, "#C8662A": HOJA},
         lineas=("#1A365C", "#1A7A50", "#C8662A"), minimo=60.0, tolerancia=0.5,
         pintar=[rect(20, 0, 264, 196, F), rect(112, 190, 186, 268, F), rect(757, 150, 795, 188, "#65AACE"),
                 ([(795, 146), (840, 146), (840, 190), (757, 190), (762, 176), (788, 168)], "#387FA6"),
@@ -84,7 +84,7 @@ MODELOS = {
                 rect(518, 793, 862, 849, "#81C18F"), rect(218, 955, 246, 1034, "#81C18F"),
                 rect(149, 1028, 869, 1084, "#81C18F")])),
     "06-cap03-onda-esquema": ("cd3170c8", dict(
-        paleta={**FONDO, "#FFFFFF": "#FFFFFF", "#D7A242": CREMA, "#D56C33": CREMA,
+        paleta={**FONDO, "#FFFFFF": "#FFFFFF", "#D7A242": HOJA, "#D56C33": HOJA,
                 "#CFE0E2": "#CFE0E2", "#666958": "#666958", "#9B967F": "#9B967F",
                 "#7E98AC": "#7E98AC", "#2D3E4E": "#2D3E4E"},
         lineas=("#7E98AC", "#D7A242", "#D56C33", "#2D3E4E"), minimo=10.0,
@@ -96,7 +96,7 @@ MODELOS = {
                   (636, 578), (622, 562), (609, 538)], F),
                 rect(576, 653, 786, 704, "#666958")])),
     "06-cap04-circuito-estandar": ("0cb2d9b0", dict(
-        paleta={**FONDO, "#CDDEE6": CREMA, "#1C3756": MARINO}, lineas=(F, "#1C3756"),
+        paleta={**FONDO, "#CDDEE6": HOJA, "#1C3756": MARINO}, lineas=(F, "#1C3756"),
         pintar=[*salvo(1085, 960, (172, 34, 245, 172), (358, 570, 484, 670)), rect(172, 30, 191, 48, F),
                 rect(208, 109, 245, 172, F), rect(172, 106, 181, 113, F), rect(358, 614, 381, 640, F)])),
     "06-cap04-aerofrenos-angulo": ("f5c8bf1c", dict(
@@ -130,7 +130,7 @@ MODELOS = {
         pintar=[*salvo(1215, 832, (46, 407, 352, 520), (616, 664, 1140, 756)), rect(1030, 660, 1140, 692, F),
                 rect(189, 400, 208, 407, F)])),
     "06-cap07-lastre-asimetrico": ("c0e0164d", dict(
-        paleta={"#FEF9ED": CREMA, "#CBDDE3": "#CBDDE3", "#E37532": NARANJA, "#4282A8": "#4282A8",
+        paleta={"#FEF9ED": HOJA, "#CBDDE3": "#CBDDE3", "#E37532": NARANJA, "#4282A8": "#4282A8",
                 "#193B61": MARINO},
         lineas=("#FEF9ED", "#193B61"),
         pintar=[rect(0, 0, 1248, 160, "#FEF9ED"), rect(960, 160, 1030, 266, "#FEF9ED"),

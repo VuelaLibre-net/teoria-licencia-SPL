@@ -14,7 +14,7 @@ from fontTools.svgLib.path import parse_path
 from matplotlib.path import Path
 from matplotlib.transforms import Affine2D
 
-from estilo import ACERO, AZUL_CLARO, CREMA, MARINO, PIZARRA, VERDE_AZULADO
+from estilo import ACERO, AZUL_CLARO, HOJA, MARINO, PIZARRA, VERDE_AZULADO
 
 
 def trazado(d):
@@ -75,7 +75,7 @@ _PERSPECTIVA_COLA = "M-.255 .115 L-.25 .13 L-.02 .205 L-.012 .19 Z"
 _PERSPECTIVA_CABINA = "M.03 .005 C.055 -.005 .085 -.035 .1 -.07 C.07 -.06 .035 -.035 .012 -.012 Z"
 
 
-def planeador_planta(ax, x, y, largo, rumbo=0, color=MARINO, cabina=CREMA, z=6):
+def planeador_planta(ax, x, y, largo, rumbo=0, color=MARINO, cabina=HOJA, z=6):
     """Planeador visto desde arriba. `rumbo` en grados, en sentido horario
     desde el norte (arriba), como en una carta."""
     for d in (_PLANTA_ALAS, _PLANTA_COLA, _PLANTA_FUSELAJE):
@@ -83,7 +83,7 @@ def planeador_planta(ax, x, y, largo, rumbo=0, color=MARINO, cabina=CREMA, z=6):
     poner(ax, _PLANTA_CABINA, x, y, largo, giro=-rumbo, relleno=cabina, z=z + 0.1)
 
 
-def planeador_perfil(ax, x, y, largo, color=MARINO, cabina=CREMA, z=6, espejo=False):
+def planeador_perfil(ax, x, y, largo, color=MARINO, cabina=HOJA, z=6, espejo=False):
     """Planeador de perfil, con el morro a la izquierda (o a la derecha, en espejo)."""
     poner(ax, _PERFIL, x, y, largo, relleno=color, z=z, espejo=espejo)
     poner(ax, _PERFIL_CABINA, x, y, largo, relleno=cabina, z=z + 0.1, espejo=espejo)
@@ -91,7 +91,7 @@ def planeador_perfil(ax, x, y, largo, color=MARINO, cabina=CREMA, z=6, espejo=Fa
           z=z + 0.2, espejo=espejo)
 
 
-def planeador_perspectiva(ax, x, y, envergadura, color=MARINO, cabina=CREMA, z=6):
+def planeador_perspectiva(ax, x, y, envergadura, color=MARINO, cabina=HOJA, z=6):
     """Planeador en perspectiva; la unidad es aquí la envergadura."""
     for d in (_PERSPECTIVA_COLA, _PERSPECTIVA_ALAS, _PERSPECTIVA_FUSELAJE):
         poner(ax, d, x, y, envergadura, relleno=color, z=z)
@@ -133,7 +133,7 @@ def flecha_recta(ax, origen, fin, color, lw=2.2, z=5, punta=1.5):
     flecha_curva(ax, [o, o + (f - o) / 3, o + (f - o) * 2 / 3, f], color, lw, z, punta)
 
 
-def flecha_hueca(ax, origen, fin, ancho=1.6, color=ACERO, relleno=CREMA, lw=1.6, z=5):
+def flecha_hueca(ax, origen, fin, ancho=1.6, color=ACERO, relleno=HOJA, lw=1.6, z=5):
     """El viento: flecha de contorno, para que no se tome por una trayectoria."""
     (x0, y0), (x1, y1) = origen, fin
     ax.add_patch(mpatches.FancyArrow(
@@ -165,7 +165,7 @@ _AVION_CABINA = "M.402 .04 L.44 .036 L.468 .015 L.402 .015 Z"
 _AVION_VENTANAS = " ".join(f"M{x / 1000:.3f} .032 h.018 v-.018 h-.018 Z" for x in range(-250, 370, 42))
 
 
-def avion(ax, x, y, largo, giro=0, espejo=False, color=MARINO, detalle=CREMA, z=6,
+def avion(ax, x, y, largo, giro=0, espejo=False, color=MARINO, detalle=HOJA, z=6,
           ruedas=False):
     """Avión de línea. `giro` en grados antihorarios; `espejo`, con el morro a la izquierda."""
     comun = dict(giro=giro, espejo=espejo)

@@ -33,7 +33,7 @@ chapters does not change.
 
 ### Layout and production
 
-* **All chapters** — 16 figures have a new style, with a cream background and flat drawing. They are
+* **All chapters** — 16 figures have a new style, with a white background and flat drawing. They are
   vector drawings, so they stay sharp at any size and weigh less. The photo of the weak links, the
   ASK 21 inspection checklist and the MacCready ring do not change.
 * **cap01, pre-flight inspection** — the route has arrows. The alternative text mixed up the wings:

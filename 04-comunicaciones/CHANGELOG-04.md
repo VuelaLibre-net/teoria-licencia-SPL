@@ -60,10 +60,11 @@ ATIS (cap04). El texto de los capítulos no cambia.
 
 ### Maqueta y producción
 
-* **Todos los capítulos** — 11 figuras estrenan estilo, con fondo crema y dibujo plano. Son
+* **Todos los capítulos** — 11 figuras estrenan estilo, con fondo blanco y dibujo plano. Son
   vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos. Cada una lleva un texto
   alternativo que la describe para quien usa lector de pantalla. La carta de puntos de notificación
   de ENAIRE no cambia.
+* **cap01, micrófono y PTT, y cap02, frecuencia correcta** — un recuadro gris fino enmarca la escena.
 * **cap01, micrófono y PTT** — los relojes van sin cifras y la radio, sin los rótulos corruptos. TX
   encendido es naranja, como en el cap03.
 * **cap06, llamada de emergencia** — mismo orden, con el paso 3, «Qué pasa», destacado.

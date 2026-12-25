@@ -18,11 +18,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from estilo import CREMA, MARINO, NARANJA
+from estilo import HOJA, MARINO, NARANJA
 from vectoriza import calca_modelos, disco, rect
 
 F = "#FAF5EC"
-FONDO = {F: CREMA}
+FONDO = {F: HOJA}
 BLANCO = "#FFFFFF"
 
 

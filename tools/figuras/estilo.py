@@ -45,14 +45,17 @@ ATENCION = "#B26A00"
 # El viento se dibuja en azul o con flecha hueca; aquí, azul.
 VIENTO = SUSTENTACION
 
-# Tema pictográfico (GUIA_ILUSTRACIONES.md, «Estilo pictográfico»): fondo crema,
+# Tema pictográfico (GUIA_ILUSTRACIONES.md, «Estilo pictográfico»): fondo blanco,
 # siluetas rellenas y pocos colores planos. Lo usan los libros 01 a 09.
 #
-# ⚠️ El naranja da 3,2:1 sobre la crema: vale para flechas y rellenos, no para
-# texto pequeño. Para una etiqueta naranja está `NARANJA_TEXTO` (4,7:1). Y la
+# `HOJA` es el color de la página. Lo llevan el fondo, los halos que separan una
+# línea del dibujo y las zonas de una lámina que eran su papel: todo cambia a la vez.
+#
+# ⚠️ El naranja da 3,5:1 sobre el blanco: vale para flechas y rellenos, no para
+# texto pequeño. Para una etiqueta naranja está `NARANJA_TEXTO` (5,2:1). Y la
 # paleta no manda sobre un color reglamentario: una señal, una etiqueta de
 # mercancías o una bandera llevan el suyo.
-CREMA = "#F7F3EB"
+HOJA = FONDO
 MARINO = "#18315F"
 VERDE_AZULADO = "#157B6F"
 ACERO = "#45698D"
