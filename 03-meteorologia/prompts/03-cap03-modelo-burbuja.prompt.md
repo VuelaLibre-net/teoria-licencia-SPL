@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 03-cap03-modelo-burbuja.jpg
+figura: 03-cap03-modelo-burbuja.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-11"
+fecha: '2026-12-25'
 herramienta:
-  nombre: "Pillow (Python): borrado de rótulos sobrantes y rotulado inglés"
-  version: "10.2.0"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "FAA, Glider Flying Handbook, FAA-H-8083-13B, 2024, cap. 9, fig. 9-6"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -16,28 +16,45 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: tools/figuras/03_meteorologia.py
 ---
 
 # 03-cap03-modelo-burbuja
 
 **Qué enseña.** El modelo de burbuja (anillo de vórtice) de la térmica. Texto en `cap03-termodinamica.qmd`, «Convección: el transporte vertical de calor».
 
-**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75) mediante edición directa de la figura existente con Pillow; se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (PED-07, hallazgo bajo). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismos rótulos y mismo sentido de
+giro. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/03-cap03-modelo-burbuja.svg` y lo produce
+`tools/figuras/modelos_03.py`. Los textos, las escalas y lo que tiene que ser exacto los pone
+`modelo_burbuja()`, en `tools/figuras/03_meteorologia.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/03_meteorologia.py [--lang en] 03-cap03-modelo-burbuja
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 Edición directa sobre la figura anterior (adaptación de FAA, *Glider Flying Handbook*, FAA-H-8083-13B, 2024, fig. 9-6, dominio público): en la versión española se borran los rótulos «Ascensor» e «Inversión térmica (Nivel de convergencia)» conservando intacto el resto; en la edición inglesa se sustituyen los rótulos españoles restantes por su traducción en Libertinus Sans («Descending air», «Suction zone», «Updraught (thermal)», «Inflow», «Converging ambient air»). Guardadas en JPEG sRGB sin EXIF. Sin desviaciones respecto al encargo.
 
-## Qué fallaba en la figura anterior
+## Qué fallaba antes de diciembre de 2026
 
 * Lleva el rótulo «Ascensor», mala traducción de *lift*, y «Inversión térmica (nivel de convergencia)», que no están en el original del Glider Flying Handbook (fig. 9-6) ni los explica el texto.
 
-## Cómo rehacerla
+## Cómo se rehízo la versión anterior
 
 Basta con editar la figura actual y quitar los rótulos «Ascensor» e «Inversión térmica (nivel de convergencia)»; el resto se conserva. Si se rehace, se parte de la fig. 9-6 del Glider Flying Handbook, que es de dominio público, y se rotula en español.
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -59,6 +76,6 @@ incluyas texto de placeholder, palabras como MOCKUP o ToDo, ni referencias a arc
 Deja espacio suficiente para que las etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 Los mismos rótulos de la figura, traducidos; ninguno nuevo.

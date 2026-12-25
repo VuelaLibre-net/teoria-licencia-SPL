@@ -1,6 +1,6 @@
 ---
 origen: 03-meteorologia/cap06-masas-de-aire-y-frentes.qmd
-origen-commit: 272f06b
+origen-commit: cb75684
 ---
 
 # Air masses and fronts
@@ -23,7 +23,7 @@ For soaring, the best weather comes after the front. Once the front has gone thr
 The days immediately after the passage of a cold front usually offer the best thermal conditions. They bring excellent visibility with no haze, rising atmospheric pressure and strong daytime heating that sets off vigorous thermals marked by well-defined cumulus (Cu).
 :::
 
-![Vertical structure of a cold front: wedge of cold air and associated convective cloud.](imagenes/03-cap06-frente-frio-estructura.png){#fig-03-cap06-frente-frio-estructura}
+![Vertical structure of a cold front: wedge of cold air and associated convective cloud.](imagenes/03-cap06-frente-frio-estructura.svg){#fig-03-cap06-frente-frio-estructura width="100%" fig-alt="Section through a cold front moving to the right. A wedge of cold, denser air, with a west to north-west wind, forces up the warm air, with a south to south-west wind, and forms a cumulonimbus with showers. Behind it, in the post-frontal zone, cold air over warmer ground, thermals with small cumulus and good visibility."}
 
 ## Warm fronts and stratiform cloud
 
@@ -38,7 +38,7 @@ A warm front makes VFR conditions steadily worse:
 * Constant humidity favours frontal mist and fog that cut surface visibility sharply.
 * Thermodynamically, it normally stabilises the lower layers and suppresses usable thermals; if the rising warm air is unstable, it can hide cumulonimbus embedded in the cloud layer.
 
-![Typical cloud sequence as a warm front approaches (seen from the ground).](imagenes/03-cap06-frente-calido-nubes.png){#fig-03-cap06-frente-calido-nubes}
+![Typical cloud sequence as a warm front approaches (seen from the ground).](imagenes/03-cap06-frente-calido-nubes.svg){#fig-03-cap06-frente-calido-nubes width="100%" fig-alt="Section through a warm front moving to the right. Warm air climbs slowly over the wedge of cold air. Ahead of the front the cloud gets higher and higher: nimbostratus with continuous rain, altostratus at about 3,000 m, cirrostratus at about 6,000 m and cirrus at about 10,000 m, which arrives hours or days ahead. In the cold air, under the rain, stratus and frontal fog."}
 
 ## Occlusion and the stationary front
 
@@ -46,7 +46,7 @@ When a cold front moves faster than the warm front ahead of it, it eventually ca
 
 In operational terms, an occlusion combines the worst of both fronts: the violent convection of the cold front plus the continuous rain and low ceilings of the warm front. With the extensive cloud and the rain, thermals disappear, and convective turbulence can be embedded in thick layers of cloud with no clear visual warning. Faced with an occluded front, postpone the flight: conditions are complex and unpredictable.
 
-![Internal vertical structure of an occluded front (cold occlusion).](imagenes/03-cap06-frente-ocluido.png){#fig-03-cap06-frente-ocluido}
+![Internal vertical structure of an occluded front (cold occlusion).](imagenes/03-cap06-frente-ocluido.svg){#fig-03-cap06-frente-ocluido width="100%" fig-alt="Section through a cold occlusion moving to the right. The cold air catches up with the cool air, pushes in underneath and leaves the warm air lifted clear of the ground. There is nimbostratus with continuous rain and low ceilings, with altostratus and cirrostratus ahead."}
 
 A fourth type of front is less common but does appear on synoptic charts: the **stationary front**. It forms when two different air masses meet and neither is strong enough to displace the other. The boundary between them hardly moves and can last for days, bringing persistent rain and fog along its axis. On synoptic charts it is drawn with alternating blue triangles and red semicircles on opposite sides of the frontal line.
 

@@ -1,6 +1,6 @@
 ---
 origen: 03-meteorologia/cap04-nubes-y-niebla.qmd
-origen-commit: a98f741
+origen-commit: cb75684
 ---
 
 # Clouds and fog
@@ -14,7 +14,7 @@ origen-commit: a98f741
 
 For a glider crew, clouds are a map of the atmosphere you can see (@fig-03-cap04-familias-nubes-perfil).
 
-![The ten cloud genera of the World Meteorological Organization (WMO) in their three height étages in middle latitudes, with cumulus and cumulonimbus shown separately as clouds of vertical development.](imagenes/03-cap04-familias-nubes-perfil.png){#fig-03-cap04-familias-nubes-perfil width="100%"}
+![The ten cloud genera of the World Meteorological Organization (WMO) in their three height étages in middle latitudes, with cumulus and cumulonimbus shown separately as clouds of vertical development.](imagenes/03-cap04-familias-nubes-perfil.svg){#fig-03-cap04-familias-nubes-perfil width="100%" fig-alt="The ten cloud genera by height, from 0 to 13 km, in middle latitudes. High étage, 5 to 13 km: cirrus, cirrocumulus and cirrostratus. Middle étage, 2 to 7 km: altocumulus, altostratus and nimbostratus, which extends downwards and gives rain. Low étage, up to 2 km: stratus and stratocumulus. Shown separately, with vertical development, cumulus and cumulonimbus, which passes through all three étages."}
 
 The WMO classifies clouds into **ten genera**, spread over three étages according to the height at which they usually appear. In middle latitudes the étages are roughly: high, from 5 to 13 km; middle, from 2 to 7 km (it overlaps the high one); and low, from the surface to 2 km. Cumulus and cumulonimbus have their base in the low étage, although they grow up into the others: here they are grouped separately, as clouds of vertical development, which is how much of aviation training treats them (@tbl-03-cap04-generos-nubes).
 
@@ -66,7 +66,7 @@ They show a steady laminar flow that has crossed a mountain barrier and is bounc
 
 In @fig-03-cap04-nubes-onda-montana, the left-hand panel shows what the wave needs in order to form: a wind that increases with height and a **stable layer** near the summits, in which the temperature hardly falls. On the right, the flow undulates downwind of the mountain: it rises in one branch of the wave (purple arrows) and sinks in the other (red arrows), and lenticulars form at the crests (ACSL and, higher up, CCSL). The **cap cloud** sits over the summit, and under the wave crests, near the ground, rotor clouds (the “roll clouds” in the figure) mark the rotors of the lower turbulent zone.
 
-![Mountain wave system downwind of a ridge.](imagenes/03-cap04-onda-montana.jpg){#fig-03-cap04-nubes-onda-montana}
+![Mountain wave system downwind of a ridge.](imagenes/03-cap04-onda-montana.svg){#fig-03-cap04-nubes-onda-montana width="100%" fig-alt="On the left, a profile up to 30,000 ft: the wind increases with altitude and there is a stable layer at about the height of the summit. On the right, the wind passes over a mountain with a cap cloud and forms waves downwind, with sink just behind the summit and lift after it. At the wave crests there are stationary lenticulars, altocumulus and, near the tropopause, cirrocumulus. Below, in the lower turbulent zone, rotor clouds."}
 
 ::: {.callout-warning title="Safety"}
 Below the wave, at low level, lurks the **rotor**: a very violent cylinder of rotating turbulence that sometimes gives itself away with ragged, unstable fractocumulus. But if the air is dry, in what is called **blue wave**, the rotor forms no cloud at all and is just as violent: not seeing it does not mean it is not there. If you are towed in a wave area, the tug will be thrown about hard as it crosses the rotor. Always keep enough height to avoid it and follow the tug pilot's instructions at all times.

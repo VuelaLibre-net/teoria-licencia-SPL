@@ -1,23 +1,29 @@
 #!/usr/bin/env python3
 """Figuras técnicas del libro 03 — Meteorología.
 
-Rehacen por código las figuras cuantitativas y de perfil/escala que la auditoría
-del 21 de noviembre de 2026 marcó con `.corregir` (issue #75). Cada función
-anota la fuente de sus datos, y su ficha `03-meteorologia/prompts/<figura>.prompt.md`
-explica qué fallaba en la versión anterior.
+⚠️ **Todas las cifras salen del propio capítulo y sus fuentes verificadas.** Cada
+función anota la suya. Si el texto cambia una cifra o un umbral, hay que cambiarlo
+aquí y regenerar.
 
-⚠️ **Todas las cifras salen del propio capítulo y sus fuentes verificadas.**
-Si el texto cambia una cifra o un umbral, hay que cambiarlo aquí y regenerar.
-Se dibujan por código con `estilo.py` (Libertinus Sans, fondo blanco, paleta
-técnica cerrada y ancho fijo de 15 cm a 330 ppp para garantizar ≥ 9 pt al
-imprimirse con `width="100%"`).
+Siguen el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`. Hay tres clases:
 
-Los rótulos van en los dos idiomas con `t(español, inglés)`: la edición inglesa
-(`en/03-meteorology/`) comparte datos y geometría y sólo cambia el texto y el
-formato de los números (punto decimal y coma de millar).
+* **De datos** (atmósfera ISA, isobaras, calles de nubes, base de los cúmulos): se
+  dibujan enteras con sus cifras.
+* **Dibujos**: el fondo es el calco de un modelo ilustrado (`arte/03-cap*.svg`, ver
+  `modelos_03.py`) y aquí se añade lo que tiene que ser exacto: rótulos, escalas,
+  leyendas y símbolos de los frentes. Las coordenadas son píxeles del modelo, con
+  el origen arriba a la izquierda.
+* **Carta SIGWX**: es la oficial de AEMET, íntegra y sin tocar; sólo son nuestras
+  las marcas A–F y la clave de lectura.
+
+Los rótulos van en los dos idiomas con `t(español, inglés)`; uno que no cabe en su
+sitio detiene el script.
 
 Uso:
-    python3 tools/figuras/03_meteorologia.py [--lang en|all] [nombre ...]
+    python3 tools/figuras/03_meteorologia.py [--lang en] [--salida DIR] [nombre ...]
+
+Con `--salida` escribe en `DIR/es` o `DIR/en` en lugar de en `imagenes/`, para
+revisar antes de publicar.
 """
 
 import sys
@@ -28,21 +34,25 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import matplotlib.patches as mpatches
 import numpy as np
 
+from esquemas import BLANCO, disco, lienzo_pixeles, linea, pegar_arte, poligono
+from esquemas import rotulo as rotulo_comun
 from estilo import (
-    CUERPO, ESTRUCTURA, FONDO, MENOR, RESISTENCIA, SEGURA,
-    SUSTENTACION, TEXTO, guardar, lienzo, usar_estilo,
+    ANCHO_PULGADAS, CREMA, MARINO, NARANJA, NARANJA_TEXTO, TEXTO,
+    VERDE_AZULADO, guardar_svg, lienzo, usar_estilo,
 )
 
-# Tonos planos de apoyo sobre blanco (coherentes con 01_derecho_aereo.py).
-BANDA_CLARA = "#F2F6FA"
-BANDA_MEDIA = "#E6EFF8"
-BANDA_SOLAPE = "#D4E3F2"
-NUBE_CLARA = "#E8F0F8"
-NUBE_MEDIA = "#CFDCEB"
-NUBE_OSCURA = "#9EB4CC"
-AMBIENTE = "#64748B"
-REJILLA = "#E2E8F0"
-SUELO = "#E3E6EA"
+FONDO = CREMA
+ESTRUCTURA = MARINO
+CUERPO, MENOR = 11, 9.5
+REJILLA = "#C3D1DC"
+BANDA = "#D4E2EB"
+CIELO_CLARO = "#DBE6EC"
+ACERO_CLARO = "#9DB1C4"
+AZUL = "#2767A8"
+AMBIENTE = "#45698D"
+PURPURA = "#604F8D"
+ROJO_FRENTE = "#C8102E"      # color normalizado del frente cálido
+TAPA = {"facecolor": FONDO, "edgecolor": "none", "pad": 1.4}
 
 RAIZ = Path(__file__).resolve().parent.parent.parent
 DESTINOS = {
@@ -53,7 +63,7 @@ IDIOMA = "es"
 
 
 def t(es, en):
-    """Devuelve el rótulo en el idioma activo."""
+    """El rótulo en el idioma que se está dibujando."""
     return en if IDIOMA == "en" else es
 
 
@@ -61,29 +71,98 @@ def destino(nombre):
     return DESTINOS[IDIOMA] / nombre
 
 
-def fmt_int(n):
-    """Formatea un entero con separador de millar según idioma."""
+def miles(n):
+    """20000 -> «20.000» en español y «20,000» en inglés."""
     s = f"{int(n):,}"
     return s if IDIOMA == "en" else s.replace(",", ".")
 
 
 # --------------------------------------------------------------------------
-# Helpers gráficos reutilizables
+# Trazos comunes
 # --------------------------------------------------------------------------
-def dibujar_cumulo(ax, cx, base_y, ancho, alto, relleno=NUBE_CLARA,
-                   borde=ESTRUCTURA, lw=1.1, zorder=4):
-    """Dibuja un cúmulo plano de base recta mediante cúpulas unidas."""
-    xs_top = np.linspace(-0.5, 0.5, 200)
-    dome1 = 0.56 * np.sqrt(np.clip(1 - ((xs_top + 0.30) / 0.21) ** 2, 0, 1))
-    dome2 = 1.00 * np.sqrt(np.clip(1 - ((xs_top + 0.01) / 0.27) ** 2, 0, 1))
-    dome3 = 0.66 * np.sqrt(np.clip(1 - ((xs_top - 0.28) / 0.23) ** 2, 0, 1))
-    ys_top = np.maximum.reduce([dome1, dome2, dome3])
-    xs = cx + xs_top * ancho
-    ys = base_y + ys_top * alto
-    poly_x = np.concatenate([[xs[0]], xs, [xs[-1]]])
-    poly_y = np.concatenate([[base_y], ys, [base_y]])
-    ax.fill(poly_x, poly_y, facecolor=relleno, edgecolor=borde,
-            lw=lw, joinstyle="round", zorder=zorder)
+def rotulo(ax, x, y, texto, ancho=None, **kw):
+    return rotulo_comun(ax, x, y, texto, ancho, **{"fontsize": MENOR, "ha": "center", **kw})
+
+
+def negrita(ax, x, y, texto, ancho=None, **kw):
+    return rotulo(ax, x, y, texto, ancho, **{"fontweight": "bold", "color": ESTRUCTURA, **kw})
+
+
+def flecha(ax, puntos, color=ESTRUCTURA, lw=2.0, punta=7.0, z=6, ambas=False, **kw):
+    """Línea con punta maciza al final; grosor y punta, en puntos de imprenta."""
+    x0, x1 = ax.get_xlim()
+    escala = abs(x1 - x0) / (72 * ANCHO_PULGADAS)
+    largo, medio = punta * escala, punta * 0.42 * escala
+    p = [np.array(q, float) for q in puntos]
+
+    def remate(fin, antes):
+        u = (fin - antes) / np.hypot(*(fin - antes))
+        n = np.array([-u[1], u[0]])
+        poligono(ax, [fin, fin - u * largo + n * medio, fin - u * largo - n * medio], color, z + .1)
+        return fin - u * largo * 0.85
+    p[-1] = remate(p[-1], p[-2])
+    if ambas:
+        p[0] = remate(p[0], p[1])
+    linea(ax, p, color, lw, z, **{"solid_capstyle": "butt", **kw})
+
+
+def curva(p0, p1, p2, n=30):
+    """Puntos de una Bézier cuadrática."""
+    s = np.linspace(0, 1, n)[:, None]
+    p0, p1, p2 = (np.array(p, float) for p in (p0, p1, p2))
+    return (1 - s) ** 2 * p0 + 2 * s * (1 - s) * p1 + s ** 2 * p2
+
+
+def bloque(ax, x0, y0, x1, y1, relleno, z=.5, **kw):
+    ax.add_patch(mpatches.Rectangle((x0, y0), x1 - x0, y1 - y0, facecolor=relleno,
+                                    edgecolor="none", zorder=z, **kw))
+
+
+def caja_redonda(ax, x0, y0, x1, y1, relleno=BLANCO, borde=ESTRUCTURA, lw=1.6, z=5, radio=10):
+    ax.add_patch(mpatches.FancyBboxPatch(
+        (x0, y0), x1 - x0, y1 - y0, boxstyle=f"round,pad=0,rounding_size={radio}",
+        facecolor=relleno, edgecolor=borde, lw=lw, zorder=z))
+
+
+def insignia(ax, x, y, texto, r=25, tam=CUERPO + 3, relleno=ESTRUCTURA, color=BLANCO):
+    disco(ax, x, y, r, relleno, z=7)
+    rotulo(ax, x, y + r * .04, texto, fontsize=tam, fontweight="bold", color=color)
+
+
+def cumulo(ax, cx, base, ancho, alto, z=4):
+    """Cúmulo de base plana hecho con tres cúpulas, en unidades de los ejes."""
+    u = np.linspace(-0.5, 0.5, 200)
+    cupulas = [h * np.sqrt(np.clip(1 - ((u - c) / r) ** 2, 0, 1))
+               for h, c, r in ((.56, -.30, .20), (1, -.01, .27), (.66, .28, .22))]
+    y = base + np.maximum.reduce(cupulas) * alto
+    ax.fill(np.r_[cx + u * ancho, cx - ancho / 2], np.r_[y, base], facecolor="#B1C6E0",
+            edgecolor=ESTRUCTURA, lw=1.6, joinstyle="round", zorder=z)
+
+
+def ejes(ax, xs, ys, x_texto, y_texto):
+    """Ejes de una gráfica de datos."""
+    ax.set_axis_on()
+    ax.set_aspect("auto")
+    ax.set_axisbelow(True)
+    ax.grid(True, color=REJILLA, lw=.8)
+    ax.set_xticks(xs, [f"−{abs(v)}" if v < 0 else str(v) for v in xs], fontsize=MENOR)
+    ax.set_yticks(ys, [miles(v) for v in ys], fontsize=MENOR)
+    ax.tick_params(color=ESTRUCTURA, width=1.2, length=4)
+    ax.set_xlabel(x_texto, fontsize=CUERPO, fontweight="bold", labelpad=5)
+    ax.set_ylabel(y_texto, fontsize=CUERPO, fontweight="bold", labelpad=5)
+    for lado in ("top", "right"):
+        ax.spines[lado].set_visible(False)
+    for lado in ("left", "bottom"):
+        ax.spines[lado].set_linewidth(1.4)
+
+
+def senala(ax, texto, xy, xytext, color=ESTRUCTURA, fondo=FONDO, **kw):
+    """Rótulo con flecha sobre una gráfica de datos."""
+    ax.annotate(texto, xy=xy, xytext=xytext, zorder=7,
+                arrowprops=dict(arrowstyle="-|>,head_length=0.5,head_width=0.27", color=color,
+                                lw=1.4, shrinkA=2, shrinkB=5),
+                bbox=dict(boxstyle="round,pad=0.2", fc=fondo, ec="none"),
+                **{"fontsize": MENOR, "color": TEXTO, "ha": "left", "va": "center", **kw})
 
 
 # --------------------------------------------------------------------------
@@ -98,86 +177,28 @@ def atmosfera_isa():
       * Tropopausa: 11.000 m (36.090 ft), −56,5 °C.
       * Estratosfera (11.000–20.000 m): temperatura constante −56,5 °C.
     """
-    fig, ax = lienzo(0.68)
-    ax.set_axis_on()
-    ax.set_aspect("auto")
-
-    ax.axhspan(11000, 20000, facecolor=BANDA_CLARA, zorder=0)
-    ax.grid(True, which="major", color=REJILLA, lw=0.7, zorder=1)
-    ax.axhline(11000, color=ESTRUCTURA, lw=1.3, ls=(0, (5, 3)), zorder=2)
-
-    temps = [15.0, -56.5, -56.5]
-    alts = [0, 11000, 20000]
-    ax.plot(temps, alts, color=ESTRUCTURA, lw=2.5, zorder=4)
-    ax.plot([15.0, -56.5], [0, 11000], "o", color=ESTRUCTURA, ms=6.8,
-            mfc=FONDO, mew=2.0, clip_on=False, zorder=6)
-
-    ax.text(-16, 16200, t("Estratosfera", "Stratosphere"),
-            fontsize=CUERPO + 0.5, fontweight="bold", color=ESTRUCTURA,
-            ha="center", va="center", zorder=5)
-
-    ax.annotate(
-        t("Tropopausa: 11.000 m (36.090 ft), −56,5 °C",
-          "Tropopause: 11,000 m (36,090 ft), −56.5 °C"),
-        xy=(-56.5, 11000),
-        xytext=(-45, 12150),
-        fontsize=MENOR, color=TEXTO, fontweight="bold",
-        ha="left", va="bottom",
-        arrowprops=dict(arrowstyle="-|>,head_length=0.45,head_width=0.25",
-                        color=ESTRUCTURA, lw=1.1, shrinkA=2, shrinkB=5),
-        bbox=dict(boxstyle="round,pad=0.22", fc=BANDA_CLARA, ec="none"),
-        zorder=6,
-    )
-
-    ax.annotate(
-        t("Troposfera:\n−6,5 °C por cada 1.000 m",
-          "Troposphere:\n−6.5 °C per 1,000 m"),
-        xy=(-20.75, 5500),
-        xytext=(-4, 6700),
-        fontsize=MENOR, color=TEXTO,
-        ha="left", va="center",
-        arrowprops=dict(arrowstyle="-|>,head_length=0.45,head_width=0.25",
-                        color=ESTRUCTURA, lw=1.1, shrinkA=2, shrinkB=4),
-        bbox=dict(boxstyle="round,pad=0.22", fc=FONDO, ec="none", alpha=0.92),
-        zorder=6,
-    )
-
-    ax.annotate(
-        t("Nivel del mar:\n15 °C, 1013,25 hPa",
-          "Sea level:\n15 °C, 1013.25 hPa"),
-        xy=(15.0, 0),
-        xytext=(-13, 2100),
-        fontsize=MENOR, color=TEXTO, fontweight="bold",
-        ha="right", va="bottom",
-        arrowprops=dict(arrowstyle="-|>,head_length=0.45,head_width=0.25",
-                        color=ESTRUCTURA, lw=1.1, shrinkA=2, shrinkB=6),
-        bbox=dict(boxstyle="round,pad=0.22", fc=FONDO, ec="none", alpha=0.92),
-        zorder=6,
-    )
-
-    ax.set_xlim(-70, 22)
+    fig, ax = lienzo(0.62)
+    ejes(ax, range(-70, 21, 10), range(0, 20001, 2000),
+         t("Temperatura (°C)", "Temperature (°C)"), t("Altitud (m)", "Altitude (m)"))
+    ax.axhspan(11000, 20000, facecolor=BANDA, zorder=0)
+    ax.axhline(11000, color=ESTRUCTURA, lw=1.8, ls=(0, (5, 3)), zorder=2)
+    ax.plot([15, -56.5, -56.5], [0, 11000, 20000], color=ESTRUCTURA, lw=3.2, zorder=4)
+    for mec, ms, mew in ((NARANJA, 10.5, 1.2), (ESTRUCTURA, 8, 2.2)):
+        ax.plot([15, -56.5], [0, 11000], "o", color=mec, ms=ms, mfc=FONDO, mew=mew,
+                clip_on=False, zorder=6)
+    ax.text(-17, 16100, t("Estratosfera", "Stratosphere"), fontsize=CUERPO + 2,
+            fontweight="bold", color=ESTRUCTURA, ha="center", va="center",
+            bbox=dict(boxstyle="round,pad=0.2", fc=BANDA, ec="none"), zorder=5)
+    senala(ax, t("Tropopausa: 11.000 m (36.090 ft), −56,5 °C",
+                 "Tropopause: 11,000 m (36,090 ft), −56.5 °C"),
+           (-56.5, 11000), (-45, 12850), fondo=BANDA, fontweight="bold")
+    senala(ax, t("Troposfera:\n−6,5 °C por cada 1.000 m", "Troposphere:\n−6.5 °C per 1,000 m"),
+           (-19.1, 5250), (-8, 6900))
+    senala(ax, t("Nivel del mar:\n15 °C, 1013,25 hPa", "Sea level:\n15 °C, 1013.25 hPa"),
+           (15, 0), (-14, 1900), ha="right")
+    ax.set_xlim(-70, 21)
     ax.set_ylim(0, 20000)
-
-    xticks = list(range(-70, 21, 10))
-    ax.set_xticks(xticks)
-    ax.set_xticklabels([f"−{abs(v)}" if v < 0 else str(v) for v in xticks],
-                       fontsize=MENOR)
-
-    yticks = list(range(0, 20001, 2000))
-    ax.set_yticks(yticks)
-    ax.set_yticklabels([fmt_int(v) for v in yticks], fontsize=MENOR)
-
-    ax.set_xlabel(t("Temperatura (°C)", "Temperature (°C)"),
-                  fontsize=CUERPO, fontweight="bold", labelpad=6)
-    ax.set_ylabel(t("Altitud (m)", "Altitude (m)"),
-                  fontsize=CUERPO, fontweight="bold", labelpad=6)
-
-    for lado in ("top", "right"):
-        ax.spines[lado].set_visible(False)
-    for lado in ("left", "bottom"):
-        ax.spines[lado].set_linewidth(1.1)
-
-    return guardar(fig, destino("03-cap01-atmosfera-isa.png"))
+    return guardar_svg(fig, destino("03-cap01-atmosfera-isa.svg"))
 
 
 # --------------------------------------------------------------------------
@@ -211,17 +232,13 @@ def _gradiente_numerico(x, y, eps=1e-3):
     return float(dpdx), float(dpdy)
 
 
-def _flecha_viento_hueca(ax, x, y, ux, uy, longitud, color=SUSTENTACION, zorder=7):
-    """Flecha azul hueca (relleno blanco, borde azul) para el viento en superficie."""
+def _viento(ax, x, y, ux, uy, longitud):
+    """Flecha hueca del viento en superficie."""
     dx, dy = ux * longitud, uy * longitud
-    flecha = mpatches.FancyArrow(
-        x - dx * 0.45, y - dy * 0.45, dx, dy,
-        width=0.13, head_width=0.33, head_length=0.32,
-        length_includes_head=True,
-        facecolor=FONDO, edgecolor=color, linewidth=1.6,
-        joinstyle="miter", zorder=zorder,
-    )
-    ax.add_patch(flecha)
+    ax.add_patch(mpatches.FancyArrow(
+        x - dx * 0.45, y - dy * 0.45, dx, dy, width=0.15, head_width=0.40, head_length=0.34,
+        length_includes_head=True, facecolor=BANDA, edgecolor=AZUL, linewidth=1.8,
+        joinstyle="miter", zorder=7))
 
 
 def _rotular_isobara(ax, cs, idx_nivel, valor, objetivo_xy):
@@ -242,7 +259,7 @@ def _rotular_isobara(ax, cs, idx_nivel, valor, objetivo_xy):
     if mejor_pt is not None:
         ax.text(
             mejor_pt[0], mejor_pt[1], str(valor),
-            fontsize=MENOR, fontweight="bold", color=ESTRUCTURA,
+            fontsize=CUERPO, fontweight="bold", color=ESTRUCTURA,
             ha="center", va="center",
             bbox=dict(boxstyle="round,pad=0.14", fc=FONDO, ec="none"),
             zorder=4,
@@ -254,261 +271,316 @@ def gradiente_isobaras():
 
     Fuente: FAA AC 00-6B (2016), §7.4–7.5; `cap02-viento.qmd`.
       * Isobaras cada 4 hPa: 1024, 1020, 1016, 1012, 1008, 1004, 1000.
-      * Fuerza del gradiente: perpendicular a las isobaras, de A a B (discontinua navy).
+      * Fuerza del gradiente: perpendicular a las isobaras, de A a B (discontinua).
       * Viento en superficie (HN): casi paralelo a las isobaras, sentido horario
         alrededor de A y antihorario alrededor de B, cruzando ~25° hacia B.
     """
     fig, ax = lienzo(0.66)
+    fig.subplots_adjust(left=0, right=1, bottom=0, top=1)
     ax.set_xlim(0.0, 10.6)
     ax.set_ylim(-0.75, 6.25)
-
-    mapa_x0, mapa_x1 = 0.15, 10.45
-    mapa_y0, mapa_y1 = 0.25, 6.15
-    ax.add_patch(mpatches.Rectangle(
-        (mapa_x0, mapa_y0), mapa_x1 - mapa_x0, mapa_y1 - mapa_y0,
-        facecolor=FONDO, edgecolor=ESTRUCTURA, lw=1.0, zorder=1))
-
-    xs = np.linspace(mapa_x0 + 0.04, mapa_x1 - 0.04, 340)
-    ys = np.linspace(mapa_y0 + 0.04, mapa_y1 - 0.04, 240)
-    X, Y = np.meshgrid(xs, ys)
-    P = _presion_campo(X, Y)
-
+    x0, x1, y0, y1 = 0.15, 10.45, 0.25, 6.15
+    ax.add_patch(mpatches.Rectangle((x0, y0), x1 - x0, y1 - y0, facecolor=FONDO,
+                                    edgecolor=ESTRUCTURA, lw=1.8, zorder=3, fill=False))
+    X, Y = np.meshgrid(np.linspace(x0, x1, 340), np.linspace(y0, y1, 240))
     niveles = [1000, 1004, 1008, 1012, 1016, 1020, 1024]
-    cs = ax.contour(X, Y, P, levels=niveles, colors=ESTRUCTURA,
-                    linewidths=1.15, zorder=2)
+    cs = ax.contour(X, Y, _presion_campo(X, Y), levels=niveles, colors=ESTRUCTURA,
+                    linewidths=1.7, zorder=2)
+    sitios = {1024: (2.15, 4.45), 1020: (2.15, 5.20), 1016: (3.45, 0.90), 1012: (4.35, 0.90),
+              1008: (6.30, 5.65), 1004: (6.30, 4.95), 1000: (6.30, 4.25)}
+    for k, valor in enumerate(niveles):
+        _rotular_isobara(ax, cs, k, valor, sitios[valor])
+    for x, y, letra, color in ((2.15, 3.25, t("A", "H"), ESTRUCTURA), (6.25, 3.15, t("B", "L"), NARANJA)):
+        ax.text(x, y, letra, fontsize=24, fontweight="bold", color=color, ha="center", va="center", zorder=6)
 
-    # Exactamente un rótulo por isobara, en posiciones despejadas y monótonas.
-    objetivos_rotulo = {
-        1024: (2.15, 4.45),
-        1020: (2.15, 5.20),
-        1016: (3.45, 0.90),
-        1012: (4.35, 0.90),
-        1008: (6.30, 5.65),
-        1004: (6.30, 4.95),
-        1000: (6.30, 4.25),
-    }
-    for idx, val in enumerate(niveles):
-        _rotular_isobara(ax, cs, idx, val, objetivos_rotulo[val])
-
-    # Centros A (H) y B (L).
-    ax.text(2.15, 3.25, t("A", "H"), fontsize=16, fontweight="bold",
-            color=ESTRUCTURA, ha="center", va="center", zorder=6)
-    ax.text(6.25, 3.15, t("B", "L"), fontsize=16, fontweight="bold",
-            color=RESISTENCIA, ha="center", va="center", zorder=6)
-
-    # Flechas de fuerza del gradiente de presión (-grad p, perpendiculares a isobaras).
-    # Ubicadas sin solapar ninguna flecha de viento.
-    puntos_grad = [
-        (4.02, 2.20, 0.96),   # zona central (isobaras juntas)
-        (8.75, 3.65, 0.72),   # este de B (isobaras separadas)
-    ]
-    for px, py, largo in puntos_grad:
+    # Fuerza del gradiente (−grad p) y viento, a 65° de ella en sentido horario (HN).
+    for px, py, largo in ((4.02, 2.20, 0.96), (8.75, 3.65, 0.72)):
+        g = -np.array(_gradiente_numerico(px, py))
+        u = g / np.hypot(*g)
+        p = np.array([px, py])
+        flecha(ax, [p - u * largo * .45, p + u * largo * .55], lw=2.2, punta=9, z=5, ls=(0, (2.6, 1.3)))
+    c, s = np.cos(np.radians(65)), np.sin(np.radians(65))
+    for px, py, largo in ((4.52, 3.50, 1.32),    # isobaras juntas: viento fuerte
+                          (6.40, 1.35, 1.00),    # sur de B: giro antihorario
+                          (9.15, 2.45, 0.76),    # este de B: isobaras separadas, flojo
+                          (0.95, 2.15, 0.76)):   # suroeste de A: giro horario
         gx, gy = _gradiente_numerico(px, py)
-        mag = np.hypot(gx, gy)
-        ux, uy = -gx / mag, -gy / mag
-        ax.annotate(
-            "",
-            xy=(px + ux * largo * 0.55, py + uy * largo * 0.55),
-            xytext=(px - ux * largo * 0.45, py - uy * largo * 0.45),
-            arrowprops=dict(arrowstyle="-|>,head_length=0.5,head_width=0.28",
-                            color=ESTRUCTURA, lw=1.45, ls=(0, (4, 2.5)),
-                            shrinkA=0, shrinkB=0),
-            zorder=5,
-        )
+        ux, uy = -np.array([gx, gy]) / np.hypot(gx, gy)
+        _viento(ax, px, py, ux * c + uy * s, -ux * s + uy * c, largo)
 
-    # Flechas de viento en superficie (HN: 65° horario desde -grad p, es decir
-    # casi paralelas a las isobaras y cruzándolas ~25° hacia la baja).
-    theta = np.deg2rad(65.0)
-    cos_t, sin_t = np.cos(theta), np.sin(theta)
+    marco = dict(boxstyle="round,pad=0.3", fc="#B7C9DB", ec=ESTRUCTURA, lw=1.4)
+    for texto, xy, xt in (
+            (t("Isobaras juntas:\nviento fuerte", "Isobars close together:\nstrong wind"),
+             (4.02, 4.25), (4.15, 5.52)),
+            (t("Isobaras separadas:\nviento flojo", "Isobars far apart:\nlight wind"),
+             (9.25, 3.85), (8.95, 5.30))):
+        ax.annotate(texto, xy=xy, xytext=xt, fontsize=MENOR, fontweight="bold", color=ESTRUCTURA,
+                    ha="center", va="center", bbox=marco, zorder=8,
+                    arrowprops=dict(arrowstyle="-|>,head_length=0.55,head_width=0.3",
+                                    color=ESTRUCTURA, lw=1.6, shrinkA=0, shrinkB=0))
+    ly = -0.26
+    flecha(ax, [(0.45, ly), (1.40, ly)], lw=2.2, punta=9, ls=(0, (2.6, 1.3)))
+    rotulo(ax, 1.55, ly, t("Fuerza del gradiente de presión", "Pressure gradient force"), ha="left")
+    _viento(ax, 6.65, ly, 1.0, 0.0, 0.95)
+    rotulo(ax, 7.35, ly, t("Viento en superficie", "Surface wind"), ha="left")
+    return guardar_svg(fig, destino("03-cap02-gradiente-isobaras.svg"))
 
-    puntos_viento = [
-        (4.52, 3.50, 1.32),   # zona de isobaras juntas: flecha larga (viento fuerte)
-        (6.40, 1.35, 1.00),   # sur de B: giro antihorario hacia el E-NE
-        (9.15, 2.45, 0.76),   # este de B: isobaras separadas, flecha corta (flojo)
-        (0.95, 2.15, 0.76),   # suroeste de A: giro horario (sube hacia NW)
-    ]
-    for px, py, largo in puntos_viento:
-        gx, gy = _gradiente_numerico(px, py)
-        mag = np.hypot(gx, gy)
-        ux, uy = -gx / mag, -gy / mag
-        vx = ux * cos_t + uy * sin_t
-        vy = -ux * sin_t + uy * cos_t
-        _flecha_viento_hueca(ax, px, py, vx, vy, largo, color=SUSTENTACION, zorder=7)
 
-    # Anotaciones de zonas: isobaras juntas vs. isobaras separadas.
-    ax.annotate(
-        t("Isobaras juntas:\nviento fuerte", "Isobars close together:\nstrong wind"),
-        xy=(4.02, 4.35),
-        xytext=(4.15, 5.55),
-        fontsize=MENOR, color=TEXTO, fontweight="bold",
-        ha="center", va="center",
-        bbox=dict(boxstyle="round,pad=0.28", fc=BANDA_CLARA, ec=ESTRUCTURA, lw=0.9),
-        arrowprops=dict(arrowstyle="-|>,head_length=0.45,head_width=0.25",
-                        color=ESTRUCTURA, lw=1.1, shrinkA=2, shrinkB=2),
-        zorder=8,
-    )
+# --------------------------------------------------------------------------
+# cap02 — Ciclo de las brisas de ladera
+# --------------------------------------------------------------------------
+def _onda(x, y0, y1, amplitud=4.5, vueltas=3):
+    s = np.linspace(0, 1, 60)
+    return np.c_[x + amplitud * np.sin(s * vueltas * 2 * np.pi), y0 + (y1 - y0) * s]
 
-    ax.annotate(
-        t("Isobaras separadas:\nviento flojo", "Isobars far apart:\nlight wind"),
-        xy=(9.25, 3.85),
-        xytext=(8.95, 5.30),
-        fontsize=MENOR, color=TEXTO, fontweight="bold",
-        ha="center", va="center",
-        bbox=dict(boxstyle="round,pad=0.28", fc=BANDA_CLARA, ec=ESTRUCTURA, lw=0.9),
-        arrowprops=dict(arrowstyle="-|>,head_length=0.45,head_width=0.25",
-                        color=ESTRUCTURA, lw=1.1, shrinkA=2, shrinkB=2),
-        zorder=8,
-    )
 
-    # Leyenda inferior.
-    ly = -0.28
-    ax.annotate(
-        "", xy=(1.35, ly), xytext=(0.45, ly),
-        arrowprops=dict(arrowstyle="-|>,head_length=0.5,head_width=0.28",
-                        color=ESTRUCTURA, lw=1.5, ls=(0, (4, 2.5)),
-                        shrinkA=0, shrinkB=0),
-        zorder=6,
-    )
-    ax.text(1.55, ly, t("Fuerza del gradiente de presión", "Pressure gradient force"),
-            fontsize=MENOR, color=TEXTO, va="center", ha="left")
+def ciclo_anabatico_catabatico():
+    """De día el aire sube por las laderas soleadas; de noche baja por ellas al valle.
 
-    _flecha_viento_hueca(ax, 6.65, ly, 1.0, 0.0, 0.90, color=SUSTENTACION, zorder=6)
-    ax.text(7.30, ly, t("Viento en superficie", "Surface wind"),
-            fontsize=MENOR, color=TEXTO, va="center", ha="left")
+    Fuente: FAA AC 00-6B (2016), §9.6 y §9.8; `cap02-viento.qmd`.
+    """
+    # Los dos paneles del modelo, uno sobre otro, con su texto debajo.
+    bajo_dia, alto_noche = 420, 625
+    fig, ax = lienzo_pixeles((293, -62, 1344, 1036))
+    baja = alto_noche - 427
+    cuerpo = dict(ha="left", va="top", linespacing=1.25)
 
-    return guardar(fig, destino("03-cap02-gradiente-isobaras.png"))
+    negrita(ax, 300, -32, t("Vientos anabáticos (brisas de valle), de día",
+                            "Anabatic winds (valley breezes), by day"), 1000, ha="left", fontsize=CUERPO + 2)
+    pegar_arte(ax, "03-cap02-brisa-de-dia")
+    crestas = t("Térmicas en\ncrestas soleadas", "Thermals on\nsunny ridges")
+    laderas = t("Térmicas en\nladeras soleadas", "Thermals on\nsunny slopes")
+    rotulo(ax, 560, 52, crestas, 180, linespacing=1.1)
+    rotulo(ax, 690, 120, laderas, 180, linespacing=1.1)
+    rotulo(ax, 1225, 76, crestas, 180, linespacing=1.1)
+    rotulo(ax, 1012, 158, laderas, 180, linespacing=1.1)
+    rotulo(ax, 828, 184, t("Subsidencia\ncompensatoria\nsuave", "Gentle\ncompensating\nsubsidence"),
+           180, linespacing=1.1)
+    y = bajo_dia + 14
+    rotulo(ax, 300, y, t(
+        "El sol calienta antes las laderas y las crestas que el\nfondo del valle. Ese aire se hace"
+        " menos denso, sube y\n«succiona» aire más fresco del fondo, ladera arriba.",
+        "The sun heats the slopes and ridges before the valley\nfloor. That air becomes less dense,"
+        " rises and “sucks”\ncooler air up the hillsides from the valley floor."), 560, **cuerpo)
+    for k, (icono, texto) in enumerate((
+            ("flecha", t("Disparadores excelentes de térmicas.", "Excellent triggers for thermals.")),
+            ("sol", t("Busca siempre las laderas orientadas\nal sol (solanas).",
+                      "Always look for slopes facing\nthe sun.")))):
+        yk = y + 14 + 42 * k
+        if icono == "flecha":
+            flecha(ax, [tuple(q) for q in _onda(905, yk + 16, yk - 6, 3.5, 2)] + [(905, yk - 20)], lw=1.8)
+        else:
+            for a in np.radians(np.arange(0, 360, 45)):
+                linea(ax, [(905 + r * np.cos(a), yk + 14 + r * np.sin(a)) for r in (15, 21)], lw=1.2)
+            disco(ax, 905, yk + 14, 11, "#FAC52C", ESTRUCTURA, 1.2)
+        rotulo(ax, 935, yk, texto, 400, ha="left", va="center" if k == 0 else "top", linespacing=1.2)
+
+    negrita(ax, 300, alto_noche - 32, t("Vientos catabáticos (brisas de montaña), al atardecer y de noche",
+                                       "Katabatic winds (mountain breezes), in the evening and at night"),
+            1040, ha="left", fontsize=CUERPO + 2)
+    pegar_arte(ax, "03-cap02-brisa-de-noche", (280, 415, 1356, 770), (280, 415 + baja))
+    disco(ax, 355, 470 + baja, 28, "#FBFCFC")
+    for dx, dy, r in ((-10, -4, 9), (8, 9, 5), (12, -8, 4)):
+        disco(ax, 355 + dx, 470 + baja + dy, r, "#D4DDE2", z=4.1)
+    for x, dy in ((440, 468), (560, 448), (612, 470), (655, 465), (648, 446), (905, 462), (960, 446),
+                  (1000, 472), (1140, 455), (1185, 478), (1240, 450), (1290, 470), (1322, 448)):
+        disco(ax, x, dy + baja, 1.7, "#FFFFFF")
+    for x, y0, y1 in ((507, 506, 462), (531, 508, 462), (773, 548, 512), (797, 545, 512),
+                      (1042, 506, 464), (1066, 508, 464)):
+        flecha(ax, [tuple(q) for q in _onda(x, y0 + baja, y1 + baja + 6, 3)] + [(x, y1 + baja - 8)],
+               "#FFFFFF", 1.4, 5)
+    rotulo(ax, 785, 474 + baja, t("Las cimas se enfrían\nrápidamente", "The peaks cool\nquickly"), 230,
+           color="#FFFFFF", linespacing=1.1)
+    negrita(ax, 790, 664 + baja, t("Aire frío y denso\nacumulado en el\nfondo del valle",
+                                   "Cold, dense air\ncollected on the\nvalley floor"), 240, linespacing=1.08)
+    rotulo(ax, 300, 756 + baja + 14, t(
+        "Ocurre lo inverso: las cimas se enfrían deprisa al emitir radiación al espacio, y el aire frío y\n"
+        "denso «resbala» ladera abajo hasta acumularse en el fondo del valle.",
+        "The reverse happens: the peaks cool quickly by radiating heat into space, and the cold,\n"
+        "dense air “slides” down the slopes and collects on the valley floor."), 1040, **cuerpo)
+    return guardar_svg(fig, destino("03-cap02-ciclo-anabatico-catabatico.svg"), decimales=1)
+
+
+# --------------------------------------------------------------------------
+# cap02 — Vuelo de ladera
+# --------------------------------------------------------------------------
+def vuelo_ladera():
+    """El viento remonta el escarpe; la zona de ascendencia queda delante y encima."""
+    fig, ax = lienzo_pixeles((0, 10, 1152, 864))
+    pegar_arte(ax, "03-cap02-vuelo-ladera")
+    # Zona de ascendencia: la del modelo.
+    zona = np.array([(312, 497), (318, 470), (345, 428), (385, 382), (440, 328), (495, 283), (555, 237),
+                     (600, 206), (640, 180), (685, 157), (730, 148), (770, 158), (795, 190), (806, 235),
+                     (810, 290), (805, 350), (795, 400), (775, 450), (745, 500), (700, 548), (645, 580),
+                     (580, 596), (515, 600), (445, 594), (385, 576), (340, 545)], float)
+    k = np.arange(len(zona) + 1)
+    s = np.linspace(0, len(zona), 300)
+    borde = np.c_[np.interp(s, k, np.r_[zona[:, 0], zona[0, 0]]), np.interp(s, k, np.r_[zona[:, 1], zona[0, 1]])]
+    for _ in range(12):
+        borde = (np.roll(borde, 2, 0) + borde + np.roll(borde, -2, 0)) / 3
+    poligono(ax, borde, CIELO_CLARO, z=2)
+    linea(ax, [*borde, borde[0]], ESTRUCTURA, 2.2, 4, ls=(0, (4, 2.4)), solid_capstyle="butt",
+          dash_capstyle="butt")
+    # Líneas de corriente: todas suben sobre el escarpe, más cuanto más abajo pasan.
+    x = np.linspace(22, 1070, 120)
+    for y0, y1, centro in ((42, 42, 700), (114, 104, 690), (186, 164, 690), (258, 222, 680), (340, 280, 680),
+                           (425, 340, 680), (518, 400, 670), (617, 460, 665)):
+        y = y0 + (y1 - y0) / (1 + np.exp(-(x - centro) / 95))
+        flecha(ax, [*zip(x, y), (1094, y[-1])], NARANJA, 2.0, 8, z=3)
+    negrita(ax, 590, 335, t("Zona de\nascendencia", "Zone\nof lift"), 260, fontsize=CUERPO + 2,
+            bbox={**TAPA, "facecolor": CIELO_CLARO})
+    rotulo(ax, 428, 686, t("Remolino", "Eddy"), 130, ha="right", fontsize=CUERPO)
+    flecha(ax, [(438, 686), (508, 686)], lw=1.6)
+    return guardar_svg(fig, destino("03-cap02-vuelo-ladera.svg"), decimales=1)
+
+
+# --------------------------------------------------------------------------
+# cap02 — Efecto Foehn y Stau
+# --------------------------------------------------------------------------
+def fohn_stau():
+    """Sube húmedo por barlovento y baja seco por sotavento, donde llega más caliente.
+
+    Fuente: ejemplo de `cap02-viento.qmd`: 15 °C en barlovento, unos 22 °C en sotavento
+    (DALR 1 °C/100 m; SALR unos 0,5 °C/100 m).
+    """
+    fig, ax = lienzo_pixeles((0, 20, 1152, 864))
+    pegar_arte(ax, "03-cap02-fohn-stau")
+    grande = dict(fontsize=CUERPO + 4)
+    negrita(ax, 65, 66, t("Barlovento", "Windward"), 300, ha="left", **grande)
+    negrita(ax, 1088, 66, t("Sotavento", "Leeward"), 300, ha="right", **grande)
+    negrita(ax, 628, 152, t("Pared de\nFoehn", "Foehn\nwall"), 200, fontsize=CUERPO)
+    negrita(ax, 86, 246, t("Nube orográfica", "Orographic cloud"), 300, ha="left", fontsize=CUERPO)
+    negrita(ax, 340, 352, t("Ascenso\nadiabático\nhúmedo\n(SALR)", "Moist\nadiabatic\nascent\n(SALR)"), 160)
+    negrita(ax, 170, 535, t("Ascenso\nadiabático\nseco (DALR)", "Dry\nadiabatic\nascent (DALR)"), 180)
+    negrita(ax, 885, 325, t("Descenso\nadiabático seco\n(DALR)", "Dry adiabatic\ndescent\n(DALR)"), 250)
+    claro = dict(color="#FFFFFF", fontsize=CUERPO)
+    negrita(ax, 665, 640, t("Viento\ndescendente\ncálido y seco\n(Foehn)", "Warm, dry\ndescending\nwind\n(Foehn)"),
+            215, **claro)
+    negrita(ax, 65, 813, t("Temperatura del valle\n(barlovento): 15 °C", "Valley temperature\n(windward): 15 °C"),
+            400, ha="left", **claro)
+    negrita(ax, 1088, 813, t("Temperatura del valle\n(sotavento): 22 °C", "Valley temperature\n(leeward): 22 °C"),
+            400, ha="right", **claro)
+    return guardar_svg(fig, destino("03-cap02-fohn-stau.svg"), decimales=1)
+
+
+# --------------------------------------------------------------------------
+# cap02 — Brisa marina
+# --------------------------------------------------------------------------
+def brisa_marina():
+    """El aire marítimo entra bajo el del interior y ambos ascienden en la convergencia."""
+    fig, ax = lienzo_pixeles((0, 0, 1493, 650))
+    pegar_arte(ax, "03-cap02-brisa-marina")
+    bloque(ax, 866, 564, 912, 572, "#D9BE99", 2)
+    linea(ax, [(862, 569), (914, 566)], ESTRUCTURA, 1.0, 4)
+    linea(ax, [(921, 384), (921, 566)], ESTRUCTURA, 1.4, 4, ls=(0, (4, 2.5)), solid_capstyle="butt")
+    negrita(ax, 440, 512, t("Aire marítimo más frío", "Cooler sea air"), 420, color=AZUL)
+    negrita(ax, 1318, 500, t("Aire interior más cálido", "Warmer inland air"), 340, color=NARANJA_TEXTO)
+    negrita(ax, 1014, 376, t("Nube de cortina", "Curtain cloud"), 260, ha="left")
+    negrita(ax, 921, 607, t("Línea de convergencia", "Convergence line"), 420)
+    return guardar_svg(fig, destino("03-cap02-brisa-marina.svg"), decimales=1)
 
 
 # --------------------------------------------------------------------------
 # cap02 — Circulación a través de una calle de nubes
 # --------------------------------------------------------------------------
-def _rodillo(ax, cx, cy, rx, ry, horario, color, lw=2.0, zorder=4):
-    """Dibuja un rodillo convectivo como dos arcos con punta en el sentido de giro.
-
-    Visto en corte, con el viento entrando en el plano del dibujo. `horario`
-    indica el sentido de giro tal como lo ve el lector.
-    """
-    from matplotlib.path import Path as MPath
-
-    # Cada arco cubre ~160° y deja un hueco para que se lea la punta.
-    tramos = [(96, 254), (276, 434)]
-    for a0, a1 in tramos:
-        ang = np.radians(np.linspace(a0, a1, 60))
-        if horario:
-            ang = ang[::-1]
-        xs = cx + rx * np.cos(ang)
-        ys = cy + ry * np.sin(ang)
-        camino = MPath(np.column_stack([xs, ys]))
-        ax.add_patch(mpatches.FancyArrowPatch(
-            path=camino,
-            arrowstyle="-|>,head_length=5.5,head_width=3.2",
-            color=color, lw=lw, zorder=zorder,
-        ))
-
-
-def _flecha_vertical(ax, x, y0, y1, color, zorder=6):
-    ax.annotate(
-        "", xy=(x, y1), xytext=(x, y0),
-        arrowprops=dict(arrowstyle="-|>,head_length=0.7,head_width=0.38",
-                        color=color, lw=3.0, shrinkA=0, shrinkB=0),
-        zorder=zorder,
-    )
-
-
 def calles_nubes():
     """Corte transversal de dos calles de nubes: cuatro rodillos contrarrotatorios.
 
     Fuente: FAA Glider Flying Handbook (FAA-H-8083-13B, 2024), cap. 9,
     fig. 9-12 «Circulation across a cloud street»; `cap02-viento.qmd`.
       * La capa convectiva tiene una altura H, limitada por una inversión.
-      * Entre dos calles hay unas 3H.
+      * Entre dos calles hay unas 3H, y el dibujo está a esa escala.
       * Los rodillos alternan giro antihorario–horario–antihorario–horario:
         suben juntos bajo cada hilera de cúmulos y bajan juntos en el claro.
       * El viento sopla a lo largo de las calles (perpendicular al dibujo).
     """
-    fig, ax = lienzo(0.52)
-    ax.set_aspect("auto")
-
-    H = 1.0
-    x_min, x_max = -0.62, 6.25
-    y_min, y_max = -0.40, 1.66
-
-    # Suelo y capa de inversión (techo de la capa convectiva).
-    ax.add_patch(mpatches.Rectangle(
-        (0, -0.12), 6.0, 0.12, facecolor=SUELO, edgecolor="none", zorder=1))
-    ax.plot([0, 6.0], [0, 0], color=ESTRUCTURA, lw=1.4, zorder=2)
-    ax.add_patch(mpatches.Rectangle(
-        (0, H), 6.0, 0.16, facecolor=BANDA_MEDIA, edgecolor="none", zorder=1))
-    ax.plot([0, 6.0], [H, H], color=ESTRUCTURA, lw=1.3, ls=(0, (5, 3)),
-            zorder=2)
-    ax.text(6.0, H + 0.08, t("Inversión: techo de la capa convectiva",
-                             "Inversion: top of the convective layer"),
-            fontsize=MENOR, color=ESTRUCTURA, fontweight="bold",
-            ha="right", va="center", zorder=6)
-
-    # Cúmulos de cada calle, con la cima frenada por la inversión.
+    fig, ax = lienzo(0.345)
+    fig.subplots_adjust(left=0, right=1, bottom=0, top=1)
+    ax.set_xlim(-0.62, 6.20)
+    ax.set_ylim(-0.46, 0.345 * 6.82 - 0.46)
+    bloque(ax, 0, -0.16, 6, 0, "#DFE4EE")
+    linea(ax, [(0, 0), (6, 0)], ESTRUCTURA, 2.4, 2, solid_capstyle="butt")
+    bloque(ax, 0, 1, 6, 1.24, BANDA)
+    linea(ax, [(0, 1), (6, 1)], ESTRUCTURA, 2.0, 2, ls=(0, (5, 3)), solid_capstyle="butt")
+    negrita(ax, 5.95, 1.12, t("Inversión: techo de la capa convectiva",
+                              "Inversion: top of the convective layer"), 3.4, ha="right")
     for cx in (1.5, 4.5):
-        dibujar_cumulo(ax, cx=cx, base_y=0.80, ancho=1.15, alto=0.19,
-                       relleno=NUBE_CLARA, borde=ESTRUCTURA, lw=1.1, zorder=5)
-
-    # Cuatro rodillos: antihorario, horario, antihorario, horario.
-    for i, cx in enumerate((0.75, 2.25, 3.75, 5.25)):
-        _rodillo(ax, cx, 0.40, 0.60, 0.30, horario=bool(i % 2),
-                 color=SUSTENTACION, lw=1.8, zorder=4)
-
-    # Ascendencia bajo los cúmulos; descendencia en el claro y en los bordes.
-    for x in (1.5, 4.5):
-        _flecha_vertical(ax, x, 0.14, 0.70, SEGURA)
-    for x in (3.0,):
-        _flecha_vertical(ax, x, 0.70, 0.14, RESISTENCIA)
-    for x, etiqueta, color in (
-        (1.5, t("Ascendencia", "Lift"), SEGURA),
-        (3.0, t("Descendencia", "Sink"), RESISTENCIA),
-        (4.5, t("Ascendencia", "Lift"), SEGURA),
-    ):
-        ax.text(x, -0.24, etiqueta, fontsize=MENOR, fontweight="bold",
-                color=color, ha="center", va="center", zorder=6)
-
-    # Cota H (altura de la capa convectiva).
-    ax.annotate("", xy=(-0.22, H), xytext=(-0.22, 0),
-                arrowprops=dict(arrowstyle="<|-|>,head_length=0.45,head_width=0.22",
-                                color=ESTRUCTURA, lw=1.2, shrinkA=0, shrinkB=0))
-    ax.text(-0.36, H / 2, "H", fontsize=CUERPO + 2, fontweight="bold",
-            color=ESTRUCTURA, ha="center", va="center")
-
-    # Cota ≈ 3H entre calles.
-    y_cota = H + 0.36
-    for x in (1.5, 4.5):
-        ax.plot([x, x], [H + 0.22, y_cota + 0.06], color=ESTRUCTURA, lw=0.9,
-                zorder=3)
-    ax.annotate("", xy=(4.5, y_cota), xytext=(1.5, y_cota),
-                arrowprops=dict(arrowstyle="<|-|>,head_length=0.45,head_width=0.22",
-                                color=ESTRUCTURA, lw=1.2, shrinkA=0, shrinkB=0))
-    ax.text(3.0, y_cota, t("≈ 3H entre calles", "≈ 3H between streets"),
-            fontsize=CUERPO, fontweight="bold", color=ESTRUCTURA,
-            ha="center", va="center",
-            bbox=dict(boxstyle="round,pad=0.22", fc=FONDO, ec="none"),
-            zorder=6)
-
-    # Viento entrando en el plano del dibujo (cola de flecha: ⊗).
-    # Se dibuja con marcadores, en puntos de pantalla, para que el círculo no
-    # se deforme con la escala distinta de los dos ejes.
-    vx, vy = -0.08, y_cota
-    ax.plot([vx], [vy], "o", ms=15, mfc=FONDO, mec=ESTRUCTURA, mew=1.4,
-            zorder=6)
-    ax.plot([vx], [vy], "x", ms=9, mec=ESTRUCTURA, mew=1.4, zorder=7)
-    ax.text(vx + 0.21, vy, t("Viento a lo largo\nde las calles",
-                             "Wind along\nthe streets"),
-            fontsize=MENOR, color=TEXTO, ha="left", va="center", zorder=6)
-
-    ax.set_xlim(x_min, x_max)
-    ax.set_ylim(y_min, y_max)
-
-    return guardar(fig, destino("03-cap02-calles-nubes.png"))
+        cumulo(ax, cx, 0.78, 1.05, 0.21, 5)
+        linea(ax, [(cx, 1.30), (cx, 1.62)], ESTRUCTURA, 1.3, 3)
+    # Cada rodillo, dos arcos con la punta en el sentido de giro que ve el lector.
+    for k, cx in enumerate((0.75, 2.25, 3.75, 5.25)):
+        for a0, a1 in ((100, 258), (280, 438)):
+            a = np.radians(np.linspace(a0, a1, 50))
+            a = a[::-1] if k % 2 else a
+            flecha(ax, np.c_[cx + 0.58 * np.cos(a), 0.40 + 0.31 * np.sin(a)], ESTRUCTURA, 2.4, 9, z=4)
+    for x, y0, y1, texto, color in (
+            (1.5, 0.10, 0.70, t("Ascendencia", "Lift"), VERDE_AZULADO),
+            (3.0, 0.72, 0.10, t("Descendencia", "Sink"), NARANJA),
+            (4.5, 0.10, 0.70, t("Ascendencia", "Lift"), VERDE_AZULADO)):
+        flecha(ax, [(x, y0), (x, y1)], color, 4.2, 13, z=6)
+        negrita(ax, x, -0.31, texto, 1.4, fontsize=CUERPO,
+                color=NARANJA_TEXTO if color == NARANJA else color)
+    flecha(ax, [(-0.22, 0), (-0.22, 1)], lw=1.8, punta=8, ambas=True)
+    negrita(ax, -0.42, 0.5, "H", fontsize=CUERPO + 4)
+    flecha(ax, [(1.5, 1.50), (4.5, 1.50)], lw=1.8, punta=8, ambas=True)
+    negrita(ax, 3.0, 1.50, t("≈ 3H entre calles", "≈ 3H between streets"), 1.7, fontsize=CUERPO + 1,
+            bbox={**TAPA, "pad": 3})
+    disco(ax, -0.32, 1.50, 0.13, FONDO, ESTRUCTURA, 1.8)
+    for d in (1, -1):
+        linea(ax, [(-0.32 - .085, 1.5 - d * .085), (-0.32 + .085, 1.5 + d * .085)], ESTRUCTURA, 1.8, 5)
+    rotulo(ax, -0.12, 1.50, t("Viento a lo largo\nde las calles", "Wind along\nthe streets"), 1.5, ha="left")
+    return guardar_svg(fig, destino("03-cap02-calles-nubes.svg"))
 
 
 # --------------------------------------------------------------------------
-# cap03 — Cálculo gráfico de la base de los cúmulos (DALR, Td, NCA)
+# cap02 — Convergencia topográfica
+# --------------------------------------------------------------------------
+def convergencia_topografica():
+    """Vista en planta: el viento rodea el relieve y vuelve a juntarse a sotavento."""
+    fig, ax = lienzo_pixeles((40, 20, 1244, 590))
+    nombre = "03-cap02-convergencia-topografica"
+    pegar_arte(ax, nombre, (0, 90, 864, 590))
+    # El caso B, que en el modelo va debajo, se pone al lado.
+    pegar_arte(ax, nombre, (200, 655, 700, 1152), (200 + 595, 105))
+    linea(ax, [(850, 40), (850, 575)], ACERO_CLARO, 1.2, 2)
+    for x, letra, xt in ((75, "A", 431), (895, "B", 595 + 431)):
+        insignia(ax, x, 60, letra, 24, relleno=VERDE_AZULADO)
+        negrita(ax, xt, 62, t("Línea de\nconvergencia", "Convergence\nline"), 200, fontsize=CUERPO)
+    return guardar_svg(fig, destino("03-cap02-convergencia-topografica.svg"), decimales=1)
+
+
+# --------------------------------------------------------------------------
+# cap03 — Estabilidad
+# --------------------------------------------------------------------------
+def estabilidad():
+    """Una burbuja seca que sube de 20 a 11 °C, en un ambiente a 9 °C (A) o a 13 °C (B).
+
+    Fuente: FAA Glider Flying Handbook (FAA-H-8083-13B, 2024), cap. 9;
+    `cap03-termodinamica.qmd`.
+    """
+    fig, ax = lienzo_pixeles((0, 14, 1152, 864))
+    pegar_arte(ax, "03-cap03-estabilidad")
+    claro = dict(color="#FFFFFF", fontweight="bold")
+    for dx, y, letra, titulo, ambiente, texto in (
+            (0, 290, "A", t("Aire inestable", "Unstable air"), 9,
+             t("El ambiente se enfría más\ndeprisa: la burbuja queda más\ncaliente y sigue subiendo.",
+               "The surroundings cool faster\nthan the bubble: it stays\nwarmer and keeps rising.")),
+            (577, 270, "B", t("Aire estable", "Stable air"), 13,
+             t("El ambiente se enfría más\ndespacio: la burbuja queda más\nfría y vuelve a bajar.",
+               "The surroundings cool more\nslowly than the bubble: it ends\nup colder and sinks back."))):
+        negrita(ax, 76 + dx, 73, letra, fontsize=CUERPO + 6)
+        negrita(ax, 134 + dx, 73, titulo, 420, ha="left", fontsize=CUERPO + 6)
+        rotulo(ax, 270 + dx, y, "11 °C", 170, fontsize=CUERPO + 4, **claro)
+        rotulo(ax, 94 + dx, 278, f"{ambiente} °C", 86, fontsize=CUERPO + 1, **claro)
+        rotulo(ax, 94 + dx, 232, t("Ambiente", "Surroundings"), 160)
+        rotulo(ax, 463 + dx, 278, t("3.000 ft", "3,000 ft"), 130, fontsize=CUERPO + 1, **claro)
+        rotulo(ax, 286 + dx, 511, texto, 440, fontsize=CUERPO)
+        rotulo(ax, 270 + dx, 756, "20 °C", 105, fontsize=CUERPO + 1, **claro)
+    return guardar_svg(fig, destino("03-cap03-estabilidad.svg"), decimales=1)
+
+
+# --------------------------------------------------------------------------
+# cap03 — Base de los cúmulos
 # --------------------------------------------------------------------------
 def base_cumulos_dalr_nca():
     """Gráfico temperatura–altura de la formación de la base de los cúmulos.
@@ -521,370 +593,347 @@ def base_cumulos_dalr_nca():
       * Ambiente ilustrativo: parte de la temperatura en tierra (26 °C, la del METAR) y se
         enfría más deprisa que la burbuja en los primeros cientos de pies, como sobre el
         suelo recalentado de un día de térmicas: (26 °C, 0) → (22 °C, 600) → (10 °C, 4.000)
-        → (2 °C, 7.000). Corregido el 13-12-2026 (auditoría dic. 2026, PED-04): antes
-        partía de 24 °C, 2 °C por debajo de la T del ejemplo, sin explicarlo.
+        → (2 °C, 7.000).
     """
-    fig, ax = lienzo(0.72)
-    ax.set_axis_on()
-    ax.set_aspect("auto")
-
-    ax.grid(True, which="major", color=REJILLA, lw=0.7, zorder=0)
-    ax.axhline(4000, color=ESTRUCTURA, lw=1.35, ls=(0, (5, 3)), zorder=2)
-
-    # Cúmulo apoyado en 4.000 ft (despejado a la derecha).
-    dibujar_cumulo(ax, cx=24.8, base_y=4000, ancho=6.6, alto=1550,
-                   relleno=NUBE_CLARA, borde=ESTRUCTURA, lw=1.2, zorder=3)
-
-    # Curvas exactas.
-    ax.plot([26.0, 22.0, 10.0, 2.0], [0, 600, 4000, 7000],
-            color=AMBIENTE, lw=1.9, ls="-.", zorder=3)
-    ax.plot([16.0, 14.0], [0, 4000],
-            color=SEGURA, lw=2.3, ls=(0, (5, 2.5)), zorder=4)
-    ax.plot([26.0, 14.0], [0, 4000],
-            color=RESISTENCIA, lw=2.6, ls="-", zorder=5)
-    ax.plot([14.0, 9.5], [4000, 7000],
-            color=RESISTENCIA, lw=2.6, ls="-", zorder=5)
-
-    # Puntos marcados (clip_on=False para no cortar los de y = 0).
-    ax.plot([26.0], [0], "o", color=RESISTENCIA, ms=6.2, mfc=FONDO, mew=2.0,
-            clip_on=False, zorder=7)
-    ax.plot([16.0], [0], "o", color=SEGURA, ms=6.2, mfc=FONDO, mew=2.0,
-            clip_on=False, zorder=7)
-    ax.plot([14.0], [4000], "o", color=ESTRUCTURA, ms=7.0, mfc=FONDO, mew=2.2,
-            zorder=7)
-
-    # Etiqueta de la base del cúmulo (justo bajo la línea de 4.000 ft, sin pisar la nube).
-    ax.text(24.8, 3820, t("Base del cúmulo (NCA)", "Cumulus base (LCL)"),
-            fontsize=MENOR, fontweight="bold", color=ESTRUCTURA,
-            ha="center", va="top",
-            bbox=dict(boxstyle="round,pad=0.16", fc=FONDO, ec="none", alpha=0.92),
-            zorder=7)
-
-    # Valor 14 °C en el cruce NCA, en el cuadrante superior izquierdo libre.
-    ax.text(13.3, 4180, "14 °C", fontsize=MENOR, fontweight="bold",
-            color=ESTRUCTURA, ha="right", va="bottom",
-            bbox=dict(boxstyle="round,pad=0.14", fc=FONDO, ec="none", alpha=0.9),
-            zorder=7)
-
-    # Recuadro del cálculo (esquina superior derecha, totalmente libre).
-    recuadro = t(
-        "T = 26 °C, Td = 16 °C\n(26 − 16) × 400 = 4.000 ft",
-        "T = 26 °C, Td = 16 °C\n(26 − 16) × 400 = 4,000 ft",
-    )
-    ax.text(29.5, 6950, recuadro, fontsize=MENOR, color=TEXTO, fontweight="bold",
-            ha="right", va="top",
-            bbox=dict(boxstyle="round,pad=0.35", fc=BANDA_CLARA, ec=ESTRUCTURA, lw=1.0),
-            zorder=8)
-
-    # Etiqueta: Burbuja saturada (SALR) — entre la curva roja y el recuadro.
-    ax.annotate(
-        t("Burbuja saturada:\nunos −1,5 °C por\ncada 1.000 ft (SALR)",
-          "Saturated parcel:\nabout −1.5 °C per\n1,000 ft (SALR)"),
-        xy=(11.3, 5800),
-        xytext=(13.2, 6250),
-        fontsize=MENOR, color=TEXTO,
-        ha="left", va="center",
-        arrowprops=dict(arrowstyle="-|>,head_length=0.45,head_width=0.25",
-                        color=RESISTENCIA, lw=1.2, shrinkA=2, shrinkB=4),
-        bbox=dict(boxstyle="round,pad=0.18", fc=FONDO, ec="none", alpha=0.92),
-        zorder=7,
-    )
-
-    # Etiqueta: Burbuja (DALR).
-    ax.annotate(
-        t("Burbuja:\n−3 °C por cada 1.000 ft (DALR)",
-          "Parcel:\n−3 °C per 1,000 ft (DALR)"),
-        xy=(20.9, 1700),
-        xytext=(21.5, 2600),
-        fontsize=MENOR, color=TEXTO,
-        ha="left", va="center",
-        arrowprops=dict(arrowstyle="-|>,head_length=0.45,head_width=0.25",
-                        color=RESISTENCIA, lw=1.2, shrinkA=2, shrinkB=4),
-        bbox=dict(boxstyle="round,pad=0.18", fc=FONDO, ec="none", alpha=0.92),
-        zorder=7,
-    )
-
-    # Etiqueta: Punto de rocío.
-    ax.annotate(
-        t("Punto de rocío:\n−0,5 °C por cada 1.000 ft",
-          "Dew point:\n−0.5 °C per 1,000 ft"),
-        xy=(15.0, 2000),
-        xytext=(0.7, 2550),
-        fontsize=MENOR, color=TEXTO,
-        ha="left", va="center",
-        arrowprops=dict(arrowstyle="-|>,head_length=0.45,head_width=0.25",
-                        color=SEGURA, lw=1.2, shrinkA=2, shrinkB=4),
-        bbox=dict(boxstyle="round,pad=0.18", fc=FONDO, ec="none", alpha=0.92),
-        zorder=7,
-    )
-
-    # Etiqueta: Ambiente (arriba a la izquierda, sin solapes).
-    ax.annotate(
-        t("Ambiente", "Environment"),
-        xy=(5.5, 5680),
-        xytext=(0.8, 5200),
-        fontsize=MENOR, color=TEXTO, fontweight="bold",
-        ha="left", va="center",
-        arrowprops=dict(arrowstyle="-|>,head_length=0.45,head_width=0.25",
-                        color=AMBIENTE, lw=1.2, shrinkA=2, shrinkB=4),
-        bbox=dict(boxstyle="round,pad=0.18", fc=FONDO, ec="none", alpha=0.92),
-        zorder=7,
-    )
-
-    # Convergencia entre punto de rocío y burbuja a 1.000 ft.
-    ax.annotate(
-        "", xy=(22.8, 1000), xytext=(15.7, 1000),
-        arrowprops=dict(arrowstyle="<->,head_length=0.35,head_width=0.2",
-                        color=ESTRUCTURA, lw=1.05, shrinkA=0, shrinkB=0),
-        zorder=6,
-    )
-    ax.text(14.3, 980,
-            t("Se acercan 2,5 °C\npor cada 1.000 ft",
-              "They close by 2.5 °C\nper 1,000 ft"),
-            fontsize=MENOR, color=ESTRUCTURA, ha="right", va="center",
-            bbox=dict(boxstyle="round,pad=0.18", fc=FONDO, ec="none", alpha=0.92),
-            zorder=7)
-
+    fig, ax = lienzo(0.70)
+    ejes(ax, range(0, 31, 5), range(0, 7001, 1000), t("Temperatura (°C)", "Temperature (°C)"),
+         t("Altura sobre el aeródromo (ft)", "Height above the aerodrome (ft)"))
+    ax.axhline(4000, color=ESTRUCTURA, lw=2.0, ls=(0, (5, 3)), zorder=2)
+    cumulo(ax, 24.8, 4000, 7.2, 1450, 3)
+    ax.plot([26, 22, 10, 2], [0, 600, 4000, 7000], color=AMBIENTE, lw=2.2, ls="-.", zorder=3)
+    ax.plot([16, 14], [0, 4000], color=VERDE_AZULADO, lw=2.8, ls=(0, (4, 2)), zorder=4)
+    ax.plot([26, 14, 9.5], [0, 4000, 7000], color=NARANJA, lw=3.0, zorder=5)
+    for x, y, color, relleno in ((26, 0, NARANJA, FONDO), (16, 0, VERDE_AZULADO, FONDO),
+                                 (14, 4000, ESTRUCTURA, NARANJA)):
+        ax.plot([x], [y], "o", color=color, ms=8, mfc=relleno, mew=2.2, clip_on=False, zorder=7)
+    ax.text(24.8, 3840, t("Base del cúmulo (NCA)", "Cumulus base (LCL)"), fontsize=MENOR,
+            fontweight="bold", color=ESTRUCTURA, ha="center", va="top", bbox=TAPA, zorder=7)
+    ax.text(13.2, 4130, "14 °C", fontsize=CUERPO, fontweight="bold", color=ESTRUCTURA,
+            ha="right", va="bottom", bbox=TAPA, zorder=7)
+    ax.text(29.6, 6950, t("T = 26 °C, Td = 16 °C\n(26 − 16) × 400 = 4.000 ft",
+                          "T = 26 °C, Td = 16 °C\n(26 − 16) × 400 = 4,000 ft"),
+            fontsize=MENOR, fontweight="bold", ha="right", va="top", linespacing=1.3, zorder=8,
+            bbox=dict(boxstyle="round,pad=0.4", fc=FONDO, ec=ESTRUCTURA, lw=1.4))
+    senala(ax, t("Burbuja saturada:\nunos −1,5 °C por\ncada 1.000 ft (SALR)",
+                 "Saturated bubble:\nabout −1.5 °C per\n1,000 ft (SALR)"), (11.4, 5750), (13.3, 6200), NARANJA)
+    senala(ax, t("Burbuja:\n−3 °C por cada\n1.000 ft (DALR)", "Bubble:\n−3 °C per\n1,000 ft (DALR)"),
+           (20.9, 1700), (23.0, 2700), NARANJA)
+    senala(ax, t("Punto de rocío:\n−0,5 °C por cada 1.000 ft", "Dew point:\n−0.5 °C per 1,000 ft"),
+           (15, 2000), (0.8, 2550), VERDE_AZULADO)
+    senala(ax, t("Ambiente", "Surroundings"), (5.5, 5680), (0.8, 5100), AMBIENTE)
+    ax.annotate("", xy=(23, 1000), xytext=(15.5, 1000), zorder=6,
+                arrowprops=dict(arrowstyle="<|-|>,head_length=0.5,head_width=0.27", color=ESTRUCTURA,
+                                lw=1.5, shrinkA=1.5, shrinkB=1.5))
+    ax.text(14.6, 1000, t("Se acercan 2,5 °C\npor cada 1.000 ft", "They close by 2.5 °C\nper 1,000 ft"),
+            fontsize=MENOR, ha="right", va="center", bbox=TAPA, zorder=7)
     ax.set_xlim(0, 30)
     ax.set_ylim(0, 7100)
-
-    ax.set_xticks(range(0, 31, 5))
-    ax.set_xticklabels([str(v) for v in range(0, 31, 5)], fontsize=MENOR)
-
-    yticks = list(range(0, 7001, 1000))
-    ax.set_yticks(yticks)
-    ax.set_yticklabels([fmt_int(v) for v in yticks], fontsize=MENOR)
-
-    ax.set_xlabel(t("Temperatura (°C)", "Temperature (°C)"),
-                  fontsize=CUERPO, fontweight="bold", labelpad=6)
-    ax.set_ylabel(t("Altura sobre el aeródromo (ft)", "Height above the aerodrome (ft)"),
-                  fontsize=CUERPO, fontweight="bold", labelpad=6)
-
-    for lado in ("top", "right"):
-        ax.spines[lado].set_visible(False)
-    for lado in ("left", "bottom"):
-        ax.spines[lado].set_linewidth(1.1)
-
-    return guardar(fig, destino("03-cap03-base-cumulos-dalr-nca.png"))
+    return guardar_svg(fig, destino("03-cap03-base-cumulos-dalr-nca.svg"))
 
 
 # --------------------------------------------------------------------------
-# cap04 — Los diez géneros de nubes por pisos OMM (perfil vertical)
+# cap03 — Modelos de térmica y ciclo de vida
 # --------------------------------------------------------------------------
-def _dibujar_cirro(ax, x, y, w=1.4):
-    """Trazos filamentosos suaves para cirros (Ci)."""
-    for dy, scale in ((0.34, 1.0), (0.0, 0.85), (-0.30, 0.72)):
-        u = np.linspace(0, 1, 40)
-        xs = x - w * 0.45 * scale + u * w * scale
-        ys = y + dy + 0.15 * np.sin(u * np.pi) + 0.14 * (u ** 2)
-        ax.plot(xs, ys, color=ESTRUCTURA, lw=1.3, solid_capstyle="round", zorder=4)
+def modelo_burbuja():
+    """Anillo de vórtice. Fuente: FAA-H-8083-13B (2024), cap. 9, fig. 9-6."""
+    fig, ax = lienzo_pixeles((0, 14, 1152, 850))
+    pegar_arte(ax, "03-cap03-modelo-burbuja")
+    k = dict(fontsize=CUERPO)
+    rotulo(ax, 282, 150, t("Aire\ndescendente", "Descending\nair"), 200, ha="right", **k)
+    rotulo(ax, 872, 140, t("Aire descendente", "Descending air"), 270, ha="left", **k)
+    rotulo(ax, 274, 285, t("Zona de succión", "Suction zone"), 260, ha="right", **k)
+    rotulo(ax, 878, 285, t("Zona de succión", "Suction zone"), 260, ha="left", **k)
+    rotulo(ax, 576, 533, t("Viento ascendente\n(corriente térmica)", "Updraught\n(thermal)"), 248, **k)
+    rotulo(ax, 378, 630, t("Viento de entrada", "Inflow"), 300, ha="right", **k)
+    rotulo(ax, 774, 630, t("Viento de entrada", "Inflow"), 300, ha="left", **k)
+    ambiente = t("Aire ambiente\nconvergente", "Converging\nambient air")
+    rotulo(ax, 286, 712, ambiente, 230, ha="right", **k)
+    rotulo(ax, 866, 712, ambiente, 230, ha="left", **k)
+    return guardar_svg(fig, destino("03-cap03-modelo-burbuja.svg"), decimales=1)
 
 
-def _dibujar_cirrocumulo(ax, x, y, w=1.45):
-    """Pequeños grumos alineados para cirrocúmulos (Cc)."""
-    for row, (dy, n) in enumerate(((0.20, 5), (-0.14, 4))):
-        offsets = np.linspace(-w * 0.36, w * 0.36, n)
-        for ox in offsets:
-            ax.add_patch(mpatches.Ellipse(
-                (x + ox + (0.05 if row else 0), y + dy), 0.23, 0.20,
-                facecolor=NUBE_CLARA, edgecolor=ESTRUCTURA, lw=0.85, zorder=4))
+def modelo_columna():
+    """Pluma continua. Fuente: FAA-H-8083-13B (2024), cap. 9, fig. 9-7. No lleva rótulos."""
+    fig, ax = lienzo_pixeles((-330, 14, 1190, 1150))
+    pegar_arte(ax, "03-cap03-modelo-columna")
+    return guardar_svg(fig, destino("03-cap03-modelo-columna.svg"), decimales=1)
 
 
-def _dibujar_velo(ax, x, y, w=1.48, h=0.38, relleno=NUBE_CLARA):
-    """Velo/capa estratiforme para Cs, As o St."""
-    ax.add_patch(mpatches.FancyBboxPatch(
-        (x - w / 2, y - h / 2), w, h,
-        boxstyle="round,pad=0,rounding_size=0.14",
-        facecolor=relleno, edgecolor=ESTRUCTURA, lw=0.95, zorder=4))
+def ciclo_vida_termica():
+    """De la burbuja que se desprende al cúmulo que se disuelve, con el viento de izquierda a derecha."""
+    fig, ax = lienzo_pixeles((0, 20, 1493, 636))
+    pegar_arte(ax, "03-cap03-ciclo-vida-termica")
+    negrita(ax, 205, 337, t("Viento", "Wind"), 190, ha="right", fontsize=CUERPO + 2)
+    return guardar_svg(fig, destino("03-cap03-ciclo-vida-termica.svg"), decimales=1)
 
 
-def _dibujar_altocumulo(ax, x, y):
-    """Glóbulos medianos para altocúmulos (Ac)."""
-    for ox, oy, rx, ry in ((-0.42, 0.08, 0.40, 0.30), (0.0, 0.16, 0.48, 0.34),
-                           (0.42, 0.05, 0.40, 0.28), (-0.20, -0.17, 0.42, 0.26),
-                           (0.22, -0.17, 0.42, 0.26)):
-        ax.add_patch(mpatches.Ellipse(
-            (x + ox, y + oy), rx, ry,
-            facecolor=NUBE_CLARA, edgecolor=ESTRUCTURA, lw=0.95, zorder=4))
-
-
-def _dibujar_lluvia(ax, x0, x1, y_top, y_bot, n=6, color=SUSTENTACION):
-    """Líneas inclinadas de precipitación bajo Ns o Cb."""
-    for x in np.linspace(x0, x1, n):
-        ax.plot([x, x - 0.13], [y_top, y_bot], color=color, lw=0.9,
-                ls=(0, (3, 2)), zorder=3)
-
-
-def _dibujar_cb_suave(ax, cx, base_y=1.0, top_y=12.0, zorder=4):
-    """Cumulonimbo de silueta orgánica (torre convectiva + yunque cerca de 12 km)."""
-    # Lado izquierdo (subiendo desde base_y hasta base del yunque)
-    y_izq = np.linspace(base_y, top_y - 2.3, 90)
-    x_izq = cx - 0.56 - 0.10 * np.sin((y_izq - base_y) * 2.1) - 0.05 * np.sin((y_izq - base_y) * 4.7)
-    # Transición al yunque por la izquierda y tope plano ligeramente abombado
-    u_anv = np.linspace(0, 1, 45)
-    x_anv_l = x_izq[-1] - 0.42 * np.sin(u_anv * np.pi / 2)
-    y_anv_l = (top_y - 2.3) + (top_y - 0.18 - (top_y - 2.3)) * (u_anv ** 0.75)
-
-    x_top = np.linspace(x_anv_l[-1], cx + 1.15, 70)
-    u_top = np.linspace(-1, 1, 70)
-    y_top = top_y - 0.18 + 0.18 * (1 - u_top ** 2)
-
-    # Lado derecho bajando hasta base_y (empalmado sin muesca con el yunque)
-    y_der = np.linspace(top_y - 2.33, base_y, 90)
-    x_der_base = cx + 0.53 + 0.09 * np.sin((y_der - base_y) * 2.1)
-    # Empalme suave al extremo inferior del yunque derecho
-    x_anv_r = np.linspace(cx + 1.15, x_der_base[0], 45)
-    u_r = np.linspace(0, 1, 45)
-    y_anv_r = (top_y - 0.18) - 2.15 * (u_r ** 0.75)
-
-    px = np.concatenate([x_izq, x_anv_l, x_top, x_anv_r, x_der_base, [x_izq[0]]])
-    py = np.concatenate([y_izq, y_anv_l, y_top, y_anv_r, y_der, [base_y]])
-    ax.fill(px, py, facecolor=NUBE_MEDIA, edgecolor=ESTRUCTURA,
-            lw=1.15, joinstyle="round", zorder=zorder)
-
-
+# --------------------------------------------------------------------------
+# cap04 — Los diez géneros de nubes
+# --------------------------------------------------------------------------
 def familias_nubes_perfil():
-    """Perfil vertical de los diez géneros de nubes en los tres pisos de la OMM.
+    """Los diez géneros de la OMM por pisos, en latitudes medias.
 
-    Fuente: OMM, Atlas Internacional de Nubes (OMM-N.º 407, 2017), §2.2.1.2 y tabla 6;
-    `cap04-nubes-y-niebla.qmd`.
-      * Latitudes medias:
-        - Piso alto: 5–13 km (Ci, Cc, Cs)
-        - Piso medio: 2–7 km (Ac, As, Ns) — solape con alto entre 5 y 7 km
-        - Piso bajo: superficie–2 km (St, Sc)
-      * Desarrollo vertical (columna aparte): Cu (base ~1 km) y Cb (base ~1 km, yunque ~12 km).
+    Fuente: OMM, Atlas Internacional de Nubes; `cap04-nubes-y-niebla.qmd`.
+      * Piso bajo: superficie–2 km; medio: 2–7 km; alto: 5–13 km. El medio y el alto
+        se solapan entre 5 y 7 km.
+      * El nimboestrato se clasifica en el piso medio, pero se extiende a los otros.
+      * Cúmulos y cumulonimbos, aparte: se desarrollan en vertical.
     """
-    fig, ax = lienzo(0.76)
-    ax.set_axis_on()
-    ax.set_aspect("auto")
+    fig, ax = lienzo_pixeles((62, 26, 1282, 716))
 
-    x_sep = 7.15
-    x_max = 10.75
-
-    # Franjas horizontales de los tres pisos OMM.
-    ax.add_patch(mpatches.Rectangle(
-        (0, 0), x_sep, 2.0, facecolor="#EDF4EA", edgecolor="none", zorder=0))
-    ax.add_patch(mpatches.Rectangle(
-        (0, 2.0), x_sep, 3.0, facecolor=BANDA_MEDIA, edgecolor="none", zorder=0))
-    # Solape 5–7 km con sombreado claramente diferenciable.
-    ax.add_patch(mpatches.Rectangle(
-        (0, 5.0), x_sep, 2.0, facecolor=BANDA_SOLAPE, edgecolor="none",
-        zorder=0))
-    ax.add_patch(mpatches.Rectangle(
-        (0, 7.0), x_sep, 6.0, facecolor=BANDA_CLARA, edgecolor="none", zorder=0))
-
-    # Columna de desarrollo vertical.
-    ax.add_patch(mpatches.Rectangle(
-        (x_sep, 0), x_max - x_sep, 13.0, facecolor=FONDO, edgecolor="none", zorder=0))
-    ax.plot([x_sep, x_sep], [0, 13.0], color=ESTRUCTURA, lw=1.2, ls=(0, (4, 3)), zorder=2)
-
-    # Límites de pisos (2, 5 y 7 km).
-    for h, ls in ((2.0, "-"), (5.0, (0, (4, 2.5))), (7.0, (0, (4, 2.5)))):
-        ax.plot([0, x_sep], [h, h], color=ESTRUCTURA, lw=0.95, ls=ls, zorder=2)
-
-    # Suelo continuo a 0 km.
-    ax.add_patch(mpatches.Rectangle(
-        (0, -0.35), x_max, 0.35, facecolor=SUELO, edgecolor="none", zorder=2))
-    ax.axhline(0, color=ESTRUCTURA, lw=1.2, zorder=3)
-
-    # Cabeceras.
-    ax.text(0.18, 13.22, t("Latitudes medias", "Middle latitudes"),
-            fontsize=MENOR, color=ESTRUCTURA, fontweight="bold",
-            ha="left", va="bottom")
-    ax.text((x_sep + x_max) / 2, 13.22,
-            t("Desarrollo vertical", "Vertical development"),
-            fontsize=MENOR, color=ESTRUCTURA, fontweight="bold",
-            ha="center", va="bottom")
-
-    # Rótulos de los tres pisos OMM.
-    ax.text(0.18, 12.65, t("Piso alto (5–13 km)", "High étage (5–13 km)"),
-            fontsize=MENOR, fontweight="bold", color=ESTRUCTURA,
-            ha="left", va="top", zorder=6)
-    ax.text(0.18, 6.68, t("Piso medio (2–7 km)", "Middle étage (2–7 km)"),
-            fontsize=MENOR, fontweight="bold", color=ESTRUCTURA,
-            ha="left", va="top", zorder=6)
-    ax.text(0.18, 1.88, t("Piso bajo (superficie–2 km)", "Low étage (surface–2 km)"),
-            fontsize=MENOR, fontweight="bold", color=ESTRUCTURA,
-            ha="left", va="top", zorder=6)
-
-    # --- Piso alto (Ci, Cc, Cs) ---
-    _dibujar_cirro(ax, 1.35, 10.65, w=1.45)
-    ax.text(1.35, 9.72, t("Cirros (Ci)", "Cirrus (Ci)"),
-            fontsize=MENOR, color=TEXTO, ha="center", va="top", zorder=6)
-
-    _dibujar_cirrocumulo(ax, 3.65, 10.65, w=1.50)
-    ax.text(3.65, 9.72, t("Cirrocúmulos (Cc)", "Cirrocumulus (Cc)"),
-            fontsize=MENOR, color=TEXTO, ha="center", va="top", zorder=6)
-
-    _dibujar_velo(ax, 5.75, 8.85, w=1.65, h=0.42, relleno=NUBE_CLARA)
-    ax.text(5.75, 8.35, t("Cirroestratos (Cs)", "Cirrostratus (Cs)"),
-            fontsize=MENOR, color=TEXTO, ha="center", va="top", zorder=6)
-
-    # --- Piso medio (Ac, As, Ns) ---
-    # Ac y As bien dentro del piso medio (sin tocar la raya de 5 km).
-    _dibujar_altocumulo(ax, 1.30, 4.15)
-    ax.text(1.30, 3.45, t("Altocúmulos (Ac)", "Altocumulus (Ac)"),
-            fontsize=MENOR, color=TEXTO, ha="center", va="top", zorder=6)
-
-    _dibujar_velo(ax, 3.42, 4.15, w=1.50, h=0.56, relleno=NUBE_MEDIA)
-    ax.text(3.42, 3.60, t("Altoestratos (As)", "Altostratus (As)"),
-            fontsize=MENOR, color=TEXTO, ha="center", va="top", zorder=6)
-
-    # Nimboestratos: rotulado en el piso medio (debajo de 5 km), base baja con lluvia.
-    # Capa gruesa, gris y difusa, de techo casi plano: es estratiforme, no
-    # cumuliforme (auditoría dic. 2026, COH-05: antes tenía silueta de cúmulo).
-    ax.add_patch(mpatches.FancyBboxPatch(
-        (4.80, 1.45), 1.70, 2.08,
-        boxstyle="round,pad=0,rounding_size=0.32",
-        facecolor=NUBE_OSCURA, edgecolor=ESTRUCTURA, lw=1.1, zorder=4))
-    _dibujar_lluvia(ax, 5.05, 6.25, 1.42, 0.12, n=6, color=SUSTENTACION)
-    ax.text(5.65, 3.80, t("Nimboestratos\n(Ns)", "Nimbostratus\n(Ns)"),
-            fontsize=MENOR, color=TEXTO, fontweight="bold",
-            ha="center", va="bottom",
-            bbox=dict(boxstyle="round,pad=0.12", fc=BANDA_MEDIA, ec="none", alpha=0.88),
-            zorder=6)
-
-    # --- Piso bajo (St, Sc) ---
-    _dibujar_velo(ax, 1.30, 1.05, w=1.52, h=0.38, relleno=NUBE_MEDIA)
-    ax.text(1.30, 0.68, t("Estratos (St)", "Stratus (St)"),
-            fontsize=MENOR, color=TEXTO, ha="center", va="top", zorder=6)
-
-    dibujar_cumulo(ax, cx=3.45, base_y=0.88, ancho=1.52, alto=0.54,
-                   relleno=NUBE_CLARA, borde=ESTRUCTURA, lw=1.0, zorder=4)
-    ax.text(3.45, 0.68, t("Estratocúmulos (Sc)", "Stratocumulus (Sc)"),
-            fontsize=MENOR, color=TEXTO, ha="center", va="top", zorder=6)
-
-    # --- Columna de desarrollo vertical (Cu, Cb) ---
-    dibujar_cumulo(ax, cx=7.95, base_y=1.0, ancho=1.08, alto=1.75,
-                   relleno=NUBE_CLARA, borde=ESTRUCTURA, lw=1.1, zorder=4)
-    ax.text(7.95, 2.98, t("Cúmulos\n(Cu)", "Cumulus\n(Cu)"),
-            fontsize=MENOR, color=TEXTO, ha="center", va="bottom", zorder=6)
-
-    _dibujar_cb_suave(ax, cx=9.38, base_y=1.0, top_y=12.0, zorder=4)
-    _dibujar_lluvia(ax, 8.88, 9.88, 0.98, 0.10, n=5, color=SUSTENTACION)
-    ax.text(9.38, 6.40, t("Cumulonimbos\n(Cb)", "Cumulonimbus\n(Cb)"),
-            fontsize=MENOR, color=TEXTO, fontweight="bold",
-            ha="center", va="center",
-            bbox=dict(boxstyle="round,pad=0.18", fc=FONDO, ec=ESTRUCTURA, lw=0.7, alpha=0.94),
-            zorder=6)
-
-    ax.set_xlim(0, x_max)
-    ax.set_ylim(-0.35, 13.0)
-    ax.set_xticks([])
-    ax.set_yticks([0, 2, 5, 7, 10, 13])
-    ax.set_yticklabels(["0", "2", "5", "7", "10", "13"], fontsize=MENOR)
-    ax.set_ylabel(t("Altura (km)", "Height (km)"),
-                  fontsize=CUERPO, fontweight="bold", labelpad=6)
-
-    for lado in ("top", "right", "bottom"):
-        ax.spines[lado].set_visible(False)
-    ax.spines["left"].set_linewidth(1.1)
-
-    return guardar(fig, destino("03-cap04-familias-nubes-perfil.png"))
+    def y(km):
+        return 699 - km * (699 - 102) / 13
+    x0, x1 = 168, 896
+    for a, b, color in ((0, 2, "#DCECE1"), (2, 5, "#D6E3ED"), (5, 7, "#C6D7E5"), (7, 13, "#E4EDF5")):
+        bloque(ax, x0, y(b), x1, y(a), color)
+    for km in (2, 5, 7):
+        linea(ax, [(x0, y(km)), (x1, y(km))], ESTRUCTURA, 1.5, .8, ls=(0, (5, 3)), solid_capstyle="butt")
+    linea(ax, [(x1, y(13)), (x1, y(0))], ESTRUCTURA, 1.8, .8, ls=(0, (4, 2.5)), solid_capstyle="butt")
+    linea(ax, [(x0, y(13)), (x0, y(0)), (1268, y(0))], ESTRUCTURA, 2.0, 3)
+    pegar_arte(ax, "03-cap04-familias-nubes-perfil", z=2)
+    for km in (0, 2, 5, 7, 10, 13):
+        linea(ax, [(x0 - 12, y(km)), (x0, y(km))], ESTRUCTURA, 1.8, 3)
+        rotulo(ax, x0 - 18, y(km), str(km), ha="right", fontsize=CUERPO)
+    negrita(ax, 82, 400, t("Altura (km)", "Height (km)"), rotation=90, fontsize=CUERPO, color=TEXTO)
+    negrita(ax, x0, 62, t("Latitudes medias", "Middle latitudes"), 420, ha="left", fontsize=CUERPO + 2)
+    negrita(ax, 1085, 62, t("Desarrollo vertical", "Vertical development"), 370, fontsize=CUERPO + 2)
+    for km, texto in ((12.55, t("Piso alto (5–13 km)", "High étage (5–13 km)")),
+                      (6.55, t("Piso medio (2–7 km)", "Middle étage (2–7 km)")),
+                      (1.62, t("Piso bajo (superficie–2 km)", "Low étage (surface–2 km)"))):
+        negrita(ax, x0 + 14, y(km), texto, 420, ha="left", color=TEXTO)
+    for x, yy, texto in (
+            (303, 262, t("Cirros (Ci)", "Cirrus (Ci)")), (537, 262, t("Cirrocúmulos (Cc)", "Cirrocumulus (Cc)")),
+            (750, 332, t("Cirroestratos (Cs)", "Cirrostratus (Cs)")),
+            (300, 552, t("Altocúmulos (Ac)", "Altocumulus (Ac)")), (520, 548, t("Altoestratos (As)", "Altostratus (As)")),
+            (300, 681, t("Estratos (St)", "Stratus (St)")), (520, 681, t("Estratocúmulos (Sc)", "Stratocumulus (Sc)"))):
+        rotulo(ax, x, yy, texto, 235)
+    negrita(ax, 747, 506, t("Nimboestratos (Ns)", "Nimbostratus (Ns)"), 235, color=TEXTO)
+    rotulo(ax, 978, 532, t("Cúmulos\n(Cu)", "Cumulus\n(Cu)"), 130)
+    caja_redonda(ax, 1030, 356, 1233, 437, FONDO, NARANJA, 1.8)
+    rotulo(ax, 1131, 397, t("Cumulonimbos\n(Cb)", "Cumulonimbus\n(Cb)"), 192, fontsize=CUERPO)
+    return guardar_svg(fig, destino("03-cap04-familias-nubes-perfil.svg"), decimales=1)
 
 
 # --------------------------------------------------------------------------
-# cap10 — Mapa SIGWX de niveles bajos (SWL) de AEMET con guía de lectura
+# cap04 — Onda de montaña
+# --------------------------------------------------------------------------
+def onda_montana():
+    """Perfil de viento y temperatura, y sistema de onda a sotavento.
+
+    Fuente: FAA Glider Flying Handbook (FAA-H-8083-13B, 2024), cap. 9;
+    `cap04-nubes-y-niebla.qmd`.
+    """
+    fig, ax = lienzo_pixeles((30, 24, 1318, 772))
+    pegar_arte(ax, "03-cap04-onda-montana")
+    linea(ax, [(722, 630), (768, 680)], "#4D3E33", 1.2, 2)
+    # Panel izquierdo: la escala del modelo, 98 px cada 5.000 ft.
+    bloque(ax, 104, 591, 396, 668, "#D3E2D3")
+    bloque(ax, 104, 668, 396, 708, "#B3C9AF")
+    linea(ax, curva((116, 707), (126, 655), (146, 602)), ESTRUCTURA, 2.4, 3)
+    linea(ax, [(146, 602), (221, 496), (289, 200)], ESTRUCTURA, 2.4, 3)
+    linea(ax, curva((289, 200), (293, 146), (240, 135)), ESTRUCTURA, 2.4, 3)
+    linea(ax, curva((240, 135), (196, 126), (193, 96)), ESTRUCTURA, 2.4, 3)
+    linea(ax, [(136, 96), (121, 158), (322, 508), (333, 616), (383, 707)], NARANJA, 2.4, 3)
+    for a, b in ((104, 396), (411, 1303)):
+        arriba = 96 if a == 104 else 38
+        linea(ax, [(a, arriba), (b, arriba), (b, 708), (a, 708), (a, arriba)], ESTRUCTURA, 1.8, 5)
+    for miles_ft, yy in ((5, 625), (10, 531), (15, 431), (20, 331), (25, 233), (30, 136)):
+        linea(ax, [(92, yy), (104, yy)], ESTRUCTURA, 1.8, 5)
+        rotulo(ax, 88, yy, str(miles_ft), ha="right")
+    negrita(ax, 43, 400, t("Altitud (miles de pies)", "Altitude (thousands of feet)"), rotation=90)
+    negrita(ax, 340, 262, t("Viento", "Wind"), 105)
+    negrita(ax, 190, 226, t("Temperatura", "Temperature"), rotation=-60, color=NARANJA_TEXTO)
+    for yy in (504, 576):
+        linea(ax, [(286, yy), (316, yy)], ESTRUCTURA, 1.4, 4)
+    flecha(ax, [(301, 508), (301, 572)], lw=1.4, punta=6, ambas=True)
+    rotulo(ax, 283, 548, t("Capa\nestable", "Stable\nlayer"), 86, ha="right")
+    negrita(ax, 210, 60, t("Viento", "Wind"), 120, fontsize=CUERPO)
+    flecha(ax, [(270, 60), (386, 60)], lw=1.8, punta=8)
+
+    # Panel derecho.
+    negrita(ax, 426, 75, t("Lenticulares estacionarios: cirrocúmulos (CCSL)\ny altocúmulos (ACSL)",
+                           "Stationary lenticulars: cirrocumulus (CCSL) and\naltocumulus (ACSL)"), 700, ha="left")
+    negrita(ax, 772, 122, "CCSL", 70, ha="right")
+    negrita(ax, 880, 177, t("Tropopausa", "Tropopause"), 190)
+    negrita(ax, 878, 346, "ACSL", 66)
+    negrita(ax, 1157, 352, t("Región de onda\na sotavento", "Lee wave\nregion"), 220, bbox=TAPA)
+    rotulo(ax, 874, 592, t("Nube rodillo", "Rotor cloud"), 190)
+    negrita(ax, 1140, 640, t("Zona turbulenta\ninferior", "Lower turbulent\nzone"), 230, ha="right")
+    linea(ax, [(1157, 575), (1157, 645)], ESTRUCTURA, 1.4, 6)
+    rotulo(ax, 560, 622, t("Nube de\ncasquete", "Cap\ncloud"), 130, color="#FFFFFF", fontweight="bold")
+    flecha(ax, [(560, 584), (560, 528)], "#FFFFFF", 1.5, 6)
+    negrita(ax, 908, 694, t("Distancia horizontal", "Horizontal distance"), 330, ha="right")
+    for x, color, texto in ((411, NARANJA, t("Corriente descendente principal", "Main downdraught")),
+                            (870, PURPURA, t("Corriente ascendente principal", "Main updraught"))):
+        flecha(ax, [(x, 744), (x + 58, 744)], color, 5, 12)
+        rotulo(ax, x + 70, 744, texto, 410, ha="left")
+    return guardar_svg(fig, destino("03-cap04-onda-montana.svg"), decimales=1)
+
+
+# --------------------------------------------------------------------------
+# cap05 — Virga y microrráfaga
+# --------------------------------------------------------------------------
+def virga_microburst():
+    """La lluvia se evapora, enfría el aire y la columna cae y se abre en el suelo."""
+    fig, ax = lienzo_pixeles((0, 0, 1152, 846))
+    pegar_arte(ax, "03-cap05-virga-microburst")
+    k = dict(fontsize=CUERPO)
+    negrita(ax, 576, 80, t("Base de la nube de tormenta", "Storm cloud base"), 460, **k)
+    negrita(ax, 205, 228, t("Lluvia\n(virga)", "Rain\n(virga)"), 130, **k)
+    negrita(ax, 576, 314, t("Evaporación", "Evaporation"), 190, **k)
+    negrita(ax, 838, 452, t("Columna de\ndescenso masivo\n(microburst)", "Massive\ndowndraught\n(microburst)"), 250, **k)
+    negrita(ax, 200, 558, t("Cizalladura\nviolenta", "Violent\nwind shear"), 200, **k)
+    negrita(ax, 935, 566, t("Levantamiento\nde polvo", "Raised\ndust"), 220, **k)
+    negrita(ax, 576, 818, t("Suelo llano", "Flat ground"), 300, **k)
+    return guardar_svg(fig, destino("03-cap05-virga-microburst.svg"), decimales=1)
+
+
+# --------------------------------------------------------------------------
+# cap06 — Frentes
+# --------------------------------------------------------------------------
+def frente_frio_estructura():
+    """Cuña de aire frío que levanta el cálido, y convección a ambos lados."""
+    fig, ax = lienzo_pixeles((20, 24, 1473, 650))
+    pegar_arte(ax, "03-cap06-frente-frio-estructura")
+    grande = dict(fontsize=CUERPO + 1)
+    negrita(ax, 432, 92, t("Avance del frente", "Direction of movement"), 400, ha="right", **grande)
+    negrita(ax, 994, 88, t("Chubascos y Cb", "Showers and Cb"), 400, ha="left", **grande)
+    negrita(ax, 260, 256, t("Aire frío\n(más denso)", "Cold air\n(denser)"), 330, **grande)
+    rotulo(ax, 260, 328, t("Viento W-NW", "Wind W–NW"), 300, fontsize=CUERPO)
+    negrita(ax, 1235, 300, t("Aire cálido\n(forzado a subir)", "Warm air\n(forced to rise)"), 400, **grande)
+    rotulo(ax, 1235, 372, t("Viento S-SW", "Wind S–SW"), 300, fontsize=CUERPO)
+    rotulo(ax, 40, 595, t("Zona postfrontal: aire frío sobre suelo\nmás cálido, térmicas y buena visibilidad",
+                          "Post-frontal zone: cold air over warmer\nground, thermals and good visibility"),
+           620, ha="left")
+    negrita(ax, 805, 594, t("Frente frío", "Cold front"), 250, **grande)
+    rotulo(ax, 1240, 580, t("Zona prefrontal", "Pre-frontal zone"), 300, fontsize=CUERPO)
+    return guardar_svg(fig, destino("03-cap06-frente-frio-estructura.svg"), decimales=1)
+
+
+def frente_calido_nubes():
+    """Nubes que anuncian el frente cálido, de los cirros al nimboestrato."""
+    fig, ax = lienzo_pixeles((20, 66, 1324, 726))
+    pegar_arte(ax, "03-cap06-frente-calido-nubes")
+    grande = dict(fontsize=CUERPO + 1)
+    negrita(ax, 392, 117, t("Avance del frente", "Direction of movement"), 370, ha="right", **grande)
+    # Símbolo del frente, en el rojo con que se dibuja en los mapas.
+    linea(ax, [(340, 620), (610, 620)], ROJO_FRENTE, 3.4, 5, solid_capstyle="butt")
+    for x in (363, 428, 493, 558):
+        a = np.radians(np.linspace(-90, 90, 40))
+        poligono(ax, np.c_[x + 27 * np.cos(a), 620 + 24 * np.sin(a)], ROJO_FRENTE, 5.1)
+    rotulo(ax, 1104, 116, t("Cirros (Ci), unos 10.000 m:\nhoras o días antes",
+                            "Cirrus (Ci), about 10,000 m:\nhours or days ahead"), 420)
+    rotulo(ax, 800, 192, t("Cirroestratos (Cs),\nunos 6.000 m", "Cirrostratus (Cs),\nabout 6,000 m"), 300)
+    rotulo(ax, 563, 264, t("Altoestratos (As),\nunos 3.000 m", "Altostratus (As),\nabout 3,000 m"), 280)
+    rotulo(ax, 298, 332, t("Nimboestratos (Ns):\nlluvia continua", "Nimbostratus (Ns):\ncontinuous rain"), 300)
+    negrita(ax, 168, 516, t("Aire cálido", "Warm air"), 240, **grande)
+    negrita(ax, 1120, 492, t("Aire frío", "Cold air"), 240, **grande)
+    rotulo(ax, 690, 588, t("Estratos y nieblas frontales", "Stratus and frontal fog"), 420, ha="left")
+    negrita(ax, 475, 676, t("Frente cálido", "Warm front"), 280, **grande)
+    rotulo(ax, 778, 680, t("Aire normalmente estable;\nsi es inestable, Cb embebidos",
+                           "Air usually stable;\nif unstable, embedded Cb"), 520, ha="left")
+    return guardar_svg(fig, destino("03-cap06-frente-calido-nubes.svg"), decimales=1)
+
+
+def frente_ocluido():
+    """Oclusión fría: el aire más frío alcanza al fresco y deja el cálido en altura."""
+    fig, ax = lienzo_pixeles((20, 36, 1324, 740))
+    pegar_arte(ax, "03-cap06-frente-ocluido")
+    grande = dict(fontsize=CUERPO + 1)
+    negrita(ax, 288, 132, t("Avance", "Movement"), 240, ha="right", **grande)
+    negrita(ax, 986, 68, t("Cirroestratos (Cs)", "Cirrostratus (Cs)"), 340, fontsize=CUERPO)
+    negrita(ax, 737, 170, t("Altoestratos (As)", "Altostratus (As)"), 330, fontsize=CUERPO)
+    negrita(ax, 384, 256, t("Nimboestratos (Ns)", "Nimbostratus (Ns)"), 340, fontsize=CUERPO)
+    negrita(ax, 878, 391, t("Aire cálido\nelevado", "Lifted\nwarm air"), 220, **grande)
+    negrita(ax, 181, 491, t("Aire\nfrío", "Cold\nair"), 130, **grande)
+    negrita(ax, 1127, 518, t("Aire fresco", "Cool air"), 260, **grande)
+    rotulo(ax, 446, 676, t("Lluvia continua\ny techos bajos", "Continuous rain\nand low ceilings"), 290)
+    negrita(ax, 756, 684, t("Frente ocluido\n(oclusión fría)", "Occluded front\n(cold occlusion)"), 320,
+            fontsize=CUERPO)
+    return guardar_svg(fig, destino("03-cap06-frente-ocluido.svg"), decimales=1)
+
+
+# --------------------------------------------------------------------------
+# cap09 — Peligros
+# --------------------------------------------------------------------------
+def ciclo_tormenta():
+    """Las tres fases de una célula de tormenta. Fuente: NOAA JetStream, adaptada."""
+    fig, ax = lienzo_pixeles((8, 26, 1336, 752))
+    paneles = ((140, 498), (505, 863), (871, 1229))
+    for a, b in paneles:
+        bloque(ax, a, 36, b, 468, CIELO_CLARO)
+        for k in range(4):
+            linea(ax, [(a, 105 + 91 * k), (b, 105 + 91 * k)], "#A3B8C9", 1.0, .7, solid_capstyle="butt")
+    pegar_arte(ax, "03-cap09-ciclo-tormenta")
+    for a, b in paneles:
+        bloque(ax, a, 468, b, 494, "#768F77", 3)
+        linea(ax, [(a, 468), (b, 468)], ESTRUCTURA, 1.8, 4, solid_capstyle="butt")
+    linea(ax, [(140, 36), (140, 494)], ESTRUCTURA, 1.8, 4)
+    linea(ax, [(1229, 36), (1229, 494)], ESTRUCTURA, 1.8, 4)
+    for k, (ft, km) in enumerate(((40000, "12,2"), (30000, "9,1"), (20000, "6,1"), (10000, "3,0"))):
+        yy = 105 + 91 * k
+        linea(ax, [(130, yy), (140, yy)], ESTRUCTURA, 1.6, 4)
+        linea(ax, [(1229, yy), (1239, yy)], ESTRUCTURA, 1.6, 4)
+        rotulo(ax, 126, yy, f"{miles(ft)} ft", 116, ha="right")
+        rotulo(ax, 1243, yy, t(km, km.replace(",", ".")) + " km", 96, ha="left")
+    rotulo(ax, 1243, 328, "0 °C", 80, ha="left", color=NARANJA_TEXTO, fontweight="bold")
+    for (a, _), titulo, texto in zip(paneles, (
+            t("1. Fase de cúmulo\n(desarrollo)", "1. Cumulus\n(developing) stage"),
+            t("2. Fase de madurez", "2. Mature stage"), t("3. Fase de disipación", "3. Dissipating stage")), (
+            t("Sólo ascendencias; sin\nprecipitación en el suelo", "Updraughts only; no\nprecipitation at the ground"),
+            t("Ascendencias y\ndescendencias: lluvia,\ngranizo, frente de racha",
+              "Updraughts and\ndowndraughts: rain,\nhail, gust front"),
+            t("Dominan las descendencias;\nlluvia débil", "Downdraughts dominate;\nlight rain"))):
+        negrita(ax, a + 4, 508, titulo, 350, ha="left", va="top", fontsize=CUERPO + 1)
+        rotulo(ax, a + 4, 508 + 42 * (1 + titulo.count("\n")), texto, 362, ha="left", va="top")
+    flecha(ax, [(140, 672), (1229, 672)], lw=2.0, punta=9)
+    rotulo(ax, 684, 692, t("Unos 30 minutos", "About 30 minutes"), 300)
+    for x, color, texto in ((400, NARANJA, t("Ascendencia", "Updraught")),
+                            (730, ESTRUCTURA, t("Descendencia", "Downdraught"))):
+        flecha(ax, [(x, 732), (x + 60, 732)], color, 2.4, 9)
+        rotulo(ax, x + 72, 732, texto, 200, ha="left")
+    return guardar_svg(fig, destino("03-cap09-ciclo-tormenta.svg"), decimales=1)
+
+
+def flujo_crestas():
+    """El viento sobre una cresta aislada (A), una meseta (B) y crestas sucesivas (C)."""
+    # En el modelo los tres casos van apilados; aquí, A y B a la izquierda y C, mayor, a la derecha.
+    escala = 784 / 560
+    ancho = 756 + 14 + 756 * escala
+    fig, ax = lienzo_pixeles((0, 0, ancho, 784))
+    nombre = "03-cap09-flujo-crestas"
+    pegar_arte(ax, nombre, (-2, -2, 760, 356))
+    pegar_arte(ax, nombre, (-2, 356, 760, 788), (-2, 356))
+    pegar_arte(ax, nombre, (-2, 788, 760, 1346), (770 - 2 * escala, 0), escala)
+    bloque(ax, 757, 0, 769, 784, FONDO, 4)
+    bloque(ax, 0, 353, 757, 361, FONDO, 4)
+    for x, y, letra in ((58, 54, "A"), (58, 412, "B"), (830, 60, "C")):
+        insignia(ax, x, y, letra, 36, CUERPO + 1)
+    return guardar_svg(fig, destino("03-cap09-flujo-crestas.svg"), decimales=1)
+
+
+def cizalladura():
+    """El aire que cae se abre en el suelo: de cara a un lado y de cola al otro."""
+    fig, ax = lienzo_pixeles((60, 30, 1330, 706))
+    pegar_arte(ax, "03-cap09-cizalladura")
+    negrita(ax, 672, 60, t("Microrráfaga descendente y cizalladura", "Microburst and wind shear"), 1100,
+            fontsize=CUERPO + 4)
+    for x, n, texto in ((102, 1, t("Corriente descendente", "Downdraught")), (535, 2, t("Impacto en el suelo", "Ground impact")),
+                        (993, 3, t("Expansión horizontal", "Horizontal spread"))):
+        insignia(ax, x, 116, str(n), 20, CUERPO)
+        negrita(ax, x + 30, 116, texto, 330, ha="left", fontsize=CUERPO)
+    flecha(ax, [(88, 668), (88, 698)], lw=2.0, punta=8)
+    rotulo(ax, 104, 683, t("Flujo descendente / expansión", "Descending flow / outflow"), 390, ha="left")
+    flecha(ax, [(520, 698), (520, 668)], NARANJA, 2.0, 8)
+    rotulo(ax, 536, 683, t("Flujo ascendente interno", "Internal updraught"), 330, ha="left")
+    a = np.radians(np.linspace(20, 300, 40))
+    flecha(ax, np.c_[893 + 14 * np.cos(a), 683 + 14 * np.sin(a)], lw=1.8, punta=6)
+    rotulo(ax, 918, 683, t("Circulación / rodillo en el borde", "Circulation / rotor at the edge"), 405, ha="left")
+    return guardar_svg(fig, destino("03-cap09-cizalladura.svg"), decimales=1)
+
+
+# --------------------------------------------------------------------------
+# cap10 — Carta SIGWX
 # --------------------------------------------------------------------------
 def sigwx_anotado():
     """Mapa SWL oficial de AEMET íntegro con marcas A–F y clave de lectura debajo.
@@ -896,156 +945,101 @@ def sigwx_anotado():
         su reproducción citando a AEMET como autora de la misma».
       * AIP España, GEN 3.5 §3.6.2 (especificación de los mapas SWL).
 
-    La carta oficial no se recorta ni se altera: se coloca íntegra a ancho de
-    caja y se superponen únicamente seis distintivos discretos (A–F) en espacios
-    libres junto a cada elemento, con su clave en dos columnas debajo.
+    La carta oficial no se recorta, ni se redibuja ni se recolorea: se coloca íntegra
+    y se superponen sólo seis distintivos en espacios libres junto a cada elemento.
     """
     from PIL import Image
 
-    ruta_orig = RAIZ / "03-meteorologia" / "prompts" / "aemet-swl-2026-12-11-12utc.png"
-    carta = np.asarray(Image.open(ruta_orig).convert("RGB"))
-    h_px, w_px = carta.shape[:2]
-
-    # Coordenadas del lienzo: ancho = 10,0; la carta ocupa exactamente la parte superior
-    # manteniendo su relación de aspecto nativa (1024 x 724 -> 10,0 x 7,0703).
-    # La clave va en una sola columna debajo, dentro de [0 .. 10,0], para que la carta
-    # ocupe el 100 % del ancho de caja (16 cm) y el texto mantenga ≥ 9 pt.
-    ancho_u = 10.0
-    alto_carta = ancho_u * (h_px / w_px)
-    y_carta_inf = 4.65
-    y_carta_sup = y_carta_inf + alto_carta
-
-    fig, ax = lienzo(y_carta_sup / ancho_u)
-    ax.set_xlim(0.0, ancho_u)
-    ax.set_ylim(0.0, y_carta_sup)
-
-    # Insertar la carta oficial íntegra sin interpolar ni alterar símbolos.
-    ax.imshow(
-        carta,
-        extent=(0.0, ancho_u, y_carta_inf, y_carta_sup),
-        interpolation="nearest",
-        zorder=1,
-    )
-
-    # Conversor de coordenadas de píxel de la carta (0..1024, 0..724 desde arriba)
-    # a coordenadas del lienzo.
-    def px(x_img, y_img):
-        return (x_img / w_px) * ancho_u, y_carta_sup - (y_img / h_px) * alto_carta
-
-    # Seis marcas A–F (letras para no confundir con las zonas 1–4 de AEMET),
-    # colocadas en huecos blancos junto a cada elemento sin tapar ningún símbolo.
-    marcas = [
-        ("A", 764,  92),   # Cabecera SIGWX 150/SFC y validez 12 UTC
-        ("B", 464, 152),   # Festón azul + BKN/OVC ST SC CU 030-080 / 005-040
-        ("C", 328, 232),   # LCA V1 V5 = / ≡ y FZFG
-        ("D", 548, 540),   # Isoterma 0°: 100 (zona despejada en el SE)
-        ("E", 308, 184),   # Montañas oscurecidas (^^ azul en la Cantábrica)
-        ("F", 955, 272),   # Panel COMENTARIOS (turbulencia, onda, viento 35 kt)
-    ]
-
-    for letra, xi, yi in marcas:
-        ux, uy = px(xi, yi)
-        # Halo blanco + disco rojo #CC0000 con letra blanca en negrita (legible en gris).
-        ax.plot(ux, uy, "o", ms=11.0, mfc=FONDO, mec=FONDO, zorder=4)
-        ax.plot(ux, uy, "o", ms=9.2, mfc=RESISTENCIA, mec=ESTRUCTURA, mew=0.8, zorder=5)
-        ax.text(ux, uy - 0.012, letra, fontsize=MENOR - 1.0, fontweight="bold",
-                color=FONDO, ha="center", va="center", zorder=6)
-
-    # Separador discreto bajo la carta y clave en una sola columna (Libertinus Sans 9 pt).
-    ax.plot([0.05, ancho_u - 0.05], [y_carta_inf - 0.08, y_carta_inf - 0.08],
-            color=REJILLA, lw=1.0, zorder=2)
-
-    entradas = [
-        ("A",
-         t("Carta de niveles bajos (SWL), superficie (SFC) a FL150:",
-           "Low-level chart (SWL), surface (SFC) to FL150:"),
-         t("frentes e isocero válidos a la hora HH; nubosidad y fenómenos de HH−3 a HH+3.",
-           "fronts and 0 °C valid at HH; clouds and weather phenomena from HH−3 to HH+3.")),
-        ("B",
-         t("Festón azul — zona de nubosidad (no es un frente):",
-           "Blue scalloped line — cloud area (not a front):"),
-         t("hectopiés AMSL: 030–080 = cimas de 3.000 a 8.000 ft; 005–040 = bases de 500 a 4.000 ft.",
-           "hundreds of ft AMSL: 030–080 = tops 3,000–8,000 ft; 005–040 = bases 500–4,000 ft.")),
-        ("C",
-         t("Visibilidad reducida y niebla (LCA = local; 09/12 = horas UTC):",
-           "Reduced visibility and fog (LCA = local; 09/12 = UTC window):"),
-         t("V1 < 1.000 m; V5 = 1.000 a < 5.000 m; «=» neblina, «≡» niebla; FZFG niebla engelante.",
-           "V1 < 1,000 m; V5 = 1,000 to < 5,000 m; “=” mist, “≡” fog; FZFG freezing fog.")),
-        ("D",
-         t("Isoterma de 0 °C (en centenas de pies AMSL):",
-           "0 °C isotherm (in hundreds of feet AMSL):"),
-         t("0°: 100 equivale a 10.000 ft (referencia clave para el riesgo de engelamiento).",
-           "0°: 100 means 10,000 ft (key reference for assessing icing risk).")),
-        ("E",
-         t("Montañas oscurecidas (doble pico azul «^^»):",
-           "Mountains obscured (blue double peak “^^”):"),
-         t("cumbres ocultas por nubes bajas o niebla (MON = en zonas de montaña).",
-           "summits hidden by low cloud or fog (MON = over mountains).")),
-        ("F",
-         t("Zonas naranjas 1–4 y panel COMENTARIOS:",
-           "Orange zones 1–4 and COMENTARIOS panel:"),
-         t("turbulencia MOD/SEV (capa en hectopiés), onda de montaña (óvalo) y viento > 30 kt (35).",
-           "MOD/SEV turbulence (layer in hundreds of ft), mountain wave (oval) and wind > 30 kt (35).")),
-    ]
-
-    ys_filas = [4.22, 3.44, 2.66, 1.88, 1.10, 0.32]
-    col_x = 0.24
-    for y_fila, (letra, titulo, detalle) in zip(ys_filas, entradas):
-        ax.plot(col_x, y_fila, "o", ms=9.2, mfc=RESISTENCIA, mec=ESTRUCTURA,
-                mew=0.8, zorder=5)
-        ax.text(col_x, y_fila - 0.012, letra, fontsize=MENOR - 1.0,
-                fontweight="bold", color=FONDO, ha="center", va="center", zorder=6)
-        ax.text(col_x + 0.28, y_fila + 0.14, titulo, fontsize=MENOR,
-                fontweight="bold", color=ESTRUCTURA, ha="left", va="center", zorder=5)
-        ax.text(col_x + 0.28, y_fila - 0.16, detalle, fontsize=MENOR,
-                color=TEXTO, ha="left", va="center", zorder=5)
-
-    return guardar(fig, destino("03-cap10-sigwx.png"))
+    carta = np.asarray(Image.open(RAIZ / "03-meteorologia" / "prompts" / "aemet-swl-2026-12-11-12utc.png").convert("RGB"))
+    alto, ancho = carta.shape[:2]
+    fig, ax = lienzo_pixeles((-8, -8, ancho + 8, alto + 452))
+    ax.imshow(carta, extent=(0, ancho, alto, 0), interpolation="none", zorder=1)
+    ax.set_xlim(-8, ancho + 8)
+    ax.set_ylim(alto + 452, -8)
+    linea(ax, [(0, 0), (ancho, 0), (ancho, alto), (0, alto), (0, 0)], ESTRUCTURA, 1.4, 2)
+    for letra, x, y in (("A", 764, 92), ("B", 464, 152), ("C", 328, 232), ("D", 548, 540), ("E", 308, 184),
+                        ("F", 955, 272)):
+        disco(ax, x, y, 13.5, ESTRUCTURA, "#FFFFFF", 1.4)
+        rotulo(ax, x, y + .5, letra, fontweight="bold", color="#FFFFFF")
+    for k, (letra, titulo, detalle) in enumerate((
+            ("A", t("Carta de niveles bajos (SWL), superficie (SFC) a FL150:",
+                    "Low-level chart (SWL), surface (SFC) to FL150:"),
+             t("frentes e isocero válidos a la hora HH; nubosidad y fenómenos de HH−3 a HH+3.",
+               "fronts and 0 °C valid at HH; clouds and weather phenomena from HH−3 to HH+3.")),
+            ("B", t("Festón azul: zona de nubosidad (no es un frente):",
+                    "Blue scalloped line: cloud area (not a front):"),
+             t("hectopiés AMSL: 030–080 = cimas de 3.000 a 8.000 ft; 005–040 = bases de 500 a 4.000 ft.",
+               "hundreds of ft AMSL: 030–080 = tops 3,000–8,000 ft; 005–040 = bases 500–4,000 ft.")),
+            ("C", t("Visibilidad reducida y niebla (LCA = local; 09/12 = horas UTC):",
+                    "Reduced visibility and fog (LCA = local; 09/12 = UTC window):"),
+             t("V1 < 1.000 m; V5 = 1.000 a < 5.000 m; «=» neblina, «≡» niebla; FZFG niebla engelante.",
+               "V1 < 1,000 m; V5 = 1,000 to < 5,000 m; “=” mist, “≡” fog; FZFG freezing fog.")),
+            ("D", t("Isoterma de 0 °C (en centenas de pies AMSL):", "0 °C isotherm (in hundreds of feet AMSL):"),
+             t("0°: 100 equivale a 10.000 ft (referencia clave para el riesgo de engelamiento).",
+               "0°: 100 means 10,000 ft (key reference for assessing icing risk).")),
+            ("E", t("Montañas oscurecidas (doble pico azul «^^»):", "Mountains obscured (blue double peak “^^”):"),
+             t("cumbres ocultas por nubes bajas o niebla (MON = en zonas de montaña).",
+               "summits hidden by low cloud or fog (MON = over mountains).")),
+            ("F", t("Zonas naranjas 1–4 y panel COMENTARIOS:", "Orange zones 1–4 and COMENTARIOS panel:"),
+             t("turbulencia MOD/SEV (capa en hectopiés), onda de montaña (óvalo) y viento > 30 kt (35).",
+               "MOD/SEV turbulence (layer in hundreds of ft), mountain wave (oval) and wind > 30 kt (35).")))):
+        y = alto + 44 + 74 * k
+        disco(ax, 22, y, 15, ESTRUCTURA)
+        rotulo(ax, 22, y + .5, letra, fontweight="bold", color="#FFFFFF")
+        negrita(ax, 50, y - 14, titulo, 960, ha="left")
+        # El signo de niebla «≡» no está en la letra de las figuras: sale de DejaVu Sans.
+        rotulo(ax, 50, y + 16, detalle, 968, ha="left", fontfamily=["Roboto Condensed", "DejaVu Sans"])
+    return guardar_svg(fig, destino("03-cap10-sigwx.svg"))
 
 
-# --------------------------------------------------------------------------
-# Punto de entrada CLI
 # --------------------------------------------------------------------------
 FIGURAS = {
-    "atmosfera-isa": atmosfera_isa,
-    "gradiente-isobaras": gradiente_isobaras,
-    "calles-nubes": calles_nubes,
-    "base-cumulos": base_cumulos_dalr_nca,
-    "familias-nubes": familias_nubes_perfil,
-    "sigwx": sigwx_anotado,
+    "03-cap01-atmosfera-isa": atmosfera_isa,
+    "03-cap02-gradiente-isobaras": gradiente_isobaras,
+    "03-cap02-ciclo-anabatico-catabatico": ciclo_anabatico_catabatico,
+    "03-cap02-vuelo-ladera": vuelo_ladera,
+    "03-cap02-fohn-stau": fohn_stau,
+    "03-cap02-brisa-marina": brisa_marina,
+    "03-cap02-calles-nubes": calles_nubes,
+    "03-cap02-convergencia-topografica": convergencia_topografica,
+    "03-cap03-estabilidad": estabilidad,
+    "03-cap03-base-cumulos-dalr-nca": base_cumulos_dalr_nca,
+    "03-cap03-modelo-burbuja": modelo_burbuja,
+    "03-cap03-modelo-columna": modelo_columna,
+    "03-cap03-ciclo-vida-termica": ciclo_vida_termica,
+    "03-cap04-familias-nubes-perfil": familias_nubes_perfil,
+    "03-cap04-onda-montana": onda_montana,
+    "03-cap05-virga-microburst": virga_microburst,
+    "03-cap06-frente-frio-estructura": frente_frio_estructura,
+    "03-cap06-frente-calido-nubes": frente_calido_nubes,
+    "03-cap06-frente-ocluido": frente_ocluido,
+    "03-cap09-ciclo-tormenta": ciclo_tormenta,
+    "03-cap09-flujo-crestas": flujo_crestas,
+    "03-cap09-cizalladura": cizalladura,
+    "03-cap10-sigwx": sigwx_anotado,
 }
 
 
-def main():
+def main(argv):
     global IDIOMA
-    usar_estilo()
-
-    args = sys.argv[1:]
-    idiomas = ["es"]
-    if "--lang" in args:
-        i = args.index("--lang")
-        valor = args[i + 1]
-        if valor == "all":
-            idiomas = ["es", "en"]
-        elif valor in DESTINOS:
-            idiomas = [valor]
+    argv = list(argv[1:])
+    while argv[:1] in (["--lang"], ["--salida"]):
+        opcion, valor = argv[0], argv[1] if len(argv) > 1 else ""
+        argv = argv[2:]
+        if opcion == "--lang":
+            IDIOMA = valor
         else:
-            raise SystemExit(f"Idioma no reconocido: {valor} (usa es, en o all)")
-        args = args[:i] + args[i + 2:]
-
-    seleccion = args if args else list(FIGURAS)
-    for nombre in seleccion:
+            DESTINOS.update({idioma: Path(valor) / idioma for idioma in DESTINOS})
+    if IDIOMA not in DESTINOS:
+        raise SystemExit(f"Idioma desconocido «{IDIOMA}». Disponibles: {', '.join(DESTINOS)}")
+    DESTINOS[IDIOMA].mkdir(parents=True, exist_ok=True)
+    usar_estilo(FONDO, ESTRUCTURA, "Roboto Condensed")
+    for nombre in (argv or list(FIGURAS)):
         if nombre not in FIGURAS:
-            raise SystemExit(
-                f"Figura desconocida: {nombre}. Disponibles: {', '.join(FIGURAS)}"
-            )
-
-    for idioma in idiomas:
-        IDIOMA = idioma
-        for nombre in seleccion:
-            ruta = FIGURAS[nombre]()
-            print(f"[{idioma}] {ruta.relative_to(RAIZ)}")
+            raise SystemExit(f"No conozco «{nombre}». Disponibles: {', '.join(FIGURAS)}")
+        ruta = FIGURAS[nombre]()
+        print(f"✓ {ruta.name} ({ruta.stat().st_size / 1024:.0f} KB)")
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv)

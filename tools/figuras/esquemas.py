@@ -116,6 +116,24 @@ def cota(ax, p1, p2, texto, dx=0, dy=1.2, ha="center", va="bottom", color=ESTRUC
     ax.text(mx + dx, my + dy, texto, ha=ha, va=va, fontsize=MENOR, color=TEXTO, zorder=5)
 
 
+def linea(ax, puntos, color=ESTRUCTURA, lw=1.5, z=4, halo=None, **kw):
+    """Línea quebrada; con `halo`, un borde crema que la separa del dibujo."""
+    if halo:
+        ax.plot(*zip(*puntos), color=halo, lw=lw + 2.2, zorder=z - .01,
+                solid_capstyle="butt", solid_joinstyle="round")
+    ax.plot(*zip(*puntos), color=color, lw=lw, zorder=z,
+            **{"solid_capstyle": "round", "solid_joinstyle": "round", **kw})
+
+
+def disco(ax, x, y, r, relleno=ESTRUCTURA, borde="none", lw=0, z=4):
+    ax.add_patch(mpatches.Circle((x, y), r, facecolor=relleno, edgecolor=borde, lw=lw, zorder=z))
+
+
+def poligono(ax, puntos, relleno, z=4, borde="none", lw=0):
+    ax.add_patch(mpatches.Polygon(puntos, closed=True, facecolor=relleno, edgecolor=borde,
+                                  lw=lw, joinstyle="round", zorder=z))
+
+
 # --------------------------------------------------------------------------
 # Dibujos calcados (`vectoriza.py`)
 # --------------------------------------------------------------------------

@@ -11,23 +11,16 @@ Uso:
 """
 
 import sys
-from concurrent.futures import ProcessPoolExecutor
-from math import cos, radians, sin
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from estilo import ACERO, CREMA, MARINO, NARANJA, VERDE_AZULADO
-from vectoriza import vectoriza
+from vectoriza import calca_modelos, disco, rect
 
-ARTE = Path(__file__).resolve().parent / "arte"
 FONDO = {"#F8F4EC": CREMA}
 FONDO_GRIS = {"#F5F4EF": CREMA}
 BLANCO = "#FFFFFF"
-
-
-def rect(x0, y0, x1, y1, color):
-    return ([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], color)
 
 
 def marco(x0, y0, x1, y1, color="#F5F3EF", dentro=11, fuera=3):
@@ -35,12 +28,6 @@ def marco(x0, y0, x1, y1, color="#F5F3EF", dentro=11, fuera=3):
     a, b, c, d = x0 - fuera, y0 - fuera, x1 + fuera, y1 + fuera
     return [rect(a, b, c, y0 + dentro, color), rect(a, y1 - dentro, c, d, color),
             rect(a, b, x0 + dentro, d, color), rect(x1 - dentro, b, c, d, color)]
-
-
-def disco(cx, cy, r, color, hasta=None):
-    """Círculo; con `hasta`, sólo la parte que queda por encima de esa altura."""
-    puntos = [(cx + r * cos(radians(a)), cy + r * sin(radians(a))) for a in range(0, 360, 3)]
-    return ([(x, min(y, hasta or y)) for x, y in puntos], color)
 
 
 # nombre: (comienzo del archivo del modelo, opciones de `vectoriza`)
@@ -175,18 +162,5 @@ MODELOS = {
 }
 
 
-def calca(carpeta, nombre):
-    clave, opciones = MODELOS[nombre]
-    origen = next(Path(carpeta).glob(clave + "*"))
-    destino = vectoriza(origen, ARTE / f"{nombre}.svg", **opciones)
-    return f"{nombre}: {destino.stat().st_size // 1024} KB"
-
-
 if __name__ == "__main__":
-    if len(sys.argv) < 2:
-        raise SystemExit(__doc__)
-    nombres = sys.argv[2:] or list(MODELOS)
-    # Cada calco ocupa más de 1 GB mientras clasifica: de cinco en cinco.
-    with ProcessPoolExecutor(5) as grupo:
-        for linea in grupo.map(calca, [sys.argv[1]] * len(nombres), nombres):
-            print(linea, flush=True)
+    calca_modelos(MODELOS, __doc__, sys.argv[1:])

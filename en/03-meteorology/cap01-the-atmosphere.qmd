@@ -1,6 +1,6 @@
 ---
 origen: 03-meteorologia/cap01-la-atmosfera.qmd
-origen-commit: 272f06b
+origen-commit: cb75684
 ---
 
 # The atmosphere
@@ -22,7 +22,7 @@ At mean sea level (MSL), ISA sets the following reference conditions (@fig-03-ca
 
 Because the ISA model assumes 0 % humidity, it does not define a **dew point** either. In the real atmosphere, the dew point is the temperature to which a mass of air must be cooled for the water vapour it contains to start condensing. When the air temperature drops close to the dew point, or reaches it, the relative humidity hits 100 % and the air is saturated: cloud or fog forms. For a glider pilot, the gap between temperature and dew point is the figure that tells you the likely cumulus base and the chance of morning fog (see Chapter 3: Thermodynamics).
 
-![Temperatures in the ISA standard atmosphere.](imagenes/03-cap01-atmosfera-isa.png){#fig-03-cap01-atmosfera-isa width="100%"}
+![Temperatures in the ISA standard atmosphere.](imagenes/03-cap01-atmosfera-isa.svg){#fig-03-cap01-atmosfera-isa width="100%" fig-alt="Chart of temperature against altitude. It starts at 15 °C at sea level, with 1013.25 hPa, and falls in a straight line by 6.5 °C per 1,000 m through the troposphere to −56.5 °C at the tropopause, at 11,000 m or 36,090 ft. Above it, in the stratosphere, it stays constant up to 20,000 m."}
 
 ## Composition and layers of the atmosphere
 

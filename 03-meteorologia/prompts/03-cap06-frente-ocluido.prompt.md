@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 03-cap06-frente-ocluido.png
+figura: 03-cap06-frente-ocluido.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-11"
+fecha: '2026-12-25'
 herramienta:
-  nombre: "Generador de imágenes (Nano Banana) + Pillow (símbolo morado, rotulado EN y PNG sRGB)"
-  version: "Pillow 10.2.0"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "FAA, Pilot's Handbook of Aeronautical Knowledge, FAA-H-8083-25C, cap. 12"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -20,30 +20,47 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: tools/figuras/03_meteorologia.py
 ---
 
 # 03-cap06-frente-ocluido
 
 **Qué enseña.** La estructura vertical de un frente ocluido (oclusión fría). Texto en `cap06-masas-de-aire-y-frentes.qmd`, «La oclusión y el frente estacionario».
 
-**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75); se quitan la clase `.corregir` y la nota del pie en las dos ediciones (se conserva el identificador publicado `#fig-03-cap06-tipos-frentes`). Estuvo marcada desde el 22 de noviembre de 2026 (TEC-16 y TEC-30). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismos rótulos y mismo símbolo de
+frente. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/03-cap06-frente-ocluido.svg` y lo produce
+`tools/figuras/modelos_03.py`. Los textos, las escalas y lo que tiene que ser exacto los pone
+`frente_ocluido()`, en `tools/figuras/03_meteorologia.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/03_meteorologia.py [--lang en] 03-cap06-frente-ocluido
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 Generada en español (1.344×756 px, PNG sRGB de 8 bits) siguiendo el estilo plano de `03-cap06-frente-frio-estructura.png` y todas las restricciones de esta ficha: oclusión fría con aire muy frío a la izquierda metiéndose bajo el aire fresco de la derecha, aire cálido completamente separado del suelo, nimboestratos en el piso medio con lluvia continua, altoestratos en el medio y cirroestratos en el alto, sin semicírculos rojos ni cabeceras ajenas. Sobre la imagen generada se corrigieron con Pillow los dos semicírculos morados del símbolo frontal para que apunten a la derecha junto con los triángulos (patrón alterno coherente con los otros dos frentes). La versión inglesa conserva exactamente la geometría española y sustituye los rótulos por la lista de «Edición inglesa» en Libertinus Sans mediante Pillow. Sin desviaciones respecto al encargo.
 
-## Qué fallaba en la figura anterior
+## Qué fallaba antes de diciembre de 2026
 
 * Dibuja el nimboestrato en el piso bajo; va en el medio.
 * El rótulo «ALTOESTRATOS» cae en la franja de las nubes altas.
 * Sobran los semicírculos rojos sobre el frente frío y la cabecera «TABLA INTEGRAL Y DETALLADA», que es un resto del encargo.
 
-## Cómo rehacerla
+## Cómo se rehízo la versión anterior
 
 Con un generador. Basta una sola sección; si se quiere mostrar también la oclusión cálida, en una segunda banda debajo, con el aire de delante más frío que el de detrás.
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -67,6 +84,6 @@ incluyas texto de placeholder, palabras como MOCKUP o ToDo, ni referencias a arc
 Deja espacio suficiente para que las etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 «Cold air», «Cool air», «Lifted warm air», «Occluded front (cold occlusion)», «Direction of movement», «Nimbostratus (Ns)», «Altostratus (As)», «Cirrostratus (Cs)», «Continuous rain and low ceilings».

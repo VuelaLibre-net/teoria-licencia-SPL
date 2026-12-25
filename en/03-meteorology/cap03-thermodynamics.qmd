@@ -1,6 +1,6 @@
 ---
 origen: 03-meteorologia/cap03-termodinamica.qmd
-origen-commit: c3839f4
+origen-commit: cb75684
 ---
 
 # Thermodynamics
@@ -24,7 +24,7 @@ Picture a ball on different kinds of ground:
 * **Conditional instability**: the surroundings cool with height at an intermediate rate, between the saturated and the dry lapse rates. Then it depends on humidity: a dry bubble cools faster than its surroundings and is stable; but if it becomes saturated, the heat released by condensation (as cloud forms) makes it cool more slowly than its surroundings and it carries on rising (unstable). For that, the bubble has to reach the **level of free convection** (LFC), pushed by the heating of the ground or by the terrain: from there it rises on its own. This is the usual situation on cumulus days.
 * **Neutral stability**: if the surroundings cool at exactly the same rate as the bubble (the dry rate if it is dry, the saturated rate if it is saturated), the bubble neither gains nor loses buoyancy and stays wherever you leave it, like the ball on flat ground.
 
-![Unstable (A) and stable (B) air for a dry bubble that rises from 20 °C through about 3,000 ft (about 1,000 m) and reaches 11 °C. In A the surroundings cool faster than the bubble, which stays warmer and keeps rising; in B they cool more slowly, and the bubble ends up colder and sinks back.](imagenes/03-cap03-estabilidad.jpg){#fig-03-cap03-estabilidad}
+![Unstable (A) and stable (B) air for a dry bubble that rises from 20 °C through about 3,000 ft (about 1,000 m) and reaches 11 °C. In A the surroundings cool faster than the bubble, which stays warmer and keeps rising; in B they cool more slowly, and the bubble ends up colder and sinks back.](imagenes/03-cap03-estabilidad.svg){#fig-03-cap03-estabilidad width="100%" fig-alt="Two panels with a bubble that leaves the ground at 20 °C and reaches 3,000 ft at 11 °C. A, unstable air: the surroundings there are at 9 °C, so the bubble is warmer and keeps rising. B, stable air: the surroundings are at 13 °C, so the bubble is colder and sinks back."}
 
 ## Adiabatic lapse rates and the cloud base
 
@@ -45,7 +45,7 @@ To apply the formula, follow these steps before every flight:
 
 *Example: T = 26 °C, T~dew~ = 16 °C → (26 − 16) × 400 = **4,000 ft** cloud base above the aerodrome (AGL).* (see @fig-03-cap03-base-cumulos-dalr-nca)
 
-![Working out the cumulus base graphically: DALR, dew point and Lifted Condensation Level (LCL). The environment curve starts from the ground temperature and, next to the overheated ground, cools faster than the bubble.](imagenes/03-cap03-base-cumulos-dalr-nca.png){#fig-03-cap03-base-cumulos-dalr-nca width="100%"}
+![Working out the cumulus base graphically: DALR, dew point and Lifted Condensation Level (LCL). The environment curve starts from the ground temperature and, next to the overheated ground, cools faster than the bubble.](imagenes/03-cap03-base-cumulos-dalr-nca.svg){#fig-03-cap03-base-cumulos-dalr-nca width="100%" fig-alt="Chart of temperature and height. The bubble starts at 26 °C and loses 3 °C per 1,000 ft; the dew point starts at 16 °C and falls by 0.5 °C. The two lines close by 2.5 °C per 1,000 ft and cross at 14 °C and 4,000 ft, the cumulus base. Above it, the saturated bubble loses about 1.5 °C per 1,000 ft. The sum is (26 − 16) × 400 = 4,000 ft."}
 
 ## Temperature inversions: the invisible lid
 
@@ -73,15 +73,15 @@ Meteorologists use two models to describe how that vertical flow is organised:
 
 * **Bubble model**: heat builds up over the source until the bubble breaks away, as if you were pulling a balloon free. The climb is intermittent: the central core rises faster than the edges, where the air sinks. The glider must find the core and stay in it to get the best climb (@fig-03-cap03-modelo-burbuja).
 
-![The bubble, or vortex ring, model of a thermal.](imagenes/03-cap03-modelo-burbuja.jpg){#fig-03-cap03-modelo-burbuja}
+![The bubble, or vortex ring, model of a thermal.](imagenes/03-cap03-modelo-burbuja.svg){#fig-03-cap03-modelo-burbuja width="100%" fig-alt="Section through a bubble thermal. A central updraught rises from the ground and opens out at the top; the air turns outwards, descends at the sides and is drawn back in underneath, in a vortex ring. Ambient air converges near the ground."}
 
 * **Column / plume model**: over strong, persistent sources (a quarry, a large town, a slope that has faced the sun all morning), the convective flow is continuous, like smoke from a chimney. The climb is steadier and more predictable, ideal for cross-country flying (@fig-03-cap03-modelo-columna).
 
-![The column, or plume, model of a thermal.](imagenes/03-cap03-modelo-columna.jpg){#fig-03-cap03-modelo-columna}
+![The column, or plume, model of a thermal.](imagenes/03-cap03-modelo-columna.svg){#fig-03-cap03-modelo-columna width="100%" fig-alt="Thermal in the form of a continuous column that starts at the ground and widens with height. Air rises in the centre, flows in at the base from both sides, mixes in eddies at the edges and descends outside."}
 
 On real days both structures exist side by side. Early morning tends to produce isolated bubbles; as the heating builds, long-lasting columns may appear. Recognising which one dominates on the day improves your thermal centring and cuts the time lost outside the climb (@fig-03-cap03-ciclo-vida-termica).
 
-![Life cycle of a typical thermal with cumulus.](imagenes/03-cap03-ciclo-vida-termica.png){#fig-03-cap03-ciclo-vida-termica}
+![Life cycle of a typical thermal with cumulus.](imagenes/03-cap03-ciclo-vida-termica.svg){#fig-03-cap03-ciclo-vida-termica width="100%" fig-alt="Successive moments in the life of a thermal, from left to right, leaning with the wind: a bubble forms at the ground, grows, produces a cumulus that develops, loses its supply from the ground and finally the cloud breaks up with sinking air beneath it."}
 
 ::: {.mas-alla}
 ## Stability indices: the day's thermometer

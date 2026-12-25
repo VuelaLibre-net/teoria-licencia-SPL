@@ -13,7 +13,7 @@ El viento se nombra siempre por la dirección **de la que viene**: un viento de 
 
 El aire fluye de forma natural desde las zonas de alta presión (anticiclones) hacia las zonas de baja presión (depresiones o borrascas). Esta tendencia a igualar las presiones genera lo que conocemos como **Fuerza del Gradiente de Presión** (Fg). La regla es sencilla: cuanto mayor es la diferencia de presión en una distancia corta, mayor es la fuerza del gradiente. En los mapas meteorológicos, esto se visualiza con las isobaras (líneas que unen puntos de igual presión): cuanto más juntas estén las isobaras, más fuerte soplará el viento (@fig-03-cap02-gradiente-isobaras).
 
-![La fuerza del gradiente de presión y las isobaras.](imagenes/03-cap02-gradiente-isobaras.png){#fig-03-cap02-gradiente-isobaras width="100%"}
+![La fuerza del gradiente de presión y las isobaras.](imagenes/03-cap02-gradiente-isobaras.svg){#fig-03-cap02-gradiente-isobaras width="100%" fig-alt="Mapa de isobaras del hemisferio norte, de 1024 a 1000 hPa, con una alta (A) a la izquierda y una baja (B) a la derecha. La fuerza del gradiente cruza las isobaras de la alta a la baja. El viento en superficie sopla casi paralelo a ellas y se desvía hacia la baja: gira en sentido horario alrededor de A y antihorario alrededor de B. Donde las isobaras están juntas el viento es fuerte; donde están separadas, flojo."}
 
 ## La fuerza de Coriolis y el viento geostrófico
 
@@ -48,9 +48,9 @@ El calentamiento desigual del terreno por el sol genera vientos locales fundamen
 
 No hay que confundir la brisa anabática, que es térmica, con la ascendencia dinámica de ladera: cuando el viento sopla contra una ladera, el aire forzado a subir por barlovento da ascendencia aunque no haya sol, y es la base del vuelo de ladera (@fig-03-cap02-vuelo-ladera). Su técnica se estudia en el **Libro 6 — Procedimientos operativos**, capítulo 3.
 
-![Ciclo diurno de brisas de ladera: anabática (mañana) y catabática (tarde/noche).](imagenes/03-cap02-ciclo-anabatico-catabatico.jpg){#fig-03-cap02-ciclo-anabatico-catabatico}
+![Ciclo diurno de brisas de ladera: anabática (mañana) y catabática (tarde/noche).](imagenes/03-cap02-ciclo-anabatico-catabatico.svg){#fig-03-cap02-ciclo-anabatico-catabatico width="100%" fig-alt="Dos cortes del mismo valle. De día, el sol calienta las laderas y las crestas, el aire sube por ellas, brotan térmicas en las zonas soleadas y en el centro del valle hay una subsidencia suave. De noche, las cimas se enfrían deprisa y el aire frío y denso baja por las laderas y se acumula en el fondo del valle."}
 
-![Zona de ascendencia para planeo de ladera](imagenes/03-cap02-vuelo-ladera.jpg){#fig-03-cap02-vuelo-ladera}
+![Zona de ascendencia para planeo de ladera](imagenes/03-cap02-vuelo-ladera.svg){#fig-03-cap02-vuelo-ladera width="100%" fig-alt="Viento que llega de frente a un escarpe y sube para pasar por encima. La zona de ascendencia, delante y por encima del borde, se inclina hacia el viento. Al pie del escarpe se forma un remolino."}
 
 ::: {.callout-note title="Airmanship"}
 A última hora de la tarde, cuando los fríos vientos catabáticos bajan por ambas laderas de un valle, «estrujan» el aire residual cálido que queda en el centro, forzándolo a subir. Este fenómeno se conoce como **restitución**. Crea zonas muy amplias y suaves de ascendencia en el centro del valle, permitiendo prolongar vuelos al atardecer en aire completamente calmado.
@@ -64,7 +64,7 @@ El mecanismo es asimétrico: en la ladera de **barlovento** (la que recibe el vi
 
 La **pared de Foehn** (**Foehn wall**) es la acumulación de nubes que permanece estacionaria sobre la cresta del lado de barlovento, marcando visualmente la zona de precipitación. En sotavento: ventana despejada, temperatura alta y humedad baja. El **Stau** es el nombre del mismo proceso visto desde el barlovento: acumulación de nubes y precipitación intensa mientras el otro valle disfruta del sol.
 
-![Mecanismo del efecto Foehn: ascenso húmedo en barlovento y descenso seco en sotavento.](imagenes/03-cap02-fohn-stau.jpg){#fig-03-cap02-fohn-stau}
+![Mecanismo del efecto Foehn: ascenso húmedo en barlovento y descenso seco en sotavento.](imagenes/03-cap02-fohn-stau.svg){#fig-03-cap02-fohn-stau width="100%" fig-alt="Corte de una montaña con el viento de izquierda a derecha. En barlovento, con el valle a 15 °C, el aire sube primero seco (DALR) y después saturado (SALR) dentro de la nube orográfica, que asoma en la cresta como pared de Foehn. En sotavento baja seco (DALR), cálido, y llega al valle a 22 °C."}
 
 Un ejemplo cercano: los naranjos y limoneros del **Valle del Tiétar** (al pie sur de la Sierra de Gredos, en Ávila y Cáceres) deben su microclima mediterráneo al Foehn que baja por la vertiente de sotavento cuando el viento viene del norte. Mientras en el páramo castellano hace frío, en el Tiétar recogen naranjas.
 
@@ -82,7 +82,7 @@ Las **brisas marinas** (**sea breeze**) son el resultado del mismo principio que
 
 Lo más valioso para el volovelista no es el viento en sí, sino la **línea de convergencia** que genera (@fig-03-cap02-brisa-marina). Cuando ese aire frío y húmedo marino topa con la masa cálida y seca continental, se crea un límite nítido —un minifrente— donde el aire se ve forzado a ascender. Esa línea avanza lentamente tierra adentro durante la tarde y puede ofrecer ascendencias continuas durante kilómetros, muy útiles para el vuelo de distancia. Pero en la zona de mezcla las térmicas suelen ser turbulentas, y cuando el frente pasa, el aire marino fresco puede acabar con las del resto del día. Si el aire es inestable, el frente puede organizar además una línea de tormentas.
 
-![Frente de brisa marina](imagenes/03-cap02-brisa-marina.jpg){#fig-03-cap02-brisa-marina}
+![Frente de brisa marina](imagenes/03-cap02-brisa-marina.svg){#fig-03-cap02-brisa-marina width="100%" fig-alt="Corte de la costa. El aire marítimo, más frío, entra tierra adentro a ras de suelo y se encuentra con el aire interior, más cálido. En la línea de convergencia los dos suben y alimentan un cúmulo grande, con una nube de cortina colgando de su base. Por encima, parte del aire marítimo regresa hacia el mar."}
 
 Identificar la línea de convergencia es cuestión de observación:
 
@@ -98,11 +98,11 @@ En verano, los pilotos que operan desde Fuentemilanos (Segovia) trabajan frecuen
 
 Con viento moderado y aire inestable, las térmicas se organizan a veces en hileras paralelas al viento: las **calles de nubes** (**cloud streets**). Bajo cada hilera de cúmulos hay ascendencia y entre dos hileras, descendencia, así que volar a lo largo de una calle permite avanzar con pocas vueltas (@fig-03-cap02-calles-nubes). La capa convectiva, que en la figura tiene una altura *H*, suele estar limitada por arriba por una **inversión** (una capa en la que la temperatura sube con la altura en vez de bajar; la verás en el capítulo 3), que frena las térmicas y aplana la cima de los cúmulos. El aire sube bajo cada hilera, se extiende bajo la inversión y baja en el claro, formando rodillos que giran en sentidos opuestos, y la separación entre calles suele ser de unas tres veces esa altura (*3H*).
 
-![Circulación a través de dos calles de nubes, vista en corte con el viento entrando en el papel: cuatro rodillos que giran en sentidos alternos suben juntos bajo cada hilera de cúmulos y bajan juntos en el claro intermedio.](imagenes/03-cap02-calles-nubes.png){#fig-03-cap02-calles-nubes width="100%"}
+![Circulación a través de dos calles de nubes, vista en corte con el viento entrando en el papel: cuatro rodillos que giran en sentidos alternos suben juntos bajo cada hilera de cúmulos y bajan juntos en el claro intermedio.](imagenes/03-cap02-calles-nubes.svg){#fig-03-cap02-calles-nubes width="100%" fig-alt="Corte transversal de dos calles de nubes bajo una inversión. La capa convectiva tiene una altura H y entre las calles hay unas 3H. Cuatro rodillos de aire giran en sentidos alternos: hay ascendencia bajo cada hilera de cúmulos y descendencia entre las dos. El viento sopla a lo largo de las calles."}
 
 El relieve también crea convergencias. Cuando el viento rodea una sierra o una colina aislada, los dos flujos se reencuentran a sotavento y el aire se ve forzado a subir en una franja estrecha (@fig-03-cap02-convergencia-topografica). Como en la brisa marina, la línea se reconoce por una hilera de cúmulos o por un cambio brusco de viento.
 
-![Convergencia inducida por flujo alrededor de topografía (vista desde arriba)](imagenes/03-cap02-convergencia-topografica.jpg){#fig-03-cap02-convergencia-topografica}
+![Convergencia inducida por flujo alrededor de topografía (vista desde arriba)](imagenes/03-cap02-convergencia-topografica.svg){#fig-03-cap02-convergencia-topografica width="100%" fig-alt="Vista desde arriba de dos relieves, A alargado y B redondeado. El viento los rodea por ambos lados y las dos corrientes se juntan detrás, donde se forma una línea de convergencia."}
 
 ::: {.postit}
 **Resumen del capítulo: viento**

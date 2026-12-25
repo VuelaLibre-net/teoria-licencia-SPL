@@ -34,7 +34,7 @@ from matplotlib.path import Path as Trazado
 from matplotlib.textpath import TextPath
 from matplotlib.ticker import FixedLocator, NullLocator
 
-from esquemas import BLANCO, lienzo_pixeles, pegar_arte
+from esquemas import BLANCO, disco, lienzo_pixeles, linea, pegar_arte, poligono
 from esquemas import rotulo as rotulo_comun
 from estilo import (
     ACERO, ANCHO_PULGADAS, CREMA, MARINO, NARANJA, NARANJA_TEXTO,
@@ -73,28 +73,10 @@ def miles(n):
 # --------------------------------------------------------------------------
 # Trazos comunes
 # --------------------------------------------------------------------------
-def linea(ax, puntos, color=ESTRUCTURA, lw=1.5, z=4, halo=None, **kw):
-    """Línea quebrada; con `halo`, un borde crema que la separa del dibujo."""
-    if halo:
-        ax.plot(*zip(*puntos), color=halo, lw=lw + 2.2, zorder=z - .01,
-                solid_capstyle="butt", solid_joinstyle="round")
-    ax.plot(*zip(*puntos), color=color, lw=lw, zorder=z,
-            **{"solid_capstyle": "round", "solid_joinstyle": "round", **kw})
-
-
 def rect(ax, x0, y0, x1, y1, relleno=BLANCO, borde=ESTRUCTURA, lw=1.6, z=.5, radio=14):
     ax.add_patch(mpatches.FancyBboxPatch(
         (x0, y0), x1 - x0, y1 - y0, boxstyle=f"round,pad=0,rounding_size={radio}",
         facecolor=relleno, edgecolor=borde, lw=lw, zorder=z))
-
-
-def disco(ax, x, y, r, relleno=ESTRUCTURA, borde="none", lw=0, z=4):
-    ax.add_patch(mpatches.Circle((x, y), r, facecolor=relleno, edgecolor=borde, lw=lw, zorder=z))
-
-
-def poligono(ax, puntos, relleno, z=4, borde="none", lw=0):
-    ax.add_patch(mpatches.Polygon(puntos, closed=True, facecolor=relleno, edgecolor=borde,
-                                  lw=lw, joinstyle="round", zorder=z))
 
 
 def flecha_bloque(ax, x0, x1, y, grueso, punta, color):

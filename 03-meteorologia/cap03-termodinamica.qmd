@@ -19,7 +19,7 @@ Podemos entenderlo imaginando una pelota en diferentes relieves:
 * **Inestabilidad condicional**: El ambiente se enfría con la altura a un ritmo intermedio, entre el gradiente saturado y el seco. Entonces depende de la humedad: la burbuja seca se enfría más deprisa que su entorno y es estable; pero si se satura, el calor liberado por la condensación (al formar nubes) hace que se enfríe más despacio que el entorno y siga subiendo (inestable). Para eso la burbuja tiene que llegar, empujada por el calentamiento del suelo o por el relieve, hasta el **nivel de convección libre** (LFC): desde ahí ya sube sola. Es la situación habitual de los días de cúmulos.
 * **Estabilidad neutra**: Si el ambiente se enfría exactamente al mismo ritmo que la burbuja —el seco si está seca, el saturado si está saturada—, la burbuja no gana ni pierde flotabilidad y se queda donde la dejes, como la pelota en un llano.
 
-![Aire inestable (A) y estable (B) para una burbuja seca que sube desde 20 °C unos 3.000 ft (unos 1.000 m) y llega a 11 °C. En A el ambiente se enfría más deprisa que ella, queda más caliente y sigue subiendo; en B se enfría más despacio, y la burbuja queda más fría y vuelve a bajar.](imagenes/03-cap03-estabilidad.jpg){#fig-03-cap03-estabilidad}
+![Aire inestable (A) y estable (B) para una burbuja seca que sube desde 20 °C unos 3.000 ft (unos 1.000 m) y llega a 11 °C. En A el ambiente se enfría más deprisa que la burbuja, que queda más caliente y sigue subiendo; en B se enfría más despacio, y la burbuja queda más fría y vuelve a bajar.](imagenes/03-cap03-estabilidad.svg){#fig-03-cap03-estabilidad width="100%" fig-alt="Dos paneles con una burbuja que sale del suelo a 20 °C y llega a 3.000 ft con 11 °C. A, aire inestable: el ambiente está allí a 9 °C, la burbuja queda más caliente y sigue subiendo. B, aire estable: el ambiente está a 13 °C, la burbuja queda más fría y vuelve a bajar."}
 
 ## Gradientes adiabáticos y la base de las nubes
 
@@ -40,7 +40,7 @@ Para aplicar la fórmula, sigue estos pasos antes de cada vuelo:
 
 *Ejemplo: T = 26 °C, T~rocío~ = 16 °C → (26 − 16) × 400 = **4.000 ft** de base sobre el aeródromo (AGL).* (véase @fig-03-cap03-base-cumulos-dalr-nca)
 
-![Cálculo gráfico de la base de los cúmulos: gradiente DALR, punto de rocío y Nivel de Condensación por Ascenso (NCA). La curva del ambiente parte de la temperatura en tierra y, junto al suelo recalentado, se enfría más deprisa que la burbuja.](imagenes/03-cap03-base-cumulos-dalr-nca.png){#fig-03-cap03-base-cumulos-dalr-nca width="100%"}
+![Cálculo gráfico de la base de los cúmulos: gradiente DALR, punto de rocío y Nivel de Condensación por Ascenso (NCA). La curva del ambiente parte de la temperatura en tierra y, junto al suelo recalentado, se enfría más deprisa que la burbuja.](imagenes/03-cap03-base-cumulos-dalr-nca.svg){#fig-03-cap03-base-cumulos-dalr-nca width="100%" fig-alt="Gráfico de temperatura y altura. La burbuja parte de 26 °C y pierde 3 °C por cada 1.000 ft; el punto de rocío parte de 16 °C y baja 0,5 °C. Las dos líneas se acercan 2,5 °C por cada 1.000 ft y se cortan a 14 °C y 4.000 ft, la base del cúmulo. Por encima, la burbuja saturada pierde unos 1,5 °C por cada 1.000 ft. El cálculo es (26 − 16) × 400 = 4.000 ft."}
 
 ## Inversiones térmicas: la tapadera invisible
 
@@ -68,15 +68,15 @@ Los meteorólogos distinguen dos modelos conceptuales de cómo se organiza inter
 
 * **Modelo burbuja** (**bubble model**): El calor se acumula sobre la fuente hasta que la burbuja se desprende, como si tirases de un globo. El ascenso es intermitente: el núcleo central sube más rápido que los bordes, que presentan subsidencia. El planeador debe buscar y mantenerse en el núcleo para aprovechar el ascenso máximo (@fig-03-cap03-modelo-burbuja).
 
-![El modelo de burbuja o anillo de vórtice de una térmica.](imagenes/03-cap03-modelo-burbuja.jpg){#fig-03-cap03-modelo-burbuja}
+![El modelo de burbuja o anillo de vórtice de una térmica.](imagenes/03-cap03-modelo-burbuja.svg){#fig-03-cap03-modelo-burbuja width="100%" fig-alt="Corte de una térmica de burbuja. Una corriente ascendente central sube desde el suelo y se abre en la cima; el aire gira hacia fuera, baja por los lados y vuelve a entrar por debajo, en un anillo de vórtice. Junto al suelo converge el aire ambiente."}
 
 * **Modelo columna o pluma** (**column/plume model**): En fuentes intensas y persistentes (una cantera, un pueblo grande, una ladera orientada al sol toda la mañana), el flujo convectivo es continuo, como el humo de una chimenea. El ascenso es más regular y predecible, ideal para el vuelo de distancia (@fig-03-cap03-modelo-columna).
 
-![El modelo de columna o pluma de una térmica.](imagenes/03-cap03-modelo-columna.jpg){#fig-03-cap03-modelo-columna}
+![El modelo de columna o pluma de una térmica.](imagenes/03-cap03-modelo-columna.svg){#fig-03-cap03-modelo-columna width="100%" fig-alt="Térmica en forma de columna continua que nace en el suelo y se ensancha con la altura. El aire sube por el centro, entra por la base desde los dos lados, se mezcla con remolinos en los bordes y baja por fuera."}
 
 En los días reales coexisten ambas estructuras. Las primeras horas de la mañana tienden a producir burbujas aisladas; a medida que el calentamiento se consolida, pueden aparecer columnas duraderas. Reconocer cuál predomina ese día mejora el centrado de térmicas y reduce el tiempo perdido fuera de círculo (@fig-03-cap03-ciclo-vida-termica).
 
-![Ciclo de vida de una térmica típica con cúmulo.](imagenes/03-cap03-ciclo-vida-termica.png){#fig-03-cap03-ciclo-vida-termica}
+![Ciclo de vida de una térmica típica con cúmulo.](imagenes/03-cap03-ciclo-vida-termica.svg){#fig-03-cap03-ciclo-vida-termica width="100%" fig-alt="Momentos sucesivos de una térmica, de izquierda a derecha, inclinada por el viento: nace una burbuja en el suelo, crece, forma un cúmulo que se desarrolla, se corta su alimentación desde el suelo y al final la nube se deshace con aire descendente debajo."}
 
 ::: {.mas-alla}
 ## Índices de estabilidad: el termómetro del día
