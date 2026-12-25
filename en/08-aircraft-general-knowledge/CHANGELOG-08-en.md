@@ -13,6 +13,13 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ## [In progress]
 
+**What to reread:** nothing; the bibliography gains three entries and the text does not change.
+
+### Layout and production
+
+* **Bibliography** — added the three emergency parachute manuals the Spanish edition already listed:
+  SPEKON RE-5L, SPEKON RE-5L series 5+ and Softie.
+
 ## [0.9.1] — 22 December 2026
 
 **What to reread:** nothing; only figure labels and links change, not the text.
