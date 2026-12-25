@@ -180,6 +180,42 @@ def pegar_arte(ax, nombre, zona=None, a=None, escala=1.0, z=1, color=None):
                 facecolor=color or tono, lw=0, zorder=z))
 
 
+def pegar_pieza(ax, nombre, zona, centro, escala=1.0, giro=0, espejo=False, z=6, relleno=None,
+                lw=0, sin=()):
+    """Pone una pieza suelta del calco `arte/<nombre>.svg`, girada donde haga falta.
+
+    `centro` es el punto del lienzo donde va el centro de la `zona`; `giro`, en grados
+    y en sentido antihorario; `espejo` la invierte de izquierda a derecha. `relleno`
+    pinta por debajo su silueta, para que tape lo que tiene detrás; `lw` engorda los
+    trazos de una pieza muy reducida; y `sin` quita los tonos que sobren.
+    """
+    svg = (ARTE / f"{nombre}.svg").read_text(encoding="utf-8")
+    medio = np.array([(zona[0] + zona[2]) / 2, (zona[1] + zona[3]) / 2])
+    a = np.radians(-giro)
+    gira = np.array([[np.cos(a), np.sin(a)], [-np.sin(a), np.cos(a)]])
+    signo = np.array([-1 if espejo else 1, 1])
+    capas = []
+    for tono, d in re.findall(r'<path fill="(\S+)" d="([^"]*)"', svg):
+        if tono in sin:
+            continue
+        trozos = []
+        for trozo in re.findall(r"M[^M]*", d):
+            t = _trayecto(trozo)
+            b = Trazado(t.vertices[:-1], t.codes[:-1]).get_extents()
+            if b.x0 >= zona[0] and b.y0 >= zona[1] and b.x1 <= zona[2] and b.y1 <= zona[3]:
+                puntos = ((t.vertices - medio) * signo * escala) @ gira + np.array(centro, float)
+                trozos.append((b.width * b.height, Trazado(puntos, t.codes)))
+        if trozos:
+            capas.append((tono, trozos))
+    if relleno:
+        silueta = max((t for _, trozos in capas for t in trozos), key=lambda t: t[0])[1]
+        ax.add_patch(mpatches.PathPatch(silueta, facecolor=relleno, lw=0, zorder=z - .02))
+    for n, (tono, trozos) in enumerate(capas):
+        ax.add_patch(mpatches.PathPatch(
+            Trazado.make_compound_path(*(t for _, t in trozos)),
+            facecolor=tono, edgecolor=tono if lw else "none", lw=lw, zorder=z + n * .001))
+
+
 def lienzo_pixeles(marco):
     """Lienzo medido en píxeles del modelo, con el origen arriba a la izquierda.
 

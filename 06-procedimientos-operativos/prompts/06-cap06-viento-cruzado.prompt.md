@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 06-cap06-viento-cruzado.png
+figura: 06-cap06-viento-cruzado.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-16'
+fecha: '2026-12-25'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "texto de cap06-procedimientos-operativos-especiales-y-peligros.qmd, «Aterrizaje con viento cruzado»"
     licencia: "texto propio"
@@ -17,30 +17,49 @@ restricciones:
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/06_procedimientos.py
 ---
 
 # 06-cap06-viento-cruzado
 
 **Qué enseña.** La aproximación en cangrejo con viento cruzado y la alineación del morro con la pista justo antes de la toma. Texto en `cap06-procedimientos-operativos-especiales-y-peligros.qmd`, «Aterrizaje con viento cruzado».
 
-**Estado.** Marcada con `.corregir` el 14 de diciembre de 2026 (auditoría dic. 2026, PED-01, hallazgo medio). Pendiente de rehacer en el lote de ilustraciones.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Las cifras las calcula el código
+con 110 km/h de velocidad aerodinámica y 19 km/h de viento: 5° y 93 km/h, 7° y 96 km/h, 10° y 108
+km/h. La anterior daba 94 km/h a 30° y 9,5° con 109 km/h a 90°. Se dibuja un solo planeador por
+panel. El ángulo del dibujo está exagerado. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/06-cap06-viento-cruzado.svg` y lo produce
+`tools/figuras/modelos_06.py`. Los textos, las trayectorias, las cotas y lo que tiene que ser exacto
+los pone `viento_cruzado()`, en `tools/figuras/06_procedimientos.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/06_procedimientos.py [--lang en] 06-cap06-viento-cruzado
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 La figura actual entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada.
 
-## Qué falla en la figura actual
+## Qué fallaba antes de diciembre de 2026
 
 * Falta la fase de alineación antes de la toma, que es lo que el texto explica.
 * Los ángulos de corrección de los dos primeros recuadros (4° y 6°) no salen de sus datos: son unos 5° y 7°.
 * Usa nudos; el texto usa km/h.
 
-## Cómo rehacerla
+## Cómo se pidió rehacerla
 
 Conservar la comparación sin viento y con viento, pasar los datos a km/h con ángulos calculados y añadir abajo la alineación con pedal y el ala de barlovento ligeramente baja.
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL, a partir de la imagen adjunta.
@@ -64,7 +83,7 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 Labels «No wind: heading = track», «Crosswind from the right», «Crab: nose into wind», «Before touchdown: rudder to align, aileron into wind», «Wind: 20 km/h»; boxes «Airspeed: 100 km/h · wind at 30° · correction ≈ 6°», «wind at 45° · correction ≈ 8°», «wind at 90° · correction ≈ 12°».
 

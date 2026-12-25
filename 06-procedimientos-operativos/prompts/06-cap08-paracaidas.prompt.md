@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 06-cap08-paracaidas.jpeg
+figura: 06-cap08-paracaidas.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-25'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "texto de cap08-uso-y-aterrizaje-con-paracaidas-de-emergencia.qmd, «La caída de aterrizaje»"
     licencia: "texto propio"
@@ -17,16 +17,34 @@ restricciones:
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/06_procedimientos.py
 ---
 
 # 06-cap08-paracaidas
 
 **Qué enseña.** La lámina muestra los cinco apoyos de la caída de aterrizaje (PLF) del capítulo 8.
 
-**Estado.** La lámina del 15 de diciembre sustituyó a la figura marcada para corregir. Sus rótulos coinciden con el texto revisado el 18 de diciembre. Pendiente de revisión técnica humana.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismo dibujo y mismos cinco
+puntos. Se quita el título, que repetía el pie. Sigue en `borrador`: falta la revisión técnica
+final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/06-cap08-paracaidas.svg` y lo produce
+`tools/figuras/modelos_06.py`. Los textos, las trayectorias, las cotas y lo que tiene que ser exacto
+los pone `paracaidas()`, en `tools/figuras/06_procedimientos.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/06_procedimientos.py [--lang en] 06-cap08-paracaidas
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="80%"`. El script agranda la letra para compensarlo.
+
+## Procedencia de la versión anterior
 
 La figura anterior entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada.
 
@@ -39,7 +57,7 @@ La figura anterior entró en la migración a Quarto del 15 de julio de 2026 sin 
 
 Sustituirla por un diagrama de cuatro o cinco poses del PLF, con el piloto colgado del paracaídas al principio y los cinco puntos numerados.
 
-## Prompt histórico, anterior a la lámina actual
+## Prompt de la versión anterior a diciembre de 2026
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -63,7 +81,7 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 Labels «legs together, knees bent», «1 feet», «2 calf», «3 thigh», «4 hip», «5 shoulder».
 

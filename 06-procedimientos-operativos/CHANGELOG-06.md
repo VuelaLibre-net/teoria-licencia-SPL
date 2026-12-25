@@ -48,6 +48,37 @@ rompe la compilación.
 
 ## [En curso]
 
+**Qué releer:** seis figuras: el rodeo de la estela (cap02), el centrado de la térmica y la onda
+(cap03), los aerofrenos (cap04), las 7 S (cap05) y el viento cruzado (cap06). El texto de los
+capítulos no cambia.
+
+### Figuras
+
+* **cap02, rodeo de la estela** — la posición baja (B) queda por debajo de la estela; la figura
+  dibujaba al planeador dentro de ella. El recorrido lleva flechas con el sentido que da el texto.
+* **cap03, centrado de la térmica** — el círculo nuevo queda centrado en el núcleo. El rótulo dice que
+  el **ascenso** es máximo cuando el ala alta apunta hacia el lago; decía «la sustentación».
+* **cap03, onda de montaña** — la sigla de los cirrocúmulos lenticulares es **CCSL**, como en el libro
+  03; ponía CCLS. Se quita un relieve verde que parecía terreno bajo los rotores.
+* **cap04, aerofrenos** — las tres trayectorias acaban en el mismo punto de toma. Se avisa de que los
+  ángulos están exagerados.
+* **cap05, las 7 S** — el icono de alrededores enseña la regla 1:10: desde la copa de un árbol de
+  10 m se consumen 100 m de campo.
+* **cap06, viento cruzado** — con 110 km/h de velocidad aerodinámica y 19 km/h de viento, la velocidad
+  sobre el suelo es de **93 km/h** con el viento a 30° (ponía 94). A 90°, la corrección es de unos
+  **10°** y la velocidad, de **108 km/h** (ponía 9,5° y 109).
+
+### Maqueta y producción
+
+* **Todos los capítulos** — 16 figuras estrenan estilo, con fondo crema y dibujo plano. Son
+  vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos. La foto de los fusibles, la
+  lista de inspecciones del ASK 21 y el anillo MacCready no cambian.
+* **cap01, prevuelo** — la ruta lleva flechas. El texto alternativo confundía las alas: la parada 2 es
+  el ala izquierda y la 7, la derecha.
+* **cap02, fases del torno** — cada ángulo se acota con un arco desde la horizontal.
+* **cap06, escaneo visual** — textos más cortos y sin abreviaturas.
+* **cap07, lastre asimétrico** — se rotula «Vista desde atrás».
+
 ## [1.0.0-rc.2] — 22 de diciembre de 2026
 
 **Qué releer:** nada; sólo cambian enlaces, no el texto.
