@@ -1,34 +1,56 @@
 ---
 schema: 1
-figura: 04-cap03-luz-tx.jpg
+figura: 04-cap03-luz-tx.svg
 tipo: diagrama-operativo
-estado: revisada
-fecha: "2026-12-13"
+estado: borrador
+fecha: '2026-12-25'
 herramienta:
-  nombre: "edición o ilustración vectorial"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "cap03:110-112"
     licencia: "documentación oficial / contenido propio del manual"
 hallazgo: "TEC-05"
 revision:
-  persona: "Ramón"
-  fecha: "2026-12-13"
-master_editable: ""
+  persona: ''
+  fecha: ''
+master_editable: tools/figuras/04_comunicaciones.py
 ---
 
 # 04-cap03-luz-tx
 
 **Qué enseña.** Comprobación visual del indicador `TX` apagado tras soltar el PTT para detectar un micrófono bloqueado (`cap03`).
 
-**Estado.** Revisada y aceptada en ES (sin cambios relevantes necesarios) y sustituida en EN (Lote 2, #83 / #90); retirada la marca `.corregir`.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. La flecha va de la radio que
+emite a la misma radio después de soltar el PTT: estaba al revés. La frecuencia es 123.500, porque
+123.450 es la de aire-aire. El texto tutea, los relojes van sin cifras y el piloto de la radio
+apagada ya no aparece encendido. El TX encendido es un recuadro naranja lleno y el apagado, uno de
+trazo discontinuo, para que se distingan también en gris. Sigue en `borrador`: falta la revisión
+técnica final.
 
-## Qué falla en la figura original
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/04-cap03-luz-tx.svg` y
+`tools/figuras/arte/04-cap03-radio.svg` y lo produce `tools/figuras/modelos_04.py`. Los textos, los
+relojes, las pantallas y lo que tiene que ser exacto los pone `luz_tx()`, en
+`tools/figuras/04_comunicaciones.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/04_comunicaciones.py [--lang en] 04-cap03-luz-tx
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Qué fallaba antes de diciembre de 2026
 
 * Diales corruptos en el anemómetro (`0, 50, 100, 150, 150, 250`) y altímetro (`2, 3, 4, 3, 3, 5`).
 * Texto incrustado en tratamiento de *usted* (`Suelte… verifique`) frente al tuteo del libro.
 
-## Prompt / Especificación
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -49,6 +71,6 @@ palabras como MOCKUP o ToDo, ni referencias a archivos. Deja espacio suficiente 
 que las etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 «PTT pressed → TX on», «Release PTT → check TX is off (no stuck mic)».

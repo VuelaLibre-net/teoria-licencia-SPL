@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap07-principios-generales-de-propagacion-vhf-y-asignacion-de-frecuencias.qmd
-origen-commit: 04f6b88
+origen-commit: 94e1fd3
 ---
 
 # General principles of VHF propagation and allocation of frequencies
@@ -58,7 +58,7 @@ The **squelch** is an electronic circuit that works as a noise gate. When nobody
 Do not turn the squelch up beyond the point where the noise stops. If you leave it “at maximum”, weak signals from distant gliders or a distant ATC unit will not be strong enough to open the gate. You will think the frequency is silent when in fact someone is calling you.
 :::
 
-![Terrain blocking the VHF signal and straight-line airborne relay.](imagenes/04-cap07-bloqueo-montana.jpg){#fig-04-cap07-bloqueo-montana}
+![Terrain blocking the VHF signal and straight-line airborne relay.](imagenes/04-cap07-bloqueo-montana.svg){#fig-04-cap07-bloqueo-montana width="100%" fig-alt="Section through a valley, a mountain range and a plain. The direct link from glider EC-DPE, in the valley, to the ground station hits the mountains and is blocked. A relay aircraft above the mountains receives the signal and passes it on in two straight legs with line of sight."}
 
 ## Terrain blocking in the mountains and radio relay
 

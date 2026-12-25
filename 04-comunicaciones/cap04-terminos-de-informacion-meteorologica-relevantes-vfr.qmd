@@ -22,7 +22,7 @@ Cada boletín lleva una letra del alfabeto fonético como **código de informaci
 Escucha el ATIS completo **antes** de llamar a la Torre. Luego incluye el código en tu primera llamada: *«Jerez TWR, velero EC-DPE, a 10 millas al norte, con información Bravo, solicito…»* El controlador sabe que ya tienes todos los datos y puede ir directo al grano.
 :::
 
-![Secuencia de escucha del ATIS antes del contacto con Torre.](imagenes/04-cap04-atis-escucha.jpg){#fig-04-cap04-atis-escucha}
+![Secuencia de escucha del ATIS antes del contacto con Torre.](imagenes/04-cap04-atis-escucha.svg){#fig-04-cap04-atis-escucha width="100%" fig-alt="Dos viñetas. 1, el piloto escucha el ATIS y anota pista 02, viento 040° y 10 kt, QNH 1018 e información Bravo. 2, cambia a la Torre y hace una sola llamada: «Jerez Torre, velero EC-DPE, a 10 millas al norte, con información Bravo, solicito…»."}
 
 ## VOLMET: información meteorológica para aeronaves en vuelo
 
@@ -65,7 +65,7 @@ El altímetro del planeador es un barómetro: necesita una presión de referenci
 * El **QNH** es la presión atmosférica reducida al nivel medio del mar. Mételo en el altímetro y te dará **la altitud real** sobre el nivel del mar. Es el ajuste que usas en ruta y para respetar los límites verticales de los espacios aéreos (los techos de los CTR van en altitud QNH).
 * El **QFE** es la presión a la elevación del aeródromo. Con el QFE puesto, el altímetro marca **cero pies** en tierra: te indica altura sobre el campo, no altitud. En veleros casi no se usa ya, salvo en operaciones muy locales o acrobacia en aeródromo. El QNH es el ajuste de referencia en las comunicaciones ATS (@fig-04-cap04-qnh-qfe).
 
-![Comparación del altímetro con ajuste QNH y QFE.](imagenes/04-cap04-qnh-qfe.png){#fig-04-cap04-qnh-qfe}
+![Comparación del altímetro con ajuste QNH y QFE.](imagenes/04-cap04-qnh-qfe.svg){#fig-04-cap04-qnh-qfe width="100%" fig-alt="Planeador parado en un aeródromo a 2.000 ft sobre el nivel medio del mar y dos altímetros. Con QNH 1013 hPa indica 2.000 ft, la elevación del aeródromo. Con QFE 942 hPa indica 0 ft, la altura sobre el campo."}
 
 ### La dualidad del viento: magnético frente a geográfico
 
@@ -74,7 +74,7 @@ Cuando calculas el planeo final o la componente cruzada, necesitas saber en qué
 * **Viento radiado (Torre / ATIS):** La dirección del viento en las operaciones de aproximación y despegue va referida al **norte magnético** («Viento 240 grados, 15 nudos»). Tiene sentido: tanto la brújula de cabina como la numeración de las pistas usan la declinación magnética, así que puedes comparar directamente la orientación de la pista con el viento sin hacer correcciones.
 * **Viento escrito (mapas meteorológicos / METAR en texto / VOLMET):** Si consultas el viento en una web de meteo, en un mapa de vientos en altura (GRIB) o en un METAR/TAF en formato texto —incluyendo el que difunde el VOLMET—, la dirección viene referida al **norte geográfico (verdadero)**. El VOLMET retransmite los METAR, así que su viento también es **verdadero**, distinto del viento operativo que te da la Torre.
 
-![Diferencia entre viento magnético (radio) y geográfico (mapas)](imagenes/04-cap04-viento-mag-geo.png){#fig-04-cap04-viento-magnetico-geografico width="100%"}
+![Diferencia entre viento magnético (radio) y geográfico (mapas)](imagenes/04-cap04-viento-mag-geo.svg){#fig-04-cap04-viento-magnetico-geografico width="100%" fig-alt="Rosa de rumbos con el norte geográfico (NG) y el magnético (NM), separados por una declinación exagerada de 12° W. El mismo viento se mide de dos formas. Por radio, la Torre y el ATIS lo dan respecto al norte magnético: 240°. Por escrito, METAR, VOLMET y mapas lo dan respecto al geográfico: 228°."}
 
 ### SIGMET y AIRMET
 

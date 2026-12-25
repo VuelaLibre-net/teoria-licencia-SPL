@@ -1,6 +1,6 @@
 ---
 origen: 04-comunicaciones/cap03-procedimientos-operativos-generales.qmd
-origen-commit: 3644bb0
+origen-commit: 94e1fd3
 ---
 
 # General operating procedures
@@ -125,7 +125,7 @@ The consequences are serious:
 
 The cure is simple: **a visual check after every transmission** (@fig-04-cap03-luz-tx). Most panel radios have a **TX** indicator on the display that lights up while you transmit. Always check that it **goes out** when you release the button.
 
-![Checking the transmit (TX) indicator.](imagenes/04-cap03-luz-tx.jpg){#fig-04-cap03-luz-tx}
+![Checking the transmit (TX) indicator.](imagenes/04-cap03-luz-tx.svg){#fig-04-cap03-luz-tx width="100%" fig-alt="On the left, the pilot presses the PTT on the stick and the radio shows TX lit. On the right, the same radio after releasing it, with TX off. A box says to release the button and check that the TX indicator goes out: the transmission has ended."}
 
 ## Message hierarchy and priority
 

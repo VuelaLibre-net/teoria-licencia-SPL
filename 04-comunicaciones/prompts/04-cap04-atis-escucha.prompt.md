@@ -1,34 +1,53 @@
 ---
 schema: 1
-figura: 04-cap04-atis-escucha.jpg
+figura: 04-cap04-atis-escucha.svg
 tipo: diagrama-operativo
-estado: sustituida
-fecha: "2026-12-13"
+estado: borrador
+fecha: '2026-12-25'
 herramienta:
-  nombre: "ilustración vectorial"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "cap04:9-21"
     licencia: "documentación oficial / contenido propio del manual"
 hallazgo: "TEC-05"
 revision:
-  persona: "Ramón"
-  fecha: "2026-12-13"
-master_editable: ""
+  persona: ''
+  fecha: ''
+master_editable: tools/figuras/04_comunicaciones.py
 ---
 
 # 04-cap04-atis-escucha
 
 **Qué enseña.** Secuencia de escucha del ATIS antes del contacto inicial con la Torre para incluir el código de información (`Información Bravo`) en la primera llamada (`cap04`).
 
-**Estado.** Sustituida en ES y EN (Lote 2, #83 / #90); retirada la marca `.corregir`.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Las pantallas dicen «ATIS» y
+«TWR»: el capítulo no da la frecuencia del ATIS de Jerez y 118.905 no tenía fuente. Se rehace el
+borde del tablero de la segunda viñeta, que acababa en un corte recto, y se quitan los trazos de
+voz. Sigue en `borrador`: falta la revisión técnica final.
 
-## Qué falla en la figura original
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/04-cap04-atis-escucha.svg` y lo produce
+`tools/figuras/modelos_04.py`. Los textos, los relojes, las pantallas y lo que tiene que ser exacto
+los pone `atis_escucha()`, en `tools/figuras/04_comunicaciones.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/04_comunicaciones.py [--lang en] 04-cap04-atis-escucha
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Qué fallaba antes de diciembre de 2026
 
 * Panel inferior de avión multimotor con palancas de gases y dos radios duplicadas a `118.90 MHz` (2 decimales).
 * Bocadillo de llamada duplicado dos veces e indicativo `EC-ABC` ajeno a `EC-DPE`.
 
-## Prompt / Especificación
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -49,6 +68,6 @@ palabras como MOCKUP o ToDo, ni referencias a archivos. Deja espacio suficiente 
 que las etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 «1. Listen to ATIS (118.905) and note: RWY 02 · Wind 040°/10 kt · QNH 1018 · Info BRAVO», «2. Call Tower: Jerez Tower, glider EC-DPE, 10 miles north, with Information Bravo, request…».
