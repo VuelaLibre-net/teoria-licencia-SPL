@@ -17,7 +17,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from estilo import CREMA
+from estilo import HOJA
 from vectoriza import calca_modelos
 
 PAPEL = "#FFFDF1"
@@ -26,7 +26,7 @@ TINTA = "#0432F5"
 # nombre: (comienzo del archivo del modelo, opciones de `vectoriza`)
 MODELOS = {
     "09-cap02-tablilla": ("ChatGPT Image Dec 25, 2026, 12_04_13", dict(
-        paleta={PAPEL: CREMA, "#CFE2FA": CREMA, "#0A1A5C": CREMA, TINTA: "#1F4FD8"},
+        paleta={PAPEL: HOJA, "#CFE2FA": HOJA, "#0A1A5C": HOJA, TINTA: "#1F4FD8"},
         minimo=30.0)),
 }
 

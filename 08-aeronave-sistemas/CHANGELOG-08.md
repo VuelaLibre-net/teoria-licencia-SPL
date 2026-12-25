@@ -61,9 +61,11 @@ la lámina del tren (cap03) y el esquema eléctrico (cap12).
 
 ### Maqueta y producción
 
-* **Todos los capítulos con figuras** — las 21 figuras estrenan estilo, con fondo crema y dibujo plano.
+* **Todos los capítulos con figuras** — las 21 figuras estrenan estilo, con fondo blanco y dibujo plano.
   También las que eran fotos. Son vectoriales, así que se ven nítidas a cualquier tamaño, y en conjunto
   pesan mucho menos.
+* **cap01, gancho; cap05, aerofreno y compensador; cap06, energía total, y cap10, motor retráctil** — un
+  recuadro gris fino enmarca la escena.
 * **cap01, cap05, cap09 y cap14** — siete figuras pequeñas se imprimen más anchas.
 * **cap08, documentos, y cap09, ciclo de mantenimiento** — recompuestas, sin título y con letra mayor.
 

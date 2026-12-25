@@ -61,7 +61,7 @@ rompe la compilación.
 
 ### Maqueta y producción
 
-* **Todos los capítulos** — las 16 figuras estrenan estilo, con fondo crema y dibujo plano. Son
+* **Todos los capítulos** — las 16 figuras estrenan estilo, con fondo blanco y dibujo plano. Son
   vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos.
 * **cap01, efecto suelo** — se quitan la matrícula, el modelo y «amortiguación del aire», que el libro
   no usa.

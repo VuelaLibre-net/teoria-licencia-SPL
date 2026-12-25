@@ -18,11 +18,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from estilo import CREMA, MARINO, NARANJA, VERDE_AZULADO
+from estilo import HOJA, MARINO, NARANJA, VERDE_AZULADO
 from vectoriza import calca_modelos, disco, rect
 
 F = "#FAF5EC"
-FONDO = {F: CREMA}
+FONDO = {F: HOJA}
 TABLERO = "#C4D9E4"
 CIELO = "#DDEAEF"
 
@@ -111,7 +111,7 @@ MODELOS = {
                 rect(218, 806, 560, 890, F), rect(0, 330, 226, 450, F),
                 ([(848, 546), (1066, 585), (1066, 622), (848, 602)], F)])),
     "05-cap04-hilo-lana-estados": ("cac59aec", dict(
-        paleta={"#FCF7EB": CREMA, TABLERO: TABLERO, "#D3E4EA": "#D3E4EA", "#A1C1D0": "#A1C1D0",
+        paleta={"#FCF7EB": HOJA, TABLERO: TABLERO, "#D3E4EA": "#D3E4EA", "#A1C1D0": "#A1C1D0",
                 "#4F7D9E": "#4F7D9E", "#FD9A5F": "#FD9A5F", "#4FAF8B": "#4FAF8B", "#BE5327": "#BE5327",
                 "#1F7258": "#1F7258", "#466A82": "#466A82", "#9DB5BE": "#9DB5BE", "#1B3556": MARINO},
         lineas=("#1B3556", "#466A82", "#BE5327", "#1F7258", "#9DB5BE"), minimo=9.0, tolerancia=0.45,
@@ -128,7 +128,7 @@ MODELOS = {
         pintar=[rect(0, 0, 1178, 158, F), rect(0, 404, 1178, 505, F), rect(0, 751, 1178, 831, F),
                 *ESFERAS, *mover(ESFERAS, 455.3), *mover(ESFERAS, 0, 347.6), *mover(ESFERAS, 455.3, 347.6)])),
     "05-cap07-espiral-vs-barrena": ("0277c8e2", dict(
-        paleta={"#FEF9ED": CREMA, CIELO: CIELO, "#7AA054": "#7AA054", "#90A95E": "#90A95E",
+        paleta={"#FEF9ED": HOJA, CIELO: CIELO, "#7AA054": "#7AA054", "#90A95E": "#90A95E",
                 "#ACBA6C": "#ACBA6C", "#B0CED8": "#B0CED8", "#C9D18F": "#C9D18F", "#5C7948": "#5C7948",
                 "#8DAD91": "#8DAD91", "#426989": "#426989", "#C8603F": "#C8603F", "#1B3249": MARINO},
         lineas=("#FEF9ED", "#1B3249", "#426989"), minimo=9.0, tolerancia=0.5,

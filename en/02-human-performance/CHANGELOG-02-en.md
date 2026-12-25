@@ -27,7 +27,7 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ### Layout and production
 
-* **All chapters, figures** — the book's 15 figures have a new style, with a cream background and
+* **All chapters, figures** — the book's 15 figures have a new style, with a white background and
   flat drawing. They are vector drawings, so they stay sharp at any size and weigh less. Each one
   carries alternative text describing it for screen reader users.
 

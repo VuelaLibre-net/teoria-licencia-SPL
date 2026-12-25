@@ -28,7 +28,7 @@ was translated from (`origen-commit`). Terminology follows `en/terminologia.yml`
 
 ### Layout and production
 
-* **All chapters with figures** — all 10 figures have a new style, with a cream background and flat
+* **All chapters with figures** — all 10 figures have a new style, with a white background and flat
   drawing. They are vector drawings, so they stay sharp at any size and weigh less.
 * **cap01, two-seater limits** — the labels are inside the graph, which is printed wider.
 * **cap01, loading envelope, and cap05, the three points** — labels crossed by a line have moved.

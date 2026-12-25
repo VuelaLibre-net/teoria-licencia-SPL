@@ -69,7 +69,7 @@ presenta esta técnica; en el Glosario, la entrada «Error deliberado».
 
 ### Maqueta y producción
 
-* **cap01, cap02, cap04, cap05 y cap06** — 11 figuras estrenan estilo, con fondo crema y dibujo plano.
+* **cap01, cap02, cap04, cap05 y cap06** — 11 figuras estrenan estilo, con fondo blanco y dibujo plano.
   Son vectoriales, así que se ven nítidas a cualquier tamaño, y en conjunto pesan menos de la mitad.
   La carta de ENAIRE y las fotos del GNSS y de la torre no cambian.
 

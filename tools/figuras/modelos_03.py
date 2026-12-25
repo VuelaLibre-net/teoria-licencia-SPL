@@ -18,11 +18,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from estilo import CREMA, MARINO, NARANJA
+from estilo import HOJA, MARINO, NARANJA
 from vectoriza import calca_modelos, disco, rect
 
 F = "#F8F4EC"
-FONDO = {F: CREMA}
+FONDO = {F: HOJA}
 FG = "#F4F3EE"
 BLANCO = "#FFFFFF"
 HUECO = "#FF00FF"      # color que no está en ningún modelo
@@ -43,7 +43,7 @@ CRESTAS_DE_NOCHE = [
 # nombre: (comienzo del archivo del modelo, opciones de `vectoriza`)
 MODELOS = {
     "03-cap02-brisa-de-dia": ("ac3defa7", dict(
-        paleta={FG: CREMA, "#83A799": "#83A799", "#A3BDAA": "#A3BDAA", "#B7CDB7": "#B7CDB7",
+        paleta={FG: HOJA, "#83A799": "#83A799", "#A3BDAA": "#A3BDAA", "#B7CDB7": "#B7CDB7",
                 "#CADBC8": "#CADBC8", "#D4E0E3": "#D4E0E3", "#C3D3DB": "#C3D3DB", "#F3E3A0": "#F3E3A0",
                 "#FAC52C": "#FAC52C", "#E0682A": NARANJA, "#1D7F78": NARANJA, "#17304F": MARINO,
                 "#FFFFFF": BLANCO},
@@ -52,7 +52,7 @@ MODELOS = {
                 (1200, 60, 1290, 113)],
         pintar=[rect(0, 0, 293, 756, FG), rect(0, 420, 1344, 756, FG)])),
     "03-cap02-brisa-de-noche": ("ac3defa7", dict(
-        paleta={FG: CREMA, "#284564": "#284564", "#395573": "#395573", "#4B6987": "#4B6987",
+        paleta={FG: HOJA, "#284564": "#284564", "#395573": "#395573", "#4B6987": "#4B6987",
                 "#5D7B99": "#5D7B99", "#7593B1": "#7593B1", "#AACCE7": "#AACCE7", "#459FE7": "#459FE7",
                 HUECO: "#1F3F64", "#0F2D4B": MARINO},
         lineas=("#0F2D4B",), minimo=12.0, tolerancia=0.5,
@@ -84,7 +84,7 @@ MODELOS = {
                 (872, 385, 906, 561)],
         pintar=[rect(870, 571, 908, 582, "#D9BE99")])),
     "03-cap02-convergencia-topografica": ("33234189", dict(
-        paleta={"#F4F3ED": CREMA, "#99754B": "#99754B", "#AB8157": "#AB8157", "#C99F6F": "#C99F6F",
+        paleta={"#F4F3ED": HOJA, "#99754B": "#99754B", "#AB8157": "#AB8157", "#C99F6F": "#C99F6F",
                 "#B1C5DD": "#B1C5DD", "#1B3363": MARINO},
         lineas=("#1B3363",),
         borrar=[(32, 32, 134, 102), (32, 603, 134, 672), (258, 55, 606, 90), (258, 617, 606, 652)])),
@@ -113,7 +113,7 @@ MODELOS = {
         lineas=("#1B3363", "#E7630F"),
         borrar=[(105, 322, 213, 351)])),
     "03-cap04-onda-montana": ("a9a6eb68", dict(
-        paleta={"#F8F5EC": CREMA, "#D4E2EB": "#D4E2EB", "#B7CDDF": "#B7CDDF", "#D3E2D3": "#D3E2D3",
+        paleta={"#F8F5EC": HOJA, "#D4E2EB": "#D4E2EB", "#B7CDDF": "#B7CDDF", "#D3E2D3": "#D3E2D3",
                 "#B3C9AF": "#B3C9AF", "#826E60": "#826E60", "#A89582": "#A89582", "#695749": "#695749",
                 "#5B7F9B": "#5B7F9B", "#234070": MARINO, "#698B6B": "#698B6B", "#E75D0D": NARANJA,
                 "#604F8D": "#604F8D", "#FFFFFF": BLANCO},
@@ -162,7 +162,7 @@ MODELOS = {
                 (788, 354, 967, 427), (144, 455, 219, 525), (1036, 502, 1218, 533),
                 (341, 645, 552, 711), (636, 648, 873, 721)])),
     "03-cap09-ciclo-tormenta": ("dc0893a7", dict(
-        paleta={"#DBE4EB": CREMA, HUECO: CREMA, "#FFFFFF": "#EEF4F8", "#ABC2D4": "#ABC2D4",
+        paleta={"#DBE4EB": HOJA, HUECO: HOJA, "#FFFFFF": "#EEF4F8", "#ABC2D4": "#ABC2D4",
                 "#93AEC6": "#93AEC6", "#152745": MARINO, "#64809F": "#64809F", "#DB5F13": NARANJA},
         lineas=("#152745", "#64809F", "#DB5F13"),
         pintar=[rect(0, 0, 143, 756, HUECO), rect(1226, 0, 1344, 756, HUECO),
@@ -173,7 +173,7 @@ MODELOS = {
             (640, 262), (770, 200), (720, 300), (750, 330), (800, 260), (850, 330), (720, 380),
             (1000, 80), (1150, 110), (900, 120), (1040, 290))])),
     "03-cap09-flujo-crestas": ("3525a97d", dict(
-        paleta={"#F4F4EF": CREMA, "#335781": "#335781", "#173363": MARINO, "#8DA5B7": "#8DA5B7",
+        paleta={"#F4F4EF": HOJA, "#335781": "#335781", "#173363": MARINO, "#8DA5B7": "#8DA5B7",
                 "#CDDAE5": "#CDDAE5", "#A8BCCD": "#A8BCCD", "#FFFFFF": BLANCO, "#C8642A": NARANJA},
         lineas=("#173363", "#C8642A"),
         borrar=[(24, 22, 84, 82), (24, 375, 84, 435), (24, 808, 84, 868)],
@@ -185,7 +185,7 @@ MODELOS = {
         lineas=("#17305C", "#D8681F"), minimo=12.0,
         pintar=[rect(0, 0, 1344, 138, F), rect(0, 650, 1344, 756, F)])),
     "03-cap04-familias-nubes-perfil": ("4acb3041", dict(
-        paleta={**FONDO, "#E7EFF7": CREMA, "#DAE6EF": CREMA, "#DCECE1": CREMA,
+        paleta={**FONDO, "#E7EFF7": HOJA, "#DAE6EF": HOJA, "#DCECE1": HOJA,
                 "#FFFFFF": "#EEF4F8", "#C7D9E7": "#C7D9E7",
                 "#A9C1D7": "#A9C1D7", "#152D4B": MARINO, "#5F82A5": "#5F82A5"},
         lineas=("#152D4B", "#5F82A5"),

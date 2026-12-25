@@ -49,7 +49,7 @@ vestibular), cap03 (visión de túnel) y cap04 (cianosis).
 
 ### Maqueta y producción
 
-* **Todos los capítulos, figuras** — las 15 figuras del libro estrenan estilo, con fondo crema y
+* **Todos los capítulos, figuras** — las 15 figuras del libro estrenan estilo, con fondo blanco y
   dibujo plano. Son vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos. Cada una
   lleva un texto alternativo que la describe para quien usa lector de pantalla.
 

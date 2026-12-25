@@ -48,11 +48,11 @@ import numpy as np
 from esquemas import BLANCO, disco, lienzo_pixeles, linea, pegar_arte, pegar_pieza, poligono
 from esquemas import rotulo as rotulo_comun
 from estilo import (
-    ACERO, ANCHO_PULGADAS, CREMA, MARINO, NARANJA, NARANJA_TEXTO, TEXTO, VERDE_AZULADO,
+    ACERO, ANCHO_PULGADAS, HOJA, MARINO, NARANJA, NARANJA_TEXTO, TEXTO, VERDE_AZULADO,
     guardar_svg, usar_estilo,
 )
 
-FONDO = CREMA
+FONDO = HOJA
 ESTRUCTURA = MARINO
 CUERPO, MENOR = 11, 9.5
 AZUL = "#2767A8"

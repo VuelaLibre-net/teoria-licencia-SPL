@@ -48,14 +48,14 @@ import matplotlib.patches as mpatches
 import matplotlib.pyplot as plt
 import numpy as np
 
-from esquemas import BLANCO, disco, lienzo_pixeles, linea, pegar_arte, pegar_pieza, poligono
+from esquemas import BLANCO, disco, filete, lienzo_pixeles, linea, pegar_arte, pegar_pieza, poligono
 from esquemas import rotulo as rotulo_comun
 from estilo import (
-    ACERO, ANCHO_PULGADAS, CREMA, MARINO, NARANJA, NARANJA_TEXTO, TEXTO, VERDE_AZULADO,
+    ACERO, ANCHO_PULGADAS, HOJA, MARINO, NARANJA, NARANJA_TEXTO, TEXTO, VERDE_AZULADO,
     guardar_svg, usar_estilo,
 )
 
-FONDO = CREMA
+FONDO = HOJA
 ESTRUCTURA = MARINO
 MENOR = 9.5
 AZUL = "#1F59A3"
@@ -227,6 +227,7 @@ def gancho():
     n = "08-cap01-planeador"
     fig, ax = lienzo_pixeles((2, 2, 1278, 784))
     pegar_arte(ax, "08-cap01-gancho")
+    filete(ax, 2, 2, 1278, 784, ANCHOS[n])
     return guarda(fig, n)
 
 
@@ -263,6 +264,7 @@ def aerofreno():
     pegar_arte(ax, "08-cap05-aerofreno")
     for a, b in (((427, 280), (437, 341)), ((442, 281), (452, 343)), ((938, 311), (941, 378)), ((954, 312), (957, 380))):
         linea(ax, [a, b], MARINO, .7, 3)
+    filete(ax, 3, 60, 1373, 729)
     return guarda(fig, n)
 
 
@@ -293,6 +295,7 @@ def compensador():
     n = "08-cap05-8-5-3-2-el-compensador-trim-tab-en-ingle"
     fig, ax = lienzo_pixeles((3, 3, 1149, 861))
     pegar_arte(ax, "08-cap05-compensador")
+    filete(ax, 3, 3, 1149, 861, ANCHOS[n])
     linea(ax, [(638, 446.6), (759, 513.8)], MARINO, 1.7, 3)
     a, b, c, d = (np.array(p, float) for p in ((707, 655), (862, 590), (883, 692), (727, 760)))
     for u, v, color in ((0, .25, "#C8102E"), (.25, .75, "#F1B60F"), (.75, 1, "#C8102E")):
@@ -375,6 +378,7 @@ def variometro():
     n = "08-cap06-un-sistema-de-variometro-de-energia-tota"
     fig, ax = lienzo_pixeles((2, 4, 1406, 700))
     pegar_arte(ax, "08-cap06-variometro")
+    filete(ax, 2, 4, 1406, 700)
     f = dict(lw=1.4, punta=6.5, halo=FONDO)
     k = dict(radio=2)
     caja_rotulo(ax, 14, 104, 184, 154, t("Tubo pitot", "Pitot tube"), **k)
@@ -425,28 +429,28 @@ def _flarm(ax, x0, y0, x1, y1, detalle):
     """Visor de tráfico: luces de estado, rosa de ocho rumbos y «encima/debajo»."""
     e = (x1 - x0) / 489
     q = lambda x, y: (x0 + (x - 640) * e, y0 + (y - 82) * e)
-    luz = lambda x, y, color, r=11: disco(ax, *q(x, y), r * e, color, CREMA, 1.2 if detalle else 0, 7)
+    luz = lambda x, y, color, r=11: disco(ax, *q(x, y), r * e, color, HOJA, 1.2 if detalle else 0, 7)
     caja(ax, x0, y0, x1, y1, MARINO, MARINO, 1.2, 6, 14 * e)
     if detalle:
-        caja(ax, *q(647, 89), *q(1121, 377), MARINO, CREMA, 1.2, 6.1, 10)
+        caja(ax, *q(647, 89), *q(1121, 377), MARINO, HOJA, 1.2, 6.1, 10)
     verde, rojo = "#2BB07C", "#F0402C"
     for k in range(8):
         a = k * 45 - 45
         x, y = 1006 + 88 * sin(radians(a)), 230 - 100 * cos(radians(a))
         dentro = (1006 + 42 * sin(radians(a)), 230 - 46 * cos(radians(a)))
-        linea(ax, [q(*dentro), q(x, y)], CREMA, 1.2 if detalle else .5, 6.5)
-        luz(x, y, rojo if k == 0 else CREMA, 13 if k == 0 else 11)
+        linea(ax, [q(*dentro), q(x, y)], HOJA, 1.2 if detalle else .5, 6.5)
+        luz(x, y, rojo if k == 0 else HOJA, 13 if k == 0 else 11)
     for y in (210, 250, 290, 330):
         luz(677, y, verde)
-    luz(900, 117, CREMA)
+    luz(900, 117, HOJA)
     luz(908, 352, rojo, 13)
     silueta = [(1006, 176), (999, 188), (997, 216), (944, 222), (944, 233), (998, 238), (1001, 282), (988, 288),
                (988, 296), (1024, 296), (1024, 288), (1011, 282), (1014, 238), (1068, 233), (1068, 222), (1015, 216),
                (1013, 188)]
-    poligono(ax, [q(*p) for p in silueta], MARINO if detalle else CREMA, 6.8, CREMA, 1.3 if detalle else 0)
-    caja(ax, *q(782, 203), *q(868, 295), MARINO, CREMA, 1.2 if detalle else .5, 6.3, 7 * e)
+    poligono(ax, [q(*p) for p in silueta], MARINO if detalle else HOJA, 6.8, HOJA, 1.3 if detalle else 0)
+    caja(ax, *q(782, 203), *q(868, 295), MARINO, HOJA, 1.2 if detalle else .5, 6.3, 7 * e)
     if detalle:
-        k = dict(color=CREMA, zorder=8)
+        k = dict(color=HOJA, zorder=8)
         negrita(ax, 664, 141, "FLARM", 170, ha="left", **{**k, "fontsize": 15})
         for y, texto in ((210, "RX"), (250, "TX"), (290, "GPS"), (330, "Power")):
             rotulo(ax, 699, y, texto, 80, ha="left", **k)
@@ -459,14 +463,14 @@ def flarm():
     n = "08-cap06-4-2-ver-y-evitar"
     fig, ax = lienzo_pixeles((4, 74, 1136, 792))
     pegar_arte(ax, "08-cap06-flarm")
-    pegar_pieza(ax, "08-cap06-veleros", (88, 284, 146, 314), (117, 299), 1.3, relleno=CREMA)
-    pegar_pieza(ax, "08-cap06-veleros", (822, 568, 926, 610), (877, 588), 1.2, relleno=CREMA)
+    pegar_pieza(ax, "08-cap06-veleros", (88, 284, 146, 314), (117, 299), 1.3, relleno=HOJA)
+    pegar_pieza(ax, "08-cap06-veleros", (822, 568, 926, 610), (877, 588), 1.2, relleno=HOJA)
     # El lanilla de la cúpula.
     linea(ax, [(237, 100), (262, 122), (300, 160), (345, 207)], MARINO, 2.2, 3)
-    linea(ax, [(237, 100), (262, 122), (300, 160), (345, 207)], CREMA, 1.0, 3.1)
+    linea(ax, [(237, 100), (262, 122), (300, 160), (345, 207)], HOJA, 1.0, 3.1)
     reloj(ax, 268, 470, 36, 270, (0, 45, 90, 135, 180, 225, 270, 315))
     for lado in (-1, 1):
-        poligono(ax, [(268 + lado * 5, 480), (268 + lado * 24, 477), (268 + lado * 23, 488), (268 + lado * 5, 491)], CREMA, 4)
+        poligono(ax, [(268 + lado * 5, 480), (268 + lado * 24, 477), (268 + lado * 23, 488), (268 + lado * 5, 491)], HOJA, 4)
     reloj(ax, 380, 498, 50, 292)
     corona(ax, 380, 498, 45, 49, 268, 312, "#2BB07C", 3.4)
     corona(ax, 380, 498, 45, 49, 222, 268, "#ECA034", 3.4)
@@ -635,6 +639,7 @@ def motor():
     n = "08-cap10-motor-retractil"
     fig, ax = lienzo_pixeles((3, 3, 1789, 569))
     pegar_arte(ax, "08-cap10-motor")
+    filete(ax, 3, 3, 1789, 569)
     return guarda(fig, n)
 
 
@@ -735,9 +740,9 @@ def mensajero():
     poligono(ax, [(938, 413), (961, 403), (953, 423), (949, 415)], BLANCO, 5)
     rotulo(ax, 672, 464, seguimiento, 200, fontweight="bold", **iz)
     ruta = [(673, 597), (697, 591), (720, 578), (745, 567), (780, 570), (806, 562), (827, 551), (850, 547), (873, 541), (896, 527)]
-    linea(ax, ruta, "#456B85", 2.2, 4, halo=CREMA)
+    linea(ax, ruta, "#456B85", 2.2, 4, halo=HOJA)
     for i, r in ((0, 8), (2, 5), (4, 5), (6, 5), (8, 5)):
-        disco(ax, *ruta[i], r, "#456B85", CREMA, 1.1, 4.2)
+        disco(ax, *ruta[i], r, "#456B85", HOJA, 1.1, 4.2)
     rotulo(ax, 666, 657, t("Seguimiento activo", "Tracking active"), 270, fontweight="bold", **iz)
     rotulo(ax, 786, 725, "S.O.S.", 150, ha="left", color=BLANCO, fontweight="bold", fontsize=cuerpo(n, 13))
     rotulo(ax, 800, 757, t("Enviar alerta de emergencia", "Send emergency alert"), 336, color=BLANCO, **k)

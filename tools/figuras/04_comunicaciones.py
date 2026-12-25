@@ -37,14 +37,14 @@ from matplotlib.font_manager import FontProperties
 from matplotlib.path import Path as Trazado
 from matplotlib.textpath import TextPath
 
-from esquemas import BLANCO, disco, lienzo_pixeles, linea, pegar_arte, poligono
+from esquemas import BLANCO, disco, filete, lienzo_pixeles, linea, pegar_arte, poligono
 from esquemas import rotulo as rotulo_comun
 from estilo import (
-    ANCHO_PULGADAS, CREMA, MARINO, NARANJA, NARANJA_TEXTO, TEXTO, VERDE_AZULADO,
+    ANCHO_PULGADAS, HOJA, MARINO, NARANJA, NARANJA_TEXTO, TEXTO, VERDE_AZULADO,
     guardar_svg, usar_estilo,
 )
 
-FONDO = CREMA
+FONDO = HOJA
 ESTRUCTURA = MARINO
 CUERPO, MENOR = 11, 9.5
 AZUL = "#2767A8"
@@ -152,6 +152,7 @@ def disciplina_radio():
     """
     fig, ax = lienzo_pixeles((0, 0, 1152, 864))
     pegar_arte(ax, "04-cap01-disciplina-radio")
+    filete(ax, 9, 70, 1139, 853, tapa=9)
     x = 576
     medio = rotulo(ax, x, 36, t("Uso correcto del micrófono y del PTT", "Using the microphone and the PTT"),
                    820, fontsize=CUERPO + 7, fontweight="bold", color=ESTRUCTURA)
@@ -267,8 +268,9 @@ def frecuencia_correcta():
     Pista 27 con viento de 260°: el remolque despega hacia el oeste (izquierda), el
     viento en cola izquierda va hacia el este por el lado sur y la manga apunta al este.
     """
-    fig, ax = lienzo_pixeles((0, 66, 1152, 884))
+    fig, ax = lienzo_pixeles((0, 58, 1152, 894))
     pegar_arte(ax, "04-cap02-frecuencia-correcta")
+    filete(ax, 0, 58, 1152, 894)
     _pista(ax)
     for a, b in ((232, 303), (472, 534), (806, 880), (1054, 1152)):     # horizonte
         linea(ax, [(a, 313), (b, 313)], "#A6B8C5", 1.2, .5)

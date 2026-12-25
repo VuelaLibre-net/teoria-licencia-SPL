@@ -25,9 +25,10 @@ does not change.
 
 ### Layout and production
 
-* **All chapters** — 11 figures have a new style, with a cream background and flat drawing. They are
+* **All chapters** — 11 figures have a new style, with a white background and flat drawing. They are
   vector drawings, so they stay sharp at any size and weigh less. Each one carries alternative text
   describing it for screen reader users. The ENAIRE reporting points chart is unchanged.
+* **cap01, microphone and PTT, and cap02, correct frequency** — a thin grey frame surrounds the scene.
 * **cap01, microphone and PTT** — the dials have no figures and the radio has lost its garbled labels.
   TX lit is orange, as in cap03.
 * **cap06, emergency call** — same order, with step 3, “What”, highlighted.

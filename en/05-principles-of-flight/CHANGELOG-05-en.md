@@ -33,7 +33,7 @@ change.
 
 * **Bibliography** — added the BGA *Instructor Manual*, 5th edition, with its chapter on spins and
   spiral dives, and the BGA note on full spin recovery. The Spanish edition already listed them.
-* **All chapters** — the 16 figures have a new style, with a cream background and flat drawing. They
+* **All chapters** — the 16 figures have a new style, with a white background and flat drawing. They
   are vector drawings, so they stay sharp at any size and weigh less.
 * **cap01, ground effect** — the registration, the sailplane model and “air cushioning”, a term the book
   does not use, are gone.

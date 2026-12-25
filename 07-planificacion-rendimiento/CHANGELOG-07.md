@@ -59,7 +59,7 @@ alcance (cap05). El texto de los capítulos no cambia.
 
 ### Maqueta y producción
 
-* **Todos los capítulos con figuras** — las 10 figuras estrenan estilo, con fondo crema y dibujo plano.
+* **Todos los capítulos con figuras** — las 10 figuras estrenan estilo, con fondo blanco y dibujo plano.
   Son vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos.
 * **cap01, límites del biplaza** — los rótulos van dentro de la gráfica y se imprime más ancha.
 * **cap01, envolvente, y cap05, los tres puntos** — se recolocan los rótulos que cruzaba una línea.

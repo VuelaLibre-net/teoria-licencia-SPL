@@ -15,11 +15,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from estilo import ACERO, CREMA, MARINO, NARANJA, VERDE_AZULADO
+from estilo import ACERO, HOJA, MARINO, NARANJA, VERDE_AZULADO
 from vectoriza import calca_modelos, disco, rect
 
-FONDO = {"#F8F4EC": CREMA}
-FONDO_GRIS = {"#F5F4EF": CREMA}
+FONDO = {"#F8F4EC": HOJA}
+FONDO_GRIS = {"#F5F4EF": HOJA}
 BLANCO = "#FFFFFF"
 
 
@@ -33,7 +33,7 @@ def marco(x0, y0, x1, y1, color="#F5F3EF", dentro=11, fuera=3):
 # nombre: (comienzo del archivo del modelo, opciones de `vectoriza`)
 MODELOS = {
     "02-cap01-modelo-shell": ("2cb846ca", dict(
-        paleta={"#F5F3EF": CREMA, "#CED9E4": "#CFDCE6", "#CADBCE": "#CADBCE", "#B6C7D7": "#B7C9DB",
+        paleta={"#F5F3EF": HOJA, "#CED9E4": "#CFDCE6", "#CADBCE": "#CADBCE", "#B6C7D7": "#B7C9DB",
                 "#F0E3D2": "#F3E2CF", "#19315E": MARINO, "#E07020": NARANJA},
         lineas=("#19315E", "#E07020"),
         borrar=[(340, 5, 810, 70), (565, 68, 588, 116), (150, 435, 228, 460), (925, 435, 1005, 460),
@@ -70,7 +70,7 @@ MODELOS = {
                 ([(312, 735), (338, 735), (338, 770), (292, 770)], "#CAE4CE"),
                 ([(640, 180), (733, 181), (740, 200), (730, 226), (620, 230), (620, 212)], "#E95F03")])),
     "02-cap02-imsafe": ("bc52beea", dict(
-        paleta={"#F9F5ED": CREMA, "#FEFFFE": BLANCO, "#173460": MARINO, "#D0DADC": "#D0DADC",
+        paleta={"#F9F5ED": HOJA, "#FEFFFE": BLANCO, "#173460": MARINO, "#D0DADC": "#D0DADC",
                 "#2D5D80": "#2D5D80", "#1D446D": "#23507A", "#E65E0E": NARANJA, "#F6A030": "#F6A030",
                 "#6B8998": "#6B8998", "#466375": "#466375", "#227E6C": VERDE_AZULADO,
                 "#3B4E5B": "#2A3848", "#112843": MARINO, "#739EB8": "#739EB8", "#FCCCA7": "#FCCCA7"},
@@ -82,7 +82,7 @@ MODELOS = {
                 (322, 510, 618, 570), (322, 624, 618, 684), (322, 728, 618, 812),
                 (795, 690, 1125, 806), (625, 238, 636, 362)])),
     "02-cap02-escaneo-visual": ("209734e2", dict(
-        paleta={"#F5F3EF": CREMA, "#A6CCAA": "#A6CCAA", "#79B197": "#79B197",
+        paleta={"#F5F3EF": HOJA, "#A6CCAA": "#A6CCAA", "#79B197": "#79B197",
                 "#EE8C4A": "#EE8C4A", "#8ABB9F": "#8ABB9F", "#609E84": "#609E84", "#17305C": MARINO,
                 "#88A2B9": "#88A2B9", "#267A6A": VERDE_AZULADO, "#DF6016": NARANJA},
         lineas=("#F5F3EF", "#17305C", "#DF6016"),
@@ -93,12 +93,12 @@ MODELOS = {
                 disco(x, y, 23, c) for x, y, c in ((195, 567, "#609E84"), (195, 409, "#79B197"),
                 (367, 300, "#8ABB9F"), (539, 409, "#A6CCAA"), (539, 567, "#EE8C4A"))])),
     "02-cap02-ilusiones-opticas": ("91ef286d", dict(
-        paleta={"#F8F4EB": CREMA, "#FEFFFE": BLANCO, "#D4E1E8": "#D4E1E8", "#1A305A": MARINO,
+        paleta={"#F8F4EB": HOJA, "#FEFFFE": BLANCO, "#D4E1E8": "#D4E1E8", "#1A305A": MARINO,
                 "#E75F09": NARANJA, "#A8431A": "#C4500A"},
         lineas=("#E75F09", "#1A305A"),
         borrar=[(848, 222, 996, 312), (955, 370, 1312, 728)])),
     "02-cap02-cinetosis-fijacion": ("a5398941", dict(
-        paleta={"#F8F4EB": CREMA, "#DCE8EF": "#DCE8EF", "#3E5063": "#3E5063", "#5A4133": "#5A4133",
+        paleta={"#F8F4EB": HOJA, "#DCE8EF": "#DCE8EF", "#3E5063": "#3E5063", "#5A4133": "#5A4133",
                 "#396895": "#396895", "#EC5C09": NARANJA, "#1B796F": VERDE_AZULADO,
                 "#8B96A0": "#8B96A0", "#B0CB99": "#B0CB99", "#FCBD93": "#FCBD93", "#ACCEE4": "#A9CBE2",
                 "#205186": "#205186", "#293848": "#293848", "#DBD78F": "#DBD78F", "#C2DCEE": "#C2DCEE",
@@ -111,7 +111,7 @@ MODELOS = {
                 rect(989, 125, 1042, 200, "#F8F4EB"), rect(125, 112, 345, 166, "#1B796F"),
                 rect(1132, 212, 1276, 264, "#EC5C09")])),
     "02-cap02-curva-estres": ("a4ba9d0e", dict(
-        paleta={**FONDO, "#FAE5CD": CREMA, "#D3E0EA": CREMA, "#D1E9DC": CREMA, "#17305F": MARINO,
+        paleta={**FONDO, "#FAE5CD": HOJA, "#D3E0EA": HOJA, "#D1E9DC": HOJA, "#17305F": MARINO,
                 "#E45D05": NARANJA, "#5BA58C": "#5BA58C"},
         lineas=("#17305F", "#E45D05"),
         pintar=[rect(0, 0, 1344, 228, "#F8F4EC"), rect(0, 0, 235, 756, "#F8F4EC"),
@@ -133,7 +133,7 @@ MODELOS = {
                 disco(938, 447, 98, BLANCO, 493), disco(755, 682, 97, BLANCO, 727),
                 disco(391, 682, 96, BLANCO, 721), disco(210, 446, 98, BLANCO, 490)])),
     "02-cap03-vision-tunel": ("8ce13496", dict(
-        paleta={"#F6F4F0": CREMA, "#DDE6EC": "#DDE6EC", "#B6C9D7": "#B6C9D7", "#C7D4DD": "#C7D4DD",
+        paleta={"#F6F4F0": HOJA, "#DDE6EC": "#DDE6EC", "#B6C9D7": "#B6C9D7", "#C7D4DD": "#C7D4DD",
                 "#97ADC0": "#97ADC0", "#6F89A1": "#6884A0", "#607E98": "#6884A0",
                 "#3F6385": "#3F6385", "#618BAE": "#618BAE", "#152F58": "#3F6385", "#1E7A72": VERDE_AZULADO,
                 "#1D2D3D": "#1D2D3D"},
@@ -151,7 +151,7 @@ MODELOS = {
         lineas=("#183160", "#152131", "#A06848"),
         borrar=[(365, 15, 800, 125), (582, 170, 784, 288), (40, 322, 236, 440), (0, 762, 1152, 850)])),
     "02-cap04-pulsioximetro": ("81a94443", dict(
-        paleta={"#F6F2EB": CREMA, "#F7C2A0": "#F7C2A0", "#2C589A": "#2C589A", "#D3DCE6": "#D3DCE6",
+        paleta={"#F6F2EB": HOJA, "#F7C2A0": "#F7C2A0", "#2C589A": "#2C589A", "#D3DCE6": "#D3DCE6",
                 "#214581": "#214581", "#EDAD8A": "#EDAD8A", "#1E7C79": VERDE_AZULADO,
                 "#7E91AA": "#7E91AA", "#162C4A": MARINO, "#173161": MARINO, "#4872B3": "#4872B3",
                 "#B57058": "#B57058", "#E85E0A": NARANJA},

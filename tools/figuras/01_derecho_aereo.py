@@ -41,13 +41,13 @@ from matplotlib.transforms import Affine2D
 import piezas
 from esquemas import BLANCO, caja, codo, cota, fijar_cuerpos, flecha, lienzo_cajas, rotulo
 from estilo import (
-    ACERO, AZUL_CLARO, AZUL_PALIDO, CREMA, MARINO,
+    ACERO, AZUL_CLARO, AZUL_PALIDO, HOJA, MARINO,
     NARANJA, NARANJA_TEXTO, PIZARRA, RESISTENCIA, TEXTO,
     VERDE_AZULADO, guardar_svg, lienzo, usar_estilo,
 )
 
-# Este libro usa el tema pictográfico: crema de fondo y navy en la estructura.
-FONDO = CREMA
+# Este libro usa el tema pictográfico: fondo blanco y navy en la estructura.
+FONDO = HOJA
 ESTRUCTURA = MARINO
 FAMILIA = "Roboto Condensed"
 CUERPO, MENOR = 10.5, 9.5   # la letra es estrecha: cabe algo más de cuerpo que con Libertinus Sans
@@ -1184,7 +1184,7 @@ CLASES = {
     "C": ("#24569E", "#C5DCEB", "#8DB4D2"),
     "D": ("#8A5300", "#F8DDA8", "#DDAE57"),
     "E": ("#5B4590", "#DCD5EA", "#B5A8D2"),
-    "G": ("#157B6F", "#F7F3EB", "#D5E7E1"),
+    "G": ("#157B6F", HOJA, "#D5E7E1"),
 }
 
 
@@ -1281,9 +1281,9 @@ def clases_espacio_aereo():
     ax.plot([cx - 3.4, cx + 3.1], [suelo + 2.05] * 2, color="white", lw=0.8,
             ls=(0, (3, 2)), zorder=2.3)
     pol([(cx - 3.0, suelo + 3.1), (cx + 0.6, suelo + 3.1), (cx + 0.6, suelo + 5.0),
-         (cx - 3.0, suelo + 5.0)], CREMA, 2.4, lw=0.7)
+         (cx - 3.0, suelo + 5.0)], HOJA, 2.4, lw=0.7)
     pol([(cx + 1.5, suelo + 3.1), (cx + 2.7, suelo + 3.1), (cx + 2.7, suelo + 7.2),
-         (cx + 1.5, suelo + 7.2)], CREMA, 2.4, lw=0.7)
+         (cx + 1.5, suelo + 7.2)], HOJA, 2.4, lw=0.7)
     pol([(cx + 1.0, suelo + 7.2), (cx + 3.2, suelo + 7.2), (cx + 3.7, suelo + 8.9),
          (cx + 0.5, suelo + 8.9)], ACERO, 2.5, lw=0.7)
     titulo(cx - rx + 0.7, suelo + 13.2, "D", "CTR", 2 * rx - 1)
