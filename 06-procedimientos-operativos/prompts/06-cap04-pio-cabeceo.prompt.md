@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 06-cap04-pio-cabeceo.png
+figura: 06-cap04-pio-cabeceo.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-25'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "texto de cap04-circuitos-y-aterrizaje.qmd, «Oscilaciones inducidas por el piloto (*PIO*) en cabeceo»"
     licencia: "texto propio"
@@ -17,29 +17,46 @@ restricciones:
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/06_procedimientos.py
 ---
 
 # 06-cap04-pio-cabeceo
 
 **Qué enseña.** Cómo las correcciones de profundidad desfasadas amplifican la oscilación en la recogida y la toma, y cómo se corta. Texto en `cap04-circuitos-y-aterrizaje.qmd`, «Oscilaciones inducidas por el piloto (*PIO*) en cabeceo».
 
-**Estado.** Marcada con `.corregir` el 14 de diciembre de 2026 (auditoría dic. 2026, PED-01, hallazgo medio). Pendiente de rehacer en el lote de ilustraciones.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Se quitan el título y el texto
+inferior, que repetían el pie. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/06-cap04-pio-cabeceo.svg` y lo produce
+`tools/figuras/modelos_06.py`. Los textos, las trayectorias, las cotas y lo que tiene que ser exacto
+los pone `pio_cabeceo()`, en `tools/figuras/06_procedimientos.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/06_procedimientos.py [--lang en] 06-cap04-pio-cabeceo
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 La figura actual entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada.
 
-## Qué falla en la figura actual
+## Qué fallaba antes de diciembre de 2026
 
 * Ilustra el PIO en un despegue prematuro; el capítulo lo trata sobre todo en la recogida y la toma.
 * El título de la lámina, en mayúsculas, queda oculto o recortado en el PDF y su texto repite el párrafo.
 
-## Cómo rehacerla
+## Cómo se pidió rehacerla
 
 Perfil de una recogida con la trayectoria del planeador ondulando sobre la pista con amplitud creciente, y una segunda trayectoria que se estabiliza al congelar la palanca. Sin bloque de texto.
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -63,7 +80,7 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 Labels «Out-of-phase corrections: the oscillation grows», «Stick frozen: the oscillation dies out», «runway».
 

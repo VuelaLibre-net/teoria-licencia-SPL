@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 06-cap07-lastre-asimetrico.png
+figura: 06-cap07-lastre-asimetrico.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-25'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "texto de cap07-procedimientos-de-emergencia.qmd, «Vaciado asimétrico del lastre de agua»"
     licencia: "texto propio"
@@ -18,29 +18,48 @@ restricciones:
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/06_procedimientos.py
 ---
 
 # 06-cap07-lastre-asimetrico
 
 **Qué enseña.** Si un ala retiene el agua, cae; se nivela con palanca y pedal sostenidos hacia el ala ligera. Texto en `cap07-procedimientos-de-emergencia.qmd`, «Vaciado asimétrico del lastre de agua».
 
-**Estado.** Marcada con `.corregir` el 14 de diciembre de 2026 (auditoría dic. 2026, TEC-08, hallazgo alto). Pendiente de rehacer en el lote de ilustraciones.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Se rotula «Vista desde atrás»,
+para que palanca y pedal se lean hacia el lado de la flecha. Se quita el título, que repetía el pie.
+Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/06-cap07-lastre-asimetrico.svg` y lo
+produce `tools/figuras/modelos_06.py`. Los textos, las trayectorias, las cotas y lo que tiene que
+ser exacto los pone `lastre_asimetrico()`, en `tools/figuras/06_procedimientos.py`, con matplotlib
+3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/06_procedimientos.py [--lang en] 06-cap07-lastre-asimetrico
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 La figura actual entró en la migración a Quarto del 15 de julio de 2026 sin procedencia documentada.
 
-## Qué falla en la figura actual
+## Qué fallaba antes de diciembre de 2026
 
 * El ala con agua retenida, la que cae según el rótulo, aparece levantada.
 * El alerón señalado en el ala ligera está bajado, que es la deflexión contraria a la corrección.
 
-## Cómo rehacerla
+## Cómo se pidió rehacerla
 
 Conservar el planeador, el título y la leyenda inferior. Invertir la inclinación para que el ala cargada quede abajo y dibujar los dos alerones: el del ala cargada hacia abajo y el del ala ligera hacia arriba.
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL, a partir de la imagen adjunta.
@@ -64,7 +83,7 @@ referencias a archivos. Deja espacio suficiente para que las etiquetas se lean a
 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 Labels «ASYMMETRIC WATER BALLAST DUMPING», «Wing still holding water: heavier, drops», «aileron down», «aileron up», «Stick and rudder held towards the light wing», «View from behind», «Approach +15-20 km/h · gentle turns towards the light wing · wings level at touchdown».
 

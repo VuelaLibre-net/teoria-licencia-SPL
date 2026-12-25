@@ -1,6 +1,6 @@
 ---
 origen: 06-procedimientos-operativos/cap01-requisitos-generales.qmd
-origen-commit: a1c20cb
+origen-commit: eb5f9bf
 ---
 
 # General requirements
@@ -150,7 +150,7 @@ Moving the sailplane on the ground needs a clear team protocol:
 
 Before the first take-off of the day, the pilot-in-command must walk 360 degrees round the aircraft, following a logical order (@fig-06-cap01-inspeccion-prevuelo) and using the official checklist in its AFM, such as the ASK 21 one in @fig-06-cap01-checklist-prevuelo:
 
-![Example of a detailed pre-flight inspection of an ASK 21, walking round anticlockwise](imagenes/06-cap01-prevuelo.jpg){#fig-06-cap01-inspeccion-prevuelo fig-alt="Plan view of an ASK 21 with the pre-flight inspection route drawn round it as a dashed line. Seven numbered points mark the stops: the nose and cockpit, the right wing, the rear fuselage, the tail, the tailplane, the fuselage again and the left wing."}
+![Example of a detailed pre-flight inspection of an ASK 21, walking round anticlockwise](imagenes/06-cap01-prevuelo.svg){#fig-06-cap01-inspeccion-prevuelo width="50%" fig-alt="Plan view of a sailplane, nose to the left, with the pre-flight inspection route round it as a dashed line with arrows, running anticlockwise. Seven numbered points mark the stops: the nose and cockpit, the left wing, the rear fuselage, the tail, the tailplane, the fuselage again and the right wing." fig-align="center"}
 
 ![Example of the daily inspection checklist from the flight manual of an ASK 21 (and remember: use the official checklists for your own aircraft)](imagenes/checklist-prevuelo.png){#fig-06-cap01-checklist-prevuelo fig-alt="Page of the ASK 21 flight manual with the daily inspection checklist, in Spanish: cockpit and main pins, aileron and airbrake connections, controls, tyre pressure, tow hook, wing surfaces, fuselage, tailplane, tail skid, pitot tube and static ports."}
 

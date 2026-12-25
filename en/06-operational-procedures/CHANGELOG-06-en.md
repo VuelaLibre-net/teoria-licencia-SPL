@@ -13,10 +13,34 @@ file it was translated from (`origen-commit`). Terminology follows `en/terminolo
 
 ## [In progress]
 
-**What to reread:** nothing; the bibliography gains five entries and the text does not change.
+**What to reread:** six figures: boxing the wake (cap02), thermal centring and the mountain wave
+(cap03), the airbrakes (cap04), the 7 S (cap05) and the crosswind landing (cap06). The text of the
+chapters does not change.
+
+### Figures
+
+* **cap02, boxing the wake** — the low tow position (B) is below the wake; the figure drew the sailplane
+  inside it. The route has arrows showing the direction given in the text.
+* **cap03, thermal centring** — the new circle is centred on the core.
+* **cap03, mountain wave** — a green relief that looked like terrain below the rotors is gone.
+* **cap04, airbrakes** — the three paths end at the same touchdown point. A note says that the angles
+  are exaggerated.
+* **cap05, the 7 S** — the surroundings icon shows the 1:10 rule: from the top of a 10 m tree, 100 m of
+  field are used up.
+* **cap06, crosswind landing** — at 110 km/h airspeed with 19 km/h of wind, the ground speed is
+  **93 km/h** with the wind at 30° (it said 94). At 90°, the correction is about **10°** and the speed
+  **108 km/h** (it said 9.5° and 109).
 
 ### Layout and production
 
+* **All chapters** — 16 figures have a new style, with a cream background and flat drawing. They are
+  vector drawings, so they stay sharp at any size and weigh less. The photo of the weak links, the
+  ASK 21 inspection checklist and the MacCready ring do not change.
+* **cap01, pre-flight inspection** — the route has arrows. The alternative text mixed up the wings:
+  stop 2 is the left wing and stop 7 the right.
+* **cap02, winch launch phases** — each angle is marked with an arc from the horizontal.
+* **cap06, visual scanning** — shorter labels.
+* **cap07, asymmetric ballast** — labelled “View from behind”.
 * **Bibliography** — added the five sources the Spanish edition already listed: the BGA guide on
   parachuting after a mid-air collision, the SZD-51-1 *Junior* flight manual and the emergency
   parachute manuals (SPEKON RE-5L, RE-5L series 5+ and Softie).

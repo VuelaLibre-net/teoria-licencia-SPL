@@ -23,7 +23,7 @@ Los cuatro tramos estándar son (@fig-06-cap04-circuito-estandar):
 3. **Tramo de base** (*base leg*): Tramo perpendicular a la pista, iniciado cuando el punto de toma queda a unos 45° detrás del ala del piloto. La altura recomendada al inicio de la base es de 150 metros.
 4. **Final** (*final leg*): Tramo alineado con la pista, desde el que se realiza el descenso y la toma. Los aerofrenos se gestionan de forma continua durante este tramo para clavar el punto de toma.
 
-![Estructura del circuito estándar de tráfico para planeador](imagenes/06-cap04-circuito-estandar.jpg){#fig-06-cap04-circuito-estandar fig-alt="Circuito de tráfico de un planeador con giros a la izquierda, en planta y en perspectiva. En planta, cuatro tramos numerados: 1, viento cruzado, con 250 a 300 m de altura al completarlo; 2, viento en cola, a 200–300 m de altura y a 200–400 m de la pista; 3, base, con 150 m al iniciarla; y 4, final, hasta el punto de toma. En el viento en cola, el planeador gira a base cuando el punto de toma queda a 45° por detrás del ala. Las alturas son orientativas, sobre QFE."}
+![Estructura del circuito estándar de tráfico para planeador](imagenes/06-cap04-circuito-estandar.svg){#fig-06-cap04-circuito-estandar width="100%" fig-alt="Circuito de tráfico de un planeador con giros a la izquierda, en planta y en perspectiva. En planta, cuatro tramos numerados: 1, viento cruzado, con 250 a 300 m de altura al completarlo; 2, viento en cola, a 200–300 m de altura y a 200–400 m de la pista; 3, base, con 150 m al iniciarla; y 4, final, hasta el punto de toma. En el viento en cola, el planeador gira a base cuando el punto de toma queda a 45° por detrás del ala. Las alturas son orientativas, sobre QFE."}
 
 ### La lista de comprobación FUSTALL
 
@@ -77,7 +77,7 @@ La forma más fiable de usarlos:
 * **Viraje de base a final:** evita usar los aerofrenos completamente abiertos durante el viraje. Una tasa de descenso elevada combinada con un alabeo pronunciado aumenta la carga alar efectiva y puede acercar peligrosamente el planeador a la velocidad de pérdida.
 * **Toma de tierra:** una vez que el planeador ha tocado, mantén los aerofrenos abiertos para evitar que vuelva a saltar (**balonazo**) y para mejorar la eficacia del freno de rueda.
 
-![Efecto de los aerofrenos en el ángulo de planeo durante el final](imagenes/06-cap04-aerofrenos-angulo.jpg){#fig-06-cap04-aerofrenos-angulo fig-alt="Vista lateral de tres trayectorias de aproximación hacia el mismo punto de toma. La alta, en rojo, exige aerofrenos al 100 %; la central, en negro, es la correcta, con aerofrenos al 50 %; la baja, en azul, se queda con los aerofrenos cerrados."}
+![Efecto de los aerofrenos en el ángulo de planeo durante el final](imagenes/06-cap04-aerofrenos-angulo.svg){#fig-06-cap04-aerofrenos-angulo width="100%" fig-alt="Vista lateral de tres trayectorias de aproximación al mismo punto de toma, con los ángulos exagerados. La alta, en naranja, exige aerofrenos al 100 %; la central, en verde, es la correcta, con aerofrenos al 50 %; la baja, en azul oscuro, se vuela con los aerofrenos cerrados."}
 
 ::: {.callout-note title="Airmanship"}
 Si en el viraje de base a final observas que vas a pasar de largo el punto de toma con los aerofrenos completamente abiertos, no cierres los aerofrenos bruscamente cerca del suelo: el planeador sufrirá un balonazo repentino. En su lugar, si el campo lo permite, prolonga el giro de base o realiza una S suave en final para aumentar la distancia recorrida. Si nada funciona, estás en una situación de campo largo: aterriza y rueda hasta el final de la pista.
@@ -129,7 +129,7 @@ Durante la fase final de aproximación y la toma de tierra, a bajas velocidades,
 
 El mismo ciclo aparece en el despegue cuando el planeador se va al aire antes de tiempo, por ejemplo con el compensador demasiado atrás (@fig-06-cap04-pio-cabeceo). La corrección es la misma: congelar la palanca y dejar que el planeador se estabilice.
 
-![Oscilación inducida por el piloto (PIO): correcciones desfasadas que se amplifican](imagenes/06-cap04-pio-cabeceo.png){#fig-06-cap04-pio-cabeceo fig-alt="Seis siluetas de un planeador de perfil sobre la pista, de la final a la toma: recogida, morro arriba, morro abajo y otra vez morro arriba, cada vez más alto, hasta una toma dura. Debajo, «Oscilación inducida por el piloto (PIO): correcciones desfasadas que se amplifican»."}
+![Oscilación inducida por el piloto (PIO): correcciones desfasadas que se amplifican](imagenes/06-cap04-pio-cabeceo.svg){#fig-06-cap04-pio-cabeceo width="100%" fig-alt="Seis siluetas de un planeador de perfil sobre la pista, de la final a la toma: recogida, morro arriba, morro abajo y otra vez morro arriba, cada vez más alto, hasta una toma dura."}
 
 ::: {.postit}
 **Resumen del capítulo: circuitos y aterrizaje**

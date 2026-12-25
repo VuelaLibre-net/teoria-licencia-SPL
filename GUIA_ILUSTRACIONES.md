@@ -59,7 +59,7 @@ Las convenciones siguientes son fijas:
   la posición de mandos sea relevante para entenderla.
 
 Para rotulación de diagramas se usa Libertinus Sans, salvo en los libros con el
-«Estilo pictográfico» (01 a 05), que llevan Roboto Condensed. Las dos están vendorizadas
+«Estilo pictográfico» (01 a 06), que llevan Roboto Condensed. Las dos están vendorizadas
 en `recursos/fonts/`. El texto debe medir al menos 9 pt **al tamaño final en PDF, es
 decir, después de aplicar el `width` de inserción**: un diagrama insertado al 90 %
 encoge su tipografía en la misma proporción, así que 9 pt en el máster no son 9 pt en
@@ -72,8 +72,8 @@ o no se usa.
 
 ### Estilo pictográfico
 
-Los diagramas de los libros 01 a 05 siguen desde diciembre de 2026 un estilo propio: siluetas
-planas y rellenas sobre fondo crema. Los otros cuatro libros conservan la identidad anterior. Las
+Los diagramas de los libros 01 a 06 siguen desde diciembre de 2026 un estilo propio: siluetas
+planas y rellenas sobre fondo crema. Los otros tres libros conservan la identidad anterior. Las
 convenciones de trayectoria, viento y tamaño mínimo de texto son las mismas.
 
 | Elemento | Color |
@@ -111,6 +111,12 @@ convenciones de trayectoria, viento y tamaño mínimo de texto son las mismas.
 - El libro 05 también, con `modelos_05.py` y `05_principios_vuelo.py`. El perfil alar, las dos
   polares, el factor de carga y el diagrama V-n se dibujan enteros con sus datos. En una polar la
   tangente se calcula, no se traza a ojo, y la curva pasa por los puntos que leen los ejercicios.
+- El libro 06 también, con `modelos_06.py` y `06_procedimientos.py`. Las franjas de altura tras una
+  rotura de cable se dibujan enteras. Un planeador calcado se coloca y se gira con `pegar_pieza()`,
+  de modo que su actitud y su trayectoria formen el ángulo que dice el rótulo. En el viento cruzado,
+  el código calcula la corrección de rumbo y la velocidad sobre el suelo. La foto de los fusibles,
+  la página del manual y el anillo MacCready no se redibujan.
+- Un ángulo o una pendiente exagerados para que se vean se avisan en la figura.
 - Un error se marca con el marco y el número en rojo, no con un aspa que tape el dibujo.
 - Un reloj del panel en el que no caben cifras de 9 pt va sin ellas, sólo con marcas y aguja. La
   pantalla de una radio lleva una frecuencia que esté en el capítulo o el nombre de la dependencia
@@ -143,7 +149,8 @@ Su máster preferido es SVG editable; se exporta PNG solo si SVG no es viable pa
 destino. Usan la identidad gráfica anterior y etiquetas breves.
 
 El SVG se usa desde diciembre de 2026 en 27 figuras del libro 01, en las 15 del libro 02, en 23
-del libro 03, en 11 del libro 04 y en las 16 del libro 05, en las dos ediciones.
+del libro 03, en 11 del libro 04, en las 16 del libro 05 y en 16 del libro 06, en las dos
+ediciones.
 Lo que hay que respetar para que funcione en todos los entregables:
 
 - El texto va convertido a trazados (`svg.fonttype: path`). Typst compone el SVG con
@@ -153,7 +160,8 @@ Lo que hay que respetar para que funcione en todos los entregables:
   que EPUBCheck rechaza, y fija el ancho del lienzo para que el cuerpo del texto no varíe.
 - `tools/epub/optimizar_imagenes.py` y `tools/web/imagenes.py` sólo tratan `.jpg`, `.jpeg` y
   `.png`: el SVG pasa tal cual, sin `srcset`. Por eso **lleva siempre `fig-alt`** en el
-  `.qmd`, además de `width="100%"`.
+  `.qmd`, además de `width="100%"`. Una figura vertical va más estrecha
+  (50 %, 70 % u 80 %), con la letra del script agrandada en la misma proporción.
 - El sitio que publica el paquete web tiene que aceptar SVG: se comprueba antes de publicar.
 
 ### Gráficos cuantitativos
@@ -287,7 +295,7 @@ añade salvo que su composición lo pida; si los lleva, se usa `width` relativo 
 de maqueta.
 
 `fig-alt` funciona en PDF, EPUB y paquete web: lo llevan las figuras SVG de los libros 01
-a 05. Las demás no se reescriben solo para añadirlo.
+a 06. Las demás no se reescriben solo para añadirlo.
 
 ## Prompts, fuentes editables y estados
 
