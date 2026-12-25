@@ -18,7 +18,7 @@ Wind is always named after the direction it comes **from**: a 270° wind, or wes
 
 Air naturally flows from areas of high pressure (anticyclones) towards areas of low pressure (depressions). The push that evens out the pressure is the **Pressure Gradient Force** (PGF). The rule is simple: the bigger the pressure difference over a short distance, the stronger the gradient force. On weather charts this shows up in the isobars (lines joining points of equal pressure): the closer together the isobars, the stronger the wind (@fig-03-cap02-gradiente-isobaras).
 
-![The pressure gradient force and isobars.](imagenes/03-cap02-gradiente-isobaras.png){#fig-03-cap02-gradiente-isobaras width="100%"}
+![The pressure gradient force and isobars.](imagenes/03-cap02-gradiente-isobaras.svg){#fig-03-cap02-gradiente-isobaras width="100%" fig-alt="Northern hemisphere isobar chart, from 1024 to 1000 hPa, with a high (H) on the left and a low (L) on the right. The pressure gradient force crosses the isobars from high to low. The surface wind blows almost parallel to them, turned slightly towards the low: clockwise around H and anticlockwise around L. Where the isobars are close together the wind is strong; where they are far apart, light."}
 
 ## The Coriolis force and the geostrophic wind
 
@@ -53,9 +53,9 @@ The sun heats the ground unevenly, and that produces local winds that matter a g
 
 Do not confuse the anabatic breeze, which is thermal, with dynamic slope lift: when the wind blows against a slope, the air forced up the windward side gives lift even without sun, and it is the basis of ridge soaring (@fig-03-cap02-vuelo-ladera). Its technique is covered in **Book 6 — Operational Procedures**, chapter 3.
 
-![Daily cycle of slope breezes: anabatic (morning) and katabatic (evening/night).](imagenes/03-cap02-ciclo-anabatico-catabatico.jpg){#fig-03-cap02-ciclo-anabatico-catabatico}
+![Daily cycle of slope breezes: anabatic (morning) and katabatic (evening/night).](imagenes/03-cap02-ciclo-anabatico-catabatico.svg){#fig-03-cap02-ciclo-anabatico-catabatico width="100%" fig-alt="Two sections of the same valley. By day, the sun heats the slopes and ridges, air flows up them, thermals rise from the sunny areas and there is gentle subsidence over the middle of the valley. At night, the peaks cool quickly and cold, dense air flows down the slopes and collects on the valley floor."}
 
-![Zone of rising air for ridge soaring](imagenes/03-cap02-vuelo-ladera.jpg){#fig-03-cap02-vuelo-ladera}
+![Zone of rising air for ridge soaring](imagenes/03-cap02-vuelo-ladera.svg){#fig-03-cap02-vuelo-ladera width="100%" fig-alt="Wind blowing onto an escarpment and rising to pass over it. The zone of lift, ahead of and above the edge, leans into the wind. An eddy forms at the foot of the escarpment."}
 
 ::: {.callout-note title="Airmanship"}
 Late in the afternoon, when cold katabatic winds flow down both slopes of a valley, they “squeeze” the warm air left in the middle and force it upwards. This is **restitution**. It gives very broad, smooth areas of lift in the middle of the valley, letting you stretch flights into the evening in completely calm air.
@@ -69,7 +69,7 @@ The mechanism is asymmetric. On the **windward** slope (the one facing the wind)
 
 The **Foehn wall** is the bank of cloud that sits stationary over the crest on the windward side, marking the zone of precipitation. On the lee side there is a clear window, with high temperatures and low humidity. **Stau** is the name for the same process seen from the windward side: cloud build-up and heavy precipitation while the other valley enjoys the sun.
 
-![How the Foehn effect works: moist ascent on the windward side and dry descent on the lee side.](imagenes/03-cap02-fohn-stau.jpg){#fig-03-cap02-fohn-stau}
+![How the Foehn effect works: moist ascent on the windward side and dry descent on the lee side.](imagenes/03-cap02-fohn-stau.svg){#fig-03-cap02-fohn-stau width="100%" fig-alt="Section through a mountain with the wind from left to right. On the windward side, with the valley at 15 °C, the air rises first dry (DALR) and then saturated (SALR) inside the orographic cloud, which shows at the crest as the Foehn wall. On the leeward side it descends dry (DALR) and warm, and reaches the valley at 22 °C."}
 
 An example close to home: the orange and lemon trees of the **Tiétar valley** (at the southern foot of the Sierra de Gredos, in Ávila and Cáceres) owe their Mediterranean microclimate to the Foehn that comes down the lee slope when the wind is from the north. While it is cold on the Castilian plateau, in the Tiétar they are picking oranges.
 
@@ -87,7 +87,7 @@ If the thermometer at the airfield reads several degrees above normal for the mo
 
 For the glider pilot, the real prize is the **convergence line** the breeze creates (@fig-03-cap02-brisa-marina). Where the cool, moist sea air meets the warm, dry continental air, a sharp boundary forms (a mini-front) where the air is forced to rise. That line moves slowly inland during the afternoon and can give continuous lift for kilometres, very useful for cross-country flying. But in the mixing zone thermals tend to be turbulent, and once the front has passed, the cool sea air can kill them for the rest of the day. If the air is unstable, the front can also organise a line of thunderstorms.
 
-![Sea-breeze front](imagenes/03-cap02-brisa-marina.jpg){#fig-03-cap02-brisa-marina}
+![Sea-breeze front](imagenes/03-cap02-brisa-marina.svg){#fig-03-cap02-brisa-marina width="100%" fig-alt="Section through the coast. Cooler sea air moves inland close to the ground and meets the warmer inland air. At the convergence line both rise and feed a large cumulus, with a curtain cloud hanging from its base. Above, part of the sea air returns towards the sea."}
 
 You spot the convergence line by looking for these signs:
 
@@ -103,11 +103,11 @@ In summer, pilots flying from Fuentemilanos (Segovia) often work the south-weste
 
 With moderate wind and unstable air, thermals sometimes line up in rows parallel to the wind: **cloud streets**. Under each row of cumulus there is lift and between two rows there is sink, so flying along a street lets you make progress with few turns (@fig-03-cap02-calles-nubes). The convective layer, which has a depth *H* in the figure, is usually capped by an **inversion** (a layer in which temperature rises with height instead of falling; you will see it in chapter 3), which stops the thermals and flattens the tops of the cumulus. The air rises under each row, spreads out under the inversion and sinks in the gap, forming rolls that turn in opposite directions, and streets are usually spaced about three times that depth apart (*3H*).
 
-![Circulation across two cloud streets, seen in cross-section with the wind going into the page: four rolls turning in alternate directions rise together under each row of cumulus and sink together in the gap between them.](imagenes/03-cap02-calles-nubes.png){#fig-03-cap02-calles-nubes width="100%"}
+![Circulation across two cloud streets, seen in cross-section with the wind going into the page: four rolls turning in alternate directions rise together under each row of cumulus and sink together in the gap between them.](imagenes/03-cap02-calles-nubes.svg){#fig-03-cap02-calles-nubes width="100%" fig-alt="Cross-section of two cloud streets under an inversion. The convective layer has a height H and the streets are about 3H apart. Four rolls of air turn in alternate directions: there is lift under each row of cumulus and sink between them. The wind blows along the streets."}
 
 Terrain also creates convergence. When the wind flows round a range or an isolated hill, the two streams meet again downwind and the air is forced to rise in a narrow band (@fig-03-cap02-convergencia-topografica). As with the sea breeze, you recognise the line by a row of cumulus or by a sudden change of wind.
 
-![Convergence caused by flow around topography (seen from above)](imagenes/03-cap02-convergencia-topografica.jpg){#fig-03-cap02-convergencia-topografica}
+![Convergence caused by flow around topography (seen from above)](imagenes/03-cap02-convergencia-topografica.svg){#fig-03-cap02-convergencia-topografica width="100%" fig-alt="View from above of two areas of high ground, A elongated and B rounded. The wind flows around both sides and the two streams meet behind, where a convergence line forms."}
 
 ::: {.postit}
 **Chapter summary: wind**

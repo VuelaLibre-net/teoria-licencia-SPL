@@ -11,12 +11,16 @@ El modelo se describe en un diccionario:
     paleta    {"#rrggbb del modelo": "#rrggbb de salida"}; el primero es el fondo
     borrar    [(x0, y0, x1, y1), …] rectángulos que se tapan con el color de su borde
     pintar    [([(x, y), …], "#rrggbb"), …] polígonos que se tapan con ese color
+    inundar   [((x, y), "#rrggbb", umbral), …] zonas que se rellenan de ese color desde
+              un punto, hasta el contorno oscuro que las cierra
     lineas    colores del modelo que forman líneas finas: se admiten sin zona maciza
     orden     colores de salida que se pintan los últimos, encima de los demás
 
 Las coordenadas son píxeles del modelo, con el origen arriba a la izquierda.
 """
 
+from concurrent.futures import ProcessPoolExecutor
+from math import cos, radians, sin
 from pathlib import Path
 
 import contourpy
@@ -25,6 +29,7 @@ from PIL import Image, ImageDraw
 
 AUMENTO = 3          # la clasificación se hace a este múltiplo de la resolución
 TOLERANCIA = 0.32    # desviación máxima de la curva, en píxeles del modelo
+MARGEN = 8           # píxeles vacíos que se añaden a una mancha que toca el borde
 MINIMO = 7.0         # mancha más pequeña que se conserva, en píxeles cuadrados
 
 
@@ -78,7 +83,7 @@ def clasifica(imagen, paleta, lineas=()):
     return d.argmin(0)
 
 
-def tapa(imagen, borrar=(), pintar=()):
+def tapa(imagen, borrar=(), pintar=(), inundar=()):
     """Borra rótulos del modelo antes de calcarlo."""
     a = np.asarray(imagen).copy()
     for x0, y0, x1, y1 in borrar:
@@ -88,6 +93,8 @@ def tapa(imagen, borrar=(), pintar=()):
     lienzo = Image.fromarray(a)
     for puntos, color in pintar:
         ImageDraw.Draw(lienzo).polygon(puntos, fill=color)
+    for punto, color, umbral in inundar:
+        ImageDraw.floodfill(lienzo, punto, tuple(int(v) for v in rgb(color)), thresh=umbral)
     return lienzo
 
 
@@ -214,10 +221,10 @@ def _area(p):
 
 
 # --------------------------------------------------------------------------
-def vectoriza(origen, destino, paleta, borrar=(), pintar=(), lineas=(), orden=(),
+def vectoriza(origen, destino, paleta, borrar=(), pintar=(), inundar=(), lineas=(), orden=(),
               minimo=MINIMO, tolerancia=TOLERANCIA):
     """Escribe en `destino` el SVG de manchas planas del modelo `origen`."""
-    imagen = tapa(Image.open(origen).convert("RGB"), borrar, pintar)
+    imagen = tapa(Image.open(origen).convert("RGB"), borrar, pintar, inundar)
     ancho, alto = imagen.size
     grande = imagen.resize((ancho * AUMENTO, alto * AUMENTO), Image.LANCZOS)
     entrada, salida = list(paleta), list(paleta.values())
@@ -240,11 +247,16 @@ def vectoriza(origen, destino, paleta, borrar=(), pintar=(), lineas=(), orden=()
         mancha = propia | (_ventana(propia, 2 * AUMENTO, np.logical_or) & encima)
         mancha[[0, -1]] = False
         mancha[:, [0, -1]] = False
-        campo = _suaviza(mancha.astype(np.float32), 0.55 * AUMENTO)
+        # El suavizado es cíclico: a una mancha que toca el borde se le pone margen
+        # alrededor; sin él, su contorno saldría abierto.
+        r = 2 * AUMENTO
+        toca = mancha[:r].any() or mancha[-r:].any() or mancha[:, :r].any() or mancha[:, -r:].any()
+        margen = MARGEN if toca else 0
+        campo = _suaviza(np.pad(mancha, margen).astype(np.float32), 0.55 * AUMENTO)
         lineas = contourpy.contour_generator(z=campo).lines(0.5)
         trazos = []
         for linea in lineas:
-            p = (np.asarray(linea) + 0.5) / AUMENTO
+            p = (np.asarray(linea) - margen + 0.5) / AUMENTO
             if len(p) > 6 and _area(p) >= minimo:
                 trazos.append(_trazo(p, tolerancia))
         if trazos:
@@ -255,3 +267,38 @@ def vectoriza(origen, destino, paleta, borrar=(), pintar=(), lineas=(), orden=()
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {ancho} {alto}" '
         f'fill-rule="evenodd">\n' + "\n".join(cuerpo) + "\n</svg>\n", encoding="utf-8")
     return destino
+
+
+# --------------------------------------------------------------------------
+# Para los `modelos_NN.py`
+# --------------------------------------------------------------------------
+ARTE = Path(__file__).resolve().parent / "arte"
+
+
+def rect(x0, y0, x1, y1, color):
+    """Rectángulo para `pintar`."""
+    return ([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], color)
+
+
+def disco(cx, cy, r, color, hasta=None):
+    """Círculo; con `hasta`, sólo la parte que queda por encima de esa altura."""
+    puntos = [(cx + r * cos(radians(a)), cy + r * sin(radians(a))) for a in range(0, 360, 3)]
+    return ([(x, min(y, hasta or y)) for x, y in puntos], color)
+
+
+def _calca(carpeta, nombre, clave, opciones):
+    origen = next(Path(carpeta).glob(clave + "*"))
+    destino = vectoriza(origen, ARTE / f"{nombre}.svg", **opciones)
+    return f"{nombre}: {destino.stat().st_size // 1024} KB"
+
+
+def calca_modelos(modelos, ayuda, argumentos):
+    """Calca `modelos` {nombre: (comienzo del archivo, opciones)}, o los que se nombren."""
+    if not argumentos:
+        raise SystemExit(ayuda)
+    carpeta, *nombres = argumentos
+    # Cada calco ocupa más de 1 GB mientras clasifica: de cinco en cinco.
+    with ProcessPoolExecutor(5) as grupo:
+        tareas = [grupo.submit(_calca, carpeta, n, *modelos[n]) for n in nombres or modelos]
+        for tarea in tareas:
+            print(tarea.result(), flush=True)

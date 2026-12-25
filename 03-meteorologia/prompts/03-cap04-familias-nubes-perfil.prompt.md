@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 03-cap04-familias-nubes-perfil.png
+figura: 03-cap04-familias-nubes-perfil.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-11"
+fecha: '2026-12-25'
 herramienta:
-  nombre: "matplotlib (tools/figuras/03_meteorologia.py)"
-  version: "3.6.3"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "OMM, Atlas Internacional de Nubes (OMM-N.º 407), edición en línea de 2017, §2.2.1.2 y tabla 6 (recursos/fuentes/otras/omm-atlas-nubes-useful-concepts-2026-11-21.html)"
     licencia: "© OMM; se citan datos, no se reproduce la figura"
@@ -19,29 +19,47 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: "tools/figuras/03_meteorologia.py"
+master_editable: tools/figuras/03_meteorologia.py
 ---
 
 # 03-cap04-familias-nubes-perfil
 
 **Qué enseña.** Los diez géneros de nubes repartidos por pisos. Texto y tabla en `cap04-nubes-y-niebla.qmd`, «Interpretación de la nubosidad».
 
-**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75) por la versión generada por código en `tools/figuras/03_meteorologia.py` (con `width="100%"`, bajando además su peso de 2,39 MB a ~206 KB); se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (TEC-16). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva. El 13 de diciembre de 2026 (auditoría dic. 2026, COH-05) el nimboestrato pasa a dibujarse como una capa gruesa estratiforme en lugar de con silueta de cúmulo, y el pie del capítulo habla de los diez géneros en tres pisos de altura.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Las bandas de los pisos las pone
+el código con la escala exacta, y el solape de 5 a 7 km entre el medio y el alto tiene tono propio.
+Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/03-cap04-familias-nubes-perfil.svg` y lo
+produce `tools/figuras/modelos_03.py`. Los textos, las escalas y lo que tiene que ser exacto los
+pone `familias_nubes_perfil()`, en `tools/figuras/03_meteorologia.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/03_meteorologia.py [--lang en] 03-cap04-familias-nubes-perfil
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 Dibujada por código con `tools/figuras/03_meteorologia.py` (`familias-nubes`) y `tools/figuras/estilo.py` (Libertinus Sans, 330 ppp, ancho fijo 15 cm). Eje vertical «Altura (km)» / «Height (km)» de 0 a 13 km con los tres pisos OMM en latitudes medias (bajo 0–2 km, medio 2–7 km, alto 5–13 km, solape 5–7 km sombreado), nimboestratos rotulado en el piso medio con base baja y lluvia, y columna aparte de desarrollo vertical (Cu con base a 1 km y Cb con base a 1 km y yunque hacia 12 km). Sin desviaciones respecto al encargo.
 
-## Qué fallaba en la figura anterior
+## Qué fallaba antes de diciembre de 2026
 
 * Dibuja el nimboestrato en el piso bajo; la OMM y el texto lo ponen en el medio.
 * Las alturas de los pisos no coinciden con la tabla del texto, la raya de 20.000 ft está rotulada 16.000 ft y el «0 ft» está mal colocado.
 
-## Cómo rehacerla
+## Cómo se rehízo la versión anterior
 
 Con un generador, comprobando las alturas al recibirla; si el generador no las coloca bien, por código (es un perfil con tres franjas).
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -65,6 +83,6 @@ incluyas texto de placeholder, palabras como MOCKUP o ToDo, ni referencias a arc
 Deja espacio suficiente para que las etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 «High étage (5–13 km)», «Middle étage (2–7 km)», «Low étage (surface–2 km)», «Vertical development», «Cirrus (Ci)», «Cirrocumulus (Cc)», «Cirrostratus (Cs)», «Altocumulus (Ac)», «Altostratus (As)», «Nimbostratus (Ns)», «Stratus (St)», «Stratocumulus (Sc)», «Cumulus (Cu)», «Cumulonimbus (Cb)», «Height (km)», «Middle latitudes».

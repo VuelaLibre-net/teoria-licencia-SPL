@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 03-cap06-frente-calido-nubes.png
+figura: 03-cap06-frente-calido-nubes.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-11"
+fecha: '2026-12-25'
 herramienta:
-  nombre: "Generador de imágenes (Nano Banana) + Pillow (rotulado EN y PNG sRGB)"
-  version: "Pillow 10.2.0"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "FAA, Aviation Weather, AC 00-6B, 2016 (recursos/fuentes/faa/faa-ac-00-6b-aviation-weather-2016.pdf), §10.2"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -19,30 +19,48 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: tools/figuras/03_meteorologia.py
 ---
 
 # 03-cap06-frente-calido-nubes
 
 **Qué enseña.** La secuencia de nubes que anuncia un frente cálido y cómo degrada el VFR. Texto en `cap06-masas-de-aire-y-frentes.qmd`, «Frentes cálidos y nubosidad estratiforme».
 
-**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75); se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (TEC-19). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. El símbolo del frente lo dibuja
+el código en rojo, su color en los mapas: en la lámina salía naranja. Ya no aparece la silueta del
+observador. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/03-cap06-frente-calido-nubes.svg` y lo
+produce `tools/figuras/modelos_03.py`. Los textos, las escalas y lo que tiene que ser exacto los
+pone `frente_calido_nubes()`, en `tools/figuras/03_meteorologia.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/03_meteorologia.py [--lang en] 03-cap06-frente-calido-nubes
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 Generada en español (1.344×756 px, PNG sRGB de 8 bits) siguiendo el estilo plano de `03-cap06-frente-frio-estructura.png` y todas las restricciones de esta ficha: aire frío delante del frente (a la derecha, bajo la nubosidad y donde se sitúa el observador), aire cálido ascendiendo suavemente desde la izquierda, secuencia Ci → Cs → As → Ns con lluvia continua y estratos/nieblas frontales, miles con punto y nota «Aire normalmente estable; si es inestable, Cb embebidos». La versión inglesa conserva exactamente la geometría española y sustituye los rótulos por la lista de «Edición inglesa» en Libertinus Sans mediante Pillow. Sin desviaciones respecto al encargo.
 
-## Qué fallaba en la figura anterior
+## Qué fallaba antes de diciembre de 2026
 
 * El rótulo «AIRE TOTALMENTE ESTABLE»: si el aire cálido que asciende es inestable, el frente cálido puede llevar cumulonimbos embebidos.
 * Los miles van con coma («10,000 m», «6,000 m», «3,000 m», «<1,000 m»).
 * Se vio al preparar esta ficha, fuera del informe, y hay que revisarlo al rehacerla: la cuña de «Aire frío estacionario» está a la izquierda, detrás, cuando el aire frío está delante del frente, bajo las nubes que ve el observador; el rótulo «Potenciales térmicas antes del frente (zona de aire inestable)» no lo respalda el texto; y «nieblas cálidas» es, en el texto, «nieblas frontales».
 
-## Cómo rehacerla
+## Cómo se rehízo la versión anterior
 
 Con un generador. Al recibirla, comprobar que el aire frío está a la derecha, bajo toda la nubosidad, y que el aire cálido sube por encima de él desde la izquierda.
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -66,6 +84,6 @@ incluyas texto de placeholder, palabras como MOCKUP o ToDo, ni referencias a arc
 Deja espacio suficiente para que las etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 «Warm air», «Cold air», «Warm front», «Direction of movement», «Cirrus (Ci), about 10,000 m: hours or days ahead», «Cirrostratus (Cs), about 6,000 m», «Altostratus (As), about 3,000 m», «Nimbostratus (Ns): continuous rain», «Stratus and frontal fog», «Air usually stable; if unstable, embedded Cb».

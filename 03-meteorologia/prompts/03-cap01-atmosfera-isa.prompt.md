@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 03-cap01-atmosfera-isa.png
+figura: 03-cap01-atmosfera-isa.svg
 tipo: grafico-cuantitativo
 estado: borrador
-fecha: "2026-12-11"
+fecha: '2026-12-25'
 herramienta:
-  nombre: "matplotlib (tools/figuras/03_meteorologia.py)"
-  version: "3.6.3"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "FAA, Aviation Weather, AC 00-6B, 2016 (recursos/fuentes/faa/faa-ac-00-6b-aviation-weather-2016.pdf), tabla 1-2"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -17,30 +17,46 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: "tools/figuras/03_meteorologia.py"
+master_editable: tools/figuras/03_meteorologia.py
 ---
 
 # 03-cap01-atmosfera-isa
 
 **Qué enseña.** El perfil de temperatura de la atmósfera estándar ISA hasta la tropopausa. Texto en `cap01-la-atmosfera.qmd`, «La atmósfera estándar internacional (ISA)» y «Composición y capas de la atmósfera».
 
-**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75) por la versión generada por código en `tools/figuras/03_meteorologia.py` (pasa de `.jpg` a `.png`, con `width="100%"`); se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (TEC-06). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismos datos, ejes y rótulos;
+sólo cambia el estilo. Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `atmosfera_isa()`, en `tools/figuras/03_meteorologia.py`, a
+partir de sus datos, con el aspecto de la lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/03_meteorologia.py [--lang en] 03-cap01-atmosfera-isa
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 Dibujada por código con `tools/figuras/03_meteorologia.py` (`atmosfera-isa`) y `tools/figuras/estilo.py` (Libertinus Sans, 330 ppp, ancho fijo 15 cm). Parte de (15 °C, 0 m) hasta (−56,5 °C, 11.000 m) a −6,5 °C/1.000 m y continúa vertical hasta 20.000 m, con eje vertical «Altitud (m)» / «Altitude (m)». Sin desviaciones respecto al encargo.
 
-## Qué fallaba en la figura anterior
+## Qué fallaba antes de diciembre de 2026
 
 * El punto «Nivel del mar: 15,0 °C» está sobre la marca de 10 °C y la recta corta el eje hacia 6–7 °C.
 * El codo de la tropopausa queda hacia −58 °C en lugar de −56,5 °C: la pendiente sale de unos 5,8 °C/km, no 6,5.
 * El eje dice «Altura (m)»; la ISA se da en altitud.
 
-## Cómo rehacerla
+## Cómo se rehízo la versión anterior
 
 Es un gráfico con cifras que el texto calcula: se dibuja por código con matplotlib, como las figuras del libro 09 (`tools/figuras/`, con `estilo.py` para la paleta y la tipografía y `guardar()` para el ancho fijo). Un generador de imágenes no garantiza que la curva pase por los valores exactos. La ficha lleva los datos; el bloque de prompt queda como descripción por si se prefiere un generador.
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -64,6 +80,6 @@ incluyas texto de placeholder, palabras como MOCKUP o ToDo, ni referencias a arc
 Deja espacio suficiente para que las etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 «Sea level: 15 °C, 1013.25 hPa», «Tropopause: 11,000 m (36,090 ft), −56.5 °C», «Troposphere: −6.5 °C per 1,000 m», «Stratosphere», «Temperature (°C)», «Altitude (m)».

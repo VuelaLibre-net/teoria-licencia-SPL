@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 03-cap02-gradiente-isobaras.png
+figura: 03-cap02-gradiente-isobaras.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-12-11"
+fecha: '2026-12-25'
 herramienta:
-  nombre: "matplotlib (tools/figuras/03_meteorologia.py)"
-  version: "3.6.3"
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "FAA, Aviation Weather, AC 00-6B, 2016 (recursos/fuentes/faa/faa-ac-00-6b-aviation-weather-2016.pdf), §7.4-7.5"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -17,30 +17,47 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: "tools/figuras/03_meteorologia.py"
+master_editable: tools/figuras/03_meteorologia.py
 ---
 
 # 03-cap02-gradiente-isobaras
 
 **Qué enseña.** La fuerza del gradiente de presión: isobaras juntas, viento fuerte; isobaras separadas, viento flojo. Texto en `cap02-viento.qmd`, «El motor del viento: la fuerza de gradiente» y «El efecto de la fricción en superficie».
 
-**Estado.** Sustituida en las ediciones española e inglesa el 11 de diciembre de 2026 (issue #75) por la versión generada por código en `tools/figuras/03_meteorologia.py` (pasa de `.jpg` a `.png`, con `width="100%"`); se quitan la clase `.corregir` y la nota del pie en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (PED-01). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Mismo campo de presión calculado
+y mismos sentidos de giro; sólo cambia el estilo. Sigue en `borrador`: falta la revisión técnica
+final.
 
-## Procedencia
+## Procedencia actual
+
+Dibujada con matplotlib 3.10.9 por `gradiente_isobaras()`, en `tools/figuras/03_meteorologia.py`, a
+partir de sus datos, con el aspecto de la lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/03_meteorologia.py [--lang en] 03-cap02-gradiente-isobaras
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 Dibujada por código con `tools/figuras/03_meteorologia.py` (`gradiente-isobaras`) y `tools/figuras/estilo.py` (Libertinus Sans, 330 ppp, ancho fijo 15 cm). Campo barométrico analítico suave sin costas (hemisferio norte), con isobaras monótonas cada 4 hPa de 1024 a 1000 hPa, flechas navy discontinuas perpendiculares para la fuerza del gradiente de presión y flechas azules huecas desviadas ~25° hacia la baja para el viento en superficie (más largas donde las isobaras están juntas). Sin desviaciones respecto al encargo.
 
-## Qué fallaba en la figura anterior
+## Qué fallaba antes de diciembre de 2026
 
 * Las flechas «Dirección del viento» van rectas del anticiclón a la borrasca, cruzando las isobaras, con el rótulo «El viento sopla desde el anticiclón hacia la borrasca»; el capítulo explica dos párrafos después que no es así.
 * Alrededor de la L los rótulos van 1000, 1004, 1006, 1006, 1000, 1012, y hay más de diez isobaras sin rotular entre 1016 y 1012.
 * La flecha del recuadro «Isobaras separadas» apunta a la zona de isobaras juntas.
 
-## Cómo rehacerla
+## Cómo se rehízo la versión anterior
 
 Puede hacerse con un generador si respeta los rótulos de las isobaras; si no, por código. Las flechas de la fuerza del gradiente (de la alta a la baja, perpendiculares a las isobaras) y las del viento (casi paralelas) van con estilos distintos para que no se confundan.
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -64,6 +81,6 @@ incluyas texto de placeholder, palabras como MOCKUP o ToDo, ni referencias a arc
 Deja espacio suficiente para que las etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 «H», «L» (sustituyen a «A» y «B»), los valores de las isobaras sin cambio, «Pressure gradient force», «Surface wind», «Isobars close together: strong wind», «Isobars far apart: light wind».

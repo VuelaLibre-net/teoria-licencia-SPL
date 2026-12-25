@@ -39,6 +39,26 @@ rompe la compilación.
 
 ## [En curso]
 
+**Qué releer:** sólo el pie de la figura de estabilidad (cap03), que ahora deja claro que es la burbuja,
+y no el ambiente, la que queda más caliente. El resto del texto no cambia y las figuras conservan sus
+datos.
+
+### Maqueta y producción
+
+* **Todos los capítulos con figuras** — 23 figuras estrenan estilo, con fondo crema y dibujo plano.
+  Son vectoriales, así que se ven nítidas a cualquier tamaño y pesan menos. Cada una lleva un texto
+  alternativo que la describe para quien usa lector de pantalla. Las dos fotografías y la captura del
+  sondeo no cambian.
+* **cap02, brisas de ladera** — el texto que iba en una columna lateral pasa encima y debajo de cada
+  dibujo, con letra mayor.
+* **cap02, convergencia, y cap09, flujo sobre crestas** — los casos van uno al lado del otro.
+* **cap03, estabilidad** — las temperaturas de 9 °C y 13 °C llevan el rótulo «Ambiente».
+* **cap04, onda de montaña, y cap09, cizalladura** — sin los recuadros que repetían el pie.
+* **cap09, ciclo de la tormenta** — las células pasan de fotografía retocada a dibujo, con la misma
+  escala.
+* **cap10, mapa SIGWX** — es la misma carta oficial de AEMET; sólo cambia el aspecto de las marcas
+  A–F y de su clave.
+
 ## [1.0.0-rc.2] — 22 de diciembre de 2026
 
 **Qué releer:** nada; sólo cambian enlaces, no el texto.

@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 03-cap09-ciclo-tormenta.png
+figura: 03-cap09-ciclo-tormenta.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: "2026-11-23"
+fecha: '2026-12-25'
 herramienta:
-  nombre: "Pillow (Python): borrado de rótulos y rotulado"
-  version: ""
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "NOAA / National Weather Service, JetStream, «Life Cycle of a Thunderstorm» (https://www.noaa.gov/jetstream/thunderstorms/life-cycle-of-thunderstorm): toweringcu.png, mature.png y dissipate.png"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -19,29 +19,47 @@ restricciones:
 revision:
   persona: ""
   fecha: ""
-master_editable: ""
+master_editable: tools/figuras/03_meteorologia.py
 ---
 
 # 03-cap09-ciclo-tormenta
 
 **Qué enseña.** Las tres fases de la vida de una célula de tormenta. Texto en `cap09-peligros-para-el-vuelo.qmd`, «El ciclo de vida de la célula tormentosa».
 
-**Estado.** Sustituida en la edición española el 24 de noviembre de 2026 (issue #75) y en la edición inglesa el 11 de diciembre de 2026 por la adaptación de las ilustraciones de NOAA JetStream; se quitan la clase `.corregir` y la nota del pie, y el pie lleva el crédito «(Fuente: NOAA JetStream, adaptada)» / «(Source: NOAA JetStream, adapted)» con `width="100%"` en las dos ediciones. Estuvo marcada desde el 22 de noviembre de 2026 (COH-04). Sigue en `borrador`: falta la revisión técnica humana de la figura nueva.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Las tres células pasan de
+fotografía retocada a dibujo. La escala, la isoterma de 0 °C y los textos de cada fase no cambian.
+Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/03-cap09-ciclo-tormenta.svg` y lo produce
+`tools/figuras/modelos_03.py`. Los textos, las escalas y lo que tiene que ser exacto los pone
+`ciclo_tormenta()`, en `tools/figuras/03_meteorologia.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/03_meteorologia.py [--lang en] 03-cap09-ciclo-tormenta
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 No sale del prompt de abajo, sino de las tres viñetas de la página «Life Cycle of a Thunderstorm» de NOAA JetStream (425×550 px cada una), obra del Gobierno de EE. UU. en dominio público. Se borran sus rótulos ingleses (pies, kilómetros y temperaturas) y se prolongan las líneas de altura; se montan en fila y se rotulan con Libertinus Sans: escala en ft a la izquierda y en km a la derecha, la isoterma de 0 °C, las tres fases con las etiquetas de esta ficha, la flecha de tiempo y la leyenda. Las flechas rojas y azules, la isoterma y el frente de racha son los del original. Mide 1.591 px y va a `width="100%"` (253 ppp a 16 cm). La versión inglesa (11-12-2026) conserva exactamente el montaje y sustituye los rótulos españoles y el formato numérico (comas de millar en pies y punto decimal en kilómetros) en Libertinus Sans mediante Pillow (10.2.0). El script y las viñetas originales están fuera del repositorio, en la mesa de revisión de figuras del libro 03 (`adaptaciones/ciclo.py`).
 
-## Qué fallaba en la figura anterior
+## Qué fallaba antes de diciembre de 2026
 
 * Rotula cuatro fases («cúmulo», «desarrollo», «madurez», «disipación») frente a las tres del texto y del pie.
 * En la «fase de desarrollo» dibuja una corriente descendente hasta el suelo con «posibles precipitaciones moderadas»: en esa fase todavía no hay precipitación en el suelo.
 
-## Cómo rehacerla
+## Cómo se rehízo la versión anterior
 
 Con un generador; la escala de tiempo de la figura anterior (unos 30 minutos) es correcta y se conserva. Al final no hizo falta: la figura aceptada es la adaptación de NOAA JetStream descrita en «Procedencia», con las etiquetas de este prompt.
 
-## Prompt
+## Prompt de la versión anterior
 
 ```text
 Genera una ilustración didáctica para un manual teórico de piloto de planeador SPL.
@@ -65,6 +83,6 @@ incluyas texto de placeholder, palabras como MOCKUP o ToDo, ni referencias a arc
 Deja espacio suficiente para que las etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 «1. Cumulus (developing) stage», «Updraughts only; no precipitation at the ground», «2. Mature stage», «Updraughts and downdraughts; rain, hail, gust front», «3. Dissipating stage», «Downdraughts dominate; light rain», «Updraught», «Downdraught», «About 30 minutes».

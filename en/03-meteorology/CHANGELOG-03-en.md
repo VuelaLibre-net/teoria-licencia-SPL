@@ -13,6 +13,24 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ## [In progress]
 
+**What to reread:** nothing; the text does not change and the figures keep their data.
+
+### Layout and production
+
+* **All chapters with figures** — 23 figures have a new style, with a cream background and flat
+  drawing. They are vector drawings, so they stay sharp at any size and weigh less. Each one carries
+  alternative text describing it for screen reader users. The two photographs and the sounding
+  screenshot are unchanged.
+* **cap02, slope breezes** — the text that ran in a side column now sits above and below each
+  drawing, in larger type.
+* **cap02, convergence, and cap09, flow over ridges** — the cases now sit side by side.
+* **cap03, stability** — the 9 °C and 13 °C temperatures are now labelled “Surroundings”.
+* **cap04, mountain wave, and cap09, wind shear** — without the boxes that repeated the caption.
+* **cap09, thunderstorm life cycle** — the cells change from a retouched photograph to a drawing,
+  with the same scale.
+* **cap10, SIGWX chart** — it is the same official AEMET chart; only the look of the A–F markers and
+  their key changes.
+
 ## [0.9.1] — 22 December 2026
 
 **What to reread:** nothing; only figure labels and links change, not the text.

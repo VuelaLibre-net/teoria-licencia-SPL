@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 03-cap03-estabilidad.jpg
+figura: 03-cap03-estabilidad.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-16'
+fecha: '2026-12-25'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "FAA, Glider Flying Handbook, FAA-H-8083-13B, 2024 (recursos/fuentes/faa/faa-h-8083-13b-glider-flying-handbook-2024.pdf), cap. 9, estabilidad de una burbuja seca"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -17,7 +17,7 @@ restricciones:
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/03_meteorologia.py
 ---
 
 # 03-cap03-estabilidad
@@ -27,16 +27,32 @@ la del aire que la rodea: si la burbuja queda más caliente, sigue subiendo (A);
 vuelve a bajar (B). Texto en `cap03-termodinamica.qmd`, «Estabilidad atmosférica: el combustible
 del vuelo a vela».
 
-**Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, ED-01c,
-hallazgo bajo). Pendiente de corregir en el Lote 2 de ilustraciones. Es una edición menor: las
-cifras son correctas.
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. Las etiquetas de 9 °C y 13 °C
+llevan el rótulo «Ambiente», y el texto dice que es la burbuja la que queda más caliente o más fría.
+Sigue en `borrador`: falta la revisión técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/03-cap03-estabilidad.svg` y lo produce
+`tools/figuras/modelos_03.py`. Los textos, las escalas y lo que tiene que ser exacto los pone
+`estabilidad()`, en `tools/figuras/03_meteorologia.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/03_meteorologia.py [--lang en] 03-cap03-estabilidad
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 La figura actual entró en la migración a Quarto del 15 de julio de 2026 sin procedencia
 documentada.
 
-## Qué falla en la figura actual
+## Qué fallaba antes de diciembre de 2026
 
 * Rotula «3,000 ft», con la coma de millar inglesa, en los dos paneles. En la edición española es
   «3.000 ft».
@@ -44,12 +60,12 @@ documentada.
   2,3 °C/1.000 ft) es estable para una burbuja **seca**; para una saturada sería condicionalmente
   inestable. Por eso el pie del capítulo dice que la burbuja es seca.
 
-## Cómo rehacerla
+## Cómo se rehízo la versión anterior
 
 Editar sólo los dos rótulos «3,000 ft» → «3.000 ft» en la edición española. La inglesa conserva
 «3,000 ft».
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 Misma figura con «3,000 ft». Pie: «Unstable (A) and stable (B) air for a dry parcel that rises about
 3,000 ft (about 1,000 m) from 20 °C and reaches 11 °C. In A the surrounding air cools faster than the

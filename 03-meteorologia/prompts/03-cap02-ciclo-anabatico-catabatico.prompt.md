@@ -1,12 +1,12 @@
 ---
 schema: 1
-figura: 03-cap02-ciclo-anabatico-catabatico.jpg
+figura: 03-cap02-ciclo-anabatico-catabatico.svg
 tipo: diagrama-conceptual
 estado: borrador
-fecha: '2026-12-15'
+fecha: '2026-12-25'
 herramienta:
-  nombre: Importación local
-  version: ''
+  nombre: matplotlib
+  version: 3.10.9
 fuentes:
   - referencia: "FAA, Aviation Weather, AC 00-6B, 2016 (recursos/fuentes/faa/faa-ac-00-6b-aviation-weather-2016.pdf), §9.6 «Valley Breeze» y §9.8 «Mountain Breeze», pp. 9-8 y 9-9"
     licencia: "dominio público (obra del Gobierno de EE. UU.)"
@@ -18,7 +18,7 @@ restricciones:
 revision:
   persona: ''
   fecha: ''
-master_editable: ""
+master_editable: tools/figuras/03_meteorologia.py
 ---
 
 # 03-cap02-ciclo-anabatico-catabatico
@@ -28,15 +28,34 @@ soleadas sube hacia las crestas (brisa anabática); de noche, el aire enfriado e
 ladera abajo y se acumula en el fondo del valle (brisa catabática). Texto en `cap02-viento.qmd`,
 «Brisas locales: el motor en la montaña».
 
-**Estado.** Marcada con `.corregir` el 13 de diciembre de 2026 (auditoría dic. 2026, TEC-01, hallazgo
-alto). Pendiente de rehacer en el Lote 1 de ilustraciones (issue #90).
+**Estado.** Rehecha el 25 de diciembre de 2026 en SVG, en ES y EN. El texto que iba en una columna
+lateral pasa encima y debajo de cada panel, para que se lea a 9 pt. Todas las flechas de día son
+naranjas: en la lámina mezclaban dos colores sin significado. Sigue en `borrador`: falta la revisión
+técnica final.
 
-## Procedencia
+## Procedencia actual
+
+El dibujo es el calco, sin rótulos, de una lámina que hizo Ramón con el generador de imágenes de
+Google en diciembre de 2026. Está en `tools/figuras/arte/03-cap02-brisa-de-dia.svg` y
+`tools/figuras/arte/03-cap02-brisa-de-noche.svg` y lo produce `tools/figuras/modelos_03.py`. Los
+textos, las escalas y lo que tiene que ser exacto los pone `ciclo_anabatico_catabatico()`, en
+`tools/figuras/03_meteorologia.py`, con matplotlib 3.10.9.
+
+Ese script es el máster de las dos ediciones. Se regenera con:
+
+```bash
+python3 tools/figuras/03_meteorologia.py [--lang en] 03-cap02-ciclo-anabatico-catabatico
+```
+
+Sigue el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`, con Roboto Condensed. SVG insertado con
+`width="100%"`.
+
+## Procedencia de la versión anterior
 
 La figura actual entró en la migración a Quarto del 15 de julio de 2026 sin procedencia
 documentada. Por su estilo, parece generada con IA.
 
-## Qué falla en la figura actual
+## Qué fallaba antes de diciembre de 2026
 
 * El panel diurno dibuja una gran flecha ondulada que sube por el **centro del valle**, rotulada
   «CORRIENTES TÉRMICAS (LIFT)», sobre el rótulo «AIRE MÁS FRÍO DEL VALLE ASCIENDE POR LAS LADERAS».
@@ -48,14 +67,14 @@ documentada. Por su estilo, parece generada con IA.
   «corrientes térmicas (lift)»).
 * Comillas rectas en «"succiona"» y «"resbala"».
 
-## Cómo rehacerla
+## Cómo se rehízo la versión anterior
 
 Conservar la composición en dos paneles (día arriba, noche abajo) y la columna de texto de la
 izquierda. En el panel diurno, quitar la flecha ondulada central y dibujar las térmicas
 desprendiéndose de las laderas soleadas y de las crestas, con una flecha suave y ancha que baja
 sobre el centro del valle. El panel nocturno no cambia.
 
-## Prompt
+## Prompt de la versión anterior
 
 Se adjunta la figura actual y se pide conservar la composición, el paisaje y el panel nocturno.
 
@@ -81,7 +100,7 @@ MOCKUP o ToDo, ni referencias a archivos. Deja espacio suficiente para que las
 etiquetas se lean a 9 pt al imprimirse.
 ```
 
-## Edición inglesa
+## Edición inglesa de la versión anterior
 
 Panel diurno «ANABATIC WINDS (VALLEY BREEZE)», «Thermals on slopes and ridges», «Warm, less dense air rises up the slopes», «Compensating subsidence over the valley»; leyenda «Sunny slopes trigger thermals», «Always look for sun-facing slopes». Panel nocturno «KATABATIC WINDS (MOUNTAIN BREEZE)», «Peaks cool quickly», «Cold, dense air pools on the valley floor».
 
