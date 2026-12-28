@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
-"""Compila los mazos de un libro a un paquete Anki (.apkg).
+"""Compila los mazos de un libro, o de la colección, a un paquete Anki (.apkg).
 
     tools/anki/construir.py <libro> <versión> <fecha-iso> <estado> <salida.apkg>
+    tools/anki/construir.py --completo <salida.apkg> (<libro> <versión> <fecha-iso> <estado>)...
+
+El segundo modo junta los libros en un solo árbol, para compartirlo en AnkiWeb
+(ver `ANKIWEB.md`). Las tarjetas son las mismas notas, con los mismos GUID, que en
+los mazos sueltos: quien importe los dos no las duplica.
 
 Los cuatro datos se los pasa el **Makefile**, igual que al PDF, al EPUB, al RAG y
 al paquete web: versión del `_quarto.yml`, fecha del último commit y estado de
@@ -49,6 +54,9 @@ TEXTOS = {
         "aviso": "El libro del que salen estas tarjetas todavía no es definitivo; su "
                  "contenido puede cambiar. Contrasta con el manual antes de dar por "
                  "buena una tarjeta que te choque.",
+        "aviso_completo": "Los libros de los que salen estas tarjetas todavía no son "
+                          "definitivos; su contenido puede cambiar. Contrasta con el manual "
+                          "antes de dar por buena una tarjeta que te choque.",
         "generado": "Generado el",
         "licencia": '© 2026 <a href="https://vuelalibre.net">VuelaLibre.net</a>. Licencia '
                     '<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>: '
@@ -60,6 +68,9 @@ TEXTOS = {
         "estado": "Status of this deck",
         "aviso": "The book these cards come from is not final yet; its content may "
                  "change. Check the manual before trusting a card that surprises you.",
+        "aviso_completo": "The books these cards come from are not final yet; their content "
+                          "may change. Check the manual before trusting a card that "
+                          "surprises you.",
         "generado": "Generated on",
         "licencia": '© 2026 <a href="https://vuelalibre.net">VuelaLibre.net</a>. Licence '
                     '<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">CC BY-SA 4.0</a>: '
@@ -88,6 +99,16 @@ def titulo_libro(libro: str) -> str:
     return m.group(1)
 
 
+def mazo_libro(libro: str) -> str:
+    """Nombre del mazo de una asignatura.
+
+    El mazo raíz agrupa las nueve asignaturas bajo un solo árbol plegable en
+    Anki; cada asignatura es un submazo, y cada capítulo un submazo suyo.
+    """
+    numero = int(pathlib.PurePosixPath(libro).name.split("-")[0])
+    return f"{TEXTOS[idioma_libro(libro)]['raiz']}::{numero:02d} {titulo_libro(libro)}"
+
+
 def campos_de(tarjeta: dict, fuente: str) -> tuple[str, list[str]]:
     tipo = tarjeta.get("tipo", "basica")
     if tipo == "basica":
@@ -105,7 +126,8 @@ def campos_de(tarjeta: dict, fuente: str) -> tuple[str, list[str]]:
     raise SystemExit(f"✗ Tipo de tarjeta desconocido: {tipo!r} (id {tarjeta.get('id')})")
 
 
-def construir(libro: str, version: str, fecha: str, estado: str, salida: pathlib.Path) -> int:
+def anadir_libro(mazos: dict[str, genanki.Deck], libro: str, version: str) -> int:
+    """Añade a `mazos` las tarjetas de un libro y devuelve cuántas son."""
     directorio = MAZOS / libro
     if not directorio.is_dir():
         raise SystemExit(f"✗ No hay mazos para {libro}: falta {directorio.relative_to(RAIZ)}")
@@ -113,16 +135,12 @@ def construir(libro: str, version: str, fecha: str, estado: str, salida: pathlib
     idioma = idioma_libro(libro)
     textos = TEXTOS[idioma]
     modelos = MODELOS_POR_IDIOMA[idioma]
-    # Los libros ingleses van como en/<libro>: el número sale de la carpeta, y la
-    # etiqueta cambia la barra por el separador de jerarquía de Anki.
-    numero = int(pathlib.PurePosixPath(libro).name.split("-")[0])
+    # Los libros ingleses van como en/<libro>: la etiqueta cambia la barra por el
+    # separador de jerarquía de Anki.
     etiqueta_libro = libro.replace("/", "::")
     nombre_libro = titulo_libro(libro)
-    # El mazo raíz agrupa las nueve asignaturas bajo un solo árbol plegable en
-    # Anki; cada asignatura es un submazo, y cada capítulo un submazo suyo.
-    raiz = f"{textos['raiz']}::{numero:02d} {nombre_libro}"
+    raiz = mazo_libro(libro)
 
-    mazos: dict[str, genanki.Deck] = {}
     vistos: set[str] = set()
     total = 0
 
@@ -144,7 +162,9 @@ def construir(libro: str, version: str, fecha: str, estado: str, salida: pathlib
         if datos.get("libro") != libro:
             raise SystemExit(f"✗ {ruta.name} dice libro: {datos.get('libro')!r}, se esperaba {libro!r}")
         capitulo = int(datos["capitulo"])
-        titulo_cap = datos["titulo"]
+        # Los títulos llevan cursivas («(*airworthiness*)»), pero el nombre de un
+        # mazo y el pie `Fuente` son texto plano: ahí el asterisco sale literal.
+        titulo_cap = datos["titulo"].replace("*", "")
         tarjetas = datos.get("tarjetas") or []
         if not tarjetas:
             continue
@@ -179,6 +199,22 @@ def construir(libro: str, version: str, fecha: str, estado: str, salida: pathlib
 
     if not total:
         raise SystemExit(f"✗ {libro}: los mazos no tienen ni una tarjeta escrita")
+    return total
+
+
+def escribir(mazos: dict[str, genanki.Deck], salida: pathlib.Path) -> None:
+    salida.parent.mkdir(parents=True, exist_ok=True)
+    genanki.Package(list(mazos.values())).write_to_file(salida)
+
+
+def construir(libro: str, version: str, fecha: str, estado: str, salida: pathlib.Path) -> int:
+    mazos: dict[str, genanki.Deck] = {}
+    total = anadir_libro(mazos, libro, version)
+
+    idioma = idioma_libro(libro)
+    textos = TEXTOS[idioma]
+    raiz = mazo_libro(libro)
+    nombre_libro = titulo_libro(libro)
 
     # ⚠️ El estado editorial viaja en una tarjeta propia y no en el nombre del
     # mazo: el nombre es la identidad del mazo en la colección del alumno y
@@ -190,23 +226,66 @@ def construir(libro: str, version: str, fecha: str, estado: str, salida: pathlib
         )
         aviso.add_note(
             genanki.Note(
-                model=modelos["basica"],
+                model=MODELOS_POR_IDIOMA[idioma]["basica"],
                 fields=[
                     markdown_a_html(f"**{textos['estado']}:** {nombre_libro} v{version}"),
                     markdown_a_html(f"**{estado}.** {textos['aviso']}"),
                     f"{textos['generado']} {fecha}",
                 ],
-                tags=[f"spl::{etiqueta_libro}", "spl::aviso"],
+                tags=[f"spl::{libro.replace('/', '::')}", "spl::aviso"],
                 guid=guid(libro, 0, "aviso-de-estado"),
             )
         )
 
-    salida.parent.mkdir(parents=True, exist_ok=True)
-    genanki.Package(list(mazos.values())).write_to_file(salida)
+    escribir(mazos, salida)
+    return total
+
+
+def construir_completo(libros: list[tuple[str, ...]], salida: pathlib.Path) -> int:
+    """Junta varios libros, dados como (libro, versión, fecha, estado), en un árbol."""
+    idiomas = {idioma_libro(libro) for libro, *_ in libros}
+    if len(idiomas) != 1:
+        raise SystemExit("✗ El mazo completo no puede mezclar idiomas")
+    idioma = idiomas.pop()
+    textos = TEXTOS[idioma]
+    raiz = textos["raiz"]
+
+    # El mazo raíz se declara aunque no lleve aviso: su descripción es donde se
+    # lee la licencia al abrir la colección entera.
+    mazos = {raiz: genanki.Deck(id_estable(raiz), raiz, textos["licencia"])}
+    total = sum(anadir_libro(mazos, libro, version) for libro, version, _, _ in libros)
+
+    # Un solo aviso en la raíz, y no los nueve de los mazos sueltos: serían las
+    # nueve primeras tarjetas que vería el alumno, todas iguales.
+    pendientes = [
+        f"- {mazo_libro(libro).split('::', 1)[1]}: v{version}. {estado}"
+        for libro, version, _, estado in libros if estado
+    ]
+    if pendientes:
+        mazos[raiz].add_note(
+            genanki.Note(
+                model=MODELOS_POR_IDIOMA[idioma]["basica"],
+                fields=[
+                    markdown_a_html(f"**{textos['estado']}**"),
+                    markdown_a_html(textos["aviso_completo"] + "\n\n" + "\n".join(pendientes)),
+                    f"{textos['generado']} {max(fecha for _, _, fecha, _ in libros)}",
+                ],
+                tags=["spl::aviso"],
+                guid=guid(f"completo-{idioma}", 0, "aviso-de-estado"),
+            )
+        )
+
+    escribir(mazos, salida)
     return total
 
 
 def main(argv: list[str]) -> int:
+    if len(argv) > 3 and argv[1] == "--completo" and (len(argv) - 3) % 4 == 0:
+        salida, datos = argv[2], argv[3:]
+        libros = [tuple(datos[i:i + 4]) for i in range(0, len(datos), 4)]
+        total = construir_completo(libros, pathlib.Path(salida))
+        print(f"✓ {total} tarjetas en {salida}")
+        return 0
     if len(argv) != 6:
         print(__doc__, file=sys.stderr)
         return 2

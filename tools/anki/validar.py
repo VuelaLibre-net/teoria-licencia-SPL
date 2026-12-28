@@ -24,7 +24,10 @@ Lo que comprueba, y por qué cada cosa:
 * **La taxonomía de recuadros sigue cerrada**: cuatro categorías, las mismas del
   temario.
 * **Los nombres de mazo respetan el árbol** `SPL::NN Asignatura::NN Capítulo`: el
-  nombre es la identidad del mazo en la colección del alumno.
+  nombre es la identidad del mazo en la colección del alumno. Ni ahí ni en
+  `Fuente` puede haber asteriscos: son texto plano y la cursiva sale literal.
+* **El mazo completo está completo**: las nueve asignaturas, y tantos capítulos y
+  tarjetas como hay en `mazos/`.
 * **Cada mazo declara su licencia** en la descripción: el .apkg circula suelto y
   es donde el alumno puede ver de quién es y cómo citarlo.
 * **El anverso no se apoya en el número de una norma.** Es la convención de
@@ -48,8 +51,11 @@ import tempfile
 import zipfile
 from pathlib import Path
 
+import yaml
+
 RAIZ = Path(__file__).resolve().parents[2]
 SALIDA = RAIZ / "build" / "anki"
+MAZOS = RAIZ / "tools" / "anki" / "mazos"
 
 CATEGORIAS = {"seguridad", "normativa", "regla-de-oro", "airmanship",
               "safety", "regulation", "golden-rule"}
@@ -65,7 +71,7 @@ MAQUETA = (
     (re.compile(r"\?meta:"), "shortcode de metadatos sin resolver"),
 )
 
-RE_MAZO = re.compile(r"^SPL(?: \(EN\))?::\d{2} .+?(?:::\d{2} .+)?$")
+RE_MAZO = re.compile(r"^SPL(?: \(EN\))?(?:::\d{2} [^*]+?(?:::\d{2} [^*]+)?)?$")
 RE_CLOZE = re.compile(r"\{\{c\d+::")
 
 # Identificadores normativos NUMÉRICOS, prohibidos en el anverso (ver cabecera).
@@ -121,6 +127,33 @@ def nombres(col: sqlite3.Connection) -> tuple[dict[str, str | None], dict[int, s
     return mazos, modelos
 
 
+def validar_completo(mazos: dict[str, str | None], notas: list) -> list[str]:
+    """Que al mazo completo no le falte ningún libro, capítulo ni tarjeta."""
+    libros: set[str] = set()
+    capitulos = tarjetas = 0
+    for ruta in MAZOS.glob("[0-9][0-9]-*/cap[0-9][0-9].yml"):
+        datos = yaml.safe_load(ruta.read_text(encoding="utf-8"))
+        libros.add(datos["libro"])
+        capitulos += 1
+        tarjetas += len(datos["tarjetas"])
+
+    reales = sum(1 for *_, tags in notas if "spl::aviso" not in tags.split())
+    # Las asignaturas se deducen de los capítulos: sin aviso propio, no llevan
+    # mazo declarado y Anki lo crea al importar.
+    por_capitulo = [m for m in mazos if m.count("::") == 2]
+    fallos = []
+    for que, hay, esperado in (
+        ("asignaturas", len({m.split("::")[1] for m in por_capitulo}), len(libros)),
+        ("capítulos", len(por_capitulo), capitulos),
+        ("tarjetas", reales, tarjetas),
+    ):
+        if hay != esperado:
+            fallos.append(f"mazo completo con {hay} {que}; se esperaban {esperado}")
+    if "SPL" not in mazos:
+        fallos.append("mazo completo sin mazo raíz SPL")
+    return fallos
+
+
 def validar(apkg: Path) -> list[str]:
     fallos: list[str] = []
     col = abrir(apkg)
@@ -137,6 +170,8 @@ def validar(apkg: Path) -> list[str]:
     notas = list(col.execute("select id, guid, mid, flds, tags from notes"))
     if not notas:
         fallos.append("el paquete no tiene ni una nota")
+    if apkg.name.startswith("manual-completo-"):
+        fallos += validar_completo(mazos, notas)
 
     cartas = {r[0] for r in col.execute("select nid from cards")}
     guids: dict[str, int] = {}
@@ -155,6 +190,8 @@ def validar(apkg: Path) -> list[str]:
 
         if not campos[-1].strip():
             fallos.append(f"{etiqueta}: campo Fuente vacío")
+        elif "*" in campos[-1]:
+            fallos.append(f"{etiqueta}: asterisco literal en Fuente")
 
         for i, campo in enumerate(campos):
             for patron, motivo in MAQUETA:
