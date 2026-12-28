@@ -37,7 +37,7 @@ LIBROS_EN = en/01-air-law-atc \
             en/08-aircraft-general-knowledge \
             en/09-navigation
 
-.PHONY: all en help clean prune rag epub web anki reconocimientos $(LIBROS) $(LIBROS_EN) completo completo-pdf completo-epub completo-rag
+.PHONY: all en help clean prune rag epub web anki anki-completo reconocimientos $(LIBROS) $(LIBROS_EN) completo completo-pdf completo-epub completo-rag
 
 # Fuentes para los reconocimientos y estado de revisores
 fuentes_revisores = recursos/estado-revisores.json tools/actualizar-reconocimientos.py
@@ -405,6 +405,26 @@ web: $(foreach libro,$(LIBROS),$(call web_de,$(libro)))
 anki: $(foreach libro,$(LIBROS),$(call anki_de,$(libro)))
 	@python3 tools/anki/validar.py
 
+# Los 9 mazos en un solo .apkg con el árbol entero, para compartirlo en AnkiWeb
+# (ver tools/anki/ANKIWEB.md). No entra en `all` ni en `anki`: el CI y el release
+# cuentan exactamente 9 mazos. La fecha es la del último commit que tocó
+# cualquiera de los libros o de sus mazos, como en los sueltos.
+fuentes_anki_completo = $(foreach libro,$(LIBROS),$(libro)/ tools/anki/mazos/$(libro)/)
+fecha_corta_anki_completo = $(shell iso=$$($(GIT_FECHA_ISO) $(fuentes_anki_completo) 2>/dev/null); \
+	[ -n "$$iso" ] || iso=$$(date +%F); echo "$${iso#??}" | tr -d -)
+anki_completo = $(ANKI_OUT)/manual-completo-$(version_completo)-$(fecha_corta_anki_completo).apkg
+
+anki-completo: $(anki_completo)
+	@python3 tools/anki/validar.py $<
+
+$(anki_completo): $(foreach libro,$(LIBROS),$(call fuentes_texto_de,$(libro)) $(call mazos_de,$(libro))) $(fuentes_anki) recursos-completo/_quarto-completo.yml
+	@echo "==> [genanki] Generando mazo Anki de la colección completa..."
+	@tools/anki/construir.py --completo $@ $(foreach libro,$(LIBROS),$(libro) \
+	  "$(call version_libro,$(libro))" \
+	  "$(call fecha_iso_anki_de,$(libro))" \
+	  "$(call estado_visible,$(libro))")
+	@$(prune_generado)
+
 # --- REGLAS PARA EL MANUAL COMPLETO (9 PARTES) ---
 completo: completo-pdf completo-epub completo-rag
 
@@ -571,6 +591,7 @@ help:
 	@printf '  make %-35s %s\n' 'epub' 'Sólo los 9 EPUB optimizados.'
 	@printf '  make %-35s %s\n' 'web' 'Sólo los paquetes HTML para el sitio web.'
 	@printf '  make %-35s %s\n' 'anki' 'Sólo los 9 mazos Anki (.apkg), y los valida.'
+	@printf '  make %-35s %s\n' 'anki-completo' 'Los 9 mazos en un solo .apkg, para AnkiWeb.'
 	@printf '  make %-35s %s\n' 'estados' 'Muestra libro, versión y estado editorial.'
 	@printf '  make %-35s %s\n' 'espejo' 'Copia los .qmd como .md fuera del repo, para indexar.'
 	@printf '  make %-35s %s\n' 'prune [DRY_RUN=1]' 'Borra versiones antiguas de cada entregable. DRY_RUN=1 solo las lista.'

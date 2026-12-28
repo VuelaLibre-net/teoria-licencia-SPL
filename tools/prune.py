@@ -34,7 +34,7 @@ def anteriores(raiz: Path, libros: set[str], generado: Path | None = None):
             if not nombre:
                 continue
             libro, version, fecha = nombre.groups()
-            completo = libro == "manual-completo" and formato in ("pdf", "epub", "rag")
+            completo = libro == "manual-completo" and formato in ("pdf", "epub", "rag", "anki")
             if libro not in libros and not completo:
                 continue
             try:

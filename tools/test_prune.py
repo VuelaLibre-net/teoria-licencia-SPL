@@ -44,6 +44,7 @@ class PruneTest(unittest.TestCase):
             for libro in ("09-navegacion", "09-navigation", "manual-completo"):
                 self.crear(f"rag/{libro}-0.9.0-{fecha}.md")
             self.crear(f"web/09-navegacion-0.9.0-{fecha}.web.tar.gz")
+            self.crear(f"anki/manual-completo-0.9.0-{fecha}.apkg")
         antes = set(self.raiz.glob("*/*"))
         self.prune("--generado", self.raiz / "rag/09-navegacion-0.9.0-261222.md")
         antigua = self.raiz / "rag/09-navegacion-0.9.0-261221.md"

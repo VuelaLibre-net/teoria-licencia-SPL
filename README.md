@@ -113,7 +113,7 @@ Los entregables van a:
 - `build/epub/` — EPUB 3.3 (imágenes raster convertidas a WebP, ancho máx. 1200 px). Validado con EPUBCheck 5.3.
 - `build/rag/` — Un Markdown por asignatura y otro del manual completo, pensados para RAG. Ver [Markdown para RAG](#markdown-para-rag).
 - `build/web/` — Paquetes `.web.tar.gz` para el lector de VuelaLibre.net.
-- `build/anki/` — Mazos `.apkg`, uno por asignatura. Ver [Mazos Anki](#mazos-anki).
+- `build/anki/` — Mazos `.apkg`, uno por asignatura, y el de la colección completa si se pide. Ver [Mazos Anki](#mazos-anki).
 
 Cada fichero lleva el libro, su versión y la fecha del último commit que lo tocó:
 
@@ -164,10 +164,11 @@ https://vuelalibre.net/libros/navegacion/leer/navegacion-por-estima/
 
 ### Mazos Anki
 
-Un mazo de repaso espaciado por asignatura, **598 tarjetas** en total. Estructura: `SPL::NN Asignatura::NN Capítulo`.
+Un mazo de repaso espaciado por asignatura, **730 tarjetas** en total. Estructura: `SPL::NN Asignatura::NN Capítulo`.
 
 ```bash
-make anki         # segundos
+make anki            # los nueve, en segundos
+make anki-completo   # los nueve en un solo .apkg, para AnkiWeb
 ```
 
 Se importan con doble clic sobre el `.apkg`. Reimportar una versión nueva actualiza las tarjetas sin borrar el historial de repaso (los identificadores son estables).
@@ -175,6 +176,8 @@ Se importan con doble clic sobre el `.apkg`. Reimportar una versión nueva actua
 Las tarjetas están escritas a mano en `tools/anki/mazos/`. Salen de los resúmenes de cada capítulo y de los recuadros del temario (Seguridad, Normativa, Regla de oro, Airmanship), que viajan como etiqueta (`spl::recuadro::seguridad`). Cada tarjeta cita el libro, capítulo y versión de origen.
 
 Hay dos tipos: pregunta-respuesta y hueco (cloze), con hoja de estilo propia y modo oscuro. Si el libro no es definitivo, el mazo incluye un aviso con el estado editorial.
+
+El mazo único no entra en `make all` ni en la release. Cómo publicarlo en AnkiWeb y la ficha para hacerlo: [`tools/anki/ANKIWEB.md`](tools/anki/ANKIWEB.md).
 
 ### Limpiar
 
