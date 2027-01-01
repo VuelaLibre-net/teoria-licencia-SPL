@@ -3,7 +3,7 @@ schema: 1
 figura: 03-cap10-sigwx.svg
 tipo: carta-documento
 estado: borrador
-fecha: '2026-12-25'
+fecha: '2027-01-01'
 herramienta:
   nombre: matplotlib
   version: 3.10.9
@@ -35,9 +35,26 @@ Sigue en `borrador`: falta la revisión técnica final.
 
 ## Procedencia actual
 
-La carta es la oficial de AEMET, íntegra y sin tocar:
-`03-meteorologia/prompts/aemet-swl-2026-12-11-12utc.png`, incrustada en el SVG. `sigwx_anotado()`,
-en `tools/figuras/03_meteorologia.py`, pone encima las marcas A–F y debajo la clave de lectura.
+La carta original oficial de AEMET se conserva íntegra, sin sobrescribir:
+`03-meteorologia/prompts/aemet-swl-2026-12-11-12utc.png` (1024 × 724 px).
+Para el issue #156 se prepara una copia de 3072 × 2172 px,
+`aemet-swl-2026-12-11-12utc-ampliada-3x.png`, por interpolación Lanczos y enfoque
+suave, sin recortar ni redibujar letras, líneas, símbolos o datos meteorológicos.
+Se conserva el crédito y la leyenda de AEMET. La ampliación mejora la presentación,
+pero no recupera detalle que no estuviera en el original; queda pendiente la
+revisión visual de los símbolos pequeños. No es una nueva carta oficial.
+
+Comando empleado (ImageMagick, desde este directorio):
+
+```bash
+magick aemet-swl-2026-12-11-12utc.png -filter Lanczos -resize 300% \
+  -channel RGB -unsharp 0x0.95+0.65+0.012 +channel \
+  aemet-swl-2026-12-11-12utc-ampliada-3x.png
+```
+
+`sigwx_anotado()`, en `tools/figuras/03_meteorologia.py`, incrusta la copia
+ampliada en el SVG, manteniendo el lienzo lógico de 1024 × 724 para no desplazar
+las seis marcas A–F ni su clave.
 
 Ese script es el máster de las dos ediciones. Se regenera con:
 

@@ -17,6 +17,10 @@ translated from (`origen-commit`). Terminology follows `en/terminologia.yml`.
 
 ### Layout and production
 
+* **cap10, SIGWX chart** — conservative 3× enlargement of the original AEMET chart, with
+  mild sharpening and no redrawing of the data. The six A–F markers and the archived
+  original are retained. Pending visual review (issue #156).
+
 * **All chapters with figures** — 23 figures have a new style, with a white background and flat
   drawing. They are vector drawings, so they stay sharp at any size and weigh less. Each one carries
   alternative text describing it for screen reader users. The two photographs and the sounding
