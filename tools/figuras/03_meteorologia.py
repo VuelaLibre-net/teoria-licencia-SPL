@@ -13,8 +13,8 @@ Siguen el «Estilo pictográfico» de `GUIA_ILUSTRACIONES.md`. Hay tres clases:
   `modelos_03.py`) y aquí se añade lo que tiene que ser exacto: rótulos, escalas,
   leyendas y símbolos de los frentes. Las coordenadas son píxeles del modelo, con
   el origen arriba a la izquierda.
-* **Carta SIGWX**: es la oficial de AEMET, íntegra y sin tocar; sólo son nuestras
-  las marcas A–F y la clave de lectura.
+* **Carta SIGWX**: es la oficial de AEMET, íntegra y ampliada con interpolación
+  no generativa; sólo son nuestras las marcas A–F y la clave de lectura.
 
 Los rótulos van en los dos idiomas con `t(español, inglés)`; uno que no cabe en su
 sitio detiene el script.
@@ -945,13 +945,19 @@ def sigwx_anotado():
         su reproducción citando a AEMET como autora de la misma».
       * AIP España, GEN 3.5 §3.6.2 (especificación de los mapas SWL).
 
-    La carta oficial no se recorta, ni se redibuja ni se recolorea: se coloca íntegra
-    y se superponen sólo seis distintivos en espacios libres junto a cada elemento.
+    La carta oficial no se recorta ni se redibuja: se coloca la copia ampliada
+    con interpolación y enfoque suave (issue #156), conservando el original
+    archivado y el espacio de coordenadas de las seis marcas A–F.
     """
     from PIL import Image
 
-    carta = np.asarray(Image.open(RAIZ / "03-meteorologia" / "prompts" / "aemet-swl-2026-12-11-12utc.png").convert("RGB"))
-    alto, ancho = carta.shape[:2]
+    carta = np.asarray(Image.open(RAIZ / "03-meteorologia" / "prompts" /
+                                  "aemet-swl-2026-12-11-12utc-ampliada-3x.png").convert("RGB"))
+    # Las marcas y la clave se diseñaron sobre los 1024 × 724 píxeles originales.
+    # No usar las dimensiones de la copia ampliada como coordenadas del lienzo.
+    alto, ancho = 724, 1024
+    if carta.shape[:2] != (alto * 3, ancho * 3):
+        raise ValueError("La copia ampliada de la carta SIGWX debe medir 3072 × 2172 px.")
     fig, ax = lienzo_pixeles((-8, -8, ancho + 8, alto + 452))
     ax.imshow(carta, extent=(0, ancho, alto, 0), interpolation="none", zorder=1)
     ax.set_xlim(-8, ancho + 8)

@@ -39,6 +39,12 @@ rompe la compilación.
 
 ## [En curso]
 
+### Maqueta y producción
+
+* **cap10, mapa SIGWX** — ampliación conservadora 3× de la carta original de AEMET, con
+  enfoque suave y sin redibujar sus datos; conserva las seis marcas A–F y el original
+  archivado. Pendiente de revisión visual (issue #156).
+
 ## [1.0.0-rc.2] — 22 de diciembre de 2026
 
 ### Reimpresión del 25 de diciembre de 2026
